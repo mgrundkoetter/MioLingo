@@ -9,8 +9,8 @@ MioLingo is a personal PWA for practising Italian on an iPhone, focused on liste
 - `npm run dev`, `npm run build`, `npm run lint`, `npm run typecheck`
 - `npm test` runs the unit and content tests. Single test: `npx vitest run src/core/core.test.ts -t "streak"`
 - `npm run test:e2e` builds and runs Playwright (WebKit, iPhone profile) on port 4173. Single test: `npx playwright test -g "Backup"`. A server already running on 4173 is reused, so stop it after code changes.
-- `npm run audio` creates missing or changed clips and removes orphans (needs `uv` and `ffmpeg`, downloads a 350 MB model once)
-- `npm run audio:check -- al-bar` transcribes sentence clips and lists mismatches. Mismatches are hints to listen to, not failures.
+- `npm run audio` creates missing or changed clips and removes orphans (needs `uv` and `ffmpeg`, downloads the voice model once)
+- `npm run audio:check -- al-bar` transcribes clips and lists mismatches (Apple Silicon only). Record a bad take again with `npm run audio -- al-bar.s01`. Some mismatches on single words are recogniser errors.
 
 Pushing to `main` deploys once the `check` and `e2e` jobs pass.
 
@@ -27,6 +27,6 @@ A session flows through three modules. `session.ts` turns content and progress i
 
 - Item ids (`unit.item`) are keys in the user's saved progress and names of audio files. Never rename or reuse them; editing the text is fine.
 - The saved format is `version: 1` in `src/core/progress.ts`. Changing it needs a migration, because backups and devices hold old data.
-- `content/audio.json` records the text behind each clip. The content test fails when it is out of date. Voices alternate by position within a lesson, so inserting items in the middle regenerates the ones after them.
+- `content/audio.json` records the text behind each clip. The content test fails when it is out of date.
 - iOS only plays audio from an element unlocked by a tap, so everything goes through the single player in `src/platform/audio.ts`.
 - Colours, fonts and spacing come from `src/styles/tokens.css`. Peach is reserved for primary actions and selection.

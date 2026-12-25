@@ -1,882 +1,882 @@
 {
  "conoscersi.ciao": {
   "text": "ciao",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.buongiorno": {
   "text": "buongiorno",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.buonasera": {
   "text": "buonasera",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.piacere": {
   "text": "piacere",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.grazie": {
   "text": "grazie",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s01": {
   "text": "Ciao, sono Marco.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s02": {
   "text": "Mi chiamo Anna, piacere.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s03": {
   "text": "Come ti chiami?",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s04": {
   "text": "Buonasera, come stai?",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s05": {
   "text": "Sto bene, grazie.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s06": {
   "text": "Buongiorno, signora Rossi.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.tedesco": {
   "text": "tedesco",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.italiano": {
   "text": "italiano",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.la-citta": {
   "text": "la città",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.abitare": {
   "text": "abitare",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.dove": {
   "text": "dove",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s07": {
   "text": "Di dove sei?",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s08": {
   "text": "Sono di Berlino.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s09": {
   "text": "Dove abiti?",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s10": {
   "text": "Abito in Germania.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s11": {
   "text": "Lucia è italiana.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s12": {
   "text": "Roma è una città molto bella.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.parlare": {
   "text": "parlare",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.capire": {
   "text": "capire",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.un-po": {
   "text": "un po'",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.la-lingua": {
   "text": "la lingua",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.scusa": {
   "text": "scusa",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s13": {
   "text": "Parli tedesco?",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s14": {
   "text": "Parlo un po' di italiano.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s15": {
   "text": "Scusa, non capisco.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s16": {
   "text": "Puoi ripetere, per favore?",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s17": {
   "text": "Come si dice in italiano?",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s18": {
   "text": "L'italiano è una bella lingua.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.il-lavoro": {
   "text": "il lavoro",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.lavorare": {
   "text": "lavorare",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.lo-studente": {
   "text": "lo studente",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.linsegnante": {
   "text": "l'insegnante",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.lufficio": {
   "text": "l'ufficio",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s19": {
   "text": "Che lavoro fai?",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s20": {
   "text": "Lavoro in un ufficio.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s21": {
   "text": "Paolo è uno studente.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s22": {
   "text": "Dove lavori?",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s23": {
   "text": "Mia sorella è insegnante.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s24": {
   "text": "Il lavoro mi piace molto.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.lamico": {
   "text": "l'amico",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.lamica": {
   "text": "l'amica",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.stanco": {
   "text": "stanco",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.oggi": {
   "text": "oggi",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.a-domani": {
   "text": "a domani",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s25": {
   "text": "Questo è il mio amico Luca.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s26": {
   "text": "Oggi sono un po' stanco.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s27": {
   "text": "Noi siamo amici.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s28": {
   "text": "Come sta, signor Bianchi?",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s29": {
   "text": "Non c'è male, e tu?",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "conoscersi.s30": {
   "text": "Ciao Anna, a domani!",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.il-caffe": {
   "text": "il caffè",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.lacqua": {
   "text": "l'acqua",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.il-cornetto": {
   "text": "il cornetto",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.vorrei": {
   "text": "vorrei",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.per-favore": {
   "text": "per favore",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s01": {
   "text": "Vorrei un caffè, per favore.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s02": {
   "text": "Un cornetto e un cappuccino.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s03": {
   "text": "Vorrei un bicchiere d'acqua.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s04": {
   "text": "Prendi un caffè?",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s05": {
   "text": "Sì, volentieri!",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s06": {
   "text": "Il caffè è molto buono.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.la-birra": {
   "text": "la birra",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.il-vino": {
   "text": "il vino",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.il-latte": {
   "text": "il latte",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.lo-zucchero": {
   "text": "lo zucchero",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.bere": {
   "text": "bere",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s07": {
   "text": "Cosa bevi?",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s08": {
   "text": "Bevo una birra.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s09": {
   "text": "Il caffè è senza zucchero.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s10": {
   "text": "Vorrei un tè con latte.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s11": {
   "text": "Il vino rosso è buono.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s12": {
   "text": "Dov'è lo zucchero?",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.mangiare": {
   "text": "mangiare",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.il-panino": {
   "text": "il panino",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.il-formaggio": {
   "text": "il formaggio",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.il-pane": {
   "text": "il pane",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.la-fame": {
   "text": "la fame",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s13": {
   "text": "Ho fame.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s14": {
   "text": "Hai sete?",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s15": {
   "text": "Mangio un panino con formaggio.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s16": {
   "text": "Cosa mangiate?",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s17": {
   "text": "Il pane è fresco.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s18": {
   "text": "Noi mangiamo una pizza.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.il-conto": {
   "text": "il conto",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.pagare": {
   "text": "pagare",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.quanto": {
   "text": "quanto",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.caro": {
   "text": "caro",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.la-carta": {
   "text": "la carta",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s19": {
   "text": "Il conto, per favore.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s20": {
   "text": "Quanto costa?",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s21": {
   "text": "Posso pagare con la carta?",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s22": {
   "text": "Costa tre euro.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s23": {
   "text": "È troppo caro.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s24": {
   "text": "La birra è molto cara.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.il-tavolo": {
   "text": "il tavolo",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.il-cameriere": {
   "text": "il cameriere",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.il-gelato": {
   "text": "il gelato",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.caldo": {
   "text": "caldo",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.freddo": {
   "text": "freddo",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s25": {
   "text": "Un tavolo per due, per favore.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s26": {
   "text": "Il cameriere è gentile.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s27": {
   "text": "Mi piace il gelato.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s28": {
   "text": "L'acqua è fredda.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s29": {
   "text": "Il caffè è ancora caldo.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "al-bar.s30": {
   "text": "Prendo un gelato al limone.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.la-famiglia": {
   "text": "la famiglia",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.la-madre": {
   "text": "la madre",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.il-padre": {
   "text": "il padre",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.il-fratello": {
   "text": "il fratello",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.la-sorella": {
   "text": "la sorella",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s01": {
   "text": "Hai fratelli?",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s02": {
   "text": "Ho un fratello e una sorella.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s03": {
   "text": "Mia madre si chiama Carla.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s04": {
   "text": "Mio padre lavora molto.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s05": {
   "text": "La mia famiglia è grande.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s06": {
   "text": "Tua sorella è simpatica.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.i-genitori": {
   "text": "i genitori",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.il-figlio": {
   "text": "il figlio",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.la-figlia": {
   "text": "la figlia",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.il-bambino": {
   "text": "il bambino",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.sposato": {
   "text": "sposato",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s07": {
   "text": "Sei sposato?",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s08": {
   "text": "Abbiamo due figli.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s09": {
   "text": "I miei genitori abitano a Milano.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s10": {
   "text": "Il bambino dorme.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s11": {
   "text": "La loro figlia studia a Bologna.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s12": {
   "text": "Mio figlio va a scuola.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.il-nonno": {
   "text": "il nonno",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.la-nonna": {
   "text": "la nonna",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.lo-zio": {
   "text": "lo zio",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.vecchio": {
   "text": "vecchio",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.giovane": {
   "text": "giovane",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s13": {
   "text": "Quanti anni hai?",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s14": {
   "text": "Mia nonna ha ottant'anni.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s15": {
   "text": "Lo zio Carlo è ancora giovane.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s16": {
   "text": "Il nonno racconta una storia.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s17": {
   "text": "La nonna cucina molto bene.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s18": {
   "text": "I nonni hanno una vecchia casa.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.la-casa": {
   "text": "la casa",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.il-cane": {
   "text": "il cane",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.il-gatto": {
   "text": "il gatto",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.grande": {
   "text": "grande",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.piccolo": {
   "text": "piccolo",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s19": {
   "text": "Il cane è in giardino.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s20": {
   "text": "I gatti sono piccoli.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s21": {
   "text": "Abbiamo una casa piccola.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s22": {
   "text": "Sono a casa.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s23": {
   "text": "Avete un cane?",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s24": {
   "text": "Il gatto beve il latte.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.la-moglie": {
   "text": "la moglie",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.il-marito": {
   "text": "il marito",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.insieme": {
   "text": "insieme",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.felice": {
   "text": "felice",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.la-foto": {
   "text": "la foto",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s25": {
   "text": "Mia moglie è di Napoli.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s26": {
   "text": "Suo marito parla tedesco.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s27": {
   "text": "Mangiamo sempre insieme.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s28": {
   "text": "Loro sono molto felici.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s29": {
   "text": "Chi è nella foto?",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "famiglia.s30": {
   "text": "Questa è una foto di mio fratello.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.uno": {
   "text": "uno",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.due": {
   "text": "due",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.tre": {
   "text": "tre",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.quattro": {
   "text": "quattro",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.cinque": {
   "text": "cinque",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s01": {
   "text": "Vorrei due biglietti.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s02": {
   "text": "Siamo in quattro.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s03": {
   "text": "Ho tre gatti.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s04": {
   "text": "Il treno parte tra cinque minuti.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s05": {
   "text": "Un caffè costa un euro.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s06": {
   "text": "Qual è il tuo numero?",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.sei": {
   "text": "sei",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.sette": {
   "text": "sette",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.otto": {
   "text": "otto",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.nove": {
   "text": "nove",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.dieci": {
   "text": "dieci",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s07": {
   "text": "Che ore sono?",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s08": {
   "text": "Sono le otto.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s09": {
   "text": "È l'una.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s10": {
   "text": "Sono le sette e mezza.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s11": {
   "text": "Il negozio apre alle nove.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s12": {
   "text": "Sono le dieci e un quarto.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.la-mattina": {
   "text": "la mattina",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.il-pomeriggio": {
   "text": "il pomeriggio",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.la-sera": {
   "text": "la sera",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.la-notte": {
   "text": "la notte",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.adesso": {
   "text": "adesso",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s13": {
   "text": "A che ora ceniamo?",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s14": {
   "text": "Ceniamo alle otto di sera.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s15": {
   "text": "La mattina bevo un caffè.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s16": {
   "text": "Adesso devo andare.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s17": {
   "text": "Lavoro dalle nove alle cinque.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s18": {
   "text": "Nel pomeriggio studio italiano.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.lunedi": {
   "text": "lunedì",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.venerdi": {
   "text": "venerdì",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.sabato": {
   "text": "sabato",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.domenica": {
   "text": "domenica",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.la-settimana": {
   "text": "la settimana",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s19": {
   "text": "Che giorno è oggi?",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s20": {
   "text": "Oggi è venerdì.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s21": {
   "text": "Sabato andiamo al mare.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s22": {
   "text": "La domenica dormo fino a tardi.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s23": {
   "text": "Una settimana ha sette giorni.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s24": {
   "text": "Il museo è chiuso il lunedì.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.domani": {
   "text": "domani",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.ieri": {
   "text": "ieri",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.tardi": {
   "text": "tardi",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.presto": {
   "text": "presto",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.libero": {
   "text": "libero",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s25": {
   "text": "Sei libera domani sera?",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s26": {
   "text": "Ci vediamo alle sei.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s27": {
   "text": "È troppo tardi.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s28": {
   "text": "Domani mi alzo presto.",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s29": {
   "text": "Mi dispiace, non ho tempo.",
-  "voice": "im_nicola"
+  "voice": "it_IT-serena-high"
  },
  "numeri.s30": {
   "text": "A presto, buona serata!",
-  "voice": "if_sara"
+  "voice": "it_IT-serena-high"
  }
 }

@@ -1,13 +1,18 @@
 # /// script
 # requires-python = ">=3.10,<3.14"
-# dependencies = ["kokoro-onnx", "soundfile"]
+# dependencies = ["piper-tts"]
 # ///
-"""Creates missing or outdated clips in public/audio and removes orphans."""
+"""Creates missing or outdated clips in public/audio and removes orphans.
+
+Pass clip ids to record them again. Every take sounds slightly different.
+"""
 
 import json
 import subprocess
+import sys
 import tempfile
 import urllib.request
+import wave
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -15,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "public/audio"
 MANIFEST = ROOT / "content/audio.json"
 MODELS = Path(__file__).parent / ".models"
-RELEASE = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0"
+VOICES = "https://huggingface.co/rhasspy/piper-voices/resolve/main/it/it_IT/serena/high"
 
 
 def model(name: str) -> str:
@@ -24,7 +29,7 @@ def model(name: str) -> str:
         MODELS.mkdir(exist_ok=True)
         print(f"Lade {name} …")
         part = path.with_suffix(".part")
-        urllib.request.urlretrieve(f"{RELEASE}/{name}", part)
+        urllib.request.urlretrieve(f"{VOICES}/{name}", part)
         part.rename(path)
     return str(path)
 
@@ -43,21 +48,29 @@ def main() -> None:
     clips = json.loads(subprocess.check_output(["node", Path(__file__).parent / "clips.mjs"]))
     known = json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {}
     wanted = {c["id"]: {"text": c["text"], "voice": c["voice"]} for c in clips}
-    todo = [i for i, c in wanted.items() if known.get(i) != c or not (OUT / f"{i}.mp3").exists()]
+    again = set(sys.argv[1:])
+    todo = [
+        i for i, c in wanted.items()
+        if i in again or known.get(i) != c or not (OUT / f"{i}.mp3").exists()
+    ]
 
     OUT.mkdir(parents=True, exist_ok=True)
     if todo:
-        import soundfile
-        from kokoro_onnx import Kokoro
+        from piper_tts import PiperVoice, SynthesisConfig
 
-        kokoro = Kokoro(model("kokoro-v1.0.onnx"), model("voices-v1.0.bin"))
+        name = f"{clips[0]['voice']}.onnx"
+        model(f"{name}.json")
+        voice = PiperVoice.load(model(name))
+        config = SynthesisConfig(length_scale=1.15)
         with tempfile.TemporaryDirectory() as tmp, ThreadPoolExecutor(4) as pool:
             jobs = []
             for clip_id in todo:
-                clip = wanted[clip_id]
-                samples, rate = kokoro.create(clip["text"], voice=clip["voice"], speed=0.9, lang="it")
+                # Der Punkt gibt Einzelwörtern ein sauberes Ende.
+                text = wanted[clip_id]["text"]
+                text = text if text[-1] in ".!?" else f"{text}."
                 wav = Path(tmp) / f"{clip_id}.wav"
-                soundfile.write(wav, samples, rate)
+                with wave.open(str(wav), "wb") as file:
+                    voice.synthesize_wav(text, file, syn_config=config)
                 jobs.append(pool.submit(encode, wav, OUT / f"{clip_id}.mp3"))
             for job in jobs:
                 job.result()
