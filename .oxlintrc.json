@@ -1,0 +1,6 @@
+{
+  "plugins": ["typescript", "react", "react-hooks", "jsx-a11y", "unicorn"],
+  "categories": { "correctness": "error" },
+  "rules": { "jsx-a11y/prefer-tag-over-role": "off" },
+  "ignorePatterns": ["dist", "dev-dist"]
+}
