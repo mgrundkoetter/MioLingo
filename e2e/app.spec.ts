@@ -99,6 +99,39 @@ test('falsche Antworten kommen in derselben Sitzung wieder', async ({ page }) =>
   await expect(page.getByText('10 von 11 Wörtern und Sätzen')).toBeVisible()
 })
 
+test('platzierte Wörter lassen sich verschieben und entfernen', async ({ page }) => {
+  await page.goto('#/einheit/al-bar')
+  await page.getByRole('button', { name: /Lektion 1/ }).click()
+  await button(page, 'Weiter').click()
+  await solvePairs(page)
+
+  // Genug Wörter für zwei Zeilen
+  const placed = page.locator('.answer button')
+  while (await page.locator('.pool button:enabled').count()) await page.locator('.pool button:enabled').first().click()
+  const before = await placed.allTextContents()
+  const last = before.length - 1
+
+  const drag = async (from: number, to: number, side: 'left' | 'right') => {
+    const a = (await placed.nth(from).boundingBox())!
+    const b = (await placed.nth(to).boundingBox())!
+    expect(from === last || a.y < b.y).toBe(true)
+    await page.mouse.move(a.x + a.width / 2, a.y + a.height / 2)
+    await page.mouse.down()
+    await page.mouse.move(side === 'left' ? b.x + 3 : b.x + b.width - 3, b.y + b.height / 2, { steps: 12 })
+    await page.mouse.up()
+  }
+
+  await drag(last, 0, 'left')
+  await expect(placed).toHaveText([before[last]!, ...before.slice(0, -1)])
+  await drag(0, last, 'right')
+  await expect(placed).toHaveText(before)
+
+  await placed.nth(1).press('ArrowLeft')
+  await expect(placed).toHaveText([before[1]!, before[0]!, ...before.slice(2)])
+  await placed.first().click()
+  await expect(placed).toHaveText([before[0]!, ...before.slice(2)])
+})
+
 test('schreiben nach Gehör ohne Satzzeichen und Großschreibung', async ({ page }) => {
   await seed(page)
   await page.goto('')

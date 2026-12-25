@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { checkAnswer, type Verdict } from '../../core/answer'
 import type { Step } from '../../core/session'
 import { Player } from '../controls'
+import { AnswerTiles } from './AnswerTiles'
 
 type Props = { step: Extract<Step, { type: 'tiles' }>; checked: boolean; onCheck: (verdict: Verdict) => void }
 
@@ -16,13 +17,7 @@ export function TilesStep({ step: { item, tiles, prompt }, checked, onCheck }: P
         {prompt === 'audio' ? <Player itemId={item.id} autoPlay /> : <p className="phrase">{item.de}</p>}
       </div>
 
-      <div className="answer" lang="it" role="group" aria-label="Deine Antwort">
-        {chosen.map((i) => (
-          <button key={i} className="chip" disabled={checked} onClick={() => setChosen(chosen.filter((c) => c !== i))}>
-            {tiles[i]}
-          </button>
-        ))}
-      </div>
+      <AnswerTiles tiles={tiles} chosen={chosen} disabled={checked} onChange={setChosen} />
 
       <div className="pool" lang="it" role="group" aria-label="Wörter zur Auswahl">
         {tiles.map((tile, i) => (

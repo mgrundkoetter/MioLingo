@@ -147,6 +147,8 @@ progress::-moz-progress-bar { background: var(--color-ink); }
 .clash { background: var(--color-card); color: var(--color-error); }
 
 .chip { min-height: 44px; padding: var(--space-xs) var(--space-md); }
+.answer .chip { touch-action: none; user-select: none; -webkit-user-select: none; }
+.answer .dragging { position: relative; z-index: var(--z-raised); background: var(--color-paper-3); box-shadow: inset 0 0 0 3px var(--color-accent); transition: none; }
 .pool .chip:disabled { background: var(--color-paper-3); color: var(--color-rule); }
 .answer, .pool { display: flex; flex-wrap: wrap; align-content: flex-start; gap: var(--space-xs); }
 .answer { min-height: 60px; padding-block: var(--space-xs); border-bottom: var(--rule-bar) solid var(--color-rule); }
