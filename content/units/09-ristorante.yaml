@@ -1,0 +1,319 @@
+id: ristorante
+title: Einkaufen und Restaurant
+subtitle: Bestellen, bezahlen und reklamieren
+stage: 2
+
+lessons:
+  - rule:
+      id: volere
+      title: "Wollen: voglio"
+      text:
+        - "*Voglio* heißt „ich will“. Danach steht ein Hauptwort oder ein Verb in der Grundform, wie bei *posso* und *devo*."
+        - Für Bitten klingt *vorrei* freundlicher. *Voglio* passt unter Freunden oder für Pläne.
+      examples:
+        - { it: voglio, de: ich will }
+        - { it: vuoi, de: du willst }
+        - { it: vuole, de: "er, sie will" }
+        - { it: vogliamo, de: wir wollen }
+        - { it: volete, de: ihr wollt }
+        - { it: vogliono, de: sie wollen }
+      note: Die höfliche Frage im Restaurant lautet *Cosa prende?* oder *Cosa desidera?*
+    words:
+      - { id: ordinare, it: ordinare, de: bestellen }
+      - { id: il-menu, it: il menù, de: die Speisekarte }
+      - { id: il-primo, it: il primo, de: der erste Gang }
+      - { id: il-secondo, it: il secondo, de: der Hauptgang }
+      - { id: il-dolce, it: il dolce, de: der Nachtisch }
+    sentences:
+      - id: s01
+        it: Vogliamo ordinare.
+        de: Wir wollen bestellen.
+        gap: [ Vogliamo, Vogliono, Voglio ]
+        why: „Wir wollen“ heißt *vogliamo*.
+        rule: volere
+      - id: s02
+        it: Vuoi un dolce?
+        de: Willst du einen Nachtisch?
+        gap: [ Vuoi, Vuole, Voglio ]
+        why: „Du willst“ heißt *vuoi*.
+        rule: volere
+      - id: s03
+        it: Possiamo avere il menù?
+        de: Können wir die Speisekarte haben?
+      - id: s04
+        it: Mia figlia vuole solo il primo.
+        de: Meine Tochter will nur den ersten Gang.
+        gap: [ vuole, vuoi, vogliono ]
+        why: „Sie will“ heißt *vuole*.
+        rule: volere
+      - id: s05
+        it: Come secondo prendo il pesce.
+        de: Als Hauptgang nehme ich den Fisch.
+      - id: s06
+        it: Non voglio aspettare.
+        de: Ich will nicht warten.
+
+  - rule:
+      id: al-alla
+      title: "Verschmolzen: al, alla, ai"
+      text:
+        - "*A* verschmilzt mit dem Artikel, so wie „zu dem“ zu „zum“ wird. Aus *a* und *il* wird *al*, aus *a* und *la* wird *alla*."
+        - Du kennst das schon von *del* und *della*.
+      examples:
+        - { it: al mercato, de: "auf dem Markt, zum Markt" }
+        - { it: alla cassa, de: an der Kasse }
+        - { it: ai bambini, de: den Kindern }
+        - { it: alle otto, de: um acht }
+      note: "Auch Gerichte beschreibt man so: *pasta al pomodoro*, *gelato alla fragola*."
+    words:
+      - { id: il-mercato, it: il mercato, de: der Markt }
+      - { id: la-cassa, it: la cassa, de: die Kasse }
+      - { id: la-fragola, it: la fragola, de: die Erdbeere }
+      - { id: il-supermercato, it: il supermercato, de: der Supermarkt }
+      - { id: la-busta, it: la busta, de: die Tüte }
+    sentences:
+      - id: s07
+        it: Vado al mercato.
+        de: Ich gehe auf den Markt.
+        gap: [ al, alla, a ]
+        why: Es heißt *il mercato*, also *al*.
+        rule: al-alla
+      - id: s08
+        it: Deve pagare alla cassa.
+        de: Sie müssen an der Kasse bezahlen.
+        gap: [ alla, al, la ]
+        why: Es heißt *la cassa*, also *alla*.
+        rule: al-alla
+      - id: s09
+        it: Un gelato alla fragola, per favore.
+        de: Ein Erdbeereis, bitte.
+        alt: [ "Per favore, un gelato alla fragola." ]
+        gap: [ alla, al, della ]
+        why: Es heißt *la fragola*, also *alla*.
+        rule: al-alla
+      - id: s10
+        it: Il supermercato chiude alle otto.
+        de: Der Supermarkt schließt um acht.
+      - id: s11
+        it: Vuole una busta?
+        de: Möchten Sie eine Tüte?
+      - id: s12
+        it: Al mercato la frutta è più fresca.
+        de: Auf dem Markt ist das Obst frischer.
+
+  - rule:
+      id: nel-sul
+      title: "Verschmolzen: nel und sul"
+      text:
+        - "Mit *in* und *su* geht es genauso. Aus *in* wird dabei *ne-*: *nel, nella, nei, nelle*. Aus *su* wird *sul, sulla, sui, sulle*."
+        - "*Con* und *per* bleiben getrennt stehen."
+      examples:
+        - { it: nel piatto, de: auf dem Teller }
+        - { it: nella borsa, de: in der Tasche }
+        - { it: sul tavolo, de: auf dem Tisch }
+        - { it: sulla sedia, de: auf dem Stuhl }
+      note: "Vor Vokalen steht ein Apostroph: *nell'insalata, sull'isola*."
+    words:
+      - { id: il-piatto, it: il piatto, de: "der Teller, das Gericht" }
+      - { id: la-forchetta, it: la forchetta, de: die Gabel }
+      - { id: il-coltello, it: il coltello, de: das Messer }
+      - { id: il-cucchiaio, it: il cucchiaio, de: der Löffel }
+      - { id: linsalata, it: l'insalata, de: der Salat }
+    sentences:
+      - id: s13
+        it: C'è un capello nel piatto!
+        de: Da ist ein Haar auf dem Teller!
+        gap: [ nel, nella, in ]
+        why: Es heißt *il piatto*, also *nel*.
+        rule: nel-sul
+      - id: s14
+        it: Il coltello è sul tavolo.
+        de: Das Messer liegt auf dem Tisch.
+        gap: [ sul, sulla, su ]
+        why: Es heißt *il tavolo*, also *sul*.
+        rule: nel-sul
+      - id: s15
+        it: Manca una forchetta.
+        de: Es fehlt eine Gabel.
+      - id: s16
+        it: Nell'insalata ci sono dei pomodori.
+        de: Im Salat sind Tomaten.
+      - id: s17
+        it: La carta è nella borsa.
+        de: Die Karte ist in der Tasche.
+        gap: [ nella, nel, sul ]
+        why: Es heißt *la borsa*, also *nella*.
+        rule: nel-sul
+      - id: s18
+        it: Posso avere un cucchiaio?
+        de: Kann ich einen Löffel haben?
+
+  - rule:
+      id: mi-porta
+      title: "Mir und Ihnen: mi, ti, Le"
+      text:
+        - "*Mi* heißt „mir“, *ti* heißt „dir“, *Le* mit großem L heißt „Ihnen“. Sie stehen vor dem Verb."
+        - "So bestellst du ganz natürlich: *Mi porta il conto?* heißt „Bringen Sie mir die Rechnung?“"
+      examples:
+        - { it: Mi porta l'acqua?, de: Bringen Sie mir das Wasser? }
+        - { it: Ti do la ricetta., de: Ich gebe dir das Rezept. }
+        - { it: Le piace il vino?, de: Schmeckt Ihnen der Wein? }
+      note: "In *mi piace* steckt dasselbe *mi*: „mir gefällt“."
+    words:
+      - { id: consigliare, it: consigliare, de: empfehlen }
+      - { id: il-cliente, it: il cliente, de: der Kunde }
+      - { id: la-mancia, it: la mancia, de: das Trinkgeld }
+      - { id: lantipasto, it: l'antipasto, de: die Vorspeise }
+      - { id: vegetariano, it: vegetariano, de: vegetarisch }
+    sentences:
+      - id: s19
+        it: Mi porta il conto, per favore?
+        de: Bringen Sie mir bitte die Rechnung?
+        alt: [ "Per favore, mi porta il conto?", "Mi porti il conto, per favore." ]
+        gap: [ Mi, Ti, Io ]
+        why: „Mir“ heißt *mi*.
+        rule: mi-porta
+      - id: s20
+        it: Cosa mi consiglia?
+        de: Was empfehlen Sie mir?
+        alt: [ Che cosa mi consiglia? ]
+      - id: s21
+        it: Le consiglio il pesce.
+        de: Ich empfehle Ihnen den Fisch.
+        gap: [ Le, Ti, Lei ]
+        why: „Ihnen“ heißt *Le*. *Lei* heißt „Sie“.
+        rule: mi-porta
+      - id: s22
+        it: Ti do la mia forchetta.
+        de: Ich gebe dir meine Gabel.
+        gap: [ Ti, Mi, Tu ]
+        why: „Dir“ heißt *ti*.
+        rule: mi-porta
+      - id: s23
+        it: C'è un piatto vegetariano?
+        de: Gibt es ein vegetarisches Gericht?
+      - id: s24
+        it: L'antipasto è per due persone.
+        de: Die Vorspeise ist für zwei Personen.
+
+  - rule:
+      id: quanto-molto
+      title: Wie viel, viel, zu viel
+      text:
+        - "*Quanto*, *molto*, *troppo* und *poco* richten sich vor einem Hauptwort nach dessen Geschlecht und Zahl."
+        - Vor einem Adjektiv oder nach einem Verb bleiben sie unverändert.
+      examples:
+        - { it: molta acqua, de: viel Wasser }
+        - { it: molti clienti, de: viele Kunden }
+        - { it: troppe persone, de: zu viele Leute }
+        - { it: molto buona, de: sehr gut }
+      note: "Heißt es „sehr“ oder „zu“, bleibt die Endung -o: *troppo cara*."
+    words:
+      - { id: poco, it: poco, de: wenig }
+      - { id: troppo, it: troppo, de: "zu viel, zu" }
+      - { id: il-tavolo-libero, it: il tavolo libero, de: der freie Tisch }
+      - { id: lo-sconto, it: lo sconto, de: der Rabatt }
+      - { id: lerrore, it: l'errore, de: der Fehler }
+    sentences:
+      - id: s25
+        it: C'è troppo sale nella pasta.
+        de: Es ist zu viel Salz in den Nudeln.
+      - id: s26
+        it: Quante persone siete?
+        de: Wie viele Personen seid ihr?
+        gap: [ Quante, Quanti, Quanto ]
+        why: "*Persone* ist weiblich und Mehrzahl, also *quante*."
+        rule: quanto-molto
+        alt: [ Quanti siete?, In quanti siete? ]
+      - id: s27
+        it: Oggi ci sono molti clienti.
+        de: Heute sind viele Kunden da.
+        gap: [ molti, molto, molte ]
+        why: "*Clienti* ist männlich und Mehrzahl, also *molti*."
+        rule: quanto-molto
+      - id: s28
+        it: C'è un errore nel conto.
+        de: In der Rechnung ist ein Fehler.
+      - id: s29
+        it: La carne è troppo cara.
+        de: Das Fleisch ist zu teuer.
+        gap: [ troppo, troppa, troppe ]
+        why: Vor einem Adjektiv bleibt *troppo* gleich.
+        rule: quanto-molto
+      - id: s30
+        it: C'è uno sconto?
+        de: Gibt es einen Rabatt?
+
+dialog:
+  title: Ein Tisch für zwei
+  setting: Du kommst abends in ein Restaurant und wirst begrüßt.
+  partner: marco
+  turns:
+    - it: Buonasera! Avete una prenotazione?
+      de: Guten Abend! Haben Sie reserviert?
+    - options:
+        - No, avete un tavolo per due?
+        - No, avete due figli?
+        - No, siamo molto stanchi.
+      de: Nein, haben Sie einen Tisch für zwei?
+      why: Ohne Reservierung fragst du nach einem freien Tisch.
+    - it: Sì, certo. Ecco il menù. Cosa vi porto da bere?
+      de: Ja, natürlich. Hier ist die Speisekarte. Was bringe ich Ihnen zu trinken?
+    - options:
+        - Una bottiglia d'acqua, grazie.
+        - Un piatto di pesce, grazie.
+        - Una forchetta, grazie.
+      de: Eine Flasche Wasser, danke.
+      why: "*Da bere* heißt „zu trinken“."
+    - it: Benissimo. Volete già ordinare?
+      de: Sehr gut. Möchten Sie schon bestellen?
+    - options:
+        - Sì. Cosa ci consiglia?
+        - Sì. Dove abita?
+        - Sì. Che ore sono?
+      de: Ja. Was empfehlen Sie uns?
+      why: Vor der Bestellung kannst du um eine Empfehlung bitten.
+    - it: Oggi il pesce è molto fresco.
+      de: Heute ist der Fisch sehr frisch.
+    - options:
+        - Allora prendiamo il pesce.
+        - Allora prendiamo il treno.
+        - Allora prendiamo il sole.
+      de: Dann nehmen wir den Fisch.
+      why: Du folgst der Empfehlung.
+    - it: Ottima scelta! … Allora, com'era il pesce?
+      de: Ausgezeichnete Wahl! … Und, wie war der Fisch?
+    - options:
+        - Era tutto buonissimo. Il conto, per favore.
+        - Era una giacca verde. Il pane, per favore.
+        - Era lunedì. L'ombrello, per favore.
+      de: Es war alles sehr gut. Die Rechnung, bitte.
+      why: Am Ende lobst du das Essen und bittest um die Rechnung.
+
+story:
+  title: Una cena speciale
+  lines:
+    - { it: Anna e Marco vogliono mangiare fuori., de: Anna und Marco wollen auswärts essen. }
+    - { it: Al ristorante ci sono molti clienti., de: Im Restaurant sind viele Gäste. }
+    - { it: Cosa ci consiglia?, de: Was empfehlen Sie uns?, voice: marco }
+    - { it: Oggi abbiamo solo la pasta al pomodoro., de: Heute haben wir nur Nudeln mit Tomatensoße. }
+    - { it: Mangiano la pasta. È buonissima., de: Sie essen die Nudeln. Sie sind ausgezeichnet. }
+    - { it: Poi Marco cerca i soldi nella giacca., de: Dann sucht Marco das Geld in der Jacke. }
+    - { it: "Anna, sono senza soldi!", de: "Anna, ich habe kein Geld dabei!", voice: marco }
+    - { it: Anna ride e paga il conto., de: Anna lacht und bezahlt die Rechnung. }
+  questions:
+    - q: Was gibt es an diesem Abend?
+      options:
+        - Nudeln mit Tomatensoße
+        - Fisch
+        - Pizza
+    - q: Wie schmeckt das Essen?
+      options:
+        - Ausgezeichnet
+        - Zu salzig
+        - Kalt
+    - q: Warum bezahlt Anna?
+      options:
+        - Marco hat kein Geld dabei.
+        - Marco hat Geburtstag.
+        - Marco ist schon weg.

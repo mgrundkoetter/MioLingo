@@ -1,3 +1,5 @@
+import { createHash } from 'node:crypto'
+import { readdirSync, readFileSync } from 'node:fs'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 import { defineConfig } from 'vitest/config'
@@ -11,10 +13,24 @@ const yaml = {
   },
 }
 
+/** Neue Aufnahmen bekommen dadurch eine neue Adresse und verdrängen alte aus dem Speicher. */
+const audioVersions = {
+  name: 'audio-versions',
+  resolveId: (id: string) => (id === 'virtual:audio-versions' ? `\0${id}` : undefined),
+  load(id: string) {
+    if (id !== '\0virtual:audio-versions') return
+    const entries = readdirSync('public/audio')
+      .filter((file) => file.endsWith('.mp3'))
+      .map((file) => [file.slice(0, -4), createHash('md5').update(readFileSync(`public/audio/${file}`)).digest('hex').slice(0, 8)])
+    return `export default ${JSON.stringify(Object.fromEntries(entries))}`
+  },
+}
+
 export default defineConfig({
   base: '/MioLingo/',
   plugins: [
     yaml,
+    audioVersions,
     react(),
     VitePWA({
       registerType: 'prompt',
@@ -34,7 +50,7 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,woff2,png,mp3}'],
+        globPatterns: ['**/*.{js,css,html,woff2,png}'],
       },
     }),
   ],

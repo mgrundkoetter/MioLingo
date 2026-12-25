@@ -2,7 +2,7 @@ import { existsSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import audio from '../../content/audio.json'
 import { tokens } from '../core/answer'
-import { sources, unitItems, units } from './index'
+import { sources, unitAudio, unitItems, units } from './index'
 
 const manifest: Record<string, { text: string } | undefined> = audio
 const items = units.flatMap(unitItems)
@@ -30,8 +30,13 @@ describe('Inhalte', () => {
   })
 
   it('zeichnen italienische Wörter in Erklärungen paarig mit * aus', () => {
-    const texts = [...items.map((i) => i.why ?? ''), ...units.flatMap((u) => u.lessons).flatMap(({ rule }) => [...rule.text, rule.note ?? ''])]
+    const texts = [...items.map((i) => i.why ?? ''), ...units.flatMap((u) => u.dialog.turns).map((t) => t.why ?? ''), ...units.flatMap((u) => u.lessons).flatMap(({ rule }) => [...rule.text, rule.note ?? ''])]
     expect(texts.filter((t) => t.split('*').length % 2 === 0)).toEqual([])
+  })
+
+  it('haben in Dialogen und Fragen verschiedene Antworten', () => {
+    const choices = units.flatMap((u) => [...u.dialog.turns.flatMap((t) => (t.options ? [t.options] : [])), ...u.story.questions.map((q) => q.options)])
+    expect(choices.filter((c) => new Set(c).size !== c.length)).toEqual([])
   })
 
   it('verweisen nur auf Regeln, die schon erklärt wurden', () => {
@@ -44,8 +49,12 @@ describe('Inhalte', () => {
   })
 
   it('haben aktuelle Audiodateien (sonst: npm run audio)', () => {
-    const stale = items.filter((i) => manifest[i.id]?.text !== i.it || !existsSync(`public/audio/${i.id}.mp3`))
-    expect(stale.map((i) => i.id)).toEqual([])
-    expect(Object.keys(manifest)).toHaveLength(items.length)
+    const texts = new Map([
+      ...items.map((i) => [i.id, i.it] as const),
+      ...units.flatMap((u) => [...u.dialog.turns, ...u.story.lines]).map((l) => [l.audioId, l.it] as const),
+    ])
+    const ids = units.flatMap(unitAudio)
+    expect(ids.filter((id) => manifest[id]?.text !== texts.get(id) || !existsSync(`public/audio/${id}.mp3`))).toEqual([])
+    expect(Object.keys(manifest)).toHaveLength(ids.length)
   })
 })

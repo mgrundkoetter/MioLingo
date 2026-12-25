@@ -1,37 +1,34 @@
 # /// script
 # requires-python = ">=3.10,<3.14"
-# dependencies = ["piper-tts"]
+# dependencies = ["mlx-audio", "mlx-whisper", "soundfile"]
 # ///
-"""Creates missing or outdated clips in public/audio and removes orphans.
+"""Records missing or outdated clips into public/audio and removes orphans.
 
-Pass clip ids to record them again. Every take sounds slightly different.
+Needs a Mac with Apple Silicon. Every take is transcribed, and takes that do
+not match their text are repeated. Pass clip ids to record them again.
 """
 
 import json
 import subprocess
 import sys
 import tempfile
-import urllib.request
-import wave
-from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
+import numpy
+import soundfile
+from mlx_audio.tts.utils import load_model
+
+from listen import plain, transcribe
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
 OUT = ROOT / "public/audio"
 MANIFEST = ROOT / "content/audio.json"
-MODELS = Path(__file__).parent / ".models"
-VOICES = "https://huggingface.co/rhasspy/piper-voices/resolve/main/it/it_IT/serena/high"
+MODEL = "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit"
+TAKES = 5
 
-
-def model(name: str) -> str:
-    path = MODELS / name
-    if not path.exists():
-        MODELS.mkdir(exist_ok=True)
-        print(f"Lade {name} …")
-        part = path.with_suffix(".part")
-        urllib.request.urlretrieve(f"{VOICES}/{name}", part)
-        part.rename(path)
-    return str(path)
+# Die Stimmen sind mit Qwen3-TTS VoiceDesign entworfen, nicht aufgenommen.
+VOICES = json.loads((HERE / "voices/voices.json").read_text())
 
 
 def encode(wav: Path, mp3: Path) -> None:
@@ -44,8 +41,20 @@ def encode(wav: Path, mp3: Path) -> None:
     )
 
 
+def record(model, clip: dict, mp3: Path) -> None:
+    # Der Punkt gibt Einzelwörtern ein sauberes Ende.
+    text = clip["text"] if clip["text"][-1] in ".!?" else f"{clip['text']}."
+    chunks = model.generate(
+        text=text, lang_code="Italian", max_tokens=400,
+        ref_audio=str(HERE / f"voices/{clip['voice']}.wav"), ref_text=VOICES[clip["voice"]])
+    audio = numpy.concatenate([numpy.array(c.audio) for c in chunks])
+    with tempfile.NamedTemporaryFile(suffix=".wav") as wav:
+        soundfile.write(wav.name, audio, model.sample_rate)
+        encode(Path(wav.name), mp3)
+
+
 def main() -> None:
-    clips = json.loads(subprocess.check_output(["node", Path(__file__).parent / "clips.mjs"]))
+    clips = json.loads(subprocess.check_output(["node", HERE / "clips.mjs"]))
     known = json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {}
     wanted = {c["id"]: {"text": c["text"], "voice": c["voice"]} for c in clips}
     again = set(sys.argv[1:])
@@ -55,31 +64,36 @@ def main() -> None:
     ]
 
     OUT.mkdir(parents=True, exist_ok=True)
-    if todo:
-        from piper_tts import PiperVoice, SynthesisConfig
+    done = {i: c for i, c in known.items() if wanted.get(i) == c and i not in todo}
 
-        name = f"{clips[0]['voice']}.onnx"
-        model(f"{name}.json")
-        voice = PiperVoice.load(model(name))
-        config = SynthesisConfig(length_scale=1.15)
-        with tempfile.TemporaryDirectory() as tmp, ThreadPoolExecutor(4) as pool:
-            jobs = []
-            for clip_id in todo:
-                # Der Punkt gibt Einzelwörtern ein sauberes Ende.
-                text = wanted[clip_id]["text"]
-                text = text if text[-1] in ".!?" else f"{text}."
-                wav = Path(tmp) / f"{clip_id}.wav"
-                with wave.open(str(wav), "wb") as file:
-                    voice.synthesize_wav(text, file, syn_config=config)
-                jobs.append(pool.submit(encode, wav, OUT / f"{clip_id}.mp3"))
-            for job in jobs:
-                job.result()
+    def save() -> None:
+        ordered = {i: done[i] for i in wanted if i in done}
+        MANIFEST.write_text(json.dumps(ordered, ensure_ascii=False, indent=1) + "\n")
+
+    doubtful = {}
+    if todo:
+        model = load_model(MODEL)
+        for number, clip_id in enumerate(todo, start=1):
+            clip = wanted[clip_id]
+            for _ in range(TAKES):
+                record(model, clip, OUT / f"{clip_id}.mp3")
+                heard = transcribe(OUT / f"{clip_id}.mp3")
+                if plain(heard) == plain(clip["text"]):
+                    break
+            else:
+                doubtful[clip_id] = heard
+            done[clip_id] = clip
+            if number % 25 == 0:
+                save()
+                print(f"{number} von {len(todo)}", flush=True)
 
     orphans = [f for f in OUT.glob("*.mp3") if f.stem not in wanted]
     for file in orphans:
         file.unlink()
+    save()
 
-    MANIFEST.write_text(json.dumps(wanted, ensure_ascii=False, indent=1) + "\n")
+    for clip_id, heard in doubtful.items():
+        print(f"Prüfen: {clip_id} {wanted[clip_id]['text']!r} gehört als {heard!r}")
     print(f"{len(todo)} erzeugt, {len(orphans)} entfernt, {len(wanted)} insgesamt")
 
 

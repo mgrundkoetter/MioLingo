@@ -1,0 +1,311 @@
+id: vestiti
+title: Kleidung und Farben
+subtitle: Beschreiben, vergleichen, aussuchen
+stage: 1
+
+lessons:
+  - rule:
+      id: adjektive
+      title: Wohin mit dem Adjektiv?
+      text:
+        - "Das Adjektiv steht meist nach dem Hauptwort: „ein Hemd weißes“. Es passt sich in Geschlecht und Zahl an."
+        - "Adjektive auf -e haben nur zwei Formen: -e für eines, -i für mehrere."
+      examples:
+        - { it: una camicia bianca, de: ein weißes Hemd }
+        - { it: due camicie bianche, de: zwei weiße Hemden }
+        - { it: una giacca verde, de: eine grüne Jacke }
+        - { it: due giacche verdi, de: zwei grüne Jacken }
+      note: "Damit das k-Geräusch bleibt, kommt in der Mehrzahl ein h dazu: *bianca, bianche*."
+    words:
+      - { id: la-camicia, it: la camicia, de: das Hemd }
+      - { id: la-giacca, it: la giacca, de: die Jacke }
+      - { id: bianco, it: bianco, de: weiß }
+      - { id: nero, it: nero, de: schwarz }
+      - { id: verde, it: verde, de: grün }
+    sentences:
+      - id: s01
+        it: Vorrei una camicia bianca.
+        de: Ich hätte gern ein weißes Hemd.
+        gap: [ bianca, bianco, bianche ]
+        why: "*Camicia* ist weiblich und Einzahl, also *bianca*."
+        rule: adjektive
+      - id: s02
+        it: La giacca verde è mia.
+        de: Die grüne Jacke gehört mir.
+      - id: s03
+        it: Ho due giacche nere.
+        de: Ich habe zwei schwarze Jacken.
+        gap: [ nere, nera, neri ]
+        why: "*Giacche* ist weiblich und Mehrzahl, also *nere*."
+        rule: adjektive
+      - id: s04
+        it: Il cane nero è di Paolo.
+        de: Der schwarze Hund gehört Paolo.
+      - id: s05
+        it: I pomodori sono ancora verdi.
+        de: Die Tomaten sind noch grün.
+        gap: [ verdi, verde, verdo ]
+        why: Adjektive auf -e enden in der Mehrzahl auf -i.
+        rule: adjektive
+      - id: s06
+        it: Dov'è la mia camicia?
+        de: Wo ist mein Hemd?
+
+  - rule:
+      id: farben
+      title: Farben, die sich nicht ändern
+      text:
+        - "Die meisten Farben sind normale Adjektive. Ein paar bleiben immer gleich: *blu*, *rosa* und *viola*."
+        - "*Rosa* und *viola* sind eigentlich Blumennamen, Rose und Veilchen. *Blu* ist ein Lehnwort."
+      examples:
+        - { it: una gonna rossa, de: ein roter Rock }
+        - { it: una gonna blu, de: ein blauer Rock }
+        - { it: due gonne blu, de: zwei blaue Röcke }
+        - { it: due gonne rosa, de: zwei rosa Röcke }
+    words:
+      - { id: rosso, it: rosso, de: rot }
+      - { id: blu, it: blu, de: blau }
+      - { id: giallo, it: giallo, de: gelb }
+      - { id: la-gonna, it: la gonna, de: der Rock }
+      - { id: i-pantaloni, it: i pantaloni, de: die Hose }
+    sentences:
+      - id: s07
+        it: I pantaloni blu sono nuovi.
+        de: Die blaue Hose ist neu.
+        gap: [ blu, bli, blua ]
+        why: "*Blu* bleibt immer gleich."
+        rule: farben
+      - id: s08
+        it: La gonna rossa è troppo corta.
+        de: Der rote Rock ist zu kurz.
+        gap: [ rossa, rosso, rosse ]
+        why: "*Gonna* ist weiblich, also *rossa*."
+        rule: farben
+      - id: s09
+        it: Il limone è giallo.
+        de: Die Zitrone ist gelb.
+      - id: s10
+        it: Compro due gonne rosa.
+        de: Ich kaufe zwei rosa Röcke.
+        gap: [ rosa, rose, rosi ]
+        why: "*Rosa* bleibt immer gleich."
+        rule: farben
+      - id: s11
+        it: Mi piace il vino rosso.
+        de: Ich mag Rotwein.
+      - id: s12
+        it: Questi pantaloni sono molto comodi.
+        de: Diese Hose ist sehr bequem.
+
+  - rule:
+      id: vergleich
+      title: "Vergleichen: più und meno"
+      text:
+        - "Es gibt keine eigene Form wie „größer“. Du setzt einfach *più* davor: „mehr groß“. „Weniger“ heißt *meno*."
+        - Vor Personen und Dingen heißt „als“ *di* und verschmilzt mit dem Artikel.
+      examples:
+        - { it: più grande, de: größer }
+        - { it: meno caro, de: weniger teuer }
+        - { it: Anna è più alta di Marco., de: Anna ist größer als Marco. }
+      note: "Zwei Ausnahmen lohnen sich: *migliore* heißt besser, *peggiore* schlechter."
+    words:
+      - { id: piu, it: più, de: mehr }
+      - { id: meno, it: meno, de: weniger }
+      - { id: alto, it: alto, de: "groß, hoch" }
+      - { id: largo, it: largo, de: "weit, breit" }
+      - { id: il-prezzo, it: il prezzo, de: der Preis }
+    sentences:
+      - id: s13
+        it: Questa giacca è più cara.
+        de: Diese Jacke ist teurer.
+        gap: [ più, molto, meno ]
+        why: "„Teurer“ heißt wörtlich „mehr teuer“: *più cara*."
+        rule: vergleich
+      - id: s14
+        it: Mio fratello è più alto di me.
+        de: Mein Bruder ist größer als ich.
+        gap: [ di, che, come ]
+        why: „Als“ heißt vor einer Person *di*.
+        rule: vergleich
+      - id: s15
+        it: Il prezzo è troppo alto.
+        de: Der Preis ist zu hoch.
+      - id: s16
+        it: Questi pantaloni sono larghi.
+        de: Diese Hose ist weit.
+      - id: s17
+        it: C'è qualcosa di meno caro?
+        de: Gibt es etwas, das weniger kostet?
+        gap: [ meno, più, molto ]
+        why: „Weniger“ heißt *meno*.
+        rule: vergleich
+      - id: s18
+        it: Questa camicia è più bella di quella.
+        de: Dieses Hemd ist schöner als das dort.
+
+  - rule:
+      id: bello
+      title: "Schön: bel, bello, bella"
+      text:
+        - "*Bello* steht oft vor dem Hauptwort. Dann endet es wie der Artikel, genau wie *quello*."
+        - Nach dem Hauptwort oder nach „ist“ gibt es nur die einfachen Formen *bello, bella, belli, belle*.
+      examples:
+        - { it: un bel vestito, de: ein schönes Kleid (il vestito) }
+        - { it: un bello zaino, de: ein schöner Rucksack (lo zaino) }
+        - { it: una bella borsa, de: eine schöne Tasche }
+        - { it: Il vestito è bello., de: Das Kleid ist schön. }
+      note: Kennst du *quel* und *quello*, kennst du auch *bel* und *bello*.
+    words:
+      - { id: il-vestito, it: il vestito, de: das Kleid }
+      - { id: la-borsa, it: la borsa, de: die Tasche }
+      - { id: le-scarpe, it: le scarpe, de: die Schuhe }
+      - { id: il-cappello, it: il cappello, de: der Hut }
+      - { id: nuovo, it: nuovo, de: neu }
+    sentences:
+      - id: s19
+        it: Che bel vestito!
+        de: Was für ein schönes Kleid!
+        gap: [ bel, bello, bella ]
+        why: Es heißt *il vestito*, also *bel*.
+        rule: bello
+      - id: s20
+        it: Il tuo cappello è molto bello.
+        de: Dein Hut ist sehr schön.
+        gap: [ bello, bel, bella ]
+        why: Nach „ist“ steht die einfache Form *bello*.
+        rule: bello
+      - id: s21
+        it: Queste scarpe sono nuove.
+        de: Diese Schuhe sind neu.
+        gap: [ nuove, nuovi, nuova ]
+        why: "*Scarpe* ist weiblich und Mehrzahl, also *nuove*."
+        rule: adjektive
+      - id: s22
+        it: Hai una bella borsa.
+        de: Du hast eine schöne Tasche.
+      - id: s23
+        it: Le scarpe nere sono di mia sorella.
+        de: Die schwarzen Schuhe gehören meiner Schwester.
+      - id: s24
+        it: Ho bisogno di un cappello.
+        de: Ich brauche einen Hut.
+        alt: [ Mi serve un cappello. ]
+
+  - rule:
+      id: lo-la
+      title: "Ihn, sie, es: lo und la"
+      text:
+        - Wenn klar ist, worum es geht, ersetzt du das Hauptwort durch *lo* oder *la*. Männlich heißt es immer *lo*, auch bei *il cappello*, weiblich *la*.
+        - "Anders als im Deutschen steht es vor dem Verb: „Ihn ich nehme.“"
+      examples:
+        - { it: Prendi il cappello?, de: Nimmst du den Hut? }
+        - { it: "Sì, lo prendo.", de: "Ja, ich nehme ihn." }
+        - { it: Prendi la borsa?, de: Nimmst du die Tasche? }
+        - { it: "Sì, la prendo.", de: "Ja, ich nehme sie." }
+      note: "Beim Einkaufen reicht oft ein Satz: *Lo prendo* oder *La prendo*."
+    words:
+      - { id: provare, it: provare, de: probieren }
+      - { id: la-taglia, it: la taglia, de: die Größe }
+      - { id: portare, it: portare, de: "tragen, bringen" }
+      - { id: corto, it: corto, de: kurz }
+      - { id: lungo, it: lungo, de: lang }
+    sentences:
+      - id: s25
+        it: Il vestito è bello, lo prendo.
+        de: Das Kleid ist schön, ich nehme es.
+        gap: [ lo, la, il ]
+        why: "*Vestito* ist männlich, also *lo*."
+        rule: lo-la
+      - id: s26
+        it: Che taglia porta?
+        de: Welche Größe tragen Sie?
+      - id: s27
+        it: La giacca è cara, ma la compro.
+        de: Die Jacke ist teuer, aber ich kaufe sie.
+      - id: s28
+        it: Posso provare questa gonna?
+        de: Kann ich diesen Rock anprobieren?
+      - id: s29
+        it: La borsa? Non la trovo.
+        de: Die Tasche? Ich finde sie nicht.
+        gap: [ la, lo, le ]
+        why: "*Borsa* ist weiblich, also *la*."
+        rule: lo-la
+      - id: s30
+        it: I pantaloni sono troppo lunghi.
+        de: Die Hose ist zu lang.
+
+dialog:
+  title: Im Modegeschäft
+  setting: Du suchst in Mailand eine Jacke. Die Verkäuferin kommt auf dich zu.
+  partner: giulia
+  turns:
+    - it: Buongiorno, posso aiutarLa?
+      de: Guten Tag, kann ich Ihnen helfen?
+    - options:
+        - Sì, cerco una giacca.
+        - Sì, ho due giacche.
+        - Sì, sono le tre.
+      de: Ja, ich suche eine Jacke.
+      why: Du sagst, was du suchst.
+    - it: Di che colore?
+      de: In welcher Farbe?
+    - options:
+        - Blu o nera.
+        - Molto lunga.
+        - Troppo cara.
+      de: Blau oder schwarz.
+      why: "*Colore* heißt Farbe."
+    - it: Che taglia porta?
+      de: Welche Größe tragen Sie?
+    - options:
+        - La M.
+        - Le cinque.
+        - Cinquanta euro.
+      de: Größe M.
+      why: "*Taglia* ist die Kleidergröße."
+    - it: Ecco, questa è molto bella.
+      de: Hier, diese ist sehr schön.
+    - options:
+        - Posso provarla?
+        - Posso mangiarla?
+        - Posso leggerla?
+      de: Kann ich sie anprobieren?
+      why: Vor dem Kauf probierst du sie an.
+    - it: Certo. Allora, come va?
+      de: Natürlich. Und, wie passt sie?
+    - options:
+        - Va bene, la prendo.
+        - Va bene, lo prendo.
+        - Va bene, li prendo.
+      de: Sie passt, ich nehme sie.
+      why: "*Giacca* ist weiblich, also *la*."
+    - it: Perfetto, sono ottanta euro.
+      de: Perfekt, das macht achtzig Euro.
+
+story:
+  title: La giacca nuova
+  lines:
+    - { it: "Marco ha una giacca nuova, bella e molto cara.", de: "Marco hat eine neue, schöne und sehr teure Jacke." }
+    - { it: "La porta in ufficio, al bar e al cinema.", de: "Er trägt sie im Büro, in der Bar und im Kino." }
+    - { it: "Una sera, al ristorante, prende la giacca e va a casa.", de: "Eines Abends nimmt er im Restaurant die Jacke und geht nach Hause." }
+    - { it: Ma questa non è la mia giacca! È più lunga!, de: Aber das ist nicht meine Jacke! Sie ist länger!, voice: marco }
+    - { it: Torna subito al ristorante., de: Er geht sofort zum Restaurant zurück. }
+    - { it: Davanti alla porta c'è un uomo molto alto., de: Vor der Tür steht ein sehr großer Mann. }
+    - { it: Porta una giacca troppo corta., de: Er trägt eine zu kurze Jacke. }
+  questions:
+    - q: Wie ist Marcos neue Jacke?
+      options:
+        - Schön und teuer
+        - Alt und bequem
+        - Rot und billig
+    - q: Woran merkt er den Fehler?
+      options:
+        - Die Jacke ist länger.
+        - Die Jacke ist grün.
+        - Der Schlüssel fehlt.
+    - q: Wer hat vermutlich seine Jacke?
+      options:
+        - Der große Mann vor der Tür
+        - Der Kellner
+        - Ein Freund

@@ -1,0 +1,321 @@
+id: casa
+title: Wohnen und Tagesablauf
+subtitle: Räume, Möbel und ein ganzer Tag
+stage: 2
+
+lessons:
+  - rule:
+      id: wo-liegt
+      title: Wo etwas ist
+      text:
+        - "*Sopra*, *sotto* und *dietro* stehen direkt vor dem Artikel: *sotto il letto*."
+        - "*Accanto*, *vicino* und *davanti* brauchen noch ein *a*, das mit dem Artikel verschmilzt."
+      examples:
+        - { it: sotto il letto, de: unter dem Bett }
+        - { it: dietro la porta, de: hinter der Tür }
+        - { it: accanto al divano, de: neben dem Sofa }
+        - { it: davanti alla finestra, de: vor dem Fenster }
+    words:
+      - { id: il-letto, it: il letto, de: das Bett }
+      - { id: il-divano, it: il divano, de: das Sofa }
+      - { id: accanto-a, it: accanto a, de: neben }
+      - { id: dietro, it: dietro, de: hinter }
+      - { id: la-lampada, it: la lampada, de: die Lampe }
+    sentences:
+      - id: s01
+        it: Il gatto dorme sotto il letto.
+        de: Die Katze schläft unter dem Bett.
+      - id: s02
+        it: La lampada è accanto al divano.
+        de: Die Lampe steht neben dem Sofa.
+        gap: [ al, il, alla ]
+        why: Nach *accanto* steht *a*, und *a* plus *il* wird *al*.
+        rule: wo-liegt
+      - id: s03
+        it: Le scarpe sono dietro la porta.
+        de: Die Schuhe sind hinter der Tür.
+        gap: [ dietro, davanti, accanto ]
+        why: Ohne *a* passt nur *dietro*.
+        rule: wo-liegt
+      - id: s04
+        it: Il tavolo è davanti alla finestra.
+        de: Der Tisch steht vor dem Fenster.
+        gap: [ alla, la, al ]
+        why: Nach *davanti* steht *a*, und *a* plus *la* wird *alla*.
+        rule: wo-liegt
+      - id: s05
+        it: Il divano nuovo è molto comodo.
+        de: Das neue Sofa ist sehr bequem.
+        alt: [ Il nuovo divano è molto comodo. ]
+      - id: s06
+        it: Che cosa c'è sotto il tavolo?
+        de: Was ist unter dem Tisch?
+        alt: [ Cosa c'è sotto il tavolo? ]
+
+  - rule:
+      id: reflexiv-alle
+      title: Sich waschen, sich anziehen
+      text:
+        - "Bei Verben auf -si wechselt das kleine Wort mit der Person: *mi, ti, si, ci, vi, si*. Das Verb selbst endet wie immer."
+        - Viele Verben des Tagesablaufs gehören dazu, auch wenn im Deutschen kein „sich“ steht.
+      examples:
+        - { it: mi sveglio, de: ich wache auf }
+        - { it: ti svegli, de: du wachst auf }
+        - { it: si sveglia, de: "er, sie wacht auf" }
+        - { it: ci svegliamo, de: wir wachen auf }
+        - { it: vi svegliate, de: ihr wacht auf }
+        - { it: si svegliano, de: sie wachen auf }
+      note: "Bei „nicht“ steht *non* ganz vorn: *Non mi sveglio presto.*"
+    words:
+      - { id: svegliarsi, it: svegliarsi, de: aufwachen }
+      - { id: lavarsi, it: lavarsi, de: sich waschen }
+      - { id: vestirsi, it: vestirsi, de: sich anziehen }
+      - { id: il-bagno, it: il bagno, de: das Badezimmer }
+      - { id: presto, it: presto, de: "früh, bald" }
+    sentences:
+      - id: s07
+        it: Mi sveglio presto.
+        de: Ich wache früh auf.
+        gap: [ Mi, Ti, Si ]
+        why: Zu „ich“ gehört *mi*.
+        rule: reflexiv-alle
+      - id: s08
+        it: I bambini si lavano in bagno.
+        de: Die Kinder waschen sich im Bad.
+        gap: [ si, ci, mi ]
+        why: Zu „sie“ gehört *si*.
+        rule: reflexiv-alle
+      - id: s09
+        it: A che ora vi svegliate?
+        de: Um wie viel Uhr wacht ihr auf?
+        gap: [ vi, ci, ti ]
+        why: Zu „ihr“ gehört *vi*.
+        rule: reflexiv-alle
+      - id: s10
+        it: Mi vesto e faccio colazione.
+        de: Ich ziehe mich an und frühstücke.
+      - id: s11
+        it: Il bagno è accanto alla cucina.
+        de: Das Bad ist neben der Küche.
+      - id: s12
+        it: La domenica non ci svegliamo presto.
+        de: Sonntags wachen wir nicht früh auf.
+
+  - rule:
+      id: prima-dopo
+      title: Vorher und nachher
+      text:
+        - "*Prima di* heißt „vor“, *dopo* heißt „nach“. *Prima di* verschmilzt mit dem Artikel, *dopo* nicht."
+        - "Mit einem Verb in der Grundform sagst du „bevor“: *prima di dormire*."
+      examples:
+        - { it: prima della cena, de: vor dem Abendessen }
+        - { it: prima di uscire, de: bevor ich ausgehe }
+        - { it: dopo il lavoro, de: nach der Arbeit }
+      note: "Allein heißen sie „zuerst“ und „danach“: *Prima mangio, dopo esco.*"
+    words:
+      - { id: prima, it: prima, de: "vorher, zuerst" }
+      - { id: dopo, it: dopo, de: "nachher, nach" }
+      - { id: pulire, it: pulire, de: putzen }
+      - { id: la-doccia, it: la doccia, de: die Dusche }
+      - { id: riposare, it: riposare, de: ausruhen }
+    sentences:
+      - id: s13
+        it: Dopo il lavoro riposo un po'.
+        de: Nach der Arbeit ruhe ich mich ein bisschen aus.
+        gap: [ Dopo, Prima, Quando ]
+        why: „Nach“ heißt *dopo*.
+        rule: prima-dopo
+        alt: [ Dopo il lavoro mi riposo un po'. ]
+      - id: s14
+        it: Leggo prima di dormire.
+        de: Ich lese vor dem Schlafen.
+        alt: [ Prima di dormire leggo. ]
+        gap: [ di, a, il ]
+        why: Nach *prima* steht *di*.
+        rule: prima-dopo
+      - id: s15
+        it: Faccio la doccia la mattina.
+        de: Ich dusche morgens.
+        alt: [ La mattina faccio la doccia. ]
+      - id: s16
+        it: Sabato puliamo la casa.
+        de: Am Samstag putzen wir das Haus.
+      - id: s17
+        it: Prima mangiamo, dopo usciamo.
+        de: Zuerst essen wir, danach gehen wir aus.
+        gap: [ Prima, Dopo, Di ]
+        why: „Zuerst“ heißt *prima*.
+        rule: prima-dopo
+        alt: [ "Prima mangiamo, poi usciamo." ]
+      - id: s18
+        it: Dopo la cena guardiamo un film.
+        de: Nach dem Abendessen schauen wir einen Film.
+        alt: [ Dopo cena guardiamo un film. ]
+
+  - rule:
+      id: ogni-tutti
+      title: Jeden Tag, jeden Tag
+      text:
+        - "*Ogni* heißt „jeder“ und steht immer mit der Einzahl. Es ändert sich nie."
+        - "*Tutti* und *tutte* heißen „alle“. Danach folgen Artikel und Mehrzahl."
+      examples:
+        - { it: ogni giorno, de: jeden Tag }
+        - { it: ogni settimana, de: jede Woche }
+        - { it: tutti i giorni, de: alle Tage }
+        - { it: tutte le sere, de: jeden Abend }
+      note: "In der Einzahl heißt *tutto* „ganz“: *tutto il giorno*, den ganzen Tag."
+    words:
+      - { id: ogni, it: ogni, de: jeder }
+      - { id: tutto, it: tutto, de: "alles, ganz" }
+      - { id: la-settimana, it: la settimana, de: die Woche }
+      - { id: il-vicino, it: il vicino, de: der Nachbar }
+      - { id: la-spesa, it: la spesa, de: der Einkauf }
+    sentences:
+      - id: s19
+        it: Ogni giorno prendo l'autobus.
+        de: Jeden Tag nehme ich den Bus.
+        alt: [ Prendo l'autobus ogni giorno., Tutti i giorni prendo l'autobus. ]
+        gap: [ Ogni, Tutti, Tutto ]
+        why: Vor der Einzahl ohne Artikel steht *ogni*.
+        rule: ogni-tutti
+      - id: s20
+        it: Lavora tutto il giorno.
+        de: Er arbeitet den ganzen Tag.
+        gap: [ tutto, tutti, ogni ]
+        why: „Den ganzen Tag“ heißt *tutto il giorno*.
+        rule: ogni-tutti
+      - id: s21
+        it: Tutte le finestre sono aperte.
+        de: Alle Fenster sind offen.
+        gap: [ Tutte, Tutti, Ogni ]
+        why: "*Finestre* ist weiblich und Mehrzahl, also *tutte*."
+        rule: ogni-tutti
+      - id: s22
+        it: Facciamo la spesa ogni settimana.
+        de: Wir kaufen jede Woche ein.
+      - id: s23
+        it: Il mio vicino è molto gentile.
+        de: Mein Nachbar ist sehr nett.
+        alt: [ Il mio vicino è molto simpatico. ]
+      - id: s24
+        it: Tutti i vicini si conoscono.
+        de: Alle Nachbarn kennen sich.
+
+  - rule:
+      id: li-le
+      title: "Sie in der Mehrzahl: li und le"
+      text:
+        - Für mehrere Dinge oder Menschen gibt es *li* und *le*. *Li* steht für männliche oder gemischte Gruppen, *le* für weibliche.
+        - Sie stehen vor dem Verb, wie *lo* und *la*.
+      examples:
+        - { it: "i piatti: li lavo", de: "die Teller: ich spüle sie" }
+        - { it: "le chiavi: le cerco", de: "die Schlüssel: ich suche sie" }
+      note: Alle vier zusammen lauten *lo, la, li, le*.
+    words:
+      - { id: la-chiave, it: la chiave, de: der Schlüssel }
+      - { id: cercare, it: cercare, de: suchen }
+      - { id: trovare, it: trovare, de: finden }
+      - { id: lasciugamano, it: l'asciugamano, de: das Handtuch }
+      - { id: larmadio, it: l'armadio, de: der Schrank }
+    sentences:
+      - id: s25
+        it: Cerco le chiavi e non le trovo.
+        de: Ich suche die Schlüssel und finde sie nicht.
+      - id: s26
+        it: I piatti? Li lavo dopo.
+        de: Die Teller? Die spüle ich später.
+        gap: [ Li, Le, Lo ]
+        why: "*Piatti* ist männlich und Mehrzahl, also *li*."
+        rule: li-le
+      - id: s27
+        it: Gli asciugamani sono nell'armadio.
+        de: Die Handtücher sind im Schrank.
+      - id: s28
+        it: Le scarpe sono belle, le compro.
+        de: Die Schuhe sind schön, ich kaufe sie.
+      - id: s29
+        it: I tuoi amici? Li conosco bene.
+        de: Deine Freunde? Ich kenne sie gut.
+        gap: [ Li, Le, La ]
+        why: "*Amici* ist männlich und Mehrzahl, also *li*."
+        rule: li-le
+      - id: s30
+        it: Dove sono le mie chiavi?
+        de: Wo sind meine Schlüssel?
+        gap: [ mie, miei, mia ]
+        why: "*Chiavi* ist weiblich und Mehrzahl, also *mie*."
+        rule: mein-dein
+
+dialog:
+  title: Die neue Wohnung
+  setting: Giulia ist umgezogen und führt dich herum.
+  partner: giulia
+  turns:
+    - it: Ciao, entra! Questa è la mia casa nuova.
+      de: Hallo, komm rein! Das ist meine neue Wohnung.
+    - options:
+        - Che bella! È molto grande.
+        - Che brutto! Piove molto.
+        - Che fame! È molto buona.
+      de: Wie schön! Sie ist sehr groß.
+      why: Du lobst die Wohnung.
+    - it: Grazie! Ecco la cucina, e accanto c'è il bagno.
+      de: Danke! Hier ist die Küche, und daneben ist das Bad.
+    - options:
+        - E la camera da letto?
+        - E il conto, per favore?
+        - E il treno per Roma?
+      de: Und das Schlafzimmer?
+      why: Du fragst nach dem nächsten Raum.
+    - it: È dietro quella porta. Non c'è ancora l'armadio.
+      de: Es ist hinter der Tür dort. Der Schrank fehlt noch.
+    - options:
+        - Dove sono i tuoi vestiti?
+        - Dove sono i tuoi fratelli?
+        - Dove sono i tuoi soldi?
+      de: Wo sind deine Kleider?
+      why: Ohne Schrank fragt man sich, wo die Kleidung ist.
+    - it: Sul divano! E i vicini sono molto simpatici.
+      de: Auf dem Sofa! Und die Nachbarn sind sehr nett.
+    - options:
+        - Li conosci già?
+        - Le conosci già?
+        - Lo conosci già?
+      de: Kennst du sie schon?
+      why: "*I vicini* ist männlich und Mehrzahl, also *li*."
+    - it: Sì, li vedo ogni giorno. Prendi un caffè?
+      de: Ja, ich sehe sie jeden Tag. Nimmst du einen Kaffee?
+    - options:
+        - Volentieri, grazie!
+        - Buonanotte, grazie!
+        - Alle sei, grazie!
+      de: Gern, danke!
+      why: Du nimmst die Einladung an.
+
+story:
+  title: Dove sono le chiavi?
+  lines:
+    - { it: Carlo si sveglia presto ogni giorno., de: Carlo wacht jeden Tag früh auf. }
+    - { it: "Si lava, si veste e fa colazione.", de: "Er wäscht sich, zieht sich an und frühstückt." }
+    - { it: Ma oggi non trova le chiavi., de: Aber heute findet er die Schlüssel nicht. }
+    - { it: Le cerca sotto il letto e dietro il divano., de: Er sucht sie unter dem Bett und hinter dem Sofa. }
+    - { it: Dove sono le mie chiavi?, de: Wo sind meine Schlüssel?, voice: marco }
+    - { it: Dopo un'ora apre il frigorifero., de: Nach einer Stunde öffnet er den Kühlschrank. }
+    - { it: "Le chiavi sono lì, accanto al latte!", de: "Die Schlüssel sind dort, neben der Milch!" }
+    - { it: Devo dormire di più., de: Ich muss mehr schlafen., voice: marco }
+  questions:
+    - q: Was findet Carlo nicht?
+      options:
+        - Seine Schlüssel
+        - Seine Schuhe
+        - Seine Jacke
+    - q: Wo sind sie am Ende?
+      options:
+        - Im Kühlschrank
+        - Unter dem Bett
+        - Hinter dem Sofa
+    - q: Was nimmt er sich vor?
+      options:
+        - Mehr zu schlafen
+        - Früher aufzustehen
+        - Mehr zu essen

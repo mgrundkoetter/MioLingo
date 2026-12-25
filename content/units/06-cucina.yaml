@@ -1,0 +1,327 @@
+id: cucina
+title: Essen und Kochen
+subtitle: Zutaten, Mengen und Rezepte
+stage: 1
+
+lessons:
+  - rule:
+      id: del-della
+      title: "Etwas: del, della, dei"
+      text:
+        - "Für eine unbestimmte Menge sagst du *del* oder *della*: etwas Brot, etwas Pasta. Im Deutschen lassen wir das „etwas“ oft weg."
+        - "Es ist *di* plus Artikel: Aus *di* und *il* wird *del*, aus *di* und *la* wird *della*, aus *di* und *i* wird *dei*."
+      examples:
+        - { it: del pane, de: (etwas) Brot }
+        - { it: della pasta, de: (etwas) Pasta }
+        - { it: dei pomodori, de: (einige) Tomaten }
+        - { it: dell'acqua, de: (etwas) Wasser }
+      note: "In Sätzen mit „kein“ fällt es weg: *Non ho pane.*"
+    words:
+      - { id: la-pasta, it: la pasta, de: die Nudeln }
+      - { id: il-pomodoro, it: il pomodoro, de: die Tomate }
+      - { id: la-carne, it: la carne, de: das Fleisch }
+      - { id: il-pesce, it: il pesce, de: der Fisch }
+      - { id: comprare, it: comprare, de: kaufen }
+    sentences:
+      - id: s01
+        it: Compro del pane.
+        de: Ich kaufe Brot.
+        gap: [ del, della, dei ]
+        why: Es heißt *il pane*, also *del*.
+        rule: del-della
+        alt: [ Compro pane., Compro il pane. ]
+      - id: s02
+        it: Mangiamo della pasta.
+        de: Wir essen Nudeln.
+        gap: [ della, del, di ]
+        why: Es heißt *la pasta*, also *della*.
+        rule: del-della
+        alt: [ Mangiamo pasta., Mangiamo la pasta. ]
+      - id: s03
+        it: Prendo dei pomodori.
+        de: Ich nehme ein paar Tomaten.
+        gap: [ dei, del, della ]
+        why: "*Pomodori* ist Mehrzahl, also *dei*."
+        rule: del-della
+        alt: [ Prendo alcuni pomodori., Prendo qualche pomodoro. ]
+      - id: s04
+        it: Non mangio carne.
+        de: Ich esse kein Fleisch.
+      - id: s05
+        it: Il pesce è fresco oggi.
+        de: Der Fisch ist heute frisch.
+        alt: [ Oggi il pesce è fresco. ]
+      - id: s06
+        it: Vuoi dell'acqua?
+        de: Möchtest du Wasser?
+        alt: [ Vuoi acqua? ]
+
+  - rule:
+      id: mengen
+      title: Mengen mit di
+      text:
+        - Nach einer Menge steht immer *di*, ohne Artikel. So wie „ein Kilo Tomaten“, nur mit einem kleinen Wort dazwischen.
+        - Vor einem Vokal wird *di* gern zu *d'*.
+      examples:
+        - { it: un chilo di pane, de: ein Kilo Brot }
+        - { it: una bottiglia di vino, de: eine Flasche Wein }
+        - { it: un bicchiere d'acqua, de: ein Glas Wasser }
+      note: "*Un po' di* gehört auch dazu: *un po' di sale*."
+    words:
+      - { id: il-chilo, it: il chilo, de: das Kilo }
+      - { id: la-bottiglia, it: la bottiglia, de: die Flasche }
+      - { id: il-bicchiere, it: il bicchiere, de: das Glas }
+      - { id: il-sale, it: il sale, de: das Salz }
+      - { id: luovo, it: l'uovo, de: das Ei }
+    sentences:
+      - id: s07
+        it: Un chilo di pomodori, per favore.
+        de: Ein Kilo Tomaten, bitte.
+        alt: [ "Per favore, un chilo di pomodori." ]
+        gap: [ di, dei, del ]
+        why: Nach einer Menge steht *di* ohne Artikel.
+        rule: mengen
+      - id: s08
+        it: Vorrei una bottiglia di vino rosso.
+        de: Ich hätte gern eine Flasche Rotwein.
+      - id: s09
+        it: Manca un po' di sale.
+        de: Es fehlt ein bisschen Salz.
+        gap: [ di, del, il ]
+        why: Auch nach *un po'* steht *di*.
+        rule: mengen
+      - id: s10
+        it: Il bicchiere è sul tavolo.
+        de: Das Glas steht auf dem Tisch.
+      - id: s11
+        it: Mangio un uovo la mattina.
+        de: Morgens esse ich ein Ei.
+        alt: [ La mattina mangio un uovo. ]
+      - id: s12
+        it: Abbiamo due bottiglie di latte.
+        de: Wir haben zwei Flaschen Milch.
+        gap: [ bottiglie, bottiglia, bottiglio ]
+        why: "Ab zwei steht die Mehrzahl: *bottiglie*."
+        rule: mehrzahl
+
+  - rule:
+      id: fare
+      title: "Machen: fare"
+      text:
+        - "*Fare* heißt machen und steckt in vielen festen Wendungen, wo wir andere Verben nehmen."
+        - Es ist unregelmäßig. „Ich“ und „wir“ haben ein -cc-.
+      examples:
+        - { it: faccio, de: ich mache }
+        - { it: fai, de: du machst }
+        - { it: fa, de: "er, sie macht" }
+        - { it: facciamo, de: wir machen }
+        - { it: fate, de: ihr macht }
+        - { it: fanno, de: sie machen }
+      note: "Man „macht“ auf Italienisch auch Frühstück, Einkauf und Fragen: *fare colazione, fare la spesa, fare una domanda*."
+    words:
+      - { id: fare, it: fare, de: machen }
+      - { id: cucinare, it: cucinare, de: kochen }
+      - { id: la-cena, it: la cena, de: das Abendessen }
+      - { id: la-colazione, it: la colazione, de: das Frühstück }
+      - { id: la-ricetta, it: la ricetta, de: das Rezept }
+    sentences:
+      - id: s13
+        it: Cosa fai stasera?
+        de: Was machst du heute Abend?
+        alt: [ Stasera cosa fai?, Che cosa fai stasera? ]
+        gap: [ fai, faccio, fa ]
+        why: „Du machst“ heißt *fai*.
+        rule: fare
+      - id: s14
+        it: Faccio colazione alle sette.
+        de: Ich frühstücke um sieben.
+        alt: [ Alle sette faccio colazione. ]
+        gap: [ Faccio, Fai, Facciamo ]
+        why: "Ich mache Frühstück: *faccio colazione*."
+        rule: fare
+      - id: s15
+        it: Mio marito prepara la cena.
+        de: Mein Mann kocht das Abendessen.
+        alt: [ Mio marito cucina la cena. ]
+      - id: s16
+        it: È una ricetta di mia nonna.
+        de: Es ist ein Rezept von meiner Großmutter.
+      - id: s17
+        it: Facciamo una torta?
+        de: Machen wir einen Kuchen?
+        gap: [ Facciamo, Fanno, Fate ]
+        why: „Wir machen“ heißt *facciamo*.
+        rule: fare
+      - id: s18
+        it: I bambini fanno colazione.
+        de: Die Kinder frühstücken.
+
+  - rule:
+      id: verneinung
+      title: Nein, nichts, nie
+      text:
+        - Zum Verneinen steht *non* vor dem Verb, auch vor *mi* oder *lo*, egal ob wir „nicht“ oder „kein“ sagen.
+        - "Bei „nichts“ und „nie“ brauchst du beides: *non* vor dem Verb und *niente* oder *mai* danach."
+      examples:
+        - { it: Non mangio carne., de: Ich esse kein Fleisch. }
+        - { it: Non mangio niente., de: Ich esse nichts. }
+        - { it: Non cucino mai., de: Ich koche nie. }
+      note: Zwei Verneinungen heben sich nicht auf. *Non mangio niente* heißt wirklich „nichts“.
+    words:
+      - { id: niente, it: niente, de: nichts }
+      - { id: mai, it: mai, de: nie }
+      - { id: la-verdura, it: la verdura, de: das Gemüse }
+      - { id: la-frutta, it: la frutta, de: das Obst }
+      - { id: dolce, it: dolce, de: süß }
+    sentences:
+      - id: s19
+        it: Non cucino mai.
+        de: Ich koche nie.
+        gap: [ mai, sempre, niente ]
+        why: „Nie“ heißt *non … mai*.
+        rule: verneinung
+      - id: s20
+        it: Non c'è niente in frigo.
+        de: Es ist nichts im Kühlschrank.
+        alt: [ In frigo non c'è niente., Non c'è niente nel frigo. ]
+        gap: [ niente, mai, tutto ]
+        why: „Nichts“ heißt *non … niente*.
+        rule: verneinung
+      - id: s21
+        it: Mangio molta verdura.
+        de: Ich esse viel Gemüse.
+      - id: s22
+        it: La frutta è molto dolce.
+        de: Das Obst ist sehr süß.
+      - id: s23
+        it: Mio figlio non mangia verdura.
+        de: Mein Sohn isst kein Gemüse.
+        gap: [ non, no, niente ]
+        why: Vor dem Verb steht *non*. *No* ist nur die Antwort „nein“.
+        rule: verneinung
+      - id: s24
+        it: Perché non mangi niente?
+        de: Warum isst du nichts?
+
+  - rule:
+      id: dovere
+      title: "Müssen: devo"
+      text:
+        - "*Devo* heißt „ich muss“. Wie bei *posso* bleibt das zweite Verb in der Grundform und steht direkt danach."
+        - Mit *non* heißt es „nicht dürfen“ oder „nicht müssen“. Der Zusammenhang entscheidet.
+      examples:
+        - { it: devo, de: ich muss }
+        - { it: devi, de: du musst }
+        - { it: deve, de: "er, sie muss" }
+        - { it: dobbiamo, de: wir müssen }
+        - { it: dovete, de: ihr müsst }
+        - { it: devono, de: sie müssen }
+      note: "*Devo*, *posso* und *voglio* verhalten sich im Satz alle gleich."
+    words:
+      - { id: tagliare, it: tagliare, de: schneiden }
+      - { id: il-minuto, it: il minuto, de: die Minute }
+      - { id: pronto, it: pronto, de: "fertig, bereit" }
+      - { id: il-forno, it: il forno, de: der Ofen }
+      - { id: aspettare, it: aspettare, de: warten }
+    sentences:
+      - id: s25
+        it: Devo cucinare per otto persone.
+        de: Ich muss für acht Personen kochen.
+        gap: [ Devo, Deve, Devi ]
+        why: „Ich muss“ heißt *devo*.
+        rule: dovere
+      - id: s26
+        it: Devi tagliare i pomodori.
+        de: Du musst die Tomaten schneiden.
+        gap: [ Devi, Devo, Dovete ]
+        why: „Du musst“ heißt *devi*.
+        rule: dovere
+      - id: s27
+        it: La cena è pronta!
+        de: Das Abendessen ist fertig!
+      - id: s28
+        it: Dobbiamo aspettare dieci minuti.
+        de: Wir müssen zehn Minuten warten.
+        gap: [ Dobbiamo, Devono, Deve ]
+        why: „Wir müssen“ heißt *dobbiamo*.
+        rule: dovere
+      - id: s29
+        it: Il pane è ancora nel forno.
+        de: Das Brot ist noch im Ofen.
+      - id: s30
+        it: La pasta deve cuocere otto minuti.
+        de: Die Nudeln müssen acht Minuten kochen.
+
+dialog:
+  title: Wir kochen zusammen
+  setting: Du kochst mit Marco in seiner Küche.
+  partner: marco
+  turns:
+    - it: Allora, facciamo la pasta al pomodoro?
+      de: Also, machen wir Nudeln mit Tomatensoße?
+    - options:
+        - Sì, buona idea!
+        - Sì, a domani.
+        - Sì, il forno è grande.
+      de: Ja, gute Idee!
+      why: Er macht einen Vorschlag, du stimmst zu.
+    - it: Bene. Abbiamo dei pomodori?
+      de: Gut. Haben wir Tomaten?
+    - options:
+        - Sì, ne abbiamo un chilo.
+        - Sì, è una bottiglia.
+        - Sì, sono le otto.
+      de: Ja, wir haben ein Kilo davon.
+      why: Auf die Frage nach Tomaten passt eine Menge.
+    - it: Perfetto. Tu devi tagliare i pomodori.
+      de: Perfekt. Du musst die Tomaten schneiden.
+    - options:
+        - Va bene. E tu cosa fai?
+        - Va bene. E tu dove abiti?
+        - Va bene. E tu quanti anni hai?
+      de: In Ordnung. Und was machst du?
+      why: Ihr verteilt gerade die Aufgaben.
+    - it: Io cucino la pasta. Quanto sale metto?
+      de: Ich koche die Nudeln. Wie viel Salz nehme ich?
+    - options:
+        - Solo un po'.
+        - Otto minuti.
+        - Con il pesce.
+      de: Nur ein bisschen.
+      why: "*Quanto sale* fragt nach der Menge."
+    - it: Mmh, è pronta! Buon appetito!
+      de: Mmh, es ist fertig! Guten Appetit!
+    - options:
+        - Grazie, anche a te!
+        - Grazie, a domani!
+        - Grazie, sto bene!
+      de: Danke, dir auch!
+      why: Auf *buon appetito* antwortet man *anche a te*.
+
+story:
+  title: La torta di compleanno
+  lines:
+    - { it: Oggi è il compleanno di Giulia., de: Heute ist Giulias Geburtstag. }
+    - { it: Suo fratello vuole fare una torta., de: Ihr Bruder will einen Kuchen backen. }
+    - { it: "Allora, tre uova, del latte e un chilo di zucchero.", de: "Also, drei Eier, Milch und ein Kilo Zucker.", voice: marco }
+    - { it: La torta deve stare nel forno per trenta minuti., de: Der Kuchen muss dreißig Minuten im Ofen bleiben. }
+    - { it: Ma lui guarda la partita e non sente niente., de: Aber er schaut das Spiel und hört nichts. }
+    - { it: Dopo due ore Giulia torna a casa., de: Nach zwei Stunden kommt Giulia nach Hause. }
+    - { it: La torta è nera!, de: Der Kuchen ist schwarz! }
+    - { it: Buon compleanno! Andiamo al ristorante?, de: Alles Gute zum Geburtstag! Gehen wir ins Restaurant?, voice: marco }
+  questions:
+    - q: Wer backt den Kuchen?
+      options:
+        - Der Bruder
+        - Giulia
+        - Die Mutter
+    - q: Was macht er, während der Kuchen im Ofen ist?
+      options:
+        - Er schaut ein Spiel.
+        - Er schläft.
+        - Er geht einkaufen.
+    - q: Wie endet der Tag?
+      options:
+        - Er schlägt vor, ins Restaurant zu gehen.
+        - Sie essen den Kuchen.
+        - Sie backen einen neuen.

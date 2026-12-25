@@ -16,6 +16,7 @@
   --color-leaf: oklch(50% 0.11 152);
   --color-leaf-pale: oklch(94% 0.045 150);
   --color-coral: oklch(64% 0.17 34);
+  --color-coral-deep: oklch(52% 0.16 34);
   --color-coral-pale: oklch(94% 0.035 40);
   --color-error: oklch(47% 0.17 30);
   --color-focus: oklch(64% 0.17 34);

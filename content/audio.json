@@ -1,902 +1,3226 @@
 {
  "conoscersi.ciao": {
   "text": "ciao",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.buongiorno": {
   "text": "buongiorno",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.buonasera": {
   "text": "buonasera",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.piacere": {
   "text": "piacere",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.grazie": {
   "text": "grazie",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.s01": {
   "text": "Ciao, sono Marco.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.s02": {
   "text": "Mi chiamo Anna, piacere.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.s03": {
   "text": "Come ti chiami?",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.s04": {
   "text": "Buonasera, come stai?",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.s05": {
   "text": "Sto bene, grazie.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.s06": {
   "text": "Buongiorno, signora Rossi.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.tedesco": {
   "text": "tedesco",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.italiano": {
   "text": "italiano",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.la-citta": {
   "text": "la città",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.abitare": {
   "text": "abitare",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.dove": {
   "text": "dove",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.s07": {
   "text": "Di dove sei?",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.s08": {
   "text": "Sono di Berlino.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.s09": {
   "text": "Dove abiti?",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.s10": {
   "text": "Abito in Germania.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.s11": {
   "text": "Lucia è italiana.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.s12": {
   "text": "Roma è una città molto bella.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.parlare": {
   "text": "parlare",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.capire": {
   "text": "capire",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.un-po": {
   "text": "un po'",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.la-lingua": {
   "text": "la lingua",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.scusa": {
   "text": "scusa",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.s13": {
   "text": "Parli tedesco?",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.s14": {
   "text": "Parlo un po' di italiano.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.s15": {
   "text": "Scusa, non capisco.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.s16": {
   "text": "Puoi ripetere, per favore?",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.s17": {
   "text": "Come si dice in italiano?",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.s18": {
   "text": "L'italiano è una bella lingua.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.il-lavoro": {
   "text": "il lavoro",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.lavorare": {
   "text": "lavorare",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.lo-studente": {
   "text": "lo studente",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.linsegnante": {
   "text": "l'insegnante",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.lufficio": {
   "text": "l'ufficio",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.s19": {
   "text": "Che lavoro fai?",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.s20": {
   "text": "Lavoro in un ufficio.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.s21": {
   "text": "Paolo è uno studente.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.s22": {
   "text": "Dove lavori?",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.s23": {
   "text": "Mia sorella è insegnante.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.s24": {
   "text": "Il lavoro mi piace molto.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.lamico": {
   "text": "l'amico",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.lamica": {
   "text": "l'amica",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.stanco": {
   "text": "stanco",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.oggi": {
   "text": "oggi",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.a-domani": {
   "text": "a domani",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.s25": {
   "text": "Questo è il mio amico Luca.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.s26": {
   "text": "Oggi sono un po' stanco.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.s27": {
   "text": "Noi siamo amici.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.s28": {
   "text": "Come sta, signor Bianchi?",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "conoscersi.s29": {
   "text": "Non c'è male, e tu?",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "conoscersi.s30": {
   "text": "Ciao Anna, a domani!",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
+ },
+ "conoscersi.dialog-1": {
+  "text": "Ciao! Io sono Marco. E tu, come ti chiami?",
+  "voice": "marco"
+ },
+ "conoscersi.dialog-2": {
+  "text": "Mi chiamo Alex, piacere.",
+  "voice": "giulia"
+ },
+ "conoscersi.dialog-3": {
+  "text": "Piacere! Non sei di qui, vero? Di dove sei?",
+  "voice": "marco"
+ },
+ "conoscersi.dialog-4": {
+  "text": "Vengo dalla Germania, da Berlino.",
+  "voice": "giulia"
+ },
+ "conoscersi.dialog-5": {
+  "text": "Ma parli bene italiano!",
+  "voice": "marco"
+ },
+ "conoscersi.dialog-6": {
+  "text": "Grazie, ma parlo solo un po'.",
+  "voice": "giulia"
+ },
+ "conoscersi.dialog-7": {
+  "text": "Che lavoro fai?",
+  "voice": "marco"
+ },
+ "conoscersi.dialog-8": {
+  "text": "Sono insegnante.",
+  "voice": "giulia"
+ },
+ "conoscersi.dialog-9": {
+  "text": "Che bello! Domani sono ancora qui al bar. A domani, Alex!",
+  "voice": "marco"
+ },
+ "conoscersi.dialog-10": {
+  "text": "A domani, Marco!",
+  "voice": "giulia"
+ },
+ "conoscersi.story-1": {
+  "text": "Lucia abita a Roma.",
+  "voice": "giulia"
+ },
+ "conoscersi.story-2": {
+  "text": "È insegnante e lavora molto.",
+  "voice": "giulia"
+ },
+ "conoscersi.story-3": {
+  "text": "Oggi è un po' stanca.",
+  "voice": "giulia"
+ },
+ "conoscersi.story-4": {
+  "text": "A scuola c'è un nuovo collega.",
+  "voice": "giulia"
+ },
+ "conoscersi.story-5": {
+  "text": "Ciao, sono Peter. Sono tedesco.",
+  "voice": "marco"
+ },
+ "conoscersi.story-6": {
+  "text": "Piacere, Peter. Parli bene italiano!",
+  "voice": "giulia"
+ },
+ "conoscersi.story-7": {
+  "text": "Grazie, ma non capisco sempre tutto.",
+  "voice": "marco"
+ },
+ "conoscersi.story-8": {
+  "text": "Adesso Lucia e Peter sono amici.",
+  "voice": "giulia"
  },
  "al-bar.il-caffe": {
   "text": "il caffè",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.lacqua": {
   "text": "l'acqua",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.il-cornetto": {
   "text": "il cornetto",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.vorrei": {
   "text": "vorrei",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.per-favore": {
   "text": "per favore",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.s01": {
   "text": "Vorrei un caffè, per favore.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.s02": {
   "text": "Un cornetto e un cappuccino.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.s03": {
   "text": "Vorrei un bicchiere d'acqua.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.s04": {
   "text": "Prendi un caffè?",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.s05": {
   "text": "Sì, volentieri!",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.s06": {
   "text": "Il caffè è molto buono.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.la-birra": {
   "text": "la birra",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.il-vino": {
   "text": "il vino",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.il-latte": {
   "text": "il latte",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.lo-zucchero": {
   "text": "lo zucchero",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.bere": {
   "text": "bere",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.s07": {
   "text": "Cosa bevi?",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.s08": {
   "text": "Bevo una birra.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.s09": {
   "text": "Il caffè è senza zucchero.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.s10": {
   "text": "Vorrei un tè con latte.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.s11": {
   "text": "Il vino rosso è buono.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.s12": {
   "text": "Dov'è lo zucchero?",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.mangiare": {
   "text": "mangiare",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.il-panino": {
   "text": "il panino",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.il-formaggio": {
   "text": "il formaggio",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.il-pane": {
   "text": "il pane",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.la-fame": {
   "text": "la fame",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.s13": {
   "text": "Ho fame.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.s14": {
   "text": "Hai sete?",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.s15": {
   "text": "Mangio un panino con formaggio.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.s16": {
   "text": "Cosa mangiate?",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.s17": {
   "text": "Il pane è fresco.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.s18": {
   "text": "Noi mangiamo una pizza.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.il-conto": {
   "text": "il conto",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.pagare": {
   "text": "pagare",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.quanto": {
   "text": "quanto",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.caro": {
   "text": "caro",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.la-carta": {
   "text": "la carta",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.s19": {
   "text": "Il conto, per favore.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.s20": {
   "text": "Quanto costa?",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.s21": {
   "text": "Posso pagare con la carta?",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.s22": {
   "text": "Costa tre euro.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.s23": {
   "text": "È troppo caro.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.s24": {
   "text": "La birra è molto cara.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.il-tavolo": {
   "text": "il tavolo",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.il-cameriere": {
   "text": "il cameriere",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.il-gelato": {
   "text": "il gelato",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.caldo": {
   "text": "caldo",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.freddo": {
   "text": "freddo",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.s25": {
   "text": "Un tavolo per due, per favore.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.s26": {
   "text": "Il cameriere è gentile.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.s27": {
   "text": "Mi piace il gelato.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.s28": {
   "text": "L'acqua è fredda.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "al-bar.s29": {
   "text": "Il caffè è ancora caldo.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "al-bar.s30": {
   "text": "Prendo un gelato al limone.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
+ },
+ "al-bar.dialog-1": {
+  "text": "Buongiorno! Cosa prende?",
+  "voice": "marco"
+ },
+ "al-bar.dialog-2": {
+  "text": "Vorrei un cappuccino, per favore.",
+  "voice": "giulia"
+ },
+ "al-bar.dialog-3": {
+  "text": "Subito. Qualcosa da mangiare?",
+  "voice": "marco"
+ },
+ "al-bar.dialog-4": {
+  "text": "Sì, un cornetto.",
+  "voice": "giulia"
+ },
+ "al-bar.dialog-5": {
+  "text": "Con la crema o con la marmellata?",
+  "voice": "marco"
+ },
+ "al-bar.dialog-6": {
+  "text": "Con la crema, grazie.",
+  "voice": "giulia"
+ },
+ "al-bar.dialog-7": {
+  "text": "Ecco a Lei. Buon appetito!",
+  "voice": "marco"
+ },
+ "al-bar.dialog-8": {
+  "text": "Grazie! Quanto costa?",
+  "voice": "giulia"
+ },
+ "al-bar.dialog-9": {
+  "text": "Tre euro e venti.",
+  "voice": "marco"
+ },
+ "al-bar.dialog-10": {
+  "text": "Posso pagare con la carta?",
+  "voice": "giulia"
+ },
+ "al-bar.dialog-11": {
+  "text": "Certo, nessun problema.",
+  "voice": "marco"
+ },
+ "al-bar.story-1": {
+  "text": "Paolo beve sempre un caffè al bar.",
+  "voice": "giulia"
+ },
+ "al-bar.story-2": {
+  "text": "Oggi il bar è pieno.",
+  "voice": "giulia"
+ },
+ "al-bar.story-3": {
+  "text": "Buongiorno, un caffè senza zucchero, per favore.",
+  "voice": "marco"
+ },
+ "al-bar.story-4": {
+  "text": "Il cameriere è nuovo e non capisce bene.",
+  "voice": "giulia"
+ },
+ "al-bar.story-5": {
+  "text": "Paolo prende il caffè e beve.",
+  "voice": "giulia"
+ },
+ "al-bar.story-6": {
+  "text": "Ma quanto zucchero c'è?",
+  "voice": "marco"
+ },
+ "al-bar.story-7": {
+  "text": "Mi dispiace, signore! Questo è per Lei.",
+  "voice": "giulia"
+ },
+ "al-bar.story-8": {
+  "text": "E oggi Lei non paga.",
+  "voice": "giulia"
  },
  "famiglia.la-famiglia": {
   "text": "la famiglia",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.la-madre": {
   "text": "la madre",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.il-padre": {
   "text": "il padre",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.il-fratello": {
   "text": "il fratello",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.la-sorella": {
   "text": "la sorella",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.s01": {
   "text": "Hai fratelli?",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.s02": {
   "text": "Ho un fratello e una sorella.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.s03": {
   "text": "Mia madre si chiama Carla.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.s04": {
   "text": "Mio padre lavora molto.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.s05": {
   "text": "La mia famiglia è grande.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.s06": {
   "text": "Tua sorella è simpatica.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.i-genitori": {
   "text": "i genitori",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.il-figlio": {
   "text": "il figlio",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.la-figlia": {
   "text": "la figlia",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.il-bambino": {
   "text": "il bambino",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.sposato": {
   "text": "sposato",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.s07": {
   "text": "Sei sposato?",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.s08": {
   "text": "Abbiamo due figli.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.s09": {
   "text": "I miei genitori abitano a Milano.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.s10": {
   "text": "Il bambino dorme.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.s11": {
   "text": "La loro figlia studia a Bologna.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.s12": {
   "text": "Mio figlio va a scuola.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.il-nonno": {
   "text": "il nonno",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.la-nonna": {
   "text": "la nonna",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.lo-zio": {
   "text": "lo zio",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.vecchio": {
   "text": "vecchio",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.giovane": {
   "text": "giovane",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.s13": {
   "text": "Quanti anni hai?",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.s14": {
   "text": "Mia nonna ha ottant'anni.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.s15": {
   "text": "Lo zio Carlo è ancora giovane.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.s16": {
   "text": "Il nonno racconta una storia.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.s17": {
   "text": "La nonna cucina molto bene.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.s18": {
   "text": "I nonni hanno una vecchia casa.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.la-casa": {
   "text": "la casa",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.il-cane": {
   "text": "il cane",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.il-gatto": {
   "text": "il gatto",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.grande": {
   "text": "grande",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.piccolo": {
   "text": "piccolo",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.s19": {
   "text": "Il cane è in giardino.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.s20": {
   "text": "I gatti sono piccoli.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.s21": {
   "text": "Abbiamo una casa piccola.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.s22": {
   "text": "Sono a casa.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.s23": {
   "text": "Avete un cane?",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.s24": {
   "text": "Il gatto beve il latte.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.la-moglie": {
   "text": "la moglie",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.il-marito": {
   "text": "il marito",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.insieme": {
   "text": "insieme",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.felice": {
   "text": "felice",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.la-foto": {
   "text": "la foto",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.s25": {
   "text": "Mia moglie è di Napoli.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.s26": {
   "text": "Suo marito parla tedesco.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.s27": {
   "text": "Mangiamo sempre insieme.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.s28": {
   "text": "Loro sono molto felici.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.s29": {
-  "text": "Chi è nella foto?",
-  "voice": "it_IT-serena-high"
+  "text": "Chi c'è nella foto?",
+  "voice": "marco"
  },
  "famiglia.s30": {
   "text": "Questa è una foto di mio fratello.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.s31": {
   "text": "Questo è mio marito.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "famiglia.s32": {
   "text": "Questa casa è piccola, quella è grande.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "famiglia.s33": {
   "text": "Quello è mio fratello.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
+ },
+ "famiglia.dialog-1": {
+  "text": "Guarda, questa è la mia famiglia.",
+  "voice": "giulia"
+ },
+ "famiglia.dialog-2": {
+  "text": "Che bella foto! Chi è questa?",
+  "voice": "marco"
+ },
+ "famiglia.dialog-3": {
+  "text": "È mia sorella Marta.",
+  "voice": "giulia"
+ },
+ "famiglia.dialog-4": {
+  "text": "Quanti anni ha?",
+  "voice": "marco"
+ },
+ "famiglia.dialog-5": {
+  "text": "Ha trent'anni e ha due figli.",
+  "voice": "giulia"
+ },
+ "famiglia.dialog-6": {
+  "text": "E quel signore vicino a lei?",
+  "voice": "marco"
+ },
+ "famiglia.dialog-7": {
+  "text": "Quello è suo marito, Andrea. E tu, hai fratelli?",
+  "voice": "giulia"
+ },
+ "famiglia.dialog-8": {
+  "text": "Sì, ho un fratello.",
+  "voice": "marco"
+ },
+ "famiglia.dialog-9": {
+  "text": "Che bello! Vive vicino a te?",
+  "voice": "giulia"
+ },
+ "famiglia.dialog-10": {
+  "text": "No, abita a Milano.",
+  "voice": "marco"
+ },
+ "famiglia.story-1": {
+  "text": "La domenica andiamo sempre dalla nonna.",
+  "voice": "giulia"
+ },
+ "famiglia.story-2": {
+  "text": "La nonna ha ottant'anni e cucina molto bene.",
+  "voice": "giulia"
+ },
+ "famiglia.story-3": {
+  "text": "Mangiamo tutti insieme in giardino.",
+  "voice": "giulia"
+ },
+ "famiglia.story-4": {
+  "text": "Mio fratello ha sempre fame.",
+  "voice": "giulia"
+ },
+ "famiglia.story-5": {
+  "text": "Nonna, dov'è il formaggio?",
+  "voice": "marco"
+ },
+ "famiglia.story-6": {
+  "text": "Il formaggio non c'è più.",
+  "voice": "giulia"
+ },
+ "famiglia.story-7": {
+  "text": "Il cane è sotto il tavolo ed è molto felice.",
+  "voice": "giulia"
  },
  "numeri.uno": {
   "text": "uno",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.due": {
   "text": "due",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.tre": {
   "text": "tre",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.quattro": {
   "text": "quattro",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.cinque": {
   "text": "cinque",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.s01": {
   "text": "Vorrei due biglietti.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.s02": {
   "text": "Siamo in quattro.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.s03": {
   "text": "Ho tre gatti.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.s04": {
   "text": "Il treno parte tra cinque minuti.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.s05": {
   "text": "Un caffè costa un euro.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.s06": {
   "text": "Qual è il tuo numero?",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.s31": {
   "text": "Quanto costa quel biglietto?",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.s32": {
   "text": "Quello zaino costa cinque euro.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.sei": {
   "text": "sei",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.sette": {
   "text": "sette",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.otto": {
   "text": "otto",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.nove": {
   "text": "nove",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.dieci": {
   "text": "dieci",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.s07": {
   "text": "Che ore sono?",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.s08": {
   "text": "Sono le otto.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.s09": {
   "text": "È l'una.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.s10": {
   "text": "Sono le sette e mezza.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.s11": {
   "text": "Il negozio apre alle nove.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.s12": {
   "text": "Sono le dieci e un quarto.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.la-mattina": {
   "text": "la mattina",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.il-pomeriggio": {
   "text": "il pomeriggio",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.la-sera": {
   "text": "la sera",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.la-notte": {
   "text": "la notte",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.adesso": {
   "text": "adesso",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.s13": {
   "text": "A che ora ceniamo?",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.s14": {
   "text": "Ceniamo alle otto di sera.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.s15": {
   "text": "La mattina bevo un caffè.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.s16": {
   "text": "Adesso devo andare.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.s17": {
   "text": "Lavoro dalle nove alle cinque.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.s18": {
   "text": "Nel pomeriggio studio italiano.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.lunedi": {
   "text": "lunedì",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.venerdi": {
   "text": "venerdì",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.sabato": {
   "text": "sabato",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.domenica": {
   "text": "domenica",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.la-settimana": {
   "text": "la settimana",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.s19": {
   "text": "Che giorno è oggi?",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.s20": {
   "text": "Oggi è venerdì.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.s21": {
   "text": "Sabato andiamo al mare.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.s22": {
   "text": "La domenica dormo fino a tardi.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.s23": {
   "text": "Una settimana ha sette giorni.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.s24": {
   "text": "Il museo è chiuso il lunedì.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.domani": {
   "text": "domani",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.ieri": {
   "text": "ieri",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.tardi": {
   "text": "tardi",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.presto": {
   "text": "presto",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.libero": {
   "text": "libero",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.s25": {
   "text": "Sei libera domani sera?",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.s26": {
   "text": "Ci vediamo alle sei.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.s27": {
   "text": "È troppo tardi.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.s28": {
   "text": "Domani mi alzo presto.",
-  "voice": "it_IT-serena-high"
+  "voice": "giulia"
  },
  "numeri.s29": {
   "text": "Mi dispiace, non ho tempo.",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
  },
  "numeri.s30": {
   "text": "A presto, buona serata!",
-  "voice": "it_IT-serena-high"
+  "voice": "marco"
+ },
+ "numeri.dialog-1": {
+  "text": "Ciao! Hai tempo domani sera?",
+  "voice": "marco"
+ },
+ "numeri.dialog-2": {
+  "text": "Sì, perché?",
+  "voice": "giulia"
+ },
+ "numeri.dialog-3": {
+  "text": "C'è un bel film al cinema. A che ora finisci di lavorare?",
+  "voice": "marco"
+ },
+ "numeri.dialog-4": {
+  "text": "Alle sei.",
+  "voice": "giulia"
+ },
+ "numeri.dialog-5": {
+  "text": "Perfetto. Il film comincia alle otto e mezza.",
+  "voice": "marco"
+ },
+ "numeri.dialog-6": {
+  "text": "Va bene. Dove ci vediamo?",
+  "voice": "giulia"
+ },
+ "numeri.dialog-7": {
+  "text": "Davanti al cinema, alle otto. Va bene?",
+  "voice": "marco"
+ },
+ "numeri.dialog-8": {
+  "text": "Benissimo, a domani!",
+  "voice": "giulia"
+ },
+ "numeri.dialog-9": {
+  "text": "A domani!",
+  "voice": "marco"
+ },
+ "numeri.story-1": {
+  "text": "Il lunedì Carlo prende il treno delle otto.",
+  "voice": "giulia"
+ },
+ "numeri.story-2": {
+  "text": "Oggi si alza tardi.",
+  "voice": "giulia"
+ },
+ "numeri.story-3": {
+  "text": "Che ore sono? Le sette e mezza!",
+  "voice": "marco"
+ },
+ "numeri.story-4": {
+  "text": "Non beve il caffè e non mangia niente.",
+  "voice": "giulia"
+ },
+ "numeri.story-5": {
+  "text": "Alle otto è alla stazione, ma il treno non c'è.",
+  "voice": "giulia"
+ },
+ "numeri.story-6": {
+  "text": "Scusi, dov'è il treno per Milano?",
+  "voice": "marco"
+ },
+ "numeri.story-7": {
+  "text": "Signore, oggi è domenica. Il treno parte alle nove.",
+  "voice": "giulia"
+ },
+ "tempo-libero.leggere": {
+  "text": "leggere",
+  "voice": "marco"
+ },
+ "tempo-libero.scrivere": {
+  "text": "scrivere",
+  "voice": "marco"
+ },
+ "tempo-libero.il-libro": {
+  "text": "il libro",
+  "voice": "giulia"
+ },
+ "tempo-libero.il-giornale": {
+  "text": "il giornale",
+  "voice": "marco"
+ },
+ "tempo-libero.vedere": {
+  "text": "vedere",
+  "voice": "marco"
+ },
+ "tempo-libero.s01": {
+  "text": "Leggo un libro.",
+  "voice": "giulia"
+ },
+ "tempo-libero.s02": {
+  "text": "Marta legge il giornale.",
+  "voice": "marco"
+ },
+ "tempo-libero.s03": {
+  "text": "Cosa scrivi?",
+  "voice": "giulia"
+ },
+ "tempo-libero.s04": {
+  "text": "Vedo spesso i miei amici.",
+  "voice": "marco"
+ },
+ "tempo-libero.s05": {
+  "text": "I bambini leggono molto.",
+  "voice": "giulia"
+ },
+ "tempo-libero.s06": {
+  "text": "Scrivo una lettera a mia madre.",
+  "voice": "marco"
+ },
+ "tempo-libero.dormire": {
+  "text": "dormire",
+  "voice": "giulia"
+ },
+ "tempo-libero.finire": {
+  "text": "finire",
+  "voice": "marco"
+ },
+ "tempo-libero.sentire": {
+  "text": "sentire",
+  "voice": "giulia"
+ },
+ "tempo-libero.la-musica": {
+  "text": "la musica",
+  "voice": "giulia"
+ },
+ "tempo-libero.la-canzone": {
+  "text": "la canzone",
+  "voice": "giulia"
+ },
+ "tempo-libero.s07": {
+  "text": "Dormi ancora?",
+  "voice": "giulia"
+ },
+ "tempo-libero.s08": {
+  "text": "Finisco di lavorare alle cinque.",
+  "voice": "marco"
+ },
+ "tempo-libero.s09": {
+  "text": "Sento la musica.",
+  "voice": "giulia"
+ },
+ "tempo-libero.s10": {
+  "text": "Il film finisce tardi.",
+  "voice": "giulia"
+ },
+ "tempo-libero.s11": {
+  "text": "Questa canzone è molto bella.",
+  "voice": "marco"
+ },
+ "tempo-libero.s12": {
+  "text": "Mio figlio dorme fino alle dieci.",
+  "voice": "giulia"
+ },
+ "tempo-libero.ballare": {
+  "text": "ballare",
+  "voice": "marco"
+ },
+ "tempo-libero.cantare": {
+  "text": "cantare",
+  "voice": "giulia"
+ },
+ "tempo-libero.correre": {
+  "text": "correre",
+  "voice": "giulia"
+ },
+ "tempo-libero.il-film": {
+  "text": "il film",
+  "voice": "giulia"
+ },
+ "tempo-libero.viaggiare": {
+  "text": "viaggiare",
+  "voice": "marco"
+ },
+ "tempo-libero.s13": {
+  "text": "Mi piace viaggiare.",
+  "voice": "marco"
+ },
+ "tempo-libero.s14": {
+  "text": "Ti piace ballare?",
+  "voice": "giulia"
+ },
+ "tempo-libero.s15": {
+  "text": "Non mi piace correre.",
+  "voice": "marco"
+ },
+ "tempo-libero.s16": {
+  "text": "Mi piacciono i film italiani.",
+  "voice": "giulia"
+ },
+ "tempo-libero.s17": {
+  "text": "Mia sorella canta molto bene.",
+  "voice": "marco"
+ },
+ "tempo-libero.s18": {
+  "text": "Vi piace la musica?",
+  "voice": "giulia"
+ },
+ "tempo-libero.nuotare": {
+  "text": "nuotare",
+  "voice": "giulia"
+ },
+ "tempo-libero.il-mare": {
+  "text": "il mare",
+  "voice": "marco"
+ },
+ "tempo-libero.la-montagna": {
+  "text": "la montagna",
+  "voice": "marco"
+ },
+ "tempo-libero.la-palestra": {
+  "text": "la palestra",
+  "voice": "giulia"
+ },
+ "tempo-libero.spesso": {
+  "text": "spesso",
+  "voice": "marco"
+ },
+ "tempo-libero.s19": {
+  "text": "Vado spesso in palestra.",
+  "voice": "marco"
+ },
+ "tempo-libero.s20": {
+  "text": "Andiamo a nuotare?",
+  "voice": "marco"
+ },
+ "tempo-libero.s21": {
+  "text": "Quest'estate vanno al mare.",
+  "voice": "giulia"
+ },
+ "tempo-libero.s22": {
+  "text": "Dove vai stasera?",
+  "voice": "marco"
+ },
+ "tempo-libero.s23": {
+  "text": "Mi piace molto la montagna.",
+  "voice": "giulia"
+ },
+ "tempo-libero.s24": {
+  "text": "Mio padre va a lavorare in treno.",
+  "voice": "marco"
+ },
+ "tempo-libero.giocare": {
+  "text": "giocare",
+  "voice": "giulia"
+ },
+ "tempo-libero.il-calcio": {
+  "text": "il calcio",
+  "voice": "marco"
+ },
+ "tempo-libero.suonare": {
+  "text": "suonare",
+  "voice": "marco"
+ },
+ "tempo-libero.la-chitarra": {
+  "text": "la chitarra",
+  "voice": "giulia"
+ },
+ "tempo-libero.la-partita": {
+  "text": "la partita",
+  "voice": "marco"
+ },
+ "tempo-libero.s25": {
+  "text": "Gioco a calcio con gli amici.",
+  "voice": "giulia"
+ },
+ "tempo-libero.s26": {
+  "text": "Marco suona la chitarra.",
+  "voice": "marco"
+ },
+ "tempo-libero.s27": {
+  "text": "Stasera guardiamo la partita.",
+  "voice": "giulia"
+ },
+ "tempo-libero.s28": {
+  "text": "Giochiamo a carte?",
+  "voice": "marco"
+ },
+ "tempo-libero.s29": {
+  "text": "I bambini giocano in giardino.",
+  "voice": "giulia"
+ },
+ "tempo-libero.s30": {
+  "text": "Sai suonare la chitarra?",
+  "voice": "giulia"
+ },
+ "tempo-libero.dialog-1": {
+  "text": "Ciao! Cosa fai questo fine settimana?",
+  "voice": "giulia"
+ },
+ "tempo-libero.dialog-2": {
+  "text": "Sabato vado al mare.",
+  "voice": "marco"
+ },
+ "tempo-libero.dialog-3": {
+  "text": "Che bello! Ti piace nuotare?",
+  "voice": "giulia"
+ },
+ "tempo-libero.dialog-4": {
+  "text": "Sì, molto. E a te?",
+  "voice": "marco"
+ },
+ "tempo-libero.dialog-5": {
+  "text": "Mi piace di più leggere. Leggo un libro molto bello.",
+  "voice": "giulia"
+ },
+ "tempo-libero.dialog-6": {
+  "text": "Che libro è?",
+  "voice": "marco"
+ },
+ "tempo-libero.dialog-7": {
+  "text": "È una storia italiana. E domenica, giochiamo a carte?",
+  "voice": "giulia"
+ },
+ "tempo-libero.dialog-8": {
+  "text": "Volentieri! A che ora?",
+  "voice": "marco"
+ },
+ "tempo-libero.dialog-9": {
+  "text": "Alle quattro, a casa mia.",
+  "voice": "giulia"
+ },
+ "tempo-libero.dialog-10": {
+  "text": "Perfetto, a domenica!",
+  "voice": "marco"
+ },
+ "tempo-libero.story-1": {
+  "text": "Luca suona la chitarra da un mese.",
+  "voice": "giulia"
+ },
+ "tempo-libero.story-2": {
+  "text": "Suona la mattina, il pomeriggio e la sera.",
+  "voice": "giulia"
+ },
+ "tempo-libero.story-3": {
+  "text": "Ma conosce solo una canzone.",
+  "voice": "giulia"
+ },
+ "tempo-libero.story-4": {
+  "text": "La sua vicina, Marta, lavora di notte.",
+  "voice": "giulia"
+ },
+ "tempo-libero.story-5": {
+  "text": "La mattina vuole dormire.",
+  "voice": "giulia"
+ },
+ "tempo-libero.story-6": {
+  "text": "Luca, ti piace leggere?",
+  "voice": "giulia"
+ },
+ "tempo-libero.story-7": {
+  "text": "Sì, perché?",
+  "voice": "marco"
+ },
+ "tempo-libero.story-8": {
+  "text": "Ecco dieci libri. Sono per te!",
+  "voice": "giulia"
+ },
+ "cucina.la-pasta": {
+  "text": "la pasta",
+  "voice": "marco"
+ },
+ "cucina.il-pomodoro": {
+  "text": "il pomodoro",
+  "voice": "marco"
+ },
+ "cucina.la-carne": {
+  "text": "la carne",
+  "voice": "marco"
+ },
+ "cucina.il-pesce": {
+  "text": "il pesce",
+  "voice": "giulia"
+ },
+ "cucina.comprare": {
+  "text": "comprare",
+  "voice": "marco"
+ },
+ "cucina.s01": {
+  "text": "Compro del pane.",
+  "voice": "giulia"
+ },
+ "cucina.s02": {
+  "text": "Mangiamo della pasta.",
+  "voice": "marco"
+ },
+ "cucina.s03": {
+  "text": "Prendo dei pomodori.",
+  "voice": "giulia"
+ },
+ "cucina.s04": {
+  "text": "Non mangio carne.",
+  "voice": "marco"
+ },
+ "cucina.s05": {
+  "text": "Il pesce è fresco oggi.",
+  "voice": "giulia"
+ },
+ "cucina.s06": {
+  "text": "Vuoi dell'acqua?",
+  "voice": "marco"
+ },
+ "cucina.il-chilo": {
+  "text": "il chilo",
+  "voice": "marco"
+ },
+ "cucina.la-bottiglia": {
+  "text": "la bottiglia",
+  "voice": "marco"
+ },
+ "cucina.il-bicchiere": {
+  "text": "il bicchiere",
+  "voice": "giulia"
+ },
+ "cucina.il-sale": {
+  "text": "il sale",
+  "voice": "marco"
+ },
+ "cucina.luovo": {
+  "text": "l'uovo",
+  "voice": "marco"
+ },
+ "cucina.s07": {
+  "text": "Un chilo di pomodori, per favore.",
+  "voice": "giulia"
+ },
+ "cucina.s08": {
+  "text": "Vorrei una bottiglia di vino rosso.",
+  "voice": "marco"
+ },
+ "cucina.s09": {
+  "text": "Manca un po' di sale.",
+  "voice": "giulia"
+ },
+ "cucina.s10": {
+  "text": "Il bicchiere è sul tavolo.",
+  "voice": "giulia"
+ },
+ "cucina.s11": {
+  "text": "Mangio un uovo la mattina.",
+  "voice": "marco"
+ },
+ "cucina.s12": {
+  "text": "Abbiamo due bottiglie di latte.",
+  "voice": "giulia"
+ },
+ "cucina.fare": {
+  "text": "fare",
+  "voice": "giulia"
+ },
+ "cucina.cucinare": {
+  "text": "cucinare",
+  "voice": "giulia"
+ },
+ "cucina.la-cena": {
+  "text": "la cena",
+  "voice": "marco"
+ },
+ "cucina.la-colazione": {
+  "text": "la colazione",
+  "voice": "giulia"
+ },
+ "cucina.la-ricetta": {
+  "text": "la ricetta",
+  "voice": "giulia"
+ },
+ "cucina.s13": {
+  "text": "Cosa fai stasera?",
+  "voice": "marco"
+ },
+ "cucina.s14": {
+  "text": "Faccio colazione alle sette.",
+  "voice": "giulia"
+ },
+ "cucina.s15": {
+  "text": "Mio marito prepara la cena.",
+  "voice": "marco"
+ },
+ "cucina.s16": {
+  "text": "È una ricetta di mia nonna.",
+  "voice": "giulia"
+ },
+ "cucina.s17": {
+  "text": "Facciamo una torta?",
+  "voice": "marco"
+ },
+ "cucina.s18": {
+  "text": "I bambini fanno colazione.",
+  "voice": "giulia"
+ },
+ "cucina.niente": {
+  "text": "niente",
+  "voice": "marco"
+ },
+ "cucina.mai": {
+  "text": "mai",
+  "voice": "marco"
+ },
+ "cucina.la-verdura": {
+  "text": "la verdura",
+  "voice": "marco"
+ },
+ "cucina.la-frutta": {
+  "text": "la frutta",
+  "voice": "giulia"
+ },
+ "cucina.dolce": {
+  "text": "dolce",
+  "voice": "marco"
+ },
+ "cucina.s19": {
+  "text": "Non cucino mai.",
+  "voice": "marco"
+ },
+ "cucina.s20": {
+  "text": "Non c'è niente in frigo.",
+  "voice": "marco"
+ },
+ "cucina.s21": {
+  "text": "Mangio molta verdura.",
+  "voice": "giulia"
+ },
+ "cucina.s22": {
+  "text": "La frutta è molto dolce.",
+  "voice": "marco"
+ },
+ "cucina.s23": {
+  "text": "Mio figlio non mangia verdura.",
+  "voice": "giulia"
+ },
+ "cucina.s24": {
+  "text": "Perché non mangi niente?",
+  "voice": "marco"
+ },
+ "cucina.tagliare": {
+  "text": "tagliare",
+  "voice": "marco"
+ },
+ "cucina.il-minuto": {
+  "text": "il minuto",
+  "voice": "giulia"
+ },
+ "cucina.pronto": {
+  "text": "pronto",
+  "voice": "giulia"
+ },
+ "cucina.il-forno": {
+  "text": "il forno",
+  "voice": "giulia"
+ },
+ "cucina.aspettare": {
+  "text": "aspettare",
+  "voice": "marco"
+ },
+ "cucina.s25": {
+  "text": "Devo cucinare per otto persone.",
+  "voice": "giulia"
+ },
+ "cucina.s26": {
+  "text": "Devi tagliare i pomodori.",
+  "voice": "marco"
+ },
+ "cucina.s27": {
+  "text": "La cena è pronta!",
+  "voice": "giulia"
+ },
+ "cucina.s28": {
+  "text": "Dobbiamo aspettare dieci minuti.",
+  "voice": "marco"
+ },
+ "cucina.s29": {
+  "text": "Il pane è ancora nel forno.",
+  "voice": "giulia"
+ },
+ "cucina.s30": {
+  "text": "La pasta deve cuocere otto minuti.",
+  "voice": "giulia"
+ },
+ "cucina.dialog-1": {
+  "text": "Allora, facciamo la pasta al pomodoro?",
+  "voice": "marco"
+ },
+ "cucina.dialog-2": {
+  "text": "Sì, buona idea!",
+  "voice": "giulia"
+ },
+ "cucina.dialog-3": {
+  "text": "Bene. Abbiamo dei pomodori?",
+  "voice": "marco"
+ },
+ "cucina.dialog-4": {
+  "text": "Sì, ne abbiamo un chilo.",
+  "voice": "giulia"
+ },
+ "cucina.dialog-5": {
+  "text": "Perfetto. Tu devi tagliare i pomodori.",
+  "voice": "marco"
+ },
+ "cucina.dialog-6": {
+  "text": "Va bene. E tu cosa fai?",
+  "voice": "giulia"
+ },
+ "cucina.dialog-7": {
+  "text": "Io cucino la pasta. Quanto sale metto?",
+  "voice": "marco"
+ },
+ "cucina.dialog-8": {
+  "text": "Solo un po'.",
+  "voice": "giulia"
+ },
+ "cucina.dialog-9": {
+  "text": "Mmh, è pronta! Buon appetito!",
+  "voice": "marco"
+ },
+ "cucina.dialog-10": {
+  "text": "Grazie, anche a te!",
+  "voice": "giulia"
+ },
+ "cucina.story-1": {
+  "text": "Oggi è il compleanno di Giulia.",
+  "voice": "giulia"
+ },
+ "cucina.story-2": {
+  "text": "Suo fratello vuole fare una torta.",
+  "voice": "giulia"
+ },
+ "cucina.story-3": {
+  "text": "Allora, tre uova, del latte e un chilo di zucchero.",
+  "voice": "marco"
+ },
+ "cucina.story-4": {
+  "text": "La torta deve stare nel forno per trenta minuti.",
+  "voice": "giulia"
+ },
+ "cucina.story-5": {
+  "text": "Ma lui guarda la partita e non sente niente.",
+  "voice": "giulia"
+ },
+ "cucina.story-6": {
+  "text": "Dopo due ore Giulia torna a casa.",
+  "voice": "giulia"
+ },
+ "cucina.story-7": {
+  "text": "La torta è nera!",
+  "voice": "giulia"
+ },
+ "cucina.story-8": {
+  "text": "Buon compleanno! Andiamo al ristorante?",
+  "voice": "marco"
+ },
+ "vestiti.la-camicia": {
+  "text": "la camicia",
+  "voice": "giulia"
+ },
+ "vestiti.la-giacca": {
+  "text": "la giacca",
+  "voice": "marco"
+ },
+ "vestiti.bianco": {
+  "text": "bianco",
+  "voice": "marco"
+ },
+ "vestiti.nero": {
+  "text": "nero",
+  "voice": "marco"
+ },
+ "vestiti.verde": {
+  "text": "verde",
+  "voice": "marco"
+ },
+ "vestiti.s01": {
+  "text": "Vorrei una camicia bianca.",
+  "voice": "marco"
+ },
+ "vestiti.s02": {
+  "text": "La giacca verde è mia.",
+  "voice": "giulia"
+ },
+ "vestiti.s03": {
+  "text": "Ho due giacche nere.",
+  "voice": "marco"
+ },
+ "vestiti.s04": {
+  "text": "Il cane nero è di Paolo.",
+  "voice": "giulia"
+ },
+ "vestiti.s05": {
+  "text": "I pomodori sono ancora verdi.",
+  "voice": "marco"
+ },
+ "vestiti.s06": {
+  "text": "Dov'è la mia camicia?",
+  "voice": "giulia"
+ },
+ "vestiti.rosso": {
+  "text": "rosso",
+  "voice": "marco"
+ },
+ "vestiti.blu": {
+  "text": "blu",
+  "voice": "giulia"
+ },
+ "vestiti.giallo": {
+  "text": "giallo",
+  "voice": "marco"
+ },
+ "vestiti.la-gonna": {
+  "text": "la gonna",
+  "voice": "giulia"
+ },
+ "vestiti.i-pantaloni": {
+  "text": "i pantaloni",
+  "voice": "marco"
+ },
+ "vestiti.s07": {
+  "text": "I pantaloni blu sono nuovi.",
+  "voice": "marco"
+ },
+ "vestiti.s08": {
+  "text": "La gonna rossa è troppo corta.",
+  "voice": "giulia"
+ },
+ "vestiti.s09": {
+  "text": "Il limone è giallo.",
+  "voice": "marco"
+ },
+ "vestiti.s10": {
+  "text": "Compro due gonne rosa.",
+  "voice": "marco"
+ },
+ "vestiti.s11": {
+  "text": "Mi piace il vino rosso.",
+  "voice": "giulia"
+ },
+ "vestiti.s12": {
+  "text": "Questi pantaloni sono molto comodi.",
+  "voice": "marco"
+ },
+ "vestiti.piu": {
+  "text": "più",
+  "voice": "marco"
+ },
+ "vestiti.meno": {
+  "text": "meno",
+  "voice": "giulia"
+ },
+ "vestiti.alto": {
+  "text": "alto",
+  "voice": "marco"
+ },
+ "vestiti.largo": {
+  "text": "largo",
+  "voice": "giulia"
+ },
+ "vestiti.il-prezzo": {
+  "text": "il prezzo",
+  "voice": "marco"
+ },
+ "vestiti.s13": {
+  "text": "Questa giacca è più cara.",
+  "voice": "giulia"
+ },
+ "vestiti.s14": {
+  "text": "Mio fratello è più alto di me.",
+  "voice": "marco"
+ },
+ "vestiti.s15": {
+  "text": "Il prezzo è troppo alto.",
+  "voice": "giulia"
+ },
+ "vestiti.s16": {
+  "text": "Questi pantaloni sono larghi.",
+  "voice": "marco"
+ },
+ "vestiti.s17": {
+  "text": "C'è qualcosa di meno caro?",
+  "voice": "giulia"
+ },
+ "vestiti.s18": {
+  "text": "Questa camicia è più bella di quella.",
+  "voice": "marco"
+ },
+ "vestiti.il-vestito": {
+  "text": "il vestito",
+  "voice": "marco"
+ },
+ "vestiti.la-borsa": {
+  "text": "la borsa",
+  "voice": "giulia"
+ },
+ "vestiti.le-scarpe": {
+  "text": "le scarpe",
+  "voice": "marco"
+ },
+ "vestiti.il-cappello": {
+  "text": "il cappello",
+  "voice": "marco"
+ },
+ "vestiti.nuovo": {
+  "text": "nuovo",
+  "voice": "giulia"
+ },
+ "vestiti.s19": {
+  "text": "Che bel vestito!",
+  "voice": "giulia"
+ },
+ "vestiti.s20": {
+  "text": "Il tuo cappello è molto bello.",
+  "voice": "giulia"
+ },
+ "vestiti.s21": {
+  "text": "Queste scarpe sono nuove.",
+  "voice": "marco"
+ },
+ "vestiti.s22": {
+  "text": "Hai una bella borsa.",
+  "voice": "giulia"
+ },
+ "vestiti.s23": {
+  "text": "Le scarpe nere sono di mia sorella.",
+  "voice": "marco"
+ },
+ "vestiti.s24": {
+  "text": "Ho bisogno di un cappello.",
+  "voice": "giulia"
+ },
+ "vestiti.provare": {
+  "text": "provare",
+  "voice": "giulia"
+ },
+ "vestiti.la-taglia": {
+  "text": "la taglia",
+  "voice": "marco"
+ },
+ "vestiti.portare": {
+  "text": "portare",
+  "voice": "giulia"
+ },
+ "vestiti.corto": {
+  "text": "corto",
+  "voice": "giulia"
+ },
+ "vestiti.lungo": {
+  "text": "lungo",
+  "voice": "giulia"
+ },
+ "vestiti.s25": {
+  "text": "Il vestito è bello, lo prendo.",
+  "voice": "marco"
+ },
+ "vestiti.s26": {
+  "text": "Che taglia porta?",
+  "voice": "giulia"
+ },
+ "vestiti.s27": {
+  "text": "La giacca è cara, ma la compro.",
+  "voice": "marco"
+ },
+ "vestiti.s28": {
+  "text": "Posso provare questa gonna?",
+  "voice": "giulia"
+ },
+ "vestiti.s29": {
+  "text": "La borsa? Non la trovo.",
+  "voice": "marco"
+ },
+ "vestiti.s30": {
+  "text": "I pantaloni sono troppo lunghi.",
+  "voice": "marco"
+ },
+ "vestiti.dialog-1": {
+  "text": "Buongiorno, posso aiutarLa?",
+  "voice": "giulia"
+ },
+ "vestiti.dialog-2": {
+  "text": "Sì, cerco una giacca.",
+  "voice": "marco"
+ },
+ "vestiti.dialog-3": {
+  "text": "Di che colore?",
+  "voice": "giulia"
+ },
+ "vestiti.dialog-4": {
+  "text": "Blu o nera.",
+  "voice": "marco"
+ },
+ "vestiti.dialog-5": {
+  "text": "Che taglia porta?",
+  "voice": "giulia"
+ },
+ "vestiti.dialog-6": {
+  "text": "La M.",
+  "voice": "marco"
+ },
+ "vestiti.dialog-7": {
+  "text": "Ecco, questa è molto bella.",
+  "voice": "giulia"
+ },
+ "vestiti.dialog-8": {
+  "text": "Posso provarla?",
+  "voice": "marco"
+ },
+ "vestiti.dialog-9": {
+  "text": "Certo. Allora, come va?",
+  "voice": "giulia"
+ },
+ "vestiti.dialog-10": {
+  "text": "Va bene, la prendo.",
+  "voice": "marco"
+ },
+ "vestiti.dialog-11": {
+  "text": "Perfetto, sono ottanta euro.",
+  "voice": "giulia"
+ },
+ "vestiti.story-1": {
+  "text": "Marco ha una giacca nuova, bella e molto cara.",
+  "voice": "giulia"
+ },
+ "vestiti.story-2": {
+  "text": "La porta in ufficio, al bar e al cinema.",
+  "voice": "giulia"
+ },
+ "vestiti.story-3": {
+  "text": "Una sera, al ristorante, prende la giacca e va a casa.",
+  "voice": "giulia"
+ },
+ "vestiti.story-4": {
+  "text": "Ma questa non è la mia giacca! È più lunga!",
+  "voice": "marco"
+ },
+ "vestiti.story-5": {
+  "text": "Torna subito al ristorante.",
+  "voice": "giulia"
+ },
+ "vestiti.story-6": {
+  "text": "Davanti alla porta c'è un uomo molto alto.",
+  "voice": "giulia"
+ },
+ "vestiti.story-7": {
+  "text": "Porta una giacca troppo corta.",
+  "voice": "giulia"
+ },
+ "tempo.il-sole": {
+  "text": "il sole",
+  "voice": "marco"
+ },
+ "tempo.la-nuvola": {
+  "text": "la nuvola",
+  "voice": "marco"
+ },
+ "tempo.il-vento": {
+  "text": "il vento",
+  "voice": "giulia"
+ },
+ "tempo.il-cielo": {
+  "text": "il cielo",
+  "voice": "giulia"
+ },
+ "tempo.il-problema": {
+  "text": "il problema",
+  "voice": "giulia"
+ },
+ "tempo.s01": {
+  "text": "Oggi c'è il sole.",
+  "voice": "giulia"
+ },
+ "tempo.s02": {
+  "text": "Ci sono molte nuvole.",
+  "voice": "marco"
+ },
+ "tempo.s03": {
+  "text": "Il cielo è blu.",
+  "voice": "giulia"
+ },
+ "tempo.s04": {
+  "text": "C'è troppo vento.",
+  "voice": "marco"
+ },
+ "tempo.s05": {
+  "text": "Non c'è problema.",
+  "voice": "giulia"
+ },
+ "tempo.s06": {
+  "text": "C'è un gatto in giardino.",
+  "voice": "marco"
+ },
+ "tempo.piovere": {
+  "text": "piovere",
+  "voice": "giulia"
+ },
+ "tempo.nevicare": {
+  "text": "nevicare",
+  "voice": "marco"
+ },
+ "tempo.il-tempo": {
+  "text": "il tempo",
+  "voice": "marco"
+ },
+ "tempo.brutto": {
+  "text": "brutto",
+  "voice": "giulia"
+ },
+ "tempo.lombrello": {
+  "text": "l'ombrello",
+  "voice": "giulia"
+ },
+ "tempo.s07": {
+  "text": "Che tempo fa?",
+  "voice": "giulia"
+ },
+ "tempo.s08": {
+  "text": "Oggi fa molto caldo.",
+  "voice": "marco"
+ },
+ "tempo.s09": {
+  "text": "Piove da due giorni.",
+  "voice": "giulia"
+ },
+ "tempo.s10": {
+  "text": "Dov'è il mio ombrello?",
+  "voice": "giulia"
+ },
+ "tempo.s11": {
+  "text": "Hai freddo?",
+  "voice": "marco"
+ },
+ "tempo.s12": {
+  "text": "Che brutto tempo!",
+  "voice": "giulia"
+ },
+ "tempo.uscire": {
+  "text": "uscire",
+  "voice": "marco"
+ },
+ "tempo.restare": {
+  "text": "restare",
+  "voice": "giulia"
+ },
+ "tempo.la-neve": {
+  "text": "la neve",
+  "voice": "giulia"
+ },
+ "tempo.guardare": {
+  "text": "guardare",
+  "voice": "marco"
+ },
+ "tempo.la-finestra": {
+  "text": "la finestra",
+  "voice": "giulia"
+ },
+ "tempo.s13": {
+  "text": "Sta piovendo.",
+  "voice": "marco"
+ },
+ "tempo.s14": {
+  "text": "Cosa stai facendo?",
+  "voice": "giulia"
+ },
+ "tempo.s15": {
+  "text": "Sto guardando un film.",
+  "voice": "marco"
+ },
+ "tempo.s16": {
+  "text": "Oggi resto a casa.",
+  "voice": "giulia"
+ },
+ "tempo.s17": {
+  "text": "La finestra è aperta.",
+  "voice": "marco"
+ },
+ "tempo.s18": {
+  "text": "I bambini giocano nella neve.",
+  "voice": "giulia"
+ },
+ "tempo.la-primavera": {
+  "text": "la primavera",
+  "voice": "marco"
+ },
+ "tempo.lestate": {
+  "text": "l'estate",
+  "voice": "giulia"
+ },
+ "tempo.lautunno": {
+  "text": "l'autunno",
+  "voice": "giulia"
+ },
+ "tempo.linverno": {
+  "text": "l'inverno",
+  "voice": "marco"
+ },
+ "tempo.il-mese": {
+  "text": "il mese",
+  "voice": "giulia"
+ },
+ "tempo.s19": {
+  "text": "In estate andiamo al mare.",
+  "voice": "marco"
+ },
+ "tempo.s20": {
+  "text": "Il mio compleanno è a maggio.",
+  "voice": "marco"
+ },
+ "tempo.s21": {
+  "text": "In inverno nevica spesso.",
+  "voice": "giulia"
+ },
+ "tempo.s22": {
+  "text": "La primavera è bellissima qui.",
+  "voice": "marco"
+ },
+ "tempo.s23": {
+  "text": "Un anno ha dodici mesi.",
+  "voice": "giulia"
+ },
+ "tempo.s24": {
+  "text": "In autunno piove molto.",
+  "voice": "marco"
+ },
+ "tempo.se": {
+  "text": "se",
+  "voice": "giulia"
+ },
+ "tempo.quando": {
+  "text": "quando",
+  "voice": "giulia"
+ },
+ "tempo.la-passeggiata": {
+  "text": "la passeggiata",
+  "voice": "marco"
+ },
+ "tempo.prendere": {
+  "text": "prendere",
+  "voice": "marco"
+ },
+ "tempo.domani-mattina": {
+  "text": "domani mattina",
+  "voice": "marco"
+ },
+ "tempo.s25": {
+  "text": "Se piove, resto a casa.",
+  "voice": "giulia"
+ },
+ "tempo.s26": {
+  "text": "Quando torni?",
+  "voice": "marco"
+ },
+ "tempo.s27": {
+  "text": "Facciamo una passeggiata?",
+  "voice": "giulia"
+ },
+ "tempo.s28": {
+  "text": "Prendi l'ombrello!",
+  "voice": "marco"
+ },
+ "tempo.s29": {
+  "text": "Domani mattina fa bel tempo.",
+  "voice": "giulia"
+ },
+ "tempo.s30": {
+  "text": "Quando fa caldo, mangio un gelato.",
+  "voice": "giulia"
+ },
+ "tempo.dialog-1": {
+  "text": "Domani andiamo in montagna?",
+  "voice": "marco"
+ },
+ "tempo.dialog-2": {
+  "text": "Che tempo fa domani?",
+  "voice": "giulia"
+ },
+ "tempo.dialog-3": {
+  "text": "La mattina c'è il sole.",
+  "voice": "marco"
+ },
+ "tempo.dialog-4": {
+  "text": "E nel pomeriggio?",
+  "voice": "giulia"
+ },
+ "tempo.dialog-5": {
+  "text": "Nel pomeriggio forse piove.",
+  "voice": "marco"
+ },
+ "tempo.dialog-6": {
+  "text": "Allora prendiamo l'ombrello.",
+  "voice": "giulia"
+ },
+ "tempo.dialog-7": {
+  "text": "Buona idea. E se nevica?",
+  "voice": "marco"
+ },
+ "tempo.dialog-8": {
+  "text": "A maggio? Non nevica mai!",
+  "voice": "giulia"
+ },
+ "tempo.dialog-9": {
+  "text": "Hai ragione! Ci vediamo alle otto.",
+  "voice": "marco"
+ },
+ "tempo.dialog-10": {
+  "text": "Va bene, a domani!",
+  "voice": "giulia"
+ },
+ "tempo.story-1": {
+  "text": "È agosto e fa molto caldo.",
+  "voice": "giulia"
+ },
+ "tempo.story-2": {
+  "text": "La famiglia Rossi va al mare.",
+  "voice": "giulia"
+ },
+ "tempo.story-3": {
+  "text": "Nel cielo non c'è una nuvola.",
+  "voice": "giulia"
+ },
+ "tempo.story-4": {
+  "text": "Papà, hai l'ombrello?",
+  "voice": "giulia"
+ },
+ "tempo.story-5": {
+  "text": "Ma no! In agosto non piove mai.",
+  "voice": "marco"
+ },
+ "tempo.story-6": {
+  "text": "Alle tre arriva il vento, e poi piove molto.",
+  "voice": "giulia"
+ },
+ "tempo.story-7": {
+  "text": "Tutti corrono al bar.",
+  "voice": "giulia"
+ },
+ "tempo.story-8": {
+  "text": "La mamma ride e compra un gelato per tutti.",
+  "voice": "giulia"
+ },
+ "ristorante.ordinare": {
+  "text": "ordinare",
+  "voice": "giulia"
+ },
+ "ristorante.il-menu": {
+  "text": "il menù",
+  "voice": "marco"
+ },
+ "ristorante.il-primo": {
+  "text": "il primo",
+  "voice": "marco"
+ },
+ "ristorante.il-secondo": {
+  "text": "il secondo",
+  "voice": "marco"
+ },
+ "ristorante.il-dolce": {
+  "text": "il dolce",
+  "voice": "marco"
+ },
+ "ristorante.s01": {
+  "text": "Vogliamo ordinare.",
+  "voice": "giulia"
+ },
+ "ristorante.s02": {
+  "text": "Vuoi un dolce?",
+  "voice": "marco"
+ },
+ "ristorante.s03": {
+  "text": "Possiamo avere il menù?",
+  "voice": "giulia"
+ },
+ "ristorante.s04": {
+  "text": "Mia figlia vuole solo il primo.",
+  "voice": "marco"
+ },
+ "ristorante.s05": {
+  "text": "Come secondo prendo il pesce.",
+  "voice": "giulia"
+ },
+ "ristorante.s06": {
+  "text": "Non voglio aspettare.",
+  "voice": "marco"
+ },
+ "ristorante.il-mercato": {
+  "text": "il mercato",
+  "voice": "marco"
+ },
+ "ristorante.la-cassa": {
+  "text": "la cassa",
+  "voice": "marco"
+ },
+ "ristorante.la-fragola": {
+  "text": "la fragola",
+  "voice": "giulia"
+ },
+ "ristorante.il-supermercato": {
+  "text": "il supermercato",
+  "voice": "giulia"
+ },
+ "ristorante.la-busta": {
+  "text": "la busta",
+  "voice": "marco"
+ },
+ "ristorante.s07": {
+  "text": "Vado al mercato.",
+  "voice": "giulia"
+ },
+ "ristorante.s08": {
+  "text": "Deve pagare alla cassa.",
+  "voice": "marco"
+ },
+ "ristorante.s09": {
+  "text": "Un gelato alla fragola, per favore.",
+  "voice": "giulia"
+ },
+ "ristorante.s10": {
+  "text": "Il supermercato chiude alle otto.",
+  "voice": "giulia"
+ },
+ "ristorante.s11": {
+  "text": "Vuole una busta?",
+  "voice": "marco"
+ },
+ "ristorante.s12": {
+  "text": "Al mercato la frutta è più fresca.",
+  "voice": "giulia"
+ },
+ "ristorante.il-piatto": {
+  "text": "il piatto",
+  "voice": "marco"
+ },
+ "ristorante.la-forchetta": {
+  "text": "la forchetta",
+  "voice": "giulia"
+ },
+ "ristorante.il-coltello": {
+  "text": "il coltello",
+  "voice": "giulia"
+ },
+ "ristorante.il-cucchiaio": {
+  "text": "il cucchiaio",
+  "voice": "giulia"
+ },
+ "ristorante.linsalata": {
+  "text": "l'insalata",
+  "voice": "marco"
+ },
+ "ristorante.s13": {
+  "text": "C'è un capello nel piatto!",
+  "voice": "marco"
+ },
+ "ristorante.s14": {
+  "text": "Il coltello è sul tavolo.",
+  "voice": "giulia"
+ },
+ "ristorante.s15": {
+  "text": "Manca una forchetta.",
+  "voice": "marco"
+ },
+ "ristorante.s16": {
+  "text": "Nell'insalata ci sono dei pomodori.",
+  "voice": "giulia"
+ },
+ "ristorante.s17": {
+  "text": "La carta è nella borsa.",
+  "voice": "marco"
+ },
+ "ristorante.s18": {
+  "text": "Posso avere un cucchiaio?",
+  "voice": "giulia"
+ },
+ "ristorante.consigliare": {
+  "text": "consigliare",
+  "voice": "giulia"
+ },
+ "ristorante.il-cliente": {
+  "text": "il cliente",
+  "voice": "giulia"
+ },
+ "ristorante.la-mancia": {
+  "text": "la mancia",
+  "voice": "marco"
+ },
+ "ristorante.lantipasto": {
+  "text": "l'antipasto",
+  "voice": "marco"
+ },
+ "ristorante.vegetariano": {
+  "text": "vegetariano",
+  "voice": "marco"
+ },
+ "ristorante.s19": {
+  "text": "Mi porta il conto, per favore?",
+  "voice": "marco"
+ },
+ "ristorante.s20": {
+  "text": "Cosa mi consiglia?",
+  "voice": "marco"
+ },
+ "ristorante.s21": {
+  "text": "Le consiglio il pesce.",
+  "voice": "giulia"
+ },
+ "ristorante.s22": {
+  "text": "Ti do la mia forchetta.",
+  "voice": "marco"
+ },
+ "ristorante.s23": {
+  "text": "C'è un piatto vegetariano?",
+  "voice": "giulia"
+ },
+ "ristorante.s24": {
+  "text": "L'antipasto è per due persone.",
+  "voice": "marco"
+ },
+ "ristorante.poco": {
+  "text": "poco",
+  "voice": "marco"
+ },
+ "ristorante.troppo": {
+  "text": "troppo",
+  "voice": "giulia"
+ },
+ "ristorante.il-tavolo-libero": {
+  "text": "il tavolo libero",
+  "voice": "marco"
+ },
+ "ristorante.lo-sconto": {
+  "text": "lo sconto",
+  "voice": "giulia"
+ },
+ "ristorante.lerrore": {
+  "text": "l'errore",
+  "voice": "marco"
+ },
+ "ristorante.s25": {
+  "text": "C'è troppo sale nella pasta.",
+  "voice": "giulia"
+ },
+ "ristorante.s26": {
+  "text": "Quante persone siete?",
+  "voice": "marco"
+ },
+ "ristorante.s27": {
+  "text": "Oggi ci sono molti clienti.",
+  "voice": "giulia"
+ },
+ "ristorante.s28": {
+  "text": "C'è un errore nel conto.",
+  "voice": "marco"
+ },
+ "ristorante.s29": {
+  "text": "La carne è troppo cara.",
+  "voice": "giulia"
+ },
+ "ristorante.s30": {
+  "text": "C'è uno sconto?",
+  "voice": "giulia"
+ },
+ "ristorante.dialog-1": {
+  "text": "Buonasera! Avete una prenotazione?",
+  "voice": "marco"
+ },
+ "ristorante.dialog-2": {
+  "text": "No, avete un tavolo per due?",
+  "voice": "giulia"
+ },
+ "ristorante.dialog-3": {
+  "text": "Sì, certo. Ecco il menù. Cosa vi porto da bere?",
+  "voice": "marco"
+ },
+ "ristorante.dialog-4": {
+  "text": "Una bottiglia d'acqua, grazie.",
+  "voice": "giulia"
+ },
+ "ristorante.dialog-5": {
+  "text": "Benissimo. Volete già ordinare?",
+  "voice": "marco"
+ },
+ "ristorante.dialog-6": {
+  "text": "Sì. Cosa ci consiglia?",
+  "voice": "giulia"
+ },
+ "ristorante.dialog-7": {
+  "text": "Oggi il pesce è molto fresco.",
+  "voice": "marco"
+ },
+ "ristorante.dialog-8": {
+  "text": "Allora prendiamo il pesce.",
+  "voice": "giulia"
+ },
+ "ristorante.dialog-9": {
+  "text": "Ottima scelta! … Allora, com'era il pesce?",
+  "voice": "marco"
+ },
+ "ristorante.dialog-10": {
+  "text": "Era tutto buonissimo. Il conto, per favore.",
+  "voice": "giulia"
+ },
+ "ristorante.story-1": {
+  "text": "Anna e Marco vogliono mangiare fuori.",
+  "voice": "giulia"
+ },
+ "ristorante.story-2": {
+  "text": "Al ristorante ci sono molti clienti.",
+  "voice": "giulia"
+ },
+ "ristorante.story-3": {
+  "text": "Cosa ci consiglia?",
+  "voice": "marco"
+ },
+ "ristorante.story-4": {
+  "text": "Oggi abbiamo solo la pasta al pomodoro.",
+  "voice": "giulia"
+ },
+ "ristorante.story-5": {
+  "text": "Mangiano la pasta. È buonissima.",
+  "voice": "giulia"
+ },
+ "ristorante.story-6": {
+  "text": "Poi Marco cerca i soldi nella giacca.",
+  "voice": "giulia"
+ },
+ "ristorante.story-7": {
+  "text": "Anna, sono senza soldi!",
+  "voice": "marco"
+ },
+ "ristorante.story-8": {
+  "text": "Anna ride e paga il conto.",
+  "voice": "giulia"
+ },
+ "casa.il-letto": {
+  "text": "il letto",
+  "voice": "marco"
+ },
+ "casa.il-divano": {
+  "text": "il divano",
+  "voice": "giulia"
+ },
+ "casa.accanto-a": {
+  "text": "accanto a",
+  "voice": "giulia"
+ },
+ "casa.dietro": {
+  "text": "dietro",
+  "voice": "giulia"
+ },
+ "casa.la-lampada": {
+  "text": "la lampada",
+  "voice": "marco"
+ },
+ "casa.s01": {
+  "text": "Il gatto dorme sotto il letto.",
+  "voice": "marco"
+ },
+ "casa.s02": {
+  "text": "La lampada è accanto al divano.",
+  "voice": "giulia"
+ },
+ "casa.s03": {
+  "text": "Le scarpe sono dietro la porta.",
+  "voice": "marco"
+ },
+ "casa.s04": {
+  "text": "Il tavolo è davanti alla finestra.",
+  "voice": "giulia"
+ },
+ "casa.s05": {
+  "text": "Il divano nuovo è molto comodo.",
+  "voice": "marco"
+ },
+ "casa.s06": {
+  "text": "Che cosa c'è sotto il tavolo?",
+  "voice": "giulia"
+ },
+ "casa.svegliarsi": {
+  "text": "svegliarsi",
+  "voice": "giulia"
+ },
+ "casa.lavarsi": {
+  "text": "lavarsi",
+  "voice": "marco"
+ },
+ "casa.vestirsi": {
+  "text": "vestirsi",
+  "voice": "giulia"
+ },
+ "casa.il-bagno": {
+  "text": "il bagno",
+  "voice": "giulia"
+ },
+ "casa.presto": {
+  "text": "presto",
+  "voice": "giulia"
+ },
+ "casa.s07": {
+  "text": "Mi sveglio presto.",
+  "voice": "marco"
+ },
+ "casa.s08": {
+  "text": "I bambini si lavano in bagno.",
+  "voice": "giulia"
+ },
+ "casa.s09": {
+  "text": "A che ora vi svegliate?",
+  "voice": "marco"
+ },
+ "casa.s10": {
+  "text": "Mi vesto e faccio colazione.",
+  "voice": "marco"
+ },
+ "casa.s11": {
+  "text": "Il bagno è accanto alla cucina.",
+  "voice": "giulia"
+ },
+ "casa.s12": {
+  "text": "La domenica non ci svegliamo presto.",
+  "voice": "marco"
+ },
+ "casa.prima": {
+  "text": "prima",
+  "voice": "giulia"
+ },
+ "casa.dopo": {
+  "text": "dopo",
+  "voice": "marco"
+ },
+ "casa.pulire": {
+  "text": "pulire",
+  "voice": "giulia"
+ },
+ "casa.la-doccia": {
+  "text": "la doccia",
+  "voice": "giulia"
+ },
+ "casa.riposare": {
+  "text": "riposare",
+  "voice": "giulia"
+ },
+ "casa.s13": {
+  "text": "Dopo il lavoro riposo un po'.",
+  "voice": "giulia"
+ },
+ "casa.s14": {
+  "text": "Leggo prima di dormire.",
+  "voice": "marco"
+ },
+ "casa.s15": {
+  "text": "Faccio la doccia la mattina.",
+  "voice": "giulia"
+ },
+ "casa.s16": {
+  "text": "Sabato puliamo la casa.",
+  "voice": "marco"
+ },
+ "casa.s17": {
+  "text": "Prima mangiamo, dopo usciamo.",
+  "voice": "giulia"
+ },
+ "casa.s18": {
+  "text": "Dopo la cena guardiamo un film.",
+  "voice": "marco"
+ },
+ "casa.ogni": {
+  "text": "ogni",
+  "voice": "giulia"
+ },
+ "casa.tutto": {
+  "text": "tutto",
+  "voice": "marco"
+ },
+ "casa.la-settimana": {
+  "text": "la settimana",
+  "voice": "marco"
+ },
+ "casa.il-vicino": {
+  "text": "il vicino",
+  "voice": "marco"
+ },
+ "casa.la-spesa": {
+  "text": "la spesa",
+  "voice": "marco"
+ },
+ "casa.s19": {
+  "text": "Ogni giorno prendo l'autobus.",
+  "voice": "giulia"
+ },
+ "casa.s20": {
+  "text": "Lavora tutto il giorno.",
+  "voice": "giulia"
+ },
+ "casa.s21": {
+  "text": "Tutte le finestre sono aperte.",
+  "voice": "marco"
+ },
+ "casa.s22": {
+  "text": "Facciamo la spesa ogni settimana.",
+  "voice": "giulia"
+ },
+ "casa.s23": {
+  "text": "Il mio vicino è molto gentile.",
+  "voice": "marco"
+ },
+ "casa.s24": {
+  "text": "Tutti i vicini si conoscono.",
+  "voice": "giulia"
+ },
+ "casa.la-chiave": {
+  "text": "la chiave",
+  "voice": "marco"
+ },
+ "casa.cercare": {
+  "text": "cercare",
+  "voice": "giulia"
+ },
+ "casa.trovare": {
+  "text": "trovare",
+  "voice": "giulia"
+ },
+ "casa.lasciugamano": {
+  "text": "l'asciugamano",
+  "voice": "marco"
+ },
+ "casa.larmadio": {
+  "text": "l'armadio",
+  "voice": "giulia"
+ },
+ "casa.s25": {
+  "text": "Cerco le chiavi e non le trovo.",
+  "voice": "marco"
+ },
+ "casa.s26": {
+  "text": "I piatti? Li lavo dopo.",
+  "voice": "giulia"
+ },
+ "casa.s27": {
+  "text": "Gli asciugamani sono nell'armadio.",
+  "voice": "marco"
+ },
+ "casa.s28": {
+  "text": "Le scarpe sono belle, le compro.",
+  "voice": "giulia"
+ },
+ "casa.s29": {
+  "text": "I tuoi amici? Li conosco bene.",
+  "voice": "marco"
+ },
+ "casa.s30": {
+  "text": "Dove sono le mie chiavi?",
+  "voice": "marco"
+ },
+ "casa.dialog-1": {
+  "text": "Ciao, entra! Questa è la mia casa nuova.",
+  "voice": "giulia"
+ },
+ "casa.dialog-2": {
+  "text": "Che bella! È molto grande.",
+  "voice": "marco"
+ },
+ "casa.dialog-3": {
+  "text": "Grazie! Ecco la cucina, e accanto c'è il bagno.",
+  "voice": "giulia"
+ },
+ "casa.dialog-4": {
+  "text": "E la camera da letto?",
+  "voice": "marco"
+ },
+ "casa.dialog-5": {
+  "text": "È dietro quella porta. Non c'è ancora l'armadio.",
+  "voice": "giulia"
+ },
+ "casa.dialog-6": {
+  "text": "Dove sono i tuoi vestiti?",
+  "voice": "marco"
+ },
+ "casa.dialog-7": {
+  "text": "Sul divano! E i vicini sono molto simpatici.",
+  "voice": "giulia"
+ },
+ "casa.dialog-8": {
+  "text": "Li conosci già?",
+  "voice": "marco"
+ },
+ "casa.dialog-9": {
+  "text": "Sì, li vedo ogni giorno. Prendi un caffè?",
+  "voice": "giulia"
+ },
+ "casa.dialog-10": {
+  "text": "Volentieri, grazie!",
+  "voice": "marco"
+ },
+ "casa.story-1": {
+  "text": "Carlo si sveglia presto ogni giorno.",
+  "voice": "giulia"
+ },
+ "casa.story-2": {
+  "text": "Si lava, si veste e fa colazione.",
+  "voice": "giulia"
+ },
+ "casa.story-3": {
+  "text": "Ma oggi non trova le chiavi.",
+  "voice": "giulia"
+ },
+ "casa.story-4": {
+  "text": "Le cerca sotto il letto e dietro il divano.",
+  "voice": "giulia"
+ },
+ "casa.story-5": {
+  "text": "Dove sono le mie chiavi?",
+  "voice": "marco"
+ },
+ "casa.story-6": {
+  "text": "Dopo un'ora apre il frigorifero.",
+  "voice": "giulia"
+ },
+ "casa.story-7": {
+  "text": "Le chiavi sono lì, accanto al latte!",
+  "voice": "giulia"
+ },
+ "casa.story-8": {
+  "text": "Devo dormire di più.",
+  "voice": "marco"
+ },
+ "viaggi.venire": {
+  "text": "venire",
+  "voice": "marco"
+ },
+ "viaggi.il-viaggio": {
+  "text": "il viaggio",
+  "voice": "giulia"
+ },
+ "viaggi.la-valigia": {
+  "text": "la valigia",
+  "voice": "marco"
+ },
+ "viaggi.laeroporto": {
+  "text": "l'aeroporto",
+  "voice": "marco"
+ },
+ "viaggi.il-passaporto": {
+  "text": "il passaporto",
+  "voice": "giulia"
+ },
+ "viaggi.s01": {
+  "text": "Vieni con noi?",
+  "voice": "giulia"
+ },
+ "viaggi.s02": {
+  "text": "Vengo anch'io!",
+  "voice": "marco"
+ },
+ "viaggi.s03": {
+  "text": "I miei amici vengono in treno.",
+  "voice": "giulia"
+ },
+ "viaggi.s04": {
+  "text": "Dov'è la mia valigia?",
+  "voice": "marco"
+ },
+ "viaggi.s05": {
+  "text": "Mio padre viene all'aeroporto.",
+  "voice": "giulia"
+ },
+ "viaggi.s06": {
+  "text": "Ha il passaporto?",
+  "voice": "marco"
+ },
+ "viaggi.il-biglietto": {
+  "text": "il biglietto",
+  "voice": "marco"
+ },
+ "viaggi.il-binario": {
+  "text": "il binario",
+  "voice": "giulia"
+ },
+ "viaggi.partire": {
+  "text": "partire",
+  "voice": "marco"
+ },
+ "viaggi.arrivare": {
+  "text": "arrivare",
+  "voice": "giulia"
+ },
+ "viaggi.il-medico": {
+  "text": "il medico",
+  "voice": "marco"
+ },
+ "viaggi.s07": {
+  "text": "Il treno parte dal binario tre.",
+  "voice": "giulia"
+ },
+ "viaggi.s08": {
+  "text": "Studio italiano da due anni.",
+  "voice": "marco"
+ },
+ "viaggi.s09": {
+  "text": "Domani vado dal medico.",
+  "voice": "giulia"
+ },
+ "viaggi.s10": {
+  "text": "Un biglietto per Firenze, per favore.",
+  "voice": "giulia"
+ },
+ "viaggi.s11": {
+  "text": "A che ora arriva il treno?",
+  "voice": "marco"
+ },
+ "viaggi.s12": {
+  "text": "Il treno da Milano è in ritardo.",
+  "voice": "giulia"
+ },
+ "viaggi.la-macchina": {
+  "text": "la macchina",
+  "voice": "giulia"
+ },
+ "viaggi.la-bicicletta": {
+  "text": "la bicicletta",
+  "voice": "giulia"
+ },
+ "viaggi.a-piedi": {
+  "text": "a piedi",
+  "voice": "marco"
+ },
+ "viaggi.la-strada": {
+  "text": "la strada",
+  "voice": "marco"
+ },
+ "viaggi.la-fermata": {
+  "text": "la fermata",
+  "voice": "giulia"
+ },
+ "viaggi.s13": {
+  "text": "Vado al lavoro in bicicletta.",
+  "voice": "marco"
+ },
+ "viaggi.s14": {
+  "text": "Andiamo a piedi?",
+  "voice": "giulia"
+ },
+ "viaggi.s15": {
+  "text": "Dov'è la fermata dell'autobus?",
+  "voice": "marco"
+ },
+ "viaggi.s16": {
+  "text": "Veniamo in macchina.",
+  "voice": "giulia"
+ },
+ "viaggi.s17": {
+  "text": "Questa strada è chiusa.",
+  "voice": "marco"
+ },
+ "viaggi.s18": {
+  "text": "La macchina è davanti all'albergo.",
+  "voice": "giulia"
+ },
+ "viaggi.girare": {
+  "text": "girare",
+  "voice": "giulia"
+ },
+ "viaggi.a-destra": {
+  "text": "a destra",
+  "voice": "marco"
+ },
+ "viaggi.a-sinistra": {
+  "text": "a sinistra",
+  "voice": "marco"
+ },
+ "viaggi.dritto": {
+  "text": "dritto",
+  "voice": "giulia"
+ },
+ "viaggi.la-piazza": {
+  "text": "la piazza",
+  "voice": "marco"
+ },
+ "viaggi.s19": {
+  "text": "Vada sempre dritto.",
+  "voice": "marco"
+ },
+ "viaggi.s20": {
+  "text": "Giri a destra dopo la piazza.",
+  "voice": "marco"
+ },
+ "viaggi.s21": {
+  "text": "Prenda la prima strada a sinistra.",
+  "voice": "giulia"
+ },
+ "viaggi.s22": {
+  "text": "Scusi, dov'è la stazione?",
+  "voice": "marco"
+ },
+ "viaggi.s23": {
+  "text": "L'albergo è in piazza, a sinistra.",
+  "voice": "giulia"
+ },
+ "viaggi.s24": {
+  "text": "Il museo è vicino alla piazza.",
+  "voice": "marco"
+ },
+ "viaggi.la-camera": {
+  "text": "la camera",
+  "voice": "marco"
+ },
+ "viaggi.prenotare": {
+  "text": "prenotare",
+  "voice": "giulia"
+ },
+ "viaggi.la-notte": {
+  "text": "la notte",
+  "voice": "giulia"
+ },
+ "viaggi.lontano": {
+  "text": "lontano",
+  "voice": "marco"
+ },
+ "viaggi.lascensore": {
+  "text": "l'ascensore",
+  "voice": "marco"
+ },
+ "viaggi.s25": {
+  "text": "Quanto ci vuole a piedi?",
+  "voice": "giulia"
+ },
+ "viaggi.s26": {
+  "text": "Ci vogliono venti minuti.",
+  "voice": "marco"
+ },
+ "viaggi.s27": {
+  "text": "Ci vuole un'ora in treno.",
+  "voice": "giulia"
+ },
+ "viaggi.s28": {
+  "text": "Vorrei prenotare una camera.",
+  "voice": "marco"
+ },
+ "viaggi.s29": {
+  "text": "L'albergo non è lontano.",
+  "voice": "giulia"
+ },
+ "viaggi.s30": {
+  "text": "Restiamo due notti.",
+  "voice": "giulia"
+ },
+ "viaggi.dialog-1": {
+  "text": "Buonasera, benvenuti! Avete una prenotazione?",
+  "voice": "giulia"
+ },
+ "viaggi.dialog-2": {
+  "text": "Sì, una camera per due notti.",
+  "voice": "marco"
+ },
+ "viaggi.dialog-3": {
+  "text": "Perfetto. Mi dà il passaporto, per favore?",
+  "voice": "giulia"
+ },
+ "viaggi.dialog-4": {
+  "text": "Certo, eccolo.",
+  "voice": "marco"
+ },
+ "viaggi.dialog-5": {
+  "text": "Grazie. La camera è al terzo piano.",
+  "voice": "giulia"
+ },
+ "viaggi.dialog-6": {
+  "text": "C'è l'ascensore?",
+  "voice": "marco"
+ },
+ "viaggi.dialog-7": {
+  "text": "Sì, è qui a destra. La colazione è dalle sette alle dieci.",
+  "voice": "giulia"
+ },
+ "viaggi.dialog-8": {
+  "text": "Grazie. E il centro è lontano?",
+  "voice": "marco"
+ },
+ "viaggi.dialog-9": {
+  "text": "No, ci vogliono dieci minuti a piedi.",
+  "voice": "giulia"
+ },
+ "viaggi.dialog-10": {
+  "text": "Benissimo, allora andiamo a piedi.",
+  "voice": "marco"
+ },
+ "viaggi.story-1": {
+  "text": "Marta va da Roma a Firenze in treno.",
+  "voice": "giulia"
+ },
+ "viaggi.story-2": {
+  "text": "Alla stazione ci sono molte persone.",
+  "voice": "giulia"
+ },
+ "viaggi.story-3": {
+  "text": "Il treno parte dal binario cinque.",
+  "voice": "giulia"
+ },
+ "viaggi.story-4": {
+  "text": "Marta trova un posto e dorme un po'.",
+  "voice": "giulia"
+ },
+ "viaggi.story-5": {
+  "text": "Buongiorno, il biglietto, per favore.",
+  "voice": "marco"
+ },
+ "viaggi.story-6": {
+  "text": "Signora, questo treno va a Napoli!",
+  "voice": "marco"
+ },
+ "viaggi.story-7": {
+  "text": "Marta guarda dal finestrino e vede il mare.",
+  "voice": "giulia"
+ },
+ "viaggi.story-8": {
+  "text": "Va bene, dice. Allora oggi mangio la pizza a Napoli!",
+  "voice": "giulia"
  }
 }

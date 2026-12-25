@@ -62,13 +62,67 @@ const MOTIFS: ReactNode[] = [
     <g className="coral">{turns(6, () => leaf(0.4))}</g>
     {corners(12, 'main')}
   </>,
+
+  // Welle
+  <>
+    {[
+      [50, 50],
+      [0, 100],
+      [100, 100],
+    ].map(([x, y]) => (
+      <g key={x}>
+        <circle cx={x} cy={y} r="50" className="main" />
+        <circle cx={x} cy={y} r="42" className="ground" />
+        <circle cx={x} cy={y} r="32" className="second" />
+        <circle cx={x} cy={y} r="20" className="accent" />
+        <circle cx={x} cy={y} r="8" className="main" />
+      </g>
+    ))}
+  </>,
+
+  // Windrad
+  <>
+    <g className="main">{turns(4, () => <path d="M50 50L50 0L100 0Z" />)}</g>
+    <g className="second">{turns(4, () => <path d="M50 50L50 0L22 22Z" />)}</g>
+    <circle cx="50" cy="50" r="15" className="accent" />
+    <circle cx="50" cy="50" r="6" className="coral" />
+  </>,
+
+  // Olivenzweig
+  <>
+    {corners(16, 'second')}
+    <path d="M14 86L86 14" className="stem" />
+    <g className="leaf">
+      {[24, 42, 60].map((p) => (
+        <g key={p}>
+          <path d={LEAF} transform={`translate(${p} ${100 - p}) rotate(-88) scale(.95)`} />
+          <path d={LEAF} transform={`translate(${p} ${100 - p}) rotate(-2) scale(.95)`} />
+        </g>
+      ))}
+      <path d={LEAF} transform="translate(72 28) rotate(-45) scale(.8)" />
+    </g>
+    <circle cx="33" cy="52" r="7" className="main" />
+    <circle cx="66" cy="54" r="7" className="main" />
+    <circle cx="50" cy="69" r="7" className="coral" />
+  </>,
+
+  // Raute
+  <>
+    <path d="M50 0L100 50L50 100L0 50Z" className="main" />
+    <path d="M50 14L86 50L50 86L14 50Z" className="ground" />
+    <path d="M50 24L76 50L50 76L24 50Z" className="coral" />
+    <g className="accent">{turns(4, () => leaf(0.6))}</g>
+    <circle cx="50" cy="50" r="5" className="main" />
+    {corners(22, 'accent')}
+    {corners(11, 'main')}
+  </>,
 ]
 
-type TileProps = { motif: number; painted?: boolean; inverse?: boolean; className?: string }
+type TileProps = { motif: number; painted?: boolean; inverse?: boolean; warm?: boolean; className?: string }
 
-export function Tile({ motif, painted = true, inverse = false, className = '' }: TileProps) {
+export function Tile({ motif, painted = true, inverse = false, warm = false, className = '' }: TileProps) {
   return (
-    <svg viewBox="0 0 100 100" aria-hidden="true" className={`maiolica ${painted ? '' : 'blank'} ${inverse ? 'inverse' : ''} ${className}`}>
+    <svg viewBox="0 0 100 100" aria-hidden="true" className={`maiolica ${painted ? '' : 'blank'} ${inverse ? 'inverse' : ''} ${warm ? 'warm' : ''} ${className}`}>
       <rect width="100" height="100" className="ground" />
       {MOTIFS[motif % MOTIFS.length]}
       <rect x=".5" y=".5" width="99" height="99" className="joint" />
@@ -81,7 +135,7 @@ export const motifOf = (unitId: string) => units.findIndex((u) => u.id === unitI
 type LessonTileProps = { unitId: string; number: number; painted?: boolean; className?: string }
 
 export const LessonTile = ({ unitId, number, ...rest }: LessonTileProps) => (
-  <Tile motif={motifOf(unitId)} inverse={number % 2 === 0} {...rest} />
+  <Tile motif={motifOf(unitId)} warm={motifOf(unitId) % 16 >= 8} inverse={number % 2 === 0} {...rest} />
 )
 
 /** Die Fliesen einer Einheit, bemalt sind die abgeschlossenen Lektionen. */

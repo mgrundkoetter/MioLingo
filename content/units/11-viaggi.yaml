@@ -1,0 +1,322 @@
+id: viaggi
+title: Wege, Bahn und Hotel
+subtitle: Unterwegs in Italien
+stage: 2
+
+lessons:
+  - rule:
+      id: venire
+      title: "Kommen: venire"
+      text:
+        - "*Venire* heißt „kommen“ und ist unregelmäßig, ähnlich wie *andare*."
+        - "Gehst du mit jemandem mit, benutzt man auf Italienisch *venire*: *Vengo con te.*"
+      examples:
+        - { it: vengo, de: ich komme }
+        - { it: vieni, de: du kommst }
+        - { it: viene, de: "er, sie kommt" }
+        - { it: veniamo, de: wir kommen }
+        - { it: venite, de: ihr kommt }
+        - { it: vengono, de: sie kommen }
+      note: „Ich komme aus“ sagst du mit *vengo da*, zum Beispiel *Vengo dalla Germania.*
+    words:
+      - { id: venire, it: venire, de: kommen }
+      - { id: il-viaggio, it: il viaggio, de: die Reise }
+      - { id: la-valigia, it: la valigia, de: der Koffer }
+      - { id: laeroporto, it: l'aeroporto, de: der Flughafen }
+      - { id: il-passaporto, it: il passaporto, de: der Reisepass }
+    sentences:
+      - id: s01
+        it: Vieni con noi?
+        de: Kommst du mit uns?
+        gap: [ Vieni, Viene, Vengo ]
+        why: „Du kommst“ heißt *vieni*.
+        rule: venire
+      - id: s02
+        it: Vengo anch'io!
+        de: Ich komme auch!
+      - id: s03
+        it: I miei amici vengono in treno.
+        de: Meine Freunde kommen mit dem Zug.
+        gap: [ vengono, vengo, venite ]
+        why: „Sie kommen“ heißt *vengono*.
+        rule: venire
+      - id: s04
+        it: Dov'è la mia valigia?
+        de: Wo ist mein Koffer?
+      - id: s05
+        it: Mio padre viene all'aeroporto.
+        de: Mein Vater kommt zum Flughafen.
+        gap: [ viene, vieni, vengo ]
+        why: „Er kommt“ heißt *viene*.
+        rule: venire
+      - id: s06
+        it: Ha il passaporto?
+        de: Haben Sie den Reisepass?
+
+  - rule:
+      id: da
+      title: "Von, bei, seit: da"
+      text:
+        - "*Da* gibt den Ausgangspunkt an: von einem Ort oder seit einer Zeit. Mit dem Artikel wird es zu *dal, dalla*."
+        - "Bei Personen heißt es „bei“ oder „zu“: *dal medico*, beim Arzt."
+      examples:
+        - { it: da Roma a Napoli, de: von Rom nach Neapel }
+        - { it: da due anni, de: seit zwei Jahren }
+        - { it: dal medico, de: beim Arzt }
+        - { it: dalla nonna, de: bei der Oma }
+      note: "Bei „seit“ steht das Verb wie im Deutschen in der Gegenwart: *Abito qui da due anni.*"
+    words:
+      - { id: il-biglietto, it: il biglietto, de: die Fahrkarte }
+      - { id: il-binario, it: il binario, de: das Gleis }
+      - { id: partire, it: partire, de: abfahren }
+      - { id: arrivare, it: arrivare, de: ankommen }
+      - { id: il-medico, it: il medico, de: der Arzt }
+    sentences:
+      - id: s07
+        it: Il treno parte dal binario tre.
+        de: Der Zug fährt von Gleis drei ab.
+        gap: [ dal, del, al ]
+        why: „Von“ heißt hier *da*, mit *il* wird es *dal*.
+        rule: da
+      - id: s08
+        it: Studio italiano da due anni.
+        de: Ich lerne seit zwei Jahren Italienisch.
+        gap: [ da, per, di ]
+        why: „Seit“ heißt *da*.
+        rule: da
+      - id: s09
+        it: Domani vado dal medico.
+        de: Morgen gehe ich zum Arzt.
+        gap: [ dal, al, nel ]
+        why: Bei Personen steht *da*, nicht *a*.
+        rule: da
+        alt: [ Domani vado dal dottore. ]
+      - id: s10
+        it: Un biglietto per Firenze, per favore.
+        de: Eine Fahrkarte nach Florenz, bitte.
+      - id: s11
+        it: A che ora arriva il treno?
+        de: Um wie viel Uhr kommt der Zug an?
+      - id: s12
+        it: Il treno da Milano è in ritardo.
+        de: Der Zug aus Mailand hat Verspätung.
+
+  - rule:
+      id: verkehrsmittel
+      title: Womit du fährst
+      text:
+        - "Vor Verkehrsmitteln steht *in*, ohne Artikel: *in treno, in macchina*."
+        - "Zu Fuß heißt *a piedi*. Bei einem bestimmten Fahrzeug nimmst du *con* und den Artikel: *con il treno delle otto*."
+      examples:
+        - { it: in macchina, de: mit dem Auto }
+        - { it: in autobus, de: mit dem Bus }
+        - { it: in bicicletta, de: mit dem Fahrrad }
+        - { it: a piedi, de: zu Fuß }
+    words:
+      - { id: la-macchina, it: la macchina, de: das Auto }
+      - { id: la-bicicletta, it: la bicicletta, de: das Fahrrad }
+      - { id: a-piedi, it: a piedi, de: zu Fuß }
+      - { id: la-strada, it: la strada, de: die Straße }
+      - { id: la-fermata, it: la fermata, de: die Haltestelle }
+    sentences:
+      - id: s13
+        it: Vado al lavoro in bicicletta.
+        de: Ich fahre mit dem Fahrrad zur Arbeit.
+        gap: [ in, con, a ]
+        why: Vor Verkehrsmitteln steht *in*.
+        rule: verkehrsmittel
+        alt: [ Vado al lavoro in bici. ]
+      - id: s14
+        it: Andiamo a piedi?
+        de: Gehen wir zu Fuß?
+        gap: [ a, in, da ]
+        why: „Zu Fuß“ heißt *a piedi*.
+        rule: verkehrsmittel
+      - id: s15
+        it: Dov'è la fermata dell'autobus?
+        de: Wo ist die Bushaltestelle?
+      - id: s16
+        it: Veniamo in macchina.
+        de: Wir kommen mit dem Auto.
+        gap: [ in, a, con ]
+        why: Vor Verkehrsmitteln steht *in*.
+        rule: verkehrsmittel
+      - id: s17
+        it: Questa strada è chiusa.
+        de: Diese Straße ist gesperrt.
+      - id: s18
+        it: La macchina è davanti all'albergo.
+        de: Das Auto steht vor dem Hotel.
+        alt: [ La macchina è davanti all'hotel. ]
+
+  - rule:
+      id: weg-sie
+      title: Den Weg erklären
+      text:
+        - "Bittet dich jemand mit „Sie“ um etwas, tauschen die Verben ihren Vokal. Aus -a wird -i: *giri*, biegen Sie ab. Aus -e wird -a: *prenda*, nehmen Sie."
+        - Du musst diese Formen vor allem verstehen, wenn du nach dem Weg fragst.
+      examples:
+        - { it: Giri a destra., de: Biegen Sie rechts ab. }
+        - { it: Prenda la prima strada., de: Nehmen Sie die erste Straße. }
+        - { it: Vada dritto., de: Gehen Sie geradeaus. }
+        - { it: Scusi!, de: Entschuldigen Sie! }
+      note: "*Scusi* kennst du schon. Es ist genau so eine Form."
+    words:
+      - { id: girare, it: girare, de: abbiegen }
+      - { id: a-destra, it: a destra, de: rechts }
+      - { id: a-sinistra, it: a sinistra, de: links }
+      - { id: dritto, it: dritto, de: geradeaus }
+      - { id: la-piazza, it: la piazza, de: der Platz }
+    sentences:
+      - id: s19
+        it: Vada sempre dritto.
+        de: Gehen Sie immer geradeaus.
+      - id: s20
+        it: Giri a destra dopo la piazza.
+        de: Biegen Sie nach dem Platz rechts ab.
+        alt: [ Dopo la piazza giri a destra. ]
+        gap: [ Giri, Gira, Giro ]
+        why: "Bei „Sie“ wird aus -a ein -i: *giri*."
+        rule: weg-sie
+      - id: s21
+        it: Prenda la prima strada a sinistra.
+        de: Nehmen Sie die erste Straße links.
+        gap: [ Prenda, Prende, Prendi ]
+        why: "Bei „Sie“ wird aus -e ein -a: *prenda*."
+        rule: weg-sie
+      - id: s22
+        it: Scusi, dov'è la stazione?
+        de: Entschuldigen Sie, wo ist der Bahnhof?
+        gap: [ Scusi, Scusa, Scuso ]
+        why: Zu einer fremden Person sagst du *scusi*.
+        rule: weg-sie
+      - id: s23
+        it: L'albergo è in piazza, a sinistra.
+        de: Das Hotel ist am Platz, links.
+        alt: [ "L'hotel è in piazza, a sinistra." ]
+      - id: s24
+        it: Il museo è vicino alla piazza.
+        de: Das Museum ist in der Nähe des Platzes.
+
+  - rule:
+      id: ci-vuole
+      title: Wie lange es dauert
+      text:
+        - „Man braucht“ heißt *ci vuole*. Bei mehreren Dingen, etwa Minuten, sagst du *ci vogliono*.
+        - "Es funktioniert wie *c'è* und *ci sono*: Die Zahl entscheidet."
+      examples:
+        - { it: Ci vuole un'ora., de: Man braucht eine Stunde. }
+        - { it: Ci vogliono dieci minuti., de: Man braucht zehn Minuten. }
+        - { it: Quanto ci vuole?, de: Wie lange dauert es? }
+    words:
+      - { id: la-camera, it: la camera, de: das Zimmer }
+      - { id: prenotare, it: prenotare, de: reservieren }
+      - { id: la-notte, it: la notte, de: die Nacht }
+      - { id: lontano, it: lontano, de: weit entfernt }
+      - { id: lascensore, it: l'ascensore, de: der Aufzug }
+    sentences:
+      - id: s25
+        it: Quanto ci vuole a piedi?
+        de: Wie lange braucht man zu Fuß?
+        alt: [ Quanto tempo ci vuole a piedi? ]
+      - id: s26
+        it: Ci vogliono venti minuti.
+        de: Man braucht zwanzig Minuten.
+        gap: [ vogliono, vuole, vuoi ]
+        why: Es sind mehrere Minuten, also *vogliono*.
+        rule: ci-vuole
+      - id: s27
+        it: Ci vuole un'ora in treno.
+        de: Mit dem Zug braucht man eine Stunde.
+        gap: [ vuole, vogliono, vuoi ]
+        why: Es ist eine Stunde, also *vuole*.
+        rule: ci-vuole
+      - id: s28
+        it: Vorrei prenotare una camera.
+        de: Ich möchte ein Zimmer reservieren.
+        alt: [ Vorrei prenotare una stanza. ]
+      - id: s29
+        it: L'albergo non è lontano.
+        de: Das Hotel ist nicht weit.
+        alt: [ L'hotel non è lontano. ]
+      - id: s30
+        it: Restiamo due notti.
+        de: Wir bleiben zwei Nächte.
+        gap: [ notti, notte, notto ]
+        why: "Ab zwei steht die Mehrzahl: *notti*."
+        rule: mehrzahl
+        alt: [ Rimaniamo due notti. ]
+
+dialog:
+  title: Ankunft im Hotel
+  setting: Du stehst an der Rezeption eines kleinen Hotels in Florenz.
+  partner: giulia
+  turns:
+    - it: Buonasera, benvenuti! Avete una prenotazione?
+      de: Guten Abend, willkommen! Haben Sie reserviert?
+    - options:
+        - Sì, una camera per due notti.
+        - Sì, un biglietto per due persone.
+        - Sì, un gelato con due cucchiai.
+      de: Ja, ein Zimmer für zwei Nächte.
+      why: Im Hotel geht es um Zimmer und Nächte.
+    - it: Perfetto. Mi dà il passaporto, per favore?
+      de: Perfekt. Geben Sie mir bitte den Reisepass?
+    - options:
+        - Certo, eccolo.
+        - Certo, eccola.
+        - Certo, eccoli.
+      de: Natürlich, hier ist er.
+      why: "*Passaporto* ist männlich und Einzahl, also *-lo*."
+    - it: Grazie. La camera è al terzo piano.
+      de: Danke. Das Zimmer ist im dritten Stock.
+    - options:
+        - C'è l'ascensore?
+        - C'è il binario?
+        - C'è lo sconto?
+      de: Gibt es einen Aufzug?
+      why: Der dritte Stock ist weit oben.
+    - it: Sì, è qui a destra. La colazione è dalle sette alle dieci.
+      de: Ja, er ist hier rechts. Frühstück gibt es von sieben bis zehn.
+    - options:
+        - Grazie. E il centro è lontano?
+        - Grazie. E il vestito è lungo?
+        - Grazie. E il caffè è freddo?
+      de: Danke. Und ist das Zentrum weit weg?
+      why: Du möchtest wissen, wie du in die Stadt kommst.
+    - it: No, ci vogliono dieci minuti a piedi.
+      de: Nein, man braucht zehn Minuten zu Fuß.
+    - options:
+        - Benissimo, allora andiamo a piedi.
+        - Benissimo, allora andiamo in aereo.
+        - Benissimo, allora andiamo a dormire in treno.
+      de: Sehr gut, dann gehen wir zu Fuß.
+      why: Für zehn Minuten brauchst du kein Fahrzeug.
+
+story:
+  title: Il treno sbagliato
+  lines:
+    - { it: Marta va da Roma a Firenze in treno., de: Marta fährt mit dem Zug von Rom nach Florenz. }
+    - { it: Alla stazione ci sono molte persone., de: Am Bahnhof sind viele Leute. }
+    - { it: Il treno parte dal binario cinque., de: Der Zug fährt von Gleis fünf ab. }
+    - { it: Marta trova un posto e dorme un po'., de: Marta findet einen Platz und schläft ein bisschen. }
+    - { it: "Buongiorno, il biglietto, per favore.", de: "Guten Tag, die Fahrkarte, bitte.", voice: marco }
+    - { it: "Signora, questo treno va a Napoli!", de: "Meine Dame, dieser Zug fährt nach Neapel!", voice: marco }
+    - { it: Marta guarda dal finestrino e vede il mare., de: Marta schaut aus dem Fenster und sieht das Meer. }
+    - { it: "Va bene, dice. Allora oggi mangio la pizza a Napoli!", de: "Na gut, sagt sie. Dann esse ich heute Pizza in Neapel!" }
+  questions:
+    - q: Wohin will Marta eigentlich?
+      options:
+        - Nach Florenz
+        - Nach Neapel
+        - Nach Mailand
+    - q: Wann merkt sie den Irrtum?
+      options:
+        - Als der Schaffner die Fahrkarte sehen will
+        - Beim Einsteigen
+        - Erst am Abend
+    - q: Wie reagiert sie?
+      options:
+        - Sie freut sich auf eine Pizza.
+        - Sie steigt weinend aus.
+        - Sie ruft eine Freundin an.

@@ -1,12 +1,18 @@
-import type { Unit } from '../content'
+import type { Scene, Unit } from '../content'
 import type { Progress } from '../core/progress'
+import { openScenes, type SessionMode } from '../core/session'
 import { LessonTile, Panel } from './Maiolica'
 import { RuleBody } from './RuleBody'
 import { BackLink } from './controls'
 
-type Props = { unit: Unit; progress: Progress; onStart: (lessonId: string) => void }
+type Props = { unit: Unit; progress: Progress; onStart: (mode: SessionMode) => void }
+
+const sceneKind = (scene: Scene) => (scene.kind === 'dialog' ? 'Dialog' : 'Hörgeschichte')
 
 export function UnitView({ unit, progress, onStart }: Props) {
+  const open = openScenes(unit, progress)
+  const complete = unit.lessons.every((l) => progress.lessons[l.id])
+
   return (
     <main className="page">
       <header className="hero">
@@ -20,6 +26,15 @@ export function UnitView({ unit, progress, onStart }: Props) {
         <Panel unit={unit} progress={progress} />
       </div>
 
+      {!complete && (
+        <section>
+          <p>Das meiste sitzt noch? Ein kurzer Test entscheidet, ob du diese Einheit überspringen kannst.</p>
+          <button className="btn" onClick={() => onStart({ kind: 'test', unitId: unit.id })}>
+            Kann ich schon
+          </button>
+        </section>
+      )}
+
       <section>
         <h2>Lektionen</h2>
         <ul className="rows">
@@ -27,7 +42,7 @@ export function UnitView({ unit, progress, onStart }: Props) {
             const done = !!progress.lessons[lesson.id]
             return (
               <li key={lesson.id}>
-                <button className="lesson" onClick={() => onStart(lesson.id)}>
+                <button className="lesson" onClick={() => onStart({ kind: 'lesson', lessonId: lesson.id })}>
                   <LessonTile unitId={unit.id} number={lesson.number} painted={done} />
                   <span>
                     <span className="strong">Lektion {lesson.number}</span>
@@ -40,6 +55,25 @@ export function UnitView({ unit, progress, onStart }: Props) {
               </li>
             )
           })}
+        </ul>
+      </section>
+
+      <section>
+        <h2>Anwenden</h2>
+        <ul className="rows">
+          {[unit.dialog, unit.story].map((scene) => (
+            <li key={scene.id}>
+              <button disabled={!open.includes(scene)} onClick={() => onStart({ kind: 'scene', sceneId: scene.id })}>
+                <span>
+                  <span className="strong">{sceneKind(scene)}</span>
+                  {progress.lessons[scene.id] && <span className="small"> geschafft</span>}
+                </span>
+                <span className="small">
+                  {open.includes(scene) ? scene.title : scene.kind === 'dialog' ? 'Nach drei Lektionen offen' : 'Nach allen Lektionen offen'}
+                </span>
+              </button>
+            </li>
+          ))}
         </ul>
       </section>
 

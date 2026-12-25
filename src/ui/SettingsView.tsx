@@ -59,6 +59,17 @@ export function SettingsView({ progress, today, onReplace }: Props) {
       </section>
 
       <section className="note">
+        <h2>Tägliche Erinnerung</h2>
+        <p>Dein iPhone kann dich mit der App „Kurzbefehle“ jeden Tag ans Üben erinnern.</p>
+        <ol className="steps">
+          <li>Öffne „Kurzbefehle“ und tippe unten auf „Automation“, dann auf das Plus.</li>
+          <li>Wähle „Tageszeit“, stelle deine Uhrzeit und „Täglich“ ein.</li>
+          <li>Wähle „Sofort ausführen“, damit keine Rückfrage kommt.</li>
+          <li>Füge die Aktion „Mitteilung anzeigen“ hinzu und schreib zum Beispiel „Zeit für Italienisch“.</li>
+        </ol>
+      </section>
+
+      <section className="note">
         <h2>Neu beginnen</h2>
         <p>Löscht Serie, Lektionen und Wiederholungen.</p>
         <button

@@ -3,9 +3,9 @@ import type { Item } from '../../content'
 import { checkAnswer, type Verdict } from '../../core/answer'
 import { Player } from '../controls'
 
-type Props = { item: Item; checked: boolean; onCheck: (verdict: Verdict) => void }
+type Props = { item: Item; prompt: 'text' | 'audio'; checked: boolean; onCheck: (verdict: Verdict) => void }
 
-export function TypeStep({ item, checked, onCheck }: Props) {
+export function TypeStep({ item, prompt, checked, onCheck }: Props) {
   const [text, setText] = useState('')
 
   return (
@@ -13,12 +13,12 @@ export function TypeStep({ item, checked, onCheck }: Props) {
       className="step"
       onSubmit={(e) => {
         e.preventDefault()
-        if (text.trim() && !checked) onCheck(checkAnswer(text, [item.it]))
+        if (text.trim() && !checked) onCheck(checkAnswer(text, prompt === 'text' ? [item.it, ...item.alt] : [item.it]))
       }}
     >
-      <h1>Schreib, was du hörst</h1>
+      <h1>{prompt === 'audio' ? 'Schreib, was du hörst' : 'Schreib es auf Italienisch'}</h1>
       <div className="prompt">
-        <Player itemId={item.id} autoPlay large />
+        {prompt === 'audio' ? <Player itemId={item.id} autoPlay large /> : <p className="phrase">{item.de}</p>}
       </div>
       <input
         type="text"

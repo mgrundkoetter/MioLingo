@@ -1,5 +1,6 @@
 import { z } from 'zod'
-import type { Day } from './dates'
+import { unitItems, type Unit } from '../content'
+import { addDays, type Day } from './dates'
 import { MAX_LEVEL, review } from './srs'
 
 const day = z.string().regex(/^\d{4}-\d{2}-\d{2}$/)
@@ -22,8 +23,21 @@ export const grade = (progress: Progress, itemId: string, correct: boolean, toda
   cards: { ...progress.cards, [itemId]: review(progress.cards[itemId], correct, today) },
 })
 
-export const finishSession = (progress: Progress, lessonId: string | undefined, today: Day): Progress => ({
+/** Lektionen, Dialoge und Geschichten stehen gemeinsam unter lessons. */
+export const finishSession = (progress: Progress, finished: string[], today: Day): Progress => ({
   ...progress,
   days: progress.days.includes(today) ? progress.days : [...progress.days, today],
-  lessons: lessonId ? { ...progress.lessons, [lessonId]: progress.lessons[lessonId] ?? today } : progress.lessons,
+  lessons: { ...Object.fromEntries(finished.map((id) => [id, today])), ...progress.lessons },
 })
+
+export const PASS_RATE = 0.8
+
+/** Bestanden gilt die Einheit als gekonnt, Ungeprüftes kommt über drei Wochen verteilt zur Kontrolle. */
+export function skipUnit(progress: Progress, unit: Unit, results: Record<string, boolean>, today: Day): Progress {
+  const cards = { ...progress.cards }
+  unitItems(unit).forEach((item, i) => {
+    if (results[item.id] === false) cards[item.id] = review(cards[item.id], false, today)
+    else cards[item.id] ??= { level: 3, due: addDays(today, 3 + (i % 19)) }
+  })
+  return finishSession({ ...progress, cards }, [...unit.lessons, unit.dialog, unit.story].map((l) => l.id), today)
+}

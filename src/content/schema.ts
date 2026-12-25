@@ -35,8 +35,38 @@ const rule = z.strictObject({
 
 const lesson = z.strictObject({ rule, words: z.array(word).min(4), sentences: z.array(sentence).min(1) })
 
-export const unitSchema = z.strictObject({ id, title: text, subtitle: text, lessons: z.array(lesson).min(1) })
+const voice = z.enum(['marco', 'giulia'])
+
+/** Das Gegenüber spricht, oder man wählt die eigene Antwort. Die erste Option ist richtig. */
+const turn = z.union([
+  z.strictObject({ it: text, de: text }),
+  z.strictObject({ de: text, options: z.array(text).length(3), why: text }),
+])
+
+const dialog = z.strictObject({ title: text, setting: text, partner: voice, turns: z.array(turn).min(4) })
+
+const story = z.strictObject({
+  title: text,
+  lines: z.array(z.strictObject({ it: text, de: text, voice: voice.optional() })).min(5),
+
+  /** Fragen auf Deutsch, die erste Option ist richtig. */
+  questions: z.array(z.strictObject({ q: text, options: z.array(text).length(3) })).min(2),
+})
+
+export const unitSchema = z.strictObject({
+  id,
+  title: text,
+  subtitle: text,
+
+  /** 1 Auffrischen, 2 Alltag */
+  stage: z.number().int().min(1),
+  lessons: z.array(lesson).min(1),
+  dialog,
+  story,
+})
 
 export type UnitSource = z.infer<typeof unitSchema>
 export type SentenceSource = z.infer<typeof sentence>
+export type DialogSource = z.infer<typeof dialog>
+export type StorySource = z.infer<typeof story>
 export type Rule = z.infer<typeof rule>

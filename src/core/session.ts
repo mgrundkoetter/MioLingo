@@ -1,4 +1,4 @@
-import { lessonItems, unitItems, type Item, type Lesson, type Unit } from '../content'
+import { lessonItems, unitItems, type Dialog, type Item, type Lesson, type Scene, type Story, type Unit } from '../content'
 import { tokens } from './answer'
 import type { Rule } from '../content/schema'
 import type { Day } from './dates'
@@ -12,11 +12,19 @@ export type Step =
   | { type: 'pairs'; items: Item[]; graded: string[] }
   | { type: 'tiles'; item: Item; tiles: string[]; prompt: 'text' | 'audio' }
   | { type: 'gap'; item: Item; options: string[] }
-  | { type: 'type'; item: Item }
+  | { type: 'type'; item: Item; prompt: 'text' | 'audio' }
   | { type: 'speak'; item: Item; recall: boolean }
+  | { type: 'dialog'; scene: Dialog }
+  | { type: 'story'; scene: Story }
 
-export type SessionMode = { kind: 'daily' } | { kind: 'review' } | { kind: 'lesson'; lessonId: string }
-export type Session = { steps: Step[]; lesson?: Lesson }
+export type SessionMode =
+  | { kind: 'daily' }
+  | { kind: 'review' }
+  | { kind: 'lesson'; lessonId: string }
+  | { kind: 'scene'; sceneId: string }
+  | { kind: 'test'; unitId: string }
+
+export type Session = { steps: Step[]; lesson?: Lesson; scene?: Scene; test?: Unit }
 
 const REVIEWS_WITH_LESSON = 8
 const REVIEWS_ONLY = 12
@@ -24,6 +32,11 @@ const PAIRS = 5
 
 /** Ab diesem Rückstand gibt es erst wieder Neues, wenn aufgeholt ist. */
 const BACKLOG = 40
+
+/** Ab dieser Stufe übersetzt man Sätze frei statt mit Kacheln. */
+const FREE_LEVEL = 3
+
+const TEST_SENTENCES = 10
 
 const PRONOUNS = new Set(['io', 'tu', 'lui', 'lei', 'noi', 'voi', 'loro'])
 
@@ -34,8 +47,26 @@ export function dueItems(units: Unit[], progress: Progress, today: Day): Item[] 
     .sort((a, b) => progress.cards[a.id]!.due.localeCompare(progress.cards[b.id]!.due))
 }
 
+/** Begonnene Einheiten und die beiden folgenden. */
+export function unitsToKeep(units: Unit[], progress: Progress): Unit[] {
+  const isStarted = (u: Unit) => u.lessons.some((l) => progress.lessons[l.id])
+  const next = units.filter((u) => !u.lessons.every((l) => progress.lessons[l.id])).slice(0, 2)
+  return units.filter((u) => isStarted(u) || next.includes(u))
+}
+
 export const nextLesson = (units: Unit[], progress: Progress): Lesson | undefined =>
   units.flatMap((u) => u.lessons).find((l) => !progress.lessons[l.id])
+
+/** Der Dialog kommt nach der dritten Lektion einer Einheit, die Geschichte nach der letzten. */
+export function openScenes(unit: Unit, progress: Progress): Scene[] {
+  const done = unit.lessons.filter((l) => progress.lessons[l.id]).length
+  return [...(done >= 3 ? [unit.dialog] : []), ...(done === unit.lessons.length ? [unit.story] : [])]
+}
+
+export const nextScene = (units: Unit[], progress: Progress): Scene | undefined =>
+  units.flatMap((u) => openScenes(u, progress)).find((s) => !progress.lessons[s.id])
+
+const sceneStep = (scene: Scene): Step => (scene.kind === 'dialog' ? { type: 'dialog', scene } : { type: 'story', scene })
 
 /** Kleinschreibung am Satzanfang, damit die Kachel nicht verrät, wo sie hingehört. */
 function answerTiles(item: Item): string[] {
@@ -60,18 +91,25 @@ const ROTATION = ['tiles', 'listen', 'gap', 'speak'] as const
 /**
  * Wechselt die Übungstypen ab. Passt der nächste Typ nicht, weil der Satz keine
  * Lücke hat, rückt der übernächste vor und die Lücke kommt beim nächsten Satz.
+ * Spätestens der letzte Satz mit Lücke wird zur Lückenübung.
  */
 function sentenceSteps(sentences: Item[], offset: number, levelOf: (i: Item) => number, unitOf: (i: Item) => Unit, rng: Rng): Step[] {
   const queue = sentences.concat(sentences).map((_, i) => ROTATION[(i + offset) % ROTATION.length]!)
 
-  return sentences.map((item): Step => {
-    const at = queue.findIndex((type) => type !== 'gap' || item.gap)
+  const lastGap = sentences.findLastIndex((s) => s.gap)
+  let gapUsed = false
+
+  return sentences.map((item, i): Step => {
+    const needsGap = i === lastGap && !gapUsed
+    const at = queue.findIndex((type) => (needsGap ? type === 'gap' : type !== 'gap' || item.gap))
     const [type] = queue.splice(Math.max(at, 0), 1)
+    gapUsed ||= type === 'gap'
     const tiles = () => tilesFor(item, unitOf(item), rng)
 
     if (type === 'speak') return { type, item, recall: levelOf(item) >= 2 }
     if (type === 'gap' && item.gap) return { type, item, options: shuffle(item.gap, rng) }
-    if (type === 'listen') return levelOf(item) < 2 ? { type: 'tiles', item, tiles: tiles(), prompt: 'audio' } : { type: 'type', item }
+    if (type === 'listen') return levelOf(item) < 2 ? { type: 'tiles', item, tiles: tiles(), prompt: 'audio' } : { type: 'type', item, prompt: 'audio' }
+    if (levelOf(item) >= FREE_LEVEL) return { type: 'type', item, prompt: 'text' }
     return { type: 'tiles', item, tiles: tiles(), prompt: 'text' }
   })
 }
@@ -91,7 +129,29 @@ function wordSteps(words: Item[], known: Item[], rng: Rng): Step[] {
   return steps
 }
 
+/** Querschnitt durch eine Einheit, ohne Sprechen, weil man sich dabei selbst bewertet. */
+function testSteps(unit: Unit, rng: Rng): Step[] {
+  const words = shuffle(unit.lessons.flatMap((l) => l.words), rng).slice(0, 2 * PAIRS)
+  const sentences = shuffle(unit.lessons.flatMap((l) => l.sentences), rng).slice(0, TEST_SENTENCES)
+  return [
+    ...wordSteps(words, [], rng),
+    ...sentences.map((item, i): Step => {
+      if (i % 3 === 0 && item.gap) return { type: 'gap', item, options: shuffle(item.gap, rng) }
+      return { type: 'tiles', item, tiles: tilesFor(item, unit, rng), prompt: i % 3 === 1 ? 'audio' : 'text' }
+    }),
+  ]
+}
+
 export function buildSession(units: Unit[], progress: Progress, today: Day, mode: SessionMode, rng: Rng): Session {
+  if (mode.kind === 'test') {
+    const test = units.find((u) => u.id === mode.unitId)
+    return { steps: test ? testSteps(test, rng) : [], test }
+  }
+  if (mode.kind === 'scene') {
+    const scene = units.flatMap((u): Scene[] => [u.dialog, u.story]).find((s) => s.id === mode.sceneId)
+    return { steps: scene ? [sceneStep(scene)] : [], scene }
+  }
+
   const unitOf = (item: Item) => units.find((u) => u.id === item.unitId)!
   const levelOf = (item: Item) => progress.cards[item.id]?.level ?? 0
   const all = units.flatMap(unitItems)
@@ -129,5 +189,8 @@ export function buildSession(units: Unit[], progress: Progress, today: Day, mode
     )
   }
 
-  return { steps, lesson }
+  const scene = mode.kind === 'daily' && due.length < BACKLOG ? nextScene(units, progress) : undefined
+  if (scene) steps.push(sceneStep(scene))
+
+  return { steps, lesson, scene }
 }

@@ -1,11 +1,12 @@
 import { units, type Lesson } from '../content'
 import type { Day } from '../core/dates'
 import type { Progress } from '../core/progress'
-import type { Run } from '../core/run'
+import { answered, firstTry, type Run } from '../core/run'
+import type { Session } from '../core/session'
 import { LessonTile, Panel, Tile } from './Maiolica'
 import { Week } from './Stats'
 
-export type Result = { run: Run; newLesson?: Lesson }
+export type Result = { run: Run; session: Session; newLesson?: Lesson; passed?: boolean }
 
 type Props = { result: Result; progress: Progress; today: Day; onClose: () => void }
 
@@ -16,26 +17,40 @@ function reward(lesson: Lesson, progress: Progress) {
   return `Eine neue Fliese für „${unit.title}“. ${open === 1 ? 'Noch eine' : `Noch ${open}`}, dann ist das Bild fertig.`
 }
 
-export function DoneView({ result: { run, newLesson }, progress, today, onClose }: Props) {
-  const unit = newLesson && units.find((u) => u.id === newLesson.unitId)
+function summary({ session, newLesson, passed }: Result, progress: Progress) {
+  if (session.test) {
+    return passed
+      ? `Du kannst „${session.test.title}“ überspringen. Einzelne Wörter kommen in den nächsten Wochen zur Kontrolle wieder.`
+      : `„${session.test.title}“ sitzt noch nicht ganz. Geh die Lektionen durch, vieles wird dir schnell wieder einfallen.`
+  }
+  if (newLesson) return reward(newLesson, progress)
+  if (session.scene?.kind === 'dialog') return 'Du hast ein ganzes Gespräch auf Italienisch geführt.'
+  if (session.scene?.kind === 'story') return 'Du hast eine ganze Geschichte auf Italienisch gehört.'
+  return undefined
+}
+
+export function DoneView({ result, progress, today, onClose }: Props) {
+  const { run, session, newLesson, passed } = result
+  const unit = passed ? session.test : units.find((u) => u.id === newLesson?.unitId)
+  const text = summary(result, progress)
 
   return (
     <main className="page finish">
       <section className="hero">
         {newLesson ? <LessonTile unitId={newLesson.unitId} number={newLesson.number} className="fresh big" /> : <Tile motif={0} className="fresh big" />}
         <h1 className="display" lang="it">
-          Ben fatto!
+          {passed === false ? 'Quasi!' : 'Ben fatto!'}
         </h1>
-        {newLesson && <p>{reward(newLesson, progress)}</p>}
-        {run.answered > 0 && (
+        {text && <p>{text}</p>}
+        {answered(run) > 0 && (
           <p>
-            {run.firstTry} von {run.answered} Wörtern und Sätzen saßen beim ersten Versuch.
+            {firstTry(run)} von {answered(run)} Wörtern und Sätzen saßen beim ersten Versuch.
           </p>
         )}
       </section>
       {unit && (
         <div className="bleed">
-          <Panel unit={unit} progress={progress} fresh={newLesson.id} />
+          <Panel unit={unit} progress={progress} fresh={newLesson?.id} />
         </div>
       )}
       <Week progress={progress} today={today} />

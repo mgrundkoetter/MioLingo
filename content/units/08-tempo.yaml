@@ -1,0 +1,316 @@
+id: tempo
+title: Wetter und Jahreszeiten
+subtitle: Wetter, Monate und Pläne
+stage: 1
+
+lessons:
+  - rule:
+      id: ce
+      title: "Es gibt: c'è und ci sono"
+      text:
+        - "*C'è* heißt „es gibt“ oder „da ist“. Bei mehreren Dingen sagst du *ci sono*."
+        - Damit beschreibst du alles, was irgendwo vorhanden ist.
+      examples:
+        - { it: C'è il sole., de: Die Sonne scheint. }
+        - { it: C'è un problema., de: Es gibt ein Problem. }
+        - { it: Ci sono molte nuvole., de: Es gibt viele Wolken. }
+      note: "*C'è* ist *ci* plus *è*. Die Mehrzahl ist deshalb *ci* plus *sono*."
+    words:
+      - { id: il-sole, it: il sole, de: die Sonne }
+      - { id: la-nuvola, it: la nuvola, de: die Wolke }
+      - { id: il-vento, it: il vento, de: der Wind }
+      - { id: il-cielo, it: il cielo, de: der Himmel }
+      - { id: il-problema, it: il problema, de: das Problem }
+    sentences:
+      - id: s01
+        it: Oggi c'è il sole.
+        de: Heute scheint die Sonne.
+      - id: s02
+        it: Ci sono molte nuvole.
+        de: Es gibt viele Wolken.
+        gap: [ sono, è, siamo ]
+        why: Die Wolken sind mehrere, also *ci sono*.
+        rule: ce
+      - id: s03
+        it: Il cielo è blu.
+        de: Der Himmel ist blau.
+        alt: [ Il cielo è azzurro. ]
+      - id: s04
+        it: C'è troppo vento.
+        de: Es ist zu windig.
+        gap: [ C'è, È, Ci ]
+        why: Wind ist vorhanden, also *c'è*.
+        rule: ce
+      - id: s05
+        it: Non c'è problema.
+        de: Kein Problem.
+        alt: [ Nessun problema. ]
+      - id: s06
+        it: C'è un gatto in giardino.
+        de: Im Garten ist eine Katze.
+        alt: [ In giardino c'è un gatto., C'è un gatto nel giardino. ]
+
+  - rule:
+      id: wetter
+      title: Wetter mit fare
+      text:
+        - "Das Wetter „macht“ etwas: *Fa caldo* heißt „es ist warm“. Ein „es“ brauchst du nicht."
+        - "Regnen und schneien sind eigene Verben: *piove*, *nevica*."
+      examples:
+        - { it: Fa freddo., de: Es ist kalt. }
+        - { it: Fa bel tempo., de: Das Wetter ist schön. }
+        - { it: Piove., de: Es regnet. }
+        - { it: Nevica., de: Es schneit. }
+      note: "Ist dir selbst kalt, „hast“ du Kälte: *Ho freddo.*"
+    words:
+      - { id: piovere, it: piovere, de: regnen }
+      - { id: nevicare, it: nevicare, de: schneien }
+      - { id: il-tempo, it: il tempo, de: "das Wetter, die Zeit" }
+      - { id: brutto, it: brutto, de: "hässlich, schlecht" }
+      - { id: lombrello, it: l'ombrello, de: der Regenschirm }
+    sentences:
+      - id: s07
+        it: Che tempo fa?
+        de: Wie ist das Wetter?
+        gap: [ fa, è, ha ]
+        why: Beim Wetter steht *fare*.
+        rule: wetter
+        alt: [ Com'è il tempo? ]
+      - id: s08
+        it: Oggi fa molto caldo.
+        de: Heute ist es sehr warm.
+        gap: [ fa, ha, sta ]
+        why: Beim Wetter steht *fare*.
+        rule: wetter
+      - id: s09
+        it: Piove da due giorni.
+        de: Es regnet seit zwei Tagen.
+      - id: s10
+        it: Dov'è il mio ombrello?
+        de: Wo ist mein Regenschirm?
+      - id: s11
+        it: Hai freddo?
+        de: Ist dir kalt?
+        gap: [ Hai, Sei, Fai ]
+        why: Wenn dir selbst kalt ist, steht *avere*.
+        rule: wetter
+      - id: s12
+        it: Che brutto tempo!
+        de: Was für ein schlechtes Wetter!
+
+  - rule:
+      id: gerade
+      title: "Gerade jetzt: sto leggendo"
+      text:
+        - Für etwas, das genau jetzt passiert, nimmst du *stare* und eine Form auf -ando oder -endo.
+        - Verben auf -are bekommen -ando, alle anderen -endo.
+      examples:
+        - { it: Sto mangiando., de: Ich esse gerade. }
+        - { it: Sta piovendo., de: Es regnet gerade. }
+        - { it: Cosa stai facendo?, de: Was machst du gerade? }
+      note: "Es geht auch ohne: *Mangio* kann ebenfalls „ich esse gerade“ heißen."
+    words:
+      - { id: uscire, it: uscire, de: ausgehen }
+      - { id: restare, it: restare, de: bleiben }
+      - { id: la-neve, it: la neve, de: der Schnee }
+      - { id: guardare, it: guardare, de: schauen }
+      - { id: la-finestra, it: la finestra, de: das Fenster }
+    sentences:
+      - id: s13
+        it: Sta piovendo.
+        de: Es regnet gerade.
+        gap: [ Sta, È, Fa ]
+        why: Für „gerade“ steht *stare* mit -endo.
+        rule: gerade
+      - id: s14
+        it: Cosa stai facendo?
+        de: Was machst du gerade?
+        gap: [ stai, sei, sto ]
+        why: „Du“ von *stare* heißt *stai*.
+        rule: gerade
+        alt: [ Che cosa stai facendo? ]
+      - id: s15
+        it: Sto guardando un film.
+        de: Ich schaue gerade einen Film.
+        gap: [ guardando, guardendo, guardare ]
+        why: Verben auf -are bekommen -ando.
+        rule: gerade
+      - id: s16
+        it: Oggi resto a casa.
+        de: Heute bleibe ich zu Hause.
+        alt: [ Resto a casa oggi., Oggi rimango a casa., Oggi sto a casa. ]
+      - id: s17
+        it: La finestra è aperta.
+        de: Das Fenster ist offen.
+      - id: s18
+        it: I bambini giocano nella neve.
+        de: Die Kinder spielen im Schnee.
+
+  - rule:
+      id: monate
+      title: Monate und Jahreszeiten
+      text:
+        - Vor Monaten steht *a* oder *in*, vor Jahreszeiten *in*. Einen Artikel brauchst du dabei nicht.
+        - Monate und Jahreszeiten schreibt man klein.
+      examples:
+        - { it: a maggio, de: im Mai }
+        - { it: in estate, de: im Sommer }
+        - { it: in inverno, de: im Winter }
+        - { it: il primo maggio, de: der erste Mai }
+      note: "Nur der Monatserste ist *il primo*. Danach zählst du normal: *il due maggio*."
+    words:
+      - { id: la-primavera, it: la primavera, de: der Frühling }
+      - { id: lestate, it: l'estate, de: der Sommer }
+      - { id: lautunno, it: l'autunno, de: der Herbst }
+      - { id: linverno, it: l'inverno, de: der Winter }
+      - { id: il-mese, it: il mese, de: der Monat }
+    sentences:
+      - id: s19
+        it: In estate andiamo al mare.
+        de: Im Sommer fahren wir ans Meer.
+        alt: [ Andiamo al mare in estate., D'estate andiamo al mare. ]
+        gap: [ In, A, Da ]
+        why: Vor Jahreszeiten steht *in*.
+        rule: monate
+      - id: s20
+        it: Il mio compleanno è a maggio.
+        de: Mein Geburtstag ist im Mai.
+        alt: [ Il mio compleanno è in maggio. ]
+      - id: s21
+        it: In inverno nevica spesso.
+        de: Im Winter schneit es oft.
+        alt: [ Nevica spesso in inverno., D'inverno nevica spesso. ]
+      - id: s22
+        it: La primavera è bellissima qui.
+        de: Der Frühling ist hier wunderschön.
+      - id: s23
+        it: Un anno ha dodici mesi.
+        de: Ein Jahr hat zwölf Monate.
+        gap: [ mesi, mese, mesa ]
+        why: Zwölf Monate sind mehrere, also *mesi*.
+        rule: mehrzahl
+      - id: s24
+        it: In autunno piove molto.
+        de: Im Herbst regnet es viel.
+        alt: [ Piove molto in autunno., D'autunno piove molto. ]
+        gap: [ In, A, Da ]
+        why: Vor Jahreszeiten steht *in*.
+        rule: monate
+
+  - rule:
+      id: se
+      title: "Wenn: se und quando"
+      text:
+        - "*Se* heißt „wenn“ im Sinn von „falls“. *Quando* heißt „wenn“ im Sinn von „immer wenn“ oder „sobald“."
+        - Der Satzbau ändert sich nicht. Das Verb rückt anders als im Deutschen nicht ans Ende.
+      examples:
+        - { it: "Se piove, resto a casa.", de: "Falls es regnet, bleibe ich zu Hause." }
+        - { it: "Quando piove, leggo.", de: "Immer wenn es regnet, lese ich." }
+      note: Kannst du „falls“ einsetzen, nimm *se*.
+    words:
+      - { id: se, it: se, de: falls }
+      - { id: quando, it: quando, de: "wenn, wann" }
+      - { id: la-passeggiata, it: la passeggiata, de: der Spaziergang }
+      - { id: prendere, it: prendere, de: nehmen }
+      - { id: domani-mattina, it: domani mattina, de: morgen früh }
+    sentences:
+      - id: s25
+        it: Se piove, resto a casa.
+        de: Falls es regnet, bleibe ich zu Hause.
+        alt: [ Resto a casa se piove. ]
+        gap: [ Se, Quando, Come ]
+        why: „Falls“ heißt *se*.
+        rule: se
+      - id: s26
+        it: Quando torni?
+        de: Wann kommst du zurück?
+        gap: [ Quando, Se, Dove ]
+        why: Nach der Zeit fragst du mit *quando*.
+        rule: se
+      - id: s27
+        it: Facciamo una passeggiata?
+        de: Machen wir einen Spaziergang?
+      - id: s28
+        it: Prendi l'ombrello!
+        de: Nimm den Regenschirm!
+      - id: s29
+        it: Domani mattina fa bel tempo.
+        de: Morgen früh ist das Wetter schön.
+      - id: s30
+        it: Quando fa caldo, mangio un gelato.
+        de: Wenn es warm ist, esse ich ein Eis.
+        alt: [ Mangio un gelato quando fa caldo. ]
+
+dialog:
+  title: Ein Ausflug bei Regen?
+  setting: Marco möchte morgen wandern gehen. Du bist nicht sicher, ob das Wetter mitspielt.
+  partner: marco
+  turns:
+    - it: Domani andiamo in montagna?
+      de: Fahren wir morgen in die Berge?
+    - options:
+        - Che tempo fa domani?
+        - Che taglia porti?
+        - Che lavoro fai?
+      de: Wie ist das Wetter morgen?
+      why: Vor einem Ausflug fragst du nach dem Wetter.
+    - it: La mattina c'è il sole.
+      de: Am Morgen scheint die Sonne.
+    - options:
+        - E nel pomeriggio?
+        - E in primavera?
+        - E sotto il tavolo?
+      de: Und am Nachmittag?
+      why: Du fragst, wie es danach weitergeht.
+    - it: Nel pomeriggio forse piove.
+      de: Am Nachmittag regnet es vielleicht.
+    - options:
+        - Allora prendiamo l'ombrello.
+        - Allora prendiamo il gelato.
+        - Allora prendiamo il sole.
+      de: Dann nehmen wir den Regenschirm mit.
+      why: Gegen Regen hilft *l'ombrello*.
+    - it: Buona idea. E se nevica?
+      de: Gute Idee. Und falls es schneit?
+    - options:
+        - A maggio? Non nevica mai!
+        - A maggio? Non mangio mai!
+        - A maggio? Non lavoro mai!
+      de: Im Mai? Da schneit es nie!
+      why: Es geht um Schnee, also *nevicare*.
+    - it: Hai ragione! Ci vediamo alle otto.
+      de: Du hast recht! Wir sehen uns um acht.
+    - options:
+        - Va bene, a domani!
+        - Va bene, buonanotte sole!
+        - Va bene, ho caldo!
+      de: In Ordnung, bis morgen!
+      why: Ihr seid für morgen verabredet.
+
+story:
+  title: Un giorno al mare
+  lines:
+    - { it: È agosto e fa molto caldo., de: Es ist August und sehr warm. }
+    - { it: La famiglia Rossi va al mare., de: Familie Rossi fährt ans Meer. }
+    - { it: Nel cielo non c'è una nuvola., de: Am Himmel ist keine Wolke. }
+    - { it: "Papà, hai l'ombrello?", de: "Papa, hast du den Regenschirm?" }
+    - { it: Ma no! In agosto non piove mai., de: Aber nein! Im August regnet es nie., voice: marco }
+    - { it: "Alle tre arriva il vento, e poi piove molto.", de: "Um drei kommt Wind auf, und dann regnet es stark." }
+    - { it: Tutti corrono al bar., de: Alle rennen in die Bar. }
+    - { it: La mamma ride e compra un gelato per tutti., de: Die Mama lacht und kauft ein Eis für alle. }
+  questions:
+    - q: In welchem Monat spielt die Geschichte?
+      options:
+        - Im August
+        - Im April
+        - Im Dezember
+    - q: Warum hat der Vater keinen Schirm dabei?
+      options:
+        - Er glaubt, dass es im August nie regnet.
+        - Er findet ihn nicht.
+        - Er mag Regen.
+    - q: Was macht die Mutter am Ende?
+      options:
+        - Sie kauft Eis für alle.
+        - Sie fährt nach Hause.
+        - Sie schläft ein.

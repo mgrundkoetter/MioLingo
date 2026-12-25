@@ -1,4 +1,4 @@
-import { units, type Lesson } from '../content'
+import { units, type Lesson, type Unit } from '../content'
 import { addDays, type Day } from '../core/dates'
 import type { Progress } from '../core/progress'
 import { dueItems, nextLesson, type SessionMode } from '../core/session'
@@ -34,9 +34,32 @@ function dueText(due: number) {
   return due === 1 ? '1 Wiederholung fällig' : `${due} Wiederholungen fällig`
 }
 
+const STAGES = ['Stufe 1, Auffrischen', 'Stufe 2, Alltag', 'Stufe 3, Erzählen', 'Stufe 4, Vertiefen']
+
+const Wall = ({ units, progress }: { units: Unit[]; progress: Progress }) => (
+  <ul className="wall">
+    {units.map((unit) => {
+      const done = unit.lessons.filter((l) => progress.lessons[l.id]).length
+      return (
+        <li key={unit.id}>
+          <a href={`#/einheit/${unit.id}`}>
+            <Panel unit={unit} progress={progress} />
+            <span className="caption">
+              <span className="strong">{unit.title}</span>
+              <span className="small">{done === unit.lessons.length ? 'Fertig' : `${done} von ${unit.lessons.length}`}</span>
+            </span>
+          </a>
+        </li>
+      )
+    })}
+  </ul>
+)
+
 export function HomeView({ progress, today, onStart, onUpdate }: Props) {
   const due = dueItems(units, progress, today).length
   const lesson = nextLesson(units, progress)
+  const stage = units.find((u) => u.id === lesson?.unitId)?.stage ?? units.at(-1)!.stage
+  const otherStages = [...new Set(units.map((u) => u.stage))].filter((s) => s !== stage)
   const started = Object.keys(progress.cards).length > 0
 
   return (
@@ -109,22 +132,14 @@ export function HomeView({ progress, today, onStart, onUpdate }: Props) {
 
       <section>
         <h2>Deine Wand</h2>
-        <ul className="wall">
-          {units.map((unit) => {
-            const done = unit.lessons.filter((l) => progress.lessons[l.id]).length
-            return (
-              <li key={unit.id}>
-                <a href={`#/einheit/${unit.id}`}>
-                  <Panel unit={unit} progress={progress} />
-                  <span className="caption">
-                    <span className="strong">{unit.title}</span>
-                    <span className="small">{done === unit.lessons.length ? 'Fertig' : `${done} von ${unit.lessons.length}`}</span>
-                  </span>
-                </a>
-              </li>
-            )
-          })}
-        </ul>
+        <p className="small">{STAGES[stage - 1]}</p>
+        <Wall units={units.filter((u) => u.stage === stage)} progress={progress} />
+        {otherStages.map((s) => (
+          <details key={s}>
+            <summary>{STAGES[s - 1]}</summary>
+            <Wall units={units.filter((u) => u.stage === s)} progress={progress} />
+          </details>
+        ))}
       </section>
     </main>
   )

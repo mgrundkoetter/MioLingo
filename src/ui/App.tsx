@@ -1,11 +1,12 @@
 import { useEffect, useState } from 'react'
 import { useRegisterSW } from 'virtual:pwa-register/react'
-import { units } from '../content'
+import { unitAudio, units } from '../content'
 import { toDay } from '../core/dates'
-import { finishSession, grade } from '../core/progress'
+import { finishSession, grade, PASS_RATE, skipUnit } from '../core/progress'
 import { seeded } from '../core/random'
-import { buildSession, type Session, type SessionMode } from '../core/session'
-import { stopAudio, unlockAudio } from '../platform/audio'
+import { answered, firstTry, type Run } from '../core/run'
+import { buildSession, unitsToKeep, type Session, type SessionMode } from '../core/session'
+import { keepAudio, stopAudio, unlockAudio } from '../platform/audio'
 import { keepStorage, loadProgress, saveProgress } from '../platform/storage'
 import { DoneView, type Result } from './DoneView'
 import { HomeView } from './HomeView'
@@ -25,6 +26,23 @@ export function App() {
 
   useEffect(() => saveProgress(progress), [progress])
 
+  const kept = unitsToKeep(units, progress)
+    .map((u) => u.id)
+    .join()
+  useEffect(() => {
+    const ids = kept.split(',')
+    keepAudio(units.filter((u) => ids.includes(u.id)).flatMap(unitAudio)).catch(() => {})
+  }, [kept])
+
+  const finish = (run: Run, { lesson, scene, test }: Session) => {
+    const day = toDay(new Date())
+    const passed = test && firstTry(run) >= PASS_RATE * answered(run)
+    const finished = [lesson, scene].flatMap((part) => part?.id ?? [])
+    setProgress((p) => (test && passed ? skipUnit(p, test, run.results, day) : finishSession(p, finished, day)))
+    setSession(undefined)
+    setResult({ run, session: { steps: [], lesson, scene, test }, newLesson: lesson && !progress.lessons[lesson.id] ? lesson : undefined, passed })
+  }
+
   const start = (mode: SessionMode) => {
     unlockAudio()
     keepStorage()
@@ -36,16 +54,12 @@ export function App() {
     return (
       <SessionView
         session={session}
-        onGrade={(id, correct) => setProgress((p) => grade(p, id, correct, toDay(new Date())))}
+        onGrade={(id, correct) => !session.test && setProgress((p) => grade(p, id, correct, toDay(new Date())))}
         onQuit={() => {
           stopAudio()
           setSession(undefined)
         }}
-        onFinish={(run) => {
-          setProgress((p) => finishSession(p, session.lesson?.id, toDay(new Date())))
-          setSession(undefined)
-          setResult({ run, newLesson: session.lesson && !progress.lessons[session.lesson.id] ? session.lesson : undefined })
-        }}
+        onFinish={(run) => finish(run, session)}
       />
     )
   }
@@ -55,7 +69,7 @@ export function App() {
   }
 
   const unit = units.find((u) => hash === `#/einheit/${u.id}`)
-  if (unit) return <UnitView unit={unit} progress={progress} onStart={(lessonId) => start({ kind: 'lesson', lessonId })} />
+  if (unit) return <UnitView unit={unit} progress={progress} onStart={start} />
   if (hash === '#/spracherkennung') return <RecognitionTest />
   if (hash === '#/einstellungen') return <SettingsView progress={progress} today={today} onReplace={setProgress} />
 

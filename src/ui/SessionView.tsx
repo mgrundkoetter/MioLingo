@@ -1,15 +1,17 @@
 import { useEffect, useState } from 'react'
 import type { Verdict } from '../core/answer'
-import { advance, newResults, startRun, stepItemIds, type Run } from '../core/run'
+import { advance, newResults, startRun, stepAudio, type Run } from '../core/run'
 import type { Session } from '../core/session'
 import { playAudio, preloadAudio, stopAudio } from '../platform/audio'
 import { Player } from './controls'
 import { Mixed, RuleBody } from './RuleBody'
+import { DialogStep } from './steps/DialogStep'
 import { ExplainStep } from './steps/ExplainStep'
 import { GapStep } from './steps/GapStep'
 import { IntroStep } from './steps/IntroStep'
 import { PairsStep } from './steps/PairsStep'
 import { SpeakStep } from './steps/SpeakStep'
+import { StoryStep } from './steps/StoryStep'
 import { TilesStep } from './steps/TilesStep'
 import { TypeStep } from './steps/TypeStep'
 
@@ -29,12 +31,15 @@ const HINTS: Record<Verdict, string> = {
 }
 
 export function SessionView({ session, onGrade, onQuit, onFinish }: Props) {
-  const [run, setRun] = useState(() => startRun(session.steps))
+  const [run, setRun] = useState(() => startRun(session.steps, !session.test))
   const [turn, setTurn] = useState(0)
   const [verdict, setVerdict] = useState<Verdict>()
   const step = run.queue[0]!
 
-  useEffect(() => preloadAudio(session.steps.flatMap(stepItemIds)), [session])
+  useEffect(() => {
+    window.scrollTo(0, 0)
+    preloadAudio(session.steps.flatMap(stepAudio))
+  }, [session])
 
   const next = (results: Record<string, boolean>) => {
     stopAudio()
@@ -58,6 +63,10 @@ export function SessionView({ session, onGrade, onQuit, onFinish }: Props) {
         return <IntroStep items={step.items} onDone={() => next({})} />
       case 'explain':
         return <ExplainStep rule={step.rule} onDone={() => next({})} />
+      case 'dialog':
+        return <DialogStep scene={step.scene} onDone={() => next({})} />
+      case 'story':
+        return <StoryStep scene={step.scene} onDone={() => next({})} />
       case 'pairs':
         return <PairsStep items={step.items} graded={step.graded} onDone={next} />
       case 'speak':
@@ -67,11 +76,11 @@ export function SessionView({ session, onGrade, onQuit, onFinish }: Props) {
       case 'gap':
         return <GapStep step={step} checked={!!verdict} onCheck={check(step.item.id)} />
       case 'type':
-        return <TypeStep item={step.item} checked={!!verdict} onCheck={check(step.item.id)} />
+        return <TypeStep item={step.item} prompt={step.prompt} checked={!!verdict} onCheck={check(step.item.id)} />
     }
   }
 
-  const listening = step.type === 'type' || (step.type === 'tiles' && step.prompt === 'audio')
+  const listening = (step.type === 'type' || step.type === 'tiles') && step.prompt === 'audio'
 
   return (
     <main className="session">
@@ -125,6 +134,11 @@ export function SessionView({ session, onGrade, onQuit, onFinish }: Props) {
           >
             Weiter
           </button>
+          {verdict === 'wrong' && step.type === 'type' && step.prompt === 'text' && (
+            <button className="link" onClick={() => next({ [step.item.id]: true })}>
+              Meine Antwort war auch richtig
+            </button>
+          )}
         </section>
       )}
     </main>

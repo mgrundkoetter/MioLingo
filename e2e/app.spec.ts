@@ -4,7 +4,7 @@ import { parse } from 'yaml'
 import { tokens } from '../src/core/answer'
 import type { UnitSource } from '../src/content/schema'
 
-const units = readdirSync('content/units').map((f) => parse(readFileSync(`content/units/${f}`, 'utf8')) as UnitSource)
+const units = readdirSync('content/units').sort().map((f) => parse(readFileSync(`content/units/${f}`, 'utf8')) as UnitSource)
 const words = units.flatMap((u) => u.lessons).flatMap((l) => l.words)
 const sentences = units.flatMap((u) => u.lessons).flatMap((l) => l.sentences)
 
@@ -13,7 +13,8 @@ const button = (page: Page, name: string) => page.getByRole('button', { name, ex
 async function solvePairs(page: Page) {
   for (const text of await page.locator('.column[lang=it] button').allTextContents()) {
     await button(page, text).click()
-    await button(page, words.find((w) => w.it === text)!.de).click()
+    const shown = await page.locator('.column:not([lang=it]) button').allTextContents()
+    await button(page, words.find((w) => w.it === text && shown.includes(w.de))!.de).click()
   }
   await button(page, 'Weiter').click()
 }
@@ -23,9 +24,10 @@ async function solveTiles(page: Page) {
   const lower = pool.map((t) => t.toLowerCase())
   const prompt = page.locator('.prompt .phrase')
   const german = (await prompt.count()) ? await prompt.textContent() : undefined
-  const sentence = sentences.find(
-    (s) => (german ? s.de === german : true) && tokens(s.it).every((t) => lower.includes(t.toLowerCase())),
-  )!
+  const [sentence] = sentences
+    .filter((s) => (german ? s.de === german : true) && tokens(s.it).every((t) => lower.includes(t.toLowerCase())))
+    .toSorted((a, b) => tokens(b.it).length - tokens(a.it).length)
+  if (!sentence) throw new Error(`Keine Lösung für ${german ?? pool.join(' ')}`)
   for (const token of tokens(sentence.it)) {
     await page.locator('.pool button:enabled').filter({ hasText: new RegExp(`^${token}$`, 'i') }).first().click()
   }
@@ -183,13 +185,20 @@ test('fremde Datei wird als Backup abgelehnt', async ({ page }) => {
 test('alles Nötige liegt für die Nutzung ohne Internet bereit', async ({ page }) => {
   await page.goto('')
   await page.evaluate(() => navigator.serviceWorker.ready.then(() => undefined))
-  const cached = await page.evaluate(async () => {
-    const names = await caches.keys()
-    const keys = await Promise.all(names.map(async (n) => (await caches.open(n)).keys()))
-    return keys.flat().map((r) => new URL(r.url).pathname)
-  })
-  expect(cached).toContain('/MioLingo/index.html')
-  expect(cached.filter((path) => path.endsWith('.mp3'))).toHaveLength(words.length + sentences.length)
+  const cached = () =>
+    page.evaluate(async () => {
+      const names = await caches.keys()
+      const keys = await Promise.all(names.map(async (n) => (await caches.open(n)).keys()))
+      return keys.flat().map((r) => new URL(r.url).pathname)
+    })
+  expect(await cached()).toContain('/MioLingo/index.html')
+
+  const clips = units.slice(0, 2).flatMap((u) => [
+    ...u.lessons.flatMap((l) => [...l.words, ...l.sentences]),
+    ...u.dialog.turns,
+    ...u.story.lines,
+  ])
+  await expect.poll(async () => (await cached()).filter((path) => path.endsWith('.mp3')).length, { timeout: 15_000 }).toBe(clips.length)
 })
 
 test('eigene Aufnahme beim Nachsprechen', async ({ page }) => {
@@ -272,4 +281,85 @@ test('Regel vor der Übung und Begründung danach', async ({ page }) => {
   await expect(page.locator('.why')).toHaveText(sentence.why!.replaceAll('*', ''))
   await page.locator('.feedback summary').click()
   await expect(page.locator('.feedback .examples')).toBeVisible()
+})
+
+const finishedUnit = (id: string) => ({
+  ...stored,
+  lessons: Object.fromEntries([1, 2, 3, 4, 5].map((n) => [`${id}/${n}`, '2020-01-01'])),
+})
+const seedWith = (page: Page, progress: unknown) =>
+  page.addInitScript((json) => localStorage.setItem('miolingo.progress', json), JSON.stringify(progress))
+
+test('Dialog mit falscher und richtigen Antworten', async ({ page }) => {
+  await seedWith(page, finishedUnit('al-bar'))
+  await page.goto('#/einheit/al-bar')
+  await page.getByRole('button', { name: /Dialog/ }).click()
+
+  const choices = units.find((u) => u.id === 'al-bar')!.dialog.turns.flatMap((t) => ('options' in t ? [t.options] : []))
+  await button(page, choices[0]![1]!).click()
+  await expect(page.getByText('Das passt hier nicht')).toBeVisible()
+  await expect(button(page, choices[0]![1]!)).toBeDisabled()
+  for (const [right] of choices) {
+    await button(page, right!).click()
+    await button(page, 'Weiter').click()
+  }
+  if (await button(page, 'Weiter').count()) await button(page, 'Weiter').click()
+  await expect(page.getByText('ein ganzes Gespräch')).toBeVisible()
+  await button(page, 'Fertig').click()
+  await expect(page.getByRole('button', { name: /Dialog geschafft/ })).toBeVisible()
+})
+
+test('Hörgeschichte mit Fragen', async ({ page }) => {
+  await seedWith(page, finishedUnit('al-bar'))
+  await page.goto('#/einheit/al-bar')
+  await page.getByRole('button', { name: /Hörgeschichte/ }).click()
+  await expect(button(page, 'Zu den Fragen')).toBeDisabled()
+  await button(page, 'Text zeigen').click()
+  await button(page, 'Zu den Fragen').click()
+  for (const { options } of units.find((u) => u.id === 'al-bar')!.story.questions) {
+    await button(page, options[0]!).click()
+    await expect(page.getByText('Richtig verstanden')).toBeVisible()
+    await button(page, 'Weiter').click()
+  }
+  await button(page, 'Fertig').click()
+  await expect(page.getByText('eine ganze Geschichte')).toBeVisible()
+})
+
+test('Einheit nach bestandenem Test überspringen', async ({ page }) => {
+  await page.goto('#/einheit/famiglia')
+  await button(page, 'Kann ich schon').click()
+  while (await solveStep(page));
+  await expect(page.getByText('Du kannst „Familie“ überspringen')).toBeVisible()
+  await button(page, 'Fertig').click()
+  await expect(button(page, 'Kann ich schon')).toHaveCount(0)
+})
+
+test('nicht bestandener Test lässt den Lernstand unverändert', async ({ page }) => {
+  await page.goto('#/einheit/famiglia')
+  await button(page, 'Kann ich schon').click()
+  await solvePairs(page)
+  await solvePairs(page)
+  while (await button(page, 'Prüfen').count()) {
+    const pool = page.locator('.pool button:enabled')
+    if (await pool.count()) await pool.first().click()
+    else {
+      const german = await page.locator('.prompt p').last().textContent()
+      await button(page, sentences.find((s) => s.de === german)!.gap![1]!).click()
+    }
+    await button(page, 'Prüfen').click()
+    await button(page, 'Weiter').click()
+  }
+  await expect(page.getByText('sitzt noch nicht ganz')).toBeVisible()
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('miolingo.progress')!).cards)).toEqual({})
+})
+
+test('freie Übersetzung lässt sich selbst als richtig werten', async ({ page }) => {
+  await seedWith(page, { ...stored, cards: { 'al-bar.s01': { level: 4, due: '2020-01-01' } } })
+  await page.goto('')
+  await button(page, 'Nur wiederholen').click()
+  await expect(page.locator('h1')).toHaveText('Schreib es auf Italienisch')
+  await page.getByLabel('Deine Antwort').fill('non lo so')
+  await button(page, 'Prüfen').click()
+  await button(page, 'Meine Antwort war auch richtig').click()
+  await expect(page.getByText('1 von 1 Wörtern und Sätzen')).toBeVisible()
 })

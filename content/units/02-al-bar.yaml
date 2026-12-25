@@ -1,6 +1,7 @@
 id: al-bar
 title: In der Bar
 subtitle: Bestellen, bezahlen, höflich bleiben
+stage: 1
 lessons:
   - rule:
       id: vorrei
@@ -19,10 +20,10 @@ lessons:
       - { id: vorrei, it: "vorrei", de: "ich hätte gern" }
       - { id: per-favore, it: "per favore", de: "bitte (beim Fragen)" }
     sentences:
-      - { id: s01, it: "Vorrei un caffè, per favore.", de: "Ich hätte gern einen Kaffee, bitte.", alt: ["Per favore, vorrei un caffè."], gap: [un, una, uno], why: "*Caffè* ist männlich, also *un*.", rule: un-una }
-      - { id: s02, it: "Un cornetto e un cappuccino.", de: "Ein Hörnchen und einen Cappuccino.", alt: ["Un cappuccino e un cornetto."] }
+      - { id: s01, it: "Vorrei un caffè, per favore.", de: "Ich hätte gern einen Kaffee, bitte.", alt: [ "Per favore, vorrei un caffè." ], gap: [ un, una, uno ], why: "*Caffè* ist männlich, also *un*.", rule: un-una }
+      - { id: s02, it: "Un cornetto e un cappuccino.", de: "Ein Hörnchen und einen Cappuccino.", alt: [ "Un cappuccino e un cornetto." ] }
       - { id: s03, it: "Vorrei un bicchiere d'acqua.", de: "Ich hätte gern ein Glas Wasser." }
-      - { id: s04, it: "Prendi un caffè?", de: "Nimmst du einen Kaffee?", gap: [Prendi, Prendo, Prende], why: "Gefragt wird „du“, also endet das Verb auf -i." }
+      - { id: s04, it: "Prendi un caffè?", de: "Nimmst du einen Kaffee?", gap: [ Prendi, Prendo, Prende ], why: "Gefragt wird „du“, also endet das Verb auf -i." }
       - { id: s05, it: "Sì, volentieri!", de: "Ja, gern!" }
       - { id: s06, it: "Il caffè è molto buono.", de: "Der Kaffee ist sehr gut." }
   - rule:
@@ -44,12 +45,12 @@ lessons:
       - { id: lo-zucchero, it: "lo zucchero", de: "der Zucker" }
       - { id: bere, it: "bere", de: "trinken" }
     sentences:
-      - { id: s07, it: "Cosa bevi?", de: "Was trinkst du?", gap: [bevi, bevo, beve], why: "Gefragt wird „du“, also endet das Verb auf -i." }
-      - { id: s08, it: "Bevo una birra.", de: "Ich trinke ein Bier.", gap: [una, un, uno], why: "*Birra* ist weiblich, also *una*.", rule: un-una }
+      - { id: s07, it: "Cosa bevi?", de: "Was trinkst du?", gap: [ bevi, bevo, beve ], why: "Gefragt wird „du“, also endet das Verb auf -i.", alt: [ Che cosa bevi? ] }
+      - { id: s08, it: "Bevo una birra.", de: "Ich trinke ein Bier.", gap: [ una, un, uno ], why: "*Birra* ist weiblich, also *una*.", rule: un-una }
       - { id: s09, it: "Il caffè è senza zucchero.", de: "Der Kaffee ist ohne Zucker." }
-      - { id: s10, it: "Vorrei un tè con latte.", de: "Ich hätte gern einen Tee mit Milch." }
+      - { id: s10, it: "Vorrei un tè con latte.", de: "Ich hätte gern einen Tee mit Milch.", alt: [ Vorrei un tè al latte., Vorrei un tè con il latte. ] }
       - { id: s11, it: "Il vino rosso è buono.", de: "Der Rotwein ist gut." }
-      - { id: s12, it: "Dov'è lo zucchero?", de: "Wo ist der Zucker?", gap: [lo, il, la], why: "Vor z steht *lo*.", rule: artikel }
+      - { id: s12, it: "Dov'è lo zucchero?", de: "Wo ist der Zucker?", gap: [ lo, il, la ], why: "Vor z steht *lo*.", rule: artikel }
   - rule:
       id: avere
       title: "haben: avere"
@@ -71,12 +72,12 @@ lessons:
       - { id: il-pane, it: "il pane", de: "das Brot" }
       - { id: la-fame, it: "la fame", de: "der Hunger" }
     sentences:
-      - { id: s13, it: "Ho fame.", de: "Ich habe Hunger.", gap: [Ho, Hai, Ha], why: "„Ich habe“ heißt *ho*.", rule: avere }
-      - { id: s14, it: "Hai sete?", de: "Hast du Durst?", gap: [Hai, Ho, Ha], why: "„Du hast“ heißt *hai*.", rule: avere }
-      - { id: s15, it: "Mangio un panino con formaggio.", de: "Ich esse ein Brötchen mit Käse." }
-      - { id: s16, it: "Cosa mangiate?", de: "Was esst ihr?", gap: [mangiate, mangiamo, mangiano], why: "Bei „ihr“ endet das Verb auf -ate.", rule: verben-are }
+      - { id: s13, it: "Ho fame.", de: "Ich habe Hunger.", gap: [ Ho, Hai, Ha ], why: "„Ich habe“ heißt *ho*.", rule: avere }
+      - { id: s14, it: "Hai sete?", de: "Hast du Durst?", gap: [ Hai, Ho, Ha ], why: "„Du hast“ heißt *hai*.", rule: avere }
+      - { id: s15, it: "Mangio un panino con formaggio.", de: "Ich esse ein Brötchen mit Käse.", alt: [ Vorrei un panino al formaggio., Vorrei un panino con il formaggio. ] }
+      - { id: s16, it: "Cosa mangiate?", de: "Was esst ihr?", gap: [ mangiate, mangiamo, mangiano ], why: "Bei „ihr“ endet das Verb auf -ate.", rule: verben-are, alt: [ Che cosa mangiate? ] }
       - { id: s17, it: "Il pane è fresco.", de: "Das Brot ist frisch." }
-      - { id: s18, it: "Noi mangiamo una pizza.", de: "Wir essen eine Pizza.", alt: ["Mangiamo una pizza."] }
+      - { id: s18, it: "Noi mangiamo una pizza.", de: "Wir essen eine Pizza.", alt: [ "Mangiamo una pizza." ] }
   - rule:
       id: potere
       title: "Können: posso, puoi, può"
@@ -94,12 +95,12 @@ lessons:
       - { id: caro, it: "caro", de: "teuer" }
       - { id: la-carta, it: "la carta", de: "die Karte" }
     sentences:
-      - { id: s19, it: "Il conto, per favore.", de: "Die Rechnung, bitte.", alt: ["Per favore, il conto."] }
+      - { id: s19, it: "Il conto, per favore.", de: "Die Rechnung, bitte.", alt: [ "Per favore, il conto." ] }
       - { id: s20, it: "Quanto costa?", de: "Wie viel kostet das?" }
-      - { id: s21, it: "Posso pagare con la carta?", de: "Kann ich mit Karte bezahlen?", gap: [Posso, Puoi, Può], why: "„Kann ich“ heißt *posso*.", rule: potere }
+      - { id: s21, it: "Posso pagare con la carta?", de: "Kann ich mit Karte bezahlen?", gap: [ Posso, Puoi, Può ], why: "„Kann ich“ heißt *posso*.", rule: potere, alt: [ Posso pagare con carta? ] }
       - { id: s22, it: "Costa tre euro.", de: "Das kostet drei Euro." }
       - { id: s23, it: "È troppo caro.", de: "Das ist zu teuer." }
-      - { id: s24, it: "La birra è molto cara.", de: "Das Bier ist sehr teuer.", gap: [cara, caro, cari], why: "*Birra* ist weiblich, also *cara*.", rule: geschlecht }
+      - { id: s24, it: "La birra è molto cara.", de: "Das Bier ist sehr teuer.", gap: [ cara, caro, cari ], why: "*Birra* ist weiblich, also *cara*.", rule: geschlecht }
   - rule:
       id: piacere
       title: "Mögen: mi piace"
@@ -118,9 +119,85 @@ lessons:
       - { id: caldo, it: "caldo", de: "warm, heiß" }
       - { id: freddo, it: "freddo", de: "kalt" }
     sentences:
-      - { id: s25, it: "Un tavolo per due, per favore.", de: "Einen Tisch für zwei, bitte.", alt: ["Per favore, un tavolo per due."] }
-      - { id: s26, it: "Il cameriere è gentile.", de: "Der Kellner ist nett." }
-      - { id: s27, it: "Mi piace il gelato.", de: "Ich mag Eis.", alt: ["Il gelato mi piace."], gap: [piace, piaci, piacciono], why: "Das Eis ist eine Sache, also *piace*.", rule: piacere }
-      - { id: s28, it: "L'acqua è fredda.", de: "Das Wasser ist kalt.", gap: [fredda, freddo, freddi], why: "*Acqua* ist weiblich, also *fredda*.", rule: geschlecht }
+      - { id: s25, it: "Un tavolo per due, per favore.", de: "Einen Tisch für zwei, bitte.", alt: [ "Per favore, un tavolo per due." ] }
+      - { id: s26, it: "Il cameriere è gentile.", de: "Der Kellner ist nett.", alt: [ Il cameriere è simpatico. ] }
+      - { id: s27, it: "Mi piace il gelato.", de: "Ich mag Eis.", alt: [ "Il gelato mi piace." ], gap: [ piace, piaci, piacciono ], why: "Das Eis ist eine Sache, also *piace*.", rule: piacere }
+      - { id: s28, it: "L'acqua è fredda.", de: "Das Wasser ist kalt.", gap: [ fredda, freddo, freddi ], why: "*Acqua* ist weiblich, also *fredda*.", rule: geschlecht }
       - { id: s29, it: "Il caffè è ancora caldo.", de: "Der Kaffee ist noch heiß." }
       - { id: s30, it: "Prendo un gelato al limone.", de: "Ich nehme ein Zitroneneis." }
+
+dialog:
+  title: Frühstück in der Bar
+  setting: Du stehst morgens am Tresen einer Bar in Neapel.
+  partner: marco
+  turns:
+    - it: Buongiorno! Cosa prende?
+      de: Guten Morgen! Was nehmen Sie?
+    - options:
+        - Vorrei un cappuccino, per favore.
+        - Il cappuccino è freddo.
+        - Non ho sete.
+      de: Ich hätte gern einen Cappuccino, bitte.
+      why: Der Barista möchte wissen, was du bestellst.
+    - it: Subito. Qualcosa da mangiare?
+      de: Sofort. Etwas zu essen?
+    - options:
+        - Sì, un cornetto.
+        - Sì, una birra.
+        - Sì, con la carta.
+      de: Ja, ein Hörnchen.
+      why: "*Da mangiare* heißt „zu essen“."
+    - it: Con la crema o con la marmellata?
+      de: Mit Creme oder mit Marmelade?
+    - options:
+        - Con la crema, grazie.
+        - Senza zucchero, grazie.
+        - Molto buono, grazie.
+      de: Mit Creme, danke.
+      why: Er lässt dir die Wahl zwischen zwei Füllungen.
+    - it: Ecco a Lei. Buon appetito!
+      de: Bitte schön. Guten Appetit!
+    - options:
+        - Grazie! Quanto costa?
+        - Grazie! Come stai?
+        - Grazie! Dove abiti?
+      de: Danke! Was kostet das?
+      why: Zum Schluss fragst du nach dem Preis.
+    - it: Tre euro e venti.
+      de: Drei Euro zwanzig.
+    - options:
+        - Posso pagare con la carta?
+        - Posso mangiare la carta?
+        - Posso avere fame?
+      de: Kann ich mit Karte bezahlen?
+      why: "*Pagare con la carta* heißt „mit Karte bezahlen“."
+    - it: Certo, nessun problema.
+      de: Natürlich, kein Problem.
+
+story:
+  title: Il caffè di Paolo
+  lines:
+    - { it: Paolo beve sempre un caffè al bar., de: Paolo trinkt immer einen Kaffee in der Bar. }
+    - { it: Oggi il bar è pieno., de: Heute ist die Bar voll. }
+    - { it: "Buongiorno, un caffè senza zucchero, per favore.", de: "Guten Morgen, einen Kaffee ohne Zucker, bitte.", voice: marco }
+    - { it: Il cameriere è nuovo e non capisce bene., de: Der Kellner ist neu und versteht nicht richtig. }
+    - { it: Paolo prende il caffè e beve., de: Paolo nimmt den Kaffee und trinkt. }
+    - { it: Ma quanto zucchero c'è?, de: Aber wie viel Zucker ist da drin?, voice: marco }
+    - { it: "Mi dispiace, signore! Questo è per Lei.", de: "Tut mir leid, mein Herr! Dieser hier ist für Sie." }
+    - { it: E oggi Lei non paga., de: Und heute bezahlen Sie nicht. }
+  questions:
+    - q: Wie möchte Paolo seinen Kaffee?
+      options:
+        - Ohne Zucker
+        - Mit Milch
+        - Mit viel Zucker
+    - q: Was geht schief?
+      options:
+        - Der Kaffee ist süß.
+        - Der Kaffee ist kalt.
+        - Die Bar ist geschlossen.
+    - q: Wie macht der Kellner es wieder gut?
+      options:
+        - Paolo muss nicht bezahlen.
+        - Paolo bekommt ein Hörnchen.
+        - Paolo bekommt einen Tisch.

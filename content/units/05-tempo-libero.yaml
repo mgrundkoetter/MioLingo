@@ -1,0 +1,323 @@
+id: tempo-libero
+title: Freizeit und Hobbys
+subtitle: Über Vorlieben und Pläne sprechen
+stage: 1
+
+lessons:
+  - rule:
+      id: verben-ere
+      title: Verben auf -ere
+      text:
+        - "Verben auf -ere kennst du fast schon. Für „ich“ und „du“ enden sie wie die auf -are: -o und -i."
+        - "Neu sind er oder sie mit -e, „ihr“ mit -ete und „sie“ in der Mehrzahl mit -ono."
+      examples:
+        - { it: leggo, de: ich lese }
+        - { it: leggi, de: du liest }
+        - { it: legge, de: "er, sie liest" }
+        - { it: leggiamo, de: wir lesen }
+        - { it: leggete, de: ihr lest }
+        - { it: leggono, de: sie lesen }
+      note: "*Parla* mit -a, *legge* mit -e. Der Vokal der Grundform verrät es."
+    words:
+      - { id: leggere, it: leggere, de: lesen }
+      - { id: scrivere, it: scrivere, de: schreiben }
+      - { id: il-libro, it: il libro, de: das Buch }
+      - { id: il-giornale, it: il giornale, de: die Zeitung }
+      - { id: vedere, it: vedere, de: sehen }
+    sentences:
+      - id: s01
+        it: Leggo un libro.
+        de: Ich lese ein Buch.
+        gap: [ Leggo, Leggi, Legge ]
+        why: Bei „ich“ endet das Verb auf -o.
+        rule: verben-ere
+      - id: s02
+        it: Marta legge il giornale.
+        de: Marta liest die Zeitung.
+        gap: [ legge, legga, leggi ]
+        why: Verben auf -ere enden bei er und sie auf -e.
+        rule: verben-ere
+      - id: s03
+        it: Cosa scrivi?
+        de: Was schreibst du?
+        gap: [ scrivi, scrivo, scrive ]
+        why: Bei „du“ endet das Verb auf -i.
+        rule: verben-ere
+        alt: [ Che cosa scrivi? ]
+      - id: s04
+        it: Vedo spesso i miei amici.
+        de: Ich sehe oft meine Freunde.
+      - id: s05
+        it: I bambini leggono molto.
+        de: Die Kinder lesen viel.
+      - id: s06
+        it: Scrivo una lettera a mia madre.
+        de: Ich schreibe meiner Mutter einen Brief.
+
+  - rule:
+      id: verben-ire
+      title: Verben auf -ire
+      text:
+        - Die letzte Gruppe endet auf -ire. Die Endungen sind fast dieselben wie bei -ere.
+        - Einige schieben -isc- ein, zum Beispiel *capire* und *finire*. Bei „wir“ und „ihr“ fällt es wieder weg.
+      examples:
+        - { it: dormo, de: ich schlafe }
+        - { it: dorme, de: "er, sie schläft" }
+        - { it: capisco, de: ich verstehe }
+        - { it: capisce, de: "er, sie versteht" }
+        - { it: capiamo, de: wir verstehen }
+      note: Ob ein Verb -isc- braucht, sieht man ihm nicht an. Lern einfach die Ich-Form mit.
+    words:
+      - { id: dormire, it: dormire, de: schlafen }
+      - { id: finire, it: finire, de: beenden }
+      - { id: sentire, it: sentire, de: "hören, fühlen" }
+      - { id: la-musica, it: la musica, de: die Musik }
+      - { id: la-canzone, it: la canzone, de: das Lied }
+    sentences:
+      - id: s07
+        it: Dormi ancora?
+        de: Schläfst du noch?
+        gap: [ Dormi, Dormo, Dorme ]
+        why: Bei „du“ endet das Verb auf -i.
+        rule: verben-ire
+      - id: s08
+        it: Finisco di lavorare alle cinque.
+        de: Ich höre um fünf auf zu arbeiten.
+        gap: [ Finisco, Fino, Finisce ]
+        why: "*Finire* schiebt -isc- ein: *finisco*."
+        rule: verben-ire
+      - id: s09
+        it: Sento la musica.
+        de: Ich höre die Musik.
+        alt: [ Ascolto la musica., Ascolto musica. ]
+      - id: s10
+        it: Il film finisce tardi.
+        de: Der Film endet spät.
+        gap: [ finisce, finisco, finisci ]
+        why: Bei er, sie und es endet das Verb auf -e, hier mit -isc-.
+        rule: verben-ire
+      - id: s11
+        it: Questa canzone è molto bella.
+        de: Dieses Lied ist sehr schön.
+      - id: s12
+        it: Mio figlio dorme fino alle dieci.
+        de: Mein Sohn schläft bis zehn.
+
+  - rule:
+      id: piacere-tun
+      title: Etwas gern tun
+      text:
+        - Nach *mi piace* kann auch ein Verb stehen. Es bleibt in der Grundform, und *piace* ändert sich nicht.
+        - Bei mehreren Dingen sagst du *mi piacciono*.
+      examples:
+        - { it: Mi piace leggere., de: Ich lese gern. }
+        - { it: Ti piace ballare?, de: Tanzt du gern? }
+        - { it: Mi piacciono i film italiani., de: Ich mag italienische Filme. }
+      note: "Für „nicht gern“ setzt du *non* ganz an den Anfang: *Non mi piace correre.*"
+    words:
+      - { id: ballare, it: ballare, de: tanzen }
+      - { id: cantare, it: cantare, de: singen }
+      - { id: correre, it: correre, de: "laufen, rennen" }
+      - { id: il-film, it: il film, de: der Film }
+      - { id: viaggiare, it: viaggiare, de: reisen }
+    sentences:
+      - id: s13
+        it: Mi piace viaggiare.
+        de: Ich reise gern.
+        gap: [ piace, piacciono, piaccio ]
+        why: Vor einem Verb steht immer *piace*.
+        rule: piacere-tun
+      - id: s14
+        it: Ti piace ballare?
+        de: Tanzt du gern?
+      - id: s15
+        it: Non mi piace correre.
+        de: Ich laufe nicht gern.
+      - id: s16
+        it: Mi piacciono i film italiani.
+        de: Ich mag italienische Filme.
+        gap: [ piacciono, piace, piaci ]
+        why: Filme sind mehrere, also *piacciono*.
+        rule: piacere-tun
+      - id: s17
+        it: Mia sorella canta molto bene.
+        de: Meine Schwester singt sehr gut.
+      - id: s18
+        it: Vi piace la musica?
+        de: Mögt ihr Musik?
+        gap: [ piace, piacciono, piacete ]
+        why: Musik ist eine Sache, also *piace*.
+        rule: piacere-tun
+
+  - rule:
+      id: andare
+      title: "Gehen: andare"
+      text:
+        - "*Andare* ist unregelmäßig, du brauchst es aber ständig. Es heißt gehen und auch fahren."
+        - Gehst du etwas tun, steht *a* vor dem zweiten Verb.
+      examples:
+        - { it: vado, de: ich gehe }
+        - { it: vai, de: du gehst }
+        - { it: va, de: "er, sie geht" }
+        - { it: andiamo, de: wir gehen }
+        - { it: andate, de: ihr geht }
+        - { it: vanno, de: sie gehen }
+      note: "*Andiamo!* heißt auch „Los geht's!“."
+    words:
+      - { id: nuotare, it: nuotare, de: schwimmen }
+      - { id: il-mare, it: il mare, de: das Meer }
+      - { id: la-montagna, it: la montagna, de: der Berg }
+      - { id: la-palestra, it: la palestra, de: das Fitnessstudio }
+      - { id: spesso, it: spesso, de: oft }
+    sentences:
+      - id: s19
+        it: Vado spesso in palestra.
+        de: Ich gehe oft ins Fitnessstudio.
+        alt: [ Spesso vado in palestra. ]
+        gap: [ Vado, Vai, Ando ]
+        why: „Ich gehe“ heißt *vado*.
+        rule: andare
+      - id: s20
+        it: Andiamo a nuotare?
+        de: Gehen wir schwimmen?
+        gap: [ a, in, di ]
+        why: Vor dem zweiten Verb steht *a*.
+        rule: andare
+      - id: s21
+        it: Quest'estate vanno al mare.
+        de: Diesen Sommer fahren sie ans Meer.
+        alt: [ Vanno al mare quest'estate. ]
+        gap: [ vanno, vado, andate ]
+        why: „Sie fahren“ heißt *vanno*.
+        rule: andare
+      - id: s22
+        it: Dove vai stasera?
+        de: Wohin gehst du heute Abend?
+      - id: s23
+        it: Mi piace molto la montagna.
+        de: Ich mag die Berge sehr.
+        alt: [ Mi piacciono molto le montagne. ]
+      - id: s24
+        it: Mio padre va a lavorare in treno.
+        de: Mein Vater fährt mit dem Zug zur Arbeit.
+        alt: [ Mio padre va al lavoro in treno. ]
+
+  - rule:
+      id: spielen
+      title: Zwei Wörter für spielen
+      text:
+        - Spiele und Sport spielt man mit *giocare a*. Instrumente spielt man mit *suonare*, das eigentlich „klingen lassen“ heißt.
+        - Nach *giocare* verschmilzt *a* mit dem Artikel, oder er fällt weg.
+      examples:
+        - { it: giocare a calcio, de: Fußball spielen }
+        - { it: giocare a carte, de: Karten spielen }
+        - { it: suonare la chitarra, de: Gitarre spielen }
+      note: "*Suonare* ohne Instrument heißt auch „klingeln“."
+    words:
+      - { id: giocare, it: giocare, de: spielen }
+      - { id: il-calcio, it: il calcio, de: der Fußball }
+      - { id: suonare, it: suonare, de: ein Instrument spielen }
+      - { id: la-chitarra, it: la chitarra, de: die Gitarre }
+      - { id: la-partita, it: la partita, de: das Spiel }
+    sentences:
+      - id: s25
+        it: Gioco a calcio con gli amici.
+        de: Ich spiele mit Freunden Fußball.
+        gap: [ Gioco, Suono, Vado ]
+        why: Beim Sport sagt man *giocare*.
+        rule: spielen
+        alt: [ Gioco a calcio con amici., Gioco a calcio con i miei amici. ]
+      - id: s26
+        it: Marco suona la chitarra.
+        de: Marco spielt Gitarre.
+        gap: [ suona, gioca, suono ]
+        why: Bei Instrumenten sagt man *suonare*.
+        rule: spielen
+      - id: s27
+        it: Stasera guardiamo la partita.
+        de: Heute Abend schauen wir das Spiel.
+        alt: [ Guardiamo la partita stasera. ]
+      - id: s28
+        it: Giochiamo a carte?
+        de: Spielen wir Karten?
+      - id: s29
+        it: I bambini giocano in giardino.
+        de: Die Kinder spielen im Garten.
+        alt: [ I bambini giocano nel giardino. ]
+      - id: s30
+        it: Sai suonare la chitarra?
+        de: Kannst du Gitarre spielen?
+
+dialog:
+  title: Was machst du am Wochenende?
+  setting: Giulia plant ihr Wochenende und fragt dich nach deinem.
+  partner: giulia
+  turns:
+    - it: Ciao! Cosa fai questo fine settimana?
+      de: Hallo! Was machst du dieses Wochenende?
+    - options:
+        - Sabato vado al mare.
+        - Sabato è un giorno.
+        - Sabato sono le tre.
+      de: Am Samstag fahre ich ans Meer.
+      why: Sie fragt nach deinen Plänen.
+    - it: Che bello! Ti piace nuotare?
+      de: Wie schön! Schwimmst du gern?
+    - options:
+        - Sì, molto. E a te?
+        - Sì, è una canzone.
+        - Sì, leggo il giornale.
+      de: Ja, sehr. Und du?
+      why: Du antwortest und gibst die Frage zurück.
+    - it: Mi piace di più leggere. Leggo un libro molto bello.
+      de: Ich lese lieber. Ich lese ein sehr schönes Buch.
+    - options:
+        - Che libro è?
+        - Che lavoro fai?
+        - Che ore sono?
+      de: Was für ein Buch ist es?
+      why: Es geht gerade um ihr Buch.
+    - it: È una storia italiana. E domenica, giochiamo a carte?
+      de: Es ist eine italienische Geschichte. Und am Sonntag, spielen wir Karten?
+    - options:
+        - Volentieri! A che ora?
+        - Volentieri! Suono la chitarra.
+        - Volentieri! Dormo ancora.
+      de: Gern! Um wie viel Uhr?
+      why: Du nimmst die Einladung an und fragst nach der Zeit.
+    - it: Alle quattro, a casa mia.
+      de: Um vier, bei mir zu Hause.
+    - options:
+        - Perfetto, a domenica!
+        - Perfetto, buon viaggio!
+        - Perfetto, ho fame!
+      de: Perfekt, bis Sonntag!
+      why: Der Termin steht, du verabschiedest dich bis dahin.
+
+story:
+  title: La chitarra di Luca
+  lines:
+    - { it: Luca suona la chitarra da un mese., de: Luca spielt seit einem Monat Gitarre. }
+    - { it: "Suona la mattina, il pomeriggio e la sera.", de: "Er spielt morgens, nachmittags und abends." }
+    - { it: Ma conosce solo una canzone., de: Aber er kennt nur ein Lied. }
+    - { it: "La sua vicina, Marta, lavora di notte.", de: Seine Nachbarin Marta arbeitet nachts. }
+    - { it: La mattina vuole dormire., de: Morgens möchte sie schlafen. }
+    - { it: "Luca, ti piace leggere?", de: "Luca, liest du gern?" }
+    - { it: "Sì, perché?", de: "Ja, warum?", voice: marco }
+    - { it: Ecco dieci libri. Sono per te!, de: Hier sind zehn Bücher. Sie sind für dich! }
+  questions:
+    - q: Wie viele Lieder kann Luca spielen?
+      options:
+        - Eins
+        - Zehn
+        - Keins
+    - q: Warum stört Marta die Musik?
+      options:
+        - Sie arbeitet nachts und schläft morgens.
+        - Sie mag keine Gitarren.
+        - Sie übt selbst.
+    - q: Was schenkt sie ihm?
+      options:
+        - Bücher
+        - Eine Gitarre
+        - Eine Karte fürs Kino

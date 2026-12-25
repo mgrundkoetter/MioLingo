@@ -3,10 +3,10 @@ import { unitItems, units } from '../content'
 import { checkAnswer, compareWords, tokens } from './answer'
 import { addDays, toDay, weekOf } from './dates'
 import { nearestIndex } from './flow'
-import { emptyProgress, finishSession, grade, parseProgress, type Progress } from './progress'
+import { emptyProgress, finishSession, grade, parseProgress, skipUnit, type Progress } from './progress'
 import { seeded } from './random'
-import { advance, newResults, startRun } from './run'
-import { buildSession, dueItems, type Step } from './session'
+import { advance, answered, firstTry, newResults, startRun } from './run'
+import { buildSession, dueItems, openScenes, unitsToKeep, type Step } from './session'
 import { isSecure, MAX_LEVEL, review } from './srs'
 import { streak } from './streak'
 
@@ -142,7 +142,7 @@ describe('buildSession', () => {
     }
   })
   it('stellt Wiederholungen vor die nächste Lektion', () => {
-    const progress = finishSession(learned(11), 'conoscersi/1', addDays(today, -1))
+    const progress = finishSession(learned(11), ['conoscersi/1'], addDays(today, -1))
     const { steps, lesson } = build(progress, { kind: 'daily' })
     expect(lesson?.id).toBe('conoscersi/2')
     expect(types(steps).indexOf('intro')).toBeGreaterThan(0)
@@ -175,6 +175,31 @@ describe('buildSession', () => {
       }
     }
   })
+  it('übersetzt gut bekannte Sätze frei', () => {
+    const progress = emptyProgress()
+    for (const s of units[0]!.lessons.flatMap((l) => l.sentences)) progress.cards[s.id] = { level: 5, due: today }
+    const { steps } = build(progress, { kind: 'review' })
+    expect(types(steps)).not.toContain('tiles')
+    expect(steps.some((s) => s.type === 'type' && s.prompt === 'text')).toBe(true)
+  })
+  it('öffnet Dialog und Geschichte mit dem Fortschritt und bietet sie einmal an', () => {
+    const [unit] = units
+    const after = (n: number) => finishSession(emptyProgress(), unit!.lessons.slice(0, n).map((l) => l.id), today)
+    expect([2, 3, 5].map((n) => openScenes(unit!, after(n)).length)).toEqual([0, 1, 2])
+    expect(types(build(after(3), { kind: 'daily' }).steps).at(-1)).toBe('dialog')
+    expect(types(build(finishSession(after(3), [unit!.dialog.id], today), { kind: 'daily' }).steps)).not.toContain('dialog')
+  })
+  it('prüft beim Überspringen Wörter und Sätze der Einheit', () => {
+    const { steps, test } = build(emptyProgress(), { kind: 'test', unitId: 'famiglia' })
+    expect(test?.id).toBe('famiglia')
+    expect(types(steps).filter((t) => t === 'pairs')).toHaveLength(2)
+    expect(steps).toHaveLength(12)
+  })
+  it('hält Begonnenes und die nächsten zwei Einheiten bereit', () => {
+    expect(unitsToKeep(units, emptyProgress())).toEqual(units.slice(0, 2))
+    const first = finishSession(emptyProgress(), units[0]!.lessons.map((l) => l.id), today)
+    expect(unitsToKeep(units, first)).toEqual(units.slice(0, 3))
+  })
   it('findet Fälliges nach Datum sortiert', () => {
     const progress = learned(3)
     progress.cards['conoscersi.piacere'] = { level: 1, due: '2026-12-01' }
@@ -190,25 +215,42 @@ describe('run', () => {
   it('stellt Fehler ans Ende und wertet nur den ersten Versuch', () => {
     let run = startRun(single)
     run = advance(run, { [id]: false })
-    expect(run).toMatchObject({ done: 0, total: 2, answered: 1, firstTry: 0 })
+    expect(run).toMatchObject({ done: 0, total: 2 })
+    expect([answered(run), firstTry(run)]).toEqual([1, 0])
     expect(run.queue[1]).toBe(single[0])
     expect(newResults(run, { [id]: true })).toEqual([])
   })
+  it('wiederholt im Test nichts', () => {
+    const run = advance(startRun(single, false), { [id]: false })
+    expect(run).toMatchObject({ done: 1, results: { [id]: false } })
+    expect(run.queue).toHaveLength(1)
+  })
   it('geht ohne Ergebnis weiter', () => {
-    expect(advance(startRun(single), {})).toMatchObject({ done: 1, answered: 0 })
+    expect(advance(startRun(single), {})).toMatchObject({ done: 1, results: {} })
   })
 })
 
 describe('progress', () => {
   it('übersteht Export und Import', () => {
-    const progress = finishSession(grade(emptyProgress(), 'conoscersi.ciao', true, today), 'conoscersi/1', today)
+    const progress = finishSession(grade(emptyProgress(), 'conoscersi.ciao', true, today), ['conoscersi/1'], today)
     expect(parseProgress(JSON.stringify(progress))).toEqual(progress)
+  })
+  it('verteilt die Kontrolle nach dem Überspringen und behält Bekanntes', () => {
+    const [unit] = units
+    const [known, missed] = unitItems(unit!)
+    const before = { ...emptyProgress(), cards: { [known!.id]: { level: 6, due: '2027-02-01' } } }
+    const after = skipUnit(before, unit!, { [missed!.id]: false }, today)
+    expect(after.cards[known!.id]).toEqual(before.cards[known!.id])
+    expect(after.cards[missed!.id]?.level).toBe(1)
+    expect(Object.keys(after.cards)).toHaveLength(unitItems(unit!).length)
+    expect(new Set(Object.values(after.cards).map((c) => c.due)).size).toBeGreaterThan(15)
+    expect(unit!.lessons.every((l) => after.lessons[l.id])).toBe(true)
   })
   it('lehnt fremde Dateien ab', () => {
     expect(() => parseProgress('{"foo":1}')).toThrow()
     expect(() => parseProgress('kein json')).toThrow()
   })
   it('zählt einen Tag nur einmal', () => {
-    expect(finishSession(finishSession(emptyProgress(), undefined, today), undefined, today).days).toEqual([today])
+    expect(finishSession(finishSession(emptyProgress(), [], today), [], today).days).toEqual([today])
   })
 })
