@@ -112,6 +112,8 @@ test('platzierte Wörter lassen sich verschieben und entfernen', async ({ page }
   while (await page.locator('.pool button:enabled').count()) await page.locator('.pool button:enabled').first().click()
   const before = await placed.allTextContents()
   const center = async (index: number) => {
+    // Nach dem Ablegen gleitet das Wort noch an seinen Platz.
+    await placed.nth(index).evaluate((chip) => Promise.all(chip.getAnimations().map((a) => a.finished)))
     const box = (await placed.nth(index).boundingBox())!
     return { x: box.x + box.width / 2, y: box.y + box.height / 2 }
   }

@@ -17,6 +17,7 @@ export function AnswerTiles({ tiles, chosen, disabled, onChange }: Props) {
   const box = useRef<HTMLDivElement>(null)
   const start = useRef<{ x: number; y: number }>(undefined)
   const dragged = useRef(false)
+  const latest = useRef<Drag>(undefined)
   const [drag, setDrag] = useState<Drag>()
 
   const chip = (tile: number) => box.current!.querySelector<HTMLElement>(`[data-tile="${tile}"]`)!
@@ -52,16 +53,18 @@ export function AnswerTiles({ tiles, chosen, disabled, onChange }: Props) {
   const onPointerMove = (tile: number) => (e: PointerEvent<HTMLElement>) => {
     if (!start.current) return
     const { clientX: x, clientY: y } = e
-    if (!drag && Math.hypot(x - start.current.x, y - start.current.y) < THRESHOLD) return
+    if (!latest.current && Math.hypot(x - start.current.x, y - start.current.y) < THRESHOLD) return
     dragged.current = true
     const rect = e.currentTarget.getBoundingClientRect()
-    const { grabX, grabY } = drag ?? { grabX: start.current.x - rect.left, grabY: start.current.y - rect.top }
-    setDrag({ tile, x, y, grabX, grabY, order: moveTo(chosen, tile, indexAt(tile, x - grabX, y - grabY)) })
+    const { grabX, grabY } = latest.current ?? { grabX: start.current.x - rect.left, grabY: start.current.y - rect.top }
+    latest.current = { tile, x, y, grabX, grabY, order: moveTo(chosen, tile, indexAt(tile, x - grabX, y - grabY)) }
+    setDrag(latest.current)
   }
 
   const onPointerEnd = () => {
     start.current = undefined
-    if (drag) onChange(drag.order)
+    if (latest.current) onChange(latest.current.order)
+    latest.current = undefined
     setDrag(undefined)
   }
 
