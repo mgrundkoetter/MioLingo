@@ -1,0 +1,184 @@
+import { describe, expect, it } from 'vitest'
+import { unitItems, units } from '../content'
+import { checkAnswer, tokens } from './answer'
+import { addDays, toDay, weekOf } from './dates'
+import { emptyProgress, finishSession, grade, parseProgress, type Progress } from './progress'
+import { seeded } from './random'
+import { advance, newResults, startRun } from './run'
+import { buildSession, dueItems, type Step } from './session'
+import { isSecure, MAX_LEVEL, review } from './srs'
+import { streak } from './streak'
+
+const today = '2026-12-25'
+
+describe('dates', () => {
+  it('rechnet über Monats- und Jahresgrenzen', () => {
+    expect(addDays('2026-12-31', 1)).toBe('2027-01-01')
+    expect(addDays('2028-03-01', -1)).toBe('2028-02-29')
+  })
+  it('nutzt die Ortszeit', () => {
+    expect(toDay(new Date(2026, 0, 5, 23, 59))).toBe('2026-01-05')
+  })
+  it('beginnt die Woche am Montag', () => {
+    expect(weekOf('2026-12-25')[0]).toBe('2026-12-21')
+    expect(weekOf('2026-12-27')[0]).toBe('2026-12-21')
+  })
+})
+
+describe('checkAnswer', () => {
+  it('ignoriert Großschreibung, Satzzeichen und typografische Apostrophe', () => {
+    expect(checkAnswer('l’acqua è fredda', ["L'acqua è fredda."])).toBe('correct')
+  })
+  it('meldet fehlende Akzente getrennt', () => {
+    expect(checkAnswer('la citta', ['la città'])).toBe('accent')
+    expect(checkAnswer('un po', ["un po'"])).toBe('accent')
+  })
+  it('akzeptiert Varianten', () => {
+    expect(checkAnswer('per favore il conto', ['Il conto, per favore.', 'Per favore, il conto.'])).toBe('correct')
+  })
+  it('erkennt falsche und leere Antworten', () => {
+    expect(checkAnswer('parla', ['parlo'])).toBe('wrong')
+    expect(checkAnswer('  ', ['parlo'])).toBe('wrong')
+  })
+  it('zerlegt Sätze ohne Satzzeichen', () => {
+    expect(tokens("Dov'è, scusa?")).toEqual(["Dov'è", 'scusa'])
+  })
+})
+
+describe('review', () => {
+  it('verlängert den Abstand bei fälligen Karten', () => {
+    let card = review(undefined, true, today)
+    expect(card).toEqual({ level: 1, due: '2026-12-26' })
+    card = review(card, true, card.due)
+    expect(card).toEqual({ level: 2, due: '2026-12-29' })
+  })
+  it('hebt die Stufe nicht vor dem Termin', () => {
+    const card = { level: 2, due: '2026-12-29' }
+    expect(review(card, true, today)).toEqual(card)
+  })
+  it('senkt bei Fehlern', () => {
+    expect(review({ level: 6, due: today }, false, today).level).toBe(3)
+    expect(review({ level: 1, due: today }, false, today).level).toBe(1)
+  })
+  it('bleibt auf der höchsten Stufe', () => {
+    expect(review({ level: MAX_LEVEL, due: today }, true, today).level).toBe(MAX_LEVEL)
+    expect(isSecure({ level: MAX_LEVEL, due: today })).toBe(true)
+  })
+})
+
+describe('streak', () => {
+  const back = (...n: number[]) => n.map((i) => addDays(today, -i))
+
+  it('zählt ohne den heutigen Tag weiter', () => {
+    expect(streak(back(1, 2, 3), today)).toBe(3)
+    expect(streak(back(0, 1, 2), today)).toBe(3)
+  })
+  it('verzeiht einen Tag', () => {
+    expect(streak(back(0, 1, 3, 4), today)).toBe(4)
+    expect(streak(back(2, 3), today)).toBe(2)
+  })
+  it('endet bei zwei Lücken in Folge oder innerhalb einer Woche', () => {
+    expect(streak(back(0, 3, 4), today)).toBe(1)
+    expect(streak(back(0, 2, 4, 5), today)).toBe(2)
+  })
+  it('verzeiht nach sieben Tagen erneut', () => {
+    expect(streak(back(0, 2, 3, 4, 5, 6, 7, 9), today)).toBe(8)
+  })
+  it('ist anfangs null', () => {
+    expect(streak([], today)).toBe(0)
+  })
+})
+
+const learned = (count: number, due = today): Progress => ({
+  ...emptyProgress(),
+  cards: Object.fromEntries(units.flatMap(unitItems).slice(0, count).map((i) => [i.id, { level: 1, due }])),
+})
+const types = (steps: Step[]) => steps.map((s) => s.type)
+
+describe('buildSession', () => {
+  const build = (progress: Progress, mode: Parameters<typeof buildSession>[3], seed = 1) =>
+    buildSession(units, progress, today, mode, seeded(seed))
+
+  it('beginnt mit der ersten Lektion', () => {
+    const { steps, lesson } = build(emptyProgress(), { kind: 'daily' })
+    expect(lesson?.id).toBe('conoscersi/1')
+    expect(types(steps).slice(0, 2)).toEqual(['intro', 'pairs'])
+  })
+  it('mischt in jeder Lektion alle Übungstypen', () => {
+    for (const { id } of units.flatMap((u) => u.lessons)) {
+      const { steps } = build(emptyProgress(), { kind: 'lesson', lessonId: id })
+      expect(new Set(types(steps)), id).toEqual(new Set(['intro', 'pairs', 'tiles', 'gap', 'speak']))
+      expect(steps.some((s) => s.type === 'tiles' && s.prompt === 'audio'), id).toBe(true)
+    }
+  })
+  it('stellt Wiederholungen vor die nächste Lektion', () => {
+    const progress = finishSession(learned(11), 'conoscersi/1', addDays(today, -1))
+    const { steps, lesson } = build(progress, { kind: 'daily' })
+    expect(lesson?.id).toBe('conoscersi/2')
+    expect(types(steps).indexOf('intro')).toBeGreaterThan(0)
+  })
+  it('lässt bei großem Rückstand Neues weg', () => {
+    const { steps, lesson } = build(learned(60), { kind: 'daily' })
+    expect(lesson).toBeUndefined()
+    expect(types(steps)).not.toContain('intro')
+  })
+  it('wiederholt auch, wenn nichts fällig ist', () => {
+    expect(build(learned(11, '2027-01-01'), { kind: 'review' }).steps.length).toBeGreaterThan(0)
+  })
+  it('füllt kleine Wortgruppen auf, ohne sie zu bewerten', () => {
+    const progress = learned(16, '2027-01-01')
+    progress.cards['conoscersi.ciao'] = { level: 1, due: today }
+    const pairs = build(progress, { kind: 'review' }).steps[0]
+    expect(pairs).toMatchObject({ type: 'pairs', graded: ['conoscersi.ciao'] })
+    expect(pairs?.type === 'pairs' && pairs.items.length).toBe(5)
+  })
+  it('enthält in jeder Kachelübung die ganze Lösung', () => {
+    for (const lesson of units.flatMap((u) => u.lessons)) {
+      for (const step of build(emptyProgress(), { kind: 'lesson', lessonId: lesson.id }).steps) {
+        if (step.type !== 'tiles') continue
+        const pool = step.tiles.map((t) => t.toLowerCase())
+        for (const token of tokens(step.item.it)) {
+          const at = pool.indexOf(token.toLowerCase())
+          expect(at, `${step.item.id}: ${token}`).toBeGreaterThanOrEqual(0)
+          pool.splice(at, 1)
+        }
+      }
+    }
+  })
+  it('findet Fälliges nach Datum sortiert', () => {
+    const progress = learned(3)
+    progress.cards['conoscersi.piacere'] = { level: 1, due: '2026-12-01' }
+    expect(dueItems(units, progress, today)[0]?.id).toBe('conoscersi.piacere')
+  })
+})
+
+describe('run', () => {
+  const { steps } = buildSession(units, emptyProgress(), today, { kind: 'daily' }, seeded(1))
+  const single = steps.filter((s) => s.type === 'tiles').slice(0, 2)
+  const id = single[0]!.type === 'tiles' ? single[0]!.item.id : ''
+
+  it('stellt Fehler ans Ende und wertet nur den ersten Versuch', () => {
+    let run = startRun(single)
+    run = advance(run, { [id]: false })
+    expect(run).toMatchObject({ done: 0, total: 2, answered: 1, firstTry: 0 })
+    expect(run.queue[1]).toBe(single[0])
+    expect(newResults(run, { [id]: true })).toEqual([])
+  })
+  it('geht ohne Ergebnis weiter', () => {
+    expect(advance(startRun(single), {})).toMatchObject({ done: 1, answered: 0 })
+  })
+})
+
+describe('progress', () => {
+  it('übersteht Export und Import', () => {
+    const progress = finishSession(grade(emptyProgress(), 'conoscersi.ciao', true, today), 'conoscersi/1', today)
+    expect(parseProgress(JSON.stringify(progress))).toEqual(progress)
+  })
+  it('lehnt fremde Dateien ab', () => {
+    expect(() => parseProgress('{"foo":1}')).toThrow()
+    expect(() => parseProgress('kein json')).toThrow()
+  })
+  it('zählt einen Tag nur einmal', () => {
+    expect(finishSession(finishSession(emptyProgress(), undefined, today), undefined, today).days).toEqual([today])
+  })
+})
