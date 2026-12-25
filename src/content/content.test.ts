@@ -2,7 +2,7 @@ import { existsSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import audio from '../../content/audio.json'
 import { tokens } from '../core/answer'
-import { unitItems, units } from './index'
+import { sources, unitItems, units } from './index'
 
 const manifest: Record<string, { text: string } | undefined> = audio
 const items = units.flatMap(unitItems)
@@ -23,6 +23,24 @@ describe('Inhalte', () => {
     const [answer, ...wrong] = item.gap!
     expect(tokens(item.it).filter((t) => t === answer)).toHaveLength(1)
     expect(wrong).not.toContain(answer)
+  })
+
+  it('begründen jede Lücke', () => {
+    expect(items.filter((i) => i.gap && !i.why).map((i) => i.id)).toEqual([])
+  })
+
+  it('zeichnen italienische Wörter in Erklärungen paarig mit * aus', () => {
+    const texts = [...items.map((i) => i.why ?? ''), ...units.flatMap((u) => u.lessons).flatMap(({ rule }) => [...rule.text, rule.note ?? ''])]
+    expect(texts.filter((t) => t.split('*').length % 2 === 0)).toEqual([])
+  })
+
+  it('verweisen nur auf Regeln, die schon erklärt wurden', () => {
+    const known = new Set<string>()
+    for (const { rule, sentences } of sources.flatMap((u) => u.lessons)) {
+      expect(known, 'doppelte Regel').not.toContain(rule.id)
+      known.add(rule.id)
+      for (const s of sentences) if (s.rule) expect(known, s.it).toContain(s.rule)
+    }
   })
 
   it('haben aktuelle Audiodateien (sonst: npm run audio)', () => {

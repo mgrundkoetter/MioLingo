@@ -1,26 +1,20 @@
 id: numeri
 title: Zahlen und Uhrzeit
 subtitle: Zählen, Uhrzeiten nennen, sich verabreden
-tips:
-  - title: Uhrzeit
-    text: Uhrzeiten stehen mit sono le. Nur bei ein Uhr, Mittag und Mitternacht heißt es è.
-    examples:
-      - { it: "Sono le tre.", de: "Es ist drei Uhr." }
-      - { it: "È l'una.", de: "Es ist ein Uhr." }
-      - { it: "Sono le tre e mezza.", de: "Es ist halb vier." }
-  - title: Um wie viel Uhr
-    text: Die Präposition a verschmilzt mit dem Artikel.
-    examples:
-      - { it: "alle otto", de: "um acht Uhr" }
-      - { it: "all'una", de: "um ein Uhr" }
-      - { it: "dalle nove alle cinque", de: "von neun bis fünf" }
-  - title: Wochentage
-    text: Ohne Artikel ist ein bestimmter Tag gemeint, mit Artikel jede Woche.
-    examples:
-      - { it: "Lunedì lavoro.", de: "Am Montag arbeite ich." }
-      - { it: "Il lunedì lavoro.", de: "Montags arbeite ich." }
 lessons:
-  - words:
+  - rule:
+      id: quel
+      title: "Quel oder quello?"
+      text:
+        - "*Quello* kennst du schon: der dort. Steht direkt danach ein Hauptwort, endet es wie der Artikel."
+        - "Aus *il* wird *quel*, aus *lo* wird *quello* und aus *la* wird *quella*. *Questo* macht das nicht mit und endet einfach auf -o oder -a."
+      examples:
+        - { it: "il treno, quel treno", de: "der Zug dort" }
+        - { it: "lo zaino, quello zaino", de: "der Rucksack dort" }
+        - { it: "la casa, quella casa", de: "das Haus dort" }
+        - { it: "l'amico, quell'amico", de: "der Freund dort" }
+      note: "Ohne Hauptwort dahinter bleibt es bei *quello*: *Quello è il mio treno*."
+    words:
       - { id: uno, it: "uno", de: "eins" }
       - { id: due, it: "due", de: "zwei" }
       - { id: tre, it: "tre", de: "drei" }
@@ -28,12 +22,26 @@ lessons:
       - { id: cinque, it: "cinque", de: "fünf" }
     sentences:
       - { id: s01, it: "Vorrei due biglietti.", de: "Ich hätte gern zwei Fahrkarten." }
-      - { id: s02, it: "Siamo in quattro.", de: "Wir sind zu viert.", gap: [in, a, di] }
-      - { id: s03, it: "Ho tre gatti.", de: "Ich habe drei Katzen.", gap: [gatti, gatto, gatte] }
+      - { id: s02, it: "Siamo in quattro.", de: "Wir sind zu viert.", gap: [in, a, di], why: "„Zu viert“ heißt *in quattro*, mit *in*." }
+      - { id: s03, it: "Ho tre gatti.", de: "Ich habe drei Katzen.", gap: [gatti, gatto, gatte], why: "Nach *tre* steht die Mehrzahl: *un gatto*, *tre gatti*.", rule: mehrzahl }
       - { id: s04, it: "Il treno parte tra cinque minuti.", de: "Der Zug fährt in fünf Minuten ab." }
       - { id: s05, it: "Un caffè costa un euro.", de: "Ein Kaffee kostet einen Euro." }
       - { id: s06, it: "Qual è il tuo numero?", de: "Wie ist deine Nummer?" }
-  - words:
+      - { id: s31, it: "Quanto costa quel biglietto?", de: "Wie viel kostet die Fahrkarte dort?", gap: [quel, quello, quella], why: "Es heißt *il biglietto*, also *quel*.", rule: quel }
+      - { id: s32, it: "Quello zaino costa cinque euro.", de: "Der Rucksack dort kostet fünf Euro.", gap: [Quello, Quel, Quella], why: "Es heißt *lo zaino*, also *quello*.", rule: quel }
+  - rule:
+      id: uhrzeit
+      title: "Uhrzeit"
+      text:
+        - "Die Stunden stehen in der Mehrzahl, deshalb heißt es *sono le*. Nur ein Uhr ist Einzahl: *è l'una*."
+        - "Halbe und Viertelstunden zählt man zur vergangenen Stunde dazu."
+      examples:
+        - { it: "Sono le tre.", de: "Es ist drei Uhr." }
+        - { it: "È l'una.", de: "Es ist ein Uhr." }
+        - { it: "Sono le tre e un quarto.", de: "Es ist Viertel nach drei." }
+        - { it: "Sono le tre e mezza.", de: "Es ist halb vier." }
+      note: "*Le tre e mezza* ist halb vier, nicht halb drei."
+    words:
       - { id: sei, it: "sei", de: "sechs" }
       - { id: sette, it: "sette", de: "sieben" }
       - { id: otto, it: "otto", de: "acht" }
@@ -41,12 +49,23 @@ lessons:
       - { id: dieci, it: "dieci", de: "zehn" }
     sentences:
       - { id: s07, it: "Che ore sono?", de: "Wie spät ist es?", alt: ["Che ora è?"] }
-      - { id: s08, it: "Sono le otto.", de: "Es ist acht Uhr.", gap: [Sono, È, Siamo] }
-      - { id: s09, it: "È l'una.", de: "Es ist ein Uhr.", gap: [È, Sono, Ha] }
+      - { id: s08, it: "Sono le otto.", de: "Es ist acht Uhr.", gap: [Sono, È, Siamo], why: "Acht Stunden sind Mehrzahl, also *sono*.", rule: uhrzeit }
+      - { id: s09, it: "È l'una.", de: "Es ist ein Uhr.", gap: [È, Sono, Ha], why: "Ein Uhr ist Einzahl, also *è*.", rule: uhrzeit }
       - { id: s10, it: "Sono le sette e mezza.", de: "Es ist halb acht." }
-      - { id: s11, it: "Il negozio apre alle nove.", de: "Das Geschäft öffnet um neun.", gap: [alle, le, dalle] }
+      - { id: s11, it: "Il negozio apre alle nove.", de: "Das Geschäft öffnet um neun.", gap: [alle, le, dalle], why: "Um neun: *a* und *le* werden zu *alle*." }
       - { id: s12, it: "Sono le dieci e un quarto.", de: "Es ist Viertel nach zehn." }
-  - words:
+  - rule:
+      id: um-wie-viel-uhr
+      title: "Um wie viel Uhr: alle"
+      text:
+        - "„Um“ heißt *a*. Trifft *a* auf den Artikel *le*, verschmelzen beide zu *alle*."
+        - "Genauso wird *da*, also „von“, mit *le* zu *dalle*."
+      examples:
+        - { it: "alle otto", de: "um acht" }
+        - { it: "all'una", de: "um eins" }
+        - { it: "dalle nove alle cinque", de: "von neun bis fünf" }
+      note: "Das ist wie im Deutschen: aus „an dem“ wird „am“."
+    words:
       - { id: la-mattina, it: "la mattina", de: "der Morgen" }
       - { id: il-pomeriggio, it: "il pomeriggio", de: "der Nachmittag" }
       - { id: la-sera, it: "la sera", de: "der Abend" }
@@ -54,12 +73,22 @@ lessons:
       - { id: adesso, it: "adesso", de: "jetzt" }
     sentences:
       - { id: s13, it: "A che ora ceniamo?", de: "Um wie viel Uhr essen wir zu Abend?" }
-      - { id: s14, it: "Ceniamo alle otto di sera.", de: "Wir essen um acht Uhr abends.", gap: [di, a, in] }
-      - { id: s15, it: "La mattina bevo un caffè.", de: "Morgens trinke ich einen Kaffee.", alt: ["Bevo un caffè la mattina."], gap: [bevo, bevi, beve] }
+      - { id: s14, it: "Ceniamo alle otto di sera.", de: "Wir essen um acht Uhr abends.", gap: [di, a, in], why: "Bei Uhrzeiten sagt man *di sera*, wörtlich „vom Abend“." }
+      - { id: s15, it: "La mattina bevo un caffè.", de: "Morgens trinke ich einen Kaffee.", alt: ["Bevo un caffè la mattina."], gap: [bevo, bevi, beve], why: "Bei „ich“ endet das Verb auf -o.", rule: verben-are }
       - { id: s16, it: "Adesso devo andare.", de: "Jetzt muss ich gehen.", alt: ["Devo andare adesso."] }
       - { id: s17, it: "Lavoro dalle nove alle cinque.", de: "Ich arbeite von neun bis fünf." }
       - { id: s18, it: "Nel pomeriggio studio italiano.", de: "Am Nachmittag lerne ich Italienisch.", alt: ["Studio italiano nel pomeriggio."] }
-  - words:
+  - rule:
+      id: wochentage
+      title: "Wochentage"
+      text:
+        - "Ohne Artikel meinst du einen bestimmten Tag. Mit Artikel meinst du jede Woche."
+        - "„Am“ übersetzt du nicht."
+      examples:
+        - { it: "Lunedì lavoro.", de: "Am Montag arbeite ich." }
+        - { it: "Il lunedì lavoro.", de: "Montags arbeite ich." }
+      note: "Alle Tage sind männlich, nur der Sonntag nicht: *la domenica*."
+    words:
       - { id: lunedi, it: "lunedì", de: "Montag" }
       - { id: venerdi, it: "venerdì", de: "Freitag" }
       - { id: sabato, it: "sabato", de: "Samstag" }
@@ -68,11 +97,23 @@ lessons:
     sentences:
       - { id: s19, it: "Che giorno è oggi?", de: "Welcher Tag ist heute?" }
       - { id: s20, it: "Oggi è venerdì.", de: "Heute ist Freitag." }
-      - { id: s21, it: "Sabato andiamo al mare.", de: "Am Samstag fahren wir ans Meer.", alt: ["Andiamo al mare sabato."], gap: [al, alla, allo] }
-      - { id: s22, it: "La domenica dormo fino a tardi.", de: "Sonntags schlafe ich lange.", gap: [dormo, dormi, dorme] }
+      - { id: s21, it: "Sabato andiamo al mare.", de: "Am Samstag fahren wir ans Meer.", alt: ["Andiamo al mare sabato."], gap: [al, alla, allo], why: "*Mare* ist männlich: *a* und *il* werden zu *al*." }
+      - { id: s22, it: "La domenica dormo fino a tardi.", de: "Sonntags schlafe ich lange.", gap: [dormo, dormi, dorme], why: "Bei „ich“ endet das Verb auf -o." }
       - { id: s23, it: "Una settimana ha sette giorni.", de: "Eine Woche hat sieben Tage." }
       - { id: s24, it: "Il museo è chiuso il lunedì.", de: "Das Museum ist montags geschlossen.", alt: ["Il lunedì il museo è chiuso."] }
-  - words:
+  - rule:
+      id: reflexiv
+      title: "Sich: mi, ti, si, ci"
+      text:
+        - "Manche Verben brauchen ein kleines Wort wie „mich“ oder „sich“. Im Italienischen steht es vor dem Verb."
+        - "Nicht jedes solche Verb hat im Deutschen auch ein „sich“, zum Beispiel aufstehen."
+      examples:
+        - { it: "mi alzo", de: "ich stehe auf" }
+        - { it: "ti alzi", de: "du stehst auf" }
+        - { it: "si alza", de: "er, sie steht auf" }
+        - { it: "ci vediamo", de: "wir sehen uns" }
+      note: "Das kennst du schon: *mi chiamo* heißt wörtlich „ich nenne mich“."
+    words:
       - { id: domani, it: "domani", de: "morgen" }
       - { id: ieri, it: "ieri", de: "gestern" }
       - { id: tardi, it: "tardi", de: "spät" }
@@ -80,8 +121,8 @@ lessons:
       - { id: libero, it: "libero", de: "frei" }
     sentences:
       - { id: s25, it: "Sei libera domani sera?", de: "Hast du morgen Abend Zeit?", alt: ["Domani sera sei libera?"] }
-      - { id: s26, it: "Ci vediamo alle sei.", de: "Wir sehen uns um sechs.", gap: [Ci, Mi, Ti] }
+      - { id: s26, it: "Ci vediamo alle sei.", de: "Wir sehen uns um sechs.", gap: [Ci, Mi, Ti], why: "„Uns“ heißt *ci*.", rule: reflexiv }
       - { id: s27, it: "È troppo tardi.", de: "Es ist zu spät." }
-      - { id: s28, it: "Domani mi alzo presto.", de: "Morgen stehe ich früh auf.", alt: ["Mi alzo presto domani."], gap: [mi, ti, si] }
+      - { id: s28, it: "Domani mi alzo presto.", de: "Morgen stehe ich früh auf.", alt: ["Mi alzo presto domani."], gap: [mi, ti, si], why: "„Ich stehe auf“ heißt *mi alzo*.", rule: reflexiv }
       - { id: s29, it: "Mi dispiace, non ho tempo.", de: "Tut mir leid, ich habe keine Zeit." }
       - { id: s30, it: "A presto, buona serata!", de: "Bis bald, schönen Abend!" }

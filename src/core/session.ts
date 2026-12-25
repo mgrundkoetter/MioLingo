@@ -1,5 +1,6 @@
 import { lessonItems, unitItems, type Item, type Lesson, type Unit } from '../content'
 import { tokens } from './answer'
+import type { Rule } from '../content/schema'
 import type { Day } from './dates'
 import type { Progress } from './progress'
 import { shuffle, type Rng } from './random'
@@ -7,6 +8,7 @@ import { isDue } from './srs'
 
 export type Step =
   | { type: 'intro'; items: Item[] }
+  | { type: 'explain'; rule: Rule }
   | { type: 'pairs'; items: Item[]; graded: string[] }
   | { type: 'tiles'; item: Item; tiles: string[]; prompt: 'text' | 'audio' }
   | { type: 'gap'; item: Item; options: string[] }
@@ -122,6 +124,7 @@ export function buildSession(units: Unit[], progress: Progress, today: Day, mode
     steps.push(
       { type: 'intro', items: lesson.words },
       { type: 'pairs', items: lesson.words, graded: lesson.words.map((w) => w.id) },
+      { type: 'explain', rule: lesson.rule },
       ...sentenceSteps(lesson.sentences, 0, levelOf, unitOf, rng),
     )
   }

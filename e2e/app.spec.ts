@@ -44,7 +44,8 @@ async function solveGap(page: Page) {
 /** Löst den aktuellen Schritt, liefert false nach dem Ende der Sitzung. */
 async function solveStep(page: Page) {
   const heading = await page.locator('h1').textContent()
-  if (heading === 'Neue Wörter') await button(page, 'Weiter').click()
+  if (await button(page, 'Verstanden').count()) await button(page, 'Verstanden').click()
+  else if (heading === 'Neue Wörter') await button(page, 'Weiter').click()
   else if (heading === 'Finde die Paare') await solvePairs(page)
   else if (heading === 'Übersetze den Satz' || heading === 'Was hörst du?') await solveTiles(page)
   else if (heading === 'Was fehlt?') await solveGap(page)
@@ -82,6 +83,7 @@ test('falsche Antworten kommen in derselben Sitzung wieder', async ({ page }) =>
   await page.getByRole('button', { name: /Lektion 1/ }).click()
   await button(page, 'Weiter').click()
   await solvePairs(page)
+  await button(page, 'Verstanden').click()
 
   const phrase = await page.locator('.phrase').textContent()
   await page.locator('.pool button').first().click()
@@ -106,6 +108,7 @@ test('platzierte Wörter lassen sich verschieben und entfernen', async ({ page }
   await page.getByRole('button', { name: /Lektion 1/ }).click()
   await button(page, 'Weiter').click()
   await solvePairs(page)
+  await button(page, 'Verstanden').click()
 
   // Genug Wörter für zwei Zeilen
   const placed = page.locator('.answer button')
@@ -251,4 +254,22 @@ test('Testseite zeigt, was die Spracherkennung verstanden hat', async ({ page })
   await button(page, 'Sprechen').click()
   await expect(page.getByText('Gehört: ciao sono Mario')).toBeVisible()
   await expect(page.locator('.unheard')).toHaveText(['Marco '])
+})
+
+test('Regel vor der Übung und Begründung danach', async ({ page }) => {
+  await page.goto('#/einheit/famiglia')
+  await page.getByRole('button', { name: /Lektion 5/ }).click()
+  await button(page, 'Weiter').click()
+  await solvePairs(page)
+  await expect(page.getByRole('heading', { name: 'Hier und dort: questo, quello' })).toBeVisible()
+  await button(page, 'Verstanden').click()
+
+  while ((await page.locator('h1').textContent()) !== 'Was fehlt?') await solveStep(page)
+  const german = await page.locator('.prompt p').last().textContent()
+  const sentence = sentences.find((s) => s.de === german)!
+  await button(page, sentence.gap![1]!).click()
+  await button(page, 'Prüfen').click()
+  await expect(page.locator('.why')).toHaveText(sentence.why!.replaceAll('*', ''))
+  await page.locator('.feedback summary').click()
+  await expect(page.locator('.feedback .examples')).toBeVisible()
 })

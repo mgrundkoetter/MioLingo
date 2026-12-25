@@ -1,37 +1,45 @@
 id: conoscersi
 title: Kennenlernen
 subtitle: Begrüßen, vorstellen, nach dem Befinden fragen
-tips:
-  - title: essere, sein
-    text: Das Pronomen lässt man meist weg, weil die Verbform schon zeigt, wer gemeint ist.
-    examples:
-      - { it: "sono, sei, è", de: "ich bin, du bist, er/sie ist" }
-      - { it: "siamo, siete, sono", de: "wir sind, ihr seid, sie sind" }
-  - title: Du und Sie
-    text: Die höfliche Anrede ist Lei. Sie steht mit der Verbform für er/sie.
-    examples:
-      - { it: "Come stai?", de: "Wie geht es dir?" }
-      - { it: "Come sta?", de: "Wie geht es Ihnen?" }
-  - title: Verben auf -are
-    text: Die meisten Verben auf -are folgen demselben Muster.
-    examples:
-      - { it: "parlo, parli, parla", de: "ich spreche, du sprichst, er/sie spricht" }
-      - { it: "parliamo, parlate, parlano", de: "wir sprechen, ihr sprecht, sie sprechen" }
 lessons:
-  - words:
+  - rule:
+      id: essere
+      title: "sein: essere"
+      text:
+        - "*Essere* ist unregelmäßig, aber das wichtigste Verb überhaupt."
+        - "Ich, du oder wir lässt man meist weg. Die Verbform zeigt schon, wer gemeint ist."
+      examples:
+        - { it: "sono", de: "ich bin" }
+        - { it: "sei", de: "du bist" }
+        - { it: "è", de: "er, sie, es ist" }
+        - { it: "siamo", de: "wir sind" }
+        - { it: "siete", de: "ihr seid" }
+        - { it: "sono", de: "sie sind" }
+      note: "*Sono* heißt „ich bin“ und „sie sind“. Was gemeint ist, zeigt der Zusammenhang."
+    words:
       - { id: ciao, it: "ciao", de: "hallo, tschüss" }
       - { id: buongiorno, it: "buongiorno", de: "guten Tag" }
       - { id: buonasera, it: "buonasera", de: "guten Abend" }
       - { id: piacere, it: "piacere", de: "freut mich" }
       - { id: grazie, it: "grazie", de: "danke" }
     sentences:
-      - { id: s01, it: "Ciao, sono Marco.", de: "Hallo, ich bin Marco.", gap: [sono, sei, è] }
-      - { id: s02, it: "Mi chiamo Anna, piacere.", de: "Ich heiße Anna, freut mich.", gap: [chiamo, chiami, chiama] }
+      - { id: s01, it: "Ciao, sono Marco.", de: "Hallo, ich bin Marco.", gap: [sono, sei, è], why: "„Ich bin“ heißt *sono*.", rule: essere }
+      - { id: s02, it: "Mi chiamo Anna, piacere.", de: "Ich heiße Anna, freut mich.", gap: [chiamo, chiami, chiama], why: "Bei „ich“ endet das Verb auf -o." }
       - { id: s03, it: "Come ti chiami?", de: "Wie heißt du?" }
-      - { id: s04, it: "Buonasera, come stai?", de: "Guten Abend, wie geht es dir?", gap: [stai, sto, sta] }
+      - { id: s04, it: "Buonasera, come stai?", de: "Guten Abend, wie geht es dir?", gap: [stai, sto, sta], why: "Bei „du“ endet das Verb auf -i." }
       - { id: s05, it: "Sto bene, grazie.", de: "Mir geht es gut, danke." }
       - { id: s06, it: "Buongiorno, signora Rossi.", de: "Guten Tag, Frau Rossi." }
-  - words:
+  - rule:
+      id: geschlecht
+      title: "Männlich und weiblich"
+      text:
+        - "Italienisch kennt nur männlich und weiblich, kein „das“. Meist verrät es der letzte Buchstabe: -o ist männlich, -a ist weiblich."
+        - "Adjektive richten sich danach, auch in Sätzen mit „ist“. Im Deutschen bleiben sie dort unverändert."
+      examples:
+        - { it: "Paolo è italiano.", de: "Paolo ist Italiener." }
+        - { it: "Lucia è italiana.", de: "Lucia ist Italienerin." }
+      note: "Wörter auf -e können beides sein. Dort lernst du den Artikel mit."
+    words:
       - { id: tedesco, it: "tedesco", de: "deutsch" }
       - { id: italiano, it: "italiano", de: "italienisch" }
       - { id: la-citta, it: "la città", de: "die Stadt" }
@@ -39,38 +47,74 @@ lessons:
       - { id: dove, it: "dove", de: "wo" }
     sentences:
       - { id: s07, it: "Di dove sei?", de: "Woher kommst du?" }
-      - { id: s08, it: "Sono di Berlino.", de: "Ich bin aus Berlin.", gap: [di, a, in] }
+      - { id: s08, it: "Sono di Berlino.", de: "Ich bin aus Berlin.", gap: [di, a, in], why: "Woher man kommt, steht mit *essere* und *di*." }
       - { id: s09, it: "Dove abiti?", de: "Wo wohnst du?" }
-      - { id: s10, it: "Abito in Germania.", de: "Ich wohne in Deutschland.", gap: [in, a, di] }
-      - { id: s11, it: "Lucia è italiana.", de: "Lucia ist Italienerin.", gap: [italiana, italiano, italiani] }
+      - { id: s10, it: "Abito in Germania.", de: "Ich wohne in Deutschland.", gap: [in, a, di], why: "Vor Ländern steht *in*." }
+      - { id: s11, it: "Lucia è italiana.", de: "Lucia ist Italienerin.", gap: [italiana, italiano, italiani], why: "Lucia ist weiblich, also endet das Adjektiv auf -a.", rule: geschlecht }
       - { id: s12, it: "Roma è una città molto bella.", de: "Rom ist eine sehr schöne Stadt." }
-  - words:
+  - rule:
+      id: verben-are
+      title: "Verben auf -are"
+      text:
+        - "Die meisten Verben enden auf -are. Du streichst -are und hängst die Endung der Person an."
+        - "Für ich, du und er oder sie sind das -o, -i und -a."
+      examples:
+        - { it: "parlo", de: "ich spreche" }
+        - { it: "parli", de: "du sprichst" }
+        - { it: "parla", de: "er, sie spricht" }
+        - { it: "parliamo", de: "wir sprechen" }
+        - { it: "parlate", de: "ihr sprecht" }
+        - { it: "parlano", de: "sie sprechen" }
+      note: "Das -o für „ich“ gilt bei fast allen italienischen Verben."
+    words:
       - { id: parlare, it: "parlare", de: "sprechen" }
       - { id: capire, it: "capire", de: "verstehen" }
       - { id: un-po, it: "un po'", de: "ein bisschen" }
       - { id: la-lingua, it: "la lingua", de: "die Sprache" }
       - { id: scusa, it: "scusa", de: "entschuldige" }
     sentences:
-      - { id: s13, it: "Parli tedesco?", de: "Sprichst du Deutsch?", gap: [Parli, Parlo, Parla] }
+      - { id: s13, it: "Parli tedesco?", de: "Sprichst du Deutsch?", gap: [Parli, Parlo, Parla], why: "Gefragt wird „du“, also endet das Verb auf -i.", rule: verben-are }
       - { id: s14, it: "Parlo un po' di italiano.", de: "Ich spreche ein bisschen Italienisch." }
-      - { id: s15, it: "Scusa, non capisco.", de: "Entschuldige, ich verstehe nicht.", gap: [capisco, capisci, capisce] }
+      - { id: s15, it: "Scusa, non capisco.", de: "Entschuldige, ich verstehe nicht.", gap: [capisco, capisci, capisce], why: "Bei „ich“ endet das Verb auf -o. *Capire* schiebt dabei -isc- ein." }
       - { id: s16, it: "Puoi ripetere, per favore?", de: "Kannst du das bitte wiederholen?", alt: ["Per favore, puoi ripetere?"] }
       - { id: s17, it: "Come si dice in italiano?", de: "Wie sagt man das auf Italienisch?" }
       - { id: s18, it: "L'italiano è una bella lingua.", de: "Italienisch ist eine schöne Sprache." }
-  - words:
+  - rule:
+      id: un-una
+      title: "Ein und eine: un, uno, una"
+      text:
+        - "Vor männlichen Wörtern steht *un*, vor weiblichen *una*."
+        - "*Uno* steht nur dort, wo *un* schwer auszusprechen wäre: vor z und vor s mit einem weiteren Konsonanten."
+      examples:
+        - { it: "un ufficio", de: "ein Büro" }
+        - { it: "una città", de: "eine Stadt" }
+        - { it: "uno studente", de: "ein Student" }
+        - { it: "un'amica", de: "eine Freundin" }
+      note: "Vor einem Vokal wird *una* zu *un'*. Das männliche *un* bleibt ohne Apostroph: *un amico*."
+    words:
       - { id: il-lavoro, it: "il lavoro", de: "die Arbeit" }
       - { id: lavorare, it: "lavorare", de: "arbeiten" }
       - { id: lo-studente, it: "lo studente", de: "der Student" }
       - { id: linsegnante, it: "l'insegnante", de: "die Lehrkraft" }
       - { id: lufficio, it: "l'ufficio", de: "das Büro" }
     sentences:
-      - { id: s19, it: "Che lavoro fai?", de: "Was machst du beruflich?", gap: [fai, faccio, fa] }
+      - { id: s19, it: "Che lavoro fai?", de: "Was machst du beruflich?", gap: [fai, faccio, fa], why: "*Fare* ist unregelmäßig. „Du machst“ heißt *fai*." }
       - { id: s20, it: "Lavoro in un ufficio.", de: "Ich arbeite in einem Büro." }
-      - { id: s21, it: "Paolo è uno studente.", de: "Paolo ist ein Student.", gap: [uno, un, una] }
+      - { id: s21, it: "Paolo è uno studente.", de: "Paolo ist ein Student.", gap: [uno, un, una], why: "*Studente* beginnt mit s und Konsonant, deshalb *uno*.", rule: un-una }
       - { id: s22, it: "Dove lavori?", de: "Wo arbeitest du?" }
       - { id: s23, it: "Mia sorella è insegnante.", de: "Meine Schwester ist Lehrerin." }
       - { id: s24, it: "Il lavoro mi piace molto.", de: "Die Arbeit gefällt mir sehr.", alt: ["Mi piace molto il lavoro."] }
-  - words:
+  - rule:
+      id: du-sie
+      title: "Du und Sie"
+      text:
+        - "Zum Siezen nimmt man *Lei*, wörtlich „sie“. Das Verb steht deshalb in der Form für er oder sie."
+        - "Unter jungen Leuten und in lockerer Umgebung duzt man sich schnell."
+      examples:
+        - { it: "Come stai?", de: "Wie geht es dir?" }
+        - { it: "Come sta?", de: "Wie geht es Ihnen?" }
+      note: "Auch einen Mann siezt man mit *Lei*."
+    words:
       - { id: lamico, it: "l'amico", de: "der Freund" }
       - { id: lamica, it: "l'amica", de: "die Freundin" }
       - { id: stanco, it: "stanco", de: "müde" }
@@ -79,7 +123,7 @@ lessons:
     sentences:
       - { id: s25, it: "Questo è il mio amico Luca.", de: "Das ist mein Freund Luca." }
       - { id: s26, it: "Oggi sono un po' stanco.", de: "Heute bin ich ein bisschen müde.", alt: ["Sono un po' stanco oggi."] }
-      - { id: s27, it: "Noi siamo amici.", de: "Wir sind Freunde.", alt: ["Siamo amici."], gap: [siamo, siete, sono] }
-      - { id: s28, it: "Come sta, signor Bianchi?", de: "Wie geht es Ihnen, Herr Bianchi?", gap: [sta, stai, sto] }
+      - { id: s27, it: "Noi siamo amici.", de: "Wir sind Freunde.", alt: ["Siamo amici."], gap: [siamo, siete, sono], why: "„Wir sind“ heißt *siamo*.", rule: essere }
+      - { id: s28, it: "Come sta, signor Bianchi?", de: "Wie geht es Ihnen, Herr Bianchi?", gap: [sta, stai, sto], why: "Beim Siezen steht die Form für er oder sie.", rule: du-sie }
       - { id: s29, it: "Non c'è male, e tu?", de: "Nicht schlecht, und dir?" }
       - { id: s30, it: "Ciao Anna, a domani!", de: "Tschüss Anna, bis morgen!" }

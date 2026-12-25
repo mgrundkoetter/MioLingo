@@ -171,13 +171,18 @@ progress::-moz-progress-bar { background: var(--color-lemon-deep); }
 .lesson .italian { display: block; }
 
 .rows details { padding-block: var(--space-2xs); }
-.rows details p { margin-bottom: var(--space-sm); }
 summary { min-height: 52px; display: flex; align-items: center; justify-content: space-between; font-weight: 700; cursor: pointer; list-style: none; }
 summary::-webkit-details-marker { display: none; }
 summary::after { content: "+"; font-size: var(--text-xl); font-weight: 500; }
 [open] > summary::after { content: "–"; }
-.examples { padding-bottom: var(--space-md); display: grid; gap: var(--space-sm); }
-.examples dd { color: var(--color-muted); }
+.rows .rule { padding-bottom: var(--space-md); }
+.rule { display: grid; gap: var(--space-md); }
+.rule-title { font-size: var(--text-xl); }
+.examples > div { padding-block: var(--space-xs); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: baseline; gap: var(--space-sm); }
+.examples > div + div { border-top: var(--rule-hair) solid var(--color-rule); }
+.examples dt { font-size: 1.2rem; font-weight: 600; }
+em { font-family: var(--font-italian); font-size: 1.08em; font-style: normal; font-weight: 700; font-variation-settings: "opsz" 8; font-variant-ligatures: none; }
+.memo { padding: var(--space-sm) var(--space-md); border-radius: var(--radius-control); background: var(--color-lemon); }
 
 .note { display: grid; gap: var(--space-sm); padding: var(--space-lg); border-radius: var(--radius-card); background: var(--color-paper-2); }
 .confirm { display: grid; gap: var(--space-sm); background: var(--color-coral-pale); }
@@ -226,6 +231,8 @@ summary::after { content: "+"; font-size: var(--text-xl); font-weight: 500; }
   animation: rise var(--dur-short) var(--ease-out);
 }
 @keyframes rise { from { transform: translateY(40%); opacity: 0; } }
+.feedback summary { min-height: 44px; }
+.why { font-weight: 600; }
 .feedback h2 { font-size: var(--text-md); }
 .feedback .player .btn { flex: 1; background: transparent; }
 .praise { font-family: var(--font-italian); font-size: var(--text-2xl); font-weight: 650; line-height: 1.1; color: var(--color-leaf); }

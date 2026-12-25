@@ -4,6 +4,8 @@ import { advance, newResults, startRun, stepItemIds, type Run } from '../core/ru
 import type { Session } from '../core/session'
 import { playAudio, preloadAudio, stopAudio } from '../platform/audio'
 import { Player } from './controls'
+import { Mixed, RuleBody } from './RuleBody'
+import { ExplainStep } from './steps/ExplainStep'
 import { GapStep } from './steps/GapStep'
 import { IntroStep } from './steps/IntroStep'
 import { PairsStep } from './steps/PairsStep'
@@ -54,6 +56,8 @@ export function SessionView({ session, onGrade, onQuit, onFinish }: Props) {
     switch (step.type) {
       case 'intro':
         return <IntroStep items={step.items} onDone={() => next({})} />
+      case 'explain':
+        return <ExplainStep rule={step.rule} onDone={() => next({})} />
       case 'pairs':
         return <PairsStep items={step.items} graded={step.graded} onDone={next} />
       case 'speak':
@@ -102,6 +106,17 @@ export function SessionView({ session, onGrade, onQuit, onFinish }: Props) {
             {step.item.it}
           </p>
           <p>{step.item.de}</p>
+          {step.item.why && (step.type === 'gap' || verdict === 'wrong') && (
+            <p className="why">
+              <Mixed text={step.item.why} />
+            </p>
+          )}
+          {step.item.rule && (step.type === 'gap' || verdict === 'wrong') && (
+            <details>
+              <summary>Regel: {step.item.rule.title}</summary>
+              <RuleBody rule={step.item.rule} />
+            </details>
+          )}
           <Player itemId={step.item.id} />
           <button
             className="btn primary"

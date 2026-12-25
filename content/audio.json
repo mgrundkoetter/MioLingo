@@ -659,6 +659,18 @@
   "text": "Questa è una foto di mio fratello.",
   "voice": "it_IT-serena-high"
  },
+ "famiglia.s31": {
+  "text": "Questo è mio marito.",
+  "voice": "it_IT-serena-high"
+ },
+ "famiglia.s32": {
+  "text": "Questa casa è piccola, quella è grande.",
+  "voice": "it_IT-serena-high"
+ },
+ "famiglia.s33": {
+  "text": "Quello è mio fratello.",
+  "voice": "it_IT-serena-high"
+ },
  "numeri.uno": {
   "text": "uno",
   "voice": "it_IT-serena-high"
@@ -701,6 +713,14 @@
  },
  "numeri.s06": {
   "text": "Qual è il tuo numero?",
+  "voice": "it_IT-serena-high"
+ },
+ "numeri.s31": {
+  "text": "Quanto costa quel biglietto?",
+  "voice": "it_IT-serena-high"
+ },
+ "numeri.s32": {
+  "text": "Quello zaino costa cinque euro.",
   "voice": "it_IT-serena-high"
  },
  "numeri.sei": {

@@ -25,6 +25,7 @@ A session flows through three modules. `session.ts` turns content and progress i
 
 ## Constraints
 
+- Each lesson teaches exactly one grammar rule in plain German, short enough to read in about 20 seconds, and rules build on each other. Sentences may only link to rules already taught; the content test enforces this. Every gap needs a `why`.
 - Item ids (`unit.item`) are keys in the user's saved progress and names of audio files. Never rename or reuse them; editing the text is fine.
 - The saved format is `version: 1` in `src/core/progress.ts`. Changing it needs a migration, because backups and devices hold old data.
 - `content/audio.json` records the text behind each clip. The content test fails when it is out of date.

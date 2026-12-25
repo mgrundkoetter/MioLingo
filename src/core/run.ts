@@ -13,7 +13,7 @@ export const startRun = (steps: Step[]): Run => ({
 })
 
 export const stepItemIds = (step: Step): string[] => {
-  if (step.type === 'intro') return []
+  if (step.type === 'intro' || step.type === 'explain') return []
   return step.type === 'pairs' ? step.graded : [step.item.id]
 }
 

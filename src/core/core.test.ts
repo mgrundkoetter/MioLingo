@@ -132,12 +132,12 @@ describe('buildSession', () => {
   it('beginnt mit der ersten Lektion', () => {
     const { steps, lesson } = build(emptyProgress(), { kind: 'daily' })
     expect(lesson?.id).toBe('conoscersi/1')
-    expect(types(steps).slice(0, 2)).toEqual(['intro', 'pairs'])
+    expect(types(steps).slice(0, 3)).toEqual(['intro', 'pairs', 'explain'])
   })
   it('mischt in jeder Lektion alle Übungstypen', () => {
     for (const { id } of units.flatMap((u) => u.lessons)) {
       const { steps } = build(emptyProgress(), { kind: 'lesson', lessonId: id })
-      expect(new Set(types(steps)), id).toEqual(new Set(['intro', 'pairs', 'tiles', 'gap', 'speak']))
+      expect(new Set(types(steps)), id).toEqual(new Set(['intro', 'pairs', 'explain', 'tiles', 'gap', 'speak']))
       expect(steps.some((s) => s.type === 'tiles' && s.prompt === 'audio'), id).toBe(true)
     }
   })

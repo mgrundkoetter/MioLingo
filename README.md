@@ -33,7 +33,11 @@ Jede Einheit ist eine Datei in `content/units/`. Nach einer Änderung an italien
   de: "Ich hätte gern einen Kaffee, bitte."
   alt: ["Per favore, vorrei un caffè."]  # weitere richtige Antworten
   gap: [un, una, uno]                    # Lückenwort, dann falsche Optionen
+  why: "*Caffè* ist männlich, also *un*." # *Italienisch* wird abgesetzt. Begründung, Pflicht bei Lücken
+  rule: un-una                           # Regel aus dieser oder einer früheren Lektion
 ```
+
+Jede Lektion beginnt mit genau einer Regel (`rule`), die auf den vorigen aufbaut. Sie erscheint nach den neuen Wörtern und vor den Sätzen.
 
 ## Dank
 

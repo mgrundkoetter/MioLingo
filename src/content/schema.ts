@@ -15,21 +15,28 @@ const sentence = z.strictObject({
 
   /** Lückenwort, danach falsche Optionen. */
   gap: z.array(text).min(3).optional(),
+
+  /** Ein Satz, der die Lücke begründet. */
+  why: text.optional(),
+
+  /** ID der Regel dahinter, aus dieser oder einer früheren Lektion. */
+  rule: id.optional(),
 })
 
-const tip = z.strictObject({
-  title: text,
-  text,
-  examples: z.array(z.strictObject({ it: text, de: text })),
-})
-
-export const unitSchema = z.strictObject({
+const rule = z.strictObject({
   id,
   title: text,
-  subtitle: text,
-  tips: z.array(tip),
-  lessons: z.array(z.strictObject({ words: z.array(word).min(4), sentences: z.array(sentence).min(1) })).min(1),
+  text: z.array(text).min(1).max(3),
+  examples: z.array(z.strictObject({ it: text, de: text })).min(2),
+
+  /** Merkhilfe oder häufige Falle. */
+  note: text.optional(),
 })
 
+const lesson = z.strictObject({ rule, words: z.array(word).min(4), sentences: z.array(sentence).min(1) })
+
+export const unitSchema = z.strictObject({ id, title: text, subtitle: text, lessons: z.array(lesson).min(1) })
+
 export type UnitSource = z.infer<typeof unitSchema>
-export type Tip = z.infer<typeof tip>
+export type SentenceSource = z.infer<typeof sentence>
+export type Rule = z.infer<typeof rule>

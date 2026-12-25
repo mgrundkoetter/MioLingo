@@ -1,27 +1,20 @@
 id: famiglia
 title: Familie
 subtitle: Über Familie, Alter und Zuhause sprechen
-tips:
-  - title: avere, haben
-    text: Das h ist stumm. Das Alter gibt man mit avere an, nicht mit essere.
-    examples:
-      - { it: "ho, hai, ha", de: "ich habe, du hast, er/sie hat" }
-      - { it: "abbiamo, avete, hanno", de: "wir haben, ihr habt, sie haben" }
-      - { it: "Ho trent'anni.", de: "Ich bin dreißig Jahre alt." }
-  - title: Mein und dein
-    text: Vor dem Besitzwort steht normalerweise ein Artikel. Bei einzelnen Familienmitgliedern fällt er weg.
-    examples:
-      - { it: "il mio amico, la mia casa", de: "mein Freund, mein Haus" }
-      - { it: "mio padre, mia madre", de: "mein Vater, meine Mutter" }
-      - { it: "i miei genitori", de: "meine Eltern" }
-  - title: Mehrzahl
-    text: Meistens ändert sich nur der letzte Buchstabe.
-    examples:
-      - { it: "il fratello, i fratelli", de: "-o wird zu -i" }
-      - { it: "la sorella, le sorelle", de: "-a wird zu -e" }
-      - { it: "il cane, i cani", de: "-e wird zu -i" }
 lessons:
-  - words:
+  - rule:
+      id: mein-dein
+      title: "Mein und dein"
+      text:
+        - "Mein und dein richten sich nach der Sache, nicht nach dem Besitzer: *mio* bei männlichen, *mia* bei weiblichen Wörtern."
+        - "Normalerweise steht der Artikel davor. Bei einem einzelnen Familienmitglied fällt er weg."
+      examples:
+        - { it: "il mio amico", de: "mein Freund" }
+        - { it: "la mia casa", de: "mein Haus" }
+        - { it: "mio padre", de: "mein Vater" }
+        - { it: "mia madre", de: "meine Mutter" }
+      note: "*La mia famiglia* behält den Artikel, denn die Familie ist keine einzelne Person."
+    words:
       - { id: la-famiglia, it: "la famiglia", de: "die Familie" }
       - { id: la-madre, it: "la madre", de: "die Mutter" }
       - { id: il-padre, it: "il padre", de: "der Vater" }
@@ -29,12 +22,23 @@ lessons:
       - { id: la-sorella, it: "la sorella", de: "die Schwester" }
     sentences:
       - { id: s01, it: "Hai fratelli?", de: "Hast du Geschwister?" }
-      - { id: s02, it: "Ho un fratello e una sorella.", de: "Ich habe einen Bruder und eine Schwester.", alt: ["Ho una sorella e un fratello."], gap: [Ho, Ha, Hanno] }
-      - { id: s03, it: "Mia madre si chiama Carla.", de: "Meine Mutter heißt Carla.", gap: [Mia, Mio, Mie] }
+      - { id: s02, it: "Ho un fratello e una sorella.", de: "Ich habe einen Bruder und eine Schwester.", alt: ["Ho una sorella e un fratello."], gap: [Ho, Ha, Hanno], why: "„Ich habe“ heißt *ho*.", rule: avere }
+      - { id: s03, it: "Mia madre si chiama Carla.", de: "Meine Mutter heißt Carla.", gap: [Mia, Mio, Mie], why: "*Madre* ist weiblich, also *mia*.", rule: mein-dein }
       - { id: s04, it: "Mio padre lavora molto.", de: "Mein Vater arbeitet viel." }
       - { id: s05, it: "La mia famiglia è grande.", de: "Meine Familie ist groß." }
-      - { id: s06, it: "Tua sorella è simpatica.", de: "Deine Schwester ist sympathisch.", gap: [Tua, Tuo, Tue] }
-  - words:
+      - { id: s06, it: "Tua sorella è simpatica.", de: "Deine Schwester ist sympathisch.", gap: [Tua, Tuo, Tue], why: "*Sorella* ist weiblich, also *tua*.", rule: mein-dein }
+  - rule:
+      id: mehrzahl
+      title: "Mehrzahl"
+      text:
+        - "Für die Mehrzahl ändert sich der letzte Buchstabe: -o wird zu -i, -a wird zu -e und -e wird zu -i."
+        - "Auch der Artikel wechselt: *il* wird zu *i*, *la* wird zu *le*."
+      examples:
+        - { it: "il figlio, i figli", de: "der Sohn, die Söhne" }
+        - { it: "la sorella, le sorelle", de: "die Schwester, die Schwestern" }
+        - { it: "il cane, i cani", de: "der Hund, die Hunde" }
+      note: "Wörter mit Akzent am Ende bleiben gleich: *un caffè*, *due caffè*."
+    words:
       - { id: i-genitori, it: "i genitori", de: "die Eltern" }
       - { id: il-figlio, it: "il figlio", de: "der Sohn" }
       - { id: la-figlia, it: "la figlia", de: "die Tochter" }
@@ -42,25 +46,46 @@ lessons:
       - { id: sposato, it: "sposato", de: "verheiratet" }
     sentences:
       - { id: s07, it: "Sei sposato?", de: "Bist du verheiratet?" }
-      - { id: s08, it: "Abbiamo due figli.", de: "Wir haben zwei Kinder.", gap: [Abbiamo, Avete, Hanno] }
-      - { id: s09, it: "I miei genitori abitano a Milano.", de: "Meine Eltern wohnen in Mailand.", gap: [abitano, abita, abitiamo] }
+      - { id: s08, it: "Abbiamo due figli.", de: "Wir haben zwei Kinder.", gap: [Abbiamo, Avete, Hanno], why: "„Wir haben“ heißt *abbiamo*.", rule: avere }
+      - { id: s09, it: "I miei genitori abitano a Milano.", de: "Meine Eltern wohnen in Mailand.", gap: [abitano, abita, abitiamo], why: "Die Eltern sind mehrere, also endet das Verb auf -ano.", rule: verben-are }
       - { id: s10, it: "Il bambino dorme.", de: "Das Kind schläft." }
       - { id: s11, it: "La loro figlia studia a Bologna.", de: "Ihre Tochter studiert in Bologna." }
-      - { id: s12, it: "Mio figlio va a scuola.", de: "Mein Sohn geht zur Schule.", gap: [va, vado, vai] }
-  - words:
+      - { id: s12, it: "Mio figlio va a scuola.", de: "Mein Sohn geht zur Schule.", gap: [va, vado, vai], why: "*Andare* ist unregelmäßig. „Er geht“ heißt *va*." }
+  - rule:
+      id: alter
+      title: "Alter: man hat Jahre"
+      text:
+        - "Auf Italienisch „ist“ man nicht dreißig, man „hat“ dreißig Jahre. Du brauchst also *avere*, nicht *essere*."
+        - "Das Wort *anni* gehört dazu und darf nicht fehlen."
+      examples:
+        - { it: "Quanti anni hai?", de: "Wie alt bist du?" }
+        - { it: "Ho trent'anni.", de: "Ich bin dreißig." }
+    words:
       - { id: il-nonno, it: "il nonno", de: "der Großvater" }
       - { id: la-nonna, it: "la nonna", de: "die Großmutter" }
       - { id: lo-zio, it: "lo zio", de: "der Onkel" }
       - { id: vecchio, it: "vecchio", de: "alt" }
       - { id: giovane, it: "giovane", de: "jung" }
     sentences:
-      - { id: s13, it: "Quanti anni hai?", de: "Wie alt bist du?", gap: [hai, sei, ho] }
-      - { id: s14, it: "Mia nonna ha ottant'anni.", de: "Meine Großmutter ist achtzig Jahre alt.", gap: [ha, è, hai] }
+      - { id: s13, it: "Quanti anni hai?", de: "Wie alt bist du?", gap: [hai, sei, ho], why: "Beim Alter steht *avere*, „du hast“ heißt *hai*.", rule: alter }
+      - { id: s14, it: "Mia nonna ha ottant'anni.", de: "Meine Großmutter ist achtzig Jahre alt.", gap: [ha, è, hai], why: "Beim Alter steht *avere*, „sie hat“ heißt *ha*.", rule: alter }
       - { id: s15, it: "Lo zio Carlo è ancora giovane.", de: "Onkel Carlo ist noch jung." }
       - { id: s16, it: "Il nonno racconta una storia.", de: "Der Großvater erzählt eine Geschichte." }
       - { id: s17, it: "La nonna cucina molto bene.", de: "Die Großmutter kocht sehr gut." }
-      - { id: s18, it: "I nonni hanno una vecchia casa.", de: "Die Großeltern haben ein altes Haus.", gap: [hanno, ha, abbiamo] }
-  - words:
+      - { id: s18, it: "I nonni hanno una vecchia casa.", de: "Die Großeltern haben ein altes Haus.", gap: [hanno, ha, abbiamo], why: "Die Großeltern sind mehrere, also *hanno*.", rule: avere }
+  - rule:
+      id: a-in
+      title: "Wo? a und in"
+      text:
+        - "Bei Städten steht *a*, bei Ländern steht *in*."
+        - "Bei Orten im Alltag gibt es feste Wendungen, die man am besten als Ganzes lernt."
+      examples:
+        - { it: "a Milano", de: "in Mailand" }
+        - { it: "in Italia", de: "in Italien" }
+        - { it: "a casa", de: "zu Hause" }
+        - { it: "in giardino", de: "im Garten" }
+      note: "*A* und *in* heißen auch „nach“: *Vado a Roma*, *vado in Italia*."
+    words:
       - { id: la-casa, it: "la casa", de: "das Haus" }
       - { id: il-cane, it: "il cane", de: "der Hund" }
       - { id: il-gatto, it: "il gatto", de: "die Katze" }
@@ -68,12 +93,24 @@ lessons:
       - { id: piccolo, it: "piccolo", de: "klein" }
     sentences:
       - { id: s19, it: "Il cane è in giardino.", de: "Der Hund ist im Garten." }
-      - { id: s20, it: "I gatti sono piccoli.", de: "Die Katzen sind klein.", gap: [piccoli, piccolo, piccole] }
+      - { id: s20, it: "I gatti sono piccoli.", de: "Die Katzen sind klein.", gap: [piccoli, piccolo, piccole], why: "*Gatti* ist männlich und Mehrzahl, also endet das Adjektiv auf -i.", rule: mehrzahl }
       - { id: s21, it: "Abbiamo una casa piccola.", de: "Wir haben ein kleines Haus.", alt: ["Abbiamo una piccola casa."] }
-      - { id: s22, it: "Sono a casa.", de: "Ich bin zu Hause.", gap: [a, in, di] }
+      - { id: s22, it: "Sono a casa.", de: "Ich bin zu Hause.", gap: [a, in, di], why: "„Zu Hause“ ist eine feste Wendung: *a casa*.", rule: a-in }
       - { id: s23, it: "Avete un cane?", de: "Habt ihr einen Hund?" }
       - { id: s24, it: "Il gatto beve il latte.", de: "Die Katze trinkt die Milch." }
-  - words:
+  - rule:
+      id: questo-quello
+      title: "Hier und dort: questo, quello"
+      text:
+        - "*Questo* zeigt auf etwas nahe bei dir, *quello* auf etwas weiter weg. Denk dir einfach „hier“ oder „dort“ dazu."
+        - "Beide enden wie ein Adjektiv: -o bei männlich, -a bei weiblich."
+      examples:
+        - { it: "Questo è Luca.", de: "Das hier ist Luca." }
+        - { it: "Quello è Marco.", de: "Das dort ist Marco." }
+        - { it: "Questa è mia moglie.", de: "Das hier ist meine Frau." }
+        - { it: "Quella è mia sorella.", de: "Das dort ist meine Schwester." }
+      note: "Im Deutschen sagen wir für beides oft nur „das“. Italienisch verlangt die Entscheidung: nah oder fern?"
+    words:
       - { id: la-moglie, it: "la moglie", de: "die Ehefrau" }
       - { id: il-marito, it: "il marito", de: "der Ehemann" }
       - { id: insieme, it: "insieme", de: "zusammen" }
@@ -81,8 +118,11 @@ lessons:
       - { id: la-foto, it: "la foto", de: "das Foto" }
     sentences:
       - { id: s25, it: "Mia moglie è di Napoli.", de: "Meine Frau ist aus Neapel." }
-      - { id: s26, it: "Suo marito parla tedesco.", de: "Ihr Mann spricht Deutsch.", gap: [parla, parlo, parlano] }
+      - { id: s26, it: "Suo marito parla tedesco.", de: "Ihr Mann spricht Deutsch.", gap: [parla, parlo, parlano], why: "„Er spricht“ heißt *parla*.", rule: verben-are }
       - { id: s27, it: "Mangiamo sempre insieme.", de: "Wir essen immer zusammen." }
-      - { id: s28, it: "Loro sono molto felici.", de: "Sie sind sehr glücklich.", alt: ["Sono molto felici."], gap: [felici, felice, felicità] }
+      - { id: s28, it: "Loro sono molto felici.", de: "Sie sind sehr glücklich.", alt: ["Sono molto felici."], gap: [felici, felice, felicità], why: "*Felice* endet auf -e, in der Mehrzahl auf -i.", rule: mehrzahl }
       - { id: s29, it: "Chi è nella foto?", de: "Wer ist auf dem Foto?" }
       - { id: s30, it: "Questa è una foto di mio fratello.", de: "Das ist ein Foto von meinem Bruder." }
+      - { id: s31, it: "Questo è mio marito.", de: "Das hier ist mein Mann.", gap: [Questo, Questa, Questi], why: "*Marito* ist männlich, also *questo*.", rule: questo-quello }
+      - { id: s32, it: "Questa casa è piccola, quella è grande.", de: "Dieses Haus ist klein, das dort ist groß.", gap: [quella, quello, questa], why: "Das Haus steht weiter weg und *casa* ist weiblich, also *quella*.", rule: questo-quello }
+      - { id: s33, it: "Quello è mio fratello.", de: "Das dort ist mein Bruder.", gap: [Quello, Quella, Questo], why: "Der Bruder ist weiter weg und männlich, also *quello*.", rule: questo-quello }

@@ -1,64 +1,93 @@
 id: al-bar
 title: In der Bar
 subtitle: Bestellen, bezahlen, höflich bleiben
-tips:
-  - title: Der, die, das
-    text: Welcher Artikel passt, hängt vom Geschlecht und vom Anfang des Wortes ab.
-    examples:
-      - { it: "il caffè, la birra", de: "Normalfall, männlich und weiblich" }
-      - { it: "lo zucchero, lo studente", de: "männlich vor z oder s mit Konsonant" }
-      - { it: "l'acqua, l'amico", de: "vor Vokal" }
-  - title: Ein, eine
-    text: Beim unbestimmten Artikel gilt dieselbe Idee.
-    examples:
-      - { it: "un caffè, un amico", de: "männlich" }
-      - { it: "uno studente", de: "männlich vor z oder s mit Konsonant" }
-      - { it: "una birra, un'amica", de: "weiblich, vor Vokal mit Apostroph" }
-  - title: Ich hätte gern
-    text: Vorrei klingt freundlicher als voglio und passt bei jeder Bestellung.
-    examples:
-      - { it: "Vorrei un cornetto.", de: "Ich hätte gern ein Hörnchen." }
 lessons:
-  - words:
+  - rule:
+      id: vorrei
+      title: "Höflich bestellen: vorrei"
+      text:
+        - "*Vorrei* heißt „ich hätte gern“ und ist beim Bestellen immer richtig."
+        - "Danach folgt einfach, was du möchtest: eine Sache oder ein Verb in der Grundform."
+      examples:
+        - { it: "Vorrei un caffè.", de: "Ich hätte gern einen Kaffee." }
+        - { it: "Vorrei pagare.", de: "Ich möchte gern bezahlen." }
+      note: "*Voglio* heißt „ich will“ und klingt im Café so direkt wie im Deutschen."
+    words:
       - { id: il-caffe, it: "il caffè", de: "der Kaffee" }
       - { id: lacqua, it: "l'acqua", de: "das Wasser" }
       - { id: il-cornetto, it: "il cornetto", de: "das Hörnchen" }
       - { id: vorrei, it: "vorrei", de: "ich hätte gern" }
       - { id: per-favore, it: "per favore", de: "bitte (beim Fragen)" }
     sentences:
-      - { id: s01, it: "Vorrei un caffè, per favore.", de: "Ich hätte gern einen Kaffee, bitte.", alt: ["Per favore, vorrei un caffè."], gap: [un, una, uno] }
+      - { id: s01, it: "Vorrei un caffè, per favore.", de: "Ich hätte gern einen Kaffee, bitte.", alt: ["Per favore, vorrei un caffè."], gap: [un, una, uno], why: "*Caffè* ist männlich, also *un*.", rule: un-una }
       - { id: s02, it: "Un cornetto e un cappuccino.", de: "Ein Hörnchen und einen Cappuccino.", alt: ["Un cappuccino e un cornetto."] }
       - { id: s03, it: "Vorrei un bicchiere d'acqua.", de: "Ich hätte gern ein Glas Wasser." }
-      - { id: s04, it: "Prendi un caffè?", de: "Nimmst du einen Kaffee?", gap: [Prendi, Prendo, Prende] }
+      - { id: s04, it: "Prendi un caffè?", de: "Nimmst du einen Kaffee?", gap: [Prendi, Prendo, Prende], why: "Gefragt wird „du“, also endet das Verb auf -i." }
       - { id: s05, it: "Sì, volentieri!", de: "Ja, gern!" }
       - { id: s06, it: "Il caffè è molto buono.", de: "Der Kaffee ist sehr gut." }
-  - words:
+  - rule:
+      id: artikel
+      title: "Der und die: il, lo, la, l'"
+      text:
+        - "Es ist dieselbe Idee wie bei *un*, *uno* und *una*. *Il* ist der Normalfall für männliche Wörter, *la* für weibliche."
+        - "*Lo* steht dort, wo du auch *uno* sagen würdest. Vor einem Vokal wird aus *lo* und *la* ein *l'*."
+      examples:
+        - { it: "il vino", de: "der Wein" }
+        - { it: "la birra", de: "das Bier" }
+        - { it: "lo zucchero", de: "der Zucker" }
+        - { it: "l'acqua", de: "das Wasser" }
+      note: "Merkhilfe: *uno zio*, *lo zio*. *Un vino*, *il vino*."
+    words:
       - { id: la-birra, it: "la birra", de: "das Bier" }
       - { id: il-vino, it: "il vino", de: "der Wein" }
       - { id: il-latte, it: "il latte", de: "die Milch" }
       - { id: lo-zucchero, it: "lo zucchero", de: "der Zucker" }
       - { id: bere, it: "bere", de: "trinken" }
     sentences:
-      - { id: s07, it: "Cosa bevi?", de: "Was trinkst du?", gap: [bevi, bevo, beve] }
-      - { id: s08, it: "Bevo una birra.", de: "Ich trinke ein Bier.", gap: [una, un, uno] }
+      - { id: s07, it: "Cosa bevi?", de: "Was trinkst du?", gap: [bevi, bevo, beve], why: "Gefragt wird „du“, also endet das Verb auf -i." }
+      - { id: s08, it: "Bevo una birra.", de: "Ich trinke ein Bier.", gap: [una, un, uno], why: "*Birra* ist weiblich, also *una*.", rule: un-una }
       - { id: s09, it: "Il caffè è senza zucchero.", de: "Der Kaffee ist ohne Zucker." }
       - { id: s10, it: "Vorrei un tè con latte.", de: "Ich hätte gern einen Tee mit Milch." }
       - { id: s11, it: "Il vino rosso è buono.", de: "Der Rotwein ist gut." }
-      - { id: s12, it: "Dov'è lo zucchero?", de: "Wo ist der Zucker?", gap: [lo, il, la] }
-  - words:
+      - { id: s12, it: "Dov'è lo zucchero?", de: "Wo ist der Zucker?", gap: [lo, il, la], why: "Vor z steht *lo*.", rule: artikel }
+  - rule:
+      id: avere
+      title: "haben: avere"
+      text:
+        - "*Avere* ist unregelmäßig wie *essere*. Das h spricht man nie, es unterscheidet nur beim Schreiben."
+        - "Hunger und Durst „hat“ man wie im Deutschen."
+      examples:
+        - { it: "ho", de: "ich habe" }
+        - { it: "hai", de: "du hast" }
+        - { it: "ha", de: "er, sie hat" }
+        - { it: "abbiamo", de: "wir haben" }
+        - { it: "avete", de: "ihr habt" }
+        - { it: "hanno", de: "sie haben" }
+      note: "*Ho* klingt wie *o* („oder“), *ha* wie *a* („in, nach“). Das h hilft beim Lesen."
+    words:
       - { id: mangiare, it: "mangiare", de: "essen" }
       - { id: il-panino, it: "il panino", de: "das belegte Brötchen" }
       - { id: il-formaggio, it: "il formaggio", de: "der Käse" }
       - { id: il-pane, it: "il pane", de: "das Brot" }
       - { id: la-fame, it: "la fame", de: "der Hunger" }
     sentences:
-      - { id: s13, it: "Ho fame.", de: "Ich habe Hunger.", gap: [Ho, Hai, Ha] }
-      - { id: s14, it: "Hai sete?", de: "Hast du Durst?", gap: [Hai, Ho, Ha] }
+      - { id: s13, it: "Ho fame.", de: "Ich habe Hunger.", gap: [Ho, Hai, Ha], why: "„Ich habe“ heißt *ho*.", rule: avere }
+      - { id: s14, it: "Hai sete?", de: "Hast du Durst?", gap: [Hai, Ho, Ha], why: "„Du hast“ heißt *hai*.", rule: avere }
       - { id: s15, it: "Mangio un panino con formaggio.", de: "Ich esse ein Brötchen mit Käse." }
-      - { id: s16, it: "Cosa mangiate?", de: "Was esst ihr?", gap: [mangiate, mangiamo, mangiano] }
+      - { id: s16, it: "Cosa mangiate?", de: "Was esst ihr?", gap: [mangiate, mangiamo, mangiano], why: "Bei „ihr“ endet das Verb auf -ate.", rule: verben-are }
       - { id: s17, it: "Il pane è fresco.", de: "Das Brot ist frisch." }
       - { id: s18, it: "Noi mangiamo una pizza.", de: "Wir essen eine Pizza.", alt: ["Mangiamo una pizza."] }
-  - words:
+  - rule:
+      id: potere
+      title: "Können: posso, puoi, può"
+      text:
+        - "*Posso* heißt „ich kann“ oder „darf ich“. Damit fragst du höflich nach fast allem."
+        - "Das zweite Verb bleibt in der Grundform. Anders als im Deutschen steht es direkt danach."
+      examples:
+        - { it: "Posso pagare?", de: "Kann ich bezahlen?" }
+        - { it: "Puoi ripetere?", de: "Kannst du wiederholen?" }
+        - { it: "Può aspettare.", de: "Er oder sie kann warten." }
+    words:
       - { id: il-conto, it: "il conto", de: "die Rechnung" }
       - { id: pagare, it: "pagare", de: "bezahlen" }
       - { id: quanto, it: "quanto", de: "wie viel" }
@@ -67,11 +96,22 @@ lessons:
     sentences:
       - { id: s19, it: "Il conto, per favore.", de: "Die Rechnung, bitte.", alt: ["Per favore, il conto."] }
       - { id: s20, it: "Quanto costa?", de: "Wie viel kostet das?" }
-      - { id: s21, it: "Posso pagare con la carta?", de: "Kann ich mit Karte bezahlen?", gap: [Posso, Puoi, Può] }
+      - { id: s21, it: "Posso pagare con la carta?", de: "Kann ich mit Karte bezahlen?", gap: [Posso, Puoi, Può], why: "„Kann ich“ heißt *posso*.", rule: potere }
       - { id: s22, it: "Costa tre euro.", de: "Das kostet drei Euro." }
       - { id: s23, it: "È troppo caro.", de: "Das ist zu teuer." }
-      - { id: s24, it: "La birra è molto cara.", de: "Das Bier ist sehr teuer.", gap: [cara, caro, cari] }
-  - words:
+      - { id: s24, it: "La birra è molto cara.", de: "Das Bier ist sehr teuer.", gap: [cara, caro, cari], why: "*Birra* ist weiblich, also *cara*.", rule: geschlecht }
+  - rule:
+      id: piacere
+      title: "Mögen: mi piace"
+      text:
+        - "Italienisch sagt nicht „ich mag Eis“, sondern „mir gefällt das Eis“. Das Eis ist also das, was etwas tut."
+        - "Deshalb richtet sich das Verb nach der Sache: *piace* bei einer, *piacciono* bei mehreren."
+      examples:
+        - { it: "Mi piace il gelato.", de: "Ich mag Eis." }
+        - { it: "Mi piacciono i cornetti.", de: "Ich mag Hörnchen." }
+        - { it: "Ti piace?", de: "Magst du es?" }
+      note: "Der Artikel bleibt stehen, auch wenn wir ihn im Deutschen weglassen."
+    words:
       - { id: il-tavolo, it: "il tavolo", de: "der Tisch" }
       - { id: il-cameriere, it: "il cameriere", de: "der Kellner" }
       - { id: il-gelato, it: "il gelato", de: "das Eis" }
@@ -80,7 +120,7 @@ lessons:
     sentences:
       - { id: s25, it: "Un tavolo per due, per favore.", de: "Einen Tisch für zwei, bitte.", alt: ["Per favore, un tavolo per due."] }
       - { id: s26, it: "Il cameriere è gentile.", de: "Der Kellner ist nett." }
-      - { id: s27, it: "Mi piace il gelato.", de: "Ich mag Eis.", alt: ["Il gelato mi piace."], gap: [piace, piaci, piacciono] }
-      - { id: s28, it: "L'acqua è fredda.", de: "Das Wasser ist kalt.", gap: [fredda, freddo, freddi] }
+      - { id: s27, it: "Mi piace il gelato.", de: "Ich mag Eis.", alt: ["Il gelato mi piace."], gap: [piace, piaci, piacciono], why: "Das Eis ist eine Sache, also *piace*.", rule: piacere }
+      - { id: s28, it: "L'acqua è fredda.", de: "Das Wasser ist kalt.", gap: [fredda, freddo, freddi], why: "*Acqua* ist weiblich, also *fredda*.", rule: geschlecht }
       - { id: s29, it: "Il caffè è ancora caldo.", de: "Der Kaffee ist noch heiß." }
       - { id: s30, it: "Prendo un gelato al limone.", de: "Ich nehme ein Zitroneneis." }

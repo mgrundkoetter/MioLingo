@@ -1,6 +1,7 @@
 import type { Unit } from '../content'
 import type { Progress } from '../core/progress'
 import { LessonTile, Panel } from './Maiolica'
+import { RuleBody } from './RuleBody'
 import { BackLink } from './controls'
 
 type Props = { unit: Unit; progress: Progress; onStart: (lessonId: string) => void }
@@ -45,20 +46,10 @@ export function UnitView({ unit, progress, onStart }: Props) {
       <section>
         <h2>Grammatik</h2>
         <div className="rows">
-          {unit.tips.map((tip) => (
-            <details key={tip.title}>
-              <summary>{tip.title}</summary>
-              <p>{tip.text}</p>
-              <dl className="examples">
-                {tip.examples.map((example) => (
-                  <div key={example.it}>
-                    <dt className="italian" lang="it">
-                      {example.it}
-                    </dt>
-                    <dd>{example.de}</dd>
-                  </div>
-                ))}
-              </dl>
+          {unit.lessons.map(({ rule }) => (
+            <details key={rule.id}>
+              <summary>{rule.title}</summary>
+              <RuleBody rule={rule} />
             </details>
           ))}
         </div>
