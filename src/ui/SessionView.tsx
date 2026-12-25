@@ -1,0 +1,108 @@
+import { useEffect, useState } from 'react'
+import type { Verdict } from '../core/answer'
+import { advance, newResults, startRun, stepItemIds, type Run } from '../core/run'
+import type { Session } from '../core/session'
+import { playAudio, preloadAudio, stopAudio } from '../platform/audio'
+import { Player } from './controls'
+import { GapStep } from './steps/GapStep'
+import { IntroStep } from './steps/IntroStep'
+import { PairsStep } from './steps/PairsStep'
+import { SpeakStep } from './steps/SpeakStep'
+import { TilesStep } from './steps/TilesStep'
+import { TypeStep } from './steps/TypeStep'
+
+type Props = {
+  session: Session
+  onGrade: (itemId: string, correct: boolean) => void
+  onQuit: () => void
+  onFinish: (run: Run) => void
+}
+
+const TITLES: Record<Verdict, string> = {
+  correct: 'Richtig',
+  accent: 'Richtig, achte auf Akzente und Apostrophe',
+  wrong: 'Noch nicht ganz',
+}
+
+export function SessionView({ session, onGrade, onQuit, onFinish }: Props) {
+  const [run, setRun] = useState(() => startRun(session.steps))
+  const [turn, setTurn] = useState(0)
+  const [verdict, setVerdict] = useState<Verdict>()
+  const step = run.queue[0]!
+
+  useEffect(() => preloadAudio(session.steps.flatMap(stepItemIds)), [session])
+
+  const next = (results: Record<string, boolean>) => {
+    stopAudio()
+    for (const [id, correct] of newResults(run, results)) onGrade(id, correct)
+    const after = advance(run, results)
+    if (!after.queue.length) return onFinish(after)
+    setRun(after)
+    setVerdict(undefined)
+    setTurn(turn + 1)
+    window.scrollTo(0, 0)
+  }
+
+  const check = (itemId: string) => (result: Verdict) => {
+    setVerdict(result)
+    void playAudio(itemId)
+  }
+
+  const body = () => {
+    switch (step.type) {
+      case 'intro':
+        return <IntroStep items={step.items} onDone={() => next({})} />
+      case 'pairs':
+        return <PairsStep items={step.items} graded={step.graded} onDone={next} />
+      case 'speak':
+        return <SpeakStep item={step.item} recall={step.recall} onDone={next} />
+      case 'tiles':
+        return <TilesStep step={step} checked={!!verdict} onCheck={check(step.item.id)} />
+      case 'gap':
+        return <GapStep step={step} checked={!!verdict} onCheck={check(step.item.id)} />
+      case 'type':
+        return <TypeStep item={step.item} checked={!!verdict} onCheck={check(step.item.id)} />
+    }
+  }
+
+  const listening = step.type === 'type' || (step.type === 'tiles' && step.prompt === 'audio')
+
+  return (
+    <main className="session">
+      <header className="topbar">
+        <button className="link" onClick={onQuit}>
+          Beenden
+        </button>
+        <progress value={run.done} max={run.total} aria-label="Fortschritt der Sitzung" />
+      </header>
+
+      <div className="step" key={turn}>
+        {body()}
+      </div>
+
+      {(listening || step.type === 'speak') && !verdict && (
+        <button className="link skip" onClick={() => next({})}>
+          {listening ? 'Kann gerade nicht hören' : 'Kann gerade nicht sprechen'}
+        </button>
+      )}
+
+      {verdict && 'item' in step && (
+        <section className={`feedback ${verdict === 'wrong' ? 'wrong' : 'right'}`} aria-live="polite">
+          <h2>{TITLES[verdict]}</h2>
+          <p className="strong" lang="it">
+            {step.item.it}
+          </p>
+          <p>{step.item.de}</p>
+          <Player itemId={step.item.id} />
+          <button
+            className="btn primary"
+            ref={(button) => button?.focus({ preventScroll: true })}
+            onClick={() => next({ [step.item.id]: verdict !== 'wrong' })}
+          >
+            Weiter
+          </button>
+        </section>
+      )}
+    </main>
+  )
+}

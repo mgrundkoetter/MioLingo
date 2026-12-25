@@ -1,0 +1,39 @@
+import { emptyProgress, parseProgress, type Progress } from '../core/progress'
+
+const KEY = 'miolingo.progress'
+
+export function loadProgress(): Progress {
+  const json = localStorage.getItem(KEY)
+  if (!json) return emptyProgress()
+  try {
+    return parseProgress(json)
+  } catch {
+    localStorage.setItem(`${KEY}.defekt`, json)
+    return emptyProgress()
+  }
+}
+
+export function saveProgress(progress: Progress) {
+  localStorage.setItem(KEY, JSON.stringify(progress))
+}
+
+/** Bittet den Browser, die Daten nicht von sich aus zu löschen. */
+export function keepStorage() {
+  void navigator.storage?.persist?.()
+}
+
+/** Auf dem iPhone über das Teilen-Menü, sonst als Download. */
+export async function exportProgress(progress: Progress, name: string) {
+  const file = new File([JSON.stringify(progress)], name, { type: 'application/json' })
+  if (navigator.canShare?.({ files: [file] })) {
+    await navigator.share({ files: [file] }).catch((error: unknown) => {
+      if (!(error instanceof DOMException && error.name === 'AbortError')) throw error
+    })
+    return
+  }
+  const link = document.createElement('a')
+  link.href = URL.createObjectURL(file)
+  link.download = name
+  link.click()
+  setTimeout(() => URL.revokeObjectURL(link.href), 10_000)
+}
