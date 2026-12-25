@@ -18,7 +18,9 @@ type Props = {
   onFinish: (run: Run) => void
 }
 
-const TITLES: Record<Verdict, string> = {
+const PRAISE = ['Esatto!', 'Perfetto!', 'Giusto!', 'Ottimo!', 'Benissimo!']
+
+const HINTS: Record<Verdict, string> = {
   correct: 'Richtig',
   accent: 'Richtig, achte auf Akzente und Apostrophe',
   wrong: 'Noch nicht ganz',
@@ -70,8 +72,10 @@ export function SessionView({ session, onGrade, onQuit, onFinish }: Props) {
   return (
     <main className="session">
       <header className="topbar">
-        <button className="link" onClick={onQuit}>
-          Beenden
+        <button className="icon" onClick={onQuit} aria-label="Beenden">
+          <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
         </button>
         <progress value={run.done} max={run.total} aria-label="Fortschritt der Sitzung" />
       </header>
@@ -88,8 +92,13 @@ export function SessionView({ session, onGrade, onQuit, onFinish }: Props) {
 
       {verdict && 'item' in step && (
         <section className={`feedback ${verdict === 'wrong' ? 'wrong' : 'right'}`} aria-live="polite">
-          <h2>{TITLES[verdict]}</h2>
-          <p className="strong" lang="it">
+          {verdict !== 'wrong' && (
+            <p className="praise" lang="it">
+              {PRAISE[turn % PRAISE.length]}
+            </p>
+          )}
+          <h2>{HINTS[verdict]}</h2>
+          <p className="phrase italian" lang="it">
             {step.item.it}
           </p>
           <p>{step.item.de}</p>

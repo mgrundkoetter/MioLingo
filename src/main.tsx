@@ -1,4 +1,4 @@
-import '@fontsource-variable/gabarito'
+import '@fontsource-variable/bodoni-moda/opsz.css'
 import '@fontsource-variable/manrope'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'

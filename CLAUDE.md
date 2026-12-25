@@ -28,5 +28,6 @@ A session flows through three modules. `session.ts` turns content and progress i
 - Item ids (`unit.item`) are keys in the user's saved progress and names of audio files. Never rename or reuse them; editing the text is fine.
 - The saved format is `version: 1` in `src/core/progress.ts`. Changing it needs a migration, because backups and devices hold old data.
 - `content/audio.json` records the text behind each clip. The content test fails when it is out of date.
-- iOS only plays audio from an element unlocked by a tap, so everything goes through the single player in `src/platform/audio.ts`.
-- Colours, fonts and spacing come from `src/styles/tokens.css`. Peach is reserved for primary actions and selection.
+- iOS only plays audio from an element unlocked by a tap, so everything goes through the single player in `src/platform/audio.ts`. Recordings (`recorder.ts`) release the microphone after each take, because playback is quiet while it is open.
+- `#/spracherkennung` is an experiment (issue #12) that measures Safari's speech recognition. Exercises do not depend on it.
+- Colours, fonts and spacing come from `src/styles/tokens.css`. The look follows maiolica tiles: a finished lesson paints one tile (`src/ui/Maiolica.tsx`), and each unit takes its motif from its position. Italian text uses Bodoni (`.italian`, `.display`), German uses Manrope.

@@ -30,20 +30,35 @@ export function unlockAudio() {
 
 export const preloadAudio = (itemIds: string[]) => itemIds.forEach((id) => void source(id).catch(() => {}))
 
-/** Liefert false, wenn der Ton nicht abgespielt werden konnte. */
-export async function playAudio(itemId: string, slow = false): Promise<boolean> {
+async function play(url: string | Promise<string>, rate = 1): Promise<boolean> {
   const request = ++latest
   try {
-    const url = await source(itemId)
+    const src = await url
     if (request !== latest) return true
-    player.src = url
-    player.defaultPlaybackRate = player.playbackRate = slow ? 0.65 : 1
+    player.src = src
+    player.defaultPlaybackRate = player.playbackRate = rate
     await player.play()
     return true
   } catch (error) {
     // Ein neuer Abspielbefehl bricht den alten ab, das ist kein Fehler.
     return error instanceof DOMException && error.name === 'AbortError'
   }
+}
+
+/** Liefert false, wenn der Ton nicht abgespielt werden konnte. */
+export const playAudio = (itemId: string, slow = false) => play(source(itemId), slow ? 0.65 : 1)
+
+export const playRecording = (url: string) => play(url)
+
+/** Spielt das Original und direkt danach die eigene Aufnahme. */
+export async function playComparison(itemId: string, recordingUrl: string) {
+  if (!(await playAudio(itemId))) return playRecording(recordingUrl)
+  const request = latest
+  await new Promise((resolve) => {
+    player.addEventListener('ended', resolve, { once: true })
+    player.addEventListener('pause', resolve, { once: true })
+  })
+  return player.ended && request === latest ? playRecording(recordingUrl) : true
 }
 
 export function stopAudio() {

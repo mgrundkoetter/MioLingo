@@ -1,5 +1,7 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { toDay } from '../core/dates'
+import { stopAudio } from '../platform/audio'
+import { startRecording, type Recording } from '../platform/recorder'
 
 /** Der heutige Tag, auch wenn die App über Nacht offen bleibt. */
 export function useToday() {
@@ -23,4 +25,55 @@ export function useHash() {
     return () => window.removeEventListener('hashchange', update)
   }, [])
   return hash
+}
+
+const explain = (error: unknown) =>
+  error instanceof DOMException && error.name === 'NotAllowedError'
+    ? 'Das Mikrofon ist nicht freigegeben. Du kannst auch ohne Aufnahme sprechen.'
+    : 'Die Aufnahme hat nicht geklappt.'
+
+/** Eine Aufnahme zur Zeit. Sie bleibt im Speicher und verfällt mit dem Schritt. */
+export function useRecorder(onRecorded: (url: string) => void) {
+  const [state, setState] = useState<'idle' | 'starting' | 'recording'>('idle')
+  const [url, setUrl] = useState<string>()
+  const [error, setError] = useState<string>()
+  const active = useRef<Recording>(undefined)
+  const mounted = useRef(true)
+
+  useEffect(() => {
+    mounted.current = true
+    return () => {
+      mounted.current = false
+      active.current?.cancel()
+      active.current = undefined
+    }
+  }, [])
+  useEffect(() => () => void (url && URL.revokeObjectURL(url)), [url])
+
+  const toggle = async () => {
+    setError(undefined)
+    try {
+      if (active.current) {
+        const recording = active.current
+        active.current = undefined
+        const recorded = await recording.stop()
+        if (!mounted.current) return URL.revokeObjectURL(recorded)
+        setUrl(recorded)
+        setState('idle')
+        onRecorded(recorded)
+      } else {
+        stopAudio()
+        setState('starting')
+        const recording = await startRecording()
+        if (!mounted.current) return recording.cancel()
+        active.current = recording
+        setState('recording')
+      }
+    } catch (e) {
+      setState('idle')
+      setError(explain(e))
+    }
+  }
+
+  return { state, url, error, toggle }
 }

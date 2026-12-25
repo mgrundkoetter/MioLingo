@@ -27,8 +27,8 @@ export function GapStep({ step: { item, options }, checked, onCheck }: Props) {
   return (
     <>
       <h1>Was fehlt?</h1>
-      <div className="card prompt">
-        <p className="phrase" lang="it">
+      <div className="prompt">
+        <p className="phrase italian" lang="it">
           {before}
           <span className="gap">{choice ?? <span className="visually-hidden">Lücke</span>}</span>
           {after}

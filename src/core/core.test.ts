@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import { unitItems, units } from '../content'
-import { checkAnswer, tokens } from './answer'
+import { checkAnswer, compareWords, tokens } from './answer'
 import { addDays, toDay, weekOf } from './dates'
+import { nearestIndex } from './flow'
 import { emptyProgress, finishSession, grade, parseProgress, type Progress } from './progress'
 import { seeded } from './random'
 import { advance, newResults, startRun } from './run'
@@ -42,6 +43,35 @@ describe('checkAnswer', () => {
   })
   it('zerlegt Sätze ohne Satzzeichen', () => {
     expect(tokens("Dov'è, scusa?")).toEqual(["Dov'è", 'scusa'])
+  })
+})
+
+describe('compareWords', () => {
+  const missing = (expected: string, heard: string) => compareWords(expected, heard).filter((w) => !w.ok).map((w) => w.word)
+
+  it('markiert falsche und fehlende Wörter', () => {
+    expect(missing('Vorrei un caffè, per favore.', 'vorrei un tè per favore')).toEqual(['caffè'])
+    expect(missing('Sto bene, grazie.', 'sto bene')).toEqual(['grazie'])
+    expect(missing('Ciao', '')).toEqual(['Ciao'])
+  })
+  it('verzeiht zusätzliche Wörter und Akzente', () => {
+    expect(missing('È troppo caro.', 'allora e troppo troppo caro')).toEqual([])
+  })
+  it('achtet auf die Reihenfolge', () => {
+    expect(missing('due e tre', 'tre e due')).toHaveLength(2)
+  })
+})
+
+describe('nearestIndex', () => {
+  const layout = { width: 210, gap: 10, rowHeight: 40 }
+
+  it('findet Anfang, Mitte und Ende einer Zeile', () => {
+    const at = (x: number) => nearestIndex([60, 60], 60, { x, y: 20 }, layout)
+    expect([at(0), at(100), at(200)]).toEqual([0, 1, 2])
+  })
+  it('findet Plätze in der zweiten Zeile', () => {
+    const at = (x: number, y: number) => nearestIndex([60, 60, 60, 60], 60, { x, y }, layout)
+    expect([at(20, 70), at(100, 70), at(100, 20)]).toEqual([3, 4, 1])
   })
 })
 

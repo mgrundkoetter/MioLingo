@@ -4,12 +4,12 @@ import { units } from '../content'
 import { toDay } from '../core/dates'
 import { finishSession, grade } from '../core/progress'
 import { seeded } from '../core/random'
-import type { Run } from '../core/run'
 import { buildSession, type Session, type SessionMode } from '../core/session'
 import { stopAudio, unlockAudio } from '../platform/audio'
 import { keepStorage, loadProgress, saveProgress } from '../platform/storage'
-import { DoneView } from './DoneView'
+import { DoneView, type Result } from './DoneView'
 import { HomeView } from './HomeView'
+import { RecognitionTest } from './RecognitionTest'
 import { SessionView } from './SessionView'
 import { SettingsView } from './SettingsView'
 import { UnitView } from './UnitView'
@@ -18,7 +18,7 @@ import { useHash, useToday } from './hooks'
 export function App() {
   const [progress, setProgress] = useState(loadProgress)
   const [session, setSession] = useState<Session>()
-  const [result, setResult] = useState<Run>()
+  const [result, setResult] = useState<Result>()
   const today = useToday()
   const hash = useHash()
   const { needRefresh, updateServiceWorker } = useRegisterSW()
@@ -44,18 +44,19 @@ export function App() {
         onFinish={(run) => {
           setProgress((p) => finishSession(p, session.lesson?.id, toDay(new Date())))
           setSession(undefined)
-          setResult(run)
+          setResult({ run, newLesson: session.lesson && !progress.lessons[session.lesson.id] ? session.lesson : undefined })
         }}
       />
     )
   }
 
   if (result) {
-    return <DoneView run={result} progress={progress} today={today} onClose={() => setResult(undefined)} />
+    return <DoneView result={result} progress={progress} today={today} onClose={() => setResult(undefined)} />
   }
 
   const unit = units.find((u) => hash === `#/einheit/${u.id}`)
   if (unit) return <UnitView unit={unit} progress={progress} onStart={(lessonId) => start({ kind: 'lesson', lessonId })} />
+  if (hash === '#/spracherkennung') return <RecognitionTest />
   if (hash === '#/einstellungen') return <SettingsView progress={progress} today={today} onReplace={setProgress} />
 
   return (

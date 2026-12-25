@@ -33,10 +33,12 @@ export function SettingsView({ progress, today, onReplace }: Props) {
 
   return (
     <main className="page">
-      <BackLink />
-      <h1>Einstellungen</h1>
+      <header className="hero">
+        <BackLink />
+        <h1>Einstellungen</h1>
+      </header>
 
-      <section className="tile">
+      <section className="note">
         <h2>Backup</h2>
         <p>Dein Lernstand liegt nur auf diesem Gerät. Sichere ihn ab und zu, zum Beispiel in der Dateien-App.</p>
         <button className="btn" onClick={() => void save()}>
@@ -56,7 +58,7 @@ export function SettingsView({ progress, today, onReplace }: Props) {
         </label>
       </section>
 
-      <section className="tile">
+      <section className="note">
         <h2>Neu beginnen</h2>
         <p>Löscht Serie, Lektionen und Wiederholungen.</p>
         <button
@@ -69,10 +71,18 @@ export function SettingsView({ progress, today, onReplace }: Props) {
         </button>
       </section>
 
+      <section className="note">
+        <h2>Spracherkennung testen</h2>
+        <p>Ein Versuch, ob dein iPhone gesprochenes Italienisch zuverlässig genug versteht.</p>
+        <a className="btn" href="#/spracherkennung">
+          Zum Test
+        </a>
+      </section>
+
       <div aria-live="polite">
         {message && <p>{message}</p>}
         {pending && (
-          <section className="card">
+          <section className="note confirm">
             <p className="strong">{pending.question}</p>
             <button
               className="btn primary"

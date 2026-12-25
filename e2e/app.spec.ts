@@ -73,7 +73,7 @@ test('erste Sitzung bis zum Ende', async ({ page }) => {
 
   await button(page, 'Fertig').click()
   await page.reload()
-  await expect(page.getByRole('heading', { name: 'Für heute geschafft' })).toBeVisible()
+  await expect(page.getByText('Für heute geschafft')).toBeVisible()
   await expect(page.getByText('Kennenlernen, Lektion 2')).toBeVisible()
 })
 
@@ -100,6 +100,8 @@ test('falsche Antworten kommen in derselben Sitzung wieder', async ({ page }) =>
 })
 
 test('platzierte Wörter lassen sich verschieben und entfernen', async ({ page }) => {
+  // Feste Zeit bedeutet feste Wortauswahl.
+  await page.clock.setFixedTime('2026-01-15T10:00:00')
   await page.goto('#/einheit/al-bar')
   await page.getByRole('button', { name: /Lektion 1/ }).click()
   await button(page, 'Weiter').click()
@@ -109,22 +111,27 @@ test('platzierte Wörter lassen sich verschieben und entfernen', async ({ page }
   const placed = page.locator('.answer button')
   while (await page.locator('.pool button:enabled').count()) await page.locator('.pool button:enabled').first().click()
   const before = await placed.allTextContents()
-  const last = before.length - 1
-
-  const drag = async (from: number, to: number, side: 'left' | 'right') => {
-    const a = (await placed.nth(from).boundingBox())!
-    const b = (await placed.nth(to).boundingBox())!
-    expect(from === last || a.y < b.y).toBe(true)
-    await page.mouse.move(a.x + a.width / 2, a.y + a.height / 2)
+  const center = async (index: number) => {
+    const box = (await placed.nth(index).boundingBox())!
+    return { x: box.x + box.width / 2, y: box.y + box.height / 2 }
+  }
+  const drag = async (index: number, to: { x: number; y: number }) => {
+    const from = await center(index)
+    await page.mouse.move(from.x, from.y)
     await page.mouse.down()
-    await page.mouse.move(side === 'left' ? b.x + 3 : b.x + b.width - 3, b.y + b.height / 2, { steps: 12 })
+    await page.mouse.move(to.x, to.y, { steps: 12 })
     await page.mouse.up()
   }
 
-  await drag(last, 0, 'left')
-  await expect(placed).toHaveText([before[last]!, ...before.slice(0, -1)])
-  await drag(0, last, 'right')
-  await expect(placed).toHaveText(before)
+  // Jedes Wort nach vorn und zurück an seinen alten Platz
+  const front = { x: 20, y: (await center(0)).y }
+  for (let i = 1; i < before.length; i++) {
+    const home = await center(i)
+    await drag(i, front)
+    await expect(placed).toHaveText([before[i]!, ...before.filter((_, k) => k !== i)])
+    await drag(0, home)
+    await expect(placed).toHaveText(before)
+  }
 
   await placed.nth(1).press('ArrowLeft')
   await expect(placed).toHaveText([before[1]!, before[0]!, ...before.slice(2)])
@@ -178,4 +185,68 @@ test('alles Nötige liegt für die Nutzung ohne Internet bereit', async ({ page 
   })
   expect(cached).toContain('/MioLingo/index.html')
   expect(cached.filter((path) => path.endsWith('.mp3'))).toHaveLength(words.length + sentences.length)
+})
+
+test('eigene Aufnahme beim Nachsprechen', async ({ page }) => {
+  await page.addInitScript(() => {
+    const track = { stop: () => document.documentElement.setAttribute('data-mic', 'aus') }
+    Object.defineProperty(navigator, 'mediaDevices', { value: { getUserMedia: async () => ({ getTracks: () => [track] }) } })
+    class FakeRecorder {
+      state = 'inactive'
+      mimeType = 'audio/mp4'
+      ondataavailable?: (e: { data: Blob }) => void
+      onstop?: () => void
+      start() {
+        this.state = 'recording'
+      }
+      stop() {
+        this.state = 'inactive'
+        this.ondataavailable?.({ data: new Blob(['x']) })
+        this.onstop?.()
+      }
+    }
+    Object.assign(window, { MediaRecorder: FakeRecorder })
+  })
+  await page.goto('')
+  await button(page, 'Sitzung starten').click()
+  while ((await page.locator('h1').textContent()) !== 'Hör zu und sprich nach') await solveStep(page)
+
+  await button(page, 'Aufnehmen').click()
+  await expect(button(page, 'Ging gut')).toBeDisabled()
+  await button(page, 'Aufnahme beenden').click()
+  await expect(button(page, 'Vergleichen')).toBeVisible()
+  await expect(page.locator('html')).toHaveAttribute('data-mic', 'aus')
+  await button(page, 'Ging gut').click()
+  await expect(page.locator('h1')).not.toHaveText('Hör zu und sprich nach')
+})
+
+test('verweigertes Mikrofon blockiert die Übung nicht', async ({ page }) => {
+  await page.addInitScript(() => {
+    const getUserMedia = () => Promise.reject(new DOMException('', 'NotAllowedError'))
+    Object.defineProperty(navigator, 'mediaDevices', { value: { getUserMedia } })
+    Object.assign(window, { MediaRecorder: class {} })
+  })
+  await page.goto('')
+  await button(page, 'Sitzung starten').click()
+  while ((await page.locator('h1').textContent()) !== 'Hör zu und sprich nach') await solveStep(page)
+  await button(page, 'Aufnehmen').click()
+  await expect(page.getByText('Das Mikrofon ist nicht freigegeben')).toBeVisible()
+  await expect(button(page, 'Ging gut')).toBeEnabled()
+})
+
+test('Testseite zeigt, was die Spracherkennung verstanden hat', async ({ page }) => {
+  await page.addInitScript(() => {
+    class FakeRecognition {
+      onresult?: (e: unknown) => void
+      start() {
+        setTimeout(() => this.onresult?.({ results: [[{ transcript: 'ciao sono Mario', confidence: 0.8 }]] }), 50)
+      }
+      abort() {}
+    }
+    Object.assign(window, { SpeechRecognition: FakeRecognition, webkitSpeechRecognition: FakeRecognition })
+  })
+  await page.goto('#/spracherkennung')
+  await button(page, 'Sprechen').click()
+  await expect(page.getByText('Gehört: ciao sono Mario')).toBeVisible()
+  await expect(page.locator('.unheard')).toHaveText(['Marco '])
 })

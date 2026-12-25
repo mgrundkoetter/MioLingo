@@ -37,4 +37,4 @@ Jede Einheit ist eine Datei in `content/units/`. Nach einer Änderung an italien
 
 ## Dank
 
-Die Audiodateien sind mit [Piper](https://github.com/OHF-Voice/piper1-gpl) und der Stimme „Serena“ erzeugt, trainiert auf [serena-synthetic-it-27h](https://huggingface.co/datasets/committa/serena-synthetic-it-27h) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Die Schriften sind Gabarito und Manrope (OFL).
+Die Audiodateien sind mit [Piper](https://github.com/OHF-Voice/piper1-gpl) und der Stimme „Serena“ erzeugt, trainiert auf [serena-synthetic-it-27h](https://huggingface.co/datasets/committa/serena-synthetic-it-27h) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Die Schriften sind Bodoni Moda und Manrope (OFL).

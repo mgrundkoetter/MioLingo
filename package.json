@@ -16,7 +16,7 @@
     "audio:check": "uv run tools/audio/check.py"
   },
   "dependencies": {
-    "@fontsource-variable/gabarito": "^6.0.0",
+    "@fontsource-variable/bodoni-moda": "^6.0.0",
     "@fontsource-variable/manrope": "^6.0.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

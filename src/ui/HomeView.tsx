@@ -2,8 +2,10 @@ import { units, type Lesson } from '../content'
 import { addDays, type Day } from '../core/dates'
 import type { Progress } from '../core/progress'
 import { dueItems, nextLesson, type SessionMode } from '../core/session'
+import { streak } from '../core/streak'
 import { needsInstall } from '../platform/install'
-import { Stats, Week } from './Stats'
+import { Frieze, LessonTile, Panel } from './Maiolica'
+import { Week, WordProgress } from './Stats'
 
 type Props = {
   progress: Progress
@@ -14,11 +16,22 @@ type Props = {
 
 const unitTitle = (lesson: Lesson) => units.find((u) => u.id === lesson.unitId)!.title
 
-function headline(progress: Progress, today: Day) {
-  if (progress.days.includes(today)) return 'Für heute geschafft'
-  if (!progress.days.length) return 'Ciao!'
-  if (!progress.days.includes(addDays(today, -1))) return 'Schön, dass du wieder da bist'
-  return 'Zeit für Italienisch'
+function greeting() {
+  const hour = new Date().getHours()
+  return hour >= 5 && hour < 17 ? 'Buongiorno!' : 'Buonasera!'
+}
+
+function message(progress: Progress, today: Day) {
+  const days = streak(progress.days, today)
+  if (progress.days.includes(today)) return 'Für heute geschafft.'
+  if (!progress.days.length) return 'Mit jeder Lektion bemalst du eine Fliese. So entsteht nach und nach deine eigene Wand.'
+  if (days >= 2 && progress.days.includes(addDays(today, -1))) return `Du bist seit ${days} Tagen dran. Heute wieder?`
+  return 'Schön, dass du wieder da bist.'
+}
+
+function dueText(due: number) {
+  if (due === 0) return 'Keine Wiederholung fällig'
+  return due === 1 ? '1 Wiederholung fällig' : `${due} Wiederholungen fällig`
 }
 
 export function HomeView({ progress, today, onStart, onUpdate }: Props) {
@@ -28,10 +41,52 @@ export function HomeView({ progress, today, onStart, onUpdate }: Props) {
 
   return (
     <main className="page">
-      <header className="topbar">
-        <span className="wordmark">MioLingo</span>
-        <a href="#/einstellungen">Einstellungen</a>
-      </header>
+      <section className="hero">
+        <header className="topbar">
+          <span className="wordmark">MioLingo</span>
+          <a className="icon" href="#/einstellungen" aria-label="Einstellungen">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+              <path d="M4 7h9M19 7h1M4 17h1M11 17h9" />
+              <circle cx="16" cy="7" r="3" />
+              <circle cx="8" cy="17" r="3" />
+            </svg>
+          </a>
+        </header>
+
+        <div>
+          <h1 className="display" lang="it">
+            {greeting()}
+          </h1>
+          <p>{message(progress, today)}</p>
+        </div>
+
+        {lesson && (
+          <div className="next">
+            <LessonTile unitId={lesson.unitId} number={lesson.number} />
+            <div>
+              <p className="strong">
+                {unitTitle(lesson)}, Lektion {lesson.number}
+              </p>
+              <p className="italian" lang="it">
+                {lesson.words.map((w) => w.it).join(', ')}
+              </p>
+            </div>
+          </div>
+        )}
+
+        <button className="btn lemon" onClick={() => onStart({ kind: 'daily' })}>
+          {progress.days.includes(today) ? 'Noch eine Sitzung' : 'Sitzung starten'}
+        </button>
+        {started && (
+          <div className="review">
+            <span>{dueText(due)}</span>
+            <button className="link" onClick={() => onStart({ kind: 'review' })}>
+              Nur wiederholen
+            </button>
+          </div>
+        )}
+      </section>
+      <Frieze />
 
       {onUpdate && (
         <button className="btn" onClick={onUpdate}>
@@ -39,29 +94,8 @@ export function HomeView({ progress, today, onStart, onUpdate }: Props) {
         </button>
       )}
 
-      <section className="card today">
-        <h1>{headline(progress, today)}</h1>
-        {lesson && (
-          <div>
-            <p className="strong">
-              {unitTitle(lesson)}, Lektion {lesson.number}
-            </p>
-            <p lang="it">{lesson.words.map((w) => w.it).join(', ')}</p>
-          </div>
-        )}
-        {started && <p>{due === 0 ? 'Keine Wiederholung fällig' : due === 1 ? '1 Wiederholung fällig' : `${due} Wiederholungen fällig`}</p>}
-        <button className="btn primary" onClick={() => onStart({ kind: 'daily' })}>
-          {progress.days.includes(today) ? 'Noch eine Sitzung' : 'Sitzung starten'}
-        </button>
-        {started && (
-          <button className="btn" onClick={() => onStart({ kind: 'review' })}>
-            Nur wiederholen
-          </button>
-        )}
-      </section>
-
       {needsInstall() && (
-        <section className="tile">
+        <section className="note">
           <h2>Auf dem iPhone installieren</h2>
           <p>
             Tippe in Safari auf Teilen und dann auf „Zum Home-Bildschirm“. Mach das am besten vor der ersten Sitzung, denn die
@@ -71,20 +105,20 @@ export function HomeView({ progress, today, onStart, onUpdate }: Props) {
       )}
 
       <Week progress={progress} today={today} />
-      <Stats progress={progress} today={today} />
+      {started && <WordProgress progress={progress} />}
 
       <section>
-        <h2>Einheiten</h2>
-        <ul className="rows">
+        <h2>Deine Wand</h2>
+        <ul className="wall">
           {units.map((unit) => {
             const done = unit.lessons.filter((l) => progress.lessons[l.id]).length
             return (
               <li key={unit.id}>
                 <a href={`#/einheit/${unit.id}`}>
-                  <span className="strong">{unit.title}</span>
-                  <span>{unit.subtitle}</span>
-                  <span className="small">
-                    {done} von {unit.lessons.length} Lektionen
+                  <Panel unit={unit} progress={progress} />
+                  <span className="caption">
+                    <span className="strong">{unit.title}</span>
+                    <span className="small">{done === unit.lessons.length ? 'Fertig' : `${done} von ${unit.lessons.length}`}</span>
                   </span>
                 </a>
               </li>

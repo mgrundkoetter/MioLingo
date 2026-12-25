@@ -13,8 +13,8 @@ export function TilesStep({ step: { item, tiles, prompt }, checked, onCheck }: P
   return (
     <>
       <h1>{prompt === 'audio' ? 'Was hörst du?' : 'Übersetze den Satz'}</h1>
-      <div className="card prompt">
-        {prompt === 'audio' ? <Player itemId={item.id} autoPlay /> : <p className="phrase">{item.de}</p>}
+      <div className="prompt">
+        {prompt === 'audio' ? <Player itemId={item.id} autoPlay large /> : <p className="phrase">{item.de}</p>}
       </div>
 
       <AnswerTiles tiles={tiles} chosen={chosen} disabled={checked} onChange={setChosen} />

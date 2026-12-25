@@ -10,7 +10,7 @@ export function IntroStep({ items, onDone }: { items: Item[]; onDone: () => void
         {items.map((item) => (
           <li key={item.id}>
             <button onClick={() => void playAudio(item.id)}>
-              <span className="strong" lang="it">
+              <span className="phrase italian" lang="it">
                 {item.it}
               </span>
               <span>{item.de}</span>

@@ -1,4 +1,5 @@
 import { useLayoutEffect, useRef, useState, type PointerEvent } from 'react'
+import { nearestIndex } from '../../core/flow'
 
 type Props = { tiles: string[]; chosen: number[]; disabled: boolean; onChange: (chosen: number[]) => void }
 type Drag = { tile: number; order: number[]; x: number; y: number; grabX: number; grabY: number }
@@ -32,13 +33,15 @@ export function AnswerTiles({ tiles, chosen, disabled, onChange }: Props) {
     }
   }, [drag])
 
-  /** Zählt die Wörter, die in Leserichtung vor dem Finger liegen. */
-  const indexAt = (tile: number, x: number, y: number) =>
-    chosen.filter((other) => {
-      if (other === tile) return false
-      const rect = chip(other).getBoundingClientRect()
-      return y > rect.bottom || (y >= rect.top && x > rect.left + rect.width / 2)
-    }).length
+  /** Einfügestelle für die linke obere Ecke des gezogenen Worts. */
+  const indexAt = (tile: number, left: number, top: number) => {
+    const area = box.current!.getBoundingClientRect()
+    const { offsetWidth: width, offsetHeight: rowHeight } = chip(tile)
+    const others = chosen.filter((t) => t !== tile).map((t) => chip(t).offsetWidth)
+    const gap = parseFloat(getComputedStyle(box.current!).columnGap)
+    const center = { x: left - area.left + width / 2, y: top - area.top + rowHeight / 2 }
+    return nearestIndex(others, width, center, { width: area.width, gap, rowHeight })
+  }
 
   const onPointerDown = (e: PointerEvent<HTMLElement>) => {
     start.current = { x: e.clientX, y: e.clientY }
@@ -52,8 +55,8 @@ export function AnswerTiles({ tiles, chosen, disabled, onChange }: Props) {
     if (!drag && Math.hypot(x - start.current.x, y - start.current.y) < THRESHOLD) return
     dragged.current = true
     const rect = e.currentTarget.getBoundingClientRect()
-    const grab = drag ?? { grabX: start.current.x - rect.left, grabY: start.current.y - rect.top }
-    setDrag({ tile, x, y, grabX: grab.grabX, grabY: grab.grabY, order: moveTo(chosen, tile, indexAt(tile, x, y)) })
+    const { grabX, grabY } = drag ?? { grabX: start.current.x - rect.left, grabY: start.current.y - rect.top }
+    setDrag({ tile, x, y, grabX, grabY, order: moveTo(chosen, tile, indexAt(tile, x - grabX, y - grabY)) })
   }
 
   const onPointerEnd = () => {

@@ -1,5 +1,6 @@
 import type { Unit } from '../content'
 import type { Progress } from '../core/progress'
+import { LessonTile, Panel } from './Maiolica'
 import { BackLink } from './controls'
 
 type Props = { unit: Unit; progress: Progress; onStart: (lessonId: string) => void }
@@ -7,43 +8,60 @@ type Props = { unit: Unit; progress: Progress; onStart: (lessonId: string) => vo
 export function UnitView({ unit, progress, onStart }: Props) {
   return (
     <main className="page">
-      <BackLink />
-      <header>
-        <h1>{unit.title}</h1>
-        <p>{unit.subtitle}</p>
+      <header className="hero">
+        <BackLink />
+        <div>
+          <h1>{unit.title}</h1>
+          <p>{unit.subtitle}</p>
+        </div>
       </header>
+      <div className="bleed">
+        <Panel unit={unit} progress={progress} />
+      </div>
 
       <section>
         <h2>Lektionen</h2>
         <ul className="rows">
-          {unit.lessons.map((lesson) => (
-            <li key={lesson.id}>
-              <button onClick={() => onStart(lesson.id)}>
-                <span className="strong">Lektion {lesson.number}</span>
-                <span lang="it">{lesson.words.map((w) => w.it).join(', ')}</span>
-                {progress.lessons[lesson.id] && <span className="small">Abgeschlossen</span>}
-              </button>
-            </li>
-          ))}
+          {unit.lessons.map((lesson) => {
+            const done = !!progress.lessons[lesson.id]
+            return (
+              <li key={lesson.id}>
+                <button className="lesson" onClick={() => onStart(lesson.id)}>
+                  <LessonTile unitId={unit.id} number={lesson.number} painted={done} />
+                  <span>
+                    <span className="strong">Lektion {lesson.number}</span>
+                    {done && <span className="small"> geschafft</span>}
+                    <span className="italian" lang="it">
+                      {lesson.words.map((w) => w.it).join(', ')}
+                    </span>
+                  </span>
+                </button>
+              </li>
+            )
+          })}
         </ul>
       </section>
 
-      <section className="tips">
+      <section>
         <h2>Grammatik</h2>
-        {unit.tips.map((tip) => (
-          <article className="tile" key={tip.title}>
-            <h3>{tip.title}</h3>
-            <p>{tip.text}</p>
-            <dl className="examples">
-              {tip.examples.map((example) => (
-                <div key={example.it}>
-                  <dt lang="it">{example.it}</dt>
-                  <dd>{example.de}</dd>
-                </div>
-              ))}
-            </dl>
-          </article>
-        ))}
+        <div className="rows">
+          {unit.tips.map((tip) => (
+            <details key={tip.title}>
+              <summary>{tip.title}</summary>
+              <p>{tip.text}</p>
+              <dl className="examples">
+                {tip.examples.map((example) => (
+                  <div key={example.it}>
+                    <dt className="italian" lang="it">
+                      {example.it}
+                    </dt>
+                    <dd>{example.de}</dd>
+                  </div>
+                ))}
+              </dl>
+            </details>
+          ))}
+        </div>
       </section>
     </main>
   )

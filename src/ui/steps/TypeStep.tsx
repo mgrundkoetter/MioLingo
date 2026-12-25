@@ -17,8 +17,8 @@ export function TypeStep({ item, checked, onCheck }: Props) {
       }}
     >
       <h1>Schreib, was du hörst</h1>
-      <div className="card prompt">
-        <Player itemId={item.id} autoPlay />
+      <div className="prompt">
+        <Player itemId={item.id} autoPlay large />
       </div>
       <input
         type="text"
