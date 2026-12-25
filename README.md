@@ -1,0 +1,40 @@
+# MioLingo
+
+Kleine Web-App zum täglichen Italienisch-Üben auf dem iPhone, mit Schwerpunkt auf Hören und Sprechen.
+
+**App öffnen:** https://mgrundkoetter.github.io/MioLingo/
+
+In Safari auf Teilen tippen, dann „Zum Home-Bildschirm“. Danach läuft sie auch ohne Internet. Der Lernstand liegt nur auf dem Gerät, ein Backup gibt es unter Einstellungen.
+
+## Entwicklung
+
+```sh
+npm install
+npm run dev
+```
+
+| Befehl | Zweck |
+|---|---|
+| `npm test` | Unit-Tests und Prüfung der Inhalte |
+| `npm run test:e2e` | Browsertests mit iPhone-Profil (einmalig `npx playwright install webkit`) |
+| `npm run lint`, `npm run typecheck` | Statische Prüfung |
+| `npm run audio` | Fehlende oder geänderte Audiodateien erzeugen (braucht `uv` und `ffmpeg`) |
+| `npm run audio:check` | Aussprache per Spracherkennung prüfen |
+
+Jeder Push auf `main` wird nach grünen Tests veröffentlicht. Geplant wird über [Issues](https://github.com/mgrundkoetter/MioLingo/issues) und [Milestones](https://github.com/mgrundkoetter/MioLingo/milestones).
+
+## Inhalte ergänzen
+
+Jede Einheit ist eine Datei in `content/units/`. Nach einer Änderung an italienischen Texten `npm run audio` ausführen und die neuen Dateien mit einchecken.
+
+```yaml
+- id: s01
+  it: "Vorrei un caffè, per favore."
+  de: "Ich hätte gern einen Kaffee, bitte."
+  alt: ["Per favore, vorrei un caffè."]  # weitere richtige Antworten
+  gap: [un, una, uno]                    # Lückenwort, dann falsche Optionen
+```
+
+## Dank
+
+Die Stimmen stammen von [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0), die Schriften sind Gabarito und Manrope (OFL).

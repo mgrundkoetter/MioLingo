@@ -1,0 +1,32 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+MioLingo is a personal PWA for practising Italian on an iPhone, focused on listening and speaking. UI text, commit messages and issues are in German. There is no backend; GitHub Pages serves the build under `/MioLingo/`.
+
+## Commands
+
+- `npm run dev`, `npm run build`, `npm run lint`, `npm run typecheck`
+- `npm test` runs the unit and content tests. Single test: `npx vitest run src/core/core.test.ts -t "streak"`
+- `npm run test:e2e` builds and runs Playwright (WebKit, iPhone profile) on port 4173. Single test: `npx playwright test -g "Backup"`. A server already running on 4173 is reused, so stop it after code changes.
+- `npm run audio` creates missing or changed clips and removes orphans (needs `uv` and `ffmpeg`, downloads a 350 MB model once)
+- `npm run audio:check -- al-bar` transcribes sentence clips and lists mismatches. Mismatches are hints to listen to, not failures.
+
+Pushing to `main` deploys once the `check` and `e2e` jobs pass.
+
+## Architecture
+
+- `content/units/*.yaml` holds all learning content, ordered by filename. A Vite plugin in `vite.config.ts` turns YAML into modules, `src/content/schema.ts` validates it.
+- `src/core/` is pure logic without DOM or clock access. Day and random generator are passed in.
+- `src/platform/` wraps browser APIs (audio, localStorage, share).
+- `src/ui/` is React. Units and settings are hash routes; a running session is state in `App.tsx`.
+
+A session flows through three modules. `session.ts` turns content and progress into a list of `Step`s, `run.ts` tracks the queue and requeues wrong answers, and `srs.ts` moves an item's review date. Only the first attempt per item and session counts. Adding an exercise means a new `Step` variant, a case in `sentenceSteps`, and a component in `src/ui/steps/`.
+
+## Constraints
+
+- Item ids (`unit.item`) are keys in the user's saved progress and names of audio files. Never rename or reuse them; editing the text is fine.
+- The saved format is `version: 1` in `src/core/progress.ts`. Changing it needs a migration, because backups and devices hold old data.
+- `content/audio.json` records the text behind each clip. The content test fails when it is out of date. Voices alternate by position within a lesson, so inserting items in the middle regenerates the ones after them.
+- iOS only plays audio from an element unlocked by a tap, so everything goes through the single player in `src/platform/audio.ts`.
+- Colours, fonts and spacing come from `src/styles/tokens.css`. Peach is reserved for primary actions and selection.
