@@ -9,26 +9,29 @@ MioLingo is a personal PWA for practising Italian on an iPhone, focused on liste
 - `npm run dev`, `npm run build`, `npm run lint`, `npm run typecheck`
 - `npm test` runs the unit and content tests. Single test: `npx vitest run src/core/core.test.ts -t "streak"`
 - `npm run test:e2e` builds and runs Playwright (WebKit, iPhone profile) on port 4173. Single test: `npx playwright test -g "Backup"`. A server already running on 4173 is reused, so stop it after code changes.
-- `npm run audio` creates missing or changed clips and removes orphans (needs `uv` and `ffmpeg`, downloads the voice model once)
-- `npm run audio:check -- al-bar` transcribes clips and lists mismatches (Apple Silicon only). Record a bad take again with `npm run audio -- al-bar.s01`. Some mismatches on single words are recogniser errors.
+- `npm run audio` creates missing or changed clips, transcribes each take, repeats bad ones and removes orphans (Apple Silicon only, needs `uv` and `ffmpeg`, about 2 seconds per clip)
+- `npm run audio:check -- al-bar` transcribes existing clips again and lists mismatches. Record a bad take again with `npm run audio -- al-bar.s01`. Some mismatches on single words are recogniser errors.
 
 Pushing to `main` deploys once the `check` and `e2e` jobs pass.
 
 ## Architecture
 
-- `content/units/*.yaml` holds all learning content, ordered by filename. A Vite plugin in `vite.config.ts` turns YAML into modules, `src/content/schema.ts` validates it.
+- `content/units/*.yaml` holds all learning content, ordered by filename. A Vite plugin in `vite.config.ts` turns YAML into modules, another provides a checksum per clip (`virtual:audio-versions`), `src/content/schema.ts` validates it.
 - `src/core/` is pure logic without DOM or clock access. Day and random generator are passed in.
 - `src/platform/` wraps browser APIs (audio, localStorage, share).
 - `src/ui/` is React. Units and settings are hash routes; a running session is state in `App.tsx`.
 
-A session flows through three modules. `session.ts` turns content and progress into a list of `Step`s, `run.ts` tracks the queue and requeues wrong answers, and `srs.ts` moves an item's review date. Only the first attempt per item and session counts. Adding an exercise means a new `Step` variant, a case in `sentenceSteps`, and a component in `src/ui/steps/`.
+A session flows through three modules. `session.ts` turns content and progress into a list of `Step`s, `run.ts` tracks the queue and requeues wrong answers, and `srs.ts` moves an item's review date. Only the first attempt per item and session counts. Dialogs and stories are ungraded scenes, stored under `lessons` as `unit/dialog` and `unit/story`. The skip test runs without requeueing and only changes review dates when passed (`skipUnit`). Adding an exercise means a new `Step` variant, a case in `sentenceSteps`, and a component in `src/ui/steps/`.
 
 ## Constraints
 
 - Each lesson teaches exactly one grammar rule in plain German, short enough to read in about 20 seconds, and rules build on each other. Sentences may only link to rules already taught; the content test enforces this. Every gap needs a `why`.
+- In gaps, dialogs and story questions the first option is the right one. Dialog and story clips are named by position (`unit.dialog-3`).
 - Item ids (`unit.item`) are keys in the user's saved progress and names of audio files. Never rename or reuse them; editing the text is fine.
 - The saved format is `version: 1` in `src/core/progress.ts`. Changing it needs a migration, because backups and devices hold old data.
-- `content/audio.json` records the text behind each clip. The content test fails when it is out of date.
+- The two voices are synthetic, `tools/audio/voices/` holds their reference clips. `clips.mjs` picks the voice from the item id.
+- Clips are not precached. `keepAudio` stores started units and the next two in Cache Storage.
+- `content/audio.json` records text and voice of each clip. The content test fails when it is out of date.
 - iOS only plays audio from an element unlocked by a tap, so everything goes through the single player in `src/platform/audio.ts`. Recordings (`recorder.ts`) release the microphone after each take, because playback is quiet while it is open.
 - `#/spracherkennung` is an experiment (issue #12) that measures Safari's speech recognition. Exercises do not depend on it.
 - Colours, fonts and spacing come from `src/styles/tokens.css`. The look follows maiolica tiles: a finished lesson paints one tile (`src/ui/Maiolica.tsx`), and each unit takes its motif from its position. Italian text uses Bodoni (`.italian`, `.display`), German uses Manrope.

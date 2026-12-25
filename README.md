@@ -1,12 +1,50 @@
 # MioLingo
 
-Kleine Web-App zum täglichen Italienisch-Üben auf dem iPhone, mit Schwerpunkt auf Hören und Sprechen.
+MioLingo hilft dir, jeden Tag ein bisschen Italienisch zu üben. Die App ist für das iPhone gemacht und legt den Schwerpunkt auf Hören und Sprechen. Sie ist kostenlos, ohne Anmeldung und ohne Werbung.
 
-**App öffnen:** https://mgrundkoetter.github.io/MioLingo/
+**[MioLingo öffnen](https://mgrundkoetter.github.io/MioLingo/)**
 
-In Safari auf Teilen tippen, dann „Zum Home-Bildschirm“. Danach läuft sie auch ohne Internet. Der Lernstand liegt nur auf dem Gerät, ein Backup gibt es unter Einstellungen.
+<p>
+  <img src="docs/start.png" width="24%" alt="Startseite mit der nächsten Lektion und dem Knopf „Sitzung starten“">
+  <img src="docs/regel.png" width="24%" alt="Kurze Erklärung zu questo und quello mit Beispielen">
+  <img src="docs/satz.png" width="24%" alt="Übung: einen Satz aus Wörtern zusammensetzen">
+  <img src="docs/dialog.png" width="24%" alt="Dialog in einer Bar mit drei möglichen Antworten">
+</p>
 
-## Entwicklung
+## So lernst du
+
+Tippe auf „Sitzung starten“, den Rest stellt die App zusammen. Zuerst kommen Wörter und Sätze dran, die du sonst bald vergessen würdest. Danach folgt eine neue Lektion.
+
+- **Neue Wörter:** Jede Lektion bringt fünf Wörter, die du dir anhören kannst.
+- **Eine Regel:** Eine kurze Erklärung auf Deutsch zeigt, wie etwas funktioniert. Die Regeln bauen aufeinander auf.
+- **Abwechslung:** Du ordnest Paare zu, baust Sätze, füllst Lücken, schreibst nach Gehör und sprichst nach.
+- **Deine Aussprache:** Du kannst dich aufnehmen und mit dem Original vergleichen. Die Aufnahme bleibt auf deinem Gerät.
+- **Dialoge und Geschichten:** In jeder Einheit führst du ein kleines Gespräch und hörst eine Geschichte.
+
+Mit jeder Lektion bemalst du eine Fliese. So entsteht nach und nach deine eigene Wand im Stil italienischer Majolika. Wenn du mal einen Tag auslässt, geht deine Serie nicht verloren.
+
+## Inhalte
+
+| Stufe | Einheiten |
+|---|---|
+| 1, Auffrischen | Kennenlernen; In der Bar; Familie; Zahlen und Uhrzeit; Freizeit und Hobbys; Essen und Kochen; Kleidung und Farben; Wetter und Jahreszeiten |
+| 2, Alltag | Einkaufen und Restaurant; Wohnen und Tagesablauf; Wege, Bahn und Hotel |
+
+Du kannst schon etwas Italienisch? Öffne eine Einheit und tippe auf „Kann ich schon“. Nach einem kurzen Test darfst du sie überspringen.
+
+## Auf dem iPhone einrichten
+
+1. Öffne die [App](https://mgrundkoetter.github.io/MioLingo/) in Safari.
+2. Tippe auf Teilen und dann auf „Zum Home-Bildschirm“.
+3. Starte MioLingo ab jetzt über das neue Symbol.
+
+Deine begonnenen und die nächsten Einheiten funktionieren auch ohne Internet, sobald die App sie einmal geladen hat.
+
+Dein Lernstand liegt nur auf deinem Gerät. Wenn du die App löschst, ist er weg. Sichere ihn deshalb ab und zu unter Einstellungen als Backup.
+
+---
+
+# Für Entwickler
 
 ```sh
 npm install
@@ -18,8 +56,8 @@ npm run dev
 | `npm test` | Unit-Tests und Prüfung der Inhalte |
 | `npm run test:e2e` | Browsertests mit iPhone-Profil (einmalig `npx playwright install webkit`) |
 | `npm run lint`, `npm run typecheck` | Statische Prüfung |
-| `npm run audio` | Fehlende oder geänderte Audiodateien erzeugen (braucht `uv` und `ffmpeg`) |
-| `npm run audio:check` | Aussprache per Spracherkennung prüfen (Mac mit Apple Silicon) |
+| `npm run audio` | Fehlende oder geänderte Audiodateien erzeugen (Mac mit Apple Silicon, `uv` und `ffmpeg`) |
+| `npm run audio:check` | Alle Aufnahmen per Spracherkennung prüfen |
 
 Jeder Push auf `main` wird nach grünen Tests veröffentlicht. Geplant wird über [Issues](https://github.com/mgrundkoetter/MioLingo/issues) und [Milestones](https://github.com/mgrundkoetter/MioLingo/milestones).
 
@@ -39,6 +77,8 @@ Jede Einheit ist eine Datei in `content/units/`. Nach einer Änderung an italien
 
 Jede Lektion beginnt mit genau einer Regel (`rule`), die auf den vorigen aufbaut. Sie erscheint nach den neuen Wörtern und vor den Sätzen.
 
+Am Ende der Datei stehen ein Dialog (`dialog`) und eine Hörgeschichte (`story`). Bei Antworten und Fragen ist immer die erste Option richtig, die App mischt sie.
+
 ## Dank
 
-Die Audiodateien sind mit [Piper](https://github.com/OHF-Voice/piper1-gpl) und der Stimme „Serena“ erzeugt, trainiert auf [serena-synthetic-it-27h](https://huggingface.co/datasets/committa/serena-synthetic-it-27h) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Die Schriften sind Bodoni Moda und Manrope (OFL).
+Die Stimmen Marco und Giulia gehören keinen echten Menschen. Sie sind mit [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) (Apache 2.0) entworfen und erzeugt. Die Schriften sind Bodoni Moda und Manrope (OFL).
