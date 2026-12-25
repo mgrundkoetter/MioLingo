@@ -1,0 +1,85 @@
+id: conoscersi
+title: Kennenlernen
+subtitle: Begrüßen, vorstellen, nach dem Befinden fragen
+tips:
+  - title: essere, sein
+    text: Das Pronomen lässt man meist weg, weil die Verbform schon zeigt, wer gemeint ist.
+    examples:
+      - { it: "sono, sei, è", de: "ich bin, du bist, er/sie ist" }
+      - { it: "siamo, siete, sono", de: "wir sind, ihr seid, sie sind" }
+  - title: Du und Sie
+    text: Die höfliche Anrede ist Lei. Sie steht mit der Verbform für er/sie.
+    examples:
+      - { it: "Come stai?", de: "Wie geht es dir?" }
+      - { it: "Come sta?", de: "Wie geht es Ihnen?" }
+  - title: Verben auf -are
+    text: Die meisten Verben auf -are folgen demselben Muster.
+    examples:
+      - { it: "parlo, parli, parla", de: "ich spreche, du sprichst, er/sie spricht" }
+      - { it: "parliamo, parlate, parlano", de: "wir sprechen, ihr sprecht, sie sprechen" }
+lessons:
+  - words:
+      - { id: ciao, it: "ciao", de: "hallo, tschüss" }
+      - { id: buongiorno, it: "buongiorno", de: "guten Tag" }
+      - { id: buonasera, it: "buonasera", de: "guten Abend" }
+      - { id: piacere, it: "piacere", de: "freut mich" }
+      - { id: grazie, it: "grazie", de: "danke" }
+    sentences:
+      - { id: s01, it: "Ciao, sono Marco.", de: "Hallo, ich bin Marco.", gap: [sono, sei, è] }
+      - { id: s02, it: "Mi chiamo Anna, piacere.", de: "Ich heiße Anna, freut mich.", gap: [chiamo, chiami, chiama] }
+      - { id: s03, it: "Come ti chiami?", de: "Wie heißt du?" }
+      - { id: s04, it: "Buonasera, come stai?", de: "Guten Abend, wie geht es dir?", gap: [stai, sto, sta] }
+      - { id: s05, it: "Sto bene, grazie.", de: "Mir geht es gut, danke." }
+      - { id: s06, it: "Buongiorno, signora Rossi.", de: "Guten Tag, Frau Rossi." }
+  - words:
+      - { id: tedesco, it: "tedesco", de: "deutsch" }
+      - { id: italiano, it: "italiano", de: "italienisch" }
+      - { id: la-citta, it: "la città", de: "die Stadt" }
+      - { id: abitare, it: "abitare", de: "wohnen" }
+      - { id: dove, it: "dove", de: "wo" }
+    sentences:
+      - { id: s07, it: "Di dove sei?", de: "Woher kommst du?" }
+      - { id: s08, it: "Sono di Berlino.", de: "Ich bin aus Berlin.", gap: [di, a, in] }
+      - { id: s09, it: "Dove abiti?", de: "Wo wohnst du?" }
+      - { id: s10, it: "Abito in Germania.", de: "Ich wohne in Deutschland.", gap: [in, a, di] }
+      - { id: s11, it: "Lucia è italiana.", de: "Lucia ist Italienerin.", gap: [italiana, italiano, italiani] }
+      - { id: s12, it: "Roma è una città molto bella.", de: "Rom ist eine sehr schöne Stadt." }
+  - words:
+      - { id: parlare, it: "parlare", de: "sprechen" }
+      - { id: capire, it: "capire", de: "verstehen" }
+      - { id: un-po, it: "un po'", de: "ein bisschen" }
+      - { id: la-lingua, it: "la lingua", de: "die Sprache" }
+      - { id: scusa, it: "scusa", de: "entschuldige" }
+    sentences:
+      - { id: s13, it: "Parli tedesco?", de: "Sprichst du Deutsch?", gap: [Parli, Parlo, Parla] }
+      - { id: s14, it: "Parlo un po' di italiano.", de: "Ich spreche ein bisschen Italienisch." }
+      - { id: s15, it: "Scusa, non capisco.", de: "Entschuldige, ich verstehe nicht.", gap: [capisco, capisci, capisce] }
+      - { id: s16, it: "Puoi ripetere, per favore?", de: "Kannst du das bitte wiederholen?", alt: ["Per favore, puoi ripetere?"] }
+      - { id: s17, it: "Come si dice in italiano?", de: "Wie sagt man das auf Italienisch?" }
+      - { id: s18, it: "L'italiano è una bella lingua.", de: "Italienisch ist eine schöne Sprache." }
+  - words:
+      - { id: il-lavoro, it: "il lavoro", de: "die Arbeit" }
+      - { id: lavorare, it: "lavorare", de: "arbeiten" }
+      - { id: lo-studente, it: "lo studente", de: "der Student" }
+      - { id: linsegnante, it: "l'insegnante", de: "die Lehrkraft" }
+      - { id: lufficio, it: "l'ufficio", de: "das Büro" }
+    sentences:
+      - { id: s19, it: "Che lavoro fai?", de: "Was machst du beruflich?", gap: [fai, faccio, fa] }
+      - { id: s20, it: "Lavoro in un ufficio.", de: "Ich arbeite in einem Büro." }
+      - { id: s21, it: "Paolo è uno studente.", de: "Paolo ist ein Student.", gap: [uno, un, una] }
+      - { id: s22, it: "Dove lavori?", de: "Wo arbeitest du?" }
+      - { id: s23, it: "Mia sorella è insegnante.", de: "Meine Schwester ist Lehrerin." }
+      - { id: s24, it: "Il lavoro mi piace molto.", de: "Die Arbeit gefällt mir sehr.", alt: ["Mi piace molto il lavoro."] }
+  - words:
+      - { id: lamico, it: "l'amico", de: "der Freund" }
+      - { id: lamica, it: "l'amica", de: "die Freundin" }
+      - { id: stanco, it: "stanco", de: "müde" }
+      - { id: oggi, it: "oggi", de: "heute" }
+      - { id: a-domani, it: "a domani", de: "bis morgen" }
+    sentences:
+      - { id: s25, it: "Questo è il mio amico Luca.", de: "Das ist mein Freund Luca." }
+      - { id: s26, it: "Oggi sono un po' stanco.", de: "Heute bin ich ein bisschen müde.", alt: ["Sono un po' stanco oggi."] }
+      - { id: s27, it: "Noi siamo amici.", de: "Wir sind Freunde.", alt: ["Siamo amici."], gap: [siamo, siete, sono] }
+      - { id: s28, it: "Come sta, signor Bianchi?", de: "Wie geht es Ihnen, Herr Bianchi?", gap: [sta, stai, sto] }
+      - { id: s29, it: "Non c'è male, e tu?", de: "Nicht schlecht, und dir?" }
+      - { id: s30, it: "Ciao Anna, a domani!", de: "Tschüss Anna, bis morgen!" }

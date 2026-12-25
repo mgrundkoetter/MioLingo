@@ -1,0 +1,86 @@
+id: al-bar
+title: In der Bar
+subtitle: Bestellen, bezahlen, höflich bleiben
+tips:
+  - title: Der, die, das
+    text: Welcher Artikel passt, hängt vom Geschlecht und vom Anfang des Wortes ab.
+    examples:
+      - { it: "il caffè, la birra", de: "Normalfall, männlich und weiblich" }
+      - { it: "lo zucchero, lo studente", de: "männlich vor z oder s mit Konsonant" }
+      - { it: "l'acqua, l'amico", de: "vor Vokal" }
+  - title: Ein, eine
+    text: Beim unbestimmten Artikel gilt dieselbe Idee.
+    examples:
+      - { it: "un caffè, un amico", de: "männlich" }
+      - { it: "uno studente", de: "männlich vor z oder s mit Konsonant" }
+      - { it: "una birra, un'amica", de: "weiblich, vor Vokal mit Apostroph" }
+  - title: Ich hätte gern
+    text: Vorrei klingt freundlicher als voglio und passt bei jeder Bestellung.
+    examples:
+      - { it: "Vorrei un cornetto.", de: "Ich hätte gern ein Hörnchen." }
+lessons:
+  - words:
+      - { id: il-caffe, it: "il caffè", de: "der Kaffee" }
+      - { id: lacqua, it: "l'acqua", de: "das Wasser" }
+      - { id: il-cornetto, it: "il cornetto", de: "das Hörnchen" }
+      - { id: vorrei, it: "vorrei", de: "ich hätte gern" }
+      - { id: per-favore, it: "per favore", de: "bitte (beim Fragen)" }
+    sentences:
+      - { id: s01, it: "Vorrei un caffè, per favore.", de: "Ich hätte gern einen Kaffee, bitte.", alt: ["Per favore, vorrei un caffè."], gap: [un, una, uno] }
+      - { id: s02, it: "Un cornetto e un cappuccino.", de: "Ein Hörnchen und einen Cappuccino.", alt: ["Un cappuccino e un cornetto."] }
+      - { id: s03, it: "Vorrei un bicchiere d'acqua.", de: "Ich hätte gern ein Glas Wasser." }
+      - { id: s04, it: "Prendi un caffè?", de: "Nimmst du einen Kaffee?", gap: [Prendi, Prendo, Prende] }
+      - { id: s05, it: "Sì, volentieri!", de: "Ja, gern!" }
+      - { id: s06, it: "Il caffè è molto buono.", de: "Der Kaffee ist sehr gut." }
+  - words:
+      - { id: la-birra, it: "la birra", de: "das Bier" }
+      - { id: il-vino, it: "il vino", de: "der Wein" }
+      - { id: il-latte, it: "il latte", de: "die Milch" }
+      - { id: lo-zucchero, it: "lo zucchero", de: "der Zucker" }
+      - { id: bere, it: "bere", de: "trinken" }
+    sentences:
+      - { id: s07, it: "Cosa bevi?", de: "Was trinkst du?", gap: [bevi, bevo, beve] }
+      - { id: s08, it: "Bevo una birra.", de: "Ich trinke ein Bier.", gap: [una, un, uno] }
+      - { id: s09, it: "Il caffè è senza zucchero.", de: "Der Kaffee ist ohne Zucker." }
+      - { id: s10, it: "Vorrei un tè con latte.", de: "Ich hätte gern einen Tee mit Milch." }
+      - { id: s11, it: "Il vino rosso è buono.", de: "Der Rotwein ist gut." }
+      - { id: s12, it: "Dov'è lo zucchero?", de: "Wo ist der Zucker?", gap: [lo, il, la] }
+  - words:
+      - { id: mangiare, it: "mangiare", de: "essen" }
+      - { id: il-panino, it: "il panino", de: "das belegte Brötchen" }
+      - { id: il-formaggio, it: "il formaggio", de: "der Käse" }
+      - { id: il-pane, it: "il pane", de: "das Brot" }
+      - { id: la-fame, it: "la fame", de: "der Hunger" }
+    sentences:
+      - { id: s13, it: "Ho fame.", de: "Ich habe Hunger.", gap: [Ho, Hai, Ha] }
+      - { id: s14, it: "Hai sete?", de: "Hast du Durst?", gap: [Hai, Ho, Ha] }
+      - { id: s15, it: "Mangio un panino con formaggio.", de: "Ich esse ein Brötchen mit Käse." }
+      - { id: s16, it: "Cosa mangiate?", de: "Was esst ihr?", gap: [mangiate, mangiamo, mangiano] }
+      - { id: s17, it: "Il pane è fresco.", de: "Das Brot ist frisch." }
+      - { id: s18, it: "Noi mangiamo una pizza.", de: "Wir essen eine Pizza.", alt: ["Mangiamo una pizza."] }
+  - words:
+      - { id: il-conto, it: "il conto", de: "die Rechnung" }
+      - { id: pagare, it: "pagare", de: "bezahlen" }
+      - { id: quanto, it: "quanto", de: "wie viel" }
+      - { id: caro, it: "caro", de: "teuer" }
+      - { id: la-carta, it: "la carta", de: "die Karte" }
+    sentences:
+      - { id: s19, it: "Il conto, per favore.", de: "Die Rechnung, bitte.", alt: ["Per favore, il conto."] }
+      - { id: s20, it: "Quanto costa?", de: "Wie viel kostet das?" }
+      - { id: s21, it: "Posso pagare con la carta?", de: "Kann ich mit Karte bezahlen?", gap: [Posso, Puoi, Può] }
+      - { id: s22, it: "Costa tre euro.", de: "Das kostet drei Euro." }
+      - { id: s23, it: "È troppo caro.", de: "Das ist zu teuer." }
+      - { id: s24, it: "La birra è molto cara.", de: "Das Bier ist sehr teuer.", gap: [cara, caro, cari] }
+  - words:
+      - { id: il-tavolo, it: "il tavolo", de: "der Tisch" }
+      - { id: il-cameriere, it: "il cameriere", de: "der Kellner" }
+      - { id: il-gelato, it: "il gelato", de: "das Eis" }
+      - { id: caldo, it: "caldo", de: "warm, heiß" }
+      - { id: freddo, it: "freddo", de: "kalt" }
+    sentences:
+      - { id: s25, it: "Un tavolo per due, per favore.", de: "Einen Tisch für zwei, bitte.", alt: ["Per favore, un tavolo per due."] }
+      - { id: s26, it: "Il cameriere è gentile.", de: "Der Kellner ist nett." }
+      - { id: s27, it: "Mi piace il gelato.", de: "Ich mag Eis.", alt: ["Il gelato mi piace."], gap: [piace, piaci, piacciono] }
+      - { id: s28, it: "L'acqua è fredda.", de: "Das Wasser ist kalt.", gap: [fredda, freddo, freddi] }
+      - { id: s29, it: "Il caffè è ancora caldo.", de: "Der Kaffee ist noch heiß." }
+      - { id: s30, it: "Prendo un gelato al limone.", de: "Ich nehme ein Zitroneneis." }

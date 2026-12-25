@@ -1,0 +1,88 @@
+id: famiglia
+title: Familie
+subtitle: Über Familie, Alter und Zuhause sprechen
+tips:
+  - title: avere, haben
+    text: Das h ist stumm. Das Alter gibt man mit avere an, nicht mit essere.
+    examples:
+      - { it: "ho, hai, ha", de: "ich habe, du hast, er/sie hat" }
+      - { it: "abbiamo, avete, hanno", de: "wir haben, ihr habt, sie haben" }
+      - { it: "Ho trent'anni.", de: "Ich bin dreißig Jahre alt." }
+  - title: Mein und dein
+    text: Vor dem Besitzwort steht normalerweise ein Artikel. Bei einzelnen Familienmitgliedern fällt er weg.
+    examples:
+      - { it: "il mio amico, la mia casa", de: "mein Freund, mein Haus" }
+      - { it: "mio padre, mia madre", de: "mein Vater, meine Mutter" }
+      - { it: "i miei genitori", de: "meine Eltern" }
+  - title: Mehrzahl
+    text: Meistens ändert sich nur der letzte Buchstabe.
+    examples:
+      - { it: "il fratello, i fratelli", de: "-o wird zu -i" }
+      - { it: "la sorella, le sorelle", de: "-a wird zu -e" }
+      - { it: "il cane, i cani", de: "-e wird zu -i" }
+lessons:
+  - words:
+      - { id: la-famiglia, it: "la famiglia", de: "die Familie" }
+      - { id: la-madre, it: "la madre", de: "die Mutter" }
+      - { id: il-padre, it: "il padre", de: "der Vater" }
+      - { id: il-fratello, it: "il fratello", de: "der Bruder" }
+      - { id: la-sorella, it: "la sorella", de: "die Schwester" }
+    sentences:
+      - { id: s01, it: "Hai fratelli?", de: "Hast du Geschwister?" }
+      - { id: s02, it: "Ho un fratello e una sorella.", de: "Ich habe einen Bruder und eine Schwester.", alt: ["Ho una sorella e un fratello."], gap: [Ho, Ha, Hanno] }
+      - { id: s03, it: "Mia madre si chiama Carla.", de: "Meine Mutter heißt Carla.", gap: [Mia, Mio, Mie] }
+      - { id: s04, it: "Mio padre lavora molto.", de: "Mein Vater arbeitet viel." }
+      - { id: s05, it: "La mia famiglia è grande.", de: "Meine Familie ist groß." }
+      - { id: s06, it: "Tua sorella è simpatica.", de: "Deine Schwester ist sympathisch.", gap: [Tua, Tuo, Tue] }
+  - words:
+      - { id: i-genitori, it: "i genitori", de: "die Eltern" }
+      - { id: il-figlio, it: "il figlio", de: "der Sohn" }
+      - { id: la-figlia, it: "la figlia", de: "die Tochter" }
+      - { id: il-bambino, it: "il bambino", de: "das Kind" }
+      - { id: sposato, it: "sposato", de: "verheiratet" }
+    sentences:
+      - { id: s07, it: "Sei sposato?", de: "Bist du verheiratet?" }
+      - { id: s08, it: "Abbiamo due figli.", de: "Wir haben zwei Kinder.", gap: [Abbiamo, Avete, Hanno] }
+      - { id: s09, it: "I miei genitori abitano a Milano.", de: "Meine Eltern wohnen in Mailand.", gap: [abitano, abita, abitiamo] }
+      - { id: s10, it: "Il bambino dorme.", de: "Das Kind schläft." }
+      - { id: s11, it: "La loro figlia studia a Bologna.", de: "Ihre Tochter studiert in Bologna." }
+      - { id: s12, it: "Mio figlio va a scuola.", de: "Mein Sohn geht zur Schule.", gap: [va, vado, vai] }
+  - words:
+      - { id: il-nonno, it: "il nonno", de: "der Großvater" }
+      - { id: la-nonna, it: "la nonna", de: "die Großmutter" }
+      - { id: lo-zio, it: "lo zio", de: "der Onkel" }
+      - { id: vecchio, it: "vecchio", de: "alt" }
+      - { id: giovane, it: "giovane", de: "jung" }
+    sentences:
+      - { id: s13, it: "Quanti anni hai?", de: "Wie alt bist du?", gap: [hai, sei, ho] }
+      - { id: s14, it: "Mia nonna ha ottant'anni.", de: "Meine Großmutter ist achtzig Jahre alt.", gap: [ha, è, hai] }
+      - { id: s15, it: "Lo zio Carlo è ancora giovane.", de: "Onkel Carlo ist noch jung." }
+      - { id: s16, it: "Il nonno racconta una storia.", de: "Der Großvater erzählt eine Geschichte." }
+      - { id: s17, it: "La nonna cucina molto bene.", de: "Die Großmutter kocht sehr gut." }
+      - { id: s18, it: "I nonni hanno una vecchia casa.", de: "Die Großeltern haben ein altes Haus.", gap: [hanno, ha, abbiamo] }
+  - words:
+      - { id: la-casa, it: "la casa", de: "das Haus" }
+      - { id: il-cane, it: "il cane", de: "der Hund" }
+      - { id: il-gatto, it: "il gatto", de: "die Katze" }
+      - { id: grande, it: "grande", de: "groß" }
+      - { id: piccolo, it: "piccolo", de: "klein" }
+    sentences:
+      - { id: s19, it: "Il cane è in giardino.", de: "Der Hund ist im Garten." }
+      - { id: s20, it: "I gatti sono piccoli.", de: "Die Katzen sind klein.", gap: [piccoli, piccolo, piccole] }
+      - { id: s21, it: "Abbiamo una casa piccola.", de: "Wir haben ein kleines Haus.", alt: ["Abbiamo una piccola casa."] }
+      - { id: s22, it: "Sono a casa.", de: "Ich bin zu Hause.", gap: [a, in, di] }
+      - { id: s23, it: "Avete un cane?", de: "Habt ihr einen Hund?" }
+      - { id: s24, it: "Il gatto beve il latte.", de: "Die Katze trinkt die Milch." }
+  - words:
+      - { id: la-moglie, it: "la moglie", de: "die Ehefrau" }
+      - { id: il-marito, it: "il marito", de: "der Ehemann" }
+      - { id: insieme, it: "insieme", de: "zusammen" }
+      - { id: felice, it: "felice", de: "glücklich" }
+      - { id: la-foto, it: "la foto", de: "das Foto" }
+    sentences:
+      - { id: s25, it: "Mia moglie è di Napoli.", de: "Meine Frau ist aus Neapel." }
+      - { id: s26, it: "Suo marito parla tedesco.", de: "Ihr Mann spricht Deutsch.", gap: [parla, parlo, parlano] }
+      - { id: s27, it: "Mangiamo sempre insieme.", de: "Wir essen immer zusammen." }
+      - { id: s28, it: "Loro sono molto felici.", de: "Sie sind sehr glücklich.", alt: ["Sono molto felici."], gap: [felici, felice, felicità] }
+      - { id: s29, it: "Chi è nella foto?", de: "Wer ist auf dem Foto?" }
+      - { id: s30, it: "Questa è una foto di mio fratello.", de: "Das ist ein Foto von meinem Bruder." }

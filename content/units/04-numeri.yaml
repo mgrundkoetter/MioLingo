@@ -1,0 +1,87 @@
+id: numeri
+title: Zahlen und Uhrzeit
+subtitle: Zählen, Uhrzeiten nennen, sich verabreden
+tips:
+  - title: Uhrzeit
+    text: Uhrzeiten stehen mit sono le. Nur bei ein Uhr, Mittag und Mitternacht heißt es è.
+    examples:
+      - { it: "Sono le tre.", de: "Es ist drei Uhr." }
+      - { it: "È l'una.", de: "Es ist ein Uhr." }
+      - { it: "Sono le tre e mezza.", de: "Es ist halb vier." }
+  - title: Um wie viel Uhr
+    text: Die Präposition a verschmilzt mit dem Artikel.
+    examples:
+      - { it: "alle otto", de: "um acht Uhr" }
+      - { it: "all'una", de: "um ein Uhr" }
+      - { it: "dalle nove alle cinque", de: "von neun bis fünf" }
+  - title: Wochentage
+    text: Ohne Artikel ist ein bestimmter Tag gemeint, mit Artikel jede Woche.
+    examples:
+      - { it: "Lunedì lavoro.", de: "Am Montag arbeite ich." }
+      - { it: "Il lunedì lavoro.", de: "Montags arbeite ich." }
+lessons:
+  - words:
+      - { id: uno, it: "uno", de: "eins" }
+      - { id: due, it: "due", de: "zwei" }
+      - { id: tre, it: "tre", de: "drei" }
+      - { id: quattro, it: "quattro", de: "vier" }
+      - { id: cinque, it: "cinque", de: "fünf" }
+    sentences:
+      - { id: s01, it: "Vorrei due biglietti.", de: "Ich hätte gern zwei Fahrkarten." }
+      - { id: s02, it: "Siamo in quattro.", de: "Wir sind zu viert.", gap: [in, a, di] }
+      - { id: s03, it: "Ho tre gatti.", de: "Ich habe drei Katzen.", gap: [gatti, gatto, gatte] }
+      - { id: s04, it: "Il treno parte tra cinque minuti.", de: "Der Zug fährt in fünf Minuten ab." }
+      - { id: s05, it: "Un caffè costa un euro.", de: "Ein Kaffee kostet einen Euro." }
+      - { id: s06, it: "Qual è il tuo numero?", de: "Wie ist deine Nummer?" }
+  - words:
+      - { id: sei, it: "sei", de: "sechs" }
+      - { id: sette, it: "sette", de: "sieben" }
+      - { id: otto, it: "otto", de: "acht" }
+      - { id: nove, it: "nove", de: "neun" }
+      - { id: dieci, it: "dieci", de: "zehn" }
+    sentences:
+      - { id: s07, it: "Che ore sono?", de: "Wie spät ist es?", alt: ["Che ora è?"] }
+      - { id: s08, it: "Sono le otto.", de: "Es ist acht Uhr.", gap: [Sono, È, Siamo] }
+      - { id: s09, it: "È l'una.", de: "Es ist ein Uhr.", gap: [È, Sono, Ha] }
+      - { id: s10, it: "Sono le sette e mezza.", de: "Es ist halb acht." }
+      - { id: s11, it: "Il negozio apre alle nove.", de: "Das Geschäft öffnet um neun.", gap: [alle, le, dalle] }
+      - { id: s12, it: "Sono le dieci e un quarto.", de: "Es ist Viertel nach zehn." }
+  - words:
+      - { id: la-mattina, it: "la mattina", de: "der Morgen" }
+      - { id: il-pomeriggio, it: "il pomeriggio", de: "der Nachmittag" }
+      - { id: la-sera, it: "la sera", de: "der Abend" }
+      - { id: la-notte, it: "la notte", de: "die Nacht" }
+      - { id: adesso, it: "adesso", de: "jetzt" }
+    sentences:
+      - { id: s13, it: "A che ora ceniamo?", de: "Um wie viel Uhr essen wir zu Abend?" }
+      - { id: s14, it: "Ceniamo alle otto di sera.", de: "Wir essen um acht Uhr abends.", gap: [di, a, in] }
+      - { id: s15, it: "La mattina bevo un caffè.", de: "Morgens trinke ich einen Kaffee.", alt: ["Bevo un caffè la mattina."], gap: [bevo, bevi, beve] }
+      - { id: s16, it: "Adesso devo andare.", de: "Jetzt muss ich gehen.", alt: ["Devo andare adesso."] }
+      - { id: s17, it: "Lavoro dalle nove alle cinque.", de: "Ich arbeite von neun bis fünf." }
+      - { id: s18, it: "Nel pomeriggio studio italiano.", de: "Am Nachmittag lerne ich Italienisch.", alt: ["Studio italiano nel pomeriggio."] }
+  - words:
+      - { id: lunedi, it: "lunedì", de: "Montag" }
+      - { id: venerdi, it: "venerdì", de: "Freitag" }
+      - { id: sabato, it: "sabato", de: "Samstag" }
+      - { id: domenica, it: "domenica", de: "Sonntag" }
+      - { id: la-settimana, it: "la settimana", de: "die Woche" }
+    sentences:
+      - { id: s19, it: "Che giorno è oggi?", de: "Welcher Tag ist heute?" }
+      - { id: s20, it: "Oggi è venerdì.", de: "Heute ist Freitag." }
+      - { id: s21, it: "Sabato andiamo al mare.", de: "Am Samstag fahren wir ans Meer.", alt: ["Andiamo al mare sabato."], gap: [al, alla, allo] }
+      - { id: s22, it: "La domenica dormo fino a tardi.", de: "Sonntags schlafe ich lange.", gap: [dormo, dormi, dorme] }
+      - { id: s23, it: "Una settimana ha sette giorni.", de: "Eine Woche hat sieben Tage." }
+      - { id: s24, it: "Il museo è chiuso il lunedì.", de: "Das Museum ist montags geschlossen.", alt: ["Il lunedì il museo è chiuso."] }
+  - words:
+      - { id: domani, it: "domani", de: "morgen" }
+      - { id: ieri, it: "ieri", de: "gestern" }
+      - { id: tardi, it: "tardi", de: "spät" }
+      - { id: presto, it: "presto", de: "früh, bald" }
+      - { id: libero, it: "libero", de: "frei" }
+    sentences:
+      - { id: s25, it: "Sei libera domani sera?", de: "Hast du morgen Abend Zeit?", alt: ["Domani sera sei libera?"] }
+      - { id: s26, it: "Ci vediamo alle sei.", de: "Wir sehen uns um sechs.", gap: [Ci, Mi, Ti] }
+      - { id: s27, it: "È troppo tardi.", de: "Es ist zu spät." }
+      - { id: s28, it: "Domani mi alzo presto.", de: "Morgen stehe ich früh auf.", alt: ["Mi alzo presto domani."], gap: [mi, ti, si] }
+      - { id: s29, it: "Mi dispiace, non ho tempo.", de: "Tut mir leid, ich habe keine Zeit." }
+      - { id: s30, it: "A presto, buona serata!", de: "Bis bald, schönen Abend!" }
