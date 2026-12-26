@@ -3,6 +3,7 @@ import type { Day } from '../core/dates'
 import { emptyProgress, parseProgress, type Progress } from '../core/progress'
 import { exportProgress } from '../platform/storage'
 import { BackLink } from './controls'
+import { PronunciationSettings } from './PronunciationSettings'
 
 type Props = { progress: Progress; today: Day; onReplace: (progress: Progress) => void }
 
@@ -58,6 +59,8 @@ export function SettingsView({ progress, today, onReplace }: Props) {
         </label>
       </section>
 
+      <PronunciationSettings />
+
       <section className="note">
         <h2>Tägliche Erinnerung</h2>
         <p>Dein iPhone kann dich mit der App „Kurzbefehle“ jeden Tag ans Üben erinnern.</p>
@@ -80,14 +83,6 @@ export function SettingsView({ progress, today, onReplace }: Props) {
         >
           Lernstand löschen
         </button>
-      </section>
-
-      <section className="note">
-        <h2>Aussprache testen</h2>
-        <p>Ein Versuch, ob dein iPhone deine Aussprache selbst bewerten kann.</p>
-        <a className="btn" href="#/aussprache">
-          Zum Test
-        </a>
       </section>
 
       <div aria-live="polite">

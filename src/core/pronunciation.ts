@@ -22,3 +22,12 @@ export function isSilent(audio: Float32Array): boolean {
   }
   return true
 }
+
+/** Ein Hinweis zur Aufnahme, bewusst ohne „falsch“, denn auch das Modell kann sich verhören. */
+export function hint(words: SpokenWord[]): string {
+  if (!words.length) return 'Ich habe nichts gehört.'
+  const weak = words.filter((w) => rate(w.score) !== 'clear')
+  if (!weak.length) return 'Gut verstanden!'
+  if (weak.length * 2 > words.length) return 'Das klang anders als der Satz. Hör ihn dir noch einmal an.'
+  return `Achte noch auf: ${weak.map((w) => w.word.replace(/[.,!?]+$/, '')).join(', ')}`
+}

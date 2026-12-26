@@ -294,13 +294,46 @@ test('verweigertes Mikrofon blockiert die Übung nicht', async ({ page }) => {
   await expect(button(page, 'Ging gut')).toBeEnabled()
 })
 
+test('Bewertung der Aussprache mit Anzeige während der Wartezeit', async ({ page }) => {
+  await fakeMicrophone(page)
+  await page.addInitScript(() => {
+    localStorage.setItem('miolingo.aussprache', 'an')
+    class FakeAudioContext {
+      decodeAudioData = async () => ({ getChannelData: () => new Float32Array(16_000).fill(0.2) })
+    }
+    class FakeWorker {
+      onmessage?: (e: { data: unknown }) => void
+      postMessage({ id, text }: { id: number; text?: string }) {
+        const words = (text?.split(' ') ?? []).map((word, i) => ({ word, score: i ? 0 : -4 }))
+        setTimeout(() => this.onmessage?.({ data: { id, words } }), text ? 1500 : 0)
+      }
+      terminate() {}
+    }
+    Object.assign(window, { OfflineAudioContext: FakeAudioContext, Worker: FakeWorker })
+  })
+  await page.goto('')
+  await button(page, 'Sitzung starten').click()
+  while ((await page.locator('h1').textContent()) !== 'Hör zu und sprich nach') await solveStep(page)
+  const [first] = tokens((await page.locator('.prompt .italian').textContent())!)
+
+  const top = async () => (await page.locator('.mic').boundingBox())!.y
+  const before = await top()
+  await button(page, 'Aufnehmen').click()
+  await button(page, 'Aufnahme beenden').click()
+  await expect(page.getByText('Ich höre mir deine Aufnahme an')).toBeVisible()
+  await expect(page.getByText(`Achte noch auf: ${first}`)).toBeVisible()
+  await expect(page.locator('.prompt .unclear')).toHaveCount(1)
+  expect(await top()).toBe(before)
+
+  await button(page, 'Aufnehmen').click()
+  await expect(page.locator('.prompt .unclear')).toHaveCount(0)
+})
+
 test('das Modell für die Aussprache lädt erst auf Wunsch', async ({ page }) => {
   const requests: string[] = []
   page.on('request', (r) => requests.push(r.url()))
   await page.goto('#/einstellungen')
-  await page.getByRole('link', { name: 'Zum Test' }).click()
-  await expect(button(page, 'Modell laden')).toBeVisible()
-  await expect(button(page, 'Aufnehmen')).toHaveCount(0)
+  await expect(button(page, 'Einschalten')).toBeVisible()
   expect(requests.filter((url) => /huggingface|ort-wasm/.test(url))).toEqual([])
 })
 

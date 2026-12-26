@@ -18,7 +18,7 @@ Tippe auf „Sitzung starten“, den Rest stellt die App zusammen. Zuerst kommen
 - **Neue Wörter:** Jede Lektion bringt fünf Wörter, die du dir anhören kannst.
 - **Eine Regel:** Eine kurze Erklärung auf Deutsch zeigt, wie etwas funktioniert. Die Regeln bauen aufeinander auf.
 - **Abwechslung:** Du ordnest Paare zu, baust Sätze, füllst Lücken, schreibst nach Gehör und sprichst nach.
-- **Deine Aussprache:** Du kannst dich aufnehmen und mit dem Original vergleichen. Die Aufnahme bleibt auf deinem Gerät.
+- **Deine Aussprache:** Du kannst dich aufnehmen und mit dem Original vergleichen. Auf Wunsch zeigt dir die App, welche Wörter gut zu verstehen waren. Das schaltest du in den Einstellungen ein. Die Aufnahme bleibt auf deinem Gerät.
 - **Dialoge und Geschichten:** In jeder Einheit führst du ein kleines Gespräch und hörst eine Geschichte.
 - **Erzähl selbst:** Ab Stufe 3 erzählst du frei, zum Beispiel von deinem Wochenende. Stichpunkte helfen dir, danach hörst du ein Beispiel.
 

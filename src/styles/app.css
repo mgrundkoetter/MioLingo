@@ -273,7 +273,13 @@ span.chip { display: inline-flex; align-items: center; }
 
 .check { min-height: 44px; display: flex; align-items: center; gap: var(--space-sm); }
 .check input { width: 22px; height: 22px; accent-color: var(--color-cobalt); }
-.attempt { padding-block: var(--space-sm); }
+.assessment { min-height: 3.2em; display: flex; align-items: center; justify-content: center; gap: var(--space-sm); font-weight: 700; text-align: center; }
+.listening { height: 24px; display: flex; align-items: center; gap: 3px; }
+.listening span { width: 5px; height: 100%; border-radius: var(--radius-pill); background: var(--color-cobalt); animation: listen 900ms var(--ease-in-out) infinite alternate; }
+.listening span:nth-child(2) { animation-delay: -650ms; }
+.listening span:nth-child(3) { animation-delay: -300ms; }
+.listening span:nth-child(4) { animation-delay: -800ms; }
+@keyframes listen { from { transform: scaleY(0.25); } }
 .clear { color: var(--color-leaf); }
 .unclear { text-decoration: underline wavy var(--color-lemon-deep); text-underline-offset: 0.2em; }
 .missed { color: var(--color-error); text-decoration: underline; text-underline-offset: 0.2em; }
