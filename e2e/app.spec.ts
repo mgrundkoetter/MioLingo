@@ -681,18 +681,31 @@ test('Rollenspiel nach dem Dialog', async ({ page }) => {
 })
 
 test('Hörmodus spielt Bekanntes nacheinander', async ({ page }) => {
-  await fastAudio(page)
+  // Der Ton endet erst, wenn der Test es sagt.
+  await page.addInitScript(() => {
+    HTMLMediaElement.prototype.play = async function () {
+      Object.assign(window, { endAudio: () => this.dispatchEvent(new Event('ended')) })
+    }
+  })
   await seedWith(page, { ...stored, lessons: { 'al-bar/dialog': '2020-01-01', 'al-bar/story': '2020-01-01' } })
   await page.goto('')
   await page.getByRole('link', { name: 'Zuhören' }).click()
   const { dialog, story } = units.find((u) => u.id === 'al-bar')!
-  await expect(page.getByText('2 Stücke')).toBeVisible()
+  const title = page.locator('.listening-bar .strong')
+  await expect(title).toHaveText('2 Stücke')
   await button(page, 'Abspielen').click()
+  await expect(title).toHaveText(dialog.title)
   await button(page, 'Text mitlesen').click()
-  await expect(page.locator('.listening-bar .strong')).toHaveText(story.title)
-  await expect(page.getByText(story.lines[0]!.it)).toBeVisible()
+  await expect(page.locator('.story .current').getByText(dialog.turns[0]!.de)).toBeVisible()
+
+  // Bis das Stück geladen ist, zählt ein Ende nicht.
+  await expect(async () => {
+    await page.evaluate(() => (window as unknown as { endAudio: () => void }).endAudio())
+    await expect(title).toHaveText(story.title, { timeout: 200 })
+  }).toPass()
+  await expect(button(page, 'Weiter')).toBeDisabled()
   await button(page, 'Zurück').click()
-  await expect(page.locator('.listening-bar .strong')).toHaveText(dialog.title)
+  await expect(title).toHaveText(dialog.title)
 })
 
 test('Rätselfrage führt zur Regel', async ({ page }) => {
