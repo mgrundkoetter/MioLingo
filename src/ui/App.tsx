@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { unitAudio, units } from '../content'
 import { toDay } from '../core/dates'
-import { finishSession, grade, PASS_RATE, skipUnit } from '../core/progress'
+import { finishSession, finishSprint, grade, PASS_RATE, skipUnit } from '../core/progress'
 import { seeded } from '../core/random'
 import { answered, firstTry, type Run } from '../core/run'
 import { buildSession, unitsToKeep, type Session, type SessionMode } from '../core/session'
@@ -10,6 +10,7 @@ import { keepStorage, loadProgress, saveProgress } from '../platform/storage'
 import { DoneView, type Result } from './DoneView'
 import { HomeView } from './HomeView'
 import { SessionView } from './SessionView'
+import { SprintView } from './SprintView'
 import { SettingsView } from './SettingsView'
 import { UnitView } from './UnitView'
 import { useHash, useToday, useUpdates } from './hooks'
@@ -18,6 +19,7 @@ export function App() {
   const [progress, setProgress] = useState(loadProgress)
   const [session, setSession] = useState<Session>()
   const [result, setResult] = useState<Result>()
+  const [sprinting, setSprinting] = useState(false)
   const today = useToday()
   const hash = useHash()
 
@@ -62,7 +64,7 @@ export function App() {
   }
 
   const unit = units.find((u) => hash === `#/einheit/${u.id}`)
-  const atHome = !session && !result && !unit && hash !== '#/einstellungen'
+  const atHome = !session && !sprinting && !result && !unit && hash !== '#/einstellungen'
   useUpdates(atHome)
 
   if (session) {
@@ -80,6 +82,19 @@ export function App() {
     )
   }
 
+  if (sprinting) {
+    return (
+      <SprintView
+        progress={progress}
+        onFinish={(solved) => setProgress((p) => finishSprint(p, solved))}
+        onClose={() => {
+          stopAudio()
+          setSprinting(false)
+        }}
+      />
+    )
+  }
+
   if (result) {
     return <DoneView result={result} progress={progress} today={today} onClose={() => setResult(undefined)} />
   }
@@ -88,6 +103,15 @@ export function App() {
   if (hash === '#/einstellungen') return <SettingsView progress={progress} today={today} onReplace={setProgress} />
 
   return (
-    <HomeView progress={progress} today={today} onStart={start} />
+    <HomeView
+      progress={progress}
+      today={today}
+      onStart={start}
+      onSprint={() => {
+        unlockAudio()
+        window.scrollTo(0, 0)
+        setSprinting(true)
+      }}
+    />
   )
 }

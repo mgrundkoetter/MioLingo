@@ -4,7 +4,7 @@ import { advance, newResults, startRun, stepAudio, type Run } from '../core/run'
 import { isScene, type Session } from '../core/session'
 import { playAudio, preloadAudio, stopAudio } from '../platform/audio'
 import { isPronunciationOn, loadPronunciation, releasePronunciation } from '../platform/pronunciation'
-import { Player } from './controls'
+import { CloseButton, Player } from './controls'
 import { Mixed, RuleBody } from './RuleBody'
 import { DialogStep } from './steps/DialogStep'
 import { ExplainStep } from './steps/ExplainStep'
@@ -100,11 +100,7 @@ export function SessionView({ session, onGrade, onExercisesDone, onQuit, onFinis
   return (
     <main className="session">
       <header className="topbar">
-        <button className="icon" onClick={onQuit} aria-label="Beenden">
-          <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" aria-hidden="true">
-            <path d="M6 6l12 12M18 6L6 18" />
-          </svg>
-        </button>
+        <CloseButton onClick={onQuit} />
         <progress value={run.done} max={run.total} aria-label="Fortschritt der Sitzung" />
       </header>
 

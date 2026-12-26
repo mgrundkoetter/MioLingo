@@ -14,6 +14,14 @@ export const BackLink = () => (
   </nav>
 )
 
+export const CloseButton = ({ onClick }: { onClick: () => void }) => (
+  <button className="icon" onClick={onClick} aria-label="Beenden">
+    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" aria-hidden="true">
+      <path d="M6 6l12 12M18 6L6 18" />
+    </svg>
+  </button>
+)
+
 export const SoundError = () => <p role="alert">Der Ton ließ sich nicht abspielen. Prüfe deine Verbindung und versuch es noch einmal.</p>
 
 /** Als ref: setzt den Fokus, sobald das Element erscheint. */

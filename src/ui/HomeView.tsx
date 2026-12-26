@@ -3,6 +3,7 @@ import { addDays, type Day } from '../core/dates'
 import { CELLS, laidCells } from '../core/picture'
 import type { Progress } from '../core/progress'
 import { dueItems, nextLesson, type SessionMode } from '../core/session'
+import { MIN_WORDS, SPRINT_SECONDS, sprintWords } from '../core/sprint'
 import { streak } from '../core/streak'
 import { needsInstall } from '../platform/install'
 import { Frieze } from './Maiolica'
@@ -13,6 +14,7 @@ type Props = {
   progress: Progress
   today: Day
   onStart: (mode: SessionMode) => void
+  onSprint: () => void
 }
 
 const unitTitle = (lesson: Lesson) => units.find((u) => u.id === lesson.unitId)!.title
@@ -56,7 +58,7 @@ const Wall = ({ units, progress }: { units: Unit[]; progress: Progress }) => (
   </ul>
 )
 
-export function HomeView({ progress, today, onStart }: Props) {
+export function HomeView({ progress, today, onStart, onSprint }: Props) {
   const due = dueItems(units, progress, today).length
   const lesson = nextLesson(units, progress)
   const stage = units.find((u) => u.id === lesson?.unitId)?.stage ?? units.at(-1)!.stage
@@ -123,6 +125,20 @@ export function HomeView({ progress, today, onStart }: Props) {
       )}
 
       <Week progress={progress} today={today} />
+
+      {sprintWords(units, progress).length >= MIN_WORDS && (
+        <section className="note">
+          <div className="caption">
+            <h2>Paare-Sprint</h2>
+            {progress.sprintBest && <span className="strong">Rekord {progress.sprintBest}</span>}
+          </div>
+          <p>Wie viele Wortpaare findest du in {SPRINT_SECONDS} Sekunden?</p>
+          <button className="btn" onClick={onSprint}>
+            Los geht’s
+          </button>
+        </section>
+      )}
+
       {started && <WordProgress progress={progress} />}
 
       <section>
