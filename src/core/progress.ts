@@ -10,6 +10,9 @@ const progressSchema = z.object({
   cards: z.record(z.string(), z.object({ level: z.number().int().min(1).max(MAX_LEVEL), due: day })),
   lessons: z.record(z.string(), day),
   days: z.array(day),
+
+  /** Meiste Paare im Sprint. Ältere Lernstände kennen das Feld nicht. */
+  sprintBest: z.number().int().positive().optional(),
 })
 
 export type Progress = z.infer<typeof progressSchema>
@@ -22,6 +25,10 @@ export const grade = (progress: Progress, itemId: string, correct: boolean, toda
   ...progress,
   cards: { ...progress.cards, [itemId]: review(progress.cards[itemId], correct, today) },
 })
+
+/** Der Sprint ist ein Spiel und ändert weder Serie noch Wiederholungen. */
+export const finishSprint = (progress: Progress, solved: number): Progress =>
+  solved > (progress.sprintBest ?? 0) ? { ...progress, sprintBest: solved } : progress
 
 /** Lektionen, Dialoge, Geschichten und Sprechaufgaben stehen gemeinsam unter lessons. */
 export const finishSession = (progress: Progress, finished: string[], today: Day): Progress => ({

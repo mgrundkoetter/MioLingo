@@ -21,7 +21,7 @@ Pushing to `main` deploys once the `check` and `e2e` jobs pass.
 - `src/platform/` wraps browser APIs (audio, localStorage, share).
 - `src/ui/` is React. Units and settings are hash routes; a running session is state in `App.tsx`.
 
-A session flows through three modules. `session.ts` turns content and progress into a list of `Step`s, `run.ts` tracks the queue and requeues wrong answers, and `srs.ts` moves an item's review date. Only the first attempt per item and session counts. Dialogs, stories and free speaking tasks are ungraded scenes, stored under `lessons` as `unit/dialog`, `unit/story` and `unit/tell`. The skip test runs without requeueing and only changes review dates when passed (`skipUnit`), and only for tested items. Adding an exercise means a new `Step` variant, a case in `sentenceSteps`, and a component in `src/ui/steps/`.
+A session flows through three modules. `session.ts` turns content and progress into a list of `Step`s, `run.ts` tracks the queue and requeues wrong answers, and `srs.ts` moves an item's review date. Only the first attempt per item and session counts. Dialogs, stories and free speaking tasks are ungraded scenes, stored under `lessons` as `unit/dialog`, `unit/story` and `unit/tell`. The skip test runs without requeueing and only changes review dates when passed (`skipUnit`), and only for tested items. The pairs sprint (`sprint.ts`, `SprintView`) is a separate game that only stores `sprintBest`. Adding an exercise means a new `Step` variant, a case in `sentenceSteps`, and a component in `src/ui/steps/`.
 
 ## Constraints
 

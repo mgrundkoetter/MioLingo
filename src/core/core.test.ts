@@ -5,10 +5,11 @@ import { addDays, toDay, weekOf } from './dates'
 import { nearestIndex } from './flow'
 import { hint, isSilent, rate } from './pronunciation'
 import { cellOwners, CELLS, COLUMNS } from './picture'
-import { emptyProgress, finishSession, grade, parseProgress, skipUnit, type Progress } from './progress'
+import { emptyProgress, finishSession, finishSprint, grade, parseProgress, skipUnit, type Progress } from './progress'
 import { seeded } from './random'
 import { advance, answered, firstTry, newResults, startRun } from './run'
 import { buildSession, dueItems, openScenes, unitsToKeep, type Step } from './session'
+import { MIN_WORDS, needsRefill, refill, solve, sprintDeck, sprintWords, startBoard } from './sprint'
 import { isSecure, MAX_LEVEL, review } from './srs'
 import { streak } from './streak'
 
@@ -42,6 +43,52 @@ describe('Bilder', () => {
     const [unit] = units
     const rows = cellOwners(unit!).flatMap((id, cell) => (id === unit!.lessons[0]!.id ? Math.floor(cell / COLUMNS) : []))
     expect(rows).toEqual([0, 1, 2, 3])
+  })
+})
+
+describe('Paare-Sprint', () => {
+  const progress = { ...emptyProgress(), lessons: Object.fromEntries(units[0]!.lessons.slice(0, 2).map((l) => [l.id, today])) }
+  const words = sprintWords(units, progress)
+
+  it('nimmt nur Wörter aus begonnenen Lektionen', () => {
+    expect(words).toHaveLength(MIN_WORDS)
+    expect(sprintWords(units, emptyProgress())).toEqual([])
+  })
+  it('zeigt immer fünf eindeutige Paare, auch wenn alle Wörter durch sind', () => {
+    const rng = seeded(3)
+    let board = startBoard(words, sprintDeck(words, progress, rng), rng)
+    for (let i = 0; i < 60; i++) {
+      const ids = board.it.map((s) => s.item.id)
+      expect(board.de.map((s) => s.item.id).toSorted()).toEqual(ids.toSorted())
+      expect(new Set(board.it.map((s) => s.item.it)).size).toBe(5)
+      expect(new Set(board.it.map((s) => s.item.de)).size).toBe(5)
+      board = solve(board, board.it.find((s) => !s.done)!.item.id)
+      if (needsRefill(board)) board = refill(board, words, rng)
+    }
+    expect(board.solved).toBe(60)
+  })
+  it('füllt erst ab zwei gelösten Paaren nach und verrät sie nicht durch ihren Platz', () => {
+    let crossed = 0
+    for (let seed = 0; seed < 40; seed++) {
+      const rng = seeded(seed)
+      let board = startBoard(words, sprintDeck(words, progress, rng), rng)
+      const first = board.it[0]!.item.id
+      const second = board.it[1]!.item.id
+      board = solve(board, first)
+      expect(needsRefill(board)).toBe(false)
+      const place = board.de.findIndex((s) => s.item.id === first)
+      board = refill(solve(board, second), words, rng)
+      if (board.it[0]!.item.id !== board.de[place]!.item.id) crossed++
+    }
+    expect(crossed).toBeGreaterThan(10)
+    expect(crossed).toBeLessThan(30)
+  })
+  it('merkt sich nur bessere Ergebnisse und lässt den Rest in Ruhe', () => {
+    const best = finishSprint(progress, 12)
+    expect(best).toEqual({ ...progress, sprintBest: 12 })
+    expect(finishSprint(best, 9)).toBe(best)
+    expect(finishSprint(progress, 0)).toBe(progress)
+    expect(parseProgress(JSON.stringify(best))).toEqual(best)
   })
 })
 

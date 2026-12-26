@@ -220,6 +220,15 @@ em { font-family: var(--font-italian); font-size: 1.08em; font-style: normal; fo
 .choice { min-height: 60px; padding: var(--space-xs) var(--space-sm); overflow-wrap: break-word; hyphens: auto; }
 .choice[aria-pressed="true"] { background: var(--color-paper-2); border-color: var(--color-cobalt); box-shadow: 0 2px 0 var(--color-cobalt); }
 .pairs .choice:disabled { background: var(--color-leaf-pale); border-color: var(--color-leaf-pale); box-shadow: none; color: var(--color-leaf); }
+.sprint .choice { height: 72px; font-size: var(--text-md); line-height: 1.2; }
+.sprint .column[lang="it"] .choice { font-size: 1.1rem; }
+.sprint .choice:disabled { animation: vanish 350ms var(--ease-in) both; }
+@keyframes vanish { 40% { opacity: 1; transform: none; } to { opacity: 0; transform: scale(0.9); } }
+.clock { min-width: 2.6em; text-align: right; font-variant-numeric: tabular-nums; }
+.urgent::-webkit-progress-value { background: var(--color-error); }
+.tally span { display: inline-block; font-size: var(--text-2xl); font-weight: 800; font-variant-numeric: tabular-nums; animation: bump var(--dur-short) var(--ease-out); }
+@keyframes bump { from { transform: scale(1.5); } }
+.score { font-family: var(--font-italian); font-size: 5rem; font-weight: 700; line-height: 1; }
 .clash { background: var(--color-coral-pale); border-color: var(--color-error); box-shadow: 0 2px 0 var(--color-error); color: var(--color-error); animation: shake var(--dur-short) linear; }
 @keyframes shake { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
 

@@ -502,3 +502,42 @@ test('Lektionen, Dialog und Geschichte legen das Bild einer Einheit', async ({ p
   await expect(picture).toHaveAccessibleName('Kaffee aus der Moka')
   await expect(page.getByText('Il caffè', { exact: true })).toBeVisible()
 })
+
+test('Paare-Sprint mit Nachschub, Abzug, Ende und Rekord', async ({ page }) => {
+  await page.clock.install({ time: new Date('2026-01-15T10:00:00') })
+  await seed(page)
+  await page.addInitScript((p) => localStorage.getItem('sprint') || (localStorage.setItem('miolingo.progress', p), localStorage.setItem('sprint', '1')), JSON.stringify(finishedUnit('al-bar')))
+  await page.goto('')
+  await button(page, 'Los geht’s').click()
+
+  const italian = page.locator('.column[lang=it] button:enabled')
+  const german = page.locator('.column[lang=de] button:enabled')
+  const partner = async (it: string) => {
+    const shown = await german.allTextContents()
+    return words.find((w) => w.it === it && shown.includes(w.de))!.de
+  }
+  for (let i = 1; i <= 4; i++) {
+    const it = (await italian.first().textContent())!
+    const de = await partner(it)
+    await button(page, it).click()
+    await button(page, de).click()
+    await expect(page.locator('.tally')).toHaveText(`${i} Paare`.replace('1 Paare', '1 Paar'))
+    await page.clock.runFor(400)
+  }
+  await expect(italian).toHaveCount(5)
+
+  const wrong = (await italian.first().textContent())!
+  const right = await partner(wrong)
+  await button(page, wrong).click()
+  await german.filter({ hasNotText: right }).first().click()
+  await expect(page.getByText('2 Sekunden Abzug')).toBeVisible()
+
+  await page.clock.runFor(95_000)
+  await expect(page.getByRole('heading', { name: 'Nuovo record!' })).toBeVisible()
+  await expect(page.locator('.score')).toHaveText('4')
+  await expect(page.getByRole('button', { name: wrong })).toBeVisible()
+  await button(page, 'Fertig').click()
+  await expect(page.getByText('Rekord 4')).toBeVisible()
+  await page.reload()
+  await expect(page.getByText('Rekord 4')).toBeVisible()
+})
