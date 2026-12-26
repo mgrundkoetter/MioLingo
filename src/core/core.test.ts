@@ -3,7 +3,7 @@ import { unitItems, units, unitScenes } from '../content'
 import { checkAnswer, tokens } from './answer'
 import { addDays, toDay, weekOf } from './dates'
 import { nearestIndex } from './flow'
-import { isSilent, rate } from './pronunciation'
+import { hint, isSilent, rate } from './pronunciation'
 import { cellOwners, CELLS, COLUMNS } from './picture'
 import { emptyProgress, finishSession, grade, parseProgress, skipUnit, type Progress } from './progress'
 import { seeded } from './random'
@@ -68,6 +68,13 @@ describe('checkAnswer', () => {
 describe('Aussprache', () => {
   it('stuft Wörter nach ihrem Abstand ein', () => {
     expect([0, -3, -4, -5, -9].map(rate)).toEqual(['clear', 'clear', 'unclear', 'unclear', 'missed'])
+  })
+  it('nennt schwache Wörter, ohne bei vielen eine Liste zu zeigen', () => {
+    const words = (...scores: number[]) => ['Prendi', 'un', 'caffè?'].map((word, i) => ({ word, score: scores[i]! }))
+    expect(hint(words(0, 0, 0))).toBe('Gut verstanden!')
+    expect(hint(words(0, 0, -4))).toBe('Achte noch auf: caffè')
+    expect(hint(words(-9, -9, 0))).toMatch('klang anders')
+    expect(hint([])).toMatch('nichts gehört')
   })
   it('unterscheidet Stille von einer kurzen Äußerung', () => {
     const audio = new Float32Array(48_000).fill(0.001)

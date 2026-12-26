@@ -3,6 +3,7 @@ import type { Verdict } from '../core/answer'
 import { advance, newResults, startRun, stepAudio, type Run } from '../core/run'
 import { isScene, type Session } from '../core/session'
 import { playAudio, preloadAudio, stopAudio } from '../platform/audio'
+import { isPronunciationOn, loadPronunciation, releasePronunciation } from '../platform/pronunciation'
 import { Player } from './controls'
 import { Mixed, RuleBody } from './RuleBody'
 import { DialogStep } from './steps/DialogStep'
@@ -43,6 +44,13 @@ export function SessionView({ session, onGrade, onExercisesDone, onQuit, onFinis
   useEffect(() => {
     window.scrollTo(0, 0)
     preloadAudio(session.steps.flatMap(stepAudio))
+  }, [session])
+
+  // Das Modell braucht einige Sekunden zum Starten, deshalb schon vor der ersten Aufnahme.
+  useEffect(() => {
+    if (!isPronunciationOn() || !session.steps.some((s) => s.type === 'speak')) return
+    loadPronunciation().catch(() => {})
+    return releasePronunciation
   }, [session])
 
   const next = (results: Record<string, boolean>) => {

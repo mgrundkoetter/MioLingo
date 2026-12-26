@@ -35,11 +35,35 @@ const ask = (task: Task, onProgress?: Job['onProgress']) =>
   })
 
 /** Lädt das Modell, beim ersten Mal rund 80 MB. */
-export const loadPronunciation = (onProgress: (percent: number) => void) => ask({ type: 'load' }, onProgress)
+export const loadPronunciation = (onProgress?: (percent: number) => void) => ask({ type: 'load' }, onProgress)
 
 /** Bewertet eine Aufnahme Wort für Wort. Ohne hörbare Stimme ist das Ergebnis leer. */
 export async function scorePronunciation(url: string, text: string): Promise<SpokenWord[]> {
   const file = await (await fetch(url)).arrayBuffer()
   const audio = (await new OfflineAudioContext(1, 1, 16_000).decodeAudioData(file)).getChannelData(0)
   return isSilent(audio) ? [] : ask({ type: 'score', audio, text })
+}
+
+const KEY = 'miolingo.aussprache'
+
+export const isPronunciationOn = () => localStorage.getItem(KEY) === 'an'
+
+export async function turnPronunciationOn(onProgress: (percent: number) => void) {
+  await loadPronunciation(onProgress)
+  localStorage.setItem(KEY, 'an')
+}
+
+/** Gibt auch den Speicherplatz des Modells wieder frei. */
+export async function turnPronunciationOff() {
+  localStorage.removeItem(KEY)
+  releasePronunciation()
+  await caches.delete('transformers-cache')
+}
+
+/** Beendet den Worker, das Modell belegt sonst dauerhaft viel Arbeitsspeicher. */
+export function releasePronunciation() {
+  worker?.terminate()
+  worker = undefined
+  for (const job of jobs.values()) job.reject(new Error('abgebrochen'))
+  jobs.clear()
 }
