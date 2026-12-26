@@ -6,10 +6,11 @@ import { LessonTile } from './Maiolica'
 import { Picture, PictureTitle } from './Picture'
 import { RuleBody } from './RuleBody'
 import { BackLink } from './controls'
+import { SCENE_NAMES } from './sceneNames'
 
 type Props = { unit: Unit; progress: Progress; onStart: (mode: SessionMode) => void }
 
-const SCENE_NAMES: Record<Scene['kind'], string> = { dialog: 'Dialog', story: 'Hörgeschichte', listening: 'Hörverstehen', tell: 'Erzähl selbst' }
+const OPENS: Partial<Record<Scene['kind'], string>> = { dialog: 'Nach drei Lektionen offen', roleplay: 'Nach dem Dialog offen' }
 
 export function UnitView({ unit, progress, onStart }: Props) {
   const open = openScenes(unit, progress)
@@ -73,7 +74,7 @@ export function UnitView({ unit, progress, onStart }: Props) {
                   {progress.lessons[scene.id] && <span className="small"> geschafft</span>}
                 </span>
                 <span className="small">
-                  {open.includes(scene) ? scene.title : scene.kind === 'dialog' ? 'Nach drei Lektionen offen' : 'Nach allen Lektionen offen'}
+                  {open.includes(scene) ? scene.title : (OPENS[scene.kind] ?? 'Nach allen Lektionen offen')}
                 </span>
               </button>
             </li>

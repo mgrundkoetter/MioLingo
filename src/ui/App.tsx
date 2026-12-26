@@ -9,6 +9,7 @@ import { keepAudio, stopAudio, unlockAudio } from '../platform/audio'
 import { keepStorage, loadProgress, saveProgress } from '../platform/storage'
 import { DoneView, type Result } from './DoneView'
 import { HomeView } from './HomeView'
+import { ListenView } from './ListenView'
 import { SessionView } from './SessionView'
 import { SprintView } from './SprintView'
 import { SettingsView } from './SettingsView'
@@ -64,7 +65,7 @@ export function App() {
   }
 
   const unit = units.find((u) => hash === `#/einheit/${u.id}`)
-  const atHome = !session && !sprinting && !result && !unit && hash !== '#/einstellungen'
+  const atHome = !session && !sprinting && !result && !unit && hash !== '#/einstellungen' && hash !== '#/hoeren'
   useUpdates(atHome)
 
   if (session) {
@@ -100,6 +101,7 @@ export function App() {
   }
 
   if (unit) return <UnitView unit={unit} progress={progress} onStart={start} />
+  if (hash === '#/hoeren') return <ListenView progress={progress} />
   if (hash === '#/einstellungen') return <SettingsView progress={progress} today={today} onReplace={setProgress} />
 
   return (

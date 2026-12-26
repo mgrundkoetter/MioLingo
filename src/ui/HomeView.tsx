@@ -2,7 +2,7 @@ import { units, type Lesson, type Unit } from '../content'
 import { addDays, type Day } from '../core/dates'
 import { CELLS, laidCells } from '../core/picture'
 import type { Progress } from '../core/progress'
-import { dueItems, nextLesson, type SessionMode } from '../core/session'
+import { dueItems, heardScenes, nextLesson, type SessionMode } from '../core/session'
 import { MIN_WORDS, SPRINT_SECONDS, sprintWords } from '../core/sprint'
 import { streak } from '../core/streak'
 import { needsInstall } from '../platform/install'
@@ -136,6 +136,16 @@ export function HomeView({ progress, today, onStart, onSprint }: Props) {
           <button className="btn" onClick={onSprint}>
             Los geht’s
           </button>
+        </section>
+      )}
+
+      {heardScenes(units, progress).length > 0 && (
+        <section className="note">
+          <h2>Hörmodus</h2>
+          <p>Hör deine Geschichten und Dialoge am Stück, zum Beispiel beim Spazieren.</p>
+          <a className="btn" href="#/hoeren">
+            Zuhören
+          </a>
         </section>
       )}
 

@@ -1,5 +1,6 @@
 import { useEffect, useState, type ReactNode } from 'react'
-import { playAudio, playRecording } from '../platform/audio'
+import type { Line } from '../content'
+import { playAudio, playRecording, playSequence } from '../platform/audio'
 import { canRecord } from '../platform/recorder'
 import type { useRecorder } from './hooks'
 
@@ -35,6 +36,35 @@ export const SoundError = () => <p role="alert">Der Ton ließ sich nicht abspiel
 
 /** Als ref: setzt den Fokus, sobald das Element erscheint. */
 export const focusOnMount = (element: HTMLElement | null) => element?.focus({ preventScroll: true })
+
+/** Italienische Sätze mit Übersetzung, ein Tipp spielt sie ab. */
+export function Lines({ lines, disabled, autoPlay = false }: { lines: Line[]; disabled?: boolean; autoPlay?: boolean }) {
+  const [failed, setFailed] = useState(false)
+
+  useEffect(() => {
+    if (autoPlay) void playSequence(lines.map((l) => l.audioId)).then((result) => setFailed(result === 'failed'))
+    // Nur beim Erscheinen, nicht bei jeder neuen Liste.
+    // oxlint-disable-next-line react-hooks/exhaustive-deps
+  }, [autoPlay])
+
+  return (
+    <>
+      <ol className="rows story">
+        {lines.map((l) => (
+          <li key={l.audioId}>
+            <button disabled={disabled} onClick={() => void playAudio(l.audioId).then((ok) => setFailed(!ok))}>
+              <span className="italian" lang="it">
+                {l.it}
+              </span>
+              <span className="small">{l.de}</span>
+            </button>
+          </li>
+        ))}
+      </ol>
+      {failed && <SoundError />}
+    </>
+  )
+}
 
 /** Wiedergabe in normalem und langsamem Tempo. */
 export function Player({ itemId, autoPlay = false, large = false }: { itemId: string; autoPlay?: boolean; large?: boolean }) {

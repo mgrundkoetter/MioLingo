@@ -1,13 +1,14 @@
-import { lessonItems, unitItems, unitScenes, type Dialog, type Item, type Lesson, type Listening, type Scene, type Story, type Tell, type Unit } from '../content'
+import { lessonItems, unitItems, unitScenes, type Dialog, type Discovery, type Item, type Lesson, type Listening, type Roleplay, type Scene, type Story, type Tell, type Unit } from '../content'
 import { tokens } from './answer'
 import type { Rule } from '../content/schema'
-import type { Day } from './dates'
+import { addDays, type Day } from './dates'
 import type { Progress } from './progress'
 import { shuffle, type Rng } from './random'
 import { isDue } from './srs'
 
 export type Step =
   | { type: 'intro'; items: Item[] }
+  | { type: 'discover'; discovery: Discovery }
   | { type: 'explain'; rule: Rule }
   | { type: 'pairs'; items: Item[]; graded: string[] }
   | { type: 'tiles'; item: Item; tiles: string[]; prompt: 'text' | 'audio' }
@@ -15,6 +16,7 @@ export type Step =
   | { type: 'type'; item: Item; prompt: 'text' | 'audio' }
   | { type: 'speak'; item: Item; recall: boolean }
   | { type: 'dialog'; scene: Dialog }
+  | { type: 'roleplay'; scene: Roleplay }
   | { type: 'story'; scene: Story }
   | { type: 'listening'; scene: Listening }
   | { type: 'tell'; scene: Tell }
@@ -38,7 +40,10 @@ const PAIRS = 5
 /** Ab diesem Rückstand gibt es erst wieder Neues, wenn aufgeholt ist. */
 const BACKLOG = 40
 
-/** Ab dieser Stufe übersetzt man Sätze frei statt mit Kacheln. */
+/** So viele Tage nach dem Dialog kommt das Rollenspiel dazu. */
+const ROLEPLAY_AFTER = 3
+
+/** Ab dieser Stufe übersetzt man Sätze frei statt mit Kacheln und findet Wörter selbst statt sie zuzuordnen. */
 const FREE_LEVEL = 3
 
 const TEST_SENTENCES = 10
@@ -62,20 +67,34 @@ export function unitsToKeep(units: Unit[], progress: Progress): Unit[] {
 export const nextLesson = (units: Unit[], progress: Progress): Lesson | undefined =>
   units.flatMap((u) => u.lessons).find((l) => !progress.lessons[l.id])
 
-/** Der Dialog kommt nach der dritten Lektion einer Einheit, alles andere nach der letzten. */
+/** Der Dialog kommt nach der dritten Lektion einer Einheit, das Rollenspiel nach dem Dialog, alles andere nach der letzten Lektion. */
 export function openScenes(unit: Unit, progress: Progress): Scene[] {
   const done = unit.lessons.filter((l) => progress.lessons[l.id]).length
-  return unitScenes(unit).filter((s) => done >= (s.kind === 'dialog' ? 3 : unit.lessons.length))
+  return unitScenes(unit).filter((s) => {
+    if (s.kind === 'roleplay') return !!progress.lessons[unit.dialog.id]
+    return done >= (s.kind === 'dialog' ? 3 : unit.lessons.length)
+  })
 }
 
 /** Die neueste Einheit zuerst, damit Szenen übersprungener Einheiten die aktuellen nicht aufhalten. */
-export const nextScene = (units: Unit[], progress: Progress): Scene | undefined =>
-  units.toReversed().flatMap((u) => openScenes(u, progress)).find((s) => !progress.lessons[s.id])
+export function nextScene(units: Unit[], progress: Progress, today: Day): Scene | undefined {
+  const isRipe = (s: Scene) => s.kind !== 'roleplay' || addDays(progress.lessons[`${s.unitId}/dialog`]!, ROLEPLAY_AFTER) <= today
+  return units
+    .toReversed()
+    .flatMap((u) => openScenes(u, progress))
+    .find((s) => !progress.lessons[s.id] && isRipe(s))
+}
+
+/** Bekannte Texte für den Hörmodus. */
+export const heardScenes = (units: Unit[], progress: Progress): Scene[] =>
+  units.flatMap(unitScenes).filter((s) => ['dialog', 'story', 'listening'].includes(s.kind) && progress.lessons[s.id])
 
 function sceneStep(scene: Scene): Step {
   switch (scene.kind) {
     case 'dialog':
       return { type: 'dialog', scene }
+    case 'roleplay':
+      return { type: 'roleplay', scene }
     case 'story':
       return { type: 'story', scene }
     case 'listening':
@@ -146,6 +165,10 @@ function wordSteps(words: Item[], known: Item[], rng: Rng): Step[] {
   return steps
 }
 
+/** Sichere Wörter sagt oder schreibt man selbst. Die Stufe zählt mit, damit sich beides auch bei einzelnen Wörtern abwechselt. */
+const recallSteps = (words: Item[], levelOf: (i: Item) => number): Step[] =>
+  words.map((item, i) => ((i + levelOf(item)) % 2 ? { type: 'speak', item, recall: true } : { type: 'type', item, prompt: 'text' }))
+
 /** Querschnitt durch eine Einheit, ohne Sprechen, weil man sich dabei selbst bewertet. */
 function testSteps(unit: Unit, rng: Rng): Step[] {
   const words = shuffle(unit.lessons.flatMap((l) => l.words), rng).slice(0, 2 * PAIRS)
@@ -192,8 +215,10 @@ export function buildSession(units: Unit[], progress: Progress, today: Day, mode
 
   const dueSentences = reviews.filter((i) => i.kind === 'sentence')
   const knownWords = known.filter((i) => i.kind === 'word')
+  const dueWords = reviews.filter((i) => i.kind === 'word')
   const steps: Step[] = [
-    ...wordSteps(reviews.filter((i) => i.kind === 'word'), knownWords, rng),
+    ...wordSteps(dueWords.filter((w) => levelOf(w) < FREE_LEVEL), knownWords, rng),
+    ...recallSteps(dueWords.filter((w) => levelOf(w) >= FREE_LEVEL), levelOf),
     ...sentenceSteps(dueSentences, dueSentences[0] ? levelOf(dueSentences[0]) : 0, levelOf, unitOf, rng),
   ]
 
@@ -201,12 +226,13 @@ export function buildSession(units: Unit[], progress: Progress, today: Day, mode
     steps.push(
       { type: 'intro', items: lesson.words },
       { type: 'pairs', items: lesson.words, graded: lesson.words.map((w) => w.id) },
+      ...(lesson.discovery ? [{ type: 'discover', discovery: lesson.discovery } as const] : []),
       { type: 'explain', rule: lesson.rule },
       ...sentenceSteps(lesson.sentences, 0, levelOf, unitOf, rng, true),
     )
   }
 
-  const scene = mode.kind === 'daily' && due.length < BACKLOG ? nextScene(units, progress) : undefined
+  const scene = mode.kind === 'daily' && due.length < BACKLOG ? nextScene(units, progress, today) : undefined
   if (scene) steps.push(sceneStep(scene))
 
   return { steps, lesson, isNew: lesson && !progress.lessons[lesson.id], scene }

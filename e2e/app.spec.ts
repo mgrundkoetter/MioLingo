@@ -52,6 +52,16 @@ async function solveStep(page: Page) {
   else if (heading === 'Übersetze den Satz' || heading === 'Was hörst du?') await solveTiles(page)
   else if (heading === 'Was fehlt?') await solveGap(page)
   else if (heading === 'Hör zu und sprich nach') await button(page, 'Ging gut').click()
+  else if (heading === 'Sag es auf Italienisch') {
+    await button(page, 'Lösung zeigen').click()
+    await button(page, 'Ging gut').click()
+  } else if (heading === 'Schreib es auf Italienisch') {
+    const german = await page.locator('.prompt .phrase').textContent()
+    await page.getByLabel('Deine Antwort').fill([...words, ...sentences].find((i) => i.de === german)!.it)
+    await button(page, 'Prüfen').click()
+    await expect(page.getByRole('heading', { name: 'Richtig', exact: true })).toBeVisible()
+    await button(page, 'Weiter').click()
+  } else if (await button(page, 'Gleich zur Regel').count()) await button(page, 'Gleich zur Regel').click()
   else return false
   return true
 }
@@ -85,6 +95,7 @@ test('falsche Antworten kommen in derselben Sitzung wieder', async ({ page }) =>
   await page.getByRole('button', { name: /Lektion 1/ }).click()
   await button(page, 'Weiter').click()
   await solvePairs(page)
+  await button(page, 'Gleich zur Regel').click()
   await button(page, 'Verstanden').click()
 
   const phrase = await page.locator('.phrase').textContent()
@@ -111,6 +122,7 @@ async function openTiles(page: Page) {
   await page.getByRole('button', { name: /Lektion 1/ }).click()
   await button(page, 'Weiter').click()
   await solvePairs(page)
+  await button(page, 'Gleich zur Regel').click()
   await button(page, 'Verstanden').click()
 
   const center = async (chip: Locator) => {
@@ -193,9 +205,7 @@ test('schreiben nach Gehör ohne Satzzeichen und Großschreibung', async ({ page
   await seed(page)
   await page.goto('')
   await button(page, 'Nur wiederholen').click()
-  await button(page, 'ciao').click()
-  await button(page, 'hallo, tschüss').click()
-  await button(page, 'Weiter').click()
+  await solveStep(page)
   await page.getByLabel('Deine Antwort').fill('buongiorno signora rossi')
   await button(page, 'Prüfen').click()
   await expect(page.getByRole('heading', { name: 'Richtig', exact: true })).toBeVisible()
@@ -247,8 +257,14 @@ test('alles Nötige liegt für die Nutzung ohne Internet bereit', async ({ page 
 
 const fakeMicrophone = (page: Page) =>
   page.addInitScript(() => {
-    const track = { stop: () => document.documentElement.setAttribute('data-mic', 'aus') }
-    Object.defineProperty(navigator, 'mediaDevices', { value: { getUserMedia: async () => ({ getTracks: () => [track] }) } })
+    const root = { setAttribute: (name: string, value: string) => document.documentElement.setAttribute(name, value), getAttribute: (name: string) => document.documentElement.getAttribute(name) }
+    const track = { readyState: 'live', muted: false, stop: () => root.setAttribute('data-mic', 'aus') }
+    const getUserMedia = async () => {
+      root.setAttribute('data-mic', 'an')
+      root.setAttribute('data-asked', `${Number(root.getAttribute('data-asked')) + 1}`)
+      return { getTracks: () => [track] }
+    }
+    Object.defineProperty(navigator, 'mediaDevices', { value: { getUserMedia } })
     class FakeRecorder {
       state = 'inactive'
       mimeType = 'audio/mp4'
@@ -343,6 +359,7 @@ test('Regel vor der Übung und Begründung danach', async ({ page }) => {
   await page.getByRole('button', { name: /Lektion 5/ }).click()
   await button(page, 'Weiter').click()
   await solvePairs(page)
+  await button(page, 'Gleich zur Regel').click()
   await expect(page.getByRole('heading', { name: 'Hier und dort: questo, quello' })).toBeVisible()
   await button(page, 'Verstanden').click()
 
@@ -366,7 +383,7 @@ const seedWith = (page: Page, progress: unknown) =>
 test('Dialog mit falscher und richtigen Antworten', async ({ page }) => {
   await seedWith(page, finishedUnit('al-bar'))
   await page.goto('#/einheit/al-bar')
-  await page.getByRole('button', { name: /Dialog/ }).click()
+  await page.getByRole('button', { name: /^Dialog/ }).click()
 
   const choices = units.find((u) => u.id === 'al-bar')!.dialog.turns.flatMap((t) => ('options' in t ? [t.options] : []))
   await button(page, choices[0]![1]!).click()
@@ -607,4 +624,84 @@ test('Paare-Sprint mit Nachschub, Abzug, Ende und Rekord', async ({ page }) => {
   await expect(page.getByText('Rekord 4')).toBeVisible()
   await page.reload()
   await expect(page.getByText('Rekord 4')).toBeVisible()
+})
+
+test('Mikrofon bleibt auf Wunsch bis zum Ende der Sitzung an', async ({ page }) => {
+  await fakeMicrophone(page)
+  await page.goto('#/einstellungen')
+  await page.getByLabel('Mikrofon während der Sitzung anlassen').check()
+  await page.goto('#/')
+  await button(page, 'Sitzung starten').click()
+  while ((await page.locator('h1').textContent()) !== 'Hör zu und sprich nach') await solveStep(page)
+
+  for (let i = 0; i < 2; i++) {
+    await button(page, 'Aufnehmen').click()
+    await button(page, 'Aufnahme beenden').click()
+    await expect(button(page, 'Vergleichen')).toBeVisible()
+  }
+  await expect(page.locator('html')).toHaveAttribute('data-asked', '1')
+  await expect(page.locator('html')).toHaveAttribute('data-mic', 'an')
+  await button(page, 'Beenden').click()
+  await expect(page.locator('html')).toHaveAttribute('data-mic', 'aus')
+})
+
+test('sichere Wörter selbst schreiben, mit Artikel', async ({ page }) => {
+  await seedWith(page, { ...stored, cards: { 'al-bar.il-conto': { level: 4, due: '2020-01-01' } } })
+  await page.goto('')
+  await button(page, 'Nur wiederholen').click()
+  await expect(page.getByRole('heading', { name: 'Schreib es auf Italienisch' })).toBeVisible()
+  await expect(page.getByPlaceholder('Mit Artikel')).toBeVisible()
+  await page.getByLabel('Deine Antwort').fill('conto')
+  await button(page, 'Prüfen').click()
+  await expect(page.getByRole('heading', { name: 'Noch nicht ganz' })).toBeVisible()
+})
+
+test('Rollenspiel nach dem Dialog', async ({ page }) => {
+  await fakeMicrophone(page)
+  const done = finishedUnit('al-bar')
+  await seedWith(page, { ...done, lessons: { ...done.lessons, 'al-bar/dialog': '2020-01-01' } })
+  await page.goto('#/einheit/al-bar')
+  await page.getByRole('button', { name: /Rollenspiel/ }).click()
+
+  const mine = units.find((u) => u.id === 'al-bar')!.dialog.turns.flatMap((t) => ('options' in t ? [t] : []))
+  for (const [i, { de, options }] of mine.entries()) {
+    const turn = page.getByRole('region', { name: 'Du bist dran' })
+    await expect(turn.getByText(de)).toBeVisible()
+    await expect(turn.getByText(options[0]!)).toHaveCount(0)
+    if (i === 0) {
+      await button(page, 'Aufnehmen').click()
+      await button(page, 'Aufnahme beenden').click()
+    } else await button(page, 'Lösung zeigen').click()
+    await expect(turn.getByText(options[0]!)).toBeVisible()
+    await expect(button(page, 'Weiter')).toBeInViewport()
+    await button(page, 'Weiter').click()
+  }
+  await button(page, 'Fertig').click()
+  await expect(page.getByText('deine Rolle im Gespräch')).toBeVisible()
+})
+
+test('Hörmodus spielt Bekanntes nacheinander', async ({ page }) => {
+  await fastAudio(page)
+  await seedWith(page, { ...stored, lessons: { 'al-bar/dialog': '2020-01-01', 'al-bar/story': '2020-01-01' } })
+  await page.goto('')
+  await page.getByRole('link', { name: 'Zuhören' }).click()
+  const { dialog, story } = units.find((u) => u.id === 'al-bar')!
+  await expect(page.getByText('2 Stücke')).toBeVisible()
+  await button(page, 'Abspielen').click()
+  await button(page, 'Text mitlesen').click()
+  await expect(page.locator('.listening-bar .strong')).toHaveText(story.title)
+  await expect(page.getByText(story.lines[0]!.it)).toBeVisible()
+  await button(page, 'Zurück').click()
+  await expect(page.locator('.listening-bar .strong')).toHaveText(dialog.title)
+})
+
+test('Rätselfrage führt zur Regel', async ({ page }) => {
+  await page.goto('#/einheit/al-bar')
+  await page.getByRole('button', { name: /Lektion 1/ }).click()
+  const { discover, rule } = units.find((u) => u.id === 'al-bar')!.lessons[0]!
+  while ((await page.locator('h1').textContent()) !== discover!.q) await solveStep(page)
+  await button(page, discover!.options[1]!).click()
+  await expect(page.getByText('Nicht ganz')).toBeVisible()
+  await button(page, 'Zur Regel').click()
+  await expect(page.getByRole('heading', { name: rule.title })).toBeVisible()
 })

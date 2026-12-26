@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import type { Item } from '../../content'
-import { checkAnswer, type Verdict } from '../../core/answer'
+import { checkAnswer, needsArticle, type Verdict } from '../../core/answer'
 import { Player } from '../controls'
 
 type Props = { item: Item; prompt: 'text' | 'audio'; checked: boolean; onCheck: (verdict: Verdict) => void }
@@ -24,7 +24,7 @@ export function TypeStep({ item, prompt, checked, onCheck }: Props) {
         type="text"
         lang="it"
         aria-label="Deine Antwort"
-        placeholder="Auf Italienisch"
+        placeholder={prompt === 'text' && needsArticle(item) ? 'Mit Artikel' : 'Auf Italienisch'}
         autoCapitalize="off"
         autoComplete="off"
         autoCorrect="off"

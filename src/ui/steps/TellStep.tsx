@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import type { Tell } from '../../content'
-import { playAudio, playRecording, playSequence, stopAudio } from '../../platform/audio'
-import { Recorder, SoundError } from '../controls'
+import { playRecording, playSequence, stopAudio } from '../../platform/audio'
+import { Lines, Recorder, SoundError } from '../controls'
 import { useRecorder, useTapGuard } from '../hooks'
 
 /** Frei erzählen, sich anhören und danach eine Beispielantwort vergleichen. */
@@ -44,18 +44,7 @@ export function TellStep({ scene, onDone }: { scene: Tell; onDone: () => void })
       {example && (
         <section>
           <h2>So könnte es klingen</h2>
-          <ol className="rows story">
-            {scene.lines.map((l) => (
-              <li key={l.audioId}>
-                <button disabled={recording} onClick={() => void playAudio(l.audioId).then((ok) => setFailed(!ok))}>
-                  <span className="italian" lang="it">
-                    {l.it}
-                  </span>
-                  <span className="small">{l.de}</span>
-                </button>
-              </li>
-            ))}
-          </ol>
+          <Lines lines={scene.lines} disabled={recording} />
           {failed && <SoundError />}
         </section>
       )}
