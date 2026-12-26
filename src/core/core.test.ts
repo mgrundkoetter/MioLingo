@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest'
 import { unitItems, units, unitScenes } from '../content'
-import { checkAnswer, compareWords, tokens } from './answer'
+import { checkAnswer, tokens } from './answer'
 import { addDays, toDay, weekOf } from './dates'
 import { nearestIndex } from './flow'
+import { isSilent, rate } from './pronunciation'
 import { cellOwners, CELLS, COLUMNS } from './picture'
 import { emptyProgress, finishSession, grade, parseProgress, skipUnit, type Progress } from './progress'
 import { seeded } from './random'
@@ -64,19 +65,14 @@ describe('checkAnswer', () => {
   })
 })
 
-describe('compareWords', () => {
-  const missing = (expected: string, heard: string) => compareWords(expected, heard).filter((w) => !w.ok).map((w) => w.word)
-
-  it('markiert falsche und fehlende Wörter', () => {
-    expect(missing('Vorrei un caffè, per favore.', 'vorrei un tè per favore')).toEqual(['caffè'])
-    expect(missing('Sto bene, grazie.', 'sto bene')).toEqual(['grazie'])
-    expect(missing('Ciao', '')).toEqual(['Ciao'])
+describe('Aussprache', () => {
+  it('stuft Wörter nach ihrem Abstand ein', () => {
+    expect([0, -3, -4, -5, -9].map(rate)).toEqual(['clear', 'clear', 'unclear', 'unclear', 'missed'])
   })
-  it('verzeiht zusätzliche Wörter und Akzente', () => {
-    expect(missing('È troppo caro.', 'allora e troppo troppo caro')).toEqual([])
-  })
-  it('achtet auf die Reihenfolge', () => {
-    expect(missing('due e tre', 'tre e due')).toHaveLength(2)
+  it('unterscheidet Stille von einer kurzen Äußerung', () => {
+    const audio = new Float32Array(48_000).fill(0.001)
+    expect(isSilent(audio)).toBe(true)
+    expect(isSilent(audio.fill(0.1, 20_000, 24_000))).toBe(false)
   })
 })
 

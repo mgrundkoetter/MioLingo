@@ -83,9 +83,9 @@ export function SettingsView({ progress, today, onReplace }: Props) {
       </section>
 
       <section className="note">
-        <h2>Spracherkennung testen</h2>
-        <p>Ein Versuch, ob dein iPhone gesprochenes Italienisch zuverlässig genug versteht.</p>
-        <a className="btn" href="#/spracherkennung">
+        <h2>Aussprache testen</h2>
+        <p>Ein Versuch, ob dein iPhone deine Aussprache selbst bewerten kann.</p>
+        <a className="btn" href="#/aussprache">
           Zum Test
         </a>
       </section>

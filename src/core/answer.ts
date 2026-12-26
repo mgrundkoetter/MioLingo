@@ -17,28 +17,3 @@ export function checkAnswer(given: string, accepted: readonly string[]): Verdict
   if (accepted.some((a) => withoutAccents(a) === withoutAccents(given))) return 'accent'
   return 'wrong'
 }
-
-export type ComparedWord = { word: string; ok: boolean }
-
-/** Markiert, welche erwarteten Wörter in der richtigen Reihenfolge gehört wurden. */
-export function compareWords(expected: string, heard: string): ComparedWord[] {
-  const a = tokens(expected)
-  const b = tokens(heard).map(withoutAccents)
-  const same = (i: number, j: number) => withoutAccents(a[i]!) === b[j]
-
-  // Längste gemeinsame Teilfolge ab Position i und j
-  const length = Array.from({ length: a.length + 1 }, () => Array<number>(b.length + 1).fill(0))
-  for (let i = a.length - 1; i >= 0; i--) {
-    for (let j = b.length - 1; j >= 0; j--) {
-      length[i]![j] = same(i, j) ? length[i + 1]![j + 1]! + 1 : Math.max(length[i + 1]![j]!, length[i]![j + 1]!)
-    }
-  }
-
-  let j = 0
-  return a.map((word, i) => {
-    while (j < b.length && !same(i, j) && length[i]![j + 1] === length[i]![j]) j++
-    const ok = j < b.length && same(i, j) && length[i]![j] === length[i + 1]![j + 1]! + 1
-    if (ok) j++
-    return { word, ok }
-  })
-}

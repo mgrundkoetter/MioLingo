@@ -51,8 +51,12 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,woff2,png,svg}'],
+
+        // Das Sprachmodell lädt nur, wer es benutzt.
+        globIgnores: ['**/pronunciation*', '**/ort-wasm*'],
       },
     }),
   ],
+  worker: { format: 'es' },
   test: { include: ['src/**/*.test.ts'] },
 })

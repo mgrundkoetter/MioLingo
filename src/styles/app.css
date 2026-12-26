@@ -274,7 +274,9 @@ span.chip { display: inline-flex; align-items: center; }
 .check { min-height: 44px; display: flex; align-items: center; gap: var(--space-sm); }
 .check input { width: 22px; height: 22px; accent-color: var(--color-cobalt); }
 .attempt { padding-block: var(--space-sm); }
-.unheard { color: var(--color-error); text-decoration: underline wavy var(--rule-hair); text-underline-offset: 0.25em; }
+.clear { color: var(--color-leaf); }
+.unclear { text-decoration: underline wavy var(--color-lemon-deep); text-underline-offset: 0.2em; }
+.missed { color: var(--color-error); text-decoration: underline; text-underline-offset: 0.2em; }
 
 .solution, .solution:disabled { background: var(--color-leaf-pale); border-color: var(--color-leaf); box-shadow: none; color: var(--color-leaf); }
 .steps { padding-left: 1.3em; display: grid; gap: var(--space-xs); list-style: decimal; }
