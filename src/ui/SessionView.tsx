@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import type { Verdict } from '../core/answer'
 import { advance, newResults, startRun, stepAudio, type Run } from '../core/run'
-import type { Session } from '../core/session'
+import { isScene, type Session } from '../core/session'
 import { playAudio, preloadAudio, stopAudio } from '../platform/audio'
 import { Player } from './controls'
 import { Mixed, RuleBody } from './RuleBody'
@@ -19,6 +19,9 @@ import { TypeStep } from './steps/TypeStep'
 type Props = {
   session: Session
   onGrade: (itemId: string, correct: boolean) => void
+
+  /** Vor einem Dialog am Ende, damit ein Abbruch dort nichts verwirft. */
+  onExercisesDone: () => void
   onQuit: () => void
   onFinish: (run: Run) => void
 }
@@ -31,7 +34,7 @@ const HINTS: Record<Verdict, string> = {
   wrong: 'Noch nicht ganz',
 }
 
-export function SessionView({ session, onGrade, onQuit, onFinish }: Props) {
+export function SessionView({ session, onGrade, onExercisesDone, onQuit, onFinish }: Props) {
   const [run, setRun] = useState(() => startRun(session.steps, !session.test))
   const [turn, setTurn] = useState(0)
   const [verdict, setVerdict] = useState<Verdict>()
@@ -47,6 +50,7 @@ export function SessionView({ session, onGrade, onQuit, onFinish }: Props) {
     for (const [id, correct] of newResults(run, results)) onGrade(id, correct)
     const after = advance(run, results)
     if (!after.queue.length) return onFinish(after)
+    if (isScene(after.queue[0]!) && !isScene(step)) onExercisesDone()
     setRun(after)
     setVerdict(undefined)
     setTurn(turn + 1)

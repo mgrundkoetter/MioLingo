@@ -300,7 +300,7 @@ test('Dialog mit falscher und richtigen Antworten', async ({ page }) => {
 
   const choices = units.find((u) => u.id === 'al-bar')!.dialog.turns.flatMap((t) => ('options' in t ? [t.options] : []))
   await button(page, choices[0]![1]!).click()
-  await expect(page.getByText('Das passt hier nicht')).toBeVisible()
+  await expect(page.getByText('passt hier nicht')).toBeVisible()
   await expect(button(page, choices[0]![1]!)).toBeDisabled()
   for (const [right] of choices) {
     await button(page, right!).click()
@@ -397,4 +397,26 @@ test('frei erzählen geht auch ohne Mikrofon', async ({ page }) => {
   await button(page, 'Beispiel anhören').click()
   await button(page, 'Fertig').click()
   await expect(page.getByText('frei auf Italienisch erzählt')).toBeVisible()
+})
+
+test('Abbruch im Dialog behält die geschaffte Lektion', async ({ page }) => {
+  await seedWith(page, { ...stored, cards: {}, lessons: { 'al-bar/1': '2020-01-01', 'al-bar/2': '2020-01-01', 'al-bar/3': '2020-01-01' } })
+  await page.goto('')
+  await button(page, 'Sitzung starten').click()
+  const title = units.find((u) => u.id === 'al-bar')!.dialog.title
+  while ((await page.locator('h1').textContent()) !== title) await solveStep(page)
+  await button(page, 'Beenden').click()
+  const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('miolingo.progress')!))
+  expect(Object.keys(saved.lessons)).toContain('conoscersi/1')
+  expect(saved.days).toHaveLength(2)
+})
+
+test('fehlender Ton wird in der Hörgeschichte gemeldet', async ({ page }) => {
+  await page.route('**/*.mp3*', (route) => route.abort())
+  await seedWith(page, finishedUnit('al-bar'))
+  await page.goto('#/einheit/al-bar')
+  await page.getByRole('button', { name: /Hörgeschichte/ }).click()
+  await button(page, 'Geschichte anhören').click()
+  await expect(page.getByRole('alert')).toBeVisible()
+  await expect(button(page, 'Zu den Fragen')).toBeDisabled()
 })

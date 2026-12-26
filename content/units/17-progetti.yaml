@@ -53,7 +53,7 @@ lessons:
       - id: s06
         it: L'anno prossimo cambiamo casa.
         de: Nächstes Jahr ziehen wir um.
-        alt: [ Cambiamo casa l'anno prossimo., Il prossimo anno cambiamo casa. ]
+        alt: [ Cambiamo casa l'anno prossimo., Il prossimo anno cambiamo casa., L'anno prossimo ci trasferiamo. ]
 
   - rule:
       id: futur
@@ -79,10 +79,10 @@ lessons:
       - id: s07
         it: Imparerò l'italiano!
         de: Ich werde Italienisch lernen!
-        alt: [ Imparerò l'italiano bene!, Io imparerò l'italiano! ]
         gap: [ Imparerò, Imparerà, Imparerai ]
         why: Bei „ich“ endet das Futur auf -ò.
         rule: futur
+        alt: [ Io imparerò l'italiano! ]
       - id: s08
         it: Costruiranno un ponte nuovo.
         de: Sie werden eine neue Brücke bauen.
@@ -140,6 +140,7 @@ lessons:
         gap: [ Andremo, Andaremo, Andranno ]
         why: "*Andare* hat im Futur den Stamm *andr-*."
         rule: futur-unregelmaessig
+        alt: [ Viaggeremo in aereo. ]
       - id: s15
         it: Farò il giro del mondo.
         de: Ich werde eine Weltreise machen.
@@ -199,7 +200,7 @@ lessons:
         de: Ich habe mich noch nicht entschieden.
       - id: s23
         it: Ho deciso di cambiare lavoro.
-        de: Ich habe beschlossen, die Arbeit zu wechseln.
+        de: Ich habe beschlossen, den Job zu wechseln.
       - id: s24
         it: Cosa pensi di fare?
         de: Was hast du vor?
@@ -238,8 +239,8 @@ lessons:
         why: „Wir“ und Zukunft, also *avremo*.
         rule: wenn-futur
       - id: s27
-        it: Te lo prometto.
-        de: Ich verspreche es dir.
+        it: Ti prometto di venire.
+        de: Ich verspreche dir zu kommen.
       - id: s28
         it: Ho una bella notizia.
         de: Ich habe eine gute Neuigkeit.
@@ -266,7 +267,7 @@ dialog:
     - options:
         - Davvero? E cosa farai lì?
         - Davvero? E cosa facevi ieri?
-        - Davvero? E quanto costa?
+        - Davvero? E chi ha cucinato?
       de: Wirklich? Und was wirst du dort machen?
       why: Es geht um seine Zukunft, also *farai*.
     - it: Lavorerò in un piccolo ristorante vicino al mare.

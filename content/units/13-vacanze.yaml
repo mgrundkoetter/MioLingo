@@ -8,14 +8,14 @@ lessons:
       id: perfekt-reflexiv
       title: Sich amüsiert haben
       text:
-        - "Verben mit *mi, ti, si* bilden die Vergangenheit immer mit *essere*: *mi sono divertito*, wörtlich „mich bin ich amüsiert“."
+        - "Reflexive Verben wie *divertirsi* bilden die Vergangenheit immer mit *essere*: *mi sono divertito*, wörtlich „mich bin ich amüsiert“."
         - Das Partizip richtet sich nach der Person, wie bei *sono andato*.
       examples:
         - { it: mi sono divertito, de: ich habe mich amüsiert (Mann) }
         - { it: mi sono divertita, de: ich habe mich amüsiert (Frau) }
         - { it: ti sei alzato, de: du bist aufgestanden }
         - { it: ci siamo riposati, de: wir haben uns ausgeruht }
-      note: Im Deutschen heißt es „ich habe mich“, im Italienischen immer *mi sono*.
+      note: Im Deutschen heißt es „ich habe mich“, bei reflexiven Verben im Italienischen *mi sono*.
     words:
       - { id: divertirsi, it: divertirsi, de: sich amüsieren }
       - { id: riposarsi, it: riposarsi, de: sich ausruhen }
@@ -28,7 +28,7 @@ lessons:
         de: Ich habe mich sehr amüsiert.
         alt: [ Mi sono divertita molto., Mi sono divertito tanto., Mi sono divertita tanto. ]
         gap: [ sono, ho, è ]
-        why: Mit *mi* steht immer *essere*, also *sono*.
+        why: "*Divertirsi* ist reflexiv, also *sono*."
         rule: perfekt-reflexiv
       - id: s02
         it: Ci siamo riposati in spiaggia.
@@ -128,17 +128,17 @@ lessons:
       - { id: la-barca, it: la barca, de: das Boot }
     sentences:
       - id: s13
-        it: Sicilia? Ci vado ogni estate.
-        de: Sizilien? Dorthin fahre ich jeden Sommer.
-        alt: [ Sicilia? Ci vado tutte le estati. ]
+        it: In Sicilia? Ci vado ogni estate.
+        de: Nach Sizilien? Dorthin fahre ich jeden Sommer.
         gap: [ Ci, Lo, Mi ]
         why: Ein Ort wird durch *ci* ersetzt.
         rule: ci-ort
+        alt: [ In Sicilia? Ci vado tutte le estati. ]
       - id: s14
         it: Ci siamo andati in barca.
         de: Wir sind mit dem Boot dorthin gefahren.
         alt: [ Ci siamo andate in barca. ]
-        gap: [ Ci, Vi, Si ]
+        gap: [ Ci, Lo, Si ]
         why: „Dorthin“ heißt *ci*.
         rule: ci-ort
       - id: s15
@@ -155,7 +155,6 @@ lessons:
       - id: s18
         it: Al lago? Ci andiamo domani.
         de: An den See? Dorthin fahren wir morgen.
-        alt: [ Al lago? Ci andiamo domani mattina. ]
         gap: [ andiamo, vado, vanno ]
         why: „Wir fahren“ heißt *andiamo*.
         rule: andare
@@ -199,7 +198,7 @@ lessons:
       - id: s22
         it: È il museo più famoso di Firenze.
         de: Es ist das berühmteste Museum von Florenz.
-        gap: [ di, in, a ]
+        gap: [ di, da, in ]
         why: Nach *più famoso* steht *di*.
         rule: superlativ
       - id: s23
@@ -255,8 +254,9 @@ lessons:
         it: I biglietti? Li ho già comprati.
         de: Die Fahrkarten? Ich habe sie schon gekauft.
       - id: s30
-        it: Non dimenticare lo zaino!
-        de: Vergiss den Rucksack nicht!
+        it: Ho dimenticato lo zaino in treno.
+        de: Ich habe den Rucksack im Zug vergessen.
+        alt: [ Ho dimenticato il mio zaino in treno., Ho dimenticato lo zaino sul treno. ]
 
 dialog:
   title: Zurück aus dem Urlaub
@@ -266,11 +266,11 @@ dialog:
     - it: Bentornati! Come sono andate le vacanze?
       de: Willkommen zurück! Wie war der Urlaub?
     - options:
-        - Benissimo! Siamo stati in Sicilia.
+        - Benissimo! Abbiamo visitato la Sicilia.
         - Benissimo! Siamo in ufficio.
         - Benissimo! Siamo molto alti.
-      de: Sehr gut! Wir waren in Sizilien.
-      why: Er fragt nach dem Urlaub, also erzählst du, wo ihr wart.
+      de: Sehr gut! Wir haben Sizilien besucht.
+      why: Er fragt nach dem Urlaub, also erzählst du, was ihr besucht habt.
     - it: Che bello! Avete visto l'Etna?
       de: Wie schön! Habt ihr den Ätna gesehen?
     - options:

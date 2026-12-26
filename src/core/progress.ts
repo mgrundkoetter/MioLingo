@@ -1,5 +1,5 @@
 import { z } from 'zod'
-import { unitItems, unitScenes, type Unit } from '../content'
+import type { Unit } from '../content'
 import { addDays, type Day } from './dates'
 import { MAX_LEVEL, review } from './srs'
 
@@ -32,12 +32,16 @@ export const finishSession = (progress: Progress, finished: string[], today: Day
 
 export const PASS_RATE = 0.8
 
-/** Bestanden gilt die Einheit als gekonnt, Ungeprüftes kommt über drei Wochen verteilt zur Kontrolle. */
+/** Nur Geprüftes wird zur Karte. Eine ganze Einheit auf einmal würde neue Lektionen wochenlang verdrängen. */
 export function skipUnit(progress: Progress, unit: Unit, results: Record<string, boolean>, today: Day): Progress {
   const cards = { ...progress.cards }
-  unitItems(unit).forEach((item, i) => {
-    if (results[item.id] === false) cards[item.id] = review(cards[item.id], false, today)
-    else cards[item.id] ??= { level: 3, due: addDays(today, 3 + (i % 19)) }
+  Object.entries(results).forEach(([id, correct], i) => {
+    if (!correct) cards[id] = review(cards[id], false, today)
+    else cards[id] ??= { level: 3, due: addDays(today, 3 + i) }
   })
-  return finishSession({ ...progress, cards }, [...unit.lessons, ...unitScenes(unit)].map((l) => l.id), today)
+  return finishSession(
+    { ...progress, cards },
+    unit.lessons.map((l) => l.id),
+    today,
+  )
 }

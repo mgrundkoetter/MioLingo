@@ -18,6 +18,8 @@ export type Step =
   | { type: 'story'; scene: Story }
   | { type: 'tell'; scene: Tell }
 
+export const isScene = (step: Step) => 'scene' in step
+
 export type SessionMode =
   | { kind: 'daily' }
   | { kind: 'review' }
@@ -25,10 +27,11 @@ export type SessionMode =
   | { kind: 'scene'; sceneId: string }
   | { kind: 'test'; unitId: string }
 
-export type Session = { steps: Step[]; lesson?: Lesson; scene?: Scene; test?: Unit }
+/** `isNew` gilt für eine Lektion, die noch keine Fliese hat. */
+export type Session = { steps: Step[]; lesson?: Lesson; isNew?: boolean; scene?: Scene; test?: Unit }
 
-const REVIEWS_WITH_LESSON = 8
-const REVIEWS_ONLY = 12
+const REVIEWS_WITH_LESSON = 14
+const REVIEWS_ONLY = 20
 const PAIRS = 5
 
 /** Ab diesem Rückstand gibt es erst wieder Neues, wenn aufgeholt ist. */
@@ -64,8 +67,9 @@ export function openScenes(unit: Unit, progress: Progress): Scene[] {
   return unitScenes(unit).filter((s) => done >= (s.kind === 'dialog' ? 3 : unit.lessons.length))
 }
 
+/** Die neueste Einheit zuerst, damit Szenen übersprungener Einheiten die aktuellen nicht aufhalten. */
 export const nextScene = (units: Unit[], progress: Progress): Scene | undefined =>
-  units.flatMap((u) => openScenes(u, progress)).find((s) => !progress.lessons[s.id])
+  units.toReversed().flatMap((u) => openScenes(u, progress)).find((s) => !progress.lessons[s.id])
 
 function sceneStep(scene: Scene): Step {
   if (scene.kind === 'dialog') return { type: 'dialog', scene }
@@ -95,13 +99,13 @@ const ROTATION = ['tiles', 'listen', 'gap', 'speak'] as const
 /**
  * Wechselt die Übungstypen ab. Passt der nächste Typ nicht, weil der Satz keine
  * Lücke hat, rückt der übernächste vor und die Lücke kommt beim nächsten Satz.
- * Spätestens der letzte Satz mit Lücke wird zur Lückenübung.
+ * In Lektionen wird spätestens der letzte Satz mit Lücke zur Lückenübung.
  */
-function sentenceSteps(sentences: Item[], offset: number, levelOf: (i: Item) => number, unitOf: (i: Item) => Unit, rng: Rng): Step[] {
+function sentenceSteps(sentences: Item[], offset: number, levelOf: (i: Item) => number, unitOf: (i: Item) => Unit, rng: Rng, isLesson = false): Step[] {
   const queue = sentences.concat(sentences).map((_, i) => ROTATION[(i + offset) % ROTATION.length]!)
 
   const lastGap = sentences.findLastIndex((s) => s.gap)
-  let gapUsed = false
+  let gapUsed = !isLesson
 
   return sentences.map((item, i): Step => {
     const needsGap = i === lastGap && !gapUsed
@@ -189,12 +193,12 @@ export function buildSession(units: Unit[], progress: Progress, today: Day, mode
       { type: 'intro', items: lesson.words },
       { type: 'pairs', items: lesson.words, graded: lesson.words.map((w) => w.id) },
       { type: 'explain', rule: lesson.rule },
-      ...sentenceSteps(lesson.sentences, 0, levelOf, unitOf, rng),
+      ...sentenceSteps(lesson.sentences, 0, levelOf, unitOf, rng, true),
     )
   }
 
   const scene = mode.kind === 'daily' && due.length < BACKLOG ? nextScene(units, progress) : undefined
   if (scene) steps.push(sceneStep(scene))
 
-  return { steps, lesson, scene }
+  return { steps, lesson, isNew: lesson && !progress.lessons[lesson.id], scene }
 }

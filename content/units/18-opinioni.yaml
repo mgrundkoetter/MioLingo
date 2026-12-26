@@ -15,11 +15,11 @@ lessons:
         - { it: Secondo te?, de: Was meinst du? }
         - { it: Hai ragione., de: Du hast recht. }
         - { it: Non sono d'accordo., de: Ich bin nicht einverstanden. }
-      note: Nach *secondo* stehen *me* und *te*, nicht *io* und *tu*.
+      note: "*Si* heißt oft „man“: *Secondo me qui si vive bene*, „meiner Meinung nach lebt man hier gut“."
     words:
       - { id: lopinione, it: l'opinione, de: die Meinung }
       - { id: lidea, it: l'idea, de: die Idee }
-      - { id: la-ragione, it: la ragione, de: "der Grund, das Recht" }
+      - { id: la-ragione, it: la ragione, de: "der Grund, die Vernunft" }
       - { id: daccordo, it: d'accordo, de: einverstanden }
       - { id: importante, it: importante, de: wichtig }
     sentences:
@@ -65,7 +65,7 @@ lessons:
         - { it: dovrei, de: ich sollte }
         - { it: dovresti, de: du solltest }
         - { it: Potrebbe aiutarmi?, de: Könnten Sie mir helfen? }
-      note: "Der Stamm ist derselbe wie im Futur: *potrò, potrei*."
+      note: "*Mi* kann auch hinten am Verb hängen: *Potresti aiutarmi?* oder *Mi potresti aiutare?*"
     words:
       - { id: aiutare, it: aiutare, de: helfen }
       - { id: il-consiglio, it: il consiglio, de: der Rat }
@@ -98,8 +98,9 @@ lessons:
         de: Danke für den Rat.
         alt: [ Grazie del consiglio. ]
       - id: s11
-        it: Mi faresti un favore?
-        de: Würdest du mir einen Gefallen tun?
+        it: Potresti farmi un favore?
+        de: Könntest du mir einen Gefallen tun?
+        alt: [ Mi potresti fare un favore?, Mi faresti un favore? ]
       - id: s12
         it: Dovrei spiegare meglio il problema.
         de: Ich sollte das Problem besser erklären.
@@ -246,8 +247,8 @@ lessons:
         why: Nach *penso che* steht *sia*.
         rule: penso-che
       - id: s28
-        it: Dimmi la verità!
-        de: Sag mir die Wahrheit!
+        it: Voglio sapere la verità.
+        de: Ich will die Wahrheit wissen.
       - id: s29
         it: Non è né giusto né sbagliato.
         de: Es ist weder richtig noch falsch.
@@ -272,7 +273,7 @@ dialog:
     - it: Anche a me! Mi piacerebbe avere un giardino.
       de: Mir auch! Ich hätte gern einen Garten.
     - options:
-        - Sarebbe bello, ma è molto lavoro.
+        - Sarebbe bello, ma ci vuole molto lavoro.
         - Sarebbe bello, ma è molto presto per la cena.
         - Sarebbe bello, ma ho già preso l'autobus.
       de: Es wäre schön, aber es ist viel Arbeit.
@@ -285,7 +286,7 @@ dialog:
         - Potresti comprare un gelato.
       de: Du könntest ein Fahrrad kaufen.
       why: Gegen fehlende Busse hilft ein Fahrrad.
-    - it: Buona idea! Allora, pensi che sia una scelta giusta?
+    - it: Buona idea! Allora, pensi che sia la scelta giusta?
       de: Gute Idee! Also, denkst du, dass es die richtige Entscheidung ist?
     - options:
         - Credo di sì, ma dovresti pensarci bene.

@@ -281,3 +281,5 @@ em { font-family: var(--font-italian); font-size: 1.08em; font-style: normal; fo
 .cues { display: grid; gap: var(--space-sm); }
 .cues li { padding-left: var(--space-md); border-left: 3px solid var(--color-lemon); font-weight: 600; }
 .cues .italian { display: block; font-size: 1.15rem; }
+
+.choice:lang(it) { hyphens: manual; }

@@ -23,12 +23,12 @@ lessons:
       - { id: il-capo, it: il capo, de: der Chef }
     sentences:
       - id: s01
-        it: Le telefono domani.
-        de: Ich rufe sie morgen an.
-        alt: [ Domani le telefono. ]
+        it: Anna? Le telefono domani.
+        de: Anna? Ich rufe sie morgen an.
         gap: [ Le, Gli, La ]
         why: "*Telefonare* verlangt „wem“, bei einer Frau also *le*."
         rule: gli-le
+        alt: [ Anna? Domani le telefono., Anna? La chiamo domani., Anna? Domani la chiamo. ]
       - id: s02
         it: Gli ho scritto ieri.
         de: Ich habe ihm gestern geschrieben.
@@ -102,6 +102,7 @@ lessons:
       - id: s12
         it: Chi sa tradurre questa lettera?
         de: Wer kann diesen Brief übersetzen?
+        alt: [ Chi può tradurre questa lettera? ]
 
   - rule:
       id: perfekt-modal
@@ -161,7 +162,7 @@ lessons:
         - { it: il collega che lavora con me, de: "der Kollege, der mit mir arbeitet" }
         - { it: la mail che ho scritto, de: "die E-Mail, die ich geschrieben habe" }
         - { it: le persone che conosco, de: "die Leute, die ich kenne" }
-      note: Im Deutschen darf man „die ich kenne“ nicht kürzen, im Italienischen das *che* auch nicht.
+      note: "*Che* darf nie wegfallen, genau wie „die“ in „die Leute, die ich kenne“."
     words:
       - { id: la-persona, it: la persona, de: die Person }
       - { id: lazienda, it: l'azienda, de: die Firma }
@@ -239,7 +240,7 @@ lessons:
         rule: verbinden
       - id: s28
         it: Vorrei cambiare lavoro.
-        de: Ich würde gern die Arbeit wechseln.
+        de: Ich würde gern den Job wechseln.
       - id: s29
         it: Perché hai cambiato idea?
         de: Warum hast du deine Meinung geändert?
@@ -290,7 +291,7 @@ dialog:
         - No, ma ci vengo volentieri.
         - No, ma le scrivo volentieri.
         - No, ma lo mangio volentieri.
-      de: Nein, aber ich komme gern mit dorthin.
+      de: Nein, aber ich komme gern mit.
       why: "*Ci* steht für den Ort, die Bar."
 
 story:

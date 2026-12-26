@@ -49,6 +49,7 @@ lessons:
       - id: s04
         it: Il maestro parlava piano.
         de: Der Lehrer sprach leise.
+        alt: [ Il professore parlava piano. ]
       - id: s05
         it: Che bel ricordo!
         de: Was für eine schöne Erinnerung!
@@ -170,7 +171,7 @@ lessons:
         - { it: Da bambina giocavo a calcio., de: Als Kind spielte ich Fußball. }
         - { it: Di solito mangiavamo alle otto., de: Normalerweise aßen wir um acht. }
         - { it: Ogni estate andavamo al mare., de: Jeden Sommer fuhren wir ans Meer. }
-      note: "Im Deutschen hilft „immer“ als Probe: Passt es in den Satz, nimm das Imperfekt."
+      note: "Als Probe hilft „früher immer“: Passt es in den Satz, nimm das Imperfekt."
     words:
       - { id: di-solito, it: di solito, de: normalerweise }
       - { id: una-volta, it: una volta, de: "einmal, früher" }
@@ -204,8 +205,9 @@ lessons:
         de: Mein Bruder und ich stritten oft.
         alt: [ Io e mio fratello litigavamo spesso., Mio fratello e io litigavamo spesso. ]
       - id: s23
-        it: Una volta si viveva senza telefono.
-        de: Früher lebte man ohne Telefon.
+        it: Una volta vivevamo senza telefono.
+        de: Früher lebten wir ohne Telefon.
+        alt: [ Prima vivevamo senza telefono. ]
       - id: s24
         it: Abbiamo riso tutta la sera.
         de: Wir haben den ganzen Abend gelacht.
@@ -231,7 +233,7 @@ lessons:
       - id: s25
         it: Dormivo quando hai telefonato.
         de: Ich schlief, als du angerufen hast.
-        alt: [ Dormivo quando hai chiamato., Stavo dormendo quando hai telefonato., Stavo dormendo quando hai chiamato. ]
+        alt: [ Dormivo quando hai chiamato., Stavo dormendo quando hai telefonato., Stavo dormendo quando hai chiamato., Dormivo quando mi hai chiamato., Dormivo quando mi hai telefonato. ]
         gap: [ Dormivo, Dormo, Dormire ]
         why: Der Schlaf ist der Hintergrund, also Imperfekt.
         rule: imperfekt-perfekt
@@ -316,7 +318,7 @@ story:
     - { it: "Trent'anni dopo, a un mercato, ha visto una bicicletta blu.", de: Dreißig Jahre später hat er auf einem Markt ein blaues Fahrrad gesehen. }
     - { it: "Scusi, dove l'ha trovata?", de: "Entschuldigen Sie, wo haben Sie es gefunden?", voice: marco }
     - { it: Nel fiume! Era lì sotto da tanti anni., de: Im Fluss! Es lag seit vielen Jahren dort unten. }
-    - { it: Non l'ha rubata nessuno. È stato il cane!, de: Niemand hat es gestohlen. Es war der Hund! }
+    - { it: Allora non l'ha rubata nessuno. È stato il mio cane!, de: Dann hat es niemand gestohlen. Es war mein Hund!, voice: marco }
   questions:
     - q: Was machte Carlo, als das Fahrrad verschwand?
       options:

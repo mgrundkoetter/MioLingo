@@ -61,7 +61,7 @@ lessons:
       id: perfekt-ere-ire
       title: Partizip auf -uto und -ito
       text:
-        - Verben auf -ere bilden das Partizip meist mit -uto, Verben auf -ire mit -ito. Der Vokal der Grundform hilft dir also wieder.
+        - Regelmäßige Verben auf -ere bilden das Partizip mit -uto, Verben auf -ire mit -ito. Der Vokal der Grundform hilft dir also wieder.
         - Das *ho* davor bleibt gleich.
       examples:
         - { it: "vendere: venduto", de: "verkaufen: verkauft" }
@@ -118,6 +118,7 @@ lessons:
         - { it: "leggere: letto", de: "lesen: gelesen" }
         - { it: "scrivere: scritto", de: "schreiben: geschrieben" }
         - { it: "bere: bevuto", de: "trinken: getrunken" }
+      note: "Weitere kurze Partizipien, die dir bald begegnen: *perso* (verloren), *detto* (gesagt), *risposto* (geantwortet)."
     words:
       - { id: la-torta, it: la torta, de: der Kuchen }
       - { id: la-lettera, it: la lettera, de: der Brief }
@@ -161,7 +162,7 @@ lessons:
       id: perfekt-essere
       title: "Ich bin gegangen: sono andato"
       text:
-        - Bei *andare, venire, uscire, arrivare, partire* und *restare* steht *sono* statt *ho*, ähnlich wie „ich bin gegangen“.
+        - Bei *andare, venire, tornare, uscire, arrivare, partire* und *restare* steht *sono* statt *ho*, ähnlich wie „ich bin gegangen“.
         - "Dann richtet sich das Ende des Partizips nach der Person: Ein Mann sagt *sono andato*, eine Frau *sono andata*."
       examples:
         - { it: Marco è andato., de: Marco ist gegangen. }
@@ -221,7 +222,7 @@ lessons:
         - { it: un anno fa, de: vor einem Jahr }
         - { it: il mese scorso, de: letzten Monat }
         - { it: la settimana scorsa, de: letzte Woche }
-      note: "*Prima di* heißt auch „vor“, aber nur bei Ereignissen: *prima della cena*."
+      note: "*Prima di* heißt auch „vor“, aber bei Ereignissen und Uhrzeiten: *prima della cena, prima delle otto*."
     words:
       - { id: scorso, it: scorso, de: "letzter, vergangener" }
       - { id: fa, it: fa, de: vor (Zeit) }
@@ -250,7 +251,7 @@ lessons:
       - id: s28
         it: L'altro ieri ha piovuto.
         de: Vorgestern hat es geregnet.
-        alt: [ L'altro ieri è piovuto., Ha piovuto l'altro ieri. ]
+        alt: [ L'altro ieri è piovuto., Ha piovuto l'altro ieri., L'altroieri ha piovuto. ]
       - id: s29
         it: Un anno fa abbiamo comprato la casa.
         de: Vor einem Jahr haben wir das Haus gekauft.
@@ -258,7 +259,7 @@ lessons:
       - id: s30
         it: Il mese scorso siamo andati a Napoli.
         de: Letzten Monat sind wir nach Neapel gefahren.
-        alt: [ Siamo andati a Napoli il mese scorso., Lo scorso mese siamo andati a Napoli., Il mese scorso siamo andate a Napoli. ]
+        alt: [ Siamo andati a Napoli il mese scorso., Lo scorso mese siamo andati a Napoli., Il mese scorso siamo andate a Napoli., Siamo andate a Napoli il mese scorso. ]
         gap: [ scorso, scorsa, fa ]
         why: "*Mese* ist männlich, also *scorso*."
         rule: wann-war-das
@@ -301,7 +302,7 @@ dialog:
       de: Auch das ist ein schönes Wochenende!
       why: Ihr sprecht über das Wochenende.
     - it: Hai ragione. Allora, buon lavoro!
-      de: Du hast recht. Also, gutes Arbeiten!
+      de: Du hast recht. Also dann, frohes Schaffen!
     - options:
         - Grazie, anche a te!
         - Grazie, due giorni fa!
@@ -314,7 +315,7 @@ story:
   lines:
     - { it: Sabato scorso Paolo ha ricevuto un messaggio., de: Letzten Samstag hat Paolo eine Nachricht bekommen. }
     - { it: "Festa a casa mia, alle nove. Porta una torta!", de: "Party bei mir zu Hause, um neun. Bring einen Kuchen mit!", voice: giulia }
-    - { it: Paolo ha comprato una bella torta ed è uscito., de: Paolo hat einen schönen Kuchen gekauft und ist ausgegangen. }
+    - { it: Paolo ha comprato una bella torta ed è uscito., de: Paolo hat einen schönen Kuchen gekauft und ist losgegangen. }
     - { it: Alle nove è arrivato e ha suonato alla porta., de: Um neun ist er angekommen und hat an der Tür geklingelt. }
     - { it: Buonasera! Dov'è la festa?, de: Guten Abend! Wo ist die Party?, voice: marco }
     - { it: La festa? Ma la festa è domenica!, de: Die Party? Aber die Party ist am Sonntag! }

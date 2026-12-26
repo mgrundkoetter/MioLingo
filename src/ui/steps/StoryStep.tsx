@@ -1,7 +1,8 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import type { Story } from '../../content'
 import { seeded, shuffle } from '../../core/random'
 import { playAudio, playSequence, stopAudio } from '../../platform/audio'
+import { focusOnMount, SoundError } from '../controls'
 
 /** Erst hören, dann Fragen beantworten, zuletzt alles nachlesen. */
 export function StoryStep({ scene, onDone }: { scene: Story; onDone: () => void }) {
@@ -12,13 +13,20 @@ export function StoryStep({ scene, onDone }: { scene: Story; onDone: () => void 
   const [choice, setChoice] = useState<string>()
   const [orders] = useState(() => scene.questions.map((q, i) => shuffle(q.options, seeded(Date.now() + i))))
 
+  const [failed, setFailed] = useState(false)
+  const attempt = useRef(0)
+
   const listen = async () => {
-    await playSequence(
+    const own = ++attempt.current
+    setFailed(false)
+    const result = await playSequence(
       scene.lines.map((l) => l.audioId),
       setLine,
     )
+    if (own !== attempt.current) return
     setLine(undefined)
-    setHeard(true)
+    setFailed(result === 'failed')
+    if (result === 'done') setHeard(true)
   }
 
   if (question !== undefined && question < scene.questions.length) {
@@ -26,7 +34,9 @@ export function StoryStep({ scene, onDone }: { scene: Story; onDone: () => void 
     const right = options[0]
     return (
       <>
-        <h1>{q}</h1>
+        <h1 key={question} ref={focusOnMount} tabIndex={-1}>
+          {q}
+        </h1>
         <div className="column">
           {orders[question]!.map((option) => (
             <button
@@ -40,9 +50,11 @@ export function StoryStep({ scene, onDone }: { scene: Story; onDone: () => void 
           ))}
         </div>
         <p aria-live="polite" className="why">
-          {choice && (choice === right ? 'Richtig verstanden.' : 'Nicht ganz. Die richtige Antwort ist grün.')}
+          {choice && (choice === right ? 'Richtig verstanden.' : `Nicht ganz. Richtig ist: ${right}`)}
         </p>
         <button
+          key={choice}
+          ref={choice ? focusOnMount : undefined}
           className="btn primary bottom"
           disabled={!choice}
           onClick={() => {
@@ -80,11 +92,13 @@ export function StoryStep({ scene, onDone }: { scene: Story; onDone: () => void 
         </div>
       )}
 
+      {failed && <SoundError />}
+
       <ol className="rows story">
         {scene.lines.map((l, i) => (
           <li key={l.audioId} className={line === i ? 'current' : ''}>
             {reading || showText ? (
-              <button onClick={() => void playAudio(l.audioId)}>
+              <button onClick={() => void playAudio(l.audioId).then((ok) => setFailed(!ok))}>
                 <span className="italian" lang="it">
                   {l.it}
                 </span>

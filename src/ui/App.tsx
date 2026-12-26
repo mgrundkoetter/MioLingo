@@ -31,16 +31,27 @@ export function App() {
     .join()
   useEffect(() => {
     const ids = kept.split(',')
-    keepAudio(units.filter((u) => ids.includes(u.id)).flatMap(unitAudio)).catch(() => {})
+    const keep = () => {
+      if (navigator.onLine && document.visibilityState === 'visible') {
+        keepAudio(units.filter((u) => ids.includes(u.id)).flatMap(unitAudio)).catch(() => {})
+      }
+    }
+    keep()
+    window.addEventListener('online', keep)
+    document.addEventListener('visibilitychange', keep)
+    return () => {
+      window.removeEventListener('online', keep)
+      document.removeEventListener('visibilitychange', keep)
+    }
   }, [kept])
 
-  const finish = (run: Run, { lesson, scene, test }: Session) => {
+  const finish = (run: Run, { lesson, isNew, scene, test }: Session) => {
     const day = toDay(new Date())
     const passed = test && firstTry(run) >= PASS_RATE * answered(run)
     const finished = [lesson, scene].flatMap((part) => part?.id ?? [])
     setProgress((p) => (test && passed ? skipUnit(p, test, run.results, day) : finishSession(p, finished, day)))
     setSession(undefined)
-    setResult({ run, session: { steps: [], lesson, scene, test }, newLesson: lesson && !progress.lessons[lesson.id] ? lesson : undefined, passed })
+    setResult({ run, session: { steps: [], lesson, scene, test }, newLesson: isNew ? lesson : undefined, passed })
   }
 
   const start = (mode: SessionMode) => {
@@ -55,6 +66,7 @@ export function App() {
       <SessionView
         session={session}
         onGrade={(id, correct) => !session.test && setProgress((p) => grade(p, id, correct, toDay(new Date())))}
+        onExercisesDone={() => setProgress((p) => finishSession(p, session.lesson ? [session.lesson.id] : [], toDay(new Date())))}
         onQuit={() => {
           stopAudio()
           setSession(undefined)

@@ -15,6 +15,11 @@ export const BackLink = () => (
   </nav>
 )
 
+export const SoundError = () => <p role="alert">Der Ton ließ sich nicht abspielen. Prüfe deine Verbindung und versuch es noch einmal.</p>
+
+/** Als ref: setzt den Fokus, sobald das Element erscheint. */
+export const focusOnMount = (element: HTMLElement | null) => element?.focus({ preventScroll: true })
+
 /** Wiedergabe in normalem und langsamem Tempo. */
 export function Player({ itemId, autoPlay = false, large = false }: { itemId: string; autoPlay?: boolean; large?: boolean }) {
   const [failed, setFailed] = useState(false)
@@ -41,7 +46,7 @@ export function Player({ itemId, autoPlay = false, large = false }: { itemId: st
       <button type="button" className="btn" onClick={() => void play(true)}>
         Langsam
       </button>
-      {failed && <p role="alert">Der Ton ließ sich nicht abspielen. Tippe noch einmal auf „Anhören“.</p>}
+      {failed && <SoundError />}
     </div>
   )
 }
@@ -55,7 +60,7 @@ export function Recorder({ recorder: { state, url, error, toggle }, children }: 
 
   return (
     <div className="recorder">
-      <button className={`mic ${recording ? 'live' : ''}`} disabled={state === 'starting'} onClick={() => void toggle()}>
+      <button className={`mic ${recording ? 'live' : ''}`} disabled={state === 'starting' || state === 'stopping'} onClick={() => void toggle()}>
         <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
           {recording ? (
             <rect x="7" y="7" width="10" height="10" rx="2" fill="currentColor" />
@@ -69,7 +74,7 @@ export function Recorder({ recorder: { state, url, error, toggle }, children }: 
         <span className="visually-hidden">{recording ? 'Aufnahme beenden' : 'Aufnehmen'}</span>
       </button>
       <p aria-live="polite">{error ?? (recording ? 'Sprich jetzt, dann tippe auf Stopp' : url ? 'Noch mal aufnehmen' : 'Tippe und sprich')}</p>
-      {url && !recording && (
+      {url && state === 'idle' && (
         <div className="player">
           <button className="btn" onClick={() => void playRecording(url)}>
             Meine Aufnahme

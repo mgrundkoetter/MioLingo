@@ -27,6 +27,16 @@ export function useHash() {
   return hash
 }
 
+/** Sperrt kurz nach einem Wechsel, damit ein Doppeltipp nicht den nächsten Knopf trifft. */
+export function useTapGuard(key: unknown) {
+  const [settled, setSettled] = useState(key)
+  useEffect(() => {
+    const timer = setTimeout(() => setSettled(key), 400)
+    return () => clearTimeout(timer)
+  }, [key])
+  return settled !== key
+}
+
 const explain = (error: unknown) =>
   error instanceof DOMException && error.name === 'NotAllowedError'
     ? 'Das Mikrofon ist nicht freigegeben. Du kannst auch ohne Aufnahme sprechen.'
@@ -34,7 +44,7 @@ const explain = (error: unknown) =>
 
 /** Eine Aufnahme zur Zeit. Sie bleibt im Speicher und verfällt mit dem Schritt. */
 export function useRecorder(onRecorded: (url: string) => void) {
-  const [state, setState] = useState<'idle' | 'starting' | 'recording'>('idle')
+  const [state, setState] = useState<'idle' | 'starting' | 'recording' | 'stopping'>('idle')
   const [url, setUrl] = useState<string>()
   const [error, setError] = useState<string>()
   const active = useRef<Recording>(undefined)
@@ -56,6 +66,7 @@ export function useRecorder(onRecorded: (url: string) => void) {
       if (active.current) {
         const recording = active.current
         active.current = undefined
+        setState('stopping')
         const recorded = await recording.stop()
         if (!mounted.current) return URL.revokeObjectURL(recorded)
         setUrl(recorded)

@@ -1,16 +1,18 @@
 import { useState } from 'react'
 import type { Tell } from '../../content'
 import { playAudio, playRecording, playSequence, stopAudio } from '../../platform/audio'
-import { Recorder } from '../controls'
-import { useRecorder } from '../hooks'
+import { Recorder, SoundError } from '../controls'
+import { useRecorder, useTapGuard } from '../hooks'
 
 /** Frei erzählen, sich anhören und danach eine Beispielantwort vergleichen. */
 export function TellStep({ scene, onDone }: { scene: Tell; onDone: () => void }) {
   const [help, setHelp] = useState(false)
   const [example, setExample] = useState(false)
   const recorder = useRecorder((url) => void playRecording(url))
-  const recording = recorder.state === 'recording'
-  const playExample = () => void playSequence(scene.lines.map((l) => l.audioId))
+  const recording = recorder.state !== 'idle'
+  const [failed, setFailed] = useState(false)
+  const guarded = useTapGuard(example)
+  const playExample = async () => setFailed((await playSequence(scene.lines.map((l) => l.audioId))) === 'failed')
 
   return (
     <>
@@ -45,7 +47,7 @@ export function TellStep({ scene, onDone }: { scene: Tell; onDone: () => void })
           <ol className="rows story">
             {scene.lines.map((l) => (
               <li key={l.audioId}>
-                <button onClick={() => void playAudio(l.audioId)}>
+                <button disabled={recording} onClick={() => void playAudio(l.audioId).then((ok) => setFailed(!ok))}>
                   <span className="italian" lang="it">
                     {l.it}
                   </span>
@@ -54,17 +56,18 @@ export function TellStep({ scene, onDone }: { scene: Tell; onDone: () => void })
               </li>
             ))}
           </ol>
+          {failed && <SoundError />}
         </section>
       )}
 
       {example ? (
         <div className="bottom split">
-          <button className="btn" disabled={recording} onClick={playExample}>
+          <button className="btn" disabled={recording} onClick={() => void playExample()}>
             Noch mal hören
           </button>
           <button
             className="btn primary"
-            disabled={recording}
+            disabled={recording || guarded}
             onClick={() => {
               stopAudio()
               onDone()
@@ -79,7 +82,7 @@ export function TellStep({ scene, onDone }: { scene: Tell; onDone: () => void })
           disabled={recording}
           onClick={() => {
             setExample(true)
-            playExample()
+            void playExample()
           }}
         >
           Beispiel anhören

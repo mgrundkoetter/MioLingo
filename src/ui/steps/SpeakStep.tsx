@@ -14,7 +14,7 @@ export function SpeakStep({ item, recall, onDone }: Props) {
     void playComparison(item.id, recording)
   })
   const { state, url } = recorder
-  const recording = state === 'recording'
+  const recording = state !== 'idle'
 
   return (
     <>

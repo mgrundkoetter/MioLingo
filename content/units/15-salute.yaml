@@ -61,11 +61,11 @@ lessons:
         - "Verben auf -ere und -ire klingen in der Aufforderung wie die Du-Form: *prendi, dormi*. Verben auf -are enden auf -a: *mangia, parla*."
         - "Verneint ist es ganz einfach: *non* plus Grundform."
       examples:
-        - { it: Prendi una pausa!, de: Mach eine Pause! }
+        - { it: Prendi un tè!, de: Nimm einen Tee! }
         - { it: Mangia qualcosa!, de: Iss etwas! }
         - { it: Non lavorare troppo!, de: Arbeite nicht zu viel! }
         - { it: Vai a letto!, de: Geh ins Bett! }
-      note: "Du kennst solche Formen schon: *Scusa!* und *Guarda!*"
+      note: "*Fai* und *vai* bleiben wie in der Du-Form: *Fai una pausa!*"
     words:
       - { id: la-medicina, it: la medicina, de: das Medikament }
       - { id: il-letto, it: il letto, de: das Bett }
@@ -212,7 +212,7 @@ lessons:
         - { it: Cucina bene., de: Er kocht gut. }
         - { it: un medico migliore, de: ein besserer Arzt }
         - { it: Oggi sto meglio., de: Heute geht es mir besser. }
-      note: Nach *stare* und anderen Verben steht *bene* oder *meglio*, nach „ist“ steht *buono* oder *migliore*.
+      note: Nach *stare* und anderen Verben steht *bene* oder *meglio*. Beschreibst du eine Sache oder Person, steht *buono* oder *migliore*.
     words:
       - { id: meglio, it: meglio, de: besser (Adverb) }
       - { id: migliore, it: migliore, de: besser (Adjektiv) }
@@ -247,7 +247,7 @@ lessons:
       - id: s29
         it: Mangiare molta verdura è sano.
         de: Viel Gemüse zu essen ist gesund.
-        alt: [ È sano mangiare molta verdura. ]
+        alt: [ È sano mangiare molta verdura., Mangiare tanta verdura è sano. ]
       - id: s30
         it: Questo sciroppo è buono.
         de: Dieser Hustensaft schmeckt gut.
@@ -307,7 +307,7 @@ story:
     - { it: È lunedì mattina e Luca telefona in ufficio., de: Es ist Montagmorgen und Luca ruft im Büro an. }
     - { it: Oggi non posso venire. Mi fa male la schiena., de: Heute kann ich nicht kommen. Mir tut der Rücken weh., voice: marco }
     - { it: Povero! Resta a letto e prendi una medicina., de: Du Armer! Bleib im Bett und nimm ein Medikament. }
-    - { it: "Luca invece esce, perché fa bel tempo.", de: "Luca geht stattdessen aus, weil das Wetter schön ist." }
+    - { it: "Luca invece esce, perché fa bel tempo.", de: "Luca geht stattdessen aus dem Haus, weil das Wetter schön ist." }
     - { it: Gioca a calcio con gli amici per due ore., de: Er spielt zwei Stunden lang mit Freunden Fußball. }
     - { it: Ma dopo la partita non può più camminare., de: Aber nach dem Spiel kann er nicht mehr laufen. }
     - { it: Adesso la schiena gli fa male davvero!, de: Jetzt tut ihm der Rücken wirklich weh! }

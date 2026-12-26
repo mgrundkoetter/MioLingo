@@ -122,7 +122,7 @@ type TileProps = { motif: number; painted?: boolean; inverse?: boolean; palette?
 
 export function Tile({ motif, painted = true, inverse = false, palette = '', className = '' }: TileProps) {
   return (
-    <svg viewBox="0 0 100 100" aria-hidden="true" className={`maiolica ${painted ? '' : 'blank'} ${inverse ? 'inverse' : ''} ${palette} ${className}`}>
+    <svg viewBox="0 0 100 100" aria-hidden="true" className={`maiolica ${painted ? palette : 'blank'} ${inverse ? 'inverse' : ''} ${className}`}>
       <rect width="100" height="100" className="ground" />
       {MOTIFS[motif % MOTIFS.length]}
       <rect x=".5" y=".5" width="99" height="99" className="joint" />
