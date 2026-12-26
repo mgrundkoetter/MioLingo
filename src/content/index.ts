@@ -1,4 +1,4 @@
-import { unitSchema, type DialogSource, type ListeningSource, type Question, type Rule, type SentenceSource, type StorySource, type TellSource, type UnitSource } from './schema'
+import { unitSchema, type DialogSource, type ListeningSource, type LiteralSource, type Question, type Rule, type SentenceSource, type StorySource, type TellSource, type UnitSource } from './schema'
 
 export type { Question }
 
@@ -15,16 +15,16 @@ export type Item = {
 }
 
 export type Discovery = { items: Item[]; question: Question }
-export type Lesson = { id: string; number: number; unitId: string; rule: Rule; discovery?: Discovery; words: Item[]; sentences: Item[] }
+export type Lesson = { id: string; number: number; unitId: string; rule: Rule; discovery: Discovery; words: Item[]; sentences: Item[] }
 
-export type Turn = { audioId: string; de: string; it: string; options?: string[]; why?: string }
-export type Line = { audioId: string; it: string; de: string }
+export type Turn = Line & { options?: string[]; why?: string }
+export type Line = { audioId: string; it: string; de: string; literal?: string }
 
 type SceneBase = { id: string; unitId: string; title: string }
 export type Dialog = SceneBase & { kind: 'dialog'; setting: string; turns: Turn[] }
 export type Roleplay = SceneBase & { kind: 'roleplay'; setting: string; turns: Turn[] }
 export type Story = SceneBase & { kind: 'story'; lines: Line[]; questions: Question[] }
-export type Listening = SceneBase & Omit<ListeningSource, 'lines'> & { kind: 'listening'; lines: Line[] }
+export type Listening = SceneBase & Omit<ListeningSource, 'lines'> & { kind: 'listening'; lines: Line[]; retellIn: 'de' | 'it' }
 export type Tell = SceneBase & { kind: 'tell'; task: string; cues: TellSource['cues']; lines: Line[] }
 export type Scene = Dialog | Roleplay | Story | Listening | Tell
 
@@ -38,11 +38,11 @@ export type Unit = {
   dialog: Dialog
   roleplay: Roleplay
   story: Story
-  listening?: Listening
+  listening: Listening
   tell?: Tell
 }
 
-const buildDialog = (unitId: string, { title, setting, turns }: DialogSource): Dialog => ({
+const buildDialog = (unitId: string, { title, setting, turns }: DialogSource, literal: LiteralSource['dialog']): Dialog => ({
   id: `${unitId}/dialog`,
   kind: 'dialog',
   unitId,
@@ -51,25 +51,30 @@ const buildDialog = (unitId: string, { title, setting, turns }: DialogSource): D
   turns: turns.map((turn, i) => ({
     ...turn,
     it: 'options' in turn ? turn.options[0]! : turn.it,
+    literal: literal[i],
     audioId: `${unitId}.dialog-${i + 1}`,
   })),
 })
 
-const buildStory = (unitId: string, { title, lines, questions }: StorySource): Story => ({
+const buildStory = (unitId: string, { title, lines, questions }: StorySource, literal: LiteralSource['story']): Story => ({
   id: `${unitId}/story`,
   kind: 'story',
   unitId,
   title,
-  lines: lines.map(({ it, de }, i) => ({ it, de, audioId: `${unitId}.story-${i + 1}` })),
+  lines: lines.map(({ it, de }, i) => ({ it, de, literal: literal[i], audioId: `${unitId}.story-${i + 1}` })),
   questions,
 })
 
-const buildListening = (unitId: string, source: ListeningSource): Listening => ({
+/** Ab dieser Stufe gibt man das Gehörte auf Italienisch wieder. */
+const RETELL_STAGE = 3
+
+const buildListening = (unitId: string, source: ListeningSource, literal: LiteralSource['listening'], stage: number): Listening => ({
   ...source,
   id: `${unitId}/listening`,
   kind: 'listening',
   unitId,
-  lines: source.lines.map(({ it, de }, i) => ({ it, de, audioId: `${unitId}.listening-${i + 1}` })),
+  retellIn: stage >= RETELL_STAGE ? 'it' : 'de',
+  lines: source.lines.map(({ it, de }, i) => ({ it, de, literal: literal[i], audioId: `${unitId}.listening-${i + 1}` })),
 })
 
 const buildTell = (unitId: string, { title, task, cues, lines }: TellSource): Tell => ({
@@ -93,7 +98,7 @@ export function buildUnit(source: UnitSource, rules: Map<string, Rule>, synonyms
     unitId: source.id,
   })
 
-  const dialog = buildDialog(source.id, source.dialog)
+  const dialog = buildDialog(source.id, source.dialog, source.literal.dialog)
   const buildLesson = (lesson: UnitSource['lessons'][number], i: number): Lesson => {
     const sentences = lesson.sentences.map((s) => item('sentence', s))
     const { discover } = lesson
@@ -102,7 +107,7 @@ export function buildUnit(source: UnitSource, rules: Map<string, Rule>, synonyms
       number: i + 1,
       unitId: source.id,
       rule: lesson.rule,
-      discovery: discover && {
+      discovery: {
         question: { q: discover.q, options: discover.options },
         items: sentences.filter((s) => discover.sentences.some((id) => s.id === `${source.id}.${id}`)),
       },
@@ -116,8 +121,8 @@ export function buildUnit(source: UnitSource, rules: Map<string, Rule>, synonyms
     lessons: source.lessons.map(buildLesson),
     dialog,
     roleplay: { ...dialog, kind: 'roleplay', id: `${source.id}/roleplay` },
-    story: buildStory(source.id, source.story),
-    listening: source.listening && buildListening(source.id, source.listening),
+    story: buildStory(source.id, source.story, source.literal.story),
+    listening: buildListening(source.id, source.listening, source.literal.listening, source.stage),
     tell: source.tell && buildTell(source.id, source.tell),
   }
 }

@@ -19,6 +19,13 @@ lessons:
         - { it: venite, de: ihr kommt }
         - { it: vengono, de: sie kommen }
       note: „Ich komme aus“ sagst du mit *vengo da*, zum Beispiel *Vengo dalla Germania.*
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Beides kommt von „venire“. Was fällt auf?"
+      options:
+        - "Der Stamm ändert sich."
+        - "Die Endung ist immer gleich."
+        - "Es steht immer „con“ dabei."
     words:
       - { id: venire, it: venire, de: kommen }
       - { id: il-viaggio, it: il viaggio, de: die Reise }
@@ -66,6 +73,13 @@ lessons:
         - { it: dal medico, de: beim Arzt }
         - { it: dalla nonna, de: bei der Oma }
       note: "Bei „seit“ steht das Verb wie im Deutschen in der Gegenwart: *Abito qui da due anni.*"
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Was sagt „da“ über das Gleis und über die zwei Jahre?"
+      options:
+        - "Dort hat etwas begonnen."
+        - "Dort hört etwas auf."
+        - "Dort bleibt man stehen."
     words:
       - { id: il-biglietto, it: il biglietto, de: die Fahrkarte }
       - { id: il-binario, it: il binario, de: das Gleis }
@@ -113,6 +127,13 @@ lessons:
         - { it: in autobus, de: mit dem Bus }
         - { it: in bicicletta, de: mit dem Fahrrad }
         - { it: a piedi, de: zu Fuß }
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Wobei steht „a“ statt „in“?"
+      options:
+        - "Zu Fuß"
+        - "Mit dem Fahrrad"
+        - "Bei beidem"
     words:
       - { id: la-macchina, it: la macchina, de: das Auto }
       - { id: la-bicicletta, it: la bicicletta, de: das Fahrrad }
@@ -162,6 +183,13 @@ lessons:
         - { it: Vada dritto., de: Gehen Sie geradeaus. }
         - { it: Scusi!, de: Entschuldigen Sie! }
       note: "*Scusi* kennst du schon. Es ist genau so eine Form."
+    discover:
+      sentences: [ s20 ]
+      q: "„Er biegt ab“ heißt „gira“. Wie endet das Verb, wenn man jemanden mit „Sie“ auffordert?"
+      options:
+        - "Auf -i"
+        - "Auf -a"
+        - "Auf -o"
     words:
       - { id: girare, it: girare, de: abbiegen }
       - { id: a-destra, it: a destra, de: rechts }
@@ -209,6 +237,13 @@ lessons:
         - { it: Ci vuole un'ora., de: Man braucht eine Stunde. }
         - { it: Ci vogliono dieci minuti., de: Man braucht zehn Minuten. }
         - { it: Quanto ci vuole?, de: Wie lange dauert es? }
+    discover:
+      sentences: [ s26, s27 ]
+      q: "Warum heißt es einmal „vuole“ und einmal „vogliono“?"
+      options:
+        - "Eine Stunde ist Einzahl, Minuten sind Mehrzahl."
+        - "„Vogliono“ ist höflicher."
+        - "„Vuole“ steht nur bei Zügen."
     words:
       - { id: la-camera, it: la camera, de: das Zimmer }
       - { id: prenotare, it: prenotare, de: reservieren }
@@ -321,3 +356,74 @@ story:
         - Sie freut sich auf eine Pizza.
         - Sie steigt weinend aus.
         - Sie ruft eine Freundin an.
+
+listening:
+  title: "Der Weg zum Hotel"
+  setting: "Du kommst mit einem Koffer aus dem Bahnhof und fragst einen Mann nach dem Hotel Aurora."
+  lines:
+    - { it: "L'albergo Aurora? Sì, lo conosco.", de: "Das Hotel Aurora? Ja, das kenne ich.", voice: marco }
+    - { it: "Vada sempre dritto fino alla piazza.", de: "Gehen Sie immer geradeaus bis zum Platz.", voice: marco }
+    - { it: "Poi prenda la seconda strada a sinistra.", de: "Nehmen Sie dann die zweite Straße links.", voice: marco }
+    - { it: "L'albergo è accanto a una chiesa.", de: "Das Hotel ist neben einer Kirche.", voice: marco }
+    - { it: "A piedi ci vogliono venti minuti.", de: "Zu Fuß braucht man zwanzig Minuten.", voice: marco }
+    - { it: "Ma con la valigia prenda l'autobus numero sette!", de: "Aber mit dem Koffer nehmen Sie den Bus Nummer sieben!", voice: marco }
+    - { it: "La fermata è qui a destra.", de: "Die Haltestelle ist hier rechts.", voice: marco }
+  gist:
+    q: "Was rät dir der Mann am Ende?"
+    options:
+      - "Den Bus zu nehmen"
+      - "Zu Fuß zu gehen"
+      - "Ein anderes Hotel zu suchen"
+  details:
+    - q: "Welche Straße nimmst du nach dem Platz?"
+      options:
+        - "Die zweite links"
+        - "Die erste rechts"
+        - "Die zweite rechts"
+    - q: "Wie lange dauert es zu Fuß?"
+      options:
+        - "Zwanzig Minuten"
+        - "Zwölf Minuten"
+        - "Zwei Minuten"
+    - q: "Welcher Bus fährt zum Hotel?"
+      options:
+        - "Nummer 7"
+        - "Nummer 6"
+        - "Nummer 17"
+  points:
+    - "Du gehst geradeaus bis zum Platz."
+    - "Dann nimmst du die zweite Straße links."
+    - "Das Hotel ist neben einer Kirche."
+    - "Zu Fuß dauert es zwanzig Minuten."
+    - "Mit Koffer nimmst du besser den Bus Nummer 7."
+    - "Die Haltestelle ist gleich rechts."
+
+literal:
+  dialog:
+    - "Guten-Abend, willkommen! Habt eine Reservierung?"
+    - "Ja, ein Zimmer für zwei Nächte."
+    - "Perfekt. Mir geben den Pass, für Gefallen?"
+    - "Sicher, hier-ist-er."
+    - "Danke. Das Zimmer ist im dritten Stock."
+    - "Da-ist der-Aufzug?"
+    - "Ja, ist hier nach rechts. Das Frühstück ist von-den sieben bis-zu-den zehn."
+    - "Danke. Und das Zentrum ist weit?"
+    - "Nein, es brauchen zehn Minuten zu Füßen."
+    - "Sehr-gut, dann gehen zu Füßen."
+  story:
+    - "Marta geht von Rom nach Florenz in Zug."
+    - "Am Bahnhof da sind viele Personen."
+    - "Der Zug fährt-ab vom Gleis fünf."
+    - "Marta findet einen Platz und schläft ein bisschen."
+    - "Guten-Tag, die Fahrkarte, für Gefallen."
+    - "Frau, dieser Zug geht nach Neapel!"
+    - "Marta schaut aus-dem Fenster und sieht das Meer."
+    - "Geht gut, sagt. Dann heute esse die Pizza in Neapel!"
+  listening:
+    - "Das-Hotel Aurora? Ja, es kenne."
+    - "Gehen-Sie immer geradeaus bis zum Platz."
+    - "Dann nehmen-Sie die zweite Straße nach links."
+    - "Das-Hotel ist neben bei einer Kirche."
+    - "Zu Füßen es brauchen zwanzig Minuten."
+    - "Aber mit dem Koffer nehmen-Sie den-Bus Nummer sieben!"
+    - "Die Haltestelle ist hier nach rechts."

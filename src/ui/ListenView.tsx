@@ -8,6 +8,23 @@ import { SCENE_NAMES } from './sceneNames'
 
 const unitTitle = (scene: Scene) => units.find((u) => u.id === scene.unitId)!.title
 
+/** Unter jedem italienischen Wort steht das deutsche, die Wortstellung bleibt italienisch. */
+function WordByWord({ it, de }: { it: string; de: string }) {
+  const german = de.split(' ')
+  return (
+    <span className="word-by-word">
+      {it.split(' ').map((word, i) => (
+        <span key={i}>
+          <span className="italian" lang="it">
+            {word}
+          </span>
+          <span className="small">{german[i]!.replaceAll('-', '\u00a0')}</span>
+        </span>
+      ))}
+    </span>
+  )
+}
+
 /** Bekannte Texte am Stück, ohne Aufgabe. Jedes Stück ist eine einzige Tondatei, damit es bei gesperrtem Bildschirm weiterläuft. */
 export function ListenView({ progress }: { progress: Progress }) {
   const [scenes] = useState(() => heardScenes(units, progress))
@@ -15,6 +32,7 @@ export function ListenView({ progress }: { progress: Progress }) {
   const [playing, setPlaying] = useState(false)
   const [line, setLine] = useState(0)
   const [showText, setShowText] = useState(false)
+  const [literally, setLiterally] = useState(false)
   const [failed, setFailed] = useState(false)
   const joined = useRef(new Map<number, Promise<Joined>>())
   const starts = useRef<number[]>([])
@@ -118,9 +136,16 @@ export function ListenView({ progress }: { progress: Progress }) {
             </button>
           </div>
           {scene && (
-            <button className="link" onClick={() => setShowText(!showText)}>
-              {showText ? 'Text verbergen' : 'Text mitlesen'}
-            </button>
+            <div className="links">
+              <button className="link" onClick={() => setShowText(!showText)}>
+                {showText ? 'Text verbergen' : 'Text mitlesen'}
+              </button>
+              {showText && (
+                <button className="link" onClick={() => setLiterally(!literally)}>
+                  {literally ? 'Ganze Sätze' : 'Wort für Wort'}
+                </button>
+              )}
+            </div>
           )}
           {failed && <SoundError />}
         </section>
@@ -131,10 +156,16 @@ export function ListenView({ progress }: { progress: Progress }) {
           {sceneLines(scene).map((l, i) => (
             <li key={l.audioId} className={line === i ? 'current' : ''}>
               <button onClick={() => seekPlayer(starts.current[i] ?? 0)}>
-                <span className="italian" lang="it">
-                  {l.it}
-                </span>
-                <span className="small">{l.de}</span>
+                {literally && l.literal ? (
+                  <WordByWord it={l.it} de={l.literal} />
+                ) : (
+                  <>
+                    <span className="italian" lang="it">
+                      {l.it}
+                    </span>
+                    <span className="small">{l.de}</span>
+                  </>
+                )}
               </button>
             </li>
           ))}

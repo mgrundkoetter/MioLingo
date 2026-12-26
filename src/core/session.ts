@@ -226,7 +226,7 @@ export function buildSession(units: Unit[], progress: Progress, today: Day, mode
     steps.push(
       { type: 'intro', items: lesson.words },
       { type: 'pairs', items: lesson.words, graded: lesson.words.map((w) => w.id) },
-      ...(lesson.discovery ? [{ type: 'discover', discovery: lesson.discovery } as const] : []),
+      { type: 'discover', discovery: lesson.discovery },
       { type: 'explain', rule: lesson.rule },
       ...sentenceSteps(lesson.sentences, 0, levelOf, unitOf, rng, true),
     )

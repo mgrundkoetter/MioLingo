@@ -17,6 +17,13 @@ lessons:
         - { it: una giacca verde, de: eine grüne Jacke }
         - { it: due giacche verdi, de: zwei grüne Jacken }
       note: "Damit das k-Geräusch bleibt, kommt in der Mehrzahl ein h dazu: *bianca, bianche*."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Wo steht die Farbe?"
+      options:
+        - "Nach der Sache"
+        - "Vor der Sache"
+        - "Am Satzanfang"
     words:
       - { id: la-camicia, it: la camicia, de: das Hemd }
       - { id: la-giacca, it: la giacca, de: die Jacke }
@@ -63,6 +70,13 @@ lessons:
         - { it: una gonna blu, de: ein blauer Rock }
         - { it: due gonne blu, de: zwei blaue Röcke }
         - { it: due gonne rosa, de: zwei rosa Röcke }
+    discover:
+      sentences: [ s08, s10 ]
+      q: "„Rosso“ wird bei einem Rock zu „rossa“. Was macht „rosa“ bei zwei Röcken?"
+      options:
+        - "Es bleibt einfach gleich."
+        - "Es wird zu „rose“."
+        - "Es wird zu „rosi“."
     words:
       - { id: rosso, it: rosso, de: rot }
       - { id: blu, it: blu, de: blau }
@@ -109,6 +123,13 @@ lessons:
         - { it: meno caro, de: weniger teuer }
         - { it: Anna è più alta di Marco., de: Anna ist größer als Marco. }
       note: "Zwei Ausnahmen lohnen sich: *migliore* heißt besser, *peggiore* schlechter."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Wie macht Italienisch aus „groß“ ein „größer“?"
+      options:
+        - "Mit „più“ davor"
+        - "Mit einer neuen Endung"
+        - "Mit „molto“ davor"
     words:
       - { id: piu, it: più, de: mehr }
       - { id: meno, it: meno, de: weniger }
@@ -156,6 +177,13 @@ lessons:
         - { it: una bella borsa, de: eine schöne Tasche }
         - { it: Il vestito è bello., de: Das Kleid ist schön. }
       note: Kennst du *quel* und *quello*, kennst du auch *bel* und *bello*.
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Wann wird „bello“ hier zu „bel“?"
+      options:
+        - "Wenn es direkt vor der Sache steht"
+        - "Wenn etwas besonders schön ist"
+        - "Wenn etwas neu ist"
     words:
       - { id: il-vestito, it: il vestito, de: das Kleid }
       - { id: la-borsa, it: la borsa, de: die Tasche }
@@ -204,6 +232,13 @@ lessons:
         - { it: Prendi la borsa?, de: Nimmst du die Tasche? }
         - { it: "Sì, la prendo.", de: "Ja, ich nehme sie." }
       note: "Beim Einkaufen reicht oft ein Satz: *Lo prendo* oder *La prendo*."
+    discover:
+      sentences: [ s25, s27 ]
+      q: "Wo stehen „lo“ und „la“, also „es“ und „sie“?"
+      options:
+        - "Vor dem Verb"
+        - "Nach dem Verb"
+        - "Am Satzende"
     words:
       - { id: provare, it: provare, de: probieren }
       - { id: la-taglia, it: la taglia, de: die Größe }
@@ -310,3 +345,70 @@ story:
         - Der große Mann vor der Tür
         - Der Kellner
         - Ein Freund
+
+listening:
+  title: "Durchsage im Kaufhaus"
+  setting: "Du stehst in Verona in einem Kaufhaus. Aus dem Lautsprecher kommt eine Durchsage."
+  lines:
+    - { it: "Gentili clienti, benvenuti!", de: "Liebe Kunden, herzlich willkommen!" }
+    - { it: "Oggi le giacche costano meno.", de: "Heute kosten die Jacken weniger." }
+    - { it: "Le giacche nere costano solo quaranta euro.", de: "Die schwarzen Jacken kosten nur vierzig Euro." }
+    - { it: "Cercate delle scarpe nuove? Sono al primo piano.", de: "Suchen Sie neue Schuhe? Sie sind im ersten Stock." }
+    - { it: "Comprate due camicie? Allora pagate solo la più cara.", de: "Kaufen Sie zwei Hemden? Dann bezahlen Sie nur das teurere." }
+    - { it: "Il negozio chiude alle sette e mezza.", de: "Das Geschäft schließt um halb acht." }
+  gist:
+    q: "Worum geht es?"
+    options:
+      - "Um Angebote im Kaufhaus"
+      - "Um ein verlorenes Kind"
+      - "Um einen Diebstahl"
+  details:
+    - q: "Was kostet eine schwarze Jacke?"
+      options:
+        - "Vierzig Euro"
+        - "Vierzehn Euro"
+        - "Fünfzig Euro"
+    - q: "Wo findest du Schuhe?"
+      options:
+        - "Im ersten Stock"
+        - "Im Erdgeschoss"
+        - "Neben der Kasse"
+    - q: "Wann schließt das Geschäft?"
+      options:
+        - "Um 19:30 Uhr"
+        - "Um 19:00 Uhr"
+        - "Um 20:30 Uhr"
+  points:
+    - "Jacken kosten heute weniger, schwarze nur vierzig Euro."
+    - "Neue Schuhe gibt es im ersten Stock."
+    - "Wer zwei Hemden kauft, bezahlt nur das teurere."
+    - "Das Geschäft schließt um halb acht."
+
+literal:
+  dialog:
+    - "Guten-Tag, kann helfen-Ihnen?"
+    - "Ja, suche eine Jacke."
+    - "Von welcher Farbe?"
+    - "Blau oder schwarz."
+    - "Welche Größe tragen?"
+    - "Die M."
+    - "Hier, diese ist sehr schön."
+    - "Kann anprobieren-sie?"
+    - "Sicher. Also, wie geht?"
+    - "Geht gut, sie nehme."
+    - "Perfekt, sind achtzig Euro."
+  story:
+    - "Marco hat eine Jacke neu, schön und sehr teuer."
+    - "Sie trägt in Büro, an-der Bar und im Kino."
+    - "Einen Abend, im Restaurant, nimmt die Jacke und geht nach Hause."
+    - "Aber diese nicht ist die meine Jacke! Ist mehr lang!"
+    - "Kehrt-zurück sofort ins Restaurant."
+    - "Vor bei-der Tür da-ist ein Mann sehr groß."
+    - "Trägt eine Jacke zu kurz."
+  listening:
+    - "Freundliche Kunden, willkommen!"
+    - "Heute die Jacken kosten weniger."
+    - "Die Jacken schwarzen kosten nur vierzig Euro."
+    - "Sucht einige Schuhe neue? Sind im ersten Stock."
+    - "Kauft zwei Hemden? Dann zahlt nur das mehr teure."
+    - "Das Geschäft schließt um-die sieben und halb."

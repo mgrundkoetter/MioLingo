@@ -16,6 +16,13 @@ lessons:
         - { it: Mi fanno male i piedi., de: Mir tun die Füße weh. }
         - { it: Ti fa male?, de: Tut es dir weh? }
       note: "Es funktioniert wie *mi piace* und *mi piacciono*: Die Zahl der Dinge entscheidet."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Warum heißt es einmal „fa“ und einmal „fanno“?"
+      options:
+        - "Ein Kopf ist Einzahl, Füße sind Mehrzahl."
+        - "Füße tun mehr weh."
+        - "„Fanno“ sagt man nur beim Arzt."
     words:
       - { id: la-testa, it: la testa, de: der Kopf }
       - { id: la-pancia, it: la pancia, de: der Bauch }
@@ -67,6 +74,13 @@ lessons:
         - { it: Non lavorare troppo!, de: Arbeite nicht zu viel! }
         - { it: Vai a letto!, de: Geh ins Bett! }
       note: "*Fai* und *vai* bleiben wie in der Du-Form: *Fai una pausa!*"
+    discover:
+      sentences: [ s08 ]
+      q: "„Du isst“ heißt „mangi“. Was ändert sich bei der Aufforderung?"
+      options:
+        - "Am Ende steht -a statt -i."
+        - "Es kommt ein „tu“ dazu."
+        - "Nichts, nur der Ton."
     words:
       - { id: la-medicina, it: la medicina, de: das Medikament }
       - { id: il-letto, it: il letto, de: das Bett }
@@ -114,6 +128,13 @@ lessons:
         - { it: Sono malato da lunedì., de: Ich bin seit Montag krank. }
         - { it: Sono stato malato per una settimana., de: Ich war eine Woche lang krank. }
         - { it: Da quanto tempo?, de: Seit wann? }
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Was dauert noch an, und was ist vorbei?"
+      options:
+        - "„Da“ dauert an, „per“ ist vorbei."
+        - "„Per“ dauert an, „da“ ist vorbei."
+        - "Beides ist vorbei."
     words:
       - { id: la-febbre, it: la febbre, de: das Fieber }
       - { id: la-tosse, it: la tosse, de: der Husten }
@@ -164,6 +185,13 @@ lessons:
         - { it: Ne prendo due., de: Ich nehme zwei davon. }
         - { it: Non ne ho., de: Ich habe keine davon. }
       note: "*Lo* ersetzt das Ganze, *ne* einen Teil: *Lo compro* oder *Ne compro due*."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Was bedeutet „ne“ in beiden Sätzen?"
+      options:
+        - "„Davon“"
+        - "„Nicht“"
+        - "„Noch“"
     words:
       - { id: la-pastiglia, it: la pastiglia, de: die Tablette }
       - { id: la-farmacia, it: la farmacia, de: die Apotheke }
@@ -214,6 +242,13 @@ lessons:
         - { it: un medico migliore, de: ein besserer Arzt }
         - { it: Oggi sto meglio., de: Heute geht es mir besser. }
       note: Nach *stare* und anderen Verben steht *bene* oder *meglio*. Beschreibst du eine Sache oder Person, steht *buono* oder *migliore*.
+    discover:
+      sentences: [ s26, s30 ]
+      q: "Wann steht „buono“ und wann „bene“?"
+      options:
+        - "„Buono“ bei einer Sache, „bene“ bei einem Verb"
+        - "„Bene“ bei einer Sache, „buono“ bei einem Verb"
+        - "„Bene“ steht nur nach „non“."
     words:
       - { id: meglio, it: meglio, de: besser (Adverb) }
       - { id: migliore, it: migliore, de: besser (Adjektiv) }
@@ -330,6 +365,45 @@ story:
         - Er trifft den Chef.
         - Er geht ins Büro.
 
+listening:
+  title: "Beim Arzt"
+  setting: "Du bist im Urlaub krank geworden. Der Arzt sagt dir, was du tun sollst."
+  lines:
+    - { it: "Allora, è solo un raffreddore.", de: "Also, es ist nur eine Erkältung.", voice: marco }
+    - { it: "Prenda una pastiglia la mattina e una la sera.", de: "Nehmen Sie morgens eine Tablette und abends eine.", voice: marco }
+    - { it: "Le prenda sempre dopo i pasti, per cinque giorni.", de: "Nehmen Sie sie immer nach dem Essen, fünf Tage lang.", voice: marco }
+    - { it: "Beva molta acqua e resti a letto fino a giovedì.", de: "Trinken Sie viel Wasser und bleiben Sie bis Donnerstag im Bett.", voice: marco }
+    - { it: "Niente mare e niente gelato, mi dispiace!", de: "Kein Meer und kein Eis, tut mir leid!", voice: marco }
+    - { it: "Se ha ancora la febbre venerdì, mi telefoni.", de: "Wenn Sie am Freitag noch Fieber haben, rufen Sie mich an.", voice: marco }
+  gist:
+    q: "Wie schlimm ist es?"
+    options:
+      - "Harmlos, aber du musst dich ausruhen."
+      - "Schlimm, du musst ins Krankenhaus."
+      - "Du bist schon wieder gesund."
+  details:
+    - q: "Wie oft nimmst du die Tabletten?"
+      options:
+        - "Zweimal am Tag"
+        - "Einmal am Tag"
+        - "Fünfmal am Tag"
+    - q: "Wann nimmst du sie?"
+      options:
+        - "Nach dem Essen"
+        - "Vor dem Essen"
+        - "Vor dem Schlafen"
+    - q: "Wann sollst du anrufen?"
+      options:
+        - "Wenn du am Freitag noch Fieber hast"
+        - "Wenn du am Donnerstag noch hustest"
+        - "Auf jeden Fall am Montag"
+  points:
+    - "Es ist nur eine Erkältung."
+    - "Du nimmst morgens und abends eine Tablette, nach dem Essen, fünf Tage lang."
+    - "Du sollst viel Wasser trinken und bis Donnerstag im Bett bleiben."
+    - "Meer und Eis sind verboten."
+    - "Bei Fieber am Freitag sollst du anrufen."
+
 tell:
   title: Als ich krank war
   task: Erzähl, wie du einmal krank warst.
@@ -342,3 +416,32 @@ tell:
     - { it: L'inverno scorso sono stata malata per una settimana., de: Letzten Winter war ich eine Woche lang krank. }
     - { it: Ho avuto la febbre e una brutta tosse., de: Ich hatte Fieber und einen schlimmen Husten. }
     - { it: "Ho dormito molto, e dopo pochi giorni sono stata meglio.", de: "Ich habe viel geschlafen, und nach wenigen Tagen ging es mir besser." }
+
+literal:
+  dialog:
+    - "Guten-Tag, wie kann helfen-Ihnen?"
+    - "Habe den Husten und mir macht schlecht der Kopf."
+    - "Seit wie-viel Zeit?"
+    - "Seit drei Tagen."
+    - "Haben auch das Fieber?"
+    - "Nein, für Glück nein."
+    - "Dann Ihnen gebe einen Hustensaft und einige Tabletten."
+    - "Wie-viele davon muss nehmen?"
+    - "Zwei am Tag, nach den Mahlzeiten. Und trinken-Sie viel Wasser."
+    - "Geht gut, danke tausend."
+  story:
+    - "Ist Montag Morgen und Luca telefoniert in Büro."
+    - "Heute nicht kann kommen. Mir macht schlecht der Rücken."
+    - "Armer! Bleib im Bett und nimm eine Medizin."
+    - "Luca stattdessen geht-hinaus, weil macht schönes Wetter."
+    - "Spielt an Fußball mit den Freunden für zwei Stunden."
+    - "Aber nach dem Spiel nicht kann mehr laufen."
+    - "Jetzt der Rücken ihm macht schlecht wirklich!"
+    - "Dienstag, natürlich, ist geblieben im Bett."
+  listening:
+    - "Also, ist nur eine Erkältung."
+    - "Nehmen-Sie eine Tablette den Morgen und eine den Abend."
+    - "Sie nehmen-Sie immer nach den Mahlzeiten, für fünf Tage."
+    - "Trinken-Sie viel Wasser und bleiben-Sie im Bett bis zu Donnerstag."
+    - "Kein Meer und kein Eis, mir tut-leid!"
+    - "Wenn haben noch das Fieber Freitag, mich anrufen-Sie."

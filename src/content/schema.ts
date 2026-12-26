@@ -40,7 +40,7 @@ const lesson = z.strictObject({
   rule,
 
   /** Rätselfrage vor der Regel zu Sätzen aus dieser Lektion */
-  discover: question.extend({ sentences: z.array(id).min(1).max(2) }).optional(),
+  discover: question.extend({ sentences: z.array(id).min(1).max(2) }),
   words: z.array(word).min(4),
   sentences: z.array(sentence).min(1),
 })
@@ -97,10 +97,13 @@ export const unitSchema = z.strictObject({
   lessons: z.array(lesson).min(1),
   dialog,
   story,
-  listening: listening.optional(),
+  listening,
 
   /** Pflicht ab Stufe 3 */
   tell: tell.optional(),
+
+  /** Wort für Wort übersetzt, je Zeile mit gleich vielen Wörtern wie im Italienischen */
+  literal: z.strictObject({ dialog: z.array(text), story: z.array(text), listening: z.array(text) }),
 })
 
 export type UnitSource = z.infer<typeof unitSchema>
@@ -109,5 +112,6 @@ export type DialogSource = z.infer<typeof dialog>
 export type StorySource = z.infer<typeof story>
 export type ListeningSource = z.infer<typeof listening>
 export type Question = z.infer<typeof question>
+export type LiteralSource = UnitSource['literal']
 export type TellSource = z.infer<typeof tell>
 export type Rule = z.infer<typeof rule>

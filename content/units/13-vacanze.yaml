@@ -17,6 +17,13 @@ lessons:
         - { it: ti sei alzato, de: du bist aufgestanden }
         - { it: ci siamo riposati, de: wir haben uns ausgeruht }
       note: Im Deutschen heißt es „ich habe mich“, bei reflexiven Verben im Italienischen *mi sono*.
+    discover:
+      sentences: [ s01, s05 ]
+      q: "Welches Hilfsverb steht in beiden Sätzen?"
+      options:
+        - "Eine Form von „essere“"
+        - "Eine Form von „avere“"
+        - "Gar keins"
     words:
       - { id: divertirsi, it: divertirsi, de: sich amüsieren }
       - { id: riposarsi, it: riposarsi, de: sich ausruhen }
@@ -70,6 +77,13 @@ lessons:
         - { it: Non ho ancora finito., de: Ich bin noch nicht fertig. }
         - { it: Sei mai stato a Roma?, de: Warst du schon einmal in Rom? }
       note: "*Stato* gehört zu *essere* und heißt „gewesen“."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Wo stehen „già“ und „ancora“?"
+      options:
+        - "Zwischen Hilfsverb und Partizip"
+        - "Am Satzende"
+        - "Am Satzanfang"
     words:
       - { id: gia, it: già, de: schon }
       - { id: appena, it: appena, de: gerade erst }
@@ -121,6 +135,13 @@ lessons:
         - { it: "Sì, ci vado domani.", de: "Ja, ich fahre morgen dorthin." }
         - { it: Ci sono stato due volte., de: Ich war zweimal dort. }
       note: "Im Italienischen lässt man *ci* nicht weg: „Ich fahre morgen“ heißt *Ci vado domani*, wenn das Ziel klar ist."
+    discover:
+      sentences: [ s13, s18 ]
+      q: "Wofür steht „ci“ in beiden Antworten?"
+      options:
+        - "Für den Ort aus der Frage"
+        - "Für „wir“"
+        - "Für die Zeit"
     words:
       - { id: la-volta, it: la volta, de: das Mal }
       - { id: il-paese, it: il paese, de: "das Land, das Dorf" }
@@ -172,6 +193,13 @@ lessons:
         - { it: buonissimo, de: "sehr gut, köstlich" }
         - { it: grandissima, de: riesig }
       note: "Steht das Hauptwort davor, kommt der Artikel nur einmal: *il lago più grande*."
+    discover:
+      sentences: [ s20 ]
+      q: "Was macht „-issimo“ aus „bello“?"
+      options:
+        - "Aus „schön“ wird „wunderschön“."
+        - "Aus „schön“ wird „schöner“."
+        - "Aus „schön“ wird „nicht schön“."
     words:
       - { id: famoso, it: famoso, de: berühmt }
       - { id: antico, it: antico, de: "alt, antik" }
@@ -221,6 +249,13 @@ lessons:
         - { it: I biglietti? Li ho comprati., de: Die Fahrkarten? Ich habe sie gekauft. }
         - { it: Le foto? Le ho fatte ieri., de: Die Fotos? Ich habe sie gestern gemacht. }
       note: "Ohne Pronomen bleibt das Partizip mit *ho* unverändert: *Ho visto la chiesa.*"
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Warum endet das Verb einmal auf -a und einmal auf -o?"
+      options:
+        - "„Guida“ ist weiblich, „zaino“ männlich."
+        - "Einmal spricht eine Frau."
+        - "Einmal ist es eine Frage."
     words:
       - { id: perdere, it: perdere, de: verlieren }
       - { id: lo-zaino, it: lo zaino, de: der Rucksack }
@@ -333,6 +368,46 @@ story:
         - Der Koffer blieb verschwunden.
         - Sie flog nach Hause.
 
+listening:
+  title: "Ausflug auf dem See"
+  setting: "Du machst eine Bootsfahrt auf dem Gardasee. Der Reiseleiter begrüßt die Gruppe."
+  lines:
+    - { it: "Benvenuti in barca! Siamo appena partiti.", de: "Willkommen auf dem Boot! Wir sind gerade losgefahren.", voice: marco }
+    - { it: "A destra vedete la chiesa più antica del lago.", de: "Rechts seht ihr die älteste Kirche am See.", voice: marco }
+    - { it: "A sinistra c'è un'isola. Ci arriviamo tra dieci minuti.", de: "Links ist eine Insel. Dort kommen wir in zehn Minuten an.", voice: marco }
+    - { it: "Avete due ore per visitare il paese.", de: "Ihr habt zwei Stunden, um das Dorf zu besichtigen.", voice: marco }
+    - { it: "La barca riparte alle cinque.", de: "Das Boot fährt um fünf wieder ab.", voice: marco }
+    - { it: "L'anno scorso abbiamo dimenticato una persona sull'isola!", de: "Letztes Jahr haben wir eine Person auf der Insel vergessen!", voice: marco }
+    - { it: "Quindi guardate bene l'ora!", de: "Achtet also gut auf die Uhrzeit!", voice: marco }
+  gist:
+    q: "Was erfährst du?"
+    options:
+      - "Wie der Ausflug abläuft"
+      - "Dass der Ausflug ausfällt"
+      - "Wie du ein Boot mietest"
+  details:
+    - q: "Was ist das Besondere an der Kirche?"
+      options:
+        - "Sie ist die älteste am See."
+        - "Sie ist die größte am See."
+        - "Sie steht auf der Insel."
+    - q: "Wie lange bleibt ihr auf der Insel?"
+      options:
+        - "Zwei Stunden"
+        - "Zehn Minuten"
+        - "Fünf Stunden"
+    - q: "Was ist letztes Jahr passiert?"
+      options:
+        - "Jemand wurde vergessen."
+        - "Das Boot war kaputt."
+        - "Jemand ist ins Wasser gefallen."
+  points:
+    - "Rechts sieht man die älteste Kirche am See."
+    - "In zehn Minuten seid ihr auf der Insel."
+    - "Ihr habt zwei Stunden für das Dorf."
+    - "Das Boot fährt um fünf ab."
+    - "Letztes Jahr wurde jemand auf der Insel vergessen."
+
 tell:
   title: Mein schönster Urlaub
   task: Erzähl von einem Urlaub, der dir gefallen hat.
@@ -345,3 +420,33 @@ tell:
     - { it: L'anno scorso sono andata in Sicilia con mia sorella., de: Letztes Jahr bin ich mit meiner Schwester nach Sizilien gefahren. }
     - { it: Abbiamo visitato una città antica e ci siamo riposate in spiaggia., de: Wir haben eine antike Stadt besichtigt und uns am Strand ausgeruht. }
     - { it: La cosa più bella è stata il mare., de: Das Schönste war das Meer. }
+
+literal:
+  dialog:
+    - "Willkommen-zurück! Wie sind gegangen die Ferien?"
+    - "Sehr-gut! Haben besucht das Sizilien."
+    - "Wie schön! Habt gesehen den-Ätna?"
+    - "Ja, ihn-haben gesehen vom Boot."
+    - "Fantastisch. Und das Wetter?"
+    - "Hat gemacht immer warm."
+    - "Ich in Sizilien nicht dort bin nie gewesen."
+    - "Musst gehen-dorthin! Ist wunderschön."
+    - "Hast Recht. Mir machst sehen die Fotos?"
+    - "Sicher, hier-sind-sie!"
+  story:
+    - "Giulia ist gerade angekommen an-dem-Flughafen von Palermo."
+    - "Erwartet den ihren Koffer roten."
+    - "Hier-ist-er! Ihn nimmt und geht in Hotel."
+    - "In Zimmer öffnet den Koffer: Schuhe für Mann und drei Bücher von Küche!"
+    - "Bereit? Glaube zu haben den Ihren Koffer."
+    - "Sich sind getroffen in einer Bar nahe am Meer."
+    - "Er ist ein Koch berühmter und hat gekocht für sie."
+    - "Ist gewesen das Abendessen mehr gute von-dem Urlaub."
+  listening:
+    - "Willkommen in Boot! Sind gerade losgefahren."
+    - "Nach rechts seht die Kirche mehr alte vom See."
+    - "Nach links da-ist eine-Insel. Dort ankommen in zehn Minuten."
+    - "Habt zwei Stunden für besuchen das Dorf."
+    - "Das Boot fährt-wieder-ab um-die fünf."
+    - "Das-Jahr letzte haben vergessen eine Person auf-der-Insel!"
+    - "Also schaut gut die-Uhrzeit!"

@@ -316,6 +316,9 @@ span.chip { display: inline-flex; align-items: center; }
 .my-turn { display: grid; gap: var(--space-sm); padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); outline: none; }
 .listening-bar { position: sticky; top: 0; z-index: 1; display: grid; gap: var(--space-xs); padding-block: calc(env(safe-area-inset-top) + var(--space-sm)) var(--space-sm); background: var(--color-paper); }
 .listening-bar .btn { flex: 1; }
+.links { display: flex; flex-wrap: wrap; column-gap: var(--space-md); }
+.word-by-word { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-sm); }
+.word-by-word > span { display: grid; }
 .cues { display: grid; gap: var(--space-sm); }
 .cues li { padding-left: var(--space-md); border-left: 3px solid var(--color-lemon); font-weight: 600; }
 .cues .italian { display: block; font-size: 1.15rem; }

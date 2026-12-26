@@ -35,15 +35,24 @@ describe('Inhalte', () => {
   })
 
   it('haben in Dialogen und Fragen verschiedene Antworten', () => {
-    const choices = units.flatMap((u) => [...u.dialog.turns.flatMap((t) => (t.options ? [t.options] : [])), ...[...u.story.questions, ...u.lessons.flatMap((l) => l.discovery?.question ?? []), ...(u.listening ? [u.listening.gist, ...u.listening.details] : [])].map((q) => q.options)])
+    const choices = units.flatMap((u) => [...u.dialog.turns.flatMap((t) => (t.options ? [t.options] : [])), ...[...u.story.questions, ...u.lessons.map((l) => l.discovery.question), u.listening.gist, ...u.listening.details].map((q) => q.options)])
     expect(choices.filter((c) => new Set(c).size !== c.length)).toEqual([])
   })
 
   it('stellen Rätselfragen nur zu Sätzen der eigenen Lektion', () => {
     for (const [i, source] of sources.entries()) {
       for (const [j, { discover }] of source.lessons.entries()) {
-        expect(units[i]!.lessons[j]!.discovery?.items.length, source.id).toBe(discover?.sentences.length)
+        expect(units[i]!.lessons[j]!.discovery.items.length, source.id).toBe(discover.sentences.length)
       }
+    }
+  })
+
+  it('übersetzen jedes Wort in Dialogen, Geschichten und Hörstücken', () => {
+    const count = (text?: string) => text?.split(' ').length
+    for (const [i, { id, literal }] of sources.entries()) {
+      const { dialog, story, listening } = units[i]!
+      expect([literal.dialog.length, literal.story.length, literal.listening.length], id).toEqual([dialog.turns.length, story.lines.length, listening.lines.length])
+      for (const line of [dialog, story, listening].flatMap(sceneLines)) expect(count(line.literal), line.it).toBe(count(line.it))
     }
   })
 

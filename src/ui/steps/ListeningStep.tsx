@@ -17,7 +17,7 @@ export function ListeningStep({ scene, onDone }: { scene: Listening; onDone: () 
     const last = detail === scene.details.length - 1
     return <Question key={detail} question={scene.details[detail]!} onNext={() => (last ? setStage('retell') : setDetail(detail + 1))} />
   }
-  if (stage === 'retell') return <Retell points={scene.points} onNext={() => setStage('text')} />
+  if (stage === 'retell') return <Retell scene={scene} onNext={() => setStage('text')} />
   if (stage === 'text') return <Transcript scene={scene} onDone={onDone} />
   return <Listen key={stage} scene={scene} again={stage === 'second'} onNext={() => setStage(stage === 'first' ? 'gist' : 'details')} />
 }
@@ -64,7 +64,7 @@ function Listen({ scene, again, onNext }: { scene: Listening; again: boolean; on
   )
 }
 
-function Retell({ points, onNext }: { points: string[]; onNext: () => void }) {
+function Retell({ scene, onNext }: { scene: Listening; onNext: () => void }) {
   const [shown, setShown] = useState(false)
   const recorder = useRecorder((url) => void playRecording(url))
   const recording = recorder.state !== 'idle'
@@ -74,14 +74,20 @@ function Retell({ points, onNext }: { points: string[]; onNext: () => void }) {
         <h1 ref={focusOnMount} tabIndex={-1}>
           Was wurde gesagt?
         </h1>
-        <p>Erzähl laut auf Deutsch, was du verstanden hast. Wenn du magst, nimm dich dabei auf.</p>
+        {scene.retellIn === 'de' ? (
+          <p>Erzähl laut auf Deutsch, was du verstanden hast. Wenn du magst, nimm dich dabei auf.</p>
+        ) : (
+          <p>
+            Erzähl es laut auf Italienisch. Zwei oder drei einfache Sätze genügen, zum Beispiel mit <span lang="it">„Ho sentito che …“</span>. Was dir noch fehlt, sagst du auf Deutsch.
+          </p>
+        )}
       </div>
 
       {!shown && <Recorder recorder={recorder} />}
       {shown && (
         <section>
           <h2>Was davon hattest du?</h2>
-          {points.map((point) => (
+          {scene.points.map((point) => (
             <label key={point} className="check">
               <input type="checkbox" />
               {point}

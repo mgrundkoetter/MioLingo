@@ -2223,6 +2223,30 @@
   "text": "Porta una giacca troppo corta.",
   "voice": "giulia"
  },
+ "vestiti.listening-1": {
+  "text": "Gentili clienti, benvenuti!",
+  "voice": "giulia"
+ },
+ "vestiti.listening-2": {
+  "text": "Oggi le giacche costano meno.",
+  "voice": "giulia"
+ },
+ "vestiti.listening-3": {
+  "text": "Le giacche nere costano solo quaranta euro.",
+  "voice": "giulia"
+ },
+ "vestiti.listening-4": {
+  "text": "Cercate delle scarpe nuove? Sono al primo piano.",
+  "voice": "giulia"
+ },
+ "vestiti.listening-5": {
+  "text": "Comprate due camicie? Allora pagate solo la più cara.",
+  "voice": "giulia"
+ },
+ "vestiti.listening-6": {
+  "text": "Il negozio chiude alle sette e mezza.",
+  "voice": "giulia"
+ },
  "tempo.il-sole": {
   "text": "il sole",
   "voice": "marco"
@@ -2514,6 +2538,34 @@
  "tempo.story-8": {
   "text": "La mamma ride e compra un gelato per tutti.",
   "voice": "giulia"
+ },
+ "tempo.listening-1": {
+  "text": "Buongiorno, ecco il tempo di oggi.",
+  "voice": "marco"
+ },
+ "tempo.listening-2": {
+  "text": "A Milano piove e fa freddo.",
+  "voice": "marco"
+ },
+ "tempo.listening-3": {
+  "text": "A Roma ci sono molte nuvole, ma non piove.",
+  "voice": "marco"
+ },
+ "tempo.listening-4": {
+  "text": "In Sicilia c'è il sole e fa molto caldo.",
+  "voice": "marco"
+ },
+ "tempo.listening-5": {
+  "text": "In montagna nevica ancora.",
+  "voice": "marco"
+ },
+ "tempo.listening-6": {
+  "text": "Domani c'è vento, ma torna il sole.",
+  "voice": "marco"
+ },
+ "tempo.listening-7": {
+  "text": "Buona giornata a tutti!",
+  "voice": "marco"
  },
  "ristorante.ordinare": {
   "text": "ordinare",
@@ -2807,6 +2859,34 @@
   "text": "Anna ride e paga il conto.",
   "voice": "giulia"
  },
+ "ristorante.listening-1": {
+  "text": "Buonasera! Oggi abbiamo un menù speciale.",
+  "voice": "marco"
+ },
+ "ristorante.listening-2": {
+  "text": "Come primo c'è la pasta al pomodoro o la zuppa di verdura.",
+  "voice": "marco"
+ },
+ "ristorante.listening-3": {
+  "text": "Come secondo Le consiglio il pesce, è molto fresco.",
+  "voice": "marco"
+ },
+ "ristorante.listening-4": {
+  "text": "La carne, purtroppo, è finita.",
+  "voice": "marco"
+ },
+ "ristorante.listening-5": {
+  "text": "Il dolce della casa è una torta al limone.",
+  "voice": "marco"
+ },
+ "ristorante.listening-6": {
+  "text": "Il menù costa venticinque euro, con l'acqua e il caffè.",
+  "voice": "marco"
+ },
+ "ristorante.listening-7": {
+  "text": "Vuole ordinare subito?",
+  "voice": "marco"
+ },
  "casa.il-letto": {
   "text": "il letto",
   "voice": "marco"
@@ -3098,6 +3178,34 @@
  "casa.story-8": {
   "text": "Devo dormire di più.",
   "voice": "marco"
+ },
+ "casa.listening-1": {
+  "text": "Ciao! Le chiavi sono dalla vicina, la signora Conti.",
+  "voice": "giulia"
+ },
+ "casa.listening-2": {
+  "text": "Il bagno è accanto alla cucina.",
+  "voice": "giulia"
+ },
+ "casa.listening-3": {
+  "text": "Gli asciugamani sono nell'armadio, dietro la porta.",
+  "voice": "giulia"
+ },
+ "casa.listening-4": {
+  "text": "Ogni mattina devi dare il latte al gatto.",
+  "voice": "giulia"
+ },
+ "casa.listening-5": {
+  "text": "Il gatto dorme sempre sotto il letto.",
+  "voice": "giulia"
+ },
+ "casa.listening-6": {
+  "text": "Prima di uscire devi chiudere tutte le finestre.",
+  "voice": "giulia"
+ },
+ "casa.listening-7": {
+  "text": "Grazie mille, a presto!",
+  "voice": "giulia"
  },
  "viaggi.venire": {
   "text": "venire",
@@ -3391,6 +3499,34 @@
   "text": "Va bene, dice. Allora oggi mangio la pizza a Napoli!",
   "voice": "giulia"
  },
+ "viaggi.listening-1": {
+  "text": "L'albergo Aurora? Sì, lo conosco.",
+  "voice": "marco"
+ },
+ "viaggi.listening-2": {
+  "text": "Vada sempre dritto fino alla piazza.",
+  "voice": "marco"
+ },
+ "viaggi.listening-3": {
+  "text": "Poi prenda la seconda strada a sinistra.",
+  "voice": "marco"
+ },
+ "viaggi.listening-4": {
+  "text": "L'albergo è accanto a una chiesa.",
+  "voice": "marco"
+ },
+ "viaggi.listening-5": {
+  "text": "A piedi ci vogliono venti minuti.",
+  "voice": "marco"
+ },
+ "viaggi.listening-6": {
+  "text": "Ma con la valigia prenda l'autobus numero sette!",
+  "voice": "marco"
+ },
+ "viaggi.listening-7": {
+  "text": "La fermata è qui a destra.",
+  "voice": "marco"
+ },
  "weekend.incontrare": {
   "text": "incontrare",
   "voice": "marco"
@@ -3681,6 +3817,34 @@
  },
  "weekend.story-8": {
   "text": "Domenica Paolo è tornato con un'altra torta.",
+  "voice": "giulia"
+ },
+ "weekend.listening-1": {
+  "text": "Ciao! Che fine settimana!",
+  "voice": "giulia"
+ },
+ "weekend.listening-2": {
+  "text": "Sabato sono andata a Verona con mia sorella.",
+  "voice": "giulia"
+ },
+ "weekend.listening-3": {
+  "text": "La sera abbiamo visto uno spettacolo bellissimo.",
+  "voice": "giulia"
+ },
+ "weekend.listening-4": {
+  "text": "Dopo abbiamo mangiato in un piccolo ristorante in centro.",
+  "voice": "giulia"
+ },
+ "weekend.listening-5": {
+  "text": "Ma abbiamo perso l'ultimo treno!",
+  "voice": "giulia"
+ },
+ "weekend.listening-6": {
+  "text": "Allora abbiamo dormito in albergo e siamo tornate domenica.",
+  "voice": "giulia"
+ },
+ "weekend.listening-7": {
+  "text": "E tu, cosa hai fatto?",
   "voice": "giulia"
  },
  "weekend.tell-1": {
@@ -3987,6 +4151,34 @@
   "text": "È stata la cena più buona della vacanza.",
   "voice": "giulia"
  },
+ "vacanze.listening-1": {
+  "text": "Benvenuti in barca! Siamo appena partiti.",
+  "voice": "marco"
+ },
+ "vacanze.listening-2": {
+  "text": "A destra vedete la chiesa più antica del lago.",
+  "voice": "marco"
+ },
+ "vacanze.listening-3": {
+  "text": "A sinistra c'è un'isola. Ci arriviamo tra dieci minuti.",
+  "voice": "marco"
+ },
+ "vacanze.listening-4": {
+  "text": "Avete due ore per visitare il paese.",
+  "voice": "marco"
+ },
+ "vacanze.listening-5": {
+  "text": "La barca riparte alle cinque.",
+  "voice": "marco"
+ },
+ "vacanze.listening-6": {
+  "text": "L'anno scorso abbiamo dimenticato una persona sull'isola!",
+  "voice": "marco"
+ },
+ "vacanze.listening-7": {
+  "text": "Quindi guardate bene l'ora!",
+  "voice": "marco"
+ },
  "vacanze.tell-1": {
   "text": "L'anno scorso sono andata in Sicilia con mia sorella.",
   "voice": "giulia"
@@ -4290,6 +4482,34 @@
  "lavoro.story-8": {
   "text": "Buongiorno, Anna. Sono io il capo difficile!",
   "voice": "marco"
+ },
+ "lavoro.listening-1": {
+  "text": "Buongiorno, sono Elena, dall'ufficio.",
+  "voice": "giulia"
+ },
+ "lavoro.listening-2": {
+  "text": "Il capo ha dovuto spostare la riunione.",
+  "voice": "giulia"
+ },
+ "lavoro.listening-3": {
+  "text": "Non è più oggi alle tre, ma domani alle dieci.",
+  "voice": "giulia"
+ },
+ "lavoro.listening-4": {
+  "text": "Siamo al secondo piano, perché la stanza grande è occupata.",
+  "voice": "giulia"
+ },
+ "lavoro.listening-5": {
+  "text": "Può mandarmi il documento che ha scritto?",
+  "voice": "giulia"
+ },
+ "lavoro.listening-6": {
+  "text": "Il capo lo vuole leggere prima della riunione.",
+  "voice": "giulia"
+ },
+ "lavoro.listening-7": {
+  "text": "Grazie, a domani!",
+  "voice": "giulia"
  },
  "lavoro.tell-1": {
   "text": "Lavoro in un'azienda che vende computer.",
@@ -4595,6 +4815,30 @@
   "text": "Martedì, naturalmente, è restato a letto.",
   "voice": "giulia"
  },
+ "salute.listening-1": {
+  "text": "Allora, è solo un raffreddore.",
+  "voice": "marco"
+ },
+ "salute.listening-2": {
+  "text": "Prenda una pastiglia la mattina e una la sera.",
+  "voice": "marco"
+ },
+ "salute.listening-3": {
+  "text": "Le prenda sempre dopo i pasti, per cinque giorni.",
+  "voice": "marco"
+ },
+ "salute.listening-4": {
+  "text": "Beva molta acqua e resti a letto fino a giovedì.",
+  "voice": "marco"
+ },
+ "salute.listening-5": {
+  "text": "Niente mare e niente gelato, mi dispiace!",
+  "voice": "marco"
+ },
+ "salute.listening-6": {
+  "text": "Se ha ancora la febbre venerdì, mi telefoni.",
+  "voice": "marco"
+ },
  "salute.tell-1": {
   "text": "L'inverno scorso sono stata malata per una settimana.",
   "voice": "giulia"
@@ -4898,6 +5142,34 @@
  "ricordi.story-8": {
   "text": "Allora non l'ha rubata nessuno. È stato il mio cane!",
   "voice": "marco"
+ },
+ "ricordi.listening-1": {
+  "text": "Da bambina abitavo in un piccolo paese vicino al mare.",
+  "voice": "giulia"
+ },
+ "ricordi.listening-2": {
+  "text": "Eravamo poveri, ma eravamo felici.",
+  "voice": "giulia"
+ },
+ "ricordi.listening-3": {
+  "text": "Mio padre aveva una barca e usciva ogni notte.",
+  "voice": "giulia"
+ },
+ "ricordi.listening-4": {
+  "text": "Una mattina non è tornato.",
+  "voice": "giulia"
+ },
+ "ricordi.listening-5": {
+  "text": "C'era molto vento e mia madre piangeva.",
+  "voice": "giulia"
+ },
+ "ricordi.listening-6": {
+  "text": "All'improvviso abbiamo visto la barca.",
+  "voice": "giulia"
+ },
+ "ricordi.listening-7": {
+  "text": "Mio padre rideva: la barca era piena di pesci!",
+  "voice": "giulia"
  },
  "ricordi.tell-1": {
   "text": "Da bambino abitavo in un piccolo paese.",
@@ -5203,6 +5475,34 @@
   "text": "Buongiorno, amore. Comincerò domani!",
   "voice": "marco"
  },
+ "progetti.listening-1": {
+  "text": "Ho una bella notizia: tra due mesi mi sposo!",
+  "voice": "marco"
+ },
+ "progetti.listening-2": {
+  "text": "La festa sarà il dieci giugno, in campagna.",
+  "voice": "marco"
+ },
+ "progetti.listening-3": {
+  "text": "Se farà bello, mangeremo in giardino.",
+  "voice": "marco"
+ },
+ "progetti.listening-4": {
+  "text": "Mia sorella suonerà la chitarra e mio zio farà la torta.",
+  "voice": "marco"
+ },
+ "progetti.listening-5": {
+  "text": "Potrai dormire a casa mia.",
+  "voice": "marco"
+ },
+ "progetti.listening-6": {
+  "text": "Appena avrai i biglietti del treno, chiamami!",
+  "voice": "marco"
+ },
+ "progetti.listening-7": {
+  "text": "Spero di vederti presto!",
+  "voice": "marco"
+ },
  "progetti.tell-1": {
   "text": "Tra cinque anni abiterò in una casa vicino al lago.",
   "voice": "giulia"
@@ -5505,6 +5805,38 @@
  },
  "opinioni.story-8": {
   "text": "Anna ride. La prossima volta sceglierà lui il film.",
+  "voice": "giulia"
+ },
+ "opinioni.listening-1": {
+  "text": "Secondo me il centro dovrebbe essere senza macchine.",
+  "voice": "marco"
+ },
+ "opinioni.listening-2": {
+  "text": "Non sono d'accordo. Molte persone non possono camminare bene.",
+  "voice": "giulia"
+ },
+ "opinioni.listening-3": {
+  "text": "Potrebbero prendere l'autobus.",
+  "voice": "marco"
+ },
+ "opinioni.listening-4": {
+  "text": "Forse, ma ci sono troppo pochi autobus.",
+  "voice": "giulia"
+ },
+ "opinioni.listening-5": {
+  "text": "Su questo hai ragione.",
+  "voice": "marco"
+ },
+ "opinioni.listening-6": {
+  "text": "E i negozi? Penso che sia un problema per loro.",
+  "voice": "giulia"
+ },
+ "opinioni.listening-7": {
+  "text": "In altre città i negozi hanno più clienti di prima.",
+  "voice": "marco"
+ },
+ "opinioni.listening-8": {
+  "text": "Davvero? Allora potremmo provare per un mese.",
   "voice": "giulia"
  },
  "opinioni.tell-1": {

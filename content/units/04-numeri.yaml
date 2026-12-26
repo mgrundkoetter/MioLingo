@@ -16,6 +16,13 @@ lessons:
         - { it: "la casa, quella casa", de: "das Haus dort" }
         - { it: "l'amico, quell'amico", de: "der Freund dort" }
       note: "Ohne Hauptwort dahinter bleibt es bei *quello*: *Quello è il mio treno*."
+    discover:
+      sentences: [ s31, s32 ]
+      q: "Von welchen Artikeln kennst du diesen Wechsel schon?"
+      options:
+        - "Von „il“ und „lo“"
+        - "Von „la“ und „le“"
+        - "Von „i“ und „gli“"
     words:
       - { id: uno, it: "uno", de: "eins" }
       - { id: due, it: "due", de: "zwei" }
@@ -43,6 +50,13 @@ lessons:
         - { it: "Sono le tre e un quarto.", de: "Es ist Viertel nach drei." }
         - { it: "Sono le tre e mezza.", de: "Es ist halb vier." }
       note: "*Le tre e mezza* ist halb vier, nicht halb drei."
+    discover:
+      sentences: [ s08, s09 ]
+      q: "Warum heißt es einmal „sono“ und einmal „è“?"
+      options:
+        - "Acht Stunden sind mehrere, eine ist Einzahl."
+        - "„Sono“ gilt nur abends."
+        - "„È“ ist höflicher."
     words:
       - { id: sei, it: "sei", de: "sechs" }
       - { id: sette, it: "sette", de: "sieben" }
@@ -67,6 +81,13 @@ lessons:
         - { it: "all'una", de: "um eins" }
         - { it: "dalle nove alle cinque", de: "von neun bis fünf" }
       note: "Das ist wie im Deutschen: aus „an dem“ wird „am“."
+    discover:
+      sentences: [ s14 ]
+      q: "„Es ist acht“ heißt „sono le otto“. Und „um acht“?"
+      options:
+        - "„Alle otto“"
+        - "„Le otto“"
+        - "„Di otto“"
     words:
       - { id: la-mattina, it: "la mattina", de: "der Morgen" }
       - { id: il-pomeriggio, it: "il pomeriggio", de: "der Nachmittag" }
@@ -90,6 +111,13 @@ lessons:
         - { it: "Lunedì lavoro.", de: "Am Montag arbeite ich." }
         - { it: "Il lunedì lavoro.", de: "Montags arbeite ich." }
       note: "Alle Tage sind männlich, nur der Sonntag nicht: *la domenica*."
+    discover:
+      sentences: [ s21, s22 ]
+      q: "Wann steht vor dem Tag ein Artikel?"
+      options:
+        - "Wenn es jede Woche gilt"
+        - "Wenn es nur diese Woche gilt"
+        - "Nur beim Sonntag"
     words:
       - { id: lunedi, it: "lunedì", de: "Montag" }
       - { id: venerdi, it: "venerdì", de: "Freitag" }
@@ -115,6 +143,13 @@ lessons:
         - { it: "si alza", de: "er, sie steht auf" }
         - { it: "ci vediamo", de: "wir sehen uns" }
       note: "Das kennst du schon: *mi chiamo* heißt wörtlich „ich nenne mich“."
+    discover:
+      sentences: [ s26, s28 ]
+      q: "Wo stehen „ci“ und „mi“?"
+      options:
+        - "Direkt vor dem Verb"
+        - "Direkt nach dem Verb"
+        - "Immer am Satzanfang"
     words:
       - { id: domani, it: "domani", de: "morgen" }
       - { id: ieri, it: "ieri", de: "gestern" }
@@ -233,3 +268,30 @@ listening:
     - "Er fährt um halb zehn."
     - "Er fährt von Gleis vier statt von Gleis zwei."
     - "Der Zug nach Mailand fährt um zehn von Gleis fünf."
+
+literal:
+  dialog:
+    - "Hallo! Hast Zeit morgen Abend?"
+    - "Ja, warum?"
+    - "Da-ist ein schöner Film im Kino. Um welche Uhrzeit endest zu arbeiten?"
+    - "Um sechs."
+    - "Perfekt. Der Film beginnt um-die acht und halb."
+    - "Geht gut. Wo uns sehen?"
+    - "Vor beim Kino, um-die acht. Geht gut?"
+    - "Sehr-gut, bis morgen!"
+    - "Bis morgen!"
+  story:
+    - "Den Montag Carlo nimmt den Zug von-den acht."
+    - "Heute sich erhebt spät."
+    - "Welche Stunden sind? Die sieben und halb!"
+    - "Nicht trinkt den Kaffee und nicht isst nichts."
+    - "Um-die acht ist an-dem Bahnhof, aber der Zug nicht da-ist."
+    - "Entschuldigen-Sie, wo-ist der Zug für Mailand?"
+    - "Herr, heute ist Sonntag. Der Zug fährt-ab um-die neun."
+  listening:
+    - "Achtung! Der Zug für Florenz von-den neun und zehn ist in Verspätung."
+    - "Die Verspätung ist von zwanzig Minuten."
+    - "Der Zug fährt-ab um-die neun und halb vom Gleis vier."
+    - "Achtung: heute nicht fährt-ab vom Gleis zwei."
+    - "Der Zug für Mailand fährt-ab um-die zehn vom Gleis fünf."
+    - "Gute Reise!"
