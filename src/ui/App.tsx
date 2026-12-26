@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react'
-import { useRegisterSW } from 'virtual:pwa-register/react'
 import { unitAudio, units } from '../content'
 import { toDay } from '../core/dates'
 import { finishSession, grade, PASS_RATE, skipUnit } from '../core/progress'
@@ -14,7 +13,7 @@ import { RecognitionTest } from './RecognitionTest'
 import { SessionView } from './SessionView'
 import { SettingsView } from './SettingsView'
 import { UnitView } from './UnitView'
-import { useHash, useToday } from './hooks'
+import { useHash, useToday, useUpdates } from './hooks'
 
 export function App() {
   const [progress, setProgress] = useState(loadProgress)
@@ -22,7 +21,6 @@ export function App() {
   const [result, setResult] = useState<Result>()
   const today = useToday()
   const hash = useHash()
-  const { needRefresh, updateServiceWorker } = useRegisterSW()
 
   useEffect(() => saveProgress(progress), [progress])
 
@@ -61,6 +59,10 @@ export function App() {
     if (next.steps.length) setSession(next)
   }
 
+  const unit = units.find((u) => hash === `#/einheit/${u.id}`)
+  const atHome = !session && !result && !unit && hash !== '#/spracherkennung' && hash !== '#/einstellungen'
+  useUpdates(atHome)
+
   if (session) {
     return (
       <SessionView
@@ -80,17 +82,11 @@ export function App() {
     return <DoneView result={result} progress={progress} today={today} onClose={() => setResult(undefined)} />
   }
 
-  const unit = units.find((u) => hash === `#/einheit/${u.id}`)
   if (unit) return <UnitView unit={unit} progress={progress} onStart={start} />
   if (hash === '#/spracherkennung') return <RecognitionTest />
   if (hash === '#/einstellungen') return <SettingsView progress={progress} today={today} onReplace={setProgress} />
 
   return (
-    <HomeView
-      progress={progress}
-      today={today}
-      onStart={start}
-      onUpdate={needRefresh[0] ? () => void updateServiceWorker(true) : undefined}
-    />
+    <HomeView progress={progress} today={today} onStart={start} />
   )
 }

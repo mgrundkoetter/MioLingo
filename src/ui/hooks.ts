@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { useRegisterSW } from 'virtual:pwa-register/react'
 import { toDay } from '../core/dates'
 import { stopAudio } from '../platform/audio'
 import { startRecording, type Recording } from '../platform/recorder'
@@ -25,6 +26,30 @@ export function useHash() {
     return () => window.removeEventListener('hashchange', update)
   }, [])
   return hash
+}
+
+/**
+ * Sucht bei jedem Öffnen nach einer neuen Version und lädt sie, sobald `idle` gilt.
+ * iOS hält die App im Hintergrund offen, von allein prüft sie dann nicht.
+ */
+export function useUpdates(idle: boolean) {
+  const [registration, setRegistration] = useState<ServiceWorkerRegistration>()
+  const {
+    needRefresh: [ready],
+    updateServiceWorker,
+  } = useRegisterSW({ onRegisteredSW: (_, r) => setRegistration(r) })
+
+  useEffect(() => {
+    const check = () => {
+      if (document.visibilityState === 'visible') registration?.update().catch(() => {})
+    }
+    document.addEventListener('visibilitychange', check)
+    return () => document.removeEventListener('visibilitychange', check)
+  }, [registration])
+
+  useEffect(() => {
+    if (ready && idle) void updateServiceWorker(true)
+  }, [ready, idle, updateServiceWorker])
 }
 
 /** Sperrt kurz nach einem Wechsel, damit ein Doppeltipp nicht den nächsten Knopf trifft. */

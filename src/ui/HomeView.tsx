@@ -11,7 +11,6 @@ type Props = {
   progress: Progress
   today: Day
   onStart: (mode: SessionMode) => void
-  onUpdate?: () => void
 }
 
 const unitTitle = (lesson: Lesson) => units.find((u) => u.id === lesson.unitId)!.title
@@ -55,7 +54,7 @@ const Wall = ({ units, progress }: { units: Unit[]; progress: Progress }) => (
   </ul>
 )
 
-export function HomeView({ progress, today, onStart, onUpdate }: Props) {
+export function HomeView({ progress, today, onStart }: Props) {
   const due = dueItems(units, progress, today).length
   const lesson = nextLesson(units, progress)
   const stage = units.find((u) => u.id === lesson?.unitId)?.stage ?? units.at(-1)!.stage
@@ -110,12 +109,6 @@ export function HomeView({ progress, today, onStart, onUpdate }: Props) {
         )}
       </section>
       <Frieze />
-
-      {onUpdate && (
-        <button className="btn" onClick={onUpdate}>
-          Neue Version laden
-        </button>
-      )}
 
       {needsInstall() && (
         <section className="note">
