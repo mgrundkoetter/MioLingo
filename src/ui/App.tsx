@@ -9,7 +9,7 @@ import { keepAudio, stopAudio, unlockAudio } from '../platform/audio'
 import { keepStorage, loadProgress, saveProgress } from '../platform/storage'
 import { DoneView, type Result } from './DoneView'
 import { HomeView } from './HomeView'
-import { RecognitionTest } from './RecognitionTest'
+import { PronunciationTest } from './PronunciationTest'
 import { SessionView } from './SessionView'
 import { SettingsView } from './SettingsView'
 import { UnitView } from './UnitView'
@@ -63,7 +63,7 @@ export function App() {
   }
 
   const unit = units.find((u) => hash === `#/einheit/${u.id}`)
-  const atHome = !session && !result && !unit && hash !== '#/spracherkennung' && hash !== '#/einstellungen'
+  const atHome = !session && !result && !unit && hash !== '#/aussprache' && hash !== '#/einstellungen'
   useUpdates(atHome)
 
   if (session) {
@@ -86,7 +86,7 @@ export function App() {
   }
 
   if (unit) return <UnitView unit={unit} progress={progress} onStart={start} />
-  if (hash === '#/spracherkennung') return <RecognitionTest />
+  if (hash === '#/aussprache') return <PronunciationTest />
   if (hash === '#/einstellungen') return <SettingsView progress={progress} today={today} onReplace={setProgress} />
 
   return (

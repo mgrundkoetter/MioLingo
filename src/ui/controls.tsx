@@ -1,5 +1,4 @@
 import { useEffect, useState, type ReactNode } from 'react'
-import type { ComparedWord } from '../core/answer'
 import { playAudio, playRecording } from '../platform/audio'
 import { canRecord } from '../platform/recorder'
 import type { useRecorder } from './hooks'
@@ -85,13 +84,3 @@ export function Recorder({ recorder: { state, url, error, toggle }, children }: 
     </div>
   )
 }
-
-export const Words = ({ words }: { words: ComparedWord[] }) => (
-  <p className="phrase italian words" lang="it">
-    {words.map(({ word, ok }, i) => (
-      <span key={i} className={ok ? 'heard' : 'unheard'}>
-        {word}{' '}
-      </span>
-    ))}
-  </p>
-)

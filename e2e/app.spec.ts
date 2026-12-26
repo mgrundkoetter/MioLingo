@@ -294,21 +294,14 @@ test('verweigertes Mikrofon blockiert die Übung nicht', async ({ page }) => {
   await expect(button(page, 'Ging gut')).toBeEnabled()
 })
 
-test('Testseite zeigt, was die Spracherkennung verstanden hat', async ({ page }) => {
-  await page.addInitScript(() => {
-    class FakeRecognition {
-      onresult?: (e: unknown) => void
-      start() {
-        setTimeout(() => this.onresult?.({ results: [[{ transcript: 'ciao sono Mario', confidence: 0.8 }]] }), 50)
-      }
-      abort() {}
-    }
-    Object.assign(window, { SpeechRecognition: FakeRecognition, webkitSpeechRecognition: FakeRecognition })
-  })
-  await page.goto('#/spracherkennung')
-  await button(page, 'Sprechen').click()
-  await expect(page.getByText('Gehört: ciao sono Mario')).toBeVisible()
-  await expect(page.locator('.unheard')).toHaveText(['Marco '])
+test('das Modell für die Aussprache lädt erst auf Wunsch', async ({ page }) => {
+  const requests: string[] = []
+  page.on('request', (r) => requests.push(r.url()))
+  await page.goto('#/einstellungen')
+  await page.getByRole('link', { name: 'Zum Test' }).click()
+  await expect(button(page, 'Modell laden')).toBeVisible()
+  await expect(button(page, 'Aufnehmen')).toHaveCount(0)
+  expect(requests.filter((url) => /huggingface|ort-wasm/.test(url))).toEqual([])
 })
 
 test('Regel vor der Übung und Begründung danach', async ({ page }) => {
