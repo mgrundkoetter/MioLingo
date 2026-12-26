@@ -1,0 +1,345 @@
+id: opinioni
+title: Meinungen
+subtitle: Höflich zustimmen, widersprechen und vorschlagen
+stage: 4
+
+lessons:
+  - rule:
+      id: secondo-me
+      title: Meiner Meinung nach
+      text:
+        - "*Secondo me* heißt „meiner Meinung nach“. Danach folgt ein ganz normaler Satz."
+        - "Es klappt mit jeder Person: *secondo te* heißt „deiner Meinung nach“."
+      examples:
+        - { it: Secondo me è una buona idea., de: Meiner Meinung nach ist das eine gute Idee. }
+        - { it: Secondo te?, de: Was meinst du? }
+        - { it: Hai ragione., de: Du hast recht. }
+        - { it: Non sono d'accordo., de: Ich bin nicht einverstanden. }
+      note: "*Si* heißt oft „man“: *Secondo me qui si vive bene*, „meiner Meinung nach lebt man hier gut“."
+    words:
+      - { id: lopinione, it: l'opinione, de: die Meinung }
+      - { id: lidea, it: l'idea, de: die Idee }
+      - { id: la-ragione, it: la ragione, de: "der Grund, die Vernunft" }
+      - { id: daccordo, it: d'accordo, de: einverstanden }
+      - { id: importante, it: importante, de: wichtig }
+    sentences:
+      - id: s01
+        it: Secondo me è troppo caro.
+        de: Meiner Meinung nach ist es zu teuer.
+        gap: [ me, io, mi ]
+        why: Nach *secondo* steht *me*.
+        rule: secondo-me
+      - id: s02
+        it: Secondo te chi ha ragione?
+        de: Wer hat deiner Meinung nach recht?
+        alt: [ Chi ha ragione secondo te? ]
+        gap: [ te, tu, ti ]
+        why: Nach *secondo* steht *te*.
+        rule: secondo-me
+      - id: s03
+        it: Non sono d'accordo con lui.
+        de: Ich bin nicht seiner Meinung.
+      - id: s04
+        it: È un'ottima idea!
+        de: Das ist eine hervorragende Idee!
+      - id: s05
+        it: La tua opinione è importante.
+        de: Deine Meinung ist wichtig.
+      - id: s06
+        it: Secondo noi hai ragione tu.
+        de: Unserer Meinung nach hast du recht.
+        alt: [ Secondo noi hai ragione., Secondo noi tu hai ragione. ]
+        gap: [ noi, nostro, ci ]
+        why: Nach *secondo* steht *noi*.
+        rule: secondo-me
+
+  - rule:
+      id: konditional-modal
+      title: "Höflich: potrei, dovresti"
+      text:
+        - "*Vorrei* kennst du schon lange. Genauso höflich klingen *potrei* (ich könnte) und *dovrei* (ich sollte)."
+        - Danach steht das Verb in der Grundform. Mit *dovresti* gibst du einen freundlichen Rat.
+      examples:
+        - { it: potrei, de: ich könnte }
+        - { it: potresti, de: du könntest }
+        - { it: dovrei, de: ich sollte }
+        - { it: dovresti, de: du solltest }
+        - { it: Potrebbe aiutarmi?, de: Könnten Sie mir helfen? }
+      note: "*Mi* kann auch hinten am Verb hängen: *Potresti aiutarmi?* oder *Mi potresti aiutare?*"
+    words:
+      - { id: aiutare, it: aiutare, de: helfen }
+      - { id: il-consiglio, it: il consiglio, de: der Rat }
+      - { id: spiegare, it: spiegare, de: erklären }
+      - { id: ripetere, it: ripetere, de: wiederholen }
+      - { id: il-favore, it: il favore, de: der Gefallen }
+    sentences:
+      - id: s07
+        it: Potresti aiutarmi?
+        de: Könntest du mir helfen?
+        alt: [ Mi potresti aiutare? ]
+        gap: [ Potresti, Potrei, Potrebbe ]
+        why: „Du könntest“ heißt *potresti*.
+        rule: konditional-modal
+      - id: s08
+        it: Dovresti dormire di più.
+        de: Du solltest mehr schlafen.
+        gap: [ Dovresti, Dovrei, Dovrebbe ]
+        why: „Du solltest“ heißt *dovresti*.
+        rule: konditional-modal
+      - id: s09
+        it: Potrebbe ripetere, per favore?
+        de: Könnten Sie das bitte wiederholen?
+        alt: [ "Potrebbe ripeterlo, per favore?", "Per favore, potrebbe ripetere?" ]
+        gap: [ Potrebbe, Potresti, Potrei ]
+        why: Bei „Sie“ heißt es *potrebbe*.
+        rule: konditional-modal
+      - id: s10
+        it: Grazie per il consiglio.
+        de: Danke für den Rat.
+        alt: [ Grazie del consiglio. ]
+      - id: s11
+        it: Potresti farmi un favore?
+        de: Könntest du mir einen Gefallen tun?
+        alt: [ Mi potresti fare un favore?, Mi faresti un favore? ]
+      - id: s12
+        it: Dovrei spiegare meglio il problema.
+        de: Ich sollte das Problem besser erklären.
+
+  - rule:
+      id: konditional
+      title: "Ich würde gern: mi piacerebbe"
+      text:
+        - "„Ich würde sprechen“ ist auch nur ein Wort: *parlerei*. Der Stamm kommt vom Futur, neu ist die Endung."
+        - "*Mi piacerebbe* heißt „ich würde gern“. Es klingt etwas verträumter als *vorrei*."
+      examples:
+        - { it: parlerei, de: ich würde sprechen }
+        - { it: parleresti, de: du würdest sprechen }
+        - { it: parlerebbe, de: "er, sie würde sprechen" }
+        - { it: parleremmo, de: wir würden sprechen }
+        - { it: Sarebbe bello., de: Es wäre schön. }
+      note: "*Parleremo* mit einem m heißt „wir werden“, *parleremmo* mit zwei „wir würden“."
+    words:
+      - { id: preferire, it: preferire, de: bevorzugen }
+      - { id: vivere, it: vivere, de: leben }
+      - { id: la-vita, it: la vita, de: das Leben }
+      - { id: lesperienza, it: l'esperienza, de: die Erfahrung }
+      - { id: piuttosto, it: piuttosto, de: "lieber, eher" }
+    sentences:
+      - id: s13
+        it: Mi piacerebbe vivere in Italia.
+        de: Ich würde gern in Italien leben.
+        alt: [ Vorrei vivere in Italia., Mi piacerebbe abitare in Italia. ]
+        gap: [ piacerebbe, piacerei, piace ]
+        why: „Es würde gefallen“ heißt *piacerebbe*.
+        rule: konditional
+      - id: s14
+        it: Sarebbe un'esperienza bellissima.
+        de: Es wäre eine wunderschöne Erfahrung.
+        alt: [ Sarebbe una bellissima esperienza. ]
+        gap: [ Sarebbe, Sarei, Sarà ]
+        why: „Es wäre“ heißt *sarebbe*.
+        rule: konditional
+      - id: s15
+        it: Preferirei restare qui.
+        de: Ich würde lieber hier bleiben.
+        alt: [ Preferirei rimanere qui. ]
+        gap: [ Preferirei, Preferirò, Preferirebbe ]
+        why: „Ich würde“ endet auf -rei.
+        rule: konditional
+      - id: s16
+        it: Che cosa faresti tu?
+        de: Was würdest du tun?
+        alt: [ Cosa faresti tu?, Tu cosa faresti?, Cosa faresti?, Che cosa faresti? ]
+      - id: s17
+        it: La vita in campagna è tranquilla.
+        de: Das Leben auf dem Land ist ruhig.
+      - id: s18
+        it: Andiamo piuttosto domani.
+        de: Gehen wir lieber morgen.
+
+  - rule:
+      id: credo-di-si
+      title: Ich glaube schon
+      text:
+        - „Ich glaube ja“ heißt *credo di sì*, „ich glaube nicht“ heißt *credo di no*.
+        - Genauso geht es mit *penso* und *spero*. Das *di* darf nicht fehlen.
+      examples:
+        - { it: Credo di sì., de: Ich glaube schon. }
+        - { it: Penso di no., de: Ich denke nicht. }
+        - { it: Spero di sì., de: Ich hoffe es. }
+        - { it: Dipende., de: Das kommt darauf an. }
+      note: "So gewinnst du im Gespräch Zeit: *Dipende. Credo di sì.*"
+    words:
+      - { id: credere, it: credere, de: glauben }
+      - { id: dipendere, it: dipendere, de: abhängen }
+      - { id: sicuro, it: sicuro, de: sicher }
+      - { id: forse, it: forse, de: vielleicht }
+      - { id: la-domanda, it: la domanda, de: die Frage }
+    sentences:
+      - id: s19
+        it: Credo di sì.
+        de: Ich glaube schon.
+        alt: [ Penso di sì. ]
+        gap: [ di, che, a ]
+        why: Vor *sì* und *no* steht *di*.
+        rule: credo-di-si
+      - id: s20
+        it: Penso di no, ma non sono sicuro.
+        de: Ich denke nicht, aber ich bin nicht sicher.
+        alt: [ "Penso di no, ma non sono sicura.", "Credo di no, ma non sono sicuro.", "Credo di no, ma non sono sicura." ]
+        gap: [ di, che, per ]
+        why: Vor *sì* und *no* steht *di*.
+        rule: credo-di-si
+      - id: s21
+        it: Dipende dal tempo.
+        de: Das hängt vom Wetter ab.
+      - id: s22
+        it: È una domanda difficile.
+        de: Das ist eine schwierige Frage.
+      - id: s23
+        it: Spero di no!
+        de: Ich hoffe nicht!
+        gap: [ no, non, niente ]
+        why: „Nein“ heißt *no*.
+        rule: credo-di-si
+      - id: s24
+        it: Forse hai ragione.
+        de: Vielleicht hast du recht.
+        alt: [ Hai forse ragione. ]
+
+  - rule:
+      id: penso-che
+      title: "Ich denke, dass: che sia"
+      text:
+        - "Nach *penso che* und *credo che* steht eine besondere Form. Für den Anfang reichen zwei: *sia* statt *è* und *abbia* statt *ha*."
+        - Sie zeigt, dass du etwas meinst, aber nicht sicher weißt.
+      examples:
+        - { it: Penso che sia vero., de: "Ich denke, dass es stimmt." }
+        - { it: Credo che abbia ragione., de: "Ich glaube, dass er recht hat." }
+        - { it: Secondo me è vero., de: Meiner Meinung nach stimmt es. }
+      note: Bist du unsicher, nimm *secondo me*. Danach bleibt alles normal.
+    words:
+      - { id: vero, it: vero, de: wahr }
+      - { id: giusto, it: giusto, de: richtig }
+      - { id: sbagliato, it: sbagliato, de: falsch }
+      - { id: possibile, it: possibile, de: möglich }
+      - { id: la-verita, it: la verità, de: die Wahrheit }
+    sentences:
+      - id: s25
+        it: Penso che sia giusto.
+        de: Ich denke, dass es richtig ist.
+        alt: [ Credo che sia giusto. ]
+        gap: [ sia, essere, sei ]
+        why: Nach *penso che* steht *sia*.
+        rule: penso-che
+      - id: s26
+        it: Credo che Anna abbia ragione.
+        de: Ich glaube, dass Anna recht hat.
+        alt: [ Penso che Anna abbia ragione. ]
+        gap: [ abbia, avere, hai ]
+        why: Nach *credo che* steht *abbia*.
+        rule: penso-che
+      - id: s27
+        it: Non penso che sia possibile.
+        de: Ich denke nicht, dass es möglich ist.
+        alt: [ Non credo che sia possibile., Penso che non sia possibile. ]
+        gap: [ sia, sei, essere ]
+        why: Nach *penso che* steht *sia*.
+        rule: penso-che
+      - id: s28
+        it: Voglio sapere la verità.
+        de: Ich will die Wahrheit wissen.
+      - id: s29
+        it: Non è né giusto né sbagliato.
+        de: Es ist weder richtig noch falsch.
+      - id: s30
+        it: È vero, l'ho visto anch'io.
+        de: Das stimmt, ich habe es auch gesehen.
+        alt: [ "È vero, anch'io l'ho visto.", "È vero, l'ho vista anch'io." ]
+
+dialog:
+  title: Stadt oder Land?
+  setting: Giulia überlegt, aufs Land zu ziehen, und fragt nach deiner Meinung.
+  partner: giulia
+  turns:
+    - it: Secondo te si vive meglio in città o in campagna?
+      de: Lebt man deiner Meinung nach besser in der Stadt oder auf dem Land?
+    - options:
+        - Dipende. A me piace la campagna.
+        - Dipende. A me piace la domenica.
+        - Dipende. A me fa male il piede.
+      de: Das kommt darauf an. Mir gefällt das Land.
+      why: Sie fragt nach Stadt oder Land.
+    - it: Anche a me! Mi piacerebbe avere un giardino.
+      de: Mir auch! Ich hätte gern einen Garten.
+    - options:
+        - Sarebbe bello, ma ci vuole molto lavoro.
+        - Sarebbe bello, ma è molto presto per la cena.
+        - Sarebbe bello, ma ho già preso l'autobus.
+      de: Es wäre schön, aber es ist viel Arbeit.
+      why: Du stimmst zu und nennst einen Nachteil des Gartens.
+    - it: Hai ragione. E i trasporti? In campagna ci sono pochi autobus.
+      de: Du hast recht. Und die Verkehrsmittel? Auf dem Land gibt es wenige Busse.
+    - options:
+        - Potresti comprare una bicicletta.
+        - Potresti comprare un vestito.
+        - Potresti comprare un gelato.
+      de: Du könntest ein Fahrrad kaufen.
+      why: Gegen fehlende Busse hilft ein Fahrrad.
+    - it: Buona idea! Allora, pensi che sia la scelta giusta?
+      de: Gute Idee! Also, denkst du, dass es die richtige Entscheidung ist?
+    - options:
+        - Credo di sì, ma dovresti pensarci bene.
+        - Credo di sì, ma dovresti cuocerla bene.
+        - Credo di sì, ma dovresti lavarti bene.
+      de: Ich glaube schon, aber du solltest gut darüber nachdenken.
+      why: "*Pensarci* heißt „darüber nachdenken“."
+    - it: Grazie, i tuoi consigli mi aiutano sempre.
+      de: Danke, deine Ratschläge helfen mir immer.
+    - options:
+        - Di niente!
+        - Di solito!
+        - Di notte!
+      de: Gern geschehen!
+      why: Auf einen Dank antwortest du mit *di niente*.
+
+story:
+  title: Il film più bello
+  lines:
+    - { it: Anna e Marco sono appena usciti dal cinema., de: Anna und Marco sind gerade aus dem Kino gekommen. }
+    - { it: Che film meraviglioso! Secondo me è il più bello dell'anno., de: Was für ein wunderbarer Film! Meiner Meinung nach ist es der schönste des Jahres. }
+    - { it: Non sono d'accordo. Era troppo lungo., de: Ich bin nicht einverstanden. Er war zu lang., voice: marco }
+    - { it: Ma la fine? Non ti è piaciuta?, de: Aber das Ende? Hat es dir nicht gefallen? }
+    - { it: "La fine? Sì, credo che sia bella.", de: "Das Ende? Ja, ich glaube, es ist schön.", voice: marco }
+    - { it: "Dimmi la verità: hai dormito!", de: "Sag mir die Wahrheit: Du hast geschlafen!" }
+    - { it: Forse un po'. Ma ho fatto un sogno bellissimo!, de: Vielleicht ein bisschen. Aber ich hatte einen wunderschönen Traum!, voice: marco }
+    - { it: Anna ride. La prossima volta sceglierà lui il film., de: Anna lacht. Das nächste Mal wird er den Film aussuchen. }
+  questions:
+    - q: Wie findet Anna den Film?
+      options:
+        - Wunderbar
+        - Zu lang
+        - Langweilig
+    - q: Warum weiß Marco so wenig über das Ende?
+      options:
+        - Er ist eingeschlafen.
+        - Er ist früher gegangen.
+        - Er hat telefoniert.
+    - q: Wer sucht den nächsten Film aus?
+      options:
+        - Marco
+        - Anna
+        - Beide zusammen
+
+tell:
+  title: Stadt oder Land
+  task: "Sag deine Meinung: Wo lebt man besser, in der Stadt oder auf dem Land?"
+  voice: marco
+  cues:
+    - { de: Was denkst du?, it: "Secondo me …, penso che …" }
+    - { de: Was spricht dagegen?, it: "Però …, dipende da …" }
+    - { de: Wo würdest du gern leben?, it: Mi piacerebbe vivere … }
+  lines:
+    - { it: "Secondo me si vive bene in città, perché ci sono teatri e ristoranti.", de: "Meiner Meinung nach lebt man gut in der Stadt, weil es Theater und Restaurants gibt." }
+    - { it: Però la vita in campagna è più tranquilla., de: Das Leben auf dem Land ist aber ruhiger. }
+    - { it: Mi piacerebbe vivere in un piccolo paese vicino a una grande città., de: Ich würde gern in einem kleinen Dorf in der Nähe einer großen Stadt leben. }

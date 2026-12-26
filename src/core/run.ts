@@ -1,6 +1,7 @@
-import type { Step } from './session'
+import { sceneLines } from '../content'
+import { isScene, type Step } from './session'
 
-/** Laufende Sitzung: falsch beantwortete Schritte wandern ans Ende, außer im Test. */
+/** Laufende Sitzung: falsch beantwortete Schritte kommen am Ende wieder, aber vor einem Dialog. Im Test nicht. */
 export type Run = { queue: Step[]; done: number; total: number; repeat: boolean; results: Record<string, boolean> }
 
 export const startRun = (steps: Step[], repeat = true): Run => ({ queue: steps, done: 0, total: steps.length, repeat, results: {} })
@@ -16,9 +17,9 @@ export function stepAudio(step: Step): string[] {
     case 'pairs':
       return step.items.map((i) => i.id)
     case 'dialog':
-      return step.scene.turns.map((t) => t.audioId)
     case 'story':
-      return step.scene.lines.map((l) => l.audioId)
+    case 'tell':
+      return sceneLines(step.scene).map((l) => l.audioId)
     default:
       return [step.item.id]
   }
@@ -33,9 +34,11 @@ export function advance(run: Run, results: Record<string, boolean>): Run {
   const [step, ...rest] = run.queue
   if (!step) return run
   const again = run.repeat && step.type !== 'pairs' && Object.values(results).includes(false)
+  const scenes = rest.filter(isScene)
+  const exercises = rest.filter((s) => !isScene(s))
   return {
     ...run,
-    queue: again ? [...rest, step] : rest,
+    queue: again ? [...exercises, step, ...scenes] : rest,
     done: run.done + (again ? 0 : 1),
     results: { ...results, ...run.results },
   }

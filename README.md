@@ -20,6 +20,7 @@ Tippe auf „Sitzung starten“, den Rest stellt die App zusammen. Zuerst kommen
 - **Abwechslung:** Du ordnest Paare zu, baust Sätze, füllst Lücken, schreibst nach Gehör und sprichst nach.
 - **Deine Aussprache:** Du kannst dich aufnehmen und mit dem Original vergleichen. Die Aufnahme bleibt auf deinem Gerät.
 - **Dialoge und Geschichten:** In jeder Einheit führst du ein kleines Gespräch und hörst eine Geschichte.
+- **Erzähl selbst:** Ab Stufe 3 erzählst du frei, zum Beispiel von deinem Wochenende. Stichpunkte helfen dir, danach hörst du ein Beispiel.
 
 Mit jeder Lektion bemalst du eine Fliese. So entsteht nach und nach deine eigene Wand im Stil italienischer Majolika. Wenn du mal einen Tag auslässt, geht deine Serie nicht verloren.
 
@@ -29,6 +30,8 @@ Mit jeder Lektion bemalst du eine Fliese. So entsteht nach und nach deine eigene
 |---|---|
 | 1, Auffrischen | Kennenlernen; In der Bar; Familie; Zahlen und Uhrzeit; Freizeit und Hobbys; Essen und Kochen; Kleidung und Farben; Wetter und Jahreszeiten |
 | 2, Alltag | Einkaufen und Restaurant; Wohnen und Tagesablauf; Wege, Bahn und Hotel |
+| 3, Erzählen | Das Wochenende; Von Reisen erzählen; Arbeit und Kollegen; Gesundheit |
+| 4, Vertiefen | Erinnerungen; Pläne; Meinungen |
 
 Du kannst schon etwas Italienisch? Öffne eine Einheit und tippe auf „Kann ich schon“. Nach einem kurzen Test darfst du sie überspringen.
 
@@ -77,7 +80,7 @@ Jede Einheit ist eine Datei in `content/units/`. Nach einer Änderung an italien
 
 Jede Lektion beginnt mit genau einer Regel (`rule`), die auf den vorigen aufbaut. Sie erscheint nach den neuen Wörtern und vor den Sätzen.
 
-Am Ende der Datei stehen ein Dialog (`dialog`) und eine Hörgeschichte (`story`). Bei Antworten und Fragen ist immer die erste Option richtig, die App mischt sie.
+Am Ende der Datei stehen ein Dialog (`dialog`) und eine Hörgeschichte (`story`), ab Stufe 3 auch eine Sprechaufgabe (`tell`). Bei Antworten und Fragen ist immer die erste Option richtig, die App mischt sie.
 
 ## Dank
 

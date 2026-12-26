@@ -21,12 +21,13 @@ Pushing to `main` deploys once the `check` and `e2e` jobs pass.
 - `src/platform/` wraps browser APIs (audio, localStorage, share).
 - `src/ui/` is React. Units and settings are hash routes; a running session is state in `App.tsx`.
 
-A session flows through three modules. `session.ts` turns content and progress into a list of `Step`s, `run.ts` tracks the queue and requeues wrong answers, and `srs.ts` moves an item's review date. Only the first attempt per item and session counts. Dialogs and stories are ungraded scenes, stored under `lessons` as `unit/dialog` and `unit/story`. The skip test runs without requeueing and only changes review dates when passed (`skipUnit`). Adding an exercise means a new `Step` variant, a case in `sentenceSteps`, and a component in `src/ui/steps/`.
+A session flows through three modules. `session.ts` turns content and progress into a list of `Step`s, `run.ts` tracks the queue and requeues wrong answers, and `srs.ts` moves an item's review date. Only the first attempt per item and session counts. Dialogs, stories and free speaking tasks are ungraded scenes, stored under `lessons` as `unit/dialog`, `unit/story` and `unit/tell`. The skip test runs without requeueing and only changes review dates when passed (`skipUnit`), and only for tested items. Adding an exercise means a new `Step` variant, a case in `sentenceSteps`, and a component in `src/ui/steps/`.
 
 ## Constraints
 
 - Each lesson teaches exactly one grammar rule in plain German, short enough to read in about 20 seconds, and rules build on each other. Sentences may only link to rules already taught; the content test enforces this. Every gap needs a `why`.
-- In gaps, dialogs and story questions the first option is the right one. Dialog and story clips are named by position (`unit.dialog-3`).
+- In gaps, dialogs and story questions the first option is the right one. Dialog and story clips are named by position (`unit.dialog-3`). Units from stage 3 on need a `tell` task.
+- Sentences with *sono andato* and the like also accept the feminine form in `alt`, and dialog answers do not assume the learner's gender.
 - Item ids (`unit.item`) are keys in the user's saved progress and names of audio files. Never rename or reuse them; editing the text is fine.
 - The saved format is `version: 1` in `src/core/progress.ts`. Changing it needs a migration, because backups and devices hold old data.
 - The two voices are synthetic, `tools/audio/voices/` holds their reference clips. `clips.mjs` picks the voice from the item id.

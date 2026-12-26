@@ -1,4 +1,4 @@
-import { lessonItems, unitItems, type Dialog, type Item, type Lesson, type Scene, type Story, type Unit } from '../content'
+import { lessonItems, unitItems, unitScenes, type Dialog, type Item, type Lesson, type Scene, type Story, type Tell, type Unit } from '../content'
 import { tokens } from './answer'
 import type { Rule } from '../content/schema'
 import type { Day } from './dates'
@@ -16,6 +16,9 @@ export type Step =
   | { type: 'speak'; item: Item; recall: boolean }
   | { type: 'dialog'; scene: Dialog }
   | { type: 'story'; scene: Story }
+  | { type: 'tell'; scene: Tell }
+
+export const isScene = (step: Step) => 'scene' in step
 
 export type SessionMode =
   | { kind: 'daily' }
@@ -24,10 +27,11 @@ export type SessionMode =
   | { kind: 'scene'; sceneId: string }
   | { kind: 'test'; unitId: string }
 
-export type Session = { steps: Step[]; lesson?: Lesson; scene?: Scene; test?: Unit }
+/** `isNew` gilt für eine Lektion, die noch keine Fliese hat. */
+export type Session = { steps: Step[]; lesson?: Lesson; isNew?: boolean; scene?: Scene; test?: Unit }
 
-const REVIEWS_WITH_LESSON = 8
-const REVIEWS_ONLY = 12
+const REVIEWS_WITH_LESSON = 14
+const REVIEWS_ONLY = 20
 const PAIRS = 5
 
 /** Ab diesem Rückstand gibt es erst wieder Neues, wenn aufgeholt ist. */
@@ -57,16 +61,20 @@ export function unitsToKeep(units: Unit[], progress: Progress): Unit[] {
 export const nextLesson = (units: Unit[], progress: Progress): Lesson | undefined =>
   units.flatMap((u) => u.lessons).find((l) => !progress.lessons[l.id])
 
-/** Der Dialog kommt nach der dritten Lektion einer Einheit, die Geschichte nach der letzten. */
+/** Der Dialog kommt nach der dritten Lektion einer Einheit, alles andere nach der letzten. */
 export function openScenes(unit: Unit, progress: Progress): Scene[] {
   const done = unit.lessons.filter((l) => progress.lessons[l.id]).length
-  return [...(done >= 3 ? [unit.dialog] : []), ...(done === unit.lessons.length ? [unit.story] : [])]
+  return unitScenes(unit).filter((s) => done >= (s.kind === 'dialog' ? 3 : unit.lessons.length))
 }
 
+/** Die neueste Einheit zuerst, damit Szenen übersprungener Einheiten die aktuellen nicht aufhalten. */
 export const nextScene = (units: Unit[], progress: Progress): Scene | undefined =>
-  units.flatMap((u) => openScenes(u, progress)).find((s) => !progress.lessons[s.id])
+  units.toReversed().flatMap((u) => openScenes(u, progress)).find((s) => !progress.lessons[s.id])
 
-const sceneStep = (scene: Scene): Step => (scene.kind === 'dialog' ? { type: 'dialog', scene } : { type: 'story', scene })
+function sceneStep(scene: Scene): Step {
+  if (scene.kind === 'dialog') return { type: 'dialog', scene }
+  return scene.kind === 'story' ? { type: 'story', scene } : { type: 'tell', scene }
+}
 
 /** Kleinschreibung am Satzanfang, damit die Kachel nicht verrät, wo sie hingehört. */
 function answerTiles(item: Item): string[] {
@@ -91,13 +99,13 @@ const ROTATION = ['tiles', 'listen', 'gap', 'speak'] as const
 /**
  * Wechselt die Übungstypen ab. Passt der nächste Typ nicht, weil der Satz keine
  * Lücke hat, rückt der übernächste vor und die Lücke kommt beim nächsten Satz.
- * Spätestens der letzte Satz mit Lücke wird zur Lückenübung.
+ * In Lektionen wird spätestens der letzte Satz mit Lücke zur Lückenübung.
  */
-function sentenceSteps(sentences: Item[], offset: number, levelOf: (i: Item) => number, unitOf: (i: Item) => Unit, rng: Rng): Step[] {
+function sentenceSteps(sentences: Item[], offset: number, levelOf: (i: Item) => number, unitOf: (i: Item) => Unit, rng: Rng, isLesson = false): Step[] {
   const queue = sentences.concat(sentences).map((_, i) => ROTATION[(i + offset) % ROTATION.length]!)
 
   const lastGap = sentences.findLastIndex((s) => s.gap)
-  let gapUsed = false
+  let gapUsed = !isLesson
 
   return sentences.map((item, i): Step => {
     const needsGap = i === lastGap && !gapUsed
@@ -148,7 +156,7 @@ export function buildSession(units: Unit[], progress: Progress, today: Day, mode
     return { steps: test ? testSteps(test, rng) : [], test }
   }
   if (mode.kind === 'scene') {
-    const scene = units.flatMap((u): Scene[] => [u.dialog, u.story]).find((s) => s.id === mode.sceneId)
+    const scene = units.flatMap(unitScenes).find((s) => s.id === mode.sceneId)
     return { steps: scene ? [sceneStep(scene)] : [], scene }
   }
 
@@ -185,12 +193,12 @@ export function buildSession(units: Unit[], progress: Progress, today: Day, mode
       { type: 'intro', items: lesson.words },
       { type: 'pairs', items: lesson.words, graded: lesson.words.map((w) => w.id) },
       { type: 'explain', rule: lesson.rule },
-      ...sentenceSteps(lesson.sentences, 0, levelOf, unitOf, rng),
+      ...sentenceSteps(lesson.sentences, 0, levelOf, unitOf, rng, true),
     )
   }
 
   const scene = mode.kind === 'daily' && due.length < BACKLOG ? nextScene(units, progress) : undefined
   if (scene) steps.push(sceneStep(scene))
 
-  return { steps, lesson, scene }
+  return { steps, lesson, isNew: lesson && !progress.lessons[lesson.id], scene }
 }

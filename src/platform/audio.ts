@@ -47,7 +47,7 @@ export async function keepAudio(itemIds: string[]) {
 
   const present = new Set(stored.map((r) => r.url))
   const missing = itemIds.filter((id) => !present.has(new URL(urlOf(id), location.href).href))
-  for (let i = 0; i < missing.length; i += 6) await Promise.all(missing.slice(i, i + 6).map(fetchAudio))
+  for (let i = 0; i < missing.length; i += 6) await Promise.allSettled(missing.slice(i, i + 6).map(fetchAudio))
 }
 
 export function unlockAudio() {
@@ -77,20 +77,24 @@ export const playAudio = (itemId: string, slow = false) => play(source(itemId), 
 
 export const playRecording = (url: string) => play(url)
 
-/** Spielt mehrere Aufnahmen nacheinander. Bricht ab, sobald etwas anderes startet. */
-async function playInOrder(urls: (() => string | Promise<string>)[], onStart?: (index: number) => void) {
+export type Playback = 'done' | 'stopped' | 'failed'
+
+/** Spielt mehrere Aufnahmen nacheinander. Bricht ab, sobald etwas anderes startet oder der Ton fehlt. */
+async function playInOrder(urls: (() => string | Promise<string>)[], onStart?: (index: number) => void): Promise<Playback> {
   for (const [i, url] of urls.entries()) {
     onStart?.(i)
     const request = latest + 1
     const audible = await play(url())
-    if (request !== latest) return
-    if (audible && !player.paused) {
+    if (request !== latest) return 'stopped'
+    if (!audible) return 'failed'
+    if (!player.paused) {
       await new Promise((resolve) => {
         for (const event of ['ended', 'pause', 'emptied']) player.addEventListener(event, resolve, { once: true })
       })
     }
-    if (request !== latest || (audible && !player.ended)) return
+    if (request !== latest || !player.ended) return 'stopped'
   }
+  return 'done'
 }
 
 export const playSequence = (itemIds: string[], onStart?: (index: number) => void) =>

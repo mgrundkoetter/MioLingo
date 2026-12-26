@@ -1,4 +1,4 @@
-import type { Scene, Unit } from '../content'
+import { unitScenes, type Scene, type Unit } from '../content'
 import type { Progress } from '../core/progress'
 import { openScenes, type SessionMode } from '../core/session'
 import { LessonTile, Panel } from './Maiolica'
@@ -7,7 +7,7 @@ import { BackLink } from './controls'
 
 type Props = { unit: Unit; progress: Progress; onStart: (mode: SessionMode) => void }
 
-const sceneKind = (scene: Scene) => (scene.kind === 'dialog' ? 'Dialog' : 'Hörgeschichte')
+const SCENE_NAMES: Record<Scene['kind'], string> = { dialog: 'Dialog', story: 'Hörgeschichte', tell: 'Erzähl selbst' }
 
 export function UnitView({ unit, progress, onStart }: Props) {
   const open = openScenes(unit, progress)
@@ -61,11 +61,11 @@ export function UnitView({ unit, progress, onStart }: Props) {
       <section>
         <h2>Anwenden</h2>
         <ul className="rows">
-          {[unit.dialog, unit.story].map((scene) => (
+          {unitScenes(unit).map((scene) => (
             <li key={scene.id}>
               <button disabled={!open.includes(scene)} onClick={() => onStart({ kind: 'scene', sceneId: scene.id })}>
                 <span>
-                  <span className="strong">{sceneKind(scene)}</span>
+                  <span className="strong">{SCENE_NAMES[scene.kind]}</span>
                   {progress.lessons[scene.id] && <span className="small"> geschafft</span>}
                 </span>
                 <span className="small">

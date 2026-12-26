@@ -201,8 +201,8 @@ test('alles Nötige liegt für die Nutzung ohne Internet bereit', async ({ page 
   await expect.poll(async () => (await cached()).filter((path) => path.endsWith('.mp3')).length, { timeout: 15_000 }).toBe(clips.length)
 })
 
-test('eigene Aufnahme beim Nachsprechen', async ({ page }) => {
-  await page.addInitScript(() => {
+const fakeMicrophone = (page: Page) =>
+  page.addInitScript(() => {
     const track = { stop: () => document.documentElement.setAttribute('data-mic', 'aus') }
     Object.defineProperty(navigator, 'mediaDevices', { value: { getUserMedia: async () => ({ getTracks: () => [track] }) } })
     class FakeRecorder {
@@ -221,6 +221,9 @@ test('eigene Aufnahme beim Nachsprechen', async ({ page }) => {
     }
     Object.assign(window, { MediaRecorder: FakeRecorder })
   })
+
+test('eigene Aufnahme beim Nachsprechen', async ({ page }) => {
+  await fakeMicrophone(page)
   await page.goto('')
   await button(page, 'Sitzung starten').click()
   while ((await page.locator('h1').textContent()) !== 'Hör zu und sprich nach') await solveStep(page)
@@ -297,7 +300,7 @@ test('Dialog mit falscher und richtigen Antworten', async ({ page }) => {
 
   const choices = units.find((u) => u.id === 'al-bar')!.dialog.turns.flatMap((t) => ('options' in t ? [t.options] : []))
   await button(page, choices[0]![1]!).click()
-  await expect(page.getByText('Das passt hier nicht')).toBeVisible()
+  await expect(page.getByText('passt hier nicht')).toBeVisible()
   await expect(button(page, choices[0]![1]!)).toBeDisabled()
   for (const [right] of choices) {
     await button(page, right!).click()
@@ -362,4 +365,58 @@ test('freie Übersetzung lässt sich selbst als richtig werten', async ({ page }
   await button(page, 'Prüfen').click()
   await button(page, 'Meine Antwort war auch richtig').click()
   await expect(page.getByText('1 von 1 Wörtern und Sätzen')).toBeVisible()
+})
+
+test('frei erzählen, sich anhören und das Beispiel vergleichen', async ({ page }) => {
+  await fakeMicrophone(page)
+  await seedWith(page, finishedUnit('weekend'))
+  await page.goto('#/einheit/weekend')
+  await page.getByRole('button', { name: /Erzähl selbst/ }).click()
+  const { cues, lines } = units.find((u) => u.id === 'weekend')!.tell!
+
+  await button(page, 'Satzanfänge zeigen').click()
+  await expect(page.getByText(cues[0]!.it)).toBeVisible()
+  await button(page, 'Aufnehmen').click()
+  await expect(button(page, 'Beispiel anhören')).toBeDisabled()
+  await button(page, 'Aufnahme beenden').click()
+  await expect(button(page, 'Meine Aufnahme')).toBeVisible()
+  await button(page, 'Beispiel anhören').click()
+  await expect(page.getByText(lines[0]!.it)).toBeVisible()
+  await button(page, 'Fertig').click()
+  await expect(page.getByText('frei auf Italienisch erzählt')).toBeVisible()
+  await button(page, 'Fertig').click()
+  await expect(page.getByRole('button', { name: /Erzähl selbst geschafft/ })).toBeVisible()
+})
+
+test('frei erzählen geht auch ohne Mikrofon', async ({ page }) => {
+  await page.addInitScript(() => Reflect.deleteProperty(window, 'MediaRecorder'))
+  await seedWith(page, finishedUnit('weekend'))
+  await page.goto('#/einheit/weekend')
+  await page.getByRole('button', { name: /Erzähl selbst/ }).click()
+  await expect(button(page, 'Aufnehmen')).toHaveCount(0)
+  await button(page, 'Beispiel anhören').click()
+  await button(page, 'Fertig').click()
+  await expect(page.getByText('frei auf Italienisch erzählt')).toBeVisible()
+})
+
+test('Abbruch im Dialog behält die geschaffte Lektion', async ({ page }) => {
+  await seedWith(page, { ...stored, cards: {}, lessons: { 'al-bar/1': '2020-01-01', 'al-bar/2': '2020-01-01', 'al-bar/3': '2020-01-01' } })
+  await page.goto('')
+  await button(page, 'Sitzung starten').click()
+  const title = units.find((u) => u.id === 'al-bar')!.dialog.title
+  while ((await page.locator('h1').textContent()) !== title) await solveStep(page)
+  await button(page, 'Beenden').click()
+  const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('miolingo.progress')!))
+  expect(Object.keys(saved.lessons)).toContain('conoscersi/1')
+  expect(saved.days).toHaveLength(2)
+})
+
+test('fehlender Ton wird in der Hörgeschichte gemeldet', async ({ page }) => {
+  await page.route('**/*.mp3*', (route) => route.abort())
+  await seedWith(page, finishedUnit('al-bar'))
+  await page.goto('#/einheit/al-bar')
+  await page.getByRole('button', { name: /Hörgeschichte/ }).click()
+  await button(page, 'Geschichte anhören').click()
+  await expect(page.getByRole('alert')).toBeVisible()
+  await expect(button(page, 'Zu den Fragen')).toBeDisabled()
 })

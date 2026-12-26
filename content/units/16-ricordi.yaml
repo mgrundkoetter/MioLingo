@@ -1,0 +1,350 @@
+id: ricordi
+title: Erinnerungen
+subtitle: Von früher erzählen und beschreiben
+stage: 4
+
+lessons:
+  - rule:
+      id: imperfekt
+      title: "Wie es früher war: parlavo"
+      text:
+        - Für Zustände und Gewohnheiten von früher gibt es eine eigene Zeit, das Imperfekt. Du erkennst es am -v-.
+        - "Der Vokal der Grundform bleibt: *parlavo, leggevo, dormivo*."
+      examples:
+        - { it: parlavo, de: ich sprach }
+        - { it: parlavi, de: du sprachst }
+        - { it: parlava, de: "er, sie sprach" }
+        - { it: parlavamo, de: wir sprachen }
+        - { it: parlavate, de: ihr spracht }
+        - { it: parlavano, de: sie sprachen }
+      note: "Die Endungen sind für alle drei Gruppen gleich: -vo, -vi, -va, -vamo, -vate, -vano."
+    words:
+      - { id: il-ricordo, it: il ricordo, de: die Erinnerung }
+      - { id: la-scuola, it: la scuola, de: die Schule }
+      - { id: la-campagna, it: la campagna, de: das Land (nicht Stadt) }
+      - { id: linfanzia, it: l'infanzia, de: die Kindheit }
+      - { id: il-maestro, it: il maestro, de: der Grundschullehrer }
+    sentences:
+      - id: s01
+        it: Abitavamo in campagna.
+        de: Wir wohnten auf dem Land.
+        alt: [ Vivevamo in campagna. ]
+        gap: [ Abitavamo, Abitavano, Abitavo ]
+        why: Bei „wir“ endet das Imperfekt auf -vamo.
+        rule: imperfekt
+      - id: s02
+        it: Mio nonno leggeva molto.
+        de: Mein Großvater las viel.
+        alt: [ Mio nonno leggeva tanto. ]
+        gap: [ leggeva, leggevo, leggevano ]
+        why: Bei „er“ endet das Imperfekt auf -va.
+        rule: imperfekt
+      - id: s03
+        it: Dormivo sempre fino a tardi.
+        de: Ich schlief immer lange.
+        alt: [ Dormivo sempre a lungo. ]
+        gap: [ Dormivo, Dormiva, Dormivi ]
+        why: Bei „ich“ endet das Imperfekt auf -vo.
+        rule: imperfekt
+      - id: s04
+        it: Il maestro parlava piano.
+        de: Der Lehrer sprach leise.
+        alt: [ Il professore parlava piano. ]
+      - id: s05
+        it: Che bel ricordo!
+        de: Was für eine schöne Erinnerung!
+      - id: s06
+        it: Andavo a scuola in bicicletta.
+        de: Ich fuhr mit dem Fahrrad zur Schule.
+        alt: [ Andavo a scuola in bici., Andavo in bicicletta a scuola., Andavo in bici a scuola. ]
+
+  - rule:
+      id: ero-facevo
+      title: "Ich war, ich machte: ero, facevo"
+      text:
+        - "*Essere* ist auch im Imperfekt unregelmäßig: *ero* heißt „ich war“."
+        - "*Fare* und *bere* bekommen einen längeren Stamm: *facevo, bevevo*. Die Endungen sind die normalen."
+      examples:
+        - { it: ero, de: ich war }
+        - { it: eri, de: du warst }
+        - { it: era, de: "er, sie war" }
+        - { it: eravamo, de: wir waren }
+        - { it: eravate, de: ihr wart }
+        - { it: erano, de: sie waren }
+        - { it: facevo, de: ich machte }
+        - { it: bevevo, de: ich trank }
+      note: "*Avere* ist regelmäßig: *avevo, avevi, aveva*."
+    words:
+      - { id: timido, it: timido, de: schüchtern }
+      - { id: il-gioco, it: il gioco, de: das Spiel }
+      - { id: ricco, it: ricco, de: reich }
+      - { id: povero, it: povero, de: arm }
+      - { id: la-nostalgia, it: la nostalgia, de: die Sehnsucht }
+    sentences:
+      - id: s07
+        it: Ero molto timido.
+        de: Ich war sehr schüchtern.
+        alt: [ Ero molto timida. ]
+        gap: [ Ero, Era, Eri ]
+        why: „Ich war“ heißt *ero*.
+        rule: ero-facevo
+      - id: s08
+        it: I miei nonni erano poveri.
+        de: Meine Großeltern waren arm.
+        gap: [ erano, eravamo, era ]
+        why: „Sie waren“ heißt *erano*.
+        rule: ero-facevo
+      - id: s09
+        it: Cosa facevi la domenica?
+        de: Was hast du sonntags gemacht?
+        alt: [ Che cosa facevi la domenica?, La domenica cosa facevi?, Che facevi la domenica? ]
+        gap: [ facevi, favi, facevo ]
+        why: "*Fare* hat im Imperfekt den Stamm *face-*."
+        rule: ero-facevo
+      - id: s10
+        it: Avevamo un cane nero.
+        de: Wir hatten einen schwarzen Hund.
+      - id: s11
+        it: Era il mio gioco preferito.
+        de: Es war mein Lieblingsspiel.
+      - id: s12
+        it: Ho nostalgia del mare.
+        de: Ich habe Sehnsucht nach dem Meer.
+
+  - rule:
+      id: c-era
+      title: "Es gab: c'era und c'erano"
+      text:
+        - Aus *c'è* wird *c'era*, aus *ci sono* wird *c'erano*. Damit beschreibst du, was früher da war.
+        - Mit *non … più* sagst du, dass es das nicht mehr gibt.
+      examples:
+        - { it: C'era un cinema., de: Es gab ein Kino. }
+        - { it: C'erano molti bambini., de: Es gab viele Kinder. }
+        - { it: Non c'è più., de: Es ist nicht mehr da. }
+      note: "Märchen beginnen so: *C'era una volta …*, „Es war einmal …“."
+    words:
+      - { id: lalbero, it: l'albero, de: der Baum }
+      - { id: il-negozio, it: il negozio, de: das Geschäft }
+      - { id: il-fiume, it: il fiume, de: der Fluss }
+      - { id: il-ponte, it: il ponte, de: die Brücke }
+      - { id: la-fabbrica, it: la fabbrica, de: die Fabrik }
+    sentences:
+      - id: s13
+        it: Qui c'era un negozio.
+        de: Hier gab es ein Geschäft.
+        alt: [ C'era un negozio qui. ]
+        gap: [ c'era, c'erano, era ]
+        why: Es war ein Geschäft, also *c'era*.
+        rule: c-era
+      - id: s14
+        it: C'erano molti alberi.
+        de: Es gab viele Bäume.
+        alt: [ C'erano tanti alberi. ]
+        gap: [ C'erano, C'era, Erano ]
+        why: Bäume sind mehrere, also *c'erano*.
+        rule: c-era
+      - id: s15
+        it: La fabbrica non c'è più.
+        de: Die Fabrik gibt es nicht mehr.
+      - id: s16
+        it: Nel fiume c'erano ancora i pesci.
+        de: Im Fluss gab es noch Fische.
+        alt: [ Nel fiume c'erano ancora pesci., Nel fiume c'erano ancora dei pesci. ]
+        gap: [ c'erano, c'era, erano ]
+        why: Die Fische sind mehrere, also *c'erano*.
+        rule: c-era
+      - id: s17
+        it: Il ponte è molto antico.
+        de: Die Brücke ist sehr alt.
+        alt: [ Il ponte è molto vecchio. ]
+      - id: s18
+        it: C'era una volta un re.
+        de: Es war einmal ein König.
+
+  - rule:
+      id: gewohnheit
+      title: "Früher immer: di solito, da bambino"
+      text:
+        - Für alles, was früher regelmäßig geschah, steht das Imperfekt. Oft helfen Wörter wie *di solito* (normalerweise) oder *sempre*.
+        - "*Da bambino* heißt „als Kind“. Eine Frau sagt *da bambina*."
+      examples:
+        - { it: Da bambina giocavo a calcio., de: Als Kind spielte ich Fußball. }
+        - { it: Di solito mangiavamo alle otto., de: Normalerweise aßen wir um acht. }
+        - { it: Ogni estate andavamo al mare., de: Jeden Sommer fuhren wir ans Meer. }
+      note: "Als Probe hilft „früher immer“: Passt es in den Satz, nimm das Imperfekt."
+    words:
+      - { id: di-solito, it: di solito, de: normalerweise }
+      - { id: una-volta, it: una volta, de: "einmal, früher" }
+      - { id: litigare, it: litigare, de: streiten }
+      - { id: ridere, it: ridere, de: lachen }
+      - { id: raccontare, it: raccontare, de: erzählen }
+    sentences:
+      - id: s19
+        it: Da bambino avevo un gatto.
+        de: Als Kind hatte ich eine Katze.
+        alt: [ Da bambina avevo un gatto., Da piccolo avevo un gatto., Da piccola avevo un gatto. ]
+        gap: [ Da, Come, Di ]
+        why: „Als Kind“ heißt *da bambino*.
+        rule: gewohnheit
+      - id: s20
+        it: Di solito mangiavamo insieme.
+        de: Normalerweise aßen wir zusammen.
+        alt: [ Mangiavamo di solito insieme. ]
+        gap: [ mangiavamo, mangiavano, mangiavo ]
+        why: Bei „wir“ endet das Imperfekt auf -vamo.
+        rule: imperfekt
+      - id: s21
+        it: La nonna raccontava sempre storie.
+        de: Die Oma erzählte immer Geschichten.
+        alt: [ La nonna raccontava sempre delle storie. ]
+        gap: [ raccontava, raccontavo, raccontavano ]
+        why: Bei „sie“ in der Einzahl endet das Imperfekt auf -va.
+        rule: imperfekt
+      - id: s22
+        it: Mio fratello ed io litigavamo spesso.
+        de: Mein Bruder und ich stritten oft.
+        alt: [ Io e mio fratello litigavamo spesso., Mio fratello e io litigavamo spesso. ]
+      - id: s23
+        it: Una volta vivevamo senza telefono.
+        de: Früher lebten wir ohne Telefon.
+        alt: [ Prima vivevamo senza telefono. ]
+      - id: s24
+        it: Abbiamo riso tutta la sera.
+        de: Wir haben den ganzen Abend gelacht.
+
+  - rule:
+      id: imperfekt-perfekt
+      title: Hintergrund oder Ereignis
+      text:
+        - "Das Imperfekt malt den Hintergrund, das Perfekt erzählt, was dann passiert ist: *Dormivo quando hai telefonato.*"
+        - "*Mentre* heißt „während“. Danach steht das Imperfekt."
+      examples:
+        - { it: Leggevo quando è arrivato Marco., de: "Ich las gerade, als Marco kam." }
+        - { it: "Mentre mangiavamo, ha suonato il telefono.", de: "Während wir aßen, klingelte das Telefon." }
+        - { it: "Pioveva, quindi siamo restati a casa.", de: "Es regnete, also sind wir zu Hause geblieben." }
+      note: "Stell dir einen Film vor: Imperfekt ist die Kulisse, Perfekt ist die Handlung."
+    words:
+      - { id: mentre, it: mentre, de: während }
+      - { id: succedere, it: succedere, de: passieren }
+      - { id: allimprovviso, it: all'improvviso, de: plötzlich }
+      - { id: il-telefono, it: il telefono, de: das Telefon }
+      - { id: cadere, it: cadere, de: fallen }
+    sentences:
+      - id: s25
+        it: Dormivo quando hai telefonato.
+        de: Ich schlief, als du angerufen hast.
+        alt: [ Dormivo quando hai chiamato., Stavo dormendo quando hai telefonato., Stavo dormendo quando hai chiamato., Dormivo quando mi hai chiamato., Dormivo quando mi hai telefonato. ]
+        gap: [ Dormivo, Dormo, Dormire ]
+        why: Der Schlaf ist der Hintergrund, also Imperfekt.
+        rule: imperfekt-perfekt
+      - id: s26
+        it: Mentre cucinavo, è arrivata mia sorella.
+        de: Während ich kochte, kam meine Schwester.
+        alt: [ "Mentre cucinavo, mia sorella è arrivata.", Mentre cucinavo è venuta mia sorella. ]
+        gap: [ cucinavo, cucino, cucinato ]
+        why: Nach *mentre* steht das Imperfekt.
+        rule: imperfekt-perfekt
+      - id: s27
+        it: Che cosa è successo?
+        de: Was ist passiert?
+        alt: [ Cosa è successo?, Cos'è successo?, Che è successo? ]
+      - id: s28
+        it: All'improvviso è caduto un albero.
+        de: Plötzlich ist ein Baum umgefallen.
+        alt: [ All'improvviso un albero è caduto., È caduto un albero all'improvviso. ]
+      - id: s29
+        it: Pioveva, quindi abbiamo preso un taxi.
+        de: Es regnete, also nahmen wir ein Taxi.
+        gap: [ abbiamo, avevamo, eravamo ]
+        why: Ein einzelnes Ereignis steht im Perfekt.
+        rule: imperfekt-perfekt
+      - id: s30
+        it: Il telefono non funzionava.
+        de: Das Telefon funktionierte nicht.
+
+dialog:
+  title: Ein altes Foto
+  setting: Du zeigst Giulia ein Foto aus deiner Kindheit.
+  partner: giulia
+  turns:
+    - it: Che bella foto! Chi è questa persona con il cappello?
+      de: Was für ein schönes Foto! Wer ist diese Person mit dem Hut?
+    - options:
+        - È mio nonno. Era molto simpatico.
+        - È mio nonno. Era un negozio nuovo.
+        - È mio nonno. C'era una fabbrica.
+      de: Das ist mein Großvater. Er war sehr nett.
+      why: Wie jemand war, beschreibst du mit *era*.
+    - it: E dove abitavate?
+      de: Und wo habt ihr gewohnt?
+    - options:
+        - Abitavamo in campagna.
+        - Abitiamo al terzo piano.
+        - Abiteranno in città.
+      de: Wir wohnten auf dem Land.
+      why: Sie fragt nach früher, also *abitavamo*.
+    - it: Che cosa facevi tutto il giorno?
+      de: Was hast du den ganzen Tag gemacht?
+    - options:
+        - Giocavo vicino al fiume.
+        - Gioco domani pomeriggio.
+        - Giocate a carte con noi?
+      de: Ich spielte am Fluss.
+      why: Eine Gewohnheit von früher steht im Imperfekt.
+    - it: Sembra bellissimo. E la casa c'è ancora?
+      de: Das klingt wunderschön. Und steht das Haus noch?
+    - options:
+        - No, purtroppo non c'è più.
+        - No, purtroppo non piove più.
+        - No, purtroppo non ho più fame.
+      de: Nein, leider gibt es das nicht mehr.
+      why: "*Non c'è più* heißt „ist nicht mehr da“."
+    - it: Che peccato! Ma i ricordi restano.
+      de: Wie schade! Aber die Erinnerungen bleiben.
+    - options:
+        - Sì, è vero.
+        - Sì, è verde.
+        - Sì, è venerdì.
+      de: Ja, das stimmt.
+      why: "*È vero* heißt „das ist wahr“."
+
+story:
+  title: La bicicletta blu
+  lines:
+    - { it: Da bambino Carlo aveva una bicicletta blu., de: Als Kind hatte Carlo ein blaues Fahrrad. }
+    - { it: Ogni giorno andava al fiume con il suo cane., de: Jeden Tag fuhr er mit seinem Hund zum Fluss. }
+    - { it: "Un giorno, mentre nuotava, la bicicletta è sparita.", de: "Eines Tages, während er schwamm, ist das Fahrrad verschwunden." }
+    - { it: Carlo era molto triste., de: Carlo war sehr traurig. }
+    - { it: "Trent'anni dopo, a un mercato, ha visto una bicicletta blu.", de: Dreißig Jahre später hat er auf einem Markt ein blaues Fahrrad gesehen. }
+    - { it: "Scusi, dove l'ha trovata?", de: "Entschuldigen Sie, wo haben Sie es gefunden?", voice: marco }
+    - { it: Nel fiume! Era lì sotto da tanti anni., de: Im Fluss! Es lag seit vielen Jahren dort unten. }
+    - { it: Allora non l'ha rubata nessuno. È stato il mio cane!, de: Dann hat es niemand gestohlen. Es war mein Hund!, voice: marco }
+  questions:
+    - q: Was machte Carlo, als das Fahrrad verschwand?
+      options:
+        - Er schwamm.
+        - Er schlief.
+        - Er aß ein Eis.
+    - q: Wo hat er das Fahrrad wiedergesehen?
+      options:
+        - Auf einem Markt
+        - In der Schule
+        - In einem Geschäft
+    - q: Wer war schuld?
+      options:
+        - Der Hund
+        - Ein Dieb
+        - Sein Bruder
+
+tell:
+  title: Als ich klein war
+  task: Erzähl, wie es war, als du klein warst.
+  voice: marco
+  cues:
+    - { de: Wo hast du gewohnt?, it: "Abitavo a …, in …" }
+    - { de: Was hast du gern gemacht?, it: Da bambino / bambina giocavo … }
+    - { de: Was ist einmal passiert?, it: "Una volta è successo …, ho …" }
+  lines:
+    - { it: Da bambino abitavo in un piccolo paese., de: Als Kind wohnte ich in einem kleinen Dorf. }
+    - { it: Ogni pomeriggio giocavo a calcio con mio fratello., de: Jeden Nachmittag spielte ich mit meinem Bruder Fußball. }
+    - { it: "Una volta, mentre giocavamo, ho perso una scarpa nel fiume.", de: "Einmal, während wir spielten, habe ich einen Schuh im Fluss verloren." }

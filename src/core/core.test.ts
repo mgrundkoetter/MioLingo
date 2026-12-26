@@ -189,6 +189,16 @@ describe('buildSession', () => {
     expect(types(build(after(3), { kind: 'daily' }).steps).at(-1)).toBe('dialog')
     expect(types(build(finishSession(after(3), [unit!.dialog.id], today), { kind: 'daily' }).steps)).not.toContain('dialog')
   })
+  it('bietet ab Stufe 3 am Ende auch die Sprechaufgabe an', () => {
+    const unit = units.find((u) => u.stage === 3)!
+    const done = finishSession(emptyProgress(), unit.lessons.map((l) => l.id), today)
+    expect(openScenes(unit, done).map((s) => s.kind)).toEqual(['dialog', 'story', 'tell'])
+  })
+  it('macht einen einzelnen gut bekannten Satz nicht immer zur Lückenübung', () => {
+    const item = units[0]!.lessons.flatMap((l) => l.sentences).find((s) => s.gap)!
+    const seen = [3, 4, 5, 6].map((level) => build({ ...emptyProgress(), cards: { [item.id]: { level, due: today } } }, { kind: 'review' }).steps[0]!.type)
+    expect(new Set(seen).size).toBeGreaterThan(1)
+  })
   it('prüft beim Überspringen Wörter und Sätze der Einheit', () => {
     const { steps, test } = build(emptyProgress(), { kind: 'test', unitId: 'famiglia' })
     expect(test?.id).toBe('famiglia')
@@ -220,6 +230,11 @@ describe('run', () => {
     expect(run.queue[1]).toBe(single[0])
     expect(newResults(run, { [id]: true })).toEqual([])
   })
+  it('holt Fehler vor einem Dialog nach', () => {
+    const scene: Step = { type: 'dialog', scene: units[0]!.dialog }
+    const run = advance(startRun([...single, scene]), { [id]: false })
+    expect(run.queue).toEqual([single[1], single[0], scene])
+  })
   it('wiederholt im Test nichts', () => {
     const run = advance(startRun(single, false), { [id]: false })
     expect(run).toMatchObject({ done: 1, results: { [id]: false } })
@@ -235,16 +250,32 @@ describe('progress', () => {
     const progress = finishSession(grade(emptyProgress(), 'conoscersi.ciao', true, today), ['conoscersi/1'], today)
     expect(parseProgress(JSON.stringify(progress))).toEqual(progress)
   })
-  it('verteilt die Kontrolle nach dem Überspringen und behält Bekanntes', () => {
+  it('merkt sich beim Überspringen nur Geprüftes und behält Bekanntes', () => {
     const [unit] = units
-    const [known, missed] = unitItems(unit!)
+    const [known, missed, passed] = unitItems(unit!)
     const before = { ...emptyProgress(), cards: { [known!.id]: { level: 6, due: '2027-02-01' } } }
-    const after = skipUnit(before, unit!, { [missed!.id]: false }, today)
+    const after = skipUnit(before, unit!, { [known!.id]: true, [missed!.id]: false, [passed!.id]: true }, today)
     expect(after.cards[known!.id]).toEqual(before.cards[known!.id])
     expect(after.cards[missed!.id]?.level).toBe(1)
-    expect(Object.keys(after.cards)).toHaveLength(unitItems(unit!).length)
-    expect(new Set(Object.values(after.cards).map((c) => c.due)).size).toBeGreaterThan(15)
-    expect(unit!.lessons.every((l) => after.lessons[l.id])).toBe(true)
+    expect(after.cards[passed!.id]?.level).toBe(3)
+    expect(Object.keys(after.cards)).toHaveLength(3)
+    expect(Object.keys(after.lessons)).toEqual(unit!.lessons.map((l) => l.id))
+  })
+  it('bringt auch nach drei übersprungenen Einheiten weiter neue Lektionen', () => {
+    let progress = emptyProgress()
+    const answer = (steps: Step[]) => Object.fromEntries(steps.flatMap((s) => (s.type === 'pairs' ? s.graded : 'item' in s ? [s.item.id] : [])).map((id) => [id, true]))
+    for (const unit of units.slice(0, 3)) {
+      const { steps } = buildSession(units, progress, today, { kind: 'test', unitId: unit.id }, seeded(1))
+      progress = skipUnit(progress, unit, answer(steps), today)
+    }
+    const skipped = Object.keys(progress.lessons).length
+    for (let i = 1; i <= 40; i++) {
+      const day = addDays(today, i)
+      const { steps, lesson } = buildSession(units, progress, day, { kind: 'daily' }, seeded(i))
+      for (const id of Object.keys(answer(steps))) progress = grade(progress, id, true, day)
+      progress = finishSession(progress, lesson ? [lesson.id] : [], day)
+    }
+    expect(Object.keys(progress.lessons).length - skipped).toBeGreaterThanOrEqual(14)
   })
   it('lehnt fremde Dateien ab', () => {
     expect(() => parseProgress('{"foo":1}')).toThrow()

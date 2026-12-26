@@ -26,6 +26,7 @@ function summary({ session, newLesson, passed }: Result, progress: Progress) {
   if (newLesson) return reward(newLesson, progress)
   if (session.scene?.kind === 'dialog') return 'Du hast ein ganzes Gespräch auf Italienisch geführt.'
   if (session.scene?.kind === 'story') return 'Du hast eine ganze Geschichte auf Italienisch gehört.'
+  if (session.scene?.kind === 'tell') return 'Du hast frei auf Italienisch erzählt.'
   return undefined
 }
 
