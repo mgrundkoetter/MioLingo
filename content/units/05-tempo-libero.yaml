@@ -2,6 +2,7 @@ id: tempo-libero
 title: Freizeit und Hobbys
 subtitle: Über Vorlieben und Pläne sprechen
 stage: 1
+picture: { it: La Vespa, de: Die Vespa }
 
 lessons:
   - rule:

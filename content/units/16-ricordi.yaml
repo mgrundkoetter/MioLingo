@@ -2,6 +2,7 @@ id: ricordi
 title: Erinnerungen
 subtitle: Von früher erzählen und beschreiben
 stage: 4
+picture: { it: Il Duomo di Firenze, de: Der Dom von Florenz }
 
 lessons:
   - rule:

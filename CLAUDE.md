@@ -31,9 +31,10 @@ A session flows through three modules. `session.ts` turns content and progress i
 - Item ids (`unit.item`) are keys in the user's saved progress and names of audio files. Never rename or reuse them; editing the text is fine.
 - The saved format is `version: 1` in `src/core/progress.ts`. Changing it needs a migration, because backups and devices hold old data.
 - The two voices are synthetic, `tools/audio/voices/` holds their reference clips. `clips.mjs` picks the voice from the item id.
+- The answer area in `WordTiles` reserves space for all words, so the pool below never moves.
 - Clips are not precached. `keepAudio` stores started units and the next two in Cache Storage.
 - New versions load by themselves, but only on the home view (`useUpdates`), so a running session is never interrupted.
 - `content/audio.json` records text and voice of each clip. The content test fails when it is out of date.
 - iOS only plays audio from an element unlocked by a tap, so everything goes through the single player in `src/platform/audio.ts`. Recordings (`recorder.ts`) release the microphone after each take, because playback is quiet while it is open.
 - `#/spracherkennung` is an experiment (issue #12) that measures Safari's speech recognition. Exercises do not depend on it.
-- Colours, fonts and spacing come from `src/styles/tokens.css`. The look follows maiolica tiles: a finished lesson paints one tile (`src/ui/Maiolica.tsx`), and each unit takes its motif from its position. Italian text uses Bodoni (`.italian`, `.display`), German uses Manrope.
+- Colours, fonts and spacing come from `src/styles/tokens.css`. The look follows maiolica tiles: each unit has a picture of 6 x 4 tiles (`content/pictures/<unit>.svg`, 600 x 400, literal colours from the palette). `src/core/picture.ts` maps tiles to lessons (four each) and scenes, so progress needs no extra storage. Small ornament tiles come from `src/ui/Maiolica.tsx`. Italian text uses Bodoni (`.italian`, `.display`), German uses Manrope.

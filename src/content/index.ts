@@ -28,6 +28,7 @@ export type Unit = {
   title: string
   subtitle: string
   stage: number
+  picture: UnitSource['picture']
   lessons: Lesson[]
   dialog: Dialog
   story: Story

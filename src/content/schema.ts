@@ -69,6 +69,9 @@ export const unitSchema = z.strictObject({
 
   /** 1 Auffrischen, 2 Alltag, 3 Erzählen, 4 Vertiefen */
   stage: z.number().int().min(1),
+
+  /** Bildtitel, das Bild liegt unter content/pictures. */
+  picture: z.strictObject({ it: text, de: text }),
   lessons: z.array(lesson).min(1),
   dialog,
   story,

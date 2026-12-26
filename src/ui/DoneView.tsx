@@ -1,29 +1,32 @@
-import { units, type Lesson } from '../content'
+import { units, type Unit } from '../content'
 import type { Day } from '../core/dates'
+import { CELLS, cellOwners, laidCells } from '../core/picture'
 import type { Progress } from '../core/progress'
 import { answered, firstTry, type Run } from '../core/run'
 import type { Session } from '../core/session'
-import { LessonTile, Panel, Tile } from './Maiolica'
+import { Tile } from './Maiolica'
+import { Picture, PictureTitle } from './Picture'
 import { Week } from './Stats'
 
-export type Result = { run: Run; session: Session; newLesson?: Lesson; passed?: boolean }
+/** `fresh` sind die Lektionen und Szenen, die gerade zum ersten Mal geschafft wurden. */
+export type Result = { run: Run; session: Session; fresh: string[]; passed?: boolean }
 
 type Props = { result: Result; progress: Progress; today: Day; onClose: () => void }
 
-function reward(lesson: Lesson, progress: Progress) {
-  const unit = units.find((u) => u.id === lesson.unitId)!
-  const open = unit.lessons.filter((l) => !progress.lessons[l.id]).length
-  if (open === 0) return `„${unit.title}“ ist fertig bemalt.`
-  return `Eine neue Fliese für „${unit.title}“. ${open === 1 ? 'Noch eine' : `Noch ${open}`}, dann ist das Bild fertig.`
+function reward(unit: Unit, progress: Progress, fresh: string[]) {
+  const count = cellOwners(unit).filter((id) => fresh.includes(id)).length
+  const open = CELLS - laidCells(unit, progress)
+  if (open === 0) return 'Dein Bild ist fertig!'
+  return `${count === 1 ? 'Eine neue Fliese' : `${count} neue Fliesen`}, noch ${open} bis zum fertigen Bild.`
 }
 
-function summary({ session, newLesson, passed }: Result, progress: Progress) {
+function summary({ session, passed }: Result) {
   if (session.test) {
     return passed
       ? `Du kannst „${session.test.title}“ überspringen. Einzelne Wörter kommen in den nächsten Wochen zur Kontrolle wieder.`
       : `„${session.test.title}“ sitzt noch nicht ganz. Geh die Lektionen durch, vieles wird dir schnell wieder einfallen.`
   }
-  if (newLesson) return reward(newLesson, progress)
+  if (session.lesson) return undefined
   if (session.scene?.kind === 'dialog') return 'Du hast ein ganzes Gespräch auf Italienisch geführt.'
   if (session.scene?.kind === 'story') return 'Du hast eine ganze Geschichte auf Italienisch gehört.'
   if (session.scene?.kind === 'tell') return 'Du hast frei auf Italienisch erzählt.'
@@ -31,14 +34,14 @@ function summary({ session, newLesson, passed }: Result, progress: Progress) {
 }
 
 export function DoneView({ result, progress, today, onClose }: Props) {
-  const { run, session, newLesson, passed } = result
-  const unit = passed ? session.test : units.find((u) => u.id === newLesson?.unitId)
-  const text = summary(result, progress)
+  const { run, fresh, passed } = result
+  const painted = units.filter((u) => cellOwners(u).some((id) => fresh.includes(id)))
+  const text = summary(result)
 
   return (
     <main className="page finish">
       <section className="hero">
-        {newLesson ? <LessonTile unitId={newLesson.unitId} number={newLesson.number} className="fresh big" /> : <Tile motif={0} className="fresh big" />}
+        {!painted.length && <Tile motif={0} className="fresh big" />}
         <h1 className="display" lang="it">
           {passed === false ? 'Quasi!' : 'Ben fatto!'}
         </h1>
@@ -49,11 +52,14 @@ export function DoneView({ result, progress, today, onClose }: Props) {
           </p>
         )}
       </section>
-      {unit && (
-        <div className="bleed">
-          <Panel unit={unit} progress={progress} fresh={newLesson?.id} />
-        </div>
-      )}
+      {painted.map((unit) => (
+        <section key={unit.id}>
+          <h2>{unit.title}</h2>
+          <Picture unit={unit} progress={progress} fresh={fresh} />
+          <p>{reward(unit, progress, fresh)}</p>
+          <PictureTitle unit={unit} progress={progress} />
+        </section>
+      ))}
       <Week progress={progress} today={today} />
       <button className="btn primary bottom" onClick={onClose}>
         Fertig

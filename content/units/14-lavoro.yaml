@@ -2,6 +2,7 @@ id: lavoro
 title: Arbeit und Kollegen
 subtitle: Termine, Aufgaben und Absprachen
 stage: 3
+picture: { it: La Cinquecento, de: Der Fiat 500 in Turin }
 
 lessons:
   - rule:

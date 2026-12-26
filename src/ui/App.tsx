@@ -47,9 +47,12 @@ export function App() {
     const day = toDay(new Date())
     const passed = test && firstTry(run) >= PASS_RATE * answered(run)
     const finished = [lesson, scene].flatMap((part) => part?.id ?? [])
+    const fresh = (test && passed ? test.lessons.filter((l) => !progress.lessons[l.id]) : [isNew ? lesson : undefined, scene && !progress.lessons[scene.id] ? scene : undefined]).flatMap(
+      (part) => part?.id ?? [],
+    )
     setProgress((p) => (test && passed ? skipUnit(p, test, run.results, day) : finishSession(p, finished, day)))
     setSession(undefined)
-    setResult({ run, session: { steps: [], lesson, scene, test }, newLesson: isNew ? lesson : undefined, passed })
+    setResult({ run, session: { steps: [], lesson, scene, test }, fresh, passed })
   }
 
   const start = (mode: SessionMode) => {

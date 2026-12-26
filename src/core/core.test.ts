@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest'
-import { unitItems, units } from '../content'
+import { unitItems, units, unitScenes } from '../content'
 import { checkAnswer, compareWords, tokens } from './answer'
 import { addDays, toDay, weekOf } from './dates'
 import { nearestIndex } from './flow'
+import { cellOwners, CELLS, COLUMNS } from './picture'
 import { emptyProgress, finishSession, grade, parseProgress, skipUnit, type Progress } from './progress'
 import { seeded } from './random'
 import { advance, answered, firstTry, newResults, startRun } from './run'
@@ -23,6 +24,23 @@ describe('dates', () => {
   it('beginnt die Woche am Montag', () => {
     expect(weekOf('2026-12-25')[0]).toBe('2026-12-21')
     expect(weekOf('2026-12-27')[0]).toBe('2026-12-21')
+  })
+})
+
+describe('Bilder', () => {
+  it('verteilen alle Fliesen auf Lektionen und Szenen', () => {
+    for (const unit of units) {
+      const owners = cellOwners(unit)
+      const count = (id: string) => owners.filter((o) => o === id).length
+      expect(owners).toHaveLength(CELLS)
+      expect(unit.lessons.map((l) => count(l.id))).toEqual(unit.lessons.map(() => 4))
+      expect(unitScenes(unit).every((s) => count(s.id) > 0)).toBe(true)
+    }
+  })
+  it('legen mit jeder Lektion in jeder Reihe eine Fliese', () => {
+    const [unit] = units
+    const rows = cellOwners(unit!).flatMap((id, cell) => (id === unit!.lessons[0]!.id ? Math.floor(cell / COLUMNS) : []))
+    expect(rows).toEqual([0, 1, 2, 3])
   })
 })
 

@@ -2,6 +2,7 @@ id: famiglia
 title: Familie
 subtitle: Über Familie, Alter und Zuhause sprechen
 stage: 1
+picture: { it: Le case di Burano, de: Die bunten Häuser von Burano }
 lessons:
   - rule:
       id: mein-dein

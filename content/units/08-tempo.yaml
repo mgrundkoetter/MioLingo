@@ -2,6 +2,7 @@ id: tempo
 title: Wetter und Jahreszeiten
 subtitle: Wetter, Monate und Pläne
 stage: 1
+picture: { it: Il Vesuvio, de: Der Vesuv bei Neapel }
 
 lessons:
   - rule:

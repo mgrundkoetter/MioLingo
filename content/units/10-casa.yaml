@@ -2,6 +2,7 @@ id: casa
 title: Wohnen und Tagesablauf
 subtitle: Räume, Möbel und ein ganzer Tag
 stage: 2
+picture: { it: I trulli di Alberobello, de: Die Trulli von Alberobello }
 
 lessons:
   - rule:

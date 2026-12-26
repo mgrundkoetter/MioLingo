@@ -2,6 +2,7 @@ id: ristorante
 title: Einkaufen und Restaurant
 subtitle: Bestellen, bezahlen und reklamieren
 stage: 2
+picture: { it: Il gelato, de: Das Eis }
 
 lessons:
   - rule:

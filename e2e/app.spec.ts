@@ -1,5 +1,5 @@
 import { readdirSync, readFileSync } from 'node:fs'
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Locator, type Page } from '@playwright/test'
 import { parse } from 'yaml'
 import { tokens } from '../src/core/answer'
 import type { UnitSource } from '../src/content/schema'
@@ -103,7 +103,8 @@ test('falsche Antworten kommen in derselben Sitzung wieder', async ({ page }) =>
   await expect(page.getByText('10 von 11 Wörtern und Sätzen')).toBeVisible()
 })
 
-test('platzierte Wörter lassen sich verschieben und entfernen', async ({ page }) => {
+/** Öffnet den ersten Satzbau und liefert Helfer zum Ziehen. */
+async function openTiles(page: Page) {
   // Feste Zeit bedeutet feste Wortauswahl.
   await page.clock.setFixedTime('2026-01-15T10:00:00')
   await page.goto('#/einheit/al-bar')
@@ -112,31 +113,73 @@ test('platzierte Wörter lassen sich verschieben und entfernen', async ({ page }
   await solvePairs(page)
   await button(page, 'Verstanden').click()
 
-  // Genug Wörter für zwei Zeilen
-  const placed = page.locator('.answer button')
-  while (await page.locator('.pool button:enabled').count()) await page.locator('.pool button:enabled').first().click()
-  const before = await placed.allTextContents()
-  const center = async (index: number) => {
+  const center = async (chip: Locator) => {
     // Nach dem Ablegen gleitet das Wort noch an seinen Platz.
-    await placed.nth(index).evaluate((chip) => Promise.all(chip.getAnimations().map((a) => a.finished)))
-    const box = (await placed.nth(index).boundingBox())!
+    await chip.evaluate((element) => Promise.all(element.getAnimations().map((a) => a.finished)))
+    const box = (await chip.boundingBox())!
     return { x: box.x + box.width / 2, y: box.y + box.height / 2 }
   }
-  const drag = async (index: number, to: { x: number; y: number }) => {
-    const from = await center(index)
+  const drag = async (chip: Locator, to: { x: number; y: number }) => {
+    const from = await center(chip)
     await page.mouse.move(from.x, from.y)
     await page.mouse.down()
     await page.mouse.move(to.x, to.y, { steps: 12 })
     await page.mouse.up()
   }
+  return { center, drag, placed: page.locator('.answer button'), pool: page.locator('.pool button') }
+}
+
+test('Wörter lassen sich zwischen Auswahl und Antwort ziehen', async ({ page }) => {
+  const { center, drag, placed, pool } = await openTiles(page)
+  const [first, second, third] = await pool.allTextContents()
+  const line = (await page.locator('.answer').boundingBox())!
+  const front = { x: line.x + 4, y: line.y + 24 }
+  const home = await center(pool.first())
+
+  await drag(pool.nth(0), front)
+  await drag(pool.nth(1), front)
+  await expect(placed).toHaveText([second!, first!])
+  await expect(pool.nth(0)).toBeDisabled()
+  await drag(pool.nth(2), { x: line.x + line.width - 10, y: line.y + 24 })
+  await expect(placed).toHaveText([second!, first!, third!])
+
+  await drag(placed.nth(1), home)
+  await expect(placed).toHaveText([second!, third!])
+  await expect(pool.nth(0)).toBeEnabled()
+
+  // Neben der Antwort losgelassen ändert sich nichts, danach geht Antippen weiter.
+  await drag(pool.nth(0), { x: home.x + 60, y: home.y + 40 })
+  await expect(placed).toHaveText([second!, third!])
+  await pool.nth(0).click()
+  await expect(placed).toHaveText([second!, third!, first!])
+})
+
+test('die Auswahl bleibt stehen, während der Satz wächst', async ({ page }) => {
+  const { placed, pool } = await openTiles(page)
+  const top = async () => (await page.locator('.pool').boundingBox())!.y
+  const before = await top()
+  const count = await pool.count()
+  for (let i = 0; i < count; i++) {
+    await pool.nth(i).click()
+    expect(await top()).toBe(before)
+  }
+  await expect(placed).toHaveCount(count)
+})
+
+test('platzierte Wörter lassen sich verschieben und entfernen', async ({ page }) => {
+  const { center, drag, placed } = await openTiles(page)
+
+  // Genug Wörter für zwei Zeilen
+  while (await page.locator('.pool button:enabled').count()) await page.locator('.pool button:enabled').first().click()
+  const before = await placed.allTextContents()
 
   // Jedes Wort nach vorn und zurück an seinen alten Platz
-  const front = { x: 20, y: (await center(0)).y }
+  const front = { x: 20, y: (await center(placed.first())).y }
   for (let i = 1; i < before.length; i++) {
-    const home = await center(i)
-    await drag(i, front)
+    const home = await center(placed.nth(i))
+    await drag(placed.nth(i), front)
     await expect(placed).toHaveText([before[i]!, ...before.filter((_, k) => k !== i)])
-    await drag(0, home)
+    await drag(placed.first(), home)
     await expect(placed).toHaveText(before)
   }
 
@@ -419,4 +462,17 @@ test('fehlender Ton wird in der Hörgeschichte gemeldet', async ({ page }) => {
   await button(page, 'Geschichte anhören').click()
   await expect(page.getByRole('alert')).toBeVisible()
   await expect(button(page, 'Zu den Fragen')).toBeDisabled()
+})
+
+test('Lektionen, Dialog und Geschichte legen das Bild einer Einheit', async ({ page }) => {
+  const picture = page.locator('.picture').first()
+  const done = finishedUnit('al-bar')
+  await seedWith(page, done)
+  await page.goto('#/einheit/al-bar')
+  await expect(picture).toHaveAccessibleName('Bild mit 20 von 24 Fliesen')
+  await expect(picture.locator('.cover')).toHaveCount(4)
+  await seedWith(page, { ...done, lessons: { ...done.lessons, 'al-bar/dialog': '2020-01-01', 'al-bar/story': '2020-01-01' } })
+  await page.reload()
+  await expect(picture).toHaveAccessibleName('Kaffee aus der Moka')
+  await expect(page.getByText('Il caffè', { exact: true })).toBeVisible()
 })

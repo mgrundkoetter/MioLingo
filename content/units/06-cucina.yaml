@@ -2,6 +2,7 @@ id: cucina
 title: Essen und Kochen
 subtitle: Zutaten, Mengen und Rezepte
 stage: 1
+picture: { it: La pizza Margherita, de: Die Pizza Margherita }
 
 lessons:
   - rule:

@@ -1,10 +1,12 @@
 import { units, type Lesson, type Unit } from '../content'
 import { addDays, type Day } from '../core/dates'
+import { CELLS, laidCells } from '../core/picture'
 import type { Progress } from '../core/progress'
 import { dueItems, nextLesson, type SessionMode } from '../core/session'
 import { streak } from '../core/streak'
 import { needsInstall } from '../platform/install'
-import { Frieze, LessonTile, Panel } from './Maiolica'
+import { Frieze } from './Maiolica'
+import { Picture } from './Picture'
 import { Week, WordProgress } from './Stats'
 
 type Props = {
@@ -23,7 +25,7 @@ function greeting() {
 function message(progress: Progress, today: Day) {
   const days = streak(progress.days, today)
   if (progress.days.includes(today)) return 'Für heute geschafft.'
-  if (!progress.days.length) return 'Mit jeder Lektion bemalst du eine Fliese. So entsteht nach und nach deine eigene Wand.'
+  if (!progress.days.length) return 'Mit jeder Lektion legst du neue Fliesen. So entstehen nach und nach Bilder aus Italien.'
   if (days >= 2 && progress.days.includes(addDays(today, -1))) return `Du bist seit ${days} Tagen dran. Heute wieder?`
   return 'Schön, dass du wieder da bist.'
 }
@@ -38,14 +40,14 @@ const STAGES = ['Stufe 1, Auffrischen', 'Stufe 2, Alltag', 'Stufe 3, Erzählen',
 const Wall = ({ units, progress }: { units: Unit[]; progress: Progress }) => (
   <ul className="wall">
     {units.map((unit) => {
-      const done = unit.lessons.filter((l) => progress.lessons[l.id]).length
+      const laid = laidCells(unit, progress)
       return (
         <li key={unit.id}>
           <a href={`#/einheit/${unit.id}`}>
-            <Panel unit={unit} progress={progress} />
-            <span className="caption">
+            <Picture unit={unit} progress={progress} />
+            <span>
               <span className="strong">{unit.title}</span>
-              <span className="small">{done === unit.lessons.length ? 'Fertig' : `${done} von ${unit.lessons.length}`}</span>
+              <span className="small">{laid === CELLS ? 'Fertig' : `${laid} von ${CELLS} Fliesen`}</span>
             </span>
           </a>
         </li>
@@ -84,7 +86,7 @@ export function HomeView({ progress, today, onStart }: Props) {
 
         {lesson && (
           <div className="next">
-            <LessonTile unitId={lesson.unitId} number={lesson.number} />
+            <Picture unit={units.find((u) => u.id === lesson.unitId)!} progress={progress} />
             <div>
               <p className="strong">
                 {unitTitle(lesson)}, Lektion {lesson.number}
@@ -124,7 +126,7 @@ export function HomeView({ progress, today, onStart }: Props) {
       {started && <WordProgress progress={progress} />}
 
       <section>
-        <h2>Deine Wand</h2>
+        <h2>Deine Bilder</h2>
         <p className="small">{STAGES[stage - 1]}</p>
         <Wall units={units.filter((u) => u.stage === stage)} progress={progress} />
         {otherStages.map((s) => (
