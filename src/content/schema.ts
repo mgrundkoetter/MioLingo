@@ -33,7 +33,17 @@ const rule = z.strictObject({
   note: text.optional(),
 })
 
-const lesson = z.strictObject({ rule, words: z.array(word).min(4), sentences: z.array(sentence).min(1) })
+/** Frage auf Deutsch, die erste Option ist richtig. */
+const question = z.strictObject({ q: text, options: z.array(text).length(3) })
+
+const lesson = z.strictObject({
+  rule,
+
+  /** Rätselfrage vor der Regel zu Sätzen aus dieser Lektion */
+  discover: question.extend({ sentences: z.array(id).min(1).max(2) }).optional(),
+  words: z.array(word).min(4),
+  sentences: z.array(sentence).min(1),
+})
 
 const voice = z.enum(['marco', 'giulia'])
 
@@ -46,9 +56,6 @@ const turn = z.union([
 const dialog = z.strictObject({ title: text, setting: text, partner: voice, turns: z.array(turn).min(4) })
 
 const line = z.strictObject({ it: text, de: text, voice: voice.optional() })
-
-/** Frage auf Deutsch, die erste Option ist richtig. */
-const question = z.strictObject({ q: text, options: z.array(text).length(3) })
 
 const story = z.strictObject({ title: text, lines: z.array(line).min(5), questions: z.array(question).min(2) })
 

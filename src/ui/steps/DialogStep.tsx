@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import type { Dialog, Turn } from '../../content'
 import { seeded, shuffle } from '../../core/random'
 import { playAudio, playSequence } from '../../platform/audio'
+import { Bubble } from '../Bubble'
 import { focusOnMount, SoundError } from '../controls'
 import { useTapGuard } from '../hooks'
 import { Mixed } from '../RuleBody'
@@ -9,24 +10,6 @@ import { Mixed } from '../RuleBody'
 const nextChoice = (turns: Turn[], from: number) => {
   const at = turns.findIndex((t, i) => i >= from && t.options)
   return at < 0 ? turns.length : at
-}
-
-function Bubble({ turn, onPlay }: { turn: Turn; onPlay: () => void }) {
-  const [translated, setTranslated] = useState(false)
-  return (
-    <li className={`bubble ${turn.options ? 'mine' : ''}`}>
-      <button className="italian" lang="it" onClick={onPlay}>
-        {turn.it}
-      </button>
-      {translated ? (
-        <p>{turn.de}</p>
-      ) : (
-        <button className="link small" onClick={() => setTranslated(true)}>
-          Übersetzung
-        </button>
-      )}
-    </li>
-  )
 }
 
 /** Das Gegenüber spricht, man wählt die passende Antwort und spricht sie mit. */

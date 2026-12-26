@@ -22,6 +22,8 @@ Tippe auf „Sitzung starten“, den Rest stellt die App zusammen. Zuerst kommen
 - **Dialoge und Geschichten:** In jeder Einheit führst du ein kleines Gespräch und hörst eine Geschichte.
 - **Hörverstehen:** Du hörst eine Durchsage, eine Sprachnachricht oder ein Gespräch am Nebentisch und gibst wieder, was gesagt wurde. Das gibt es bisher in den ersten sechs Einheiten.
 - **Erzähl selbst:** Ab Stufe 3 erzählst du frei, zum Beispiel von deinem Wochenende. Stichpunkte helfen dir, danach hörst du ein Beispiel.
+- **Rollenspiel:** Einige Tage nach einem Dialog sprichst du deine Rolle darin selbst.
+- **Hörmodus:** Geschichten und Dialoge, die du schon kennst, laufen am Stück, zum Beispiel beim Spazieren.
 - **Paare-Sprint:** Für zwischendurch findest du in 90 Sekunden so viele Wortpaare wie möglich und jagst deinen eigenen Rekord.
 
 ## Deine Bilder

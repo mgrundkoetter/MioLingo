@@ -1,14 +1,16 @@
+import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { unitItems, units, unitScenes } from '../content'
-import { checkAnswer, tokens } from './answer'
+import { unitAudio, unitItems, units, unitScenes } from '../content'
+import { checkAnswer, tokens, needsArticle } from './answer'
 import { addDays, toDay, weekOf } from './dates'
 import { nearestIndex } from './flow'
 import { hint, isSilent, rate } from './pronunciation'
 import { cellOwners, CELLS, COLUMNS } from './picture'
 import { emptyProgress, finishSession, finishSprint, grade, parseProgress, skipUnit, type Progress } from './progress'
+import { audioFrames, BYTES_PER_SECOND, joinClips } from './mp3'
 import { seeded } from './random'
 import { advance, answered, firstTry, newResults, startRun } from './run'
-import { buildSession, dueItems, openScenes, unitsToKeep, type Step } from './session'
+import { heardScenes, buildSession, dueItems, openScenes, unitsToKeep, type Step } from './session'
 import { MIN_WORDS, needsRefill, refill, solve, sprintDeck, sprintWords, startBoard } from './sprint'
 import { isSecure, MAX_LEVEL, review } from './srs'
 import { streak } from './streak'
@@ -36,13 +38,39 @@ describe('Bilder', () => {
       const count = (id: string) => owners.filter((o) => o === id).length
       expect(owners).toHaveLength(CELLS)
       expect(unit.lessons.map((l) => count(l.id))).toEqual(unit.lessons.map(() => 4))
-      expect(unitScenes(unit).every((s) => count(s.id) > 0 === (s.kind !== 'listening'))).toBe(true)
+      expect(unitScenes(unit).every((s) => count(s.id) > 0 === ['dialog', 'story', 'tell'].includes(s.kind))).toBe(true)
     }
   })
   it('legen mit jeder Lektion in jeder Reihe eine Fliese', () => {
     const [unit] = units
     const rows = cellOwners(unit!).flatMap((id, cell) => (id === unit!.lessons[0]!.id ? Math.floor(cell / COLUMNS) : []))
     expect(rows).toEqual([0, 1, 2, 3])
+  })
+})
+
+describe('needsArticle', () => {
+  it('gilt nur für Wörter mit Artikel', () => {
+    const check = (it: string, kind = 'word') => needsArticle({ kind, it })
+    expect(['il conto', "l'acqua", 'lo zio', 'i genitori'].every((w) => check(w))).toBe(true)
+    expect(['leggere', 'lunedì', 'un po\''].some((w) => check(w))).toBe(false)
+    expect(check('Il pane è fresco.', 'sentence')).toBe(false)
+  })
+})
+
+describe('mp3', () => {
+  const file = (id: string) => new Uint8Array(readFileSync(`public/audio/${id}.mp3`))
+
+  it('findet in jedem Clip nur Frames im erwarteten Format', () => {
+    for (const id of units.flatMap(unitAudio)) {
+      const frames = audioFrames(file(id))
+      expect(frames.length % 144, id).toBe(0)
+      for (let at = 0; at < frames.length; at += 144) if (frames[at] !== 0xff || frames[at + 1] !== 0xf3 || frames[at + 2]! >> 2 !== 0x19) throw new Error(`${id} bei ${at}`)
+    }
+  })
+  it('nennt den Beginn jedes Clips', () => {
+    const { parts, starts } = joinClips([file('al-bar.story-1'), file('al-bar.story-2')])
+    expect(starts[0]).toBe(0)
+    expect(starts[1]).toBe((parts[0]!.length + parts[1]!.length) / BYTES_PER_SECOND)
   })
 })
 
@@ -205,9 +233,36 @@ describe('buildSession', () => {
   it('mischt in jeder Lektion alle Übungstypen', () => {
     for (const { id } of units.flatMap((u) => u.lessons)) {
       const { steps } = build(emptyProgress(), { kind: 'lesson', lessonId: id })
-      expect(new Set(types(steps)), id).toEqual(new Set(['intro', 'pairs', 'explain', 'tiles', 'gap', 'speak']))
+      expect(new Set(types(steps).filter((t) => t !== 'discover')), id).toEqual(new Set(['intro', 'pairs', 'explain', 'tiles', 'gap', 'speak']))
       expect(steps.some((s) => s.type === 'tiles' && s.prompt === 'audio'), id).toBe(true)
     }
+  })
+  it('stellt die Rätselfrage direkt vor die Regel', () => {
+    const { steps } = build(emptyProgress(), { kind: 'lesson', lessonId: 'al-bar/1' })
+    expect(types(steps).slice(0, 4)).toEqual(['intro', 'pairs', 'discover', 'explain'])
+  })
+  it('fragt sichere Wörter einzeln ab und ordnet neue zu', () => {
+    const words = units[0]!.lessons.flatMap((l) => l.words).slice(0, 8)
+    const progress = { ...emptyProgress(), cards: Object.fromEntries(words.map((w, i) => [w.id, { level: i < 4 ? 1 : 3, due: today }])) }
+    const { steps } = build(progress, { kind: 'review' })
+    expect(types(steps)).toEqual(['pairs', 'speak', 'type', 'speak', 'type'])
+    expect(steps[0]).toMatchObject({ graded: words.slice(0, 4).map((w) => w.id) })
+    expect(steps[1]).toMatchObject({ recall: true })
+  })
+  it('bietet das Rollenspiel einige Tage nach dem Dialog an', () => {
+    const [unit] = units
+    const after = (days: number) => {
+      const day = addDays(today, -days)
+      return { ...emptyProgress(), lessons: Object.fromEntries([...unit!.lessons.slice(0, 3), unit!.dialog].map((l) => [l.id, day])) }
+    }
+    expect(openScenes(unit!, after(0)).map((s) => s.kind)).toEqual(['dialog', 'roleplay'])
+    expect(build(after(2), { kind: 'daily' }).scene).toBeUndefined()
+    expect(build(after(3), { kind: 'daily' }).scene?.kind).toBe('roleplay')
+  })
+  it('sammelt für den Hörmodus nur Bekanntes', () => {
+    const [unit] = units
+    const progress = finishSession(emptyProgress(), [unit!.story.id, unit!.roleplay.id], today)
+    expect(heardScenes(units, progress)).toEqual([unit!.story])
   })
   it('stellt Wiederholungen vor die nächste Lektion', () => {
     const progress = finishSession(learned(11), ['conoscersi/1'], addDays(today, -1))

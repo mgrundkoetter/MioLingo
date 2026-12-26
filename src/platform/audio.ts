@@ -1,4 +1,5 @@
 import versions from 'virtual:audio-versions'
+import { joinClips } from '../core/mp3'
 
 // iOS gibt ein Audio-Element erst nach einer Berührung frei. Deshalb spielt
 // ein einziges Element alles ab, und unlockAudio läuft beim Sitzungsstart.
@@ -48,6 +49,12 @@ export async function keepAudio(itemIds: string[]) {
   const present = new Set(stored.map((r) => r.url))
   const missing = itemIds.filter((id) => !present.has(new URL(urlOf(id), location.href).href))
   for (let i = 0; i < missing.length; i += 6) await Promise.allSettled(missing.slice(i, i + 6).map(fetchAudio))
+}
+
+/** Legt fest, wie iOS den Ton behandelt. „playback“ läuft auch bei gesperrtem Bildschirm und Stummschalter. */
+export function setAudioSession(type: 'play-and-record' | 'playback') {
+  const session = (navigator as { audioSession?: { type: string } }).audioSession
+  if (session) session.type = type
 }
 
 export function unlockAudio() {
@@ -109,4 +116,50 @@ export const playComparison = (itemId: string, recordingUrl: string) => playInOr
 export function stopAudio() {
   latest++
   player.pause()
+}
+
+export type Joined = { url: string; starts: number[] }
+
+/** Verbindet mehrere Clips zu einer Tondatei. */
+export async function joinAudio(itemIds: string[]): Promise<Joined> {
+  const files = await Promise.all(itemIds.map(async (id) => new Uint8Array(await (await fetchAudio(id)).arrayBuffer())))
+  const { parts, starts } = joinClips(files)
+  return { url: URL.createObjectURL(new Blob(parts as BlobPart[], { type: 'audio/mpeg' })), starts }
+}
+
+/** Spielt ein verbundenes Stück und zeigt es auf dem Sperrbildschirm an. */
+export function playJoined(piece: Promise<Joined>, about: { title: string; album: string }) {
+  setAudioSession('playback')
+  if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({ ...about, artist: 'MioLingo' })
+  return play(piece.then(({ url }) => url))
+}
+
+export const pausePlayer = () => player.pause()
+export const resumePlayer = () =>
+  player.play().then(
+    () => true,
+    () => false,
+  )
+export const playerTime = () => player.currentTime
+export function seekPlayer(seconds: number) {
+  player.currentTime = seconds
+  void resumePlayer()
+}
+
+export function onPlayer(type: 'play' | 'pause' | 'ended' | 'timeupdate', handler: () => void) {
+  player.addEventListener(type, handler)
+  return () => player.removeEventListener(type, handler)
+}
+
+/** Belegt die Tasten auf Sperrbildschirm und Kopfhörer. Liefert eine Funktion zum Freigeben. */
+export function controlPlayer({ next, previous }: { next?: () => void; previous: () => void }) {
+  if (!('mediaSession' in navigator)) return () => {}
+  const session = navigator.mediaSession
+  session.setActionHandler('nexttrack', next ?? null)
+  session.setActionHandler('previoustrack', previous)
+  return () => {
+    session.setActionHandler('nexttrack', null)
+    session.setActionHandler('previoustrack', null)
+    session.metadata = null
+  }
 }

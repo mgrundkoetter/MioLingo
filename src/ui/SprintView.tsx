@@ -4,7 +4,7 @@ import type { Progress } from '../core/progress'
 import { seeded } from '../core/random'
 import { needsRefill, PENALTY_SECONDS, refill, solve, SPRINT_SECONDS, sprintDeck, sprintWords, startBoard, type Slot } from '../core/sprint'
 import { playAudio, preloadAudio, stopAudio } from '../platform/audio'
-import { CloseButton } from './controls'
+import { CloseButton, Lines } from './controls'
 
 type Side = 'it' | 'de'
 type Choice = { side: Side; id: string }
@@ -89,18 +89,7 @@ function Round({ progress, onFinish, onClose, onRestart }: Props & { onRestart: 
         {missed.length > 0 && (
           <section>
             <h2>Noch wacklig</h2>
-            <ul className="rows story">
-              {missed.map((word) => (
-                <li key={word.id}>
-                  <button onClick={() => void playAudio(word.id)}>
-                    <span className="italian" lang="it">
-                      {word.it}
-                    </span>
-                    <span className="small">{word.de}</span>
-                  </button>
-                </li>
-              ))}
-            </ul>
+            <Lines lines={missed.map(({ id, it, de }) => ({ audioId: id, it, de }))} />
           </section>
         )}
         <div className="bottom split">

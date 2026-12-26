@@ -301,7 +301,7 @@ span.chip { display: inline-flex; align-items: center; }
 
 .chat { display: grid; gap: var(--space-sm); }
 .bubble { max-width: 85%; padding: var(--space-sm) var(--space-md); justify-self: start; border-radius: var(--radius-card) var(--radius-card) var(--radius-card) 4px; background: var(--color-paper-2); animation: rise var(--dur-short) var(--ease-out); }
-.bubble .italian { padding: 0; border: 0; background: none; color: inherit; font-size: 1.25rem; text-align: start; }
+.bubble .italian { display: block; padding: 0; border: 0; background: none; color: inherit; font-size: 1.25rem; text-align: start; }
 .bubble .link { min-height: 32px; font-weight: 500; }
 .bubble p { color: var(--color-muted); }
 .mine { justify-self: end; border-radius: var(--radius-card) var(--radius-card) 4px var(--radius-card); background: var(--color-cobalt); color: var(--color-paper); }
@@ -313,6 +313,9 @@ span.chip { display: inline-flex; align-items: center; }
 .story .italian { font-size: 1.2rem; }
 .veiled { height: 14px; margin-block: 17px; display: block; border-radius: var(--radius-pill); background: var(--color-paper-3); }
 
+.my-turn { display: grid; gap: var(--space-sm); padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); outline: none; }
+.listening-bar { position: sticky; top: 0; z-index: 1; display: grid; gap: var(--space-xs); padding-block: calc(env(safe-area-inset-top) + var(--space-sm)) var(--space-sm); background: var(--color-paper); }
+.listening-bar .btn { flex: 1; }
 .cues { display: grid; gap: var(--space-sm); }
 .cues li { padding-left: var(--space-md); border-left: 3px solid var(--color-lemon); font-weight: 600; }
 .cues .italian { display: block; font-size: 1.15rem; }

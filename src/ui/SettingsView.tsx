@@ -3,6 +3,7 @@ import type { Day } from '../core/dates'
 import { emptyProgress, parseProgress, type Progress } from '../core/progress'
 import { exportProgress } from '../platform/storage'
 import { BackLink } from './controls'
+import { MicrophoneSettings } from './MicrophoneSettings'
 import { PronunciationSettings } from './PronunciationSettings'
 
 type Props = { progress: Progress; today: Day; onReplace: (progress: Progress) => void }
@@ -60,6 +61,7 @@ export function SettingsView({ progress, today, onReplace }: Props) {
       </section>
 
       <PronunciationSettings />
+      <MicrophoneSettings />
 
       <section className="note">
         <h2>Tägliche Erinnerung</h2>

@@ -13,10 +13,13 @@ export function stepAudio(step: Step): string[] {
   switch (step.type) {
     case 'explain':
       return []
+    case 'discover':
+      return step.discovery.items.map((i) => i.id)
     case 'intro':
     case 'pairs':
       return step.items.map((i) => i.id)
     case 'dialog':
+    case 'roleplay':
     case 'story':
     case 'listening':
     case 'tell':

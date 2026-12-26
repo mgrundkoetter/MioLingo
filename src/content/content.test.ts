@@ -35,8 +35,16 @@ describe('Inhalte', () => {
   })
 
   it('haben in Dialogen und Fragen verschiedene Antworten', () => {
-    const choices = units.flatMap((u) => [...u.dialog.turns.flatMap((t) => (t.options ? [t.options] : [])), ...[...u.story.questions, ...(u.listening ? [u.listening.gist, ...u.listening.details] : [])].map((q) => q.options)])
+    const choices = units.flatMap((u) => [...u.dialog.turns.flatMap((t) => (t.options ? [t.options] : [])), ...[...u.story.questions, ...u.lessons.flatMap((l) => l.discovery?.question ?? []), ...(u.listening ? [u.listening.gist, ...u.listening.details] : [])].map((q) => q.options)])
     expect(choices.filter((c) => new Set(c).size !== c.length)).toEqual([])
+  })
+
+  it('stellen Rätselfragen nur zu Sätzen der eigenen Lektion', () => {
+    for (const [i, source] of sources.entries()) {
+      for (const [j, { discover }] of source.lessons.entries()) {
+        expect(units[i]!.lessons[j]!.discovery?.items.length, source.id).toBe(discover?.sentences.length)
+      }
+    }
   })
 
   it('haben je ein Bild', () => {

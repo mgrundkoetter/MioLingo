@@ -16,6 +16,13 @@ lessons:
         - { it: "mio padre", de: "mein Vater" }
         - { it: "mia madre", de: "meine Mutter" }
       note: "*La mia famiglia* behält den Artikel, denn die Familie ist keine einzelne Person. Auch *loro* behält ihn immer: *la loro figlia*."
+    discover:
+      sentences: [ s03, s04 ]
+      q: "Warum heißt es einmal „mia“ und einmal „mio“?"
+      options:
+        - "Die Mutter ist weiblich, der Vater männlich."
+        - "Einmal spricht eine Frau, einmal ein Mann."
+        - "„Mia“ steht nur vor Namen."
     words:
       - { id: la-famiglia, it: "la famiglia", de: "die Familie" }
       - { id: la-madre, it: "la madre", de: "die Mutter" }
@@ -41,6 +48,13 @@ lessons:
         - { it: "il cane, i cani", de: "der Hund, die Hunde" }
         - { it: "l'amico, gli amici", de: "der Freund, die Freunde" }
       note: "Wörter mit Akzent am Ende bleiben gleich: *un caffè*, *due caffè*."
+    discover:
+      sentences: [ s08 ]
+      q: "Ein Sohn heißt „il figlio“. Was ändert sich bei mehreren?"
+      options:
+        - "Am Ende wird aus -o ein -i."
+        - "Es kommt ein -s dazu."
+        - "Nichts, nur die Zahl steht davor."
     words:
       - { id: i-genitori, it: "i genitori", de: "die Eltern" }
       - { id: il-figlio, it: "il figlio", de: "der Sohn" }
@@ -63,6 +77,13 @@ lessons:
       examples:
         - { it: "Quanti anni hai?", de: "Wie alt bist du?" }
         - { it: "Ho trent'anni.", de: "Ich bin dreißig." }
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Wie drückt Italienisch das Alter aus?"
+      options:
+        - "Man „hat“ Jahre."
+        - "Man „ist“ Jahre alt."
+        - "Man „macht“ Jahre."
     words:
       - { id: il-nonno, it: "il nonno", de: "der Großvater" }
       - { id: la-nonna, it: "la nonna", de: "die Großmutter" }
@@ -88,6 +109,13 @@ lessons:
         - { it: "a casa", de: "zu Hause" }
         - { it: "in giardino", de: "im Garten" }
       note: "*A* und *in* heißen auch „nach“: *Vado a Roma*, *vado in Italia*."
+    discover:
+      sentences: [ s19, s22 ]
+      q: "Welches kleine Wort sagt, wo jemand ist?"
+      options:
+        - "Mal „a“, mal „in“"
+        - "Immer „in“"
+        - "Immer „a“"
     words:
       - { id: la-casa, it: "la casa", de: "das Haus" }
       - { id: il-cane, it: "il cane", de: "der Hund" }
@@ -113,6 +141,13 @@ lessons:
         - { it: "Questa è mia moglie.", de: "Das hier ist meine Frau." }
         - { it: "Quella è mia sorella.", de: "Das dort ist meine Schwester." }
       note: "Im Deutschen sagen wir für beides oft nur „das“. Italienisch verlangt die Entscheidung: nah oder fern?"
+    discover:
+      sentences: [ s31, s33 ]
+      q: "Was unterscheidet „questo“ und „quello“?"
+      options:
+        - "„Questo“ ist nah, „quello“ weiter weg."
+        - "„Questo“ ist männlich, „quello“ weiblich."
+        - "„Questo“ fragt, „quello“ antwortet."
     words:
       - { id: la-moglie, it: "la moglie", de: "die Ehefrau" }
       - { id: il-marito, it: "il marito", de: "der Ehemann" }

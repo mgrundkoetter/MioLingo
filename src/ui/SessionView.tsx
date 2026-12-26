@@ -4,14 +4,17 @@ import { advance, newResults, startRun, stepAudio, type Run } from '../core/run'
 import { isScene, type Session } from '../core/session'
 import { playAudio, preloadAudio, stopAudio } from '../platform/audio'
 import { isPronunciationOn, loadPronunciation, releasePronunciation } from '../platform/pronunciation'
+import { releaseMic } from '../platform/recorder'
 import { CloseButton, Player } from './controls'
 import { Mixed, RuleBody } from './RuleBody'
 import { DialogStep } from './steps/DialogStep'
+import { DiscoverStep } from './steps/DiscoverStep'
 import { ExplainStep } from './steps/ExplainStep'
 import { GapStep } from './steps/GapStep'
 import { IntroStep } from './steps/IntroStep'
 import { ListeningStep } from './steps/ListeningStep'
 import { PairsStep } from './steps/PairsStep'
+import { RoleplayStep } from './steps/RoleplayStep'
 import { SpeakStep } from './steps/SpeakStep'
 import { StoryStep } from './steps/StoryStep'
 import { TellStep } from './steps/TellStep'
@@ -49,10 +52,12 @@ export function SessionView({ session, onGrade, onExercisesDone, onQuit, onFinis
 
   // Das Modell braucht einige Sekunden zum Starten, deshalb schon vor der ersten Aufnahme.
   useEffect(() => {
-    if (!isPronunciationOn() || !session.steps.some((s) => s.type === 'speak')) return
+    if (!isPronunciationOn() || !session.steps.some((s) => s.type === 'speak' || s.type === 'roleplay')) return
     loadPronunciation().catch(() => {})
     return releasePronunciation
   }, [session])
+
+  useEffect(() => releaseMic, [])
 
   const next = (results: Record<string, boolean>) => {
     stopAudio()
@@ -75,10 +80,14 @@ export function SessionView({ session, onGrade, onExercisesDone, onQuit, onFinis
     switch (step.type) {
       case 'intro':
         return <IntroStep items={step.items} onDone={() => next({})} />
+      case 'discover':
+        return <DiscoverStep discovery={step.discovery} onDone={() => next({})} />
       case 'explain':
         return <ExplainStep rule={step.rule} onDone={() => next({})} />
       case 'dialog':
         return <DialogStep scene={step.scene} onDone={() => next({})} />
+      case 'roleplay':
+        return <RoleplayStep scene={step.scene} onDone={() => next({})} />
       case 'story':
         return <StoryStep scene={step.scene} onDone={() => next({})} />
       case 'listening':

@@ -14,6 +14,13 @@ lessons:
         - { it: "Vorrei un caffè.", de: "Ich hätte gern einen Kaffee." }
         - { it: "Vorrei pagare.", de: "Ich möchte gern bezahlen." }
       note: "*Voglio* heißt „ich will“ und klingt im Café so direkt wie im Deutschen."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Was steht direkt nach „vorrei“?"
+      options:
+        - "Einfach das, was du möchtest"
+        - "Immer ein zweites Verb"
+        - "Immer „per favore“"
     words:
       - { id: il-caffe, it: "il caffè", de: "der Kaffee" }
       - { id: lacqua, it: "l'acqua", de: "das Wasser" }
@@ -39,6 +46,13 @@ lessons:
         - { it: "lo zucchero", de: "der Zucker" }
         - { it: "l'acqua", de: "das Wasser" }
       note: "Merkhilfe: *uno zio*, *lo zio*. *Un vino*, *il vino*."
+    discover:
+      sentences: [ s11, s12 ]
+      q: "Wein und Zucker sind beide männlich. Warum heißt es einmal „il“ und einmal „lo“?"
+      options:
+        - "Es kommt darauf an, wie das nächste Wort anfängt."
+        - "„Lo“ steht nur in Fragen."
+        - "„Lo“ steht bei allem, was süß ist."
     words:
       - { id: la-birra, it: "la birra", de: "das Bier" }
       - { id: il-vino, it: "il vino", de: "der Wein" }
@@ -66,6 +80,13 @@ lessons:
         - { it: "avete", de: "ihr habt" }
         - { it: "hanno", de: "sie haben" }
       note: "*Ho* klingt wie *o* („oder“), *ha* wie *a* („in, nach“). Das h hilft beim Lesen."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Wie sagt man, dass jemand hungrig oder durstig ist?"
+      options:
+        - "Man „hat“ Hunger oder Durst."
+        - "Man „ist“ hungrig oder durstig."
+        - "Man „macht“ Hunger oder Durst."
     words:
       - { id: mangiare, it: "mangiare", de: "essen" }
       - { id: il-panino, it: "il panino", de: "das belegte Brötchen" }
@@ -89,6 +110,13 @@ lessons:
         - { it: "Posso pagare?", de: "Kann ich bezahlen?" }
         - { it: "Puoi ripetere?", de: "Kannst du wiederholen?" }
         - { it: "Può aspettare.", de: "Er oder sie kann warten." }
+    discover:
+      sentences: [ s21 ]
+      q: "Wo steht „pagare“, also „bezahlen“?"
+      options:
+        - "Direkt nach „posso“"
+        - "Am Satzende wie im Deutschen"
+        - "Ganz am Anfang"
     words:
       - { id: il-conto, it: "il conto", de: "die Rechnung" }
       - { id: pagare, it: "pagare", de: "bezahlen" }
@@ -113,6 +141,13 @@ lessons:
         - { it: "Mi piacciono i cornetti.", de: "Ich mag Hörnchen." }
         - { it: "Ti piace?", de: "Magst du es?" }
       note: "Der Artikel bleibt stehen, auch wenn wir ihn im Deutschen weglassen."
+    discover:
+      sentences: [ s27 ]
+      q: "„Mi“ heißt hier „mir“. Was sagt der Satz wörtlich?"
+      options:
+        - "Mir gefällt das Eis."
+        - "Ich esse das Eis."
+        - "Mein Eis ist gut."
     words:
       - { id: il-tavolo, it: "il tavolo", de: "der Tisch" }
       - { id: il-cameriere, it: "il cameriere", de: "der Kellner" }

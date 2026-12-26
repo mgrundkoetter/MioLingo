@@ -1,9 +1,41 @@
+import { setAudioSession } from './audio'
+
 export const canRecord = () => !!navigator.mediaDevices?.getUserMedia && 'MediaRecorder' in window
 
-/** Safari leitet Ton sonst nach einer Aufnahme leise über die Hörmuschel. */
-function setAudioSession(type: 'play-and-record' | 'playback') {
-  const session = (navigator as { audioSession?: { type: string } }).audioSession
-  if (session) session.type = type
+const KEY = 'miolingo.mikrofon'
+
+/** Bleibt das Mikrofon zwischen den Aufnahmen einer Sitzung an, fragt iOS nicht jedes Mal neu. */
+export const isMicKept = () => localStorage.getItem(KEY) === 'an'
+
+export function keepMic(on: boolean) {
+  if (on) localStorage.setItem(KEY, 'an')
+  else localStorage.removeItem(KEY)
+}
+
+let open: MediaStream | undefined
+
+const isUsable = (stream: MediaStream) => stream.getTracks().every((t) => t.readyState === 'live' && !t.muted)
+
+async function openMic(): Promise<MediaStream> {
+  if (open && isUsable(open)) return open
+  releaseMic()
+  setAudioSession('play-and-record')
+  try {
+    // Mit Echounterdrückung spielt iOS alles leiser ab, solange das Mikrofon an ist.
+    open = await navigator.mediaDevices.getUserMedia({ audio: isMicKept() ? { echoCancellation: false } : true })
+    return open
+  } catch (error) {
+    setAudioSession('playback')
+    throw error
+  }
+}
+
+/** Schaltet das Mikrofon aus. Safari leitet Ton sonst leise über die Hörmuschel. */
+export function releaseMic() {
+  if (!open) return
+  for (const track of open.getTracks()) track.stop()
+  open = undefined
+  setAudioSession('playback')
 }
 
 export type Recording = {
@@ -13,21 +45,11 @@ export type Recording = {
 }
 
 export async function startRecording(): Promise<Recording> {
-  setAudioSession('play-and-record')
-  let stream: MediaStream
-  try {
-    stream = await navigator.mediaDevices.getUserMedia({ audio: true })
-  } catch (error) {
-    setAudioSession('playback')
-    throw error
-  }
-
-  const recorder = new MediaRecorder(stream)
+  const recorder = new MediaRecorder(await openMic())
   const chunks: Blob[] = []
   recorder.ondataavailable = (e) => chunks.push(e.data)
-  const release = () => {
-    for (const track of stream.getTracks()) track.stop()
-    setAudioSession('playback')
+  const finish = () => {
+    if (!isMicKept()) releaseMic()
   }
   recorder.start()
 
@@ -35,14 +57,14 @@ export async function startRecording(): Promise<Recording> {
     stop: () =>
       new Promise((resolve) => {
         recorder.onstop = () => {
-          release()
+          finish()
           resolve(URL.createObjectURL(new Blob(chunks, { type: recorder.mimeType })))
         }
         recorder.stop()
       }),
     cancel: () => {
       if (recorder.state !== 'inactive') recorder.stop()
-      release()
+      finish()
     },
   }
 }

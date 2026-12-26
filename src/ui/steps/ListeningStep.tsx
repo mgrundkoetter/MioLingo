@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import type { Listening } from '../../content'
-import { playAudio, playRecording, stopAudio } from '../../platform/audio'
-import { focusOnMount, ListenButton, Recorder, SoundError } from '../controls'
+import { playRecording, stopAudio } from '../../platform/audio'
+import { focusOnMount, Lines, ListenButton, Recorder, SoundError } from '../controls'
 import { useRecorder, useSequence } from '../hooks'
 import { Question } from './Question'
 
@@ -106,7 +106,6 @@ function Retell({ points, onNext }: { points: string[]; onNext: () => void }) {
 }
 
 function Transcript({ scene, onDone }: { scene: Listening; onDone: () => void }) {
-  const [failed, setFailed] = useState(false)
   return (
     <>
       <div>
@@ -115,19 +114,7 @@ function Transcript({ scene, onDone }: { scene: Listening; onDone: () => void })
         </h1>
         <p>Tippe einen Satz an, um ihn zu hören.</p>
       </div>
-      <ol className="rows story">
-        {scene.lines.map((l) => (
-          <li key={l.audioId}>
-            <button onClick={() => void playAudio(l.audioId).then((ok) => setFailed(!ok))}>
-              <span className="italian" lang="it">
-                {l.it}
-              </span>
-              <span className="small">{l.de}</span>
-            </button>
-          </li>
-        ))}
-      </ol>
-      {failed && <SoundError />}
+      <Lines lines={scene.lines} />
       <button
         className="btn primary bottom"
         onClick={() => {

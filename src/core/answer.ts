@@ -17,3 +17,6 @@ export function checkAnswer(given: string, accepted: readonly string[]): Verdict
   if (accepted.some((a) => withoutAccents(a) === withoutAccents(given))) return 'accent'
   return 'wrong'
 }
+
+/** Substantive werden mit Artikel gelernt und abgefragt. */
+export const needsArticle = ({ kind, it }: { kind: string; it: string }) => kind === 'word' && /^((il|lo|la|i|gli|le) |l')/.test(it)
