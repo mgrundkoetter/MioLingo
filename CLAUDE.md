@@ -32,6 +32,7 @@ A session flows through three modules. `session.ts` turns content and progress i
 - The saved format is `version: 1` in `src/core/progress.ts`. Changing it needs a migration, because backups and devices hold old data.
 - The two voices are synthetic, `tools/audio/voices/` holds their reference clips. `clips.mjs` picks the voice from the item id.
 - Clips are not precached. `keepAudio` stores started units and the next two in Cache Storage.
+- New versions load by themselves, but only on the home view (`useUpdates`), so a running session is never interrupted.
 - `content/audio.json` records text and voice of each clip. The content test fails when it is out of date.
 - iOS only plays audio from an element unlocked by a tap, so everything goes through the single player in `src/platform/audio.ts`. Recordings (`recorder.ts`) release the microphone after each take, because playback is quiet while it is open.
 - `#/spracherkennung` is an experiment (issue #12) that measures Safari's speech recognition. Exercises do not depend on it.
