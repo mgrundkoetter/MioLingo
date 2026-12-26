@@ -18,6 +18,7 @@ export function stepAudio(step: Step): string[] {
       return step.items.map((i) => i.id)
     case 'dialog':
     case 'story':
+    case 'listening':
     case 'tell':
       return sceneLines(step.scene).map((l) => l.audioId)
     default:

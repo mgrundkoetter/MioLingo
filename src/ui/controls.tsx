@@ -22,6 +22,15 @@ export const CloseButton = ({ onClick }: { onClick: () => void }) => (
   </button>
 )
 
+export const ListenButton = ({ label, onClick }: { label: string; onClick: () => void }) => (
+  <button className="btn listen" onClick={onClick}>
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M8 5v14l11-7z" />
+    </svg>
+    <span>{label}</span>
+  </button>
+)
+
 export const SoundError = () => <p role="alert">Der Ton ließ sich nicht abspielen. Prüfe deine Verbindung und versuch es noch einmal.</p>
 
 /** Als ref: setzt den Fokus, sobald das Element erscheint. */

@@ -9,7 +9,7 @@ import { BackLink } from './controls'
 
 type Props = { unit: Unit; progress: Progress; onStart: (mode: SessionMode) => void }
 
-const SCENE_NAMES: Record<Scene['kind'], string> = { dialog: 'Dialog', story: 'Hörgeschichte', tell: 'Erzähl selbst' }
+const SCENE_NAMES: Record<Scene['kind'], string> = { dialog: 'Dialog', story: 'Hörgeschichte', listening: 'Hörverstehen', tell: 'Erzähl selbst' }
 
 export function UnitView({ unit, progress, onStart }: Props) {
   const open = openScenes(unit, progress)

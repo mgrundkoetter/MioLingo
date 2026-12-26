@@ -29,6 +29,7 @@ function summary({ session, passed }: Result) {
   if (session.lesson) return undefined
   if (session.scene?.kind === 'dialog') return 'Du hast ein ganzes Gespräch auf Italienisch geführt.'
   if (session.scene?.kind === 'story') return 'Du hast eine ganze Geschichte auf Italienisch gehört.'
+  if (session.scene?.kind === 'listening') return 'Du hast Italienisch wie im Alltag gehört und wiedergegeben.'
   if (session.scene?.kind === 'tell') return 'Du hast frei auf Italienisch erzählt.'
   return undefined
 }

@@ -195,3 +195,41 @@ story:
         - Um neun
         - Um acht
         - Um halb acht
+
+listening:
+  title: "Durchsage am Bahnhof"
+  setting: "Du stehst am Bahnhof in Bologna und willst nach Florenz. Dein Zug soll um 9:10 Uhr von Gleis 2 fahren."
+  lines:
+    - { it: "Attenzione! Il treno per Firenze delle nove e dieci è in ritardo.", de: "Achtung! Der Zug nach Florenz um neun Uhr zehn hat Verspätung." }
+    - { it: "Il ritardo è di venti minuti.", de: "Die Verspätung beträgt zwanzig Minuten." }
+    - { it: "Il treno parte alle nove e mezza dal binario quattro.", de: "Der Zug fährt um halb zehn von Gleis vier ab." }
+    - { it: "Attenzione: oggi non parte dal binario due.", de: "Achtung: Heute fährt er nicht von Gleis zwei ab." }
+    - { it: "Il treno per Milano parte alle dieci dal binario cinque.", de: "Der Zug nach Mailand fährt um zehn von Gleis fünf ab." }
+    - { it: "Buon viaggio!", de: "Gute Reise!" }
+  gist:
+    q: "Was heißt das für dich?"
+    options:
+      - "Du wartest länger und musst zu einem anderen Gleis."
+      - "Dein Zug fällt heute aus."
+      - "Dein Zug ist schon weg."
+  details:
+    - q: "Wann fährt dein Zug?"
+      options:
+        - "Um 9:30 Uhr"
+        - "Um 9:20 Uhr"
+        - "Um 10:00 Uhr"
+    - q: "Von welchem Gleis fährt dein Zug?"
+      options:
+        - "Gleis 4"
+        - "Gleis 2"
+        - "Gleis 5"
+    - q: "Wohin fährt der Zug um zehn?"
+      options:
+        - "Nach Mailand"
+        - "Nach Florenz"
+        - "Nach Rom"
+  points:
+    - "Der Zug nach Florenz hat zwanzig Minuten Verspätung."
+    - "Er fährt um halb zehn."
+    - "Er fährt von Gleis vier statt von Gleis zwei."
+    - "Der Zug nach Mailand fährt um zehn von Gleis fünf."

@@ -10,6 +10,7 @@ import { DialogStep } from './steps/DialogStep'
 import { ExplainStep } from './steps/ExplainStep'
 import { GapStep } from './steps/GapStep'
 import { IntroStep } from './steps/IntroStep'
+import { ListeningStep } from './steps/ListeningStep'
 import { PairsStep } from './steps/PairsStep'
 import { SpeakStep } from './steps/SpeakStep'
 import { StoryStep } from './steps/StoryStep'
@@ -80,6 +81,8 @@ export function SessionView({ session, onGrade, onExercisesDone, onQuit, onFinis
         return <DialogStep scene={step.scene} onDone={() => next({})} />
       case 'story':
         return <StoryStep scene={step.scene} onDone={() => next({})} />
+      case 'listening':
+        return <ListeningStep scene={step.scene} onDone={() => next({})} />
       case 'tell':
         return <TellStep scene={step.scene} onDone={() => next({})} />
       case 'pairs':

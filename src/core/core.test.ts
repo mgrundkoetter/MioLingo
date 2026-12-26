@@ -36,7 +36,7 @@ describe('Bilder', () => {
       const count = (id: string) => owners.filter((o) => o === id).length
       expect(owners).toHaveLength(CELLS)
       expect(unit.lessons.map((l) => count(l.id))).toEqual(unit.lessons.map(() => 4))
-      expect(unitScenes(unit).every((s) => count(s.id) > 0)).toBe(true)
+      expect(unitScenes(unit).every((s) => count(s.id) > 0 === (s.kind !== 'listening'))).toBe(true)
     }
   })
   it('legen mit jeder Lektion in jeder Reihe eine Fliese', () => {
@@ -250,10 +250,10 @@ describe('buildSession', () => {
     expect(types(steps)).not.toContain('tiles')
     expect(steps.some((s) => s.type === 'type' && s.prompt === 'text')).toBe(true)
   })
-  it('öffnet Dialog und Geschichte mit dem Fortschritt und bietet sie einmal an', () => {
+  it('öffnet Dialog, Geschichte und Hörstück mit dem Fortschritt und bietet sie einmal an', () => {
     const [unit] = units
     const after = (n: number) => finishSession(emptyProgress(), unit!.lessons.slice(0, n).map((l) => l.id), today)
-    expect([2, 3, 5].map((n) => openScenes(unit!, after(n)).length)).toEqual([0, 1, 2])
+    expect([2, 3, 5].map((n) => openScenes(unit!, after(n)).length)).toEqual([0, 1, 3])
     expect(types(build(after(3), { kind: 'daily' }).steps).at(-1)).toBe('dialog')
     expect(types(build(finishSession(after(3), [unit!.dialog.id], today), { kind: 'daily' }).steps)).not.toContain('dialog')
   })

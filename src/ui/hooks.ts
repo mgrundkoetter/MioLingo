@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { useRegisterSW } from 'virtual:pwa-register/react'
+import type { Line } from '../content'
 import { toDay } from '../core/dates'
-import { stopAudio } from '../platform/audio'
+import { playSequence, stopAudio } from '../platform/audio'
 import { startRecording, type Recording } from '../platform/recorder'
 
 /** Der heutige Tag, auch wenn die App über Nacht offen bleibt. */
@@ -112,4 +113,26 @@ export function useRecorder(onRecorded: (url: string) => void) {
   }
 
   return { state, url, error, toggle }
+}
+
+/** Spielt Zeilen am Stück ab. `line` ist die laufende, `heard` gilt nach dem ersten vollständigen Hören. */
+export function useSequence(lines: Line[]) {
+  const [line, setLine] = useState<number>()
+  const [heard, setHeard] = useState(false)
+  const [failed, setFailed] = useState(false)
+  const attempt = useRef(0)
+
+  const listen = async () => {
+    const own = ++attempt.current
+    setFailed(false)
+    const result = await playSequence(
+      lines.map((l) => l.audioId),
+      setLine,
+    )
+    if (own !== attempt.current) return
+    setLine(undefined)
+    setFailed(result === 'failed')
+    if (result === 'done') setHeard(true)
+  }
+  return { line, heard, failed, setFailed, listen }
 }
