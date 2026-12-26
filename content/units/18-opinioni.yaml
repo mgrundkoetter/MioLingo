@@ -2,6 +2,7 @@ id: opinioni
 title: Meinungen
 subtitle: Höflich zustimmen, widersprechen und vorschlagen
 stage: 4
+picture: { it: Le Tre Cime di Lavaredo, de: Die Drei Zinnen }
 
 lessons:
   - rule:

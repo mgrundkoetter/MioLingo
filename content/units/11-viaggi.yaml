@@ -2,6 +2,7 @@ id: viaggi
 title: Wege, Bahn und Hotel
 subtitle: Unterwegs in Italien
 stage: 2
+picture: { it: La gondola, de: Die Gondel in Venedig }
 
 lessons:
   - rule:

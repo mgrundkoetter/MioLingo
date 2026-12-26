@@ -2,6 +2,7 @@ id: vestiti
 title: Kleidung und Farben
 subtitle: Beschreiben, vergleichen, aussuchen
 stage: 1
+picture: { it: Il carnevale di Venezia, de: Der Karneval in Venedig }
 
 lessons:
   - rule:

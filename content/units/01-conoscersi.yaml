@@ -2,6 +2,7 @@ id: conoscersi
 title: Kennenlernen
 subtitle: Begrüßen, vorstellen, nach dem Befinden fragen
 stage: 1
+picture: { it: Il Colosseo, de: Das Kolosseum in Rom }
 lessons:
   - rule:
       id: essere

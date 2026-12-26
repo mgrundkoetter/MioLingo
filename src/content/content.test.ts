@@ -39,6 +39,10 @@ describe('Inhalte', () => {
     expect(choices.filter((c) => new Set(c).size !== c.length)).toEqual([])
   })
 
+  it('haben je ein Bild', () => {
+    expect(units.filter((u) => !existsSync(`content/pictures/${u.id}.svg`)).map((u) => u.id)).toEqual([])
+  })
+
   it('haben ab Stufe 3 eine Sprechaufgabe', () => {
     expect(units.filter((u) => u.stage >= 3 && !u.tell).map((u) => u.id)).toEqual([])
   })

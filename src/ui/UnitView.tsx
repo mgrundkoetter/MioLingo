@@ -1,7 +1,9 @@
 import { unitScenes, type Scene, type Unit } from '../content'
+import { CELLS, laidCells } from '../core/picture'
 import type { Progress } from '../core/progress'
 import { openScenes, type SessionMode } from '../core/session'
-import { LessonTile, Panel } from './Maiolica'
+import { LessonTile } from './Maiolica'
+import { Picture, PictureTitle } from './Picture'
 import { RuleBody } from './RuleBody'
 import { BackLink } from './controls'
 
@@ -11,6 +13,7 @@ const SCENE_NAMES: Record<Scene['kind'], string> = { dialog: 'Dialog', story: 'H
 
 export function UnitView({ unit, progress, onStart }: Props) {
   const open = openScenes(unit, progress)
+  const laid = laidCells(unit, progress)
   const complete = unit.lessons.every((l) => progress.lessons[l.id])
 
   return (
@@ -22,9 +25,10 @@ export function UnitView({ unit, progress, onStart }: Props) {
           <p>{unit.subtitle}</p>
         </div>
       </header>
-      <div className="bleed">
-        <Panel unit={unit} progress={progress} />
-      </div>
+      <section className="bleed">
+        <Picture unit={unit} progress={progress} />
+        {laid < CELLS ? <p className="small">{laid} von {CELLS} Fliesen. Jede Lektion legt vier, den Rest ergeben die Übungen unter „Anwenden“.</p> : <PictureTitle unit={unit} progress={progress} />}
+      </section>
 
       {!complete && (
         <section>

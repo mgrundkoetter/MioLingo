@@ -5,10 +5,11 @@ MioLingo hilft dir, jeden Tag ein bisschen Italienisch zu üben. Die App ist fü
 **[MioLingo öffnen](https://mgrundkoetter.github.io/MioLingo/)**
 
 <p>
-  <img src="docs/start.png" width="24%" alt="Startseite mit der nächsten Lektion und dem Knopf „Sitzung starten“">
-  <img src="docs/regel.png" width="24%" alt="Kurze Erklärung zu questo und quello mit Beispielen">
-  <img src="docs/satz.png" width="24%" alt="Übung: einen Satz aus Wörtern zusammensetzen">
-  <img src="docs/dialog.png" width="24%" alt="Dialog in einer Bar mit drei möglichen Antworten">
+  <img src="docs/start.png" width="19%" alt="Startseite mit der nächsten Lektion und dem Knopf „Sitzung starten“">
+  <img src="docs/regel.png" width="19%" alt="Kurze Erklärung zu questo und quello mit Beispielen">
+  <img src="docs/satz.png" width="19%" alt="Übung: einen Satz aus Wörtern zusammensetzen">
+  <img src="docs/dialog.png" width="19%" alt="Dialog in einer Bar mit drei möglichen Antworten">
+  <img src="docs/bild.png" width="19%" alt="Bild von Burano, dem noch vier Fliesen fehlen">
 </p>
 
 ## So lernst du
@@ -22,7 +23,7 @@ Tippe auf „Sitzung starten“, den Rest stellt die App zusammen. Zuerst kommen
 - **Dialoge und Geschichten:** In jeder Einheit führst du ein kleines Gespräch und hörst eine Geschichte.
 - **Erzähl selbst:** Ab Stufe 3 erzählst du frei, zum Beispiel von deinem Wochenende. Stichpunkte helfen dir, danach hörst du ein Beispiel.
 
-Mit jeder Lektion bemalst du eine Fliese. So entsteht nach und nach deine eigene Wand im Stil italienischer Majolika. Wenn du mal einen Tag auslässt, geht deine Serie nicht verloren.
+Mit jeder Lektion legst du vier Fliesen eines Bilds, zum Beispiel vom Kolosseum, von der Amalfiküste oder von Sizilien. Dialog und Geschichte machen es fertig. Jede Einheit hat ihr eigenes Bild. Wenn du mal einen Tag auslässt, geht deine Serie nicht verloren.
 
 ## Inhalte
 
@@ -66,7 +67,7 @@ Jeder Push auf `main` wird nach grünen Tests veröffentlicht. Geplant wird übe
 
 ## Inhalte ergänzen
 
-Jede Einheit ist eine Datei in `content/units/`. Nach einer Änderung an italienischen Texten `npm run audio` ausführen und die neuen Dateien mit einchecken.
+Jede Einheit ist eine Datei in `content/units/`. Dazu gehört ein Bild `content/pictures/<id>.svg` im Format 600 x 400. Nach einer Änderung an italienischen Texten `npm run audio` ausführen und die neuen Dateien mit einchecken.
 
 ```yaml
 - id: s01

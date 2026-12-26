@@ -2,6 +2,7 @@ id: progetti
 title: Pläne
 subtitle: Über morgen, nächstes Jahr und Träume sprechen
 stage: 4
+picture: { it: Lo Stivale, de: "Italien, der Stiefel" }
 
 lessons:
   - rule:

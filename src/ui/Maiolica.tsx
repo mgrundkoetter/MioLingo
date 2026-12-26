@@ -1,6 +1,5 @@
 import type { ReactNode } from 'react'
-import { units, type Unit } from '../content'
-import type { Progress } from '../core/progress'
+import { units } from '../content'
 
 // Jede Fliese misst 100 x 100. Die Muster sind an den Kanten symmetrisch und
 // setzen sich deshalb in der Nachbarfliese fort. Farben: siehe .maiolica in app.css.
@@ -140,23 +139,6 @@ type LessonTileProps = { unitId: string; number: number; painted?: boolean; clas
 export const LessonTile = ({ unitId, number, ...rest }: LessonTileProps) => (
   <Tile motif={motifOf(unitId)} palette={PALETTES[Math.floor(motifOf(unitId) / MOTIFS.length) % PALETTES.length]} inverse={number % 2 === 0} {...rest} />
 )
-
-/** Die Fliesen einer Einheit, bemalt sind die abgeschlossenen Lektionen. */
-export function Panel({ unit, progress, fresh }: { unit: Unit; progress: Progress; fresh?: string }) {
-  return (
-    <div className="panel">
-      {unit.lessons.map((lesson) => (
-        <LessonTile
-          key={lesson.id}
-          unitId={unit.id}
-          number={lesson.number}
-          painted={!!progress.lessons[lesson.id]}
-          className={lesson.id === fresh ? 'fresh' : ''}
-        />
-      ))}
-    </div>
-  )
-}
 
 export const Frieze = () => (
   <div className="frieze">

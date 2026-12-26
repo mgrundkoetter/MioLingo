@@ -2,6 +2,7 @@ id: al-bar
 title: In der Bar
 subtitle: Bestellen, bezahlen, höflich bleiben
 stage: 1
+picture: { it: Il caffè, de: Kaffee aus der Moka }
 lessons:
   - rule:
       id: vorrei

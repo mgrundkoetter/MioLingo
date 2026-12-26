@@ -2,6 +2,7 @@ id: vacanze
 title: Von Reisen erzählen
 subtitle: Urlaub, Erlebnisse und Eindrücke
 stage: 3
+picture: { it: La Sicilia, de: Sizilien mit dem Ätna }
 
 lessons:
   - rule:

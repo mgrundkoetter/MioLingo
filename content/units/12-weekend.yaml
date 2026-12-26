@@ -2,6 +2,7 @@ id: weekend
 title: Das Wochenende
 subtitle: Erzählen, was du gemacht hast
 stage: 3
+picture: { it: La Costiera amalfitana, de: Die Amalfiküste }
 
 lessons:
   - rule:

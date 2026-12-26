@@ -2,6 +2,7 @@ id: salute
 title: Gesundheit
 subtitle: Beschwerden, Ratschläge und Apotheke
 stage: 3
+picture: { it: Le colline toscane, de: Die Hügel der Toskana }
 
 lessons:
   - rule:
