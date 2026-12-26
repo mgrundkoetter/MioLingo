@@ -389,7 +389,7 @@ test('frei erzählen, sich anhören und das Beispiel vergleichen', async ({ page
 })
 
 test('frei erzählen geht auch ohne Mikrofon', async ({ page }) => {
-  await page.addInitScript(() => Object.assign(window, { MediaRecorder: undefined }))
+  await page.addInitScript(() => Reflect.deleteProperty(window, 'MediaRecorder'))
   await seedWith(page, finishedUnit('weekend'))
   await page.goto('#/einheit/weekend')
   await page.getByRole('button', { name: /Erzähl selbst/ }).click()
