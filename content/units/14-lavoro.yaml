@@ -16,6 +16,13 @@ lessons:
         - { it: Le scrivo., de: Ich schreibe ihr. }
         - { it: Gli ho telefonato., de: Ich habe ihn angerufen. }
       note: "Bei *telefonare* und *chiedere* steht im Italienischen „wem“: *Le telefono*, „ich rufe sie an“."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Welches Wort heißt „ihm“?"
+      options:
+        - "„Gli“"
+        - "„Le“"
+        - "„Ho“"
     words:
       - { id: telefonare, it: telefonare, de: anrufen }
       - { id: il-collega, it: il collega, de: der Kollege }
@@ -67,6 +74,13 @@ lessons:
         - { it: Conosco Marco., de: Ich kenne Marco. }
         - { it: Conosce bene Roma., de: Er kennt Rom gut. }
       note: "*Posso nuotare* heißt „ich darf“ oder „es ist gerade möglich“. *So nuotare* heißt „ich habe es gelernt“."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Wann nimmt man „conoscere“?"
+      options:
+        - "Bei Personen, die man kennt"
+        - "Bei Dingen, die man weiß"
+        - "Nur in Fragen"
     words:
       - { id: sapere, it: sapere, de: "wissen, können" }
       - { id: conoscere, it: conoscere, de: kennen }
@@ -116,6 +130,13 @@ lessons:
         - { it: Non ho potuto dormire., de: Ich konnte nicht schlafen. }
         - { it: Ha voluto pagare lui., de: Er wollte unbedingt bezahlen. }
       note: Bei Verben mit *essere* sagt man oft *sono dovuto andare*. *Ho dovuto andare* hört man auch.
+    discover:
+      sentences: [ s13 ]
+      q: "In welcher Form steht „arbeiten“ nach „ho dovuto“?"
+      options:
+        - "In der Grundform"
+        - "Als Partizip auf -ato"
+        - "In der Ich-Form"
     words:
       - { id: il-progetto, it: il progetto, de: das Projekt }
       - { id: la-mail, it: la mail, de: die E-Mail }
@@ -164,6 +185,13 @@ lessons:
         - { it: la mail che ho scritto, de: "die E-Mail, die ich geschrieben habe" }
         - { it: le persone che conosco, de: "die Leute, die ich kenne" }
       note: "*Che* darf nie wegfallen, genau wie „die“ in „die Leute, die ich kenne“."
+    discover:
+      sentences: [ s20, s21 ]
+      q: "Im Deutschen heißt es hier „das“ und „die“. Und im Italienischen?"
+      options:
+        - "Beide Male „che“"
+        - "Je nach Geschlecht ein anderes Wort"
+        - "Es steht gar nichts."
     words:
       - { id: la-persona, it: la persona, de: die Person }
       - { id: lazienda, it: l'azienda, de: die Firma }
@@ -212,6 +240,13 @@ lessons:
         - { it: "È tardi, quindi vado.", de: "Es ist spät, also gehe ich." }
         - { it: "È caro, però è bello.", de: "Es ist teuer, aber schön." }
       note: "*Ma* und *però* heißen beide „aber“. *Però* betont den Gegensatz etwas mehr."
+    discover:
+      sentences: [ s25 ]
+      q: "Im Deutschen rutscht „muss“ nach „weil“ ans Ende. Und „devo“?"
+      options:
+        - "Es steht direkt nach „perché“."
+        - "Es rutscht auch ans Ende."
+        - "Es fällt weg."
     words:
       - { id: perche, it: perché, de: "weil, warum" }
       - { id: quindi, it: quindi, de: "also, deshalb" }
@@ -323,6 +358,46 @@ story:
         - Der Kellner
         - Ein Kunde
 
+listening:
+  title: "Anruf aus dem Büro"
+  setting: "Du arbeitest in einer Firma in Turin. Auf deiner Mailbox ist eine Nachricht von Elena aus dem Büro."
+  lines:
+    - { it: "Buongiorno, sono Elena, dall'ufficio.", de: "Guten Tag, hier ist Elena aus dem Büro." }
+    - { it: "Il capo ha dovuto spostare la riunione.", de: "Der Chef musste die Besprechung verschieben." }
+    - { it: "Non è più oggi alle tre, ma domani alle dieci.", de: "Sie ist nicht mehr heute um drei, sondern morgen um zehn." }
+    - { it: "Siamo al secondo piano, perché la stanza grande è occupata.", de: "Wir sind im zweiten Stock, weil der große Raum besetzt ist." }
+    - { it: "Può mandarmi il documento che ha scritto?", de: "Können Sie mir das Dokument schicken, das Sie geschrieben haben?" }
+    - { it: "Il capo lo vuole leggere prima della riunione.", de: "Der Chef will es vor der Besprechung lesen." }
+    - { it: "Grazie, a domani!", de: "Danke, bis morgen!" }
+  gist:
+    q: "Warum ruft Elena an?"
+    options:
+      - "Ein Termin hat sich geändert."
+      - "Du hast einen Termin verpasst."
+      - "Sie ist krank."
+  details:
+    - q: "Wann ist die Besprechung jetzt?"
+      options:
+        - "Morgen um zehn"
+        - "Heute um drei"
+        - "Morgen um drei"
+    - q: "Warum trefft ihr euch im zweiten Stock?"
+      options:
+        - "Der große Raum ist besetzt."
+        - "Dort ist das Büro des Chefs."
+        - "Dort ist es ruhiger."
+    - q: "Was sollst du schicken?"
+      options:
+        - "Ein Dokument, das du geschrieben hast"
+        - "Deine Telefonnummer"
+        - "Eine Rechnung"
+  points:
+    - "Die Besprechung wurde verschoben."
+    - "Sie ist morgen um zehn statt heute um drei."
+    - "Ihr trefft euch im zweiten Stock, weil der große Raum besetzt ist."
+    - "Du sollst dein Dokument schicken."
+    - "Der Chef will es vorher lesen."
+
 tell:
   title: Meine Arbeit
   task: Erzähl von deiner Arbeit und von einem anstrengenden Tag.
@@ -335,3 +410,33 @@ tell:
     - { it: Lavoro in un'azienda che vende computer., de: "Ich arbeite in einer Firma, die Computer verkauft." }
     - { it: Il lavoro mi piace perché i colleghi sono simpatici., de: "Die Arbeit gefällt mir, weil die Kollegen nett sind." }
     - { it: Ieri però ho dovuto lavorare fino a tardi., de: Gestern musste ich aber bis spät arbeiten. }
+
+literal:
+  dialog:
+    - "Hallo, weißt wo-ist die Besprechung?"
+    - "Nein, mir tut-leid, nicht es weiß."
+    - "Hast gefragt an Giulia?"
+    - "Ihr habe geschrieben, aber nicht mir hat geantwortet."
+    - "Seltsam. Ah, hier eine Nachricht vom Chef!"
+    - "Was hat geschrieben?"
+    - "Hat gemusst verschieben die Besprechung auf morgen."
+    - "Also jetzt sind frei!"
+    - "Genau. Kennst die Bar neue in Platz?"
+    - "Nein, aber dorthin komme gern."
+  story:
+    - "Heute ist der erste Tag von Anna in einer neuen Firma."
+    - "An-der Bar vor bei-dem-Büro trifft einen Herrn freundlichen."
+    - "Bin nervös, weil nicht kenne niemanden."
+    - "Wie-ist der Chef?"
+    - "Nicht es weiß, aber sagen dass ist sehr schwierig."
+    - "Der Herr lacht und ihr zahlt den Kaffee."
+    - "Um-die neun Anna tritt-ein in-den Raum von-der Besprechung."
+    - "Guten-Tag, Anna. Bin ich der Chef schwierige!"
+  listening:
+    - "Guten-Tag, bin Elena, aus-dem-Büro."
+    - "Der Chef hat gemusst verschieben die Besprechung."
+    - "Nicht ist mehr heute um-die drei, sondern morgen um-die zehn."
+    - "Sind im zweiten Stock, weil der Raum große ist besetzt."
+    - "Können schicken-mir das Dokument das haben geschrieben?"
+    - "Der Chef es will lesen vor von-der Besprechung."
+    - "Danke, bis morgen!"

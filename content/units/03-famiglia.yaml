@@ -278,3 +278,32 @@ listening:
     - "Der Großvater ist neunzig und erzählt immer dieselbe Geschichte."
     - "Es gibt einen großen, netten Hund."
     - "Marco fragt, ob du auch kommst."
+
+literal:
+  dialog:
+    - "Schau, diese ist die meine Familie."
+    - "Was-für schönes Foto! Wer ist diese?"
+    - "Ist meine Schwester Marta."
+    - "Wie-viele Jahre hat?"
+    - "Hat dreißig-Jahre und hat zwei Kinder."
+    - "Und jener Herr nahe bei ihr?"
+    - "Jener ist ihr Ehemann, Andrea. Und du, hast Geschwister?"
+    - "Ja, habe einen Bruder."
+    - "Wie schön! Lebt nahe bei dir?"
+    - "Nein, wohnt in Mailand."
+  story:
+    - "Den Sonntag gehen immer zu-der Großmutter."
+    - "Die Großmutter hat achtzig-Jahre und kocht sehr gut."
+    - "Essen alle zusammen in Garten."
+    - "Mein Bruder hat immer Hunger."
+    - "Großmutter, wo-ist der Käse?"
+    - "Der Käse nicht da-ist mehr."
+    - "Der Hund ist unter dem Tisch und ist sehr glücklich."
+  listening:
+    - "Hallo! Sonntag essen alle in Haus von-den meinen Eltern."
+    - "Da sind auch meine Schwester Elena und ihr Ehemann."
+    - "Haben zwei Kinder, Sofia und Matteo."
+    - "Sofia hat acht Jahre und Matteo hat fünf Jahre."
+    - "Mein Großvater hat neunzig-Jahre und erzählt immer die gleiche Geschichte!"
+    - "Und dann da-ist der Hund: ist sehr groß, aber ist sympathisch."
+    - "Kommst auch du?"

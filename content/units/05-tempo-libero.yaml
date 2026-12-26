@@ -19,6 +19,13 @@ lessons:
         - { it: leggete, de: ihr lest }
         - { it: leggono, de: sie lesen }
       note: "*Parla* mit -a, *legge* mit -e. Der Vokal der Grundform verrät es."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Bei „parlare“ heißt es „Marta parla“. Wie endet das Verb hier bei Marta?"
+      options:
+        - "Auf -e"
+        - "Auf -a"
+        - "Auf -o"
     words:
       - { id: leggere, it: leggere, de: lesen }
       - { id: scrivere, it: scrivere, de: schreiben }
@@ -68,6 +75,13 @@ lessons:
         - { it: capisce, de: "er, sie versteht" }
         - { it: capiamo, de: wir verstehen }
       note: Ob ein Verb -isc- braucht, sieht man ihm nicht an. Lern einfach die Ich-Form mit.
+    discover:
+      sentences: [ s08, s10 ]
+      q: "Das Verb heißt „finire“. Was ist in beiden Sätzen dazugekommen?"
+      options:
+        - "Ein -isc- in der Mitte"
+        - "Ein -are am Ende"
+        - "Ein „non“ davor"
     words:
       - { id: dormire, it: dormire, de: schlafen }
       - { id: finire, it: finire, de: beenden }
@@ -115,6 +129,13 @@ lessons:
         - { it: Ti piace ballare?, de: Tanzt du gern? }
         - { it: Mi piacciono i film italiani., de: Ich mag italienische Filme. }
       note: "Für „nicht gern“ setzt du *non* ganz an den Anfang: *Non mi piace correre.*"
+    discover:
+      sentences: [ s13, s14 ]
+      q: "In welcher Form stehen „reisen“ und „tanzen“?"
+      options:
+        - "In der Grundform"
+        - "In der Ich-Form"
+        - "In der Mehrzahl"
     words:
       - { id: ballare, it: ballare, de: tanzen }
       - { id: cantare, it: cantare, de: singen }
@@ -164,6 +185,13 @@ lessons:
         - { it: andate, de: ihr geht }
         - { it: vanno, de: sie gehen }
       note: "*Andiamo!* heißt auch „Los geht's!“."
+    discover:
+      sentences: [ s20, s24 ]
+      q: "Was steht zwischen „gehen“ und dem zweiten Verb?"
+      options:
+        - "Ein „a“"
+        - "Ein „in“"
+        - "Gar nichts"
     words:
       - { id: nuotare, it: nuotare, de: schwimmen }
       - { id: il-mare, it: il mare, de: das Meer }
@@ -214,6 +242,13 @@ lessons:
         - { it: giocare a carte, de: Karten spielen }
         - { it: suonare la chitarra, de: Gitarre spielen }
       note: "*Suonare* ohne Instrument heißt auch „klingeln“."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Beides heißt „spielen“. Wann nimmt man „suonare“?"
+      options:
+        - "Bei Instrumenten"
+        - "Bei Sport"
+        - "Bei Freunden"
     words:
       - { id: giocare, it: giocare, de: spielen }
       - { id: il-calcio, it: il calcio, de: der Fußball }
@@ -362,3 +397,33 @@ listening:
     - "Am Sonntagmorgen gibt es ein Fußballspiel."
     - "Man kann zuschauen oder mitspielen."
     - "Das Fest kostet fünf Euro, das Spiel nichts."
+
+literal:
+  dialog:
+    - "Hallo! Was machst dieses Ende Woche?"
+    - "Samstag gehe ans Meer."
+    - "Wie schön! Dir gefällt schwimmen?"
+    - "Ja, sehr. Und an dir?"
+    - "Mir gefällt von mehr lesen. Lese ein Buch sehr schön."
+    - "Welches Buch ist?"
+    - "Ist eine Geschichte italienische. Und Sonntag, spielen an Karten?"
+    - "Gern! Um welche Uhrzeit?"
+    - "Um-die vier, in Haus meinem."
+    - "Perfekt, bis Sonntag!"
+  story:
+    - "Luca spielt die Gitarre seit einem Monat."
+    - "Spielt den Morgen, den Nachmittag und den Abend."
+    - "Aber kennt nur ein Lied."
+    - "Die seine Nachbarin, Marta, arbeitet bei Nacht."
+    - "Den Morgen will schlafen."
+    - "Luca, dir gefällt lesen?"
+    - "Ja, warum?"
+    - "Hier zehn Bücher. Sind für dich!"
+  listening:
+    - "Guten-Tag von Radio Meer! Was macht Samstag und Sonntag?"
+    - "Euch gefällt tanzen? Samstag Abend da-ist ein Fest am Strand."
+    - "Die Musik beginnt um-die neun."
+    - "Bevorzugt den Sport? Sonntag Morgen da-ist ein Spiel von Fußball."
+    - "Könnt anschauen das Spiel oder spielen auch ihr."
+    - "Das Fest kostet fünf Euro, das Spiel nicht kostet nichts."
+    - "Also, uns sehen am Strand!"

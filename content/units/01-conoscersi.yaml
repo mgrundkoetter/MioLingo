@@ -18,6 +18,13 @@ lessons:
         - { it: "siete", de: "ihr seid" }
         - { it: "sono", de: "sie sind" }
       note: "*Sono* heißt „ich bin“ und „sie sind“. Was gemeint ist, zeigt der Zusammenhang."
+    discover:
+      sentences: [ s01 ]
+      q: "Welches Wort für „ich“ steht in diesem Satz?"
+      options:
+        - "Keins, „sono“ verrät es schon."
+        - "„Ciao“"
+        - "„Marco“"
     words:
       - { id: ciao, it: "ciao", de: "hallo, tschüss" }
       - { id: buongiorno, it: "buongiorno", de: "guten Tag" }
@@ -41,6 +48,13 @@ lessons:
         - { it: "Paolo è alto.", de: "Paolo ist groß." }
         - { it: "Lucia è alta.", de: "Lucia ist groß." }
       note: "Wörter auf -e können beides sein. Dort lernst du den Artikel mit."
+    discover:
+      sentences: [ s11 ]
+      q: "Ein Mann ist „italiano“. Was ist bei Lucia anders?"
+      options:
+        - "Am Ende steht ein -a."
+        - "Es steht ein anderes Verb."
+        - "Nichts, es klingt genauso."
     words:
       - { id: tedesco, it: "tedesco", de: "deutsch" }
       - { id: italiano, it: "italiano", de: "italienisch" }
@@ -68,6 +82,13 @@ lessons:
         - { it: "parlate", de: "ihr sprecht" }
         - { it: "parlano", de: "sie sprechen" }
       note: "Das -o für „ich“ gilt bei fast allen italienischen Verben."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Woran erkennst du, wer spricht?"
+      options:
+        - "An der Endung: -o oder -i"
+        - "Am Wort „tedesco“"
+        - "Nur am Fragezeichen"
     words:
       - { id: parlare, it: "parlare", de: "sprechen" }
       - { id: capire, it: "capire", de: "verstehen" }
@@ -93,6 +114,13 @@ lessons:
         - { it: "uno studente", de: "ein Student" }
         - { it: "un'amica", de: "eine Freundin" }
       note: "Vor einem Vokal wird *una* zu *un'*. Das männliche *un* bleibt ohne Apostroph: *un amico*."
+    discover:
+      sentences: [ s20, s21 ]
+      q: "Büro und Student sind beide männlich. Worauf kommt es bei „un“ und „uno“ wohl an?"
+      options:
+        - "Auf den Anfang des nächsten Wortes"
+        - "Darauf, ob es eine Person ist"
+        - "Auf die Person, die spricht"
     words:
       - { id: il-lavoro, it: "il lavoro", de: "die Arbeit" }
       - { id: lavorare, it: "lavorare", de: "arbeiten" }
@@ -116,6 +144,13 @@ lessons:
         - { it: "Come stai?", de: "Wie geht es dir?" }
         - { it: "Come sta?", de: "Wie geht es Ihnen?" }
       note: "Auch einen Mann siezt man mit *Lei*."
+    discover:
+      sentences: [ s28 ]
+      q: "Einen Freund fragst du „Come stai?“. Was ist hier anders?"
+      options:
+        - "Das Verb: „sta“ statt „stai“"
+        - "Es kommt ein Wort für „Sie“ dazu."
+        - "Nur der Name"
     words:
       - { id: lamico, it: "l'amico", de: "der Freund" }
       - { id: lamica, it: "l'amica", de: "die Freundin" }
@@ -243,3 +278,33 @@ listening:
     - "Sie spricht Italienisch, Englisch und etwas Deutsch."
     - "Im Unterricht wird nur Italienisch gesprochen."
     - "Man darf immer fragen."
+
+literal:
+  dialog:
+    - "Hallo! Ich bin Marco. Und du, wie dich nennst?"
+    - "Mich nenne Alex, Vergnügen."
+    - "Vergnügen! Nicht bist von hier, wahr? Von wo bist?"
+    - "Komme aus-dem Deutschland, aus Berlin."
+    - "Aber sprichst gut Italienisch!"
+    - "Danke, aber spreche nur ein bisschen."
+    - "Welche Arbeit machst?"
+    - "Bin Lehrer."
+    - "Wie schön! Morgen bin noch hier an-der Bar. Bis morgen, Alex!"
+    - "Bis morgen, Marco!"
+  story:
+    - "Lucia wohnt in Rom."
+    - "Ist Lehrerin und arbeitet viel."
+    - "Heute ist ein bisschen müde."
+    - "In Schule da-ist ein neuer Kollege."
+    - "Hallo, bin Peter. Bin deutsch."
+    - "Vergnügen, Peter. Sprichst gut Italienisch!"
+    - "Danke, aber nicht verstehe immer alles."
+    - "Jetzt Lucia und Peter sind Freunde."
+  listening:
+    - "Guten-Tag an alle! Mich nenne Francesca Rossi."
+    - "Bin die eure Lehrerin von Italienisch."
+    - "Bin aus Florenz, aber wohne in Rom."
+    - "Spreche Italienisch, Englisch und ein bisschen von Deutsch."
+    - "Aber in Klasse sprechen nur Italienisch!"
+    - "Nicht versteht ein Wort? Kein Problem, könnt immer fragen."
+    - "Und jetzt trifft an euch: wie euch nennt?"

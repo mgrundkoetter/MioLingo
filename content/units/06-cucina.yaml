@@ -17,6 +17,13 @@ lessons:
         - { it: dei pomodori, de: (einige) Tomaten }
         - { it: dell'acqua, de: (etwas) Wasser }
       note: "In Sätzen mit „kein“ fällt es weg: *Non ho pane.*"
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Im Deutschen steht hier nur „Brot“ und „Nudeln“. Was bedeuten „del“ und „della“ wohl?"
+      options:
+        - "Eine unbestimmte Menge, also „etwas“"
+        - "„Dieses“ und „diese“"
+        - "„Kein“ und „keine“"
     words:
       - { id: la-pasta, it: la pasta, de: die Nudeln }
       - { id: il-pomodoro, it: il pomodoro, de: die Tomate }
@@ -68,6 +75,13 @@ lessons:
         - { it: una bottiglia di vino, de: eine Flasche Wein }
         - { it: un bicchiere d'acqua, de: ein Glas Wasser }
       note: "*Un po' di* gehört auch dazu: *un po' di sale*."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Was steht zwischen der Menge und der Sache?"
+      options:
+        - "Ein „di“"
+        - "Ein „del“"
+        - "Gar nichts"
     words:
       - { id: il-chilo, it: il chilo, de: das Kilo }
       - { id: la-bottiglia, it: la bottiglia, de: die Flasche }
@@ -119,6 +133,13 @@ lessons:
         - { it: fate, de: ihr macht }
         - { it: fanno, de: sie machen }
       note: "Man „macht“ auf Italienisch auch Frühstück, Einkauf und Fragen: *fare colazione, fare la spesa, fare una domanda*."
+    discover:
+      sentences: [ s14 ]
+      q: "Was heißt „faccio colazione“ wörtlich?"
+      options:
+        - "Ich mache Frühstück."
+        - "Ich esse Frühstück."
+        - "Ich habe Frühstück."
     words:
       - { id: fare, it: fare, de: machen }
       - { id: cucinare, it: cucinare, de: kochen }
@@ -168,6 +189,13 @@ lessons:
         - { it: Non mangio niente., de: Ich esse nichts. }
         - { it: Non cucino mai., de: Ich koche nie. }
       note: Zwei Verneinungen heben sich nicht auf. *Non mangio niente* heißt wirklich „nichts“.
+    discover:
+      sentences: [ s19, s20 ]
+      q: "„Mai“ heißt „nie“, „niente“ heißt „nichts“. Was steht trotzdem noch vor dem Verb?"
+      options:
+        - "„Non“"
+        - "„No“"
+        - "Nichts weiter"
     words:
       - { id: niente, it: niente, de: nichts }
       - { id: mai, it: mai, de: nie }
@@ -218,6 +246,13 @@ lessons:
         - { it: dovete, de: ihr müsst }
         - { it: devono, de: sie müssen }
       note: "*Devo*, *posso* und *voglio* verhalten sich im Satz alle gleich."
+    discover:
+      sentences: [ s26 ]
+      q: "Wo steht „tagliare“, also „schneiden“?"
+      options:
+        - "Direkt nach „devi“"
+        - "Am Satzende wie im Deutschen"
+        - "Vor „devi“"
     words:
       - { id: tagliare, it: tagliare, de: schneiden }
       - { id: il-minuto, it: il minuto, de: die Minute }
@@ -367,3 +402,33 @@ listening:
     - "Brot und Salz sind schon da."
     - "Es fehlt noch Obst für den Nachtisch."
     - "Das Essen ist um acht fertig."
+
+literal:
+  dialog:
+    - "Also, machen die Nudeln mit-der Tomate?"
+    - "Ja, gute Idee!"
+    - "Gut. Haben einige Tomaten?"
+    - "Ja, davon haben ein Kilo."
+    - "Perfekt. Du musst schneiden die Tomaten."
+    - "Geht gut. Und du was machst?"
+    - "Ich koche die Nudeln. Wie-viel Salz tue-hinein?"
+    - "Nur ein bisschen."
+    - "Mmh, ist fertig! Guten Appetit!"
+    - "Danke, auch an dich!"
+  story:
+    - "Heute ist der Geburtstag von Giulia."
+    - "Ihr Bruder will machen einen Kuchen."
+    - "Also, drei Eier, etwas Milch und ein Kilo von Zucker."
+    - "Der Kuchen muss bleiben im Ofen für dreißig Minuten."
+    - "Aber er schaut das Spiel und nicht hört nichts."
+    - "Nach zwei Stunden Giulia kehrt-zurück nach Hause."
+    - "Der Kuchen ist schwarz!"
+    - "Guten Geburtstag! Gehen ins Restaurant?"
+  listening:
+    - "Hallo! Bist noch im Supermarkt?"
+    - "Heute-Abend mache die Nudeln, aber nicht haben mehr Tomaten."
+    - "Kannst kaufen ein Kilo von Tomaten und eine Flasche von Wein?"
+    - "Nicht musst kaufen das Fleisch, weil Anna nicht isst nie Fleisch."
+    - "Das Brot und das Salz da sind schon."
+    - "Ah, und etwas Obst für den Nachtisch!"
+    - "Das Abendessen ist fertig um-die acht. Bis nachher!"

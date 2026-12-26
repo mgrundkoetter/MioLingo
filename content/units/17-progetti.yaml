@@ -17,6 +17,13 @@ lessons:
         - { it: la settimana prossima, de: nächste Woche }
         - { it: l'anno prossimo, de: nächstes Jahr }
       note: "*Fa* blickt zurück, *tra* blickt nach vorn: *due giorni fa, tra due giorni*."
+    discover:
+      sentences: [ s01, s04 ]
+      q: "Was heißt „tra“ vor einer Zeitangabe?"
+      options:
+        - "„In“, von jetzt an gerechnet"
+        - "„Vor“, also schon vorbei"
+        - "„Seit“"
     words:
       - { id: prossimo, it: prossimo, de: nächster }
       - { id: tra, it: tra, de: in (Zeit) }
@@ -70,6 +77,13 @@ lessons:
         - { it: parlerete, de: ihr werdet sprechen }
         - { it: parleranno, de: sie werden sprechen }
       note: "Der Akzent auf -ò und -à zeigt, wo du betonst: ganz am Ende."
+    discover:
+      sentences: [ s07 ]
+      q: "Wie viele Wörter braucht Italienisch für „ich werde lernen“?"
+      options:
+        - "Eins"
+        - "Zwei"
+        - "Drei"
     words:
       - { id: imparare, it: imparare, de: lernen }
       - { id: costruire, it: costruire, de: bauen }
@@ -122,6 +136,13 @@ lessons:
         - { it: "potere: potrò", de: "können: ich werde können" }
         - { it: "venire: verrò", de: "kommen: ich werde kommen" }
       note: "*Sarà* hörst du oft auch als Vermutung: *Sarà vero?*, „Ob das wohl stimmt?“"
+    discover:
+      sentences: [ s14 ]
+      q: "Das Verb heißt „andare“. Was ist in „andremo“ weggefallen?"
+      options:
+        - "Das zweite a"
+        - "Das d"
+        - "Das n"
     words:
       - { id: la-pensione, it: la pensione, de: die Rente }
       - { id: il-giardino, it: il giardino, de: der Garten }
@@ -170,6 +191,13 @@ lessons:
         - { it: Spero di vederti presto., de: "Ich hoffe, dich bald zu sehen." }
         - { it: Ho voglia di ballare., de: Ich habe Lust zu tanzen. }
       note: Das *di* entspricht hier unserem „zu“.
+    discover:
+      sentences: [ s20, s21 ]
+      q: "Was steht vor dem zweiten Verb?"
+      options:
+        - "Ein „di“"
+        - "Ein „a“"
+        - "Gar nichts"
     words:
       - { id: pensare, it: pensare, de: denken }
       - { id: sperare, it: sperare, de: hoffen }
@@ -218,6 +246,13 @@ lessons:
         - { it: "Quando sarò a Roma, ti chiamerò.", de: "Wenn ich in Rom bin, rufe ich dich an." }
         - { it: "Appena arriverò, ti scriverò.", de: "Sobald ich ankomme, schreibe ich dir." }
       note: "In der Umgangssprache geht auch zweimal Gegenwart: *Se piove, resto a casa.*"
+    discover:
+      sentences: [ s26, s30 ]
+      q: "Im Deutschen steht hier die Gegenwart. Und im Italienischen?"
+      options:
+        - "In beiden Teilen die Zukunft"
+        - "In beiden Teilen die Gegenwart"
+        - "Nur im zweiten Teil die Zukunft"
     words:
       - { id: chiamare, it: chiamare, de: "rufen, anrufen" }
       - { id: promettere, it: promettere, de: versprechen }
@@ -332,6 +367,47 @@ story:
         - Viel Gemüse
         - Einen Brief
 
+listening:
+  title: "Eine große Neuigkeit"
+  setting: "Dein Freund Marco hat dir eine Sprachnachricht geschickt."
+  lines:
+    - { it: "Ho una bella notizia: tra due mesi mi sposo!", de: "Ich habe eine gute Neuigkeit: In zwei Monaten heirate ich!", voice: marco }
+    - { it: "La festa sarà il dieci giugno, in campagna.", de: "Das Fest wird am zehnten Juni sein, auf dem Land.", voice: marco }
+    - { it: "Se farà bello, mangeremo in giardino.", de: "Wenn das Wetter schön ist, essen wir im Garten.", voice: marco }
+    - { it: "Mia sorella suonerà la chitarra e mio zio farà la torta.", de: "Meine Schwester wird Gitarre spielen und mein Onkel wird den Kuchen machen.", voice: marco }
+    - { it: "Potrai dormire a casa mia.", de: "Du kannst bei mir schlafen.", voice: marco }
+    - { it: "Appena avrai i biglietti del treno, chiamami!", de: "Sobald du die Zugfahrkarten hast, ruf mich an!", voice: marco }
+    - { it: "Spero di vederti presto!", de: "Ich hoffe, dich bald zu sehen!", voice: marco }
+  gist:
+    q: "Worum geht es?"
+    options:
+      - "Um Marcos Hochzeit"
+      - "Um Marcos Umzug"
+      - "Um Marcos neue Arbeit"
+  details:
+    - q: "Wann ist das Fest?"
+      options:
+        - "Am 10. Juni"
+        - "Am 2. Juni"
+        - "Am 10. Juli"
+    - q: "Wer macht den Kuchen?"
+      options:
+        - "Marcos Onkel"
+        - "Marcos Schwester"
+        - "Marco selbst"
+    - q: "Was sollst du tun, wenn du die Fahrkarten hast?"
+      options:
+        - "Marco anrufen"
+        - "Ein Hotel buchen"
+        - "Marcos Schwester schreiben"
+  points:
+    - "Marco heiratet in zwei Monaten."
+    - "Das Fest ist am 10. Juni auf dem Land."
+    - "Bei schönem Wetter wird im Garten gegessen."
+    - "Die Schwester spielt Gitarre, der Onkel macht den Kuchen."
+    - "Du kannst bei Marco schlafen."
+    - "Du sollst anrufen, sobald du Fahrkarten hast."
+
 tell:
   title: In fünf Jahren
   task: Erzähl, wie dein Leben in fünf Jahren aussieht.
@@ -344,3 +420,33 @@ tell:
     - { it: Tra cinque anni abiterò in una casa vicino al lago., de: In fünf Jahren werde ich in einem Haus am See wohnen. }
     - { it: Lavorerò di meno e avrò un grande giardino., de: Ich werde weniger arbeiten und einen großen Garten haben. }
     - { it: Spero di viaggiare molto e di parlare bene l'italiano., de: "Ich hoffe, viel zu reisen und gut Italienisch zu sprechen." }
+
+literal:
+  dialog:
+    - "Habe eine Neuigkeit! In einem Monat mich verlege nach Lissabon."
+    - "Wirklich? Und was wirst-machen dort?"
+    - "Werde-arbeiten in einem kleinen Restaurant nahe am Meer."
+    - "Wie schön! Aber sprichst Portugiesisch?"
+    - "Nicht noch, aber es werde-lernen. Wirst-kommen zu besuchen-mich?"
+    - "Sicher! Werde-kommen in Sommer."
+    - "Perfekt. Wenn wird-machen warm, werden-gehen an Strand."
+    - "Nicht sehe die-Stunde!"
+    - "Dir werde-schreiben sobald werde-ankommen."
+    - "Gutes Glück, Marco!"
+  story:
+    - "Morgen Luca wird-beginnen ein neues Leben."
+    - "Mich werde-erheben um-die sechs und werde-laufen im Park."
+    - "Werde-essen nur Gemüse und nicht werde-schauen das Fernsehen."
+    - "Und wann wirst-lernen das Portugiesisch?"
+    - "Jeden Abend, vor zu schlafen. Dir es verspreche!"
+    - "Den Morgen danach seine Frau sich weckt um-die neun."
+    - "Luca schläft noch, und auf-dem Tisch da-ist eine Pizza gegessen zu Hälfte."
+    - "Guten-Tag, Liebe. Werde-beginnen morgen!"
+  listening:
+    - "Habe eine schöne Neuigkeit: in zwei Monaten mich verheirate!"
+    - "Das Fest wird-sein den zehn Juni, in Land."
+    - "Wenn wird-machen schön, werden-essen in Garten."
+    - "Meine Schwester wird-spielen die Gitarre und mein Onkel wird-machen den Kuchen."
+    - "Wirst-können schlafen in Haus meinem."
+    - "Sobald wirst-haben die Fahrkarten vom Zug, ruf-mich-an!"
+    - "Hoffe zu sehen-dich bald!"

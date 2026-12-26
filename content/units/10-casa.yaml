@@ -16,6 +16,13 @@ lessons:
         - { it: dietro la porta, de: hinter der Tür }
         - { it: accanto al divano, de: neben dem Sofa }
         - { it: davanti alla finestra, de: vor dem Fenster }
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Welches Ortswort braucht noch ein „a“?"
+      options:
+        - "„Accanto“"
+        - "„Sotto“"
+        - "Beide"
     words:
       - { id: il-letto, it: il letto, de: das Bett }
       - { id: il-divano, it: il divano, de: das Sofa }
@@ -67,6 +74,13 @@ lessons:
         - { it: vi svegliate, de: ihr wacht auf }
         - { it: si svegliano, de: sie wachen auf }
       note: "Bei „nicht“ steht *non* ganz vorn: *Non mi sveglio presto.*"
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Warum heißt es einmal „mi“ und einmal „si“?"
+      options:
+        - "Es richtet sich nach der Person."
+        - "Es richtet sich nach der Uhrzeit."
+        - "„Si“ steht nur beim Waschen."
     words:
       - { id: svegliarsi, it: svegliarsi, de: aufwachen }
       - { id: lavarsi, it: lavarsi, de: sich waschen }
@@ -113,6 +127,13 @@ lessons:
         - { it: prima di uscire, de: bevor ich ausgehe }
         - { it: dopo il lavoro, de: nach der Arbeit }
       note: "Allein heißen sie „zuerst“ und „danach“: *Prima mangio, dopo esco.*"
+    discover:
+      sentences: [ s14, s18 ]
+      q: "Welches Wort braucht noch ein „di“?"
+      options:
+        - "„Prima“"
+        - "„Dopo“"
+        - "Beide"
     words:
       - { id: prima, it: prima, de: "vorher, zuerst" }
       - { id: dopo, it: dopo, de: "nachher, nach" }
@@ -165,6 +186,13 @@ lessons:
         - { it: tutti i giorni, de: alle Tage }
         - { it: tutte le sere, de: jeden Abend }
       note: "In der Einzahl heißt *tutto* „ganz“: *tutto il giorno*, den ganzen Tag."
+    discover:
+      sentences: [ s19, s24 ]
+      q: "Worauf folgt die Mehrzahl?"
+      options:
+        - "Auf „tutti“"
+        - "Auf „ogni“"
+        - "Auf beides"
     words:
       - { id: ogni, it: ogni, de: jeder }
       - { id: tutto, it: tutto, de: "alles, ganz" }
@@ -212,6 +240,13 @@ lessons:
         - { it: "i piatti: li lavo", de: "die Teller: ich spüle sie" }
         - { it: "le chiavi: le cerco", de: "die Schlüssel: ich suche sie" }
       note: Alle vier zusammen lauten *lo, la, li, le*.
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Wonach richtet sich, ob „li“ oder „le“ steht?"
+      options:
+        - "Nach dem Geschlecht der Sachen"
+        - "Nach der Anzahl der Sachen"
+        - "Nach der Person, die spricht"
     words:
       - { id: la-chiave, it: la chiave, de: der Schlüssel }
       - { id: cercare, it: cercare, de: suchen }
@@ -320,3 +355,73 @@ story:
         - Mehr zu schlafen
         - Früher aufzustehen
         - Mehr zu essen
+
+listening:
+  title: "Lucias Wohnung"
+  setting: "Du wohnst ein paar Tage in Lucias Wohnung. Sie ist verreist und schickt dir eine Sprachnachricht."
+  lines:
+    - { it: "Ciao! Le chiavi sono dalla vicina, la signora Conti.", de: "Hallo! Die Schlüssel sind bei der Nachbarin, Frau Conti." }
+    - { it: "Il bagno è accanto alla cucina.", de: "Das Bad ist neben der Küche." }
+    - { it: "Gli asciugamani sono nell'armadio, dietro la porta.", de: "Die Handtücher sind im Schrank, hinter der Tür." }
+    - { it: "Ogni mattina devi dare il latte al gatto.", de: "Jeden Morgen musst du der Katze Milch geben." }
+    - { it: "Il gatto dorme sempre sotto il letto.", de: "Die Katze schläft immer unter dem Bett." }
+    - { it: "Prima di uscire devi chiudere tutte le finestre.", de: "Bevor du gehst, musst du alle Fenster schließen." }
+    - { it: "Grazie mille, a presto!", de: "Vielen Dank, bis bald!" }
+  gist:
+    q: "Worum geht es in der Nachricht?"
+    options:
+      - "Lucia erklärt dir alles für ihre Wohnung."
+      - "Lucia hat ihre Schlüssel verloren."
+      - "Lucia möchte dich besuchen."
+  details:
+    - q: "Wo bekommst du die Schlüssel?"
+      options:
+        - "Bei der Nachbarin"
+        - "Im Schrank"
+        - "Unter dem Bett"
+    - q: "Was bekommt die Katze morgens?"
+      options:
+        - "Milch"
+        - "Fisch"
+        - "Nichts"
+    - q: "Was sollst du tun, bevor du gehst?"
+      options:
+        - "Alle Fenster schließen"
+        - "Das Bad putzen"
+        - "Die Nachbarin anrufen"
+  points:
+    - "Die Schlüssel sind bei der Nachbarin, Frau Conti."
+    - "Das Bad ist neben der Küche."
+    - "Die Handtücher sind im Schrank hinter der Tür."
+    - "Die Katze bekommt jeden Morgen Milch."
+    - "Vor dem Weggehen sollst du alle Fenster schließen."
+
+literal:
+  dialog:
+    - "Hallo, komm-herein! Dies ist das mein Haus neue."
+    - "Wie schön! Ist sehr groß."
+    - "Danke! Hier die Küche, und daneben da-ist das Bad."
+    - "Und das Zimmer von Bett?"
+    - "Ist hinter jener Tür. Nicht da-ist noch der-Schrank."
+    - "Wo sind die deine Kleider?"
+    - "Auf-dem Sofa! Und die Nachbarn sind sehr sympathisch."
+    - "Sie kennst schon?"
+    - "Ja, sie sehe jeden Tag. Nimmst einen Kaffee?"
+    - "Gern, danke!"
+  story:
+    - "Carlo sich weckt früh jeden Tag."
+    - "Sich wäscht, sich anzieht und macht Frühstück."
+    - "Aber heute nicht findet die Schlüssel."
+    - "Sie sucht unter dem Bett und hinter dem Sofa."
+    - "Wo sind die meine Schlüssel?"
+    - "Nach einer-Stunde öffnet den Kühlschrank."
+    - "Die Schlüssel sind dort, neben bei-der Milch!"
+    - "Muss schlafen von mehr."
+  listening:
+    - "Hallo! Die Schlüssel sind bei-der Nachbarin, die Frau Conti."
+    - "Das Bad ist neben bei-der Küche."
+    - "Die Handtücher sind in-dem-Schrank, hinter der Tür."
+    - "Jeden Morgen musst geben die Milch an-die Katze."
+    - "Die Katze schläft immer unter dem Bett."
+    - "Bevor zu hinausgehen musst schließen alle die Fenster."
+    - "Danke tausend, bis bald!"

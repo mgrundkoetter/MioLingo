@@ -228,18 +228,14 @@ describe('buildSession', () => {
   it('beginnt mit der ersten Lektion', () => {
     const { steps, lesson } = build(emptyProgress(), { kind: 'daily' })
     expect(lesson?.id).toBe('conoscersi/1')
-    expect(types(steps).slice(0, 3)).toEqual(['intro', 'pairs', 'explain'])
+    expect(types(steps).slice(0, 4)).toEqual(['intro', 'pairs', 'discover', 'explain'])
   })
   it('mischt in jeder Lektion alle Übungstypen', () => {
     for (const { id } of units.flatMap((u) => u.lessons)) {
       const { steps } = build(emptyProgress(), { kind: 'lesson', lessonId: id })
-      expect(new Set(types(steps).filter((t) => t !== 'discover')), id).toEqual(new Set(['intro', 'pairs', 'explain', 'tiles', 'gap', 'speak']))
+      expect(new Set(types(steps)), id).toEqual(new Set(['intro', 'pairs', 'discover', 'explain', 'tiles', 'gap', 'speak']))
       expect(steps.some((s) => s.type === 'tiles' && s.prompt === 'audio'), id).toBe(true)
     }
-  })
-  it('stellt die Rätselfrage direkt vor die Regel', () => {
-    const { steps } = build(emptyProgress(), { kind: 'lesson', lessonId: 'al-bar/1' })
-    expect(types(steps).slice(0, 4)).toEqual(['intro', 'pairs', 'discover', 'explain'])
   })
   it('fragt sichere Wörter einzeln ab und ordnet neue zu', () => {
     const words = units[0]!.lessons.flatMap((l) => l.words).slice(0, 8)
@@ -315,7 +311,7 @@ describe('buildSession', () => {
   it('bietet ab Stufe 3 am Ende auch die Sprechaufgabe an', () => {
     const unit = units.find((u) => u.stage === 3)!
     const done = finishSession(emptyProgress(), unit.lessons.map((l) => l.id), today)
-    expect(openScenes(unit, done).map((s) => s.kind)).toEqual(['dialog', 'story', 'tell'])
+    expect(openScenes(unit, done).map((s) => s.kind)).toEqual(['dialog', 'story', 'listening', 'tell'])
   })
   it('macht einen einzelnen gut bekannten Satz nicht immer zur Lückenübung', () => {
     const item = units[0]!.lessons.flatMap((l) => l.sentences).find((s) => s.gap)!

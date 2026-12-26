@@ -19,6 +19,13 @@ lessons:
         - { it: parlavate, de: ihr spracht }
         - { it: parlavano, de: sie sprachen }
       note: "Die Endungen sind für alle drei Gruppen gleich: -vo, -vi, -va, -vamo, -vate, -vano."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Welcher Buchstabe verrät in beiden Verben, dass es früher war?"
+      options:
+        - "Das v"
+        - "Das t"
+        - "Das g"
     words:
       - { id: il-ricordo, it: il ricordo, de: die Erinnerung }
       - { id: la-scuola, it: la scuola, de: die Schule }
@@ -75,6 +82,13 @@ lessons:
         - { it: facevo, de: ich machte }
         - { it: bevevo, de: ich trank }
       note: "*Avere* ist regelmäßig: *avevo, avevi, aveva*."
+    discover:
+      sentences: [ s09 ]
+      q: "„Facevi“ kommt von „fare“. Was fällt auf?"
+      options:
+        - "Der Stamm ist länger geworden: „fac-“."
+        - "Das v fehlt."
+        - "Es sieht aus wie heute."
     words:
       - { id: timido, it: timido, de: schüchtern }
       - { id: il-gioco, it: il gioco, de: das Spiel }
@@ -123,6 +137,13 @@ lessons:
         - { it: C'erano molti bambini., de: Es gab viele Kinder. }
         - { it: Non c'è più., de: Es ist nicht mehr da. }
       note: "Märchen beginnen so: *C'era una volta …*, „Es war einmal …“."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Welche Form gehört zu mehreren Dingen?"
+      options:
+        - "„C'erano“"
+        - "„C'era“"
+        - "Beide"
     words:
       - { id: lalbero, it: l'albero, de: der Baum }
       - { id: il-negozio, it: il negozio, de: das Geschäft }
@@ -173,6 +194,13 @@ lessons:
         - { it: Di solito mangiavamo alle otto., de: Normalerweise aßen wir um acht. }
         - { it: Ogni estate andavamo al mare., de: Jeden Sommer fuhren wir ans Meer. }
       note: "Als Probe hilft „früher immer“: Passt es in den Satz, nimm das Imperfekt."
+    discover:
+      sentences: [ s20, s21 ]
+      q: "Geschah das einmal oder immer wieder?"
+      options:
+        - "Immer wieder"
+        - "Genau einmal"
+        - "Noch nie"
     words:
       - { id: di-solito, it: di solito, de: normalerweise }
       - { id: una-volta, it: una volta, de: "einmal, früher" }
@@ -224,6 +252,13 @@ lessons:
         - { it: "Mentre mangiavamo, ha suonato il telefono.", de: "Während wir aßen, klingelte das Telefon." }
         - { it: "Pioveva, quindi siamo restati a casa.", de: "Es regnete, also sind wir zu Hause geblieben." }
       note: "Stell dir einen Film vor: Imperfekt ist die Kulisse, Perfekt ist die Handlung."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Was lief schon, als das andere passierte?"
+      options:
+        - "Das Schlafen und das Kochen"
+        - "Der Anruf und die Ankunft"
+        - "Alles geschah nacheinander."
     words:
       - { id: mentre, it: mentre, de: während }
       - { id: succedere, it: succedere, de: passieren }
@@ -337,6 +372,46 @@ story:
         - Ein Dieb
         - Sein Bruder
 
+listening:
+  title: "Großmutter erzählt"
+  setting: "Auf einer Bank am Hafen erzählt dir eine alte Frau von ihrer Kindheit."
+  lines:
+    - { it: "Da bambina abitavo in un piccolo paese vicino al mare.", de: "Als Kind wohnte ich in einem kleinen Dorf in der Nähe des Meeres." }
+    - { it: "Eravamo poveri, ma eravamo felici.", de: "Wir waren arm, aber wir waren glücklich." }
+    - { it: "Mio padre aveva una barca e usciva ogni notte.", de: "Mein Vater hatte ein Boot und fuhr jede Nacht hinaus." }
+    - { it: "Una mattina non è tornato.", de: "Eines Morgens kam er nicht zurück." }
+    - { it: "C'era molto vento e mia madre piangeva.", de: "Es war sehr windig, und meine Mutter weinte." }
+    - { it: "All'improvviso abbiamo visto la barca.", de: "Plötzlich sahen wir das Boot." }
+    - { it: "Mio padre rideva: la barca era piena di pesci!", de: "Mein Vater lachte: Das Boot war voller Fische!" }
+  gist:
+    q: "Wie geht die Geschichte aus?"
+    options:
+      - "Gut, der Vater kommt zurück."
+      - "Traurig, das Boot ist weg."
+      - "Die Familie zieht in die Stadt."
+  details:
+    - q: "Wie lebte die Familie?"
+      options:
+        - "Arm, aber glücklich"
+        - "Reich und zufrieden"
+        - "Allein in den Bergen"
+    - q: "Warum weinte die Mutter?"
+      options:
+        - "Der Vater kam nicht zurück."
+        - "Das Haus war kaputt."
+        - "Es gab nichts zu essen."
+    - q: "Was war in dem Boot?"
+      options:
+        - "Viele Fische"
+        - "Viel Wasser"
+        - "Nichts"
+  points:
+    - "Sie wohnte als Kind in einem Dorf am Meer."
+    - "Die Familie war arm, aber glücklich."
+    - "Der Vater fuhr jede Nacht mit dem Boot hinaus."
+    - "Eines Morgens kam er nicht zurück, und es war sehr windig."
+    - "Dann kam das Boot, voller Fische."
+
 tell:
   title: Als ich klein war
   task: Erzähl, wie es war, als du klein warst.
@@ -349,3 +424,33 @@ tell:
     - { it: Da bambino abitavo in un piccolo paese., de: Als Kind wohnte ich in einem kleinen Dorf. }
     - { it: Ogni pomeriggio giocavo a calcio con mio fratello., de: Jeden Nachmittag spielte ich mit meinem Bruder Fußball. }
     - { it: "Una volta, mentre giocavamo, ho perso una scarpa nel fiume.", de: "Einmal, während wir spielten, habe ich einen Schuh im Fluss verloren." }
+
+literal:
+  dialog:
+    - "Was-für schönes Foto! Wer ist diese Person mit dem Hut?"
+    - "Ist mein Großvater. War sehr sympathisch."
+    - "Und wo wohntet?"
+    - "Wohnten in Land."
+    - "Was Sache machtest ganzen den Tag?"
+    - "Spielte nahe am Fluss."
+    - "Scheint wunderschön. Und das Haus da-ist noch?"
+    - "Nein, leider nicht da-ist mehr."
+    - "Wie schade! Aber die Erinnerungen bleiben."
+    - "Ja, ist wahr."
+  story:
+    - "Als Kind Carlo hatte ein Fahrrad blaues."
+    - "Jeden Tag ging an-den Fluss mit dem seinem Hund."
+    - "Einen Tag, während schwamm, das Fahrrad ist verschwunden."
+    - "Carlo war sehr traurig."
+    - "Dreißig-Jahre danach, auf einem Markt, hat gesehen ein Fahrrad blaues."
+    - "Entschuldigen-Sie, wo es-haben gefunden?"
+    - "In-dem Fluss! War dort unten seit so-vielen Jahren."
+    - "Dann nicht es-hat gestohlen niemand. Ist gewesen der mein Hund!"
+  listening:
+    - "Als Kind wohnte in einem kleinen Dorf nahe am Meer."
+    - "Waren arm, aber waren glücklich."
+    - "Mein Vater hatte ein Boot und fuhr-hinaus jede Nacht."
+    - "Einen Morgen nicht ist zurückgekehrt."
+    - "Da-war viel Wind und meine Mutter weinte."
+    - "Plötzlich haben gesehen das Boot."
+    - "Mein Vater lachte: das Boot war voll von Fischen!"

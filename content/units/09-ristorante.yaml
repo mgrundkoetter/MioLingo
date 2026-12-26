@@ -19,6 +19,13 @@ lessons:
         - { it: volete, de: ihr wollt }
         - { it: vogliono, de: sie wollen }
       note: Die höfliche Frage im Restaurant lautet *Cosa prende?* oder *Cosa desidera?*
+    discover:
+      sentences: [ s02, s06 ]
+      q: "Was kann nach „wollen“ stehen?"
+      options:
+        - "Eine Sache oder ein Verb"
+        - "Nur eine Sache"
+        - "Nur ein Verb"
     words:
       - { id: ordinare, it: ordinare, de: bestellen }
       - { id: il-menu, it: il menù, de: die Speisekarte }
@@ -66,6 +73,13 @@ lessons:
         - { it: ai bambini, de: den Kindern }
         - { it: alle otto, de: um acht }
       note: "Auch Gerichte beschreibt man so: *pasta al pomodoro*, *gelato alla fragola*."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "„Al“ ist aus zwei Wörtern entstanden. Aus welchen?"
+      options:
+        - "Aus „a“ und „il“"
+        - "Aus „a“ und „la“"
+        - "Aus „di“ und „il“"
     words:
       - { id: il-mercato, it: il mercato, de: der Markt }
       - { id: la-cassa, it: la cassa, de: die Kasse }
@@ -114,6 +128,13 @@ lessons:
         - { it: sul tavolo, de: auf dem Tisch }
         - { it: sulla sedia, de: auf dem Stuhl }
       note: "Vor Vokalen steht ein Apostroph: *nell'insalata, sull'isola*."
+    discover:
+      sentences: [ s14, s17 ]
+      q: "„Su“ heißt „auf“. Was steckt in „sul“ noch?"
+      options:
+        - "Der Artikel „il“"
+        - "Der Artikel „la“"
+        - "Das Verb „è“"
     words:
       - { id: il-piatto, it: il piatto, de: "der Teller, das Gericht" }
       - { id: la-forchetta, it: la forchetta, de: die Gabel }
@@ -160,6 +181,13 @@ lessons:
         - { it: Ti do la ricetta., de: Ich gebe dir das Rezept. }
         - { it: Le piace il vino?, de: Schmeckt Ihnen der Wein? }
       note: "In *mi piace* steckt dasselbe *mi*: „mir gefällt“."
+    discover:
+      sentences: [ s20, s21 ]
+      q: "Wer ist mit „Le“ gemeint?"
+      options:
+        - "Der Gast, den man siezt"
+        - "Eine Freundin, die man duzt"
+        - "Der Fisch"
     words:
       - { id: consigliare, it: consigliare, de: empfehlen }
       - { id: il-cliente, it: il cliente, de: der Kunde }
@@ -209,6 +237,13 @@ lessons:
         - { it: troppe persone, de: zu viele Leute }
         - { it: molto buona, de: sehr gut }
       note: "Heißt es „sehr“ oder „zu“, bleibt die Endung -o: *troppo cara*."
+    discover:
+      sentences: [ s27, s29 ]
+      q: "Wann passt sich die Endung an, wie bei „molti“?"
+      options:
+        - "Vor einer Sache oder Person"
+        - "Vor einem Adjektiv wie „cara“"
+        - "Immer"
     words:
       - { id: poco, it: poco, de: wenig }
       - { id: troppo, it: troppo, de: "zu viel, zu" }
@@ -318,3 +353,73 @@ story:
         - Marco hat kein Geld dabei.
         - Marco hat Geburtstag.
         - Marco ist schon weg.
+
+listening:
+  title: "Das Menü des Tages"
+  setting: "Du sitzt in einer kleinen Trattoria. Der Kellner erklärt dir, was es heute gibt."
+  lines:
+    - { it: "Buonasera! Oggi abbiamo un menù speciale.", de: "Guten Abend! Heute haben wir ein besonderes Menü.", voice: marco }
+    - { it: "Come primo c'è la pasta al pomodoro o la zuppa di verdura.", de: "Als ersten Gang gibt es Nudeln mit Tomatensoße oder Gemüsesuppe.", voice: marco }
+    - { it: "Come secondo Le consiglio il pesce, è molto fresco.", de: "Als Hauptgang empfehle ich Ihnen den Fisch, er ist sehr frisch.", voice: marco }
+    - { it: "La carne, purtroppo, è finita.", de: "Das Fleisch ist leider aus.", voice: marco }
+    - { it: "Il dolce della casa è una torta al limone.", de: "Der Nachtisch des Hauses ist ein Zitronenkuchen.", voice: marco }
+    - { it: "Il menù costa venticinque euro, con l'acqua e il caffè.", de: "Das Menü kostet fünfundzwanzig Euro, mit Wasser und Kaffee.", voice: marco }
+    - { it: "Vuole ordinare subito?", de: "Möchten Sie gleich bestellen?", voice: marco }
+  gist:
+    q: "Was macht der Kellner?"
+    options:
+      - "Er stellt das Menü vor."
+      - "Er bringt die Rechnung."
+      - "Er entschuldigt sich für einen Fehler."
+  details:
+    - q: "Was gibt es heute nicht mehr?"
+      options:
+        - "Fleisch"
+        - "Fisch"
+        - "Zitronenkuchen"
+    - q: "Was kostet das Menü?"
+      options:
+        - "25 Euro"
+        - "15 Euro"
+        - "35 Euro"
+    - q: "Was ist im Preis enthalten?"
+      options:
+        - "Wasser und Kaffee"
+        - "Wein und Kaffee"
+        - "Nur das Essen"
+  points:
+    - "Es gibt Nudeln mit Tomatensoße oder Gemüsesuppe."
+    - "Er empfiehlt den Fisch, weil er frisch ist."
+    - "Fleisch gibt es nicht mehr."
+    - "Zum Nachtisch gibt es Zitronenkuchen."
+    - "Das Menü kostet 25 Euro mit Wasser und Kaffee."
+
+literal:
+  dialog:
+    - "Guten-Abend! Habt eine Reservierung?"
+    - "Nein, habt einen Tisch für zwei?"
+    - "Ja, sicher. Hier die Speisekarte. Was euch bringe zu trinken?"
+    - "Eine Flasche von-Wasser, danke."
+    - "Sehr-gut. Wollt schon bestellen?"
+    - "Ja. Was uns empfehlen?"
+    - "Heute der Fisch ist sehr frisch."
+    - "Dann nehmen den Fisch."
+    - "Beste Wahl! … Also, wie-war der Fisch?"
+    - "War alles sehr-gut. Die Rechnung, für Gefallen."
+  story:
+    - "Anna und Marco wollen essen auswärts."
+    - "Im Restaurant da sind viele Kunden."
+    - "Was uns empfehlen?"
+    - "Heute haben nur die Nudeln mit-der Tomate."
+    - "Essen die Nudeln. Ist sehr-gut."
+    - "Dann Marco sucht das Geld in-der Jacke."
+    - "Anna, bin ohne Geld!"
+    - "Anna lacht und zahlt die Rechnung."
+  listening:
+    - "Guten-Abend! Heute haben ein Menü besonderes."
+    - "Als Ersten da-ist die Nudeln mit-der Tomate oder die Suppe von Gemüse."
+    - "Als Zweiten Ihnen empfehle den Fisch, ist sehr frisch."
+    - "Das Fleisch, leider, ist beendet."
+    - "Der Nachtisch von-dem Haus ist ein Kuchen mit-der Zitrone."
+    - "Das Menü kostet fünfundzwanzig Euro, mit dem-Wasser und dem Kaffee."
+    - "Wollen bestellen sofort?"

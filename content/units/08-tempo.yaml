@@ -16,6 +16,13 @@ lessons:
         - { it: C'è un problema., de: Es gibt ein Problem. }
         - { it: Ci sono molte nuvole., de: Es gibt viele Wolken. }
       note: "*C'è* ist *ci* plus *è*. Die Mehrzahl ist deshalb *ci* plus *sono*."
+    discover:
+      sentences: [ s02, s06 ]
+      q: "Wann heißt es „c'è“ und wann „ci sono“?"
+      options:
+        - "„C'è“ bei einem, „ci sono“ bei mehreren"
+        - "„C'è“ bei Tieren, „ci sono“ beim Wetter"
+        - "„C'è“ unten, „ci sono“ oben"
     words:
       - { id: il-sole, it: il sole, de: die Sonne }
       - { id: la-nuvola, it: la nuvola, de: die Wolke }
@@ -63,6 +70,13 @@ lessons:
         - { it: Piove., de: Es regnet. }
         - { it: Nevica., de: Es schneit. }
       note: "Ist dir selbst kalt, „hast“ du Kälte: *Ho freddo.*"
+    discover:
+      sentences: [ s08 ]
+      q: "„Fa“ kommt von „fare“. Was tut das Wetter wörtlich?"
+      options:
+        - "Es „macht“ warm."
+        - "Es „ist“ warm."
+        - "Es „hat“ warm."
     words:
       - { id: piovere, it: piovere, de: regnen }
       - { id: nevicare, it: nevicare, de: schneien }
@@ -110,6 +124,13 @@ lessons:
         - { it: Sta piovendo., de: Es regnet gerade. }
         - { it: Cosa stai facendo?, de: Was machst du gerade? }
       note: "Es geht auch ohne: *Mangio* kann ebenfalls „ich esse gerade“ heißen."
+    discover:
+      sentences: [ s13, s15 ]
+      q: "Was drückt diese Form aus?"
+      options:
+        - "Es passiert genau jetzt."
+        - "Es passiert jeden Tag."
+        - "Es ist schon vorbei."
     words:
       - { id: uscire, it: uscire, de: ausgehen }
       - { id: restare, it: restare, de: bleiben }
@@ -159,6 +180,13 @@ lessons:
         - { it: in inverno, de: im Winter }
         - { it: il primo maggio, de: der erste Mai }
       note: "Nur der Monatserste ist *il primo*. Danach zählst du normal: *il due maggio*."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Im Deutschen heißt es „im Sommer“, also „in dem Sommer“. Was fehlt im Italienischen?"
+      options:
+        - "Der Artikel"
+        - "Das Verb"
+        - "Das Wort für „in“"
     words:
       - { id: la-primavera, it: la primavera, de: der Frühling }
       - { id: lestate, it: l'estate, de: der Sommer }
@@ -208,6 +236,13 @@ lessons:
         - { it: "Se piove, resto a casa.", de: "Falls es regnet, bleibe ich zu Hause." }
         - { it: "Quando piove, leggo.", de: "Immer wenn es regnet, lese ich." }
       note: Kannst du „falls“ einsetzen, nimm *se*.
+    discover:
+      sentences: [ s25, s30 ]
+      q: "Beides heißt „wenn“. Wo ist unsicher, ob es überhaupt passiert?"
+      options:
+        - "Bei „se“"
+        - "Bei „quando“"
+        - "Bei keinem von beiden"
     words:
       - { id: se, it: se, de: falls }
       - { id: quando, it: quando, de: "wenn, wann" }
@@ -315,3 +350,73 @@ story:
         - Sie kauft Eis für alle.
         - Sie fährt nach Hause.
         - Sie schläft ein.
+
+listening:
+  title: "Der Wetterbericht"
+  setting: "Du bist in Rom und willst gleich losgehen. Im Radio läuft der Wetterbericht."
+  lines:
+    - { it: "Buongiorno, ecco il tempo di oggi.", de: "Guten Morgen, hier ist das Wetter von heute.", voice: marco }
+    - { it: "A Milano piove e fa freddo.", de: "In Mailand regnet es und es ist kalt.", voice: marco }
+    - { it: "A Roma ci sono molte nuvole, ma non piove.", de: "In Rom gibt es viele Wolken, aber es regnet nicht.", voice: marco }
+    - { it: "In Sicilia c'è il sole e fa molto caldo.", de: "In Sizilien scheint die Sonne und es ist sehr warm.", voice: marco }
+    - { it: "In montagna nevica ancora.", de: "In den Bergen schneit es noch.", voice: marco }
+    - { it: "Domani c'è vento, ma torna il sole.", de: "Morgen ist es windig, aber die Sonne kommt zurück.", voice: marco }
+    - { it: "Buona giornata a tutti!", de: "Einen schönen Tag an alle!", voice: marco }
+  gist:
+    q: "Was heißt das für dich?"
+    options:
+      - "Du brauchst heute keinen Regenschirm."
+      - "Du brauchst heute einen Regenschirm."
+      - "Es wird heute sehr heiß."
+  details:
+    - q: "Wo regnet es?"
+      options:
+        - "In Mailand"
+        - "In Rom"
+        - "In Sizilien"
+    - q: "Wo schneit es?"
+      options:
+        - "In den Bergen"
+        - "In Mailand"
+        - "Nirgends"
+    - q: "Wie wird es morgen?"
+      options:
+        - "Windig und sonnig"
+        - "Kalt und grau"
+        - "Es regnet überall."
+  points:
+    - "In Mailand regnet es und ist kalt."
+    - "In Rom ist es bewölkt, aber trocken."
+    - "In Sizilien ist es sonnig und warm."
+    - "In den Bergen schneit es noch."
+    - "Morgen ist es windig, und die Sonne kommt zurück."
+
+literal:
+  dialog:
+    - "Morgen gehen in Gebirge?"
+    - "Welches Wetter macht morgen?"
+    - "Den Morgen da-ist die Sonne."
+    - "Und am Nachmittag?"
+    - "Am Nachmittag vielleicht regnet."
+    - "Dann nehmen den-Regenschirm."
+    - "Gute Idee. Und wenn schneit?"
+    - "Im Mai? Nicht schneit nie!"
+    - "Hast Recht! Uns sehen um-die acht."
+    - "Geht gut, bis morgen!"
+  story:
+    - "Ist August und macht sehr warm."
+    - "Die Familie Rossi geht ans Meer."
+    - "Am Himmel nicht da-ist eine Wolke."
+    - "Papa, hast den-Regenschirm?"
+    - "Aber nein! Im August nicht regnet nie."
+    - "Um-die drei kommt-an der Wind, und dann regnet viel."
+    - "Alle rennen an-die Bar."
+    - "Die Mama lacht und kauft ein Eis für alle."
+  listening:
+    - "Guten-Tag, hier das Wetter von heute."
+    - "In Mailand regnet und macht kalt."
+    - "In Rom da sind viele Wolken, aber nicht regnet."
+    - "In Sizilien da-ist die Sonne und macht sehr warm."
+    - "In Gebirge schneit noch."
+    - "Morgen da-ist Wind, aber kehrt-zurück die Sonne."
+    - "Guten Tag an alle!"

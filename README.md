@@ -20,10 +20,10 @@ Tippe auf „Sitzung starten“, den Rest stellt die App zusammen. Zuerst kommen
 - **Abwechslung:** Du ordnest Paare zu, baust Sätze, füllst Lücken, schreibst nach Gehör und sprichst nach.
 - **Deine Aussprache:** Du kannst dich aufnehmen und mit dem Original vergleichen. Auf Wunsch zeigt dir die App, welche Wörter gut zu verstehen waren. Das schaltest du in den Einstellungen ein. Die Aufnahme bleibt auf deinem Gerät.
 - **Dialoge und Geschichten:** In jeder Einheit führst du ein kleines Gespräch und hörst eine Geschichte.
-- **Hörverstehen:** Du hörst eine Durchsage, eine Sprachnachricht oder ein Gespräch am Nebentisch und gibst wieder, was gesagt wurde. Das gibt es bisher in den ersten sechs Einheiten.
+- **Hörverstehen:** Du hörst eine Durchsage, eine Sprachnachricht oder ein Gespräch am Nebentisch und gibst wieder, was gesagt wurde. Ab Stufe 3 erzählst du es auf Italienisch nach.
 - **Erzähl selbst:** Ab Stufe 3 erzählst du frei, zum Beispiel von deinem Wochenende. Stichpunkte helfen dir, danach hörst du ein Beispiel.
 - **Rollenspiel:** Einige Tage nach einem Dialog sprichst du deine Rolle darin selbst.
-- **Hörmodus:** Geschichten und Dialoge, die du schon kennst, laufen am Stück, zum Beispiel beim Spazieren.
+- **Hörmodus:** Geschichten und Dialoge, die du schon kennst, laufen am Stück, zum Beispiel beim Spazieren. Beim Mitlesen kannst du dir jedes Wort einzeln übersetzen lassen.
 - **Paare-Sprint:** Für zwischendurch findest du in 90 Sekunden so viele Wortpaare wie möglich und jagst deinen eigenen Rekord.
 
 ## Deine Bilder

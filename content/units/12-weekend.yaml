@@ -17,6 +17,13 @@ lessons:
         - { it: ha cucinato, de: "er, sie hat gekocht" }
         - { it: abbiamo giocato, de: wir haben gespielt }
       note: "Es gibt keinen zweiten Teil am Satzende: *Ho mangiato una pizza*, wörtlich „ich habe gegessen eine Pizza“."
+    discover:
+      sentences: [ s01 ]
+      q: "Wo steht „mangiato“, also „gegessen“?"
+      options:
+        - "Direkt nach „ho“"
+        - "Am Ende wie im Deutschen"
+        - "Vor „ho“"
     words:
       - { id: incontrare, it: incontrare, de: treffen }
       - { id: il-fine-settimana, it: il fine settimana, de: das Wochenende }
@@ -70,6 +77,13 @@ lessons:
         - { it: "dormire: dormito", de: "schlafen: geschlafen" }
         - { it: "finire: finito", de: "beenden: beendet" }
       note: -are wird zu -ato, -ere zu -uto, -ire zu -ito.
+    discover:
+      sentences: [ s07, s09 ]
+      q: "Die Verben heißen „dormire“ und „vendere“. Welche Endungen bekommen sie hier?"
+      options:
+        - "„Dormire“ -ito, „vendere“ -uto"
+        - "„Dormire“ -uto, „vendere“ -ito"
+        - "Beide -ato"
     words:
       - { id: vendere, it: vendere, de: verkaufen }
       - { id: ricevere, it: ricevere, de: bekommen }
@@ -120,6 +134,13 @@ lessons:
         - { it: "scrivere: scritto", de: "schreiben: geschrieben" }
         - { it: "bere: bevuto", de: "trinken: getrunken" }
       note: "Weitere kurze Partizipien, die dir bald begegnen: *perso* (verloren), *detto* (gesagt), *risposto* (geantwortet)."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "„Fatto“ kommt von „fare“, „visto“ von „vedere“. Was fällt auf?"
+      options:
+        - "Sie haben eigene, kurze Formen."
+        - "Beide enden auf -ato."
+        - "Beide enden auf -uto."
     words:
       - { id: la-torta, it: la torta, de: der Kuchen }
       - { id: la-lettera, it: la lettera, de: der Brief }
@@ -171,6 +192,13 @@ lessons:
         - { it: Siamo andati., de: Wir sind gegangen. }
         - { it: Le ragazze sono andate., de: Die Mädchen sind gegangen. }
       note: Bei gemischten Gruppen steht -i, nur bei reinen Frauengruppen -e.
+    discover:
+      sentences: [ s19, s22 ]
+      q: "Warum endet das Verb einmal auf -a und einmal auf -o?"
+      options:
+        - "Lucia ist eine Frau, Marco ein Mann."
+        - "Das Meer ist weiblich."
+        - "Das eine ist länger her."
     words:
       - { id: il-centro, it: il centro, de: das Zentrum }
       - { id: il-teatro, it: il teatro, de: das Theater }
@@ -224,6 +252,13 @@ lessons:
         - { it: il mese scorso, de: letzten Monat }
         - { it: la settimana scorsa, de: letzte Woche }
       note: "*Prima di* heißt auch „vor“, aber bei Ereignissen und Uhrzeiten: *prima della cena, prima delle otto*."
+    discover:
+      sentences: [ s25 ]
+      q: "„Fa“ heißt hier „vor“. Wo steht es?"
+      options:
+        - "Hinter der Zeitangabe"
+        - "Vor der Zeitangabe"
+        - "Am Satzanfang"
     words:
       - { id: scorso, it: scorso, de: "letzter, vergangener" }
       - { id: fa, it: fa, de: vor (Zeit) }
@@ -339,6 +374,46 @@ story:
         - Sie warfen ihn weg.
         - Sie stellten ihn in den Kühlschrank.
 
+listening:
+  title: "Ein Ausflug nach Verona"
+  setting: "Deine Freundin Giulia erzählt dir in einer Sprachnachricht von ihrem Wochenende."
+  lines:
+    - { it: "Ciao! Che fine settimana!", de: "Hallo! Was für ein Wochenende!" }
+    - { it: "Sabato sono andata a Verona con mia sorella.", de: "Am Samstag bin ich mit meiner Schwester nach Verona gefahren." }
+    - { it: "La sera abbiamo visto uno spettacolo bellissimo.", de: "Am Abend haben wir eine wunderschöne Vorstellung gesehen." }
+    - { it: "Dopo abbiamo mangiato in un piccolo ristorante in centro.", de: "Danach haben wir in einem kleinen Restaurant im Zentrum gegessen." }
+    - { it: "Ma abbiamo perso l'ultimo treno!", de: "Aber wir haben den letzten Zug verpasst!" }
+    - { it: "Allora abbiamo dormito in albergo e siamo tornate domenica.", de: "Also haben wir im Hotel geschlafen und sind am Sonntag zurückgekommen." }
+    - { it: "E tu, cosa hai fatto?", de: "Und du, was hast du gemacht?" }
+  gist:
+    q: "Wie war Giulias Wochenende?"
+    options:
+      - "Schön, aber anders als geplant"
+      - "Langweilig, sie war zu Hause."
+      - "Anstrengend, sie musste arbeiten."
+  details:
+    - q: "Mit wem war Giulia in Verona?"
+      options:
+        - "Mit ihrer Schwester"
+        - "Mit ihrem Bruder"
+        - "Allein"
+    - q: "Was haben sie am Abend gesehen?"
+      options:
+        - "Eine Vorstellung"
+        - "Ein Fußballspiel"
+        - "Ein Museum"
+    - q: "Warum haben sie im Hotel geschlafen?"
+      options:
+        - "Der letzte Zug war weg."
+        - "Sie hatten es so geplant."
+        - "Es hat geregnet."
+  points:
+    - "Giulia war am Samstag mit ihrer Schwester in Verona."
+    - "Abends haben sie eine Vorstellung gesehen."
+    - "Danach haben sie im Zentrum gegessen."
+    - "Sie haben den letzten Zug verpasst."
+    - "Sie haben im Hotel geschlafen und sind am Sonntag zurückgefahren."
+
 tell:
   title: Mein Wochenende
   task: Erzähl von deinem letzten Wochenende.
@@ -351,3 +426,33 @@ tell:
     - { it: Sabato sono andato in centro e ho incontrato un amico., de: Am Samstag bin ich ins Zentrum gegangen und habe einen Freund getroffen. }
     - { it: Abbiamo mangiato una pizza e poi abbiamo visto un film., de: Wir haben eine Pizza gegessen und dann einen Film gesehen. }
     - { it: Domenica sono restato a casa e ho dormito molto., de: Am Sonntag bin ich zu Hause geblieben und habe viel geschlafen. }
+
+literal:
+  dialog:
+    - "Guten-Tag! Wie-ist gegangen das Ende Woche?"
+    - "Gut, danke! Habe gesehen einen schönen Film."
+    - "Ah, im Kino? Mit wem?"
+    - "Mit zwei Freunden."
+    - "Und danach was habt gemacht?"
+    - "Haben gegessen eine Pizza in Zentrum."
+    - "Wie schön! Ich bin geblieben zu Hause. Habe geschlafen ganzen den Tag."
+    - "Auch jenes ist ein schönes Ende Woche!"
+    - "Hast Recht. Also, gute Arbeit!"
+    - "Danke, auch an dich!"
+  story:
+    - "Samstag letzten Paolo hat erhalten eine Nachricht."
+    - "Fest in Haus meinem, um-die neun. Bring einen Kuchen!"
+    - "Paolo hat gekauft einen schönen Kuchen und ist hinausgegangen."
+    - "Um-die neun ist angekommen und hat geklingelt an-der Tür."
+    - "Guten-Abend! Wo-ist das Fest?"
+    - "Das Fest? Aber das Fest ist Sonntag!"
+    - "Dann haben gegessen den Kuchen zusammen, zu zweit."
+    - "Sonntag Paolo ist zurückgekehrt mit einem-anderen Kuchen."
+  listening:
+    - "Hallo! Was-für Ende Woche!"
+    - "Samstag bin gegangen nach Verona mit meiner Schwester."
+    - "Den Abend haben gesehen eine Vorstellung sehr-schöne."
+    - "Danach haben gegessen in einem kleinen Restaurant in Zentrum."
+    - "Aber haben verloren den-letzten Zug!"
+    - "Also haben geschlafen in Hotel und sind zurückgekehrt Sonntag."
+    - "Und du, was hast gemacht?"

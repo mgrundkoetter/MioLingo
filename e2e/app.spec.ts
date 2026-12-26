@@ -250,7 +250,7 @@ test('alles Nötige liegt für die Nutzung ohne Internet bereit', async ({ page 
     ...u.lessons.flatMap((l) => [...l.words, ...l.sentences]),
     ...u.dialog.turns,
     ...u.story.lines,
-    ...(u.listening?.lines ?? []),
+    ...u.listening.lines,
   ])
   await expect.poll(async () => (await cached()).filter((path) => path.endsWith('.mp3')).length, { timeout: 15_000 }).toBe(clips.length)
 })
@@ -440,7 +440,7 @@ test('Hörverstehen: zweimal hören, wiedergeben, nachlesen', async ({ page }) =
   await seedWith(page, finishedUnit('numeri'))
   await page.goto('#/einheit/numeri')
   await page.getByRole('button', { name: /Hörverstehen/ }).click()
-  const { setting, lines, gist, details, points } = units.find((u) => u.id === 'numeri')!.listening!
+  const { setting, lines, gist, details, points } = units.find((u) => u.id === 'numeri')!.listening
   const answer = async (option: string) => {
     await button(page, option).click()
     await expect(page.getByText('Richtig verstanden')).toBeVisible()
@@ -469,6 +469,26 @@ test('Hörverstehen: zweimal hören, wiedergeben, nachlesen', async ({ page }) =
   await expect(page.getByText('wie im Alltag gehört')).toBeVisible()
   await button(page, 'Fertig').click()
   await expect(page.getByRole('button', { name: /Hörverstehen geschafft/ })).toBeVisible()
+})
+
+test('Hörverstehen ab Stufe 3 wird auf Italienisch wiedergegeben', async ({ page }) => {
+  await page.route('**/audio/**', (route) => route.abort())
+  await seedWith(page, finishedUnit('weekend'))
+  await page.goto('#/einheit/weekend')
+  await page.getByRole('button', { name: /Hörverstehen/ }).click()
+  const { gist, details } = units.find((u) => u.id === 'weekend')!.listening
+  const answer = async (option: string) => {
+    await button(page, option).click()
+    await button(page, 'Weiter').click()
+  }
+
+  await button(page, 'Anhören').click()
+  await button(page, 'Zur Frage').click()
+  await answer(gist.options[0]!)
+  await button(page, 'Anhören').click()
+  await button(page, 'Zu den Fragen').click()
+  for (const { options } of details) await answer(options[0]!)
+  await expect(page.getByText('Erzähl es laut auf Italienisch.')).toBeVisible()
 })
 
 test('Hörverstehen geht ohne Ton trotzdem weiter', async ({ page }) => {
@@ -696,7 +716,12 @@ test('Hörmodus spielt Bekanntes nacheinander', async ({ page }) => {
   await button(page, 'Abspielen').click()
   await expect(title).toHaveText(dialog.title)
   await button(page, 'Text mitlesen').click()
-  await expect(page.locator('.story .current').getByText(dialog.turns[0]!.de)).toBeVisible()
+  const current = page.locator('.story .current').first()
+  await expect(current).toContainText(dialog.turns[0]!.de)
+  await button(page, 'Wort für Wort').click()
+  await expect(current).not.toContainText(dialog.turns[0]!.de)
+  await expect(current.locator('.word-by-word > span').first()).toHaveText('Buongiorno!Guten Tag!')
+  await button(page, 'Ganze Sätze').click()
 
   // Bis das Stück geladen ist, zählt ein Ende nicht.
   await expect(async () => {

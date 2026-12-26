@@ -17,6 +17,13 @@ lessons:
         - { it: Hai ragione., de: Du hast recht. }
         - { it: Non sono d'accordo., de: Ich bin nicht einverstanden. }
       note: "*Si* heißt oft „man“: *Secondo me qui si vive bene*, „meiner Meinung nach lebt man hier gut“."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Was heißt „secondo te“?"
+      options:
+        - "Deiner Meinung nach"
+        - "Zweitens"
+        - "Nach dir"
     words:
       - { id: lopinione, it: l'opinione, de: die Meinung }
       - { id: lidea, it: l'idea, de: die Idee }
@@ -67,6 +74,13 @@ lessons:
         - { it: dovresti, de: du solltest }
         - { it: Potrebbe aiutarmi?, de: Könnten Sie mir helfen? }
       note: "*Mi* kann auch hinten am Verb hängen: *Potresti aiutarmi?* oder *Mi potresti aiutare?*"
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Wie klingen diese Sätze?"
+      options:
+        - "Höflich und vorsichtig"
+        - "Wie ein Befehl"
+        - "Wie eine Erinnerung"
     words:
       - { id: aiutare, it: aiutare, de: helfen }
       - { id: il-consiglio, it: il consiglio, de: der Rat }
@@ -119,6 +133,13 @@ lessons:
         - { it: parleremmo, de: wir würden sprechen }
         - { it: Sarebbe bello., de: Es wäre schön. }
       note: "*Parleremo* mit einem m heißt „wir werden“, *parleremmo* mit zwei „wir würden“."
+    discover:
+      sentences: [ s15 ]
+      q: "Wie viele Wörter braucht Italienisch für „ich würde lieber“?"
+      options:
+        - "Eins"
+        - "Zwei"
+        - "Drei"
     words:
       - { id: preferire, it: preferire, de: bevorzugen }
       - { id: vivere, it: vivere, de: leben }
@@ -170,6 +191,13 @@ lessons:
         - { it: Spero di sì., de: Ich hoffe es. }
         - { it: Dipende., de: Das kommt darauf an. }
       note: "So gewinnst du im Gespräch Zeit: *Dipende. Credo di sì.*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Was steht vor dem „ja“ und dem „nein“?"
+      options:
+        - "Ein „di“"
+        - "Ein „che“"
+        - "Gar nichts"
     words:
       - { id: credere, it: credere, de: glauben }
       - { id: dipendere, it: dipendere, de: abhängen }
@@ -219,6 +247,13 @@ lessons:
         - { it: Credo che abbia ragione., de: "Ich glaube, dass er recht hat." }
         - { it: Secondo me è vero., de: Meiner Meinung nach stimmt es. }
       note: Bist du unsicher, nimm *secondo me*. Danach bleibt alles normal.
+    discover:
+      sentences: [ s25, s27 ]
+      q: "„Es ist“ heißt sonst „è“. Was steht nach „penso che“?"
+      options:
+        - "„Sia“"
+        - "„Ha“"
+        - "„Era“"
     words:
       - { id: vero, it: vero, de: wahr }
       - { id: giusto, it: giusto, de: richtig }
@@ -332,6 +367,48 @@ story:
         - Anna
         - Beide zusammen
 
+listening:
+  title: "Diskussion im Radio"
+  setting: "Im Radio streiten zwei Gäste über das Zentrum ihrer Stadt."
+  lines:
+    - { it: "Secondo me il centro dovrebbe essere senza macchine.", de: "Meiner Meinung nach sollte das Zentrum ohne Autos sein.", voice: marco }
+    - { it: "Non sono d'accordo. Molte persone non possono camminare bene.", de: "Ich bin nicht einverstanden. Viele Leute können nicht gut laufen." }
+    - { it: "Potrebbero prendere l'autobus.", de: "Sie könnten den Bus nehmen.", voice: marco }
+    - { it: "Forse, ma ci sono troppo pochi autobus.", de: "Vielleicht, aber es gibt zu wenige Busse." }
+    - { it: "Su questo hai ragione.", de: "Damit hast du recht.", voice: marco }
+    - { it: "E i negozi? Penso che sia un problema per loro.", de: "Und die Geschäfte? Ich denke, dass es für sie ein Problem ist." }
+    - { it: "In altre città i negozi hanno più clienti di prima.", de: "In anderen Städten haben die Geschäfte mehr Kunden als vorher.", voice: marco }
+    - { it: "Davvero? Allora potremmo provare per un mese.", de: "Wirklich? Dann könnten wir es einen Monat lang versuchen." }
+  gist:
+    q: "Worüber reden die beiden?"
+    options:
+      - "Ob Autos im Zentrum verboten werden sollen"
+      - "Ob der Bus zu teuer ist"
+      - "Ob es neue Geschäfte geben soll"
+  details:
+    - q: "Worin sind sich beide einig?"
+      options:
+        - "Es gibt zu wenige Busse."
+        - "Alle können gut laufen."
+        - "Die Geschäfte sind zu teuer."
+    - q: "Was ist in anderen Städten passiert?"
+      options:
+        - "Die Geschäfte haben mehr Kunden."
+        - "Die Geschäfte haben weniger Kunden."
+        - "Es fahren wieder Autos."
+    - q: "Was schlägt die Frau am Ende vor?"
+      options:
+        - "Es einen Monat lang zu versuchen"
+        - "Gar nichts zu ändern"
+        - "Neue Straßen zu bauen"
+  points:
+    - "Der Mann möchte ein Zentrum ohne Autos."
+    - "Die Frau sagt, dass viele nicht gut laufen können."
+    - "Beide finden, dass es zu wenige Busse gibt."
+    - "Die Frau sorgt sich um die Geschäfte."
+    - "In anderen Städten haben die Geschäfte mehr Kunden als vorher."
+    - "Am Ende schlägt sie vor, es einen Monat lang zu versuchen."
+
 tell:
   title: Stadt oder Land
   task: "Sag deine Meinung: Wo lebt man besser, in der Stadt oder auf dem Land?"
@@ -344,3 +421,34 @@ tell:
     - { it: "Secondo me si vive bene in città, perché ci sono teatri e ristoranti.", de: "Meiner Meinung nach lebt man gut in der Stadt, weil es Theater und Restaurants gibt." }
     - { it: Però la vita in campagna è più tranquilla., de: Das Leben auf dem Land ist aber ruhiger. }
     - { it: Mi piacerebbe vivere in un piccolo paese vicino a una grande città., de: Ich würde gern in einem kleinen Dorf in der Nähe einer großen Stadt leben. }
+
+literal:
+  dialog:
+    - "Nach dir man lebt besser in Stadt oder in Land?"
+    - "Kommt-darauf-an. An mir gefällt das Land."
+    - "Auch an mir! Mir würde-gefallen haben einen Garten."
+    - "Wäre schön, aber es braucht viel Arbeit."
+    - "Hast Recht. Und die Verkehrsmittel? In Land da sind wenige Busse."
+    - "Könntest kaufen ein Fahrrad."
+    - "Gute Idee! Also, denkst dass sei die Wahl richtige?"
+    - "Glaube zu ja, aber solltest denken-daran gut."
+    - "Danke, die deine Ratschläge mir helfen immer."
+    - "Von nichts!"
+  story:
+    - "Anna und Marco sind gerade hinausgegangen aus-dem Kino."
+    - "Was-für Film wunderbarer! Nach mir ist der mehr schöne von-dem-Jahr."
+    - "Nicht bin einverstanden. War zu lang."
+    - "Aber das Ende? Nicht dir ist gefallen?"
+    - "Das Ende? Ja, glaube dass sei schön."
+    - "Sag-mir die Wahrheit: hast geschlafen!"
+    - "Vielleicht ein bisschen. Aber habe gemacht einen Traum wunderschönen!"
+    - "Anna lacht. Das nächste Mal wird-wählen er den Film."
+  listening:
+    - "Nach mir das Zentrum sollte sein ohne Autos."
+    - "Nicht bin einverstanden. Viele Personen nicht können laufen gut."
+    - "Könnten nehmen den-Bus."
+    - "Vielleicht, aber da sind zu wenige Busse."
+    - "Auf dies hast Recht."
+    - "Und die Geschäfte? Denke dass sei ein Problem für sie."
+    - "In anderen Städten die Geschäfte haben mehr Kunden als vorher."
+    - "Wirklich? Dann könnten versuchen für einen Monat."
