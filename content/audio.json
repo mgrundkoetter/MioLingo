@@ -3222,5 +3222,2133 @@
  "viaggi.story-8": {
   "text": "Va bene, dice. Allora oggi mangio la pizza a Napoli!",
   "voice": "giulia"
+ },
+ "weekend.incontrare": {
+  "text": "incontrare",
+  "voice": "marco"
+ },
+ "weekend.il-fine-settimana": {
+  "text": "il fine settimana",
+  "voice": "marco"
+ },
+ "weekend.la-festa": {
+  "text": "la festa",
+  "voice": "marco"
+ },
+ "weekend.il-ristorante": {
+  "text": "il ristorante",
+  "voice": "marco"
+ },
+ "weekend.ieri-sera": {
+  "text": "ieri sera",
+  "voice": "marco"
+ },
+ "weekend.s01": {
+  "text": "Ho mangiato una pizza.",
+  "voice": "giulia"
+ },
+ "weekend.s02": {
+  "text": "Ieri sera abbiamo cucinato insieme.",
+  "voice": "marco"
+ },
+ "weekend.s03": {
+  "text": "Cosa hai comprato?",
+  "voice": "giulia"
+ },
+ "weekend.s04": {
+  "text": "Ho incontrato un vecchio amico.",
+  "voice": "marco"
+ },
+ "weekend.s05": {
+  "text": "La festa è sabato sera.",
+  "voice": "giulia"
+ },
+ "weekend.s06": {
+  "text": "Hanno giocato a calcio tutto il giorno.",
+  "voice": "marco"
+ },
+ "weekend.vendere": {
+  "text": "vendere",
+  "voice": "marco"
+ },
+ "weekend.ricevere": {
+  "text": "ricevere",
+  "voice": "marco"
+ },
+ "weekend.il-regalo": {
+  "text": "il regalo",
+  "voice": "giulia"
+ },
+ "weekend.il-messaggio": {
+  "text": "il messaggio",
+  "voice": "marco"
+ },
+ "weekend.bene": {
+  "text": "bene",
+  "voice": "giulia"
+ },
+ "weekend.s07": {
+  "text": "Hai dormito bene?",
+  "voice": "giulia"
+ },
+ "weekend.s08": {
+  "text": "Ho ricevuto un regalo.",
+  "voice": "marco"
+ },
+ "weekend.s09": {
+  "text": "Paolo ha venduto la macchina.",
+  "voice": "giulia"
+ },
+ "weekend.s10": {
+  "text": "Abbiamo finito il lavoro.",
+  "voice": "giulia"
+ },
+ "weekend.s11": {
+  "text": "Non ho ricevuto il tuo messaggio.",
+  "voice": "marco"
+ },
+ "weekend.s12": {
+  "text": "Avete sentito la musica?",
+  "voice": "giulia"
+ },
+ "weekend.la-torta": {
+  "text": "la torta",
+  "voice": "giulia"
+ },
+ "weekend.la-lettera": {
+  "text": "la lettera",
+  "voice": "marco"
+ },
+ "weekend.lo-spettacolo": {
+  "text": "lo spettacolo",
+  "voice": "giulia"
+ },
+ "weekend.lautobus": {
+  "text": "l'autobus",
+  "voice": "marco"
+ },
+ "weekend.divertente": {
+  "text": "divertente",
+  "voice": "giulia"
+ },
+ "weekend.s13": {
+  "text": "Cosa hai fatto ieri?",
+  "voice": "marco"
+ },
+ "weekend.s14": {
+  "text": "Abbiamo visto un film divertente.",
+  "voice": "giulia"
+ },
+ "weekend.s15": {
+  "text": "Ho preso l'autobus.",
+  "voice": "marco"
+ },
+ "weekend.s16": {
+  "text": "Mia nonna ha scritto una lettera.",
+  "voice": "giulia"
+ },
+ "weekend.s17": {
+  "text": "Hai letto questo libro?",
+  "voice": "marco"
+ },
+ "weekend.s18": {
+  "text": "Chi ha fatto la torta?",
+  "voice": "giulia"
+ },
+ "weekend.il-centro": {
+  "text": "il centro",
+  "voice": "marco"
+ },
+ "weekend.il-teatro": {
+  "text": "il teatro",
+  "voice": "marco"
+ },
+ "weekend.la-ragazza": {
+  "text": "la ragazza",
+  "voice": "giulia"
+ },
+ "weekend.il-ragazzo": {
+  "text": "il ragazzo",
+  "voice": "giulia"
+ },
+ "weekend.tornare": {
+  "text": "tornare",
+  "voice": "marco"
+ },
+ "weekend.s19": {
+  "text": "Lucia è andata al mare.",
+  "voice": "marco"
+ },
+ "weekend.s20": {
+  "text": "Sono andato a teatro.",
+  "voice": "marco"
+ },
+ "weekend.s21": {
+  "text": "I ragazzi sono usciti ieri sera.",
+  "voice": "giulia"
+ },
+ "weekend.s22": {
+  "text": "Marco è tornato tardi.",
+  "voice": "marco"
+ },
+ "weekend.s23": {
+  "text": "Siamo restati a casa.",
+  "voice": "giulia"
+ },
+ "weekend.s24": {
+  "text": "Il teatro è in centro.",
+  "voice": "marco"
+ },
+ "weekend.scorso": {
+  "text": "scorso",
+  "voice": "marco"
+ },
+ "weekend.fa": {
+  "text": "fa",
+  "voice": "marco"
+ },
+ "weekend.lanno": {
+  "text": "l'anno",
+  "voice": "giulia"
+ },
+ "weekend.laltro-ieri": {
+  "text": "l'altro ieri",
+  "voice": "giulia"
+ },
+ "weekend.stamattina": {
+  "text": "stamattina",
+  "voice": "giulia"
+ },
+ "weekend.s25": {
+  "text": "Sono arrivato due giorni fa.",
+  "voice": "giulia"
+ },
+ "weekend.s26": {
+  "text": "La settimana scorsa ho lavorato molto.",
+  "voice": "marco"
+ },
+ "weekend.s27": {
+  "text": "Stamattina ho fatto colazione al bar.",
+  "voice": "giulia"
+ },
+ "weekend.s28": {
+  "text": "L'altro ieri ha piovuto.",
+  "voice": "marco"
+ },
+ "weekend.s29": {
+  "text": "Un anno fa abbiamo comprato la casa.",
+  "voice": "giulia"
+ },
+ "weekend.s30": {
+  "text": "Il mese scorso siamo andati a Napoli.",
+  "voice": "giulia"
+ },
+ "weekend.dialog-1": {
+  "text": "Buongiorno! Com'è andato il fine settimana?",
+  "voice": "giulia"
+ },
+ "weekend.dialog-2": {
+  "text": "Bene, grazie! Ho visto un bel film.",
+  "voice": "marco"
+ },
+ "weekend.dialog-3": {
+  "text": "Ah, al cinema? Con chi?",
+  "voice": "giulia"
+ },
+ "weekend.dialog-4": {
+  "text": "Con due amici.",
+  "voice": "marco"
+ },
+ "weekend.dialog-5": {
+  "text": "E dopo cosa avete fatto?",
+  "voice": "giulia"
+ },
+ "weekend.dialog-6": {
+  "text": "Abbiamo mangiato una pizza in centro.",
+  "voice": "marco"
+ },
+ "weekend.dialog-7": {
+  "text": "Che bello! Io sono restata a casa. Ho dormito tutto il giorno.",
+  "voice": "giulia"
+ },
+ "weekend.dialog-8": {
+  "text": "Anche quello è un bel fine settimana!",
+  "voice": "marco"
+ },
+ "weekend.dialog-9": {
+  "text": "Hai ragione. Allora, buon lavoro!",
+  "voice": "giulia"
+ },
+ "weekend.dialog-10": {
+  "text": "Grazie, anche a te!",
+  "voice": "marco"
+ },
+ "weekend.story-1": {
+  "text": "Sabato scorso Paolo ha ricevuto un messaggio.",
+  "voice": "giulia"
+ },
+ "weekend.story-2": {
+  "text": "Festa a casa mia, alle nove. Porta una torta!",
+  "voice": "giulia"
+ },
+ "weekend.story-3": {
+  "text": "Paolo ha comprato una bella torta ed è uscito.",
+  "voice": "giulia"
+ },
+ "weekend.story-4": {
+  "text": "Alle nove è arrivato e ha suonato alla porta.",
+  "voice": "giulia"
+ },
+ "weekend.story-5": {
+  "text": "Buonasera! Dov'è la festa?",
+  "voice": "marco"
+ },
+ "weekend.story-6": {
+  "text": "La festa? Ma la festa è domenica!",
+  "voice": "giulia"
+ },
+ "weekend.story-7": {
+  "text": "Allora hanno mangiato la torta insieme, in due.",
+  "voice": "giulia"
+ },
+ "weekend.story-8": {
+  "text": "Domenica Paolo è tornato con un'altra torta.",
+  "voice": "giulia"
+ },
+ "weekend.tell-1": {
+  "text": "Sabato sono andato in centro e ho incontrato un amico.",
+  "voice": "marco"
+ },
+ "weekend.tell-2": {
+  "text": "Abbiamo mangiato una pizza e poi abbiamo visto un film.",
+  "voice": "marco"
+ },
+ "weekend.tell-3": {
+  "text": "Domenica sono restato a casa e ho dormito molto.",
+  "voice": "marco"
+ },
+ "vacanze.divertirsi": {
+  "text": "divertirsi",
+  "voice": "giulia"
+ },
+ "vacanze.riposarsi": {
+  "text": "riposarsi",
+  "voice": "marco"
+ },
+ "vacanze.la-vacanza": {
+  "text": "la vacanza",
+  "voice": "marco"
+ },
+ "vacanze.la-spiaggia": {
+  "text": "la spiaggia",
+  "voice": "giulia"
+ },
+ "vacanze.lisola": {
+  "text": "l'isola",
+  "voice": "marco"
+ },
+ "vacanze.s01": {
+  "text": "Mi sono divertito molto.",
+  "voice": "marco"
+ },
+ "vacanze.s02": {
+  "text": "Ci siamo riposati in spiaggia.",
+  "voice": "giulia"
+ },
+ "vacanze.s03": {
+  "text": "Vi siete divertiti in vacanza?",
+  "voice": "marco"
+ },
+ "vacanze.s04": {
+  "text": "L'isola è bellissima.",
+  "voice": "giulia"
+ },
+ "vacanze.s05": {
+  "text": "Anna si è alzata presto.",
+  "voice": "marco"
+ },
+ "vacanze.s06": {
+  "text": "La spiaggia non è lontana.",
+  "voice": "giulia"
+ },
+ "vacanze.gia": {
+  "text": "già",
+  "voice": "giulia"
+ },
+ "vacanze.appena": {
+  "text": "appena",
+  "voice": "giulia"
+ },
+ "vacanze.ancora": {
+  "text": "ancora",
+  "voice": "marco"
+ },
+ "vacanze.il-museo": {
+  "text": "il museo",
+  "voice": "giulia"
+ },
+ "vacanze.visitare": {
+  "text": "visitare",
+  "voice": "giulia"
+ },
+ "vacanze.s07": {
+  "text": "Abbiamo già visitato il museo.",
+  "voice": "marco"
+ },
+ "vacanze.s08": {
+  "text": "Non ho ancora prenotato.",
+  "voice": "giulia"
+ },
+ "vacanze.s09": {
+  "text": "Sono appena arrivati.",
+  "voice": "marco"
+ },
+ "vacanze.s10": {
+  "text": "Sei mai stato a Venezia?",
+  "voice": "marco"
+ },
+ "vacanze.s11": {
+  "text": "Il museo è chiuso il lunedì.",
+  "voice": "giulia"
+ },
+ "vacanze.s12": {
+  "text": "Hai già fatto la valigia?",
+  "voice": "marco"
+ },
+ "vacanze.la-volta": {
+  "text": "la volta",
+  "voice": "marco"
+ },
+ "vacanze.il-paese": {
+  "text": "il paese",
+  "voice": "marco"
+ },
+ "vacanze.lestero": {
+  "text": "l'estero",
+  "voice": "marco"
+ },
+ "vacanze.il-lago": {
+  "text": "il lago",
+  "voice": "giulia"
+ },
+ "vacanze.la-barca": {
+  "text": "la barca",
+  "voice": "giulia"
+ },
+ "vacanze.s13": {
+  "text": "In Sicilia? Ci vado ogni estate.",
+  "voice": "giulia"
+ },
+ "vacanze.s14": {
+  "text": "Ci siamo andati in barca.",
+  "voice": "marco"
+ },
+ "vacanze.s15": {
+  "text": "Ci sono stato tre volte.",
+  "voice": "giulia"
+ },
+ "vacanze.s16": {
+  "text": "Il lago è vicino al paese.",
+  "voice": "marco"
+ },
+ "vacanze.s17": {
+  "text": "Quest'anno non andiamo all'estero.",
+  "voice": "giulia"
+ },
+ "vacanze.s18": {
+  "text": "Al lago? Ci andiamo domani.",
+  "voice": "marco"
+ },
+ "vacanze.famoso": {
+  "text": "famoso",
+  "voice": "giulia"
+ },
+ "vacanze.antico": {
+  "text": "antico",
+  "voice": "marco"
+ },
+ "vacanze.il-panorama": {
+  "text": "il panorama",
+  "voice": "giulia"
+ },
+ "vacanze.la-chiesa": {
+  "text": "la chiesa",
+  "voice": "giulia"
+ },
+ "vacanze.il-mondo": {
+  "text": "il mondo",
+  "voice": "giulia"
+ },
+ "vacanze.s19": {
+  "text": "È la chiesa più antica della città.",
+  "voice": "giulia"
+ },
+ "vacanze.s20": {
+  "text": "Il panorama è bellissimo.",
+  "voice": "giulia"
+ },
+ "vacanze.s21": {
+  "text": "Questo è il gelato più buono del mondo!",
+  "voice": "marco"
+ },
+ "vacanze.s22": {
+  "text": "È il museo più famoso di Firenze.",
+  "voice": "giulia"
+ },
+ "vacanze.s23": {
+  "text": "La città antica è grandissima.",
+  "voice": "marco"
+ },
+ "vacanze.s24": {
+  "text": "Abbiamo visto il mondo dall'alto.",
+  "voice": "giulia"
+ },
+ "vacanze.perdere": {
+  "text": "perdere",
+  "voice": "giulia"
+ },
+ "vacanze.lo-zaino": {
+  "text": "lo zaino",
+  "voice": "giulia"
+ },
+ "vacanze.la-guida": {
+  "text": "la guida",
+  "voice": "marco"
+ },
+ "vacanze.dimenticare": {
+  "text": "dimenticare",
+  "voice": "giulia"
+ },
+ "vacanze.la-cartolina": {
+  "text": "la cartolina",
+  "voice": "giulia"
+ },
+ "vacanze.s25": {
+  "text": "La guida? L'ho dimenticata.",
+  "voice": "marco"
+ },
+ "vacanze.s26": {
+  "text": "Lo zaino? L'ho trovato!",
+  "voice": "giulia"
+ },
+ "vacanze.s27": {
+  "text": "Le cartoline? Le ho scritte ieri.",
+  "voice": "marco"
+ },
+ "vacanze.s28": {
+  "text": "Ho perso il passaporto.",
+  "voice": "giulia"
+ },
+ "vacanze.s29": {
+  "text": "I biglietti? Li ho già comprati.",
+  "voice": "marco"
+ },
+ "vacanze.s30": {
+  "text": "Ho dimenticato lo zaino in treno.",
+  "voice": "marco"
+ },
+ "vacanze.dialog-1": {
+  "text": "Bentornati! Come sono andate le vacanze?",
+  "voice": "marco"
+ },
+ "vacanze.dialog-2": {
+  "text": "Benissimo! Abbiamo visitato la Sicilia.",
+  "voice": "giulia"
+ },
+ "vacanze.dialog-3": {
+  "text": "Che bello! Avete visto l'Etna?",
+  "voice": "marco"
+ },
+ "vacanze.dialog-4": {
+  "text": "Sì, l'abbiamo visto dalla barca.",
+  "voice": "giulia"
+ },
+ "vacanze.dialog-5": {
+  "text": "Fantastico. E il tempo?",
+  "voice": "marco"
+ },
+ "vacanze.dialog-6": {
+  "text": "Ha fatto sempre caldo.",
+  "voice": "giulia"
+ },
+ "vacanze.dialog-7": {
+  "text": "Io in Sicilia non ci sono mai stato.",
+  "voice": "marco"
+ },
+ "vacanze.dialog-8": {
+  "text": "Devi andarci! È bellissima.",
+  "voice": "giulia"
+ },
+ "vacanze.dialog-9": {
+  "text": "Hai ragione. Mi fai vedere le foto?",
+  "voice": "marco"
+ },
+ "vacanze.dialog-10": {
+  "text": "Certo, eccole!",
+  "voice": "giulia"
+ },
+ "vacanze.story-1": {
+  "text": "Giulia è appena arrivata all'aeroporto di Palermo.",
+  "voice": "giulia"
+ },
+ "vacanze.story-2": {
+  "text": "Aspetta la sua valigia rossa.",
+  "voice": "giulia"
+ },
+ "vacanze.story-3": {
+  "text": "Eccola! La prende e va in albergo.",
+  "voice": "giulia"
+ },
+ "vacanze.story-4": {
+  "text": "In camera apre la valigia: scarpe da uomo e tre libri di cucina!",
+  "voice": "giulia"
+ },
+ "vacanze.story-5": {
+  "text": "Pronto? Credo di avere la Sua valigia.",
+  "voice": "marco"
+ },
+ "vacanze.story-6": {
+  "text": "Si sono incontrati in un bar vicino al mare.",
+  "voice": "giulia"
+ },
+ "vacanze.story-7": {
+  "text": "Lui è un cuoco famoso e ha cucinato per lei.",
+  "voice": "giulia"
+ },
+ "vacanze.story-8": {
+  "text": "È stata la cena più buona della vacanza.",
+  "voice": "giulia"
+ },
+ "vacanze.tell-1": {
+  "text": "L'anno scorso sono andata in Sicilia con mia sorella.",
+  "voice": "giulia"
+ },
+ "vacanze.tell-2": {
+  "text": "Abbiamo visitato una città antica e ci siamo riposate in spiaggia.",
+  "voice": "giulia"
+ },
+ "vacanze.tell-3": {
+  "text": "La cosa più bella è stata il mare.",
+  "voice": "giulia"
+ },
+ "lavoro.telefonare": {
+  "text": "telefonare",
+  "voice": "marco"
+ },
+ "lavoro.il-collega": {
+  "text": "il collega",
+  "voice": "marco"
+ },
+ "lavoro.la-collega": {
+  "text": "la collega",
+  "voice": "marco"
+ },
+ "lavoro.rispondere": {
+  "text": "rispondere",
+  "voice": "marco"
+ },
+ "lavoro.il-capo": {
+  "text": "il capo",
+  "voice": "marco"
+ },
+ "lavoro.s01": {
+  "text": "Anna? Le telefono domani.",
+  "voice": "giulia"
+ },
+ "lavoro.s02": {
+  "text": "Gli ho scritto ieri.",
+  "voice": "marco"
+ },
+ "lavoro.s03": {
+  "text": "Il capo non mi ha risposto.",
+  "voice": "giulia"
+ },
+ "lavoro.s04": {
+  "text": "La mia collega è in ufficio.",
+  "voice": "marco"
+ },
+ "lavoro.s05": {
+  "text": "Cosa le hai detto?",
+  "voice": "giulia"
+ },
+ "lavoro.s06": {
+  "text": "Gli piace il suo lavoro.",
+  "voice": "marco"
+ },
+ "lavoro.sapere": {
+  "text": "sapere",
+  "voice": "giulia"
+ },
+ "lavoro.conoscere": {
+  "text": "conoscere",
+  "voice": "marco"
+ },
+ "lavoro.il-numero": {
+  "text": "il numero",
+  "voice": "giulia"
+ },
+ "lavoro.la-riunione": {
+  "text": "la riunione",
+  "voice": "marco"
+ },
+ "lavoro.tradurre": {
+  "text": "tradurre",
+  "voice": "marco"
+ },
+ "lavoro.s07": {
+  "text": "Conosci il nuovo collega?",
+  "voice": "giulia"
+ },
+ "lavoro.s08": {
+  "text": "Non so dov'è la riunione.",
+  "voice": "marco"
+ },
+ "lavoro.s09": {
+  "text": "Sai parlare inglese?",
+  "voice": "giulia"
+ },
+ "lavoro.s10": {
+  "text": "Conosco bene questa città.",
+  "voice": "giulia"
+ },
+ "lavoro.s11": {
+  "text": "Hai il suo numero?",
+  "voice": "marco"
+ },
+ "lavoro.s12": {
+  "text": "Chi sa tradurre questa lettera?",
+  "voice": "giulia"
+ },
+ "lavoro.il-progetto": {
+  "text": "il progetto",
+  "voice": "giulia"
+ },
+ "lavoro.la-mail": {
+  "text": "la mail",
+  "voice": "marco"
+ },
+ "lavoro.il-computer": {
+  "text": "il computer",
+  "voice": "marco"
+ },
+ "lavoro.lappuntamento": {
+  "text": "l'appuntamento",
+  "voice": "giulia"
+ },
+ "lavoro.mandare": {
+  "text": "mandare",
+  "voice": "giulia"
+ },
+ "lavoro.s13": {
+  "text": "Ho dovuto lavorare fino a tardi.",
+  "voice": "marco"
+ },
+ "lavoro.s14": {
+  "text": "Non abbiamo potuto finire il progetto.",
+  "voice": "giulia"
+ },
+ "lavoro.s15": {
+  "text": "Ho mandato la mail stamattina.",
+  "voice": "marco"
+ },
+ "lavoro.s16": {
+  "text": "Il computer non funziona.",
+  "voice": "giulia"
+ },
+ "lavoro.s17": {
+  "text": "Ha dovuto spostare l'appuntamento.",
+  "voice": "marco"
+ },
+ "lavoro.s18": {
+  "text": "Ho un appuntamento alle tre.",
+  "voice": "giulia"
+ },
+ "lavoro.la-persona": {
+  "text": "la persona",
+  "voice": "giulia"
+ },
+ "lavoro.lazienda": {
+  "text": "l'azienda",
+  "voice": "giulia"
+ },
+ "lavoro.guadagnare": {
+  "text": "guadagnare",
+  "voice": "marco"
+ },
+ "lavoro.interessante": {
+  "text": "interessante",
+  "voice": "marco"
+ },
+ "lavoro.il-documento": {
+  "text": "il documento",
+  "voice": "giulia"
+ },
+ "lavoro.s19": {
+  "text": "È una persona che lavora molto.",
+  "voice": "marco"
+ },
+ "lavoro.s20": {
+  "text": "Dov'è il documento che hai scritto?",
+  "voice": "marco"
+ },
+ "lavoro.s21": {
+  "text": "Ho un lavoro che mi piace.",
+  "voice": "giulia"
+ },
+ "lavoro.s22": {
+  "text": "L'azienda è molto interessante.",
+  "voice": "marco"
+ },
+ "lavoro.s23": {
+  "text": "Conosco la collega che parla tedesco.",
+  "voice": "giulia"
+ },
+ "lavoro.s24": {
+  "text": "Quanto guadagni al mese?",
+  "voice": "marco"
+ },
+ "lavoro.perche": {
+  "text": "perché",
+  "voice": "marco"
+ },
+ "lavoro.quindi": {
+  "text": "quindi",
+  "voice": "giulia"
+ },
+ "lavoro.pero": {
+  "text": "però",
+  "voice": "giulia"
+ },
+ "lavoro.cambiare": {
+  "text": "cambiare",
+  "voice": "giulia"
+ },
+ "lavoro.occupato": {
+  "text": "occupato",
+  "voice": "giulia"
+ },
+ "lavoro.s25": {
+  "text": "Non vengo perché devo lavorare.",
+  "voice": "giulia"
+ },
+ "lavoro.s26": {
+  "text": "È occupata, quindi la chiamo dopo.",
+  "voice": "marco"
+ },
+ "lavoro.s27": {
+  "text": "Il lavoro è difficile, però mi piace.",
+  "voice": "giulia"
+ },
+ "lavoro.s28": {
+  "text": "Vorrei cambiare lavoro.",
+  "voice": "marco"
+ },
+ "lavoro.s29": {
+  "text": "Perché hai cambiato idea?",
+  "voice": "giulia"
+ },
+ "lavoro.s30": {
+  "text": "Il capo è occupato fino alle cinque.",
+  "voice": "giulia"
+ },
+ "lavoro.dialog-1": {
+  "text": "Ciao, sai dov'è la riunione?",
+  "voice": "marco"
+ },
+ "lavoro.dialog-2": {
+  "text": "No, mi dispiace, non lo so.",
+  "voice": "giulia"
+ },
+ "lavoro.dialog-3": {
+  "text": "Hai chiesto a Giulia?",
+  "voice": "marco"
+ },
+ "lavoro.dialog-4": {
+  "text": "Le ho scritto, però non mi ha risposto.",
+  "voice": "giulia"
+ },
+ "lavoro.dialog-5": {
+  "text": "Strano. Ah, ecco un messaggio del capo!",
+  "voice": "marco"
+ },
+ "lavoro.dialog-6": {
+  "text": "Cosa ha scritto?",
+  "voice": "giulia"
+ },
+ "lavoro.dialog-7": {
+  "text": "Ha dovuto spostare la riunione a domani.",
+  "voice": "marco"
+ },
+ "lavoro.dialog-8": {
+  "text": "Quindi adesso siamo liberi!",
+  "voice": "giulia"
+ },
+ "lavoro.dialog-9": {
+  "text": "Esatto. Conosci il bar nuovo in piazza?",
+  "voice": "marco"
+ },
+ "lavoro.dialog-10": {
+  "text": "No, ma ci vengo volentieri.",
+  "voice": "giulia"
+ },
+ "lavoro.story-1": {
+  "text": "Oggi è il primo giorno di Anna in una nuova azienda.",
+  "voice": "giulia"
+ },
+ "lavoro.story-2": {
+  "text": "Al bar davanti all'ufficio incontra un signore gentile.",
+  "voice": "giulia"
+ },
+ "lavoro.story-3": {
+  "text": "Sono nervosa, perché non conosco nessuno.",
+  "voice": "giulia"
+ },
+ "lavoro.story-4": {
+  "text": "Com'è il capo?",
+  "voice": "marco"
+ },
+ "lavoro.story-5": {
+  "text": "Non lo so, però dicono che è molto difficile.",
+  "voice": "giulia"
+ },
+ "lavoro.story-6": {
+  "text": "Il signore ride e le paga il caffè.",
+  "voice": "giulia"
+ },
+ "lavoro.story-7": {
+  "text": "Alle nove Anna entra nella stanza della riunione.",
+  "voice": "giulia"
+ },
+ "lavoro.story-8": {
+  "text": "Buongiorno, Anna. Sono io il capo difficile!",
+  "voice": "marco"
+ },
+ "lavoro.tell-1": {
+  "text": "Lavoro in un'azienda che vende computer.",
+  "voice": "marco"
+ },
+ "lavoro.tell-2": {
+  "text": "Il lavoro mi piace perché i colleghi sono simpatici.",
+  "voice": "marco"
+ },
+ "lavoro.tell-3": {
+  "text": "Ieri però ho dovuto lavorare fino a tardi.",
+  "voice": "marco"
+ },
+ "salute.la-testa": {
+  "text": "la testa",
+  "voice": "giulia"
+ },
+ "salute.la-pancia": {
+  "text": "la pancia",
+  "voice": "marco"
+ },
+ "salute.la-schiena": {
+  "text": "la schiena",
+  "voice": "giulia"
+ },
+ "salute.il-piede": {
+  "text": "il piede",
+  "voice": "giulia"
+ },
+ "salute.il-dente": {
+  "text": "il dente",
+  "voice": "marco"
+ },
+ "salute.s01": {
+  "text": "Mi fa male la testa.",
+  "voice": "marco"
+ },
+ "salute.s02": {
+  "text": "Mi fanno male i piedi.",
+  "voice": "giulia"
+ },
+ "salute.s03": {
+  "text": "Ti fa male la schiena?",
+  "voice": "marco"
+ },
+ "salute.s04": {
+  "text": "Al bambino fa male la pancia.",
+  "voice": "giulia"
+ },
+ "salute.s05": {
+  "text": "Mi fa male un dente.",
+  "voice": "marco"
+ },
+ "salute.s06": {
+  "text": "Dove ti fa male?",
+  "voice": "giulia"
+ },
+ "salute.la-medicina": {
+  "text": "la medicina",
+  "voice": "marco"
+ },
+ "salute.il-letto": {
+  "text": "il letto",
+  "voice": "marco"
+ },
+ "salute.la-pausa": {
+  "text": "la pausa",
+  "voice": "marco"
+ },
+ "salute.fumare": {
+  "text": "fumare",
+  "voice": "marco"
+ },
+ "salute.respirare": {
+  "text": "respirare",
+  "voice": "giulia"
+ },
+ "salute.s07": {
+  "text": "Prendi questa medicina!",
+  "voice": "marco"
+ },
+ "salute.s08": {
+  "text": "Mangia più frutta!",
+  "voice": "giulia"
+ },
+ "salute.s09": {
+  "text": "Non fumare qui!",
+  "voice": "marco"
+ },
+ "salute.s10": {
+  "text": "Fai una pausa!",
+  "voice": "marco"
+ },
+ "salute.s11": {
+  "text": "Vai a letto presto!",
+  "voice": "giulia"
+ },
+ "salute.s12": {
+  "text": "Respira con calma.",
+  "voice": "marco"
+ },
+ "salute.la-febbre": {
+  "text": "la febbre",
+  "voice": "marco"
+ },
+ "salute.la-tosse": {
+  "text": "la tosse",
+  "voice": "marco"
+ },
+ "salute.malato": {
+  "text": "malato",
+  "voice": "marco"
+ },
+ "salute.il-raffreddore": {
+  "text": "il raffreddore",
+  "voice": "marco"
+ },
+ "salute.lora": {
+  "text": "l'ora",
+  "voice": "marco"
+ },
+ "salute.s13": {
+  "text": "Ho la febbre da ieri.",
+  "voice": "giulia"
+ },
+ "salute.s14": {
+  "text": "Ho dormito per dieci ore.",
+  "voice": "marco"
+ },
+ "salute.s15": {
+  "text": "Da quanto tempo hai la tosse?",
+  "voice": "giulia"
+ },
+ "salute.s16": {
+  "text": "Mio figlio è malato.",
+  "voice": "marco"
+ },
+ "salute.s17": {
+  "text": "È solo un raffreddore.",
+  "voice": "giulia"
+ },
+ "salute.s18": {
+  "text": "È stata malata per una settimana.",
+  "voice": "marco"
+ },
+ "salute.la-pastiglia": {
+  "text": "la pastiglia",
+  "voice": "marco"
+ },
+ "salute.la-farmacia": {
+  "text": "la farmacia",
+  "voice": "marco"
+ },
+ "salute.al-giorno": {
+  "text": "al giorno",
+  "voice": "marco"
+ },
+ "salute.bastare": {
+  "text": "bastare",
+  "voice": "marco"
+ },
+ "salute.lo-sciroppo": {
+  "text": "lo sciroppo",
+  "voice": "giulia"
+ },
+ "salute.s19": {
+  "text": "Quante ne devo prendere?",
+  "voice": "giulia"
+ },
+ "salute.s20": {
+  "text": "Ne prenda due al giorno.",
+  "voice": "giulia"
+ },
+ "salute.s21": {
+  "text": "La farmacia è ancora aperta?",
+  "voice": "marco"
+ },
+ "salute.s22": {
+  "text": "Una pastiglia basta.",
+  "voice": "giulia"
+ },
+ "salute.s23": {
+  "text": "Sciroppo? Non ne ho più.",
+  "voice": "marco"
+ },
+ "salute.s24": {
+  "text": "Prendo lo sciroppo tre volte al giorno.",
+  "voice": "giulia"
+ },
+ "salute.meglio": {
+  "text": "meglio",
+  "voice": "giulia"
+ },
+ "salute.migliore": {
+  "text": "migliore",
+  "voice": "marco"
+ },
+ "salute.sentirsi": {
+  "text": "sentirsi",
+  "voice": "giulia"
+ },
+ "salute.lospedale": {
+  "text": "l'ospedale",
+  "voice": "giulia"
+ },
+ "salute.sano": {
+  "text": "sano",
+  "voice": "giulia"
+ },
+ "salute.s25": {
+  "text": "Oggi mi sento meglio.",
+  "voice": "marco"
+ },
+ "salute.s26": {
+  "text": "Non ho dormito bene.",
+  "voice": "giulia"
+ },
+ "salute.s27": {
+  "text": "È l'ospedale migliore della città.",
+  "voice": "marco"
+ },
+ "salute.s28": {
+  "text": "Come si sente?",
+  "voice": "giulia"
+ },
+ "salute.s29": {
+  "text": "Mangiare molta verdura è sano.",
+  "voice": "marco"
+ },
+ "salute.s30": {
+  "text": "Questo sciroppo è buono.",
+  "voice": "marco"
+ },
+ "salute.dialog-1": {
+  "text": "Buongiorno, come posso aiutarLa?",
+  "voice": "giulia"
+ },
+ "salute.dialog-2": {
+  "text": "Ho la tosse e mi fa male la testa.",
+  "voice": "marco"
+ },
+ "salute.dialog-3": {
+  "text": "Da quanto tempo?",
+  "voice": "giulia"
+ },
+ "salute.dialog-4": {
+  "text": "Da tre giorni.",
+  "voice": "marco"
+ },
+ "salute.dialog-5": {
+  "text": "Ha anche la febbre?",
+  "voice": "giulia"
+ },
+ "salute.dialog-6": {
+  "text": "No, per fortuna no.",
+  "voice": "marco"
+ },
+ "salute.dialog-7": {
+  "text": "Allora Le do uno sciroppo e delle pastiglie.",
+  "voice": "giulia"
+ },
+ "salute.dialog-8": {
+  "text": "Quante ne devo prendere?",
+  "voice": "marco"
+ },
+ "salute.dialog-9": {
+  "text": "Due al giorno, dopo i pasti. E beva molta acqua.",
+  "voice": "giulia"
+ },
+ "salute.dialog-10": {
+  "text": "Va bene, grazie mille.",
+  "voice": "marco"
+ },
+ "salute.story-1": {
+  "text": "È lunedì mattina e Luca telefona in ufficio.",
+  "voice": "giulia"
+ },
+ "salute.story-2": {
+  "text": "Oggi non posso venire. Mi fa male la schiena.",
+  "voice": "marco"
+ },
+ "salute.story-3": {
+  "text": "Povero! Resta a letto e prendi una medicina.",
+  "voice": "giulia"
+ },
+ "salute.story-4": {
+  "text": "Luca invece esce, perché fa bel tempo.",
+  "voice": "giulia"
+ },
+ "salute.story-5": {
+  "text": "Gioca a calcio con gli amici per due ore.",
+  "voice": "giulia"
+ },
+ "salute.story-6": {
+  "text": "Ma dopo la partita non può più camminare.",
+  "voice": "giulia"
+ },
+ "salute.story-7": {
+  "text": "Adesso la schiena gli fa male davvero!",
+  "voice": "giulia"
+ },
+ "salute.story-8": {
+  "text": "Martedì, naturalmente, è restato a letto.",
+  "voice": "giulia"
+ },
+ "salute.tell-1": {
+  "text": "L'inverno scorso sono stata malata per una settimana.",
+  "voice": "giulia"
+ },
+ "salute.tell-2": {
+  "text": "Ho avuto la febbre e una brutta tosse.",
+  "voice": "giulia"
+ },
+ "salute.tell-3": {
+  "text": "Ho dormito molto, e dopo pochi giorni sono stata meglio.",
+  "voice": "giulia"
+ },
+ "ricordi.il-ricordo": {
+  "text": "il ricordo",
+  "voice": "marco"
+ },
+ "ricordi.la-scuola": {
+  "text": "la scuola",
+  "voice": "giulia"
+ },
+ "ricordi.la-campagna": {
+  "text": "la campagna",
+  "voice": "marco"
+ },
+ "ricordi.linfanzia": {
+  "text": "l'infanzia",
+  "voice": "marco"
+ },
+ "ricordi.il-maestro": {
+  "text": "il maestro",
+  "voice": "giulia"
+ },
+ "ricordi.s01": {
+  "text": "Abitavamo in campagna.",
+  "voice": "marco"
+ },
+ "ricordi.s02": {
+  "text": "Mio nonno leggeva molto.",
+  "voice": "giulia"
+ },
+ "ricordi.s03": {
+  "text": "Dormivo sempre fino a tardi.",
+  "voice": "marco"
+ },
+ "ricordi.s04": {
+  "text": "Il maestro parlava piano.",
+  "voice": "giulia"
+ },
+ "ricordi.s05": {
+  "text": "Che bel ricordo!",
+  "voice": "marco"
+ },
+ "ricordi.s06": {
+  "text": "Andavo a scuola in bicicletta.",
+  "voice": "giulia"
+ },
+ "ricordi.timido": {
+  "text": "timido",
+  "voice": "marco"
+ },
+ "ricordi.il-gioco": {
+  "text": "il gioco",
+  "voice": "giulia"
+ },
+ "ricordi.ricco": {
+  "text": "ricco",
+  "voice": "marco"
+ },
+ "ricordi.povero": {
+  "text": "povero",
+  "voice": "giulia"
+ },
+ "ricordi.la-nostalgia": {
+  "text": "la nostalgia",
+  "voice": "marco"
+ },
+ "ricordi.s07": {
+  "text": "Ero molto timido.",
+  "voice": "marco"
+ },
+ "ricordi.s08": {
+  "text": "I miei nonni erano poveri.",
+  "voice": "giulia"
+ },
+ "ricordi.s09": {
+  "text": "Cosa facevi la domenica?",
+  "voice": "marco"
+ },
+ "ricordi.s10": {
+  "text": "Avevamo un cane nero.",
+  "voice": "marco"
+ },
+ "ricordi.s11": {
+  "text": "Era il mio gioco preferito.",
+  "voice": "giulia"
+ },
+ "ricordi.s12": {
+  "text": "Ho nostalgia del mare.",
+  "voice": "marco"
+ },
+ "ricordi.lalbero": {
+  "text": "l'albero",
+  "voice": "giulia"
+ },
+ "ricordi.il-negozio": {
+  "text": "il negozio",
+  "voice": "giulia"
+ },
+ "ricordi.il-fiume": {
+  "text": "il fiume",
+  "voice": "marco"
+ },
+ "ricordi.il-ponte": {
+  "text": "il ponte",
+  "voice": "marco"
+ },
+ "ricordi.la-fabbrica": {
+  "text": "la fabbrica",
+  "voice": "marco"
+ },
+ "ricordi.s13": {
+  "text": "Qui c'era un negozio.",
+  "voice": "giulia"
+ },
+ "ricordi.s14": {
+  "text": "C'erano molti alberi.",
+  "voice": "marco"
+ },
+ "ricordi.s15": {
+  "text": "La fabbrica non c'è più.",
+  "voice": "giulia"
+ },
+ "ricordi.s16": {
+  "text": "Nel fiume c'erano ancora i pesci.",
+  "voice": "marco"
+ },
+ "ricordi.s17": {
+  "text": "Il ponte è molto antico.",
+  "voice": "giulia"
+ },
+ "ricordi.s18": {
+  "text": "C'era una volta un re.",
+  "voice": "marco"
+ },
+ "ricordi.di-solito": {
+  "text": "di solito",
+  "voice": "marco"
+ },
+ "ricordi.una-volta": {
+  "text": "una volta",
+  "voice": "giulia"
+ },
+ "ricordi.litigare": {
+  "text": "litigare",
+  "voice": "giulia"
+ },
+ "ricordi.ridere": {
+  "text": "ridere",
+  "voice": "giulia"
+ },
+ "ricordi.raccontare": {
+  "text": "raccontare",
+  "voice": "marco"
+ },
+ "ricordi.s19": {
+  "text": "Da bambino avevo un gatto.",
+  "voice": "giulia"
+ },
+ "ricordi.s20": {
+  "text": "Di solito mangiavamo insieme.",
+  "voice": "giulia"
+ },
+ "ricordi.s21": {
+  "text": "La nonna raccontava sempre storie.",
+  "voice": "marco"
+ },
+ "ricordi.s22": {
+  "text": "Mio fratello ed io litigavamo spesso.",
+  "voice": "giulia"
+ },
+ "ricordi.s23": {
+  "text": "Una volta vivevamo senza telefono.",
+  "voice": "marco"
+ },
+ "ricordi.s24": {
+  "text": "Abbiamo riso tutta la sera.",
+  "voice": "giulia"
+ },
+ "ricordi.mentre": {
+  "text": "mentre",
+  "voice": "giulia"
+ },
+ "ricordi.succedere": {
+  "text": "succedere",
+  "voice": "giulia"
+ },
+ "ricordi.allimprovviso": {
+  "text": "all'improvviso",
+  "voice": "giulia"
+ },
+ "ricordi.il-telefono": {
+  "text": "il telefono",
+  "voice": "marco"
+ },
+ "ricordi.cadere": {
+  "text": "cadere",
+  "voice": "marco"
+ },
+ "ricordi.s25": {
+  "text": "Dormivo quando hai telefonato.",
+  "voice": "marco"
+ },
+ "ricordi.s26": {
+  "text": "Mentre cucinavo, è arrivata mia sorella.",
+  "voice": "giulia"
+ },
+ "ricordi.s27": {
+  "text": "Che cosa è successo?",
+  "voice": "marco"
+ },
+ "ricordi.s28": {
+  "text": "All'improvviso è caduto un albero.",
+  "voice": "giulia"
+ },
+ "ricordi.s29": {
+  "text": "Pioveva, quindi abbiamo preso un taxi.",
+  "voice": "marco"
+ },
+ "ricordi.s30": {
+  "text": "Il telefono non funzionava.",
+  "voice": "marco"
+ },
+ "ricordi.dialog-1": {
+  "text": "Che bella foto! Chi è questa persona con il cappello?",
+  "voice": "giulia"
+ },
+ "ricordi.dialog-2": {
+  "text": "È mio nonno. Era molto simpatico.",
+  "voice": "marco"
+ },
+ "ricordi.dialog-3": {
+  "text": "E dove abitavate?",
+  "voice": "giulia"
+ },
+ "ricordi.dialog-4": {
+  "text": "Abitavamo in campagna.",
+  "voice": "marco"
+ },
+ "ricordi.dialog-5": {
+  "text": "Che cosa facevi tutto il giorno?",
+  "voice": "giulia"
+ },
+ "ricordi.dialog-6": {
+  "text": "Giocavo vicino al fiume.",
+  "voice": "marco"
+ },
+ "ricordi.dialog-7": {
+  "text": "Sembra bellissimo. E la casa c'è ancora?",
+  "voice": "giulia"
+ },
+ "ricordi.dialog-8": {
+  "text": "No, purtroppo non c'è più.",
+  "voice": "marco"
+ },
+ "ricordi.dialog-9": {
+  "text": "Che peccato! Ma i ricordi restano.",
+  "voice": "giulia"
+ },
+ "ricordi.dialog-10": {
+  "text": "Sì, è vero.",
+  "voice": "marco"
+ },
+ "ricordi.story-1": {
+  "text": "Da bambino Carlo aveva una bicicletta blu.",
+  "voice": "giulia"
+ },
+ "ricordi.story-2": {
+  "text": "Ogni giorno andava al fiume con il suo cane.",
+  "voice": "giulia"
+ },
+ "ricordi.story-3": {
+  "text": "Un giorno, mentre nuotava, la bicicletta è sparita.",
+  "voice": "giulia"
+ },
+ "ricordi.story-4": {
+  "text": "Carlo era molto triste.",
+  "voice": "giulia"
+ },
+ "ricordi.story-5": {
+  "text": "Trent'anni dopo, a un mercato, ha visto una bicicletta blu.",
+  "voice": "giulia"
+ },
+ "ricordi.story-6": {
+  "text": "Scusi, dove l'ha trovata?",
+  "voice": "marco"
+ },
+ "ricordi.story-7": {
+  "text": "Nel fiume! Era lì sotto da tanti anni.",
+  "voice": "giulia"
+ },
+ "ricordi.story-8": {
+  "text": "Allora non l'ha rubata nessuno. È stato il mio cane!",
+  "voice": "marco"
+ },
+ "ricordi.tell-1": {
+  "text": "Da bambino abitavo in un piccolo paese.",
+  "voice": "marco"
+ },
+ "ricordi.tell-2": {
+  "text": "Ogni pomeriggio giocavo a calcio con mio fratello.",
+  "voice": "marco"
+ },
+ "ricordi.tell-3": {
+  "text": "Una volta, mentre giocavamo, ho perso una scarpa nel fiume.",
+  "voice": "marco"
+ },
+ "progetti.prossimo": {
+  "text": "prossimo",
+  "voice": "marco"
+ },
+ "progetti.tra": {
+  "text": "tra",
+  "voice": "giulia"
+ },
+ "progetti.il-compleanno": {
+  "text": "il compleanno",
+  "voice": "marco"
+ },
+ "progetti.organizzare": {
+  "text": "organizzare",
+  "voice": "marco"
+ },
+ "progetti.il-futuro": {
+  "text": "il futuro",
+  "voice": "giulia"
+ },
+ "progetti.s01": {
+  "text": "Partiamo tra due giorni.",
+  "voice": "marco"
+ },
+ "progetti.s02": {
+  "text": "Il mio compleanno è la settimana prossima.",
+  "voice": "giulia"
+ },
+ "progetti.s03": {
+  "text": "Chi organizza la festa?",
+  "voice": "marco"
+ },
+ "progetti.s04": {
+  "text": "Il film comincia tra dieci minuti.",
+  "voice": "giulia"
+ },
+ "progetti.s05": {
+  "text": "Non penso spesso al futuro.",
+  "voice": "marco"
+ },
+ "progetti.s06": {
+  "text": "L'anno prossimo cambiamo casa.",
+  "voice": "giulia"
+ },
+ "progetti.imparare": {
+  "text": "imparare",
+  "voice": "giulia"
+ },
+ "progetti.costruire": {
+  "text": "costruire",
+  "voice": "marco"
+ },
+ "progetti.il-sogno": {
+  "text": "il sogno",
+  "voice": "marco"
+ },
+ "progetti.smettere": {
+  "text": "smettere",
+  "voice": "giulia"
+ },
+ "progetti.trasferirsi": {
+  "text": "trasferirsi",
+  "voice": "marco"
+ },
+ "progetti.s07": {
+  "text": "Imparerò l'italiano!",
+  "voice": "marco"
+ },
+ "progetti.s08": {
+  "text": "Costruiranno un ponte nuovo.",
+  "voice": "giulia"
+ },
+ "progetti.s09": {
+  "text": "Domani parleremo con il capo.",
+  "voice": "marco"
+ },
+ "progetti.s10": {
+  "text": "Prima o poi smetterà di piovere.",
+  "voice": "marco"
+ },
+ "progetti.s11": {
+  "text": "È sempre stato il mio sogno.",
+  "voice": "giulia"
+ },
+ "progetti.s12": {
+  "text": "Mia figlia si trasferirà a Milano.",
+  "voice": "marco"
+ },
+ "progetti.la-pensione": {
+  "text": "la pensione",
+  "voice": "giulia"
+ },
+ "progetti.il-giardino": {
+  "text": "il giardino",
+  "voice": "giulia"
+ },
+ "progetti.la-fortuna": {
+  "text": "la fortuna",
+  "voice": "giulia"
+ },
+ "progetti.laereo": {
+  "text": "l'aereo",
+  "voice": "marco"
+ },
+ "progetti.il-giro-del-mondo": {
+  "text": "il giro del mondo",
+  "voice": "giulia"
+ },
+ "progetti.s13": {
+  "text": "Un giorno sarò in pensione.",
+  "voice": "giulia"
+ },
+ "progetti.s14": {
+  "text": "Andremo in aereo.",
+  "voice": "marco"
+ },
+ "progetti.s15": {
+  "text": "Farò il giro del mondo.",
+  "voice": "giulia"
+ },
+ "progetti.s16": {
+  "text": "Avremo una casa con giardino.",
+  "voice": "marco"
+ },
+ "progetti.s17": {
+  "text": "Verrai alla mia festa?",
+  "voice": "giulia"
+ },
+ "progetti.s18": {
+  "text": "Ci vuole anche un po' di fortuna.",
+  "voice": "marco"
+ },
+ "progetti.pensare": {
+  "text": "pensare",
+  "voice": "marco"
+ },
+ "progetti.sperare": {
+  "text": "sperare",
+  "voice": "marco"
+ },
+ "progetti.la-voglia": {
+  "text": "la voglia",
+  "voice": "marco"
+ },
+ "progetti.decidere": {
+  "text": "decidere",
+  "voice": "giulia"
+ },
+ "progetti.il-lavoro-nuovo": {
+  "text": "il lavoro nuovo",
+  "voice": "giulia"
+ },
+ "progetti.s19": {
+  "text": "Penso di restare a casa.",
+  "voice": "giulia"
+ },
+ "progetti.s20": {
+  "text": "Speriamo di trovare un posto.",
+  "voice": "giulia"
+ },
+ "progetti.s21": {
+  "text": "Hai voglia di uscire?",
+  "voice": "marco"
+ },
+ "progetti.s22": {
+  "text": "Non ho ancora deciso.",
+  "voice": "giulia"
+ },
+ "progetti.s23": {
+  "text": "Ho deciso di cambiare lavoro.",
+  "voice": "marco"
+ },
+ "progetti.s24": {
+  "text": "Cosa pensi di fare?",
+  "voice": "giulia"
+ },
+ "progetti.chiamare": {
+  "text": "chiamare",
+  "voice": "marco"
+ },
+ "progetti.promettere": {
+  "text": "promettere",
+  "voice": "giulia"
+ },
+ "progetti.la-notizia": {
+  "text": "la notizia",
+  "voice": "marco"
+ },
+ "progetti.finalmente": {
+  "text": "finalmente",
+  "voice": "giulia"
+ },
+ "progetti.insieme-a-te": {
+  "text": "insieme a te",
+  "voice": "marco"
+ },
+ "progetti.s25": {
+  "text": "Quando arriverò, ti chiamerò.",
+  "voice": "marco"
+ },
+ "progetti.s26": {
+  "text": "Se avremo tempo, visiteremo il museo.",
+  "voice": "giulia"
+ },
+ "progetti.s27": {
+  "text": "Ti prometto di venire.",
+  "voice": "marco"
+ },
+ "progetti.s28": {
+  "text": "Ho una bella notizia.",
+  "voice": "giulia"
+ },
+ "progetti.s29": {
+  "text": "Finalmente andremo in vacanza!",
+  "voice": "marco"
+ },
+ "progetti.s30": {
+  "text": "Se farà bello, andremo al lago.",
+  "voice": "marco"
+ },
+ "progetti.dialog-1": {
+  "text": "Ho una notizia! Tra un mese mi trasferisco a Lisbona.",
+  "voice": "marco"
+ },
+ "progetti.dialog-2": {
+  "text": "Davvero? E cosa farai lì?",
+  "voice": "giulia"
+ },
+ "progetti.dialog-3": {
+  "text": "Lavorerò in un piccolo ristorante vicino al mare.",
+  "voice": "marco"
+ },
+ "progetti.dialog-4": {
+  "text": "Che bello! Ma parli portoghese?",
+  "voice": "giulia"
+ },
+ "progetti.dialog-5": {
+  "text": "Non ancora, ma lo imparerò. Verrai a trovarmi?",
+  "voice": "marco"
+ },
+ "progetti.dialog-6": {
+  "text": "Certo! Verrò in estate.",
+  "voice": "giulia"
+ },
+ "progetti.dialog-7": {
+  "text": "Perfetto. Se farà caldo, andremo in spiaggia.",
+  "voice": "marco"
+ },
+ "progetti.dialog-8": {
+  "text": "Non vedo l'ora!",
+  "voice": "giulia"
+ },
+ "progetti.dialog-9": {
+  "text": "Ti scriverò appena arriverò.",
+  "voice": "marco"
+ },
+ "progetti.dialog-10": {
+  "text": "Buona fortuna, Marco!",
+  "voice": "giulia"
+ },
+ "progetti.story-1": {
+  "text": "Domani Luca comincerà una nuova vita.",
+  "voice": "giulia"
+ },
+ "progetti.story-2": {
+  "text": "Mi alzerò alle sei e correrò nel parco.",
+  "voice": "marco"
+ },
+ "progetti.story-3": {
+  "text": "Mangerò solo verdura e non guarderò la televisione.",
+  "voice": "marco"
+ },
+ "progetti.story-4": {
+  "text": "E quando studierai il portoghese?",
+  "voice": "giulia"
+ },
+ "progetti.story-5": {
+  "text": "Ogni sera, prima di dormire. Te lo prometto!",
+  "voice": "marco"
+ },
+ "progetti.story-6": {
+  "text": "La mattina dopo sua moglie si sveglia alle nove.",
+  "voice": "giulia"
+ },
+ "progetti.story-7": {
+  "text": "Luca dorme ancora, e sul tavolo c'è una pizza mangiata a metà.",
+  "voice": "giulia"
+ },
+ "progetti.story-8": {
+  "text": "Buongiorno, amore. Comincerò domani!",
+  "voice": "marco"
+ },
+ "progetti.tell-1": {
+  "text": "Tra cinque anni abiterò in una casa vicino al lago.",
+  "voice": "giulia"
+ },
+ "progetti.tell-2": {
+  "text": "Lavorerò di meno e avrò un grande giardino.",
+  "voice": "giulia"
+ },
+ "progetti.tell-3": {
+  "text": "Spero di viaggiare molto e di parlare bene l'italiano.",
+  "voice": "giulia"
+ },
+ "opinioni.lopinione": {
+  "text": "l'opinione",
+  "voice": "marco"
+ },
+ "opinioni.lidea": {
+  "text": "l'idea",
+  "voice": "marco"
+ },
+ "opinioni.la-ragione": {
+  "text": "la ragione",
+  "voice": "marco"
+ },
+ "opinioni.daccordo": {
+  "text": "d'accordo",
+  "voice": "marco"
+ },
+ "opinioni.importante": {
+  "text": "importante",
+  "voice": "marco"
+ },
+ "opinioni.s01": {
+  "text": "Secondo me è troppo caro.",
+  "voice": "giulia"
+ },
+ "opinioni.s02": {
+  "text": "Secondo te chi ha ragione?",
+  "voice": "marco"
+ },
+ "opinioni.s03": {
+  "text": "Non sono d'accordo con lui.",
+  "voice": "giulia"
+ },
+ "opinioni.s04": {
+  "text": "È un'ottima idea!",
+  "voice": "marco"
+ },
+ "opinioni.s05": {
+  "text": "La tua opinione è importante.",
+  "voice": "giulia"
+ },
+ "opinioni.s06": {
+  "text": "Secondo noi hai ragione tu.",
+  "voice": "marco"
+ },
+ "opinioni.aiutare": {
+  "text": "aiutare",
+  "voice": "marco"
+ },
+ "opinioni.il-consiglio": {
+  "text": "il consiglio",
+  "voice": "marco"
+ },
+ "opinioni.spiegare": {
+  "text": "spiegare",
+  "voice": "giulia"
+ },
+ "opinioni.ripetere": {
+  "text": "ripetere",
+  "voice": "giulia"
+ },
+ "opinioni.il-favore": {
+  "text": "il favore",
+  "voice": "marco"
+ },
+ "opinioni.s07": {
+  "text": "Potresti aiutarmi?",
+  "voice": "giulia"
+ },
+ "opinioni.s08": {
+  "text": "Dovresti dormire di più.",
+  "voice": "marco"
+ },
+ "opinioni.s09": {
+  "text": "Potrebbe ripetere, per favore?",
+  "voice": "giulia"
+ },
+ "opinioni.s10": {
+  "text": "Grazie per il consiglio.",
+  "voice": "giulia"
+ },
+ "opinioni.s11": {
+  "text": "Potresti farmi un favore?",
+  "voice": "marco"
+ },
+ "opinioni.s12": {
+  "text": "Dovrei spiegare meglio il problema.",
+  "voice": "giulia"
+ },
+ "opinioni.preferire": {
+  "text": "preferire",
+  "voice": "giulia"
+ },
+ "opinioni.vivere": {
+  "text": "vivere",
+  "voice": "marco"
+ },
+ "opinioni.la-vita": {
+  "text": "la vita",
+  "voice": "giulia"
+ },
+ "opinioni.lesperienza": {
+  "text": "l'esperienza",
+  "voice": "giulia"
+ },
+ "opinioni.piuttosto": {
+  "text": "piuttosto",
+  "voice": "marco"
+ },
+ "opinioni.s13": {
+  "text": "Mi piacerebbe vivere in Italia.",
+  "voice": "marco"
+ },
+ "opinioni.s14": {
+  "text": "Sarebbe un'esperienza bellissima.",
+  "voice": "giulia"
+ },
+ "opinioni.s15": {
+  "text": "Preferirei restare qui.",
+  "voice": "marco"
+ },
+ "opinioni.s16": {
+  "text": "Che cosa faresti tu?",
+  "voice": "giulia"
+ },
+ "opinioni.s17": {
+  "text": "La vita in campagna è tranquilla.",
+  "voice": "marco"
+ },
+ "opinioni.s18": {
+  "text": "Andiamo piuttosto domani.",
+  "voice": "giulia"
+ },
+ "opinioni.credere": {
+  "text": "credere",
+  "voice": "giulia"
+ },
+ "opinioni.dipendere": {
+  "text": "dipendere",
+  "voice": "giulia"
+ },
+ "opinioni.sicuro": {
+  "text": "sicuro",
+  "voice": "marco"
+ },
+ "opinioni.forse": {
+  "text": "forse",
+  "voice": "marco"
+ },
+ "opinioni.la-domanda": {
+  "text": "la domanda",
+  "voice": "giulia"
+ },
+ "opinioni.s19": {
+  "text": "Credo di sì.",
+  "voice": "marco"
+ },
+ "opinioni.s20": {
+  "text": "Penso di no, ma non sono sicuro.",
+  "voice": "marco"
+ },
+ "opinioni.s21": {
+  "text": "Dipende dal tempo.",
+  "voice": "giulia"
+ },
+ "opinioni.s22": {
+  "text": "È una domanda difficile.",
+  "voice": "marco"
+ },
+ "opinioni.s23": {
+  "text": "Spero di no!",
+  "voice": "giulia"
+ },
+ "opinioni.s24": {
+  "text": "Forse hai ragione.",
+  "voice": "marco"
+ },
+ "opinioni.vero": {
+  "text": "vero",
+  "voice": "giulia"
+ },
+ "opinioni.giusto": {
+  "text": "giusto",
+  "voice": "marco"
+ },
+ "opinioni.sbagliato": {
+  "text": "sbagliato",
+  "voice": "giulia"
+ },
+ "opinioni.possibile": {
+  "text": "possibile",
+  "voice": "giulia"
+ },
+ "opinioni.la-verita": {
+  "text": "la verità",
+  "voice": "marco"
+ },
+ "opinioni.s25": {
+  "text": "Penso che sia giusto.",
+  "voice": "giulia"
+ },
+ "opinioni.s26": {
+  "text": "Credo che Anna abbia ragione.",
+  "voice": "marco"
+ },
+ "opinioni.s27": {
+  "text": "Non penso che sia possibile.",
+  "voice": "giulia"
+ },
+ "opinioni.s28": {
+  "text": "Voglio sapere la verità.",
+  "voice": "marco"
+ },
+ "opinioni.s29": {
+  "text": "Non è né giusto né sbagliato.",
+  "voice": "giulia"
+ },
+ "opinioni.s30": {
+  "text": "È vero, l'ho visto anch'io.",
+  "voice": "giulia"
+ },
+ "opinioni.dialog-1": {
+  "text": "Secondo te si vive meglio in città o in campagna?",
+  "voice": "giulia"
+ },
+ "opinioni.dialog-2": {
+  "text": "Dipende. A me piace la campagna.",
+  "voice": "marco"
+ },
+ "opinioni.dialog-3": {
+  "text": "Anche a me! Mi piacerebbe avere un giardino.",
+  "voice": "giulia"
+ },
+ "opinioni.dialog-4": {
+  "text": "Sarebbe bello, ma ci vuole molto lavoro.",
+  "voice": "marco"
+ },
+ "opinioni.dialog-5": {
+  "text": "Hai ragione. E i trasporti? In campagna ci sono pochi autobus.",
+  "voice": "giulia"
+ },
+ "opinioni.dialog-6": {
+  "text": "Potresti comprare una bicicletta.",
+  "voice": "marco"
+ },
+ "opinioni.dialog-7": {
+  "text": "Buona idea! Allora, pensi che sia la scelta giusta?",
+  "voice": "giulia"
+ },
+ "opinioni.dialog-8": {
+  "text": "Credo di sì, ma dovresti pensarci bene.",
+  "voice": "marco"
+ },
+ "opinioni.dialog-9": {
+  "text": "Grazie, i tuoi consigli mi aiutano sempre.",
+  "voice": "giulia"
+ },
+ "opinioni.dialog-10": {
+  "text": "Di niente!",
+  "voice": "marco"
+ },
+ "opinioni.story-1": {
+  "text": "Anna e Marco sono appena usciti dal cinema.",
+  "voice": "giulia"
+ },
+ "opinioni.story-2": {
+  "text": "Che film meraviglioso! Secondo me è il più bello dell'anno.",
+  "voice": "giulia"
+ },
+ "opinioni.story-3": {
+  "text": "Non sono d'accordo. Era troppo lungo.",
+  "voice": "marco"
+ },
+ "opinioni.story-4": {
+  "text": "Ma la fine? Non ti è piaciuta?",
+  "voice": "giulia"
+ },
+ "opinioni.story-5": {
+  "text": "La fine? Sì, credo che sia bella.",
+  "voice": "marco"
+ },
+ "opinioni.story-6": {
+  "text": "Dimmi la verità: hai dormito!",
+  "voice": "giulia"
+ },
+ "opinioni.story-7": {
+  "text": "Forse un po'. Ma ho fatto un sogno bellissimo!",
+  "voice": "marco"
+ },
+ "opinioni.story-8": {
+  "text": "Anna ride. La prossima volta sceglierà lui il film.",
+  "voice": "giulia"
+ },
+ "opinioni.tell-1": {
+  "text": "Secondo me si vive bene in città, perché ci sono teatri e ristoranti.",
+  "voice": "marco"
+ },
+ "opinioni.tell-2": {
+  "text": "Però la vita in campagna è più tranquilla.",
+  "voice": "marco"
+ },
+ "opinioni.tell-3": {
+  "text": "Mi piacerebbe vivere in un piccolo paese vicino a una grande città.",
+  "voice": "marco"
  }
 }
