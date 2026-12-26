@@ -203,3 +203,43 @@ story:
         - Er versteht nicht immer alles.
         - Er spricht es seit vielen Jahren.
         - Er möchte es nicht lernen.
+
+listening:
+  title: "Der erste Kurstag"
+  setting: "Du sitzt in Rom in deinem ersten Italienischkurs. Die Lehrerin begrüßt die Gruppe."
+  lines:
+    - { it: "Buongiorno a tutti! Mi chiamo Francesca Rossi.", de: "Guten Tag allerseits! Ich heiße Francesca Rossi." }
+    - { it: "Sono la vostra insegnante di italiano.", de: "Ich bin eure Italienischlehrerin." }
+    - { it: "Sono di Firenze, ma abito a Roma.", de: "Ich komme aus Florenz, aber ich wohne in Rom." }
+    - { it: "Parlo italiano, inglese e un po' di tedesco.", de: "Ich spreche Italienisch, Englisch und ein bisschen Deutsch." }
+    - { it: "Ma in classe parliamo solo italiano!", de: "Aber im Unterricht sprechen wir nur Italienisch!" }
+    - { it: "Non capite una parola? Nessun problema, potete sempre chiedere.", de: "Ihr versteht ein Wort nicht? Kein Problem, ihr könnt immer fragen." }
+    - { it: "E adesso tocca a voi: come vi chiamate?", de: "Und jetzt seid ihr dran: Wie heißt ihr?" }
+  gist:
+    q: "Was passiert hier?"
+    options:
+      - "Die Lehrerin stellt sich vor."
+      - "Die Lehrerin verabschiedet sich."
+      - "Die Lehrerin sucht einen Schüler."
+  details:
+    - q: "Woher kommt die Lehrerin?"
+      options:
+        - "Aus Florenz"
+        - "Aus Rom"
+        - "Aus Neapel"
+    - q: "Welche Sprache spricht sie nur ein bisschen?"
+      options:
+        - "Deutsch"
+        - "Englisch"
+        - "Spanisch"
+    - q: "Was gilt im Unterricht?"
+      options:
+        - "Es wird nur Italienisch gesprochen."
+        - "Fragen sind erst am Ende erlaubt."
+        - "Deutsch ist auch erlaubt."
+  points:
+    - "Sie heißt Francesca Rossi und ist die Italienischlehrerin."
+    - "Sie kommt aus Florenz und wohnt in Rom."
+    - "Sie spricht Italienisch, Englisch und etwas Deutsch."
+    - "Im Unterricht wird nur Italienisch gesprochen."
+    - "Man darf immer fragen."

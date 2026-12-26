@@ -240,6 +240,7 @@ test('alles Nötige liegt für die Nutzung ohne Internet bereit', async ({ page 
     ...u.lessons.flatMap((l) => [...l.words, ...l.sentences]),
     ...u.dialog.turns,
     ...u.story.lines,
+    ...(u.listening?.lines ?? []),
   ])
   await expect.poll(async () => (await cached()).filter((path) => path.endsWith('.mp3')).length, { timeout: 15_000 }).toBe(clips.length)
 })
@@ -395,6 +396,72 @@ test('Hörgeschichte mit Fragen', async ({ page }) => {
   }
   await button(page, 'Fertig').click()
   await expect(page.getByText('eine ganze Geschichte')).toBeVisible()
+})
+
+/** Jede Aufnahme endet fast sofort. Die kurze Pause lässt wie beim echten Laden erst „emptied“ durch. */
+const fastAudio = (page: Page) =>
+  page.addInitScript(() => {
+    let ended = false
+    Object.defineProperties(HTMLMediaElement.prototype, {
+      ended: { get: () => ended },
+      paused: { get: () => ended },
+      play: {
+        value: async function (this: HTMLMediaElement) {
+          ended = false
+          await new Promise((resolve) => setTimeout(resolve, 30))
+          setTimeout(() => {
+            ended = true
+            this.dispatchEvent(new Event('ended'))
+          }, 20)
+        },
+      },
+    })
+  })
+
+test('Hörverstehen: zweimal hören, wiedergeben, nachlesen', async ({ page }) => {
+  await fastAudio(page)
+  await seedWith(page, finishedUnit('numeri'))
+  await page.goto('#/einheit/numeri')
+  await page.getByRole('button', { name: /Hörverstehen/ }).click()
+  const { setting, lines, gist, details, points } = units.find((u) => u.id === 'numeri')!.listening!
+  const answer = async (option: string) => {
+    await button(page, option).click()
+    await expect(page.getByText('Richtig verstanden')).toBeVisible()
+    await button(page, 'Weiter').click()
+  }
+
+  await expect(page.getByText(setting)).toBeVisible()
+  await expect(button(page, 'Zur Frage')).toBeDisabled()
+  await expect(page.getByText(lines[0]!.it)).toHaveCount(0)
+  expect((await page.getByLabel('Fortschritt beim Hören').boundingBox())!.height).toBeLessThan(20)
+  await button(page, 'Anhören').click()
+  await button(page, 'Zur Frage').click()
+  await answer(gist.options[0]!)
+
+  await expect(page.getByText(details[0]!.q)).toBeVisible()
+  await expect(button(page, 'Zu den Fragen')).toBeDisabled()
+  await button(page, 'Anhören').click()
+  await button(page, 'Zu den Fragen').click()
+  for (const { options } of details) await answer(options[0]!)
+
+  await button(page, 'Kernpunkte zeigen').click()
+  await page.getByLabel(points[0]!).check()
+  await button(page, 'Text zeigen').click()
+  await expect(page.getByText(lines[0]!.de)).toBeVisible()
+  await button(page, 'Fertig').click()
+  await expect(page.getByText('wie im Alltag gehört')).toBeVisible()
+  await button(page, 'Fertig').click()
+  await expect(page.getByRole('button', { name: /Hörverstehen geschafft/ })).toBeVisible()
+})
+
+test('Hörverstehen geht ohne Ton trotzdem weiter', async ({ page }) => {
+  await page.route('**/audio/**', (route) => route.abort())
+  await seedWith(page, finishedUnit('numeri'))
+  await page.goto('#/einheit/numeri')
+  await page.getByRole('button', { name: /Hörverstehen/ }).click()
+  await button(page, 'Anhören').click()
+  await button(page, 'Zur Frage').click()
+  await expect(page.getByRole('heading', { name: 'Was heißt das für dich?' })).toBeVisible()
 })
 
 test('Einheit nach bestandenem Test überspringen', async ({ page }) => {

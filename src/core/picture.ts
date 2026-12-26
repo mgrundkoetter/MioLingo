@@ -5,12 +5,12 @@ import type { Progress } from './progress'
 export const COLUMNS = 6
 export const CELLS = 24
 
-/** Fliesen je Lektion. Den Rest teilen sich Dialog, Geschichte und Sprechaufgabe. */
+/** Fliesen je Lektion. Den Rest teilen sich Dialog, Geschichte und Sprechaufgabe, das Hörstück legt keine. */
 const PER_LESSON = 4
 
 /** Zu jeder Fliese die Übung, die sie legt. Der Siebenerschritt verteilt sie über die ganze Fläche. */
 export function cellOwners(unit: Unit): string[] {
-  const scenes = unitScenes(unit)
+  const scenes = unitScenes(unit).filter((s) => s.kind !== 'listening')
   const owners: string[] = []
   for (let i = 0; i < CELLS; i++) {
     const lesson = unit.lessons[Math.floor(i / PER_LESSON)]

@@ -326,3 +326,44 @@ story:
         - Er schlägt vor, ins Restaurant zu gehen.
         - Sie essen den Kuchen.
         - Sie backen einen neuen.
+
+listening:
+  title: "Nachricht im Supermarkt"
+  setting: "Du bist im Supermarkt. Deine Mitbewohnerin Giulia schickt dir eine Sprachnachricht."
+  lines:
+    - { it: "Ciao! Sei ancora al supermercato?", de: "Hallo! Bist du noch im Supermarkt?" }
+    - { it: "Stasera faccio la pasta, ma non abbiamo più pomodori.", de: "Heute Abend mache ich Nudeln, aber wir haben keine Tomaten mehr." }
+    - { it: "Puoi comprare un chilo di pomodori e una bottiglia di vino?", de: "Kannst du ein Kilo Tomaten und eine Flasche Wein kaufen?" }
+    - { it: "Non devi comprare la carne, perché Anna non mangia mai carne.", de: "Fleisch musst du nicht kaufen, weil Anna nie Fleisch isst." }
+    - { it: "Il pane e il sale ci sono già.", de: "Brot und Salz sind schon da." }
+    - { it: "Ah, e della frutta per il dolce!", de: "Ach, und Obst für den Nachtisch!" }
+    - { it: "La cena è pronta alle otto. A dopo!", de: "Das Abendessen ist um acht fertig. Bis später!" }
+  gist:
+    q: "Was möchte Giulia von dir?"
+    options:
+      - "Du sollst etwas mitbringen."
+      - "Du sollst heute kochen."
+      - "Du sollst Anna abholen."
+  details:
+    - q: "Was musst du nicht kaufen?"
+      options:
+        - "Fleisch"
+        - "Obst"
+        - "Wein"
+    - q: "Wie viele Tomaten braucht Giulia?"
+      options:
+        - "Ein Kilo"
+        - "Zwei Kilo"
+        - "Drei Stück"
+    - q: "Wann ist das Essen fertig?"
+      options:
+        - "Um acht"
+        - "Um sieben"
+        - "Um neun"
+  points:
+    - "Giulia macht heute Abend Nudeln."
+    - "Du sollst ein Kilo Tomaten und eine Flasche Wein kaufen."
+    - "Fleisch brauchst du nicht, weil Anna keins isst."
+    - "Brot und Salz sind schon da."
+    - "Es fehlt noch Obst für den Nachtisch."
+    - "Das Essen ist um acht fertig."

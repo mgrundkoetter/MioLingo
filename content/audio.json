@@ -291,6 +291,34 @@
   "text": "Adesso Lucia e Peter sono amici.",
   "voice": "giulia"
  },
+ "conoscersi.listening-1": {
+  "text": "Buongiorno a tutti! Mi chiamo Francesca Rossi.",
+  "voice": "giulia"
+ },
+ "conoscersi.listening-2": {
+  "text": "Sono la vostra insegnante di italiano.",
+  "voice": "giulia"
+ },
+ "conoscersi.listening-3": {
+  "text": "Sono di Firenze, ma abito a Roma.",
+  "voice": "giulia"
+ },
+ "conoscersi.listening-4": {
+  "text": "Parlo italiano, inglese e un po' di tedesco.",
+  "voice": "giulia"
+ },
+ "conoscersi.listening-5": {
+  "text": "Ma in classe parliamo solo italiano!",
+  "voice": "giulia"
+ },
+ "conoscersi.listening-6": {
+  "text": "Non capite una parola? Nessun problema, potete sempre chiedere.",
+  "voice": "giulia"
+ },
+ "conoscersi.listening-7": {
+  "text": "E adesso tocca a voi: come vi chiamate?",
+  "voice": "giulia"
+ },
  "al-bar.il-caffe": {
   "text": "il caffè",
   "voice": "marco"
@@ -586,6 +614,38 @@
  "al-bar.story-8": {
   "text": "E oggi Lei non paga.",
   "voice": "giulia"
+ },
+ "al-bar.listening-1": {
+  "text": "Scusi, vorrei un panino al formaggio.",
+  "voice": "giulia"
+ },
+ "al-bar.listening-2": {
+  "text": "Mi dispiace, i panini sono finiti.",
+  "voice": "marco"
+ },
+ "al-bar.listening-3": {
+  "text": "Allora prendo un cornetto e un tè.",
+  "voice": "giulia"
+ },
+ "al-bar.listening-4": {
+  "text": "Il tè caldo o freddo?",
+  "voice": "marco"
+ },
+ "al-bar.listening-5": {
+  "text": "Freddo, con limone e senza zucchero, per favore.",
+  "voice": "giulia"
+ },
+ "al-bar.listening-6": {
+  "text": "Subito. Sono cinque euro.",
+  "voice": "marco"
+ },
+ "al-bar.listening-7": {
+  "text": "Posso pagare con la carta?",
+  "voice": "giulia"
+ },
+ "al-bar.listening-8": {
+  "text": "Oggi no, mi dispiace. Solo contanti.",
+  "voice": "marco"
  },
  "famiglia.la-famiglia": {
   "text": "la famiglia",
@@ -887,6 +947,34 @@
   "text": "Il cane è sotto il tavolo ed è molto felice.",
   "voice": "giulia"
  },
+ "famiglia.listening-1": {
+  "text": "Ciao! Domenica mangiamo tutti a casa dei miei genitori.",
+  "voice": "marco"
+ },
+ "famiglia.listening-2": {
+  "text": "Ci sono anche mia sorella Elena e suo marito.",
+  "voice": "marco"
+ },
+ "famiglia.listening-3": {
+  "text": "Hanno due bambini, Sofia e Matteo.",
+  "voice": "marco"
+ },
+ "famiglia.listening-4": {
+  "text": "Sofia ha otto anni e Matteo ha cinque anni.",
+  "voice": "marco"
+ },
+ "famiglia.listening-5": {
+  "text": "Mio nonno ha novant'anni e racconta sempre la stessa storia!",
+  "voice": "marco"
+ },
+ "famiglia.listening-6": {
+  "text": "E poi c'è il cane: è molto grande, ma è simpatico.",
+  "voice": "marco"
+ },
+ "famiglia.listening-7": {
+  "text": "Vieni anche tu?",
+  "voice": "marco"
+ },
  "numeri.uno": {
   "text": "uno",
   "voice": "marco"
@@ -1177,6 +1265,30 @@
  },
  "numeri.story-7": {
   "text": "Signore, oggi è domenica. Il treno parte alle nove.",
+  "voice": "giulia"
+ },
+ "numeri.listening-1": {
+  "text": "Attenzione! Il treno per Firenze delle nove e dieci è in ritardo.",
+  "voice": "giulia"
+ },
+ "numeri.listening-2": {
+  "text": "Il ritardo è di venti minuti.",
+  "voice": "giulia"
+ },
+ "numeri.listening-3": {
+  "text": "Il treno parte alle nove e mezza dal binario quattro.",
+  "voice": "giulia"
+ },
+ "numeri.listening-4": {
+  "text": "Attenzione: oggi non parte dal binario due.",
+  "voice": "giulia"
+ },
+ "numeri.listening-5": {
+  "text": "Il treno per Milano parte alle dieci dal binario cinque.",
+  "voice": "giulia"
+ },
+ "numeri.listening-6": {
+  "text": "Buon viaggio!",
   "voice": "giulia"
  },
  "tempo-libero.leggere": {
@@ -1471,6 +1583,34 @@
   "text": "Ecco dieci libri. Sono per te!",
   "voice": "giulia"
  },
+ "tempo-libero.listening-1": {
+  "text": "Buongiorno da Radio Mare! Cosa fate sabato e domenica?",
+  "voice": "marco"
+ },
+ "tempo-libero.listening-2": {
+  "text": "Vi piace ballare? Sabato sera c'è una festa in spiaggia.",
+  "voice": "marco"
+ },
+ "tempo-libero.listening-3": {
+  "text": "La musica comincia alle nove.",
+  "voice": "marco"
+ },
+ "tempo-libero.listening-4": {
+  "text": "Preferite lo sport? Domenica mattina c'è una partita di calcio.",
+  "voice": "marco"
+ },
+ "tempo-libero.listening-5": {
+  "text": "Potete guardare la partita o giocare anche voi.",
+  "voice": "marco"
+ },
+ "tempo-libero.listening-6": {
+  "text": "La festa costa cinque euro, la partita non costa niente.",
+  "voice": "marco"
+ },
+ "tempo-libero.listening-7": {
+  "text": "Allora, ci vediamo in spiaggia!",
+  "voice": "marco"
+ },
  "cucina.la-pasta": {
   "text": "la pasta",
   "voice": "marco"
@@ -1762,6 +1902,34 @@
  "cucina.story-8": {
   "text": "Buon compleanno! Andiamo al ristorante?",
   "voice": "marco"
+ },
+ "cucina.listening-1": {
+  "text": "Ciao! Sei ancora al supermercato?",
+  "voice": "giulia"
+ },
+ "cucina.listening-2": {
+  "text": "Stasera faccio la pasta, ma non abbiamo più pomodori.",
+  "voice": "giulia"
+ },
+ "cucina.listening-3": {
+  "text": "Puoi comprare un chilo di pomodori e una bottiglia di vino?",
+  "voice": "giulia"
+ },
+ "cucina.listening-4": {
+  "text": "Non devi comprare la carne, perché Anna non mangia mai carne.",
+  "voice": "giulia"
+ },
+ "cucina.listening-5": {
+  "text": "Il pane e il sale ci sono già.",
+  "voice": "giulia"
+ },
+ "cucina.listening-6": {
+  "text": "Ah, e della frutta per il dolce!",
+  "voice": "giulia"
+ },
+ "cucina.listening-7": {
+  "text": "La cena è pronta alle otto. A dopo!",
+  "voice": "giulia"
  },
  "vestiti.la-camicia": {
   "text": "la camicia",

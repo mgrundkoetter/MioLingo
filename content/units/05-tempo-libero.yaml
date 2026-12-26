@@ -322,3 +322,43 @@ story:
         - Bücher
         - Eine Gitarre
         - Eine Karte fürs Kino
+
+listening:
+  title: "Tipps im Radio"
+  setting: "Du fährst mit dem Auto an der Küste entlang und hörst einen kleinen Radiosender."
+  lines:
+    - { it: "Buongiorno da Radio Mare! Cosa fate sabato e domenica?", de: "Guten Morgen von Radio Mare! Was macht ihr am Samstag und Sonntag?", voice: marco }
+    - { it: "Vi piace ballare? Sabato sera c'è una festa in spiaggia.", de: "Tanzt ihr gern? Am Samstagabend gibt es ein Fest am Strand.", voice: marco }
+    - { it: "La musica comincia alle nove.", de: "Die Musik beginnt um neun.", voice: marco }
+    - { it: "Preferite lo sport? Domenica mattina c'è una partita di calcio.", de: "Mögt ihr lieber Sport? Am Sonntagmorgen gibt es ein Fußballspiel.", voice: marco }
+    - { it: "Potete guardare la partita o giocare anche voi.", de: "Ihr könnt das Spiel anschauen oder selbst mitspielen.", voice: marco }
+    - { it: "La festa costa cinque euro, la partita non costa niente.", de: "Das Fest kostet fünf Euro, das Spiel kostet nichts.", voice: marco }
+    - { it: "Allora, ci vediamo in spiaggia!", de: "Also, wir sehen uns am Strand!", voice: marco }
+  gist:
+    q: "Was hörst du?"
+    options:
+      - "Tipps für das Wochenende"
+      - "Den Wetterbericht"
+      - "Einen Bericht über ein Fußballspiel"
+  details:
+    - q: "Wo ist das Fest?"
+      options:
+        - "Am Strand"
+        - "In einer Bar"
+        - "Im Park"
+    - q: "Wann beginnt die Musik?"
+      options:
+        - "Um neun"
+        - "Um acht"
+        - "Um zehn"
+    - q: "Was kostet das Fußballspiel?"
+      options:
+        - "Nichts"
+        - "Fünf Euro"
+        - "Zehn Euro"
+  points:
+    - "Am Samstagabend gibt es ein Fest am Strand."
+    - "Die Musik beginnt um neun."
+    - "Am Sonntagmorgen gibt es ein Fußballspiel."
+    - "Man kann zuschauen oder mitspielen."
+    - "Das Fest kostet fünf Euro, das Spiel nichts."

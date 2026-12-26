@@ -45,12 +45,27 @@ const turn = z.union([
 
 const dialog = z.strictObject({ title: text, setting: text, partner: voice, turns: z.array(turn).min(4) })
 
-const story = z.strictObject({
-  title: text,
-  lines: z.array(z.strictObject({ it: text, de: text, voice: voice.optional() })).min(5),
+const line = z.strictObject({ it: text, de: text, voice: voice.optional() })
 
-  /** Fragen auf Deutsch, die erste Option ist richtig. */
-  questions: z.array(z.strictObject({ q: text, options: z.array(text).length(3) })).min(2),
+/** Frage auf Deutsch, die erste Option ist richtig. */
+const question = z.strictObject({ q: text, options: z.array(text).length(3) })
+
+const story = z.strictObject({ title: text, lines: z.array(line).min(5), questions: z.array(question).min(2) })
+
+/** Hörstück aus dem Alltag, etwa eine Durchsage oder eine Sprachnachricht. */
+const listening = z.strictObject({
+  title: text,
+  setting: text,
+  lines: z.array(line).min(5),
+
+  /** Frage zum Ganzen nach dem ersten Hören */
+  gist: question,
+
+  /** Fragen zu Einzelheiten nach dem zweiten Hören */
+  details: z.array(question).min(2),
+
+  /** Kernpunkte zum Abhaken nach dem Wiedergeben */
+  points: z.array(text).min(3),
 })
 
 /** Freie Sprechaufgabe mit Stichpunkten und Beispielantwort. */
@@ -75,6 +90,7 @@ export const unitSchema = z.strictObject({
   lessons: z.array(lesson).min(1),
   dialog,
   story,
+  listening: listening.optional(),
 
   /** Pflicht ab Stufe 3 */
   tell: tell.optional(),
@@ -84,5 +100,7 @@ export type UnitSource = z.infer<typeof unitSchema>
 export type SentenceSource = z.infer<typeof sentence>
 export type DialogSource = z.infer<typeof dialog>
 export type StorySource = z.infer<typeof story>
+export type ListeningSource = z.infer<typeof listening>
+export type Question = z.infer<typeof question>
 export type TellSource = z.infer<typeof tell>
 export type Rule = z.infer<typeof rule>

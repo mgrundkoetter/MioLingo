@@ -1,71 +1,18 @@
-import { useRef, useState } from 'react'
+import { useState } from 'react'
 import type { Story } from '../../content'
-import { seeded, shuffle } from '../../core/random'
-import { playAudio, playSequence, stopAudio } from '../../platform/audio'
-import { focusOnMount, SoundError } from '../controls'
+import { playAudio, stopAudio } from '../../platform/audio'
+import { ListenButton, SoundError } from '../controls'
+import { useSequence } from '../hooks'
+import { Question } from './Question'
 
 /** Erst hören, dann Fragen beantworten, zuletzt alles nachlesen. */
 export function StoryStep({ scene, onDone }: { scene: Story; onDone: () => void }) {
-  const [line, setLine] = useState<number>()
-  const [heard, setHeard] = useState(false)
+  const { line, heard, failed, setFailed, listen } = useSequence(scene.lines)
   const [showText, setShowText] = useState(false)
   const [question, setQuestion] = useState<number>()
-  const [choice, setChoice] = useState<string>()
-  const [orders] = useState(() => scene.questions.map((q, i) => shuffle(q.options, seeded(Date.now() + i))))
-
-  const [failed, setFailed] = useState(false)
-  const attempt = useRef(0)
-
-  const listen = async () => {
-    const own = ++attempt.current
-    setFailed(false)
-    const result = await playSequence(
-      scene.lines.map((l) => l.audioId),
-      setLine,
-    )
-    if (own !== attempt.current) return
-    setLine(undefined)
-    setFailed(result === 'failed')
-    if (result === 'done') setHeard(true)
-  }
 
   if (question !== undefined && question < scene.questions.length) {
-    const { q, options } = scene.questions[question]!
-    const right = options[0]
-    return (
-      <>
-        <h1 key={question} ref={focusOnMount} tabIndex={-1}>
-          {q}
-        </h1>
-        <div className="column">
-          {orders[question]!.map((option) => (
-            <button
-              key={option}
-              className={`choice ${choice && option === right ? 'solution' : ''} ${choice === option && option !== right ? 'clash' : ''}`}
-              disabled={!!choice}
-              onClick={() => setChoice(option)}
-            >
-              {option}
-            </button>
-          ))}
-        </div>
-        <p aria-live="polite" className="why">
-          {choice && (choice === right ? 'Richtig verstanden.' : `Nicht ganz. Richtig ist: ${right}`)}
-        </p>
-        <button
-          key={choice}
-          ref={choice ? focusOnMount : undefined}
-          className="btn primary bottom"
-          disabled={!choice}
-          onClick={() => {
-            setChoice(undefined)
-            setQuestion(question + 1)
-          }}
-        >
-          Weiter
-        </button>
-      </>
-    )
+    return <Question key={question} question={scene.questions[question]!} onNext={() => setQuestion(question + 1)} />
   }
 
   const reading = question !== undefined
@@ -80,12 +27,7 @@ export function StoryStep({ scene, onDone }: { scene: Story; onDone: () => void 
 
       {!reading && (
         <div className="player large">
-          <button className="btn listen" onClick={() => void listen()}>
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M8 5v14l11-7z" />
-            </svg>
-            <span>Geschichte anhören</span>
-          </button>
+          <ListenButton label="Geschichte anhören" onClick={() => void listen()} />
           <button className="btn" onClick={() => setShowText(!showText)}>
             {showText ? 'Text verbergen' : 'Text zeigen'}
           </button>

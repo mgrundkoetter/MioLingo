@@ -75,7 +75,7 @@ lessons:
     sentences:
       - { id: s13, it: "Ho fame.", de: "Ich habe Hunger.", gap: [ Ho, Hai, Ha ], why: "„Ich habe“ heißt *ho*.", rule: avere }
       - { id: s14, it: "Hai sete?", de: "Hast du Durst?", gap: [ Hai, Ho, Ha ], why: "„Du hast“ heißt *hai*.", rule: avere }
-      - { id: s15, it: "Mangio un panino con formaggio.", de: "Ich esse ein Brötchen mit Käse.", alt: [ Vorrei un panino al formaggio., Vorrei un panino con il formaggio. ] }
+      - { id: s15, it: "Mangio un panino con formaggio.", de: "Ich esse ein Brötchen mit Käse.", alt: [ Mangio un panino al formaggio., Mangio un panino con il formaggio. ] }
       - { id: s16, it: "Cosa mangiate?", de: "Was esst ihr?", gap: [ mangiate, mangiamo, mangiano ], why: "Bei „ihr“ endet das Verb auf -ate.", rule: verben-are, alt: [ Che cosa mangiate? ] }
       - { id: s17, it: "Il pane è fresco.", de: "Das Brot ist frisch." }
       - { id: s18, it: "Noi mangiamo una pizza.", de: "Wir essen eine Pizza.", alt: [ "Mangiamo una pizza." ] }
@@ -202,3 +202,44 @@ story:
         - Paolo muss nicht bezahlen.
         - Paolo bekommt ein Hörnchen.
         - Paolo bekommt einen Tisch.
+
+listening:
+  title: "Am Nebentisch"
+  setting: "Du sitzt in einer Bar. Am Nebentisch bestellt eine Frau beim Kellner."
+  lines:
+    - { it: "Scusi, vorrei un panino al formaggio.", de: "Entschuldigung, ich hätte gern ein Käsebrötchen." }
+    - { it: "Mi dispiace, i panini sono finiti.", de: "Tut mir leid, die belegten Brötchen sind aus.", voice: marco }
+    - { it: "Allora prendo un cornetto e un tè.", de: "Dann nehme ich ein Hörnchen und einen Tee." }
+    - { it: "Il tè caldo o freddo?", de: "Den Tee heiß oder kalt?", voice: marco }
+    - { it: "Freddo, con limone e senza zucchero, per favore.", de: "Kalt, mit Zitrone und ohne Zucker, bitte." }
+    - { it: "Subito. Sono cinque euro.", de: "Sofort. Das macht fünf Euro.", voice: marco }
+    - { it: "Posso pagare con la carta?", de: "Kann ich mit Karte bezahlen?" }
+    - { it: "Oggi no, mi dispiace. Solo contanti.", de: "Heute nicht, tut mir leid. Nur Bargeld.", voice: marco }
+  gist:
+    q: "Was läuft für die Frau nicht nach Plan?"
+    options:
+      - "Sie bekommt nicht, was sie zuerst bestellt."
+      - "Sie findet keinen freien Tisch."
+      - "Ihr Essen ist kalt."
+  details:
+    - q: "Was trinkt sie?"
+      options:
+        - "Einen kalten Tee"
+        - "Einen heißen Tee"
+        - "Einen Kaffee"
+    - q: "Wie viel kostet es?"
+      options:
+        - "Fünf Euro"
+        - "Drei Euro"
+        - "Sieben Euro"
+    - q: "Wie kann sie bezahlen?"
+      options:
+        - "Nur bar"
+        - "Nur mit Karte"
+        - "Bar oder mit Karte"
+  points:
+    - "Sie möchte ein Käsebrötchen, aber es gibt keine mehr."
+    - "Sie nimmt ein Hörnchen und einen Tee."
+    - "Der Tee ist kalt, mit Zitrone und ohne Zucker."
+    - "Das macht fünf Euro."
+    - "Sie muss bar bezahlen."

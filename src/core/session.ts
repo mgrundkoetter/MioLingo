@@ -1,4 +1,4 @@
-import { lessonItems, unitItems, unitScenes, type Dialog, type Item, type Lesson, type Scene, type Story, type Tell, type Unit } from '../content'
+import { lessonItems, unitItems, unitScenes, type Dialog, type Item, type Lesson, type Listening, type Scene, type Story, type Tell, type Unit } from '../content'
 import { tokens } from './answer'
 import type { Rule } from '../content/schema'
 import type { Day } from './dates'
@@ -16,6 +16,7 @@ export type Step =
   | { type: 'speak'; item: Item; recall: boolean }
   | { type: 'dialog'; scene: Dialog }
   | { type: 'story'; scene: Story }
+  | { type: 'listening'; scene: Listening }
   | { type: 'tell'; scene: Tell }
 
 export const isScene = (step: Step) => 'scene' in step
@@ -72,8 +73,16 @@ export const nextScene = (units: Unit[], progress: Progress): Scene | undefined 
   units.toReversed().flatMap((u) => openScenes(u, progress)).find((s) => !progress.lessons[s.id])
 
 function sceneStep(scene: Scene): Step {
-  if (scene.kind === 'dialog') return { type: 'dialog', scene }
-  return scene.kind === 'story' ? { type: 'story', scene } : { type: 'tell', scene }
+  switch (scene.kind) {
+    case 'dialog':
+      return { type: 'dialog', scene }
+    case 'story':
+      return { type: 'story', scene }
+    case 'listening':
+      return { type: 'listening', scene }
+    case 'tell':
+      return { type: 'tell', scene }
+  }
 }
 
 /** Kleinschreibung am Satzanfang, damit die Kachel nicht verrät, wo sie hingehört. */

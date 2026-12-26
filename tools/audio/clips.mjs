@@ -13,7 +13,7 @@ const clips = readdirSync(dir)
   .filter((file) => file.endsWith('.yaml'))
   .sort()
   .flatMap((file) => {
-    const { id: unit, lessons, dialog, story, tell } = parse(readFileSync(new URL(file, dir), 'utf8'))
+    const { id: unit, lessons, dialog, story, listening, tell } = parse(readFileSync(new URL(file, dir), 'utf8'))
     const items = lessons.flatMap((lesson) => [...lesson.words, ...lesson.sentences])
     return [
       ...items.map((item) => ({ id: `${unit}.${item.id}`, text: item.it, voice: voiceOf(`${unit}.${item.id}`) })),
@@ -23,6 +23,7 @@ const clips = readdirSync(dir)
         voice: turn.options ? other(dialog.partner) : dialog.partner,
       })),
       ...story.lines.map((line, i) => ({ id: `${unit}.story-${i + 1}`, text: line.it, voice: line.voice ?? 'giulia' })),
+      ...(listening?.lines ?? []).map((line, i) => ({ id: `${unit}.listening-${i + 1}`, text: line.it, voice: line.voice ?? 'giulia' })),
       ...(tell?.lines ?? []).map((line, i) => ({ id: `${unit}.tell-${i + 1}`, text: line.it, voice: tell.voice })),
     ]
   })
