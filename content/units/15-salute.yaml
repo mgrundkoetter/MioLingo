@@ -1,0 +1,343 @@
+id: salute
+title: Gesundheit
+subtitle: Beschwerden, Ratschläge und Apotheke
+stage: 3
+
+lessons:
+  - rule:
+      id: fa-male
+      title: Mir tut etwas weh
+      text:
+        - „Mir tut der Kopf weh“ heißt *mi fa male la testa*. Bei mehreren Körperteilen steht *fanno*.
+        - Vor dem Körperteil steht der Artikel, nicht „mein“.
+      examples:
+        - { it: Mi fa male la testa., de: Mir tut der Kopf weh. }
+        - { it: Mi fanno male i piedi., de: Mir tun die Füße weh. }
+        - { it: Ti fa male?, de: Tut es dir weh? }
+      note: "Es funktioniert wie *mi piace* und *mi piacciono*: Die Zahl der Dinge entscheidet."
+    words:
+      - { id: la-testa, it: la testa, de: der Kopf }
+      - { id: la-pancia, it: la pancia, de: der Bauch }
+      - { id: la-schiena, it: la schiena, de: der Rücken }
+      - { id: il-piede, it: il piede, de: der Fuß }
+      - { id: il-dente, it: il dente, de: der Zahn }
+    sentences:
+      - id: s01
+        it: Mi fa male la testa.
+        de: Mir tut der Kopf weh.
+        alt: [ Ho mal di testa., La testa mi fa male. ]
+        gap: [ fa, fanno, faccio ]
+        why: Es ist ein Kopf, also *fa*.
+        rule: fa-male
+      - id: s02
+        it: Mi fanno male i piedi.
+        de: Mir tun die Füße weh.
+        alt: [ I piedi mi fanno male. ]
+        gap: [ fanno, fa, fai ]
+        why: Die Füße sind mehrere, also *fanno*.
+        rule: fa-male
+      - id: s03
+        it: Ti fa male la schiena?
+        de: Tut dir der Rücken weh?
+        alt: [ Hai mal di schiena?, La schiena ti fa male? ]
+        gap: [ fa, fanno, fate ]
+        why: Es ist ein Rücken, also *fa*.
+        rule: fa-male
+      - id: s04
+        it: Al bambino fa male la pancia.
+        de: Dem Kind tut der Bauch weh.
+        alt: [ Il bambino ha mal di pancia. ]
+      - id: s05
+        it: Mi fa male un dente.
+        de: Mir tut ein Zahn weh.
+      - id: s06
+        it: Dove ti fa male?
+        de: Wo tut es dir weh?
+
+  - rule:
+      id: imperativ-du
+      title: Einen Rat geben
+      text:
+        - "Verben auf -ere und -ire klingen in der Aufforderung wie die Du-Form: *prendi, dormi*. Verben auf -are enden auf -a: *mangia, parla*."
+        - "Verneint ist es ganz einfach: *non* plus Grundform."
+      examples:
+        - { it: Prendi una pausa!, de: Mach eine Pause! }
+        - { it: Mangia qualcosa!, de: Iss etwas! }
+        - { it: Non lavorare troppo!, de: Arbeite nicht zu viel! }
+        - { it: Vai a letto!, de: Geh ins Bett! }
+      note: "Du kennst solche Formen schon: *Scusa!* und *Guarda!*"
+    words:
+      - { id: la-medicina, it: la medicina, de: das Medikament }
+      - { id: il-letto, it: il letto, de: das Bett }
+      - { id: la-pausa, it: la pausa, de: die Pause }
+      - { id: fumare, it: fumare, de: rauchen }
+      - { id: respirare, it: respirare, de: atmen }
+    sentences:
+      - id: s07
+        it: Prendi questa medicina!
+        de: Nimm dieses Medikament!
+        gap: [ Prendi, Prende, Prendere ]
+        why: Die Aufforderung an „du“ heißt hier *prendi*.
+        rule: imperativ-du
+      - id: s08
+        it: Mangia più frutta!
+        de: Iss mehr Obst!
+        gap: [ Mangia, Mangi, Mangiare ]
+        why: Verben auf -are enden in der Aufforderung auf -a.
+        rule: imperativ-du
+      - id: s09
+        it: Non fumare qui!
+        de: Rauch nicht hier!
+        gap: [ fumare, fuma, fumi ]
+        why: Verneint steht die Grundform.
+        rule: imperativ-du
+      - id: s10
+        it: Fai una pausa!
+        de: Mach eine Pause!
+        alt: [ Prendi una pausa!, Fa' una pausa! ]
+      - id: s11
+        it: Vai a letto presto!
+        de: Geh früh ins Bett!
+        alt: [ Va' a letto presto! ]
+      - id: s12
+        it: Respira con calma.
+        de: Atme ruhig.
+
+  - rule:
+      id: da-per
+      title: "Seit oder lang: da und per"
+      text:
+        - "Dauert etwas noch an, steht *da* mit der Gegenwart: *Ho la febbre da ieri.*"
+        - "Ist es vorbei, steht *per* mit der Vergangenheit: *Ho dormito per dieci ore.* Im Deutschen sagst du „zehn Stunden lang“."
+      examples:
+        - { it: Sono malato da lunedì., de: Ich bin seit Montag krank. }
+        - { it: Sono stato malato per una settimana., de: Ich war eine Woche lang krank. }
+        - { it: Da quanto tempo?, de: Seit wann? }
+    words:
+      - { id: la-febbre, it: la febbre, de: das Fieber }
+      - { id: la-tosse, it: la tosse, de: der Husten }
+      - { id: malato, it: malato, de: krank }
+      - { id: il-raffreddore, it: il raffreddore, de: die Erkältung }
+      - { id: lora, it: l'ora, de: die Stunde }
+    sentences:
+      - id: s13
+        it: Ho la febbre da ieri.
+        de: Ich habe seit gestern Fieber.
+        alt: [ Da ieri ho la febbre. ]
+        gap: [ da, per, fa ]
+        why: Das Fieber dauert noch an, also *da*.
+        rule: da-per
+      - id: s14
+        it: Ho dormito per dieci ore.
+        de: Ich habe zehn Stunden lang geschlafen.
+        alt: [ Ho dormito dieci ore. ]
+        gap: [ per, da, fa ]
+        why: Der Schlaf ist vorbei, also *per*.
+        rule: da-per
+      - id: s15
+        it: Da quanto tempo hai la tosse?
+        de: Seit wann hast du Husten?
+        alt: [ Da quando hai la tosse? ]
+        gap: [ Da, Per, Fa ]
+        why: Der Husten dauert noch an, also *da*.
+        rule: da-per
+      - id: s16
+        it: Mio figlio è malato.
+        de: Mein Sohn ist krank.
+      - id: s17
+        it: È solo un raffreddore.
+        de: Es ist nur eine Erkältung.
+      - id: s18
+        it: È stata malata per una settimana.
+        de: Sie war eine Woche lang krank.
+        alt: [ È stata malata una settimana. ]
+
+  - rule:
+      id: ne
+      title: "Davon: ne"
+      text:
+        - "*Ne* heißt „davon“ und steht bei Mengen vor dem Verb. Im Deutschen lassen wir es oft weg."
+        - Fragt jemand „wie viele?“, darf *ne* in der Antwort nicht fehlen.
+      examples:
+        - { it: Quante ne prendi?, de: Wie viele nimmst du davon? }
+        - { it: Ne prendo due., de: Ich nehme zwei davon. }
+        - { it: Non ne ho., de: Ich habe keine davon. }
+      note: "*Lo* ersetzt das Ganze, *ne* einen Teil: *Lo compro* oder *Ne compro due*."
+    words:
+      - { id: la-pastiglia, it: la pastiglia, de: die Tablette }
+      - { id: la-farmacia, it: la farmacia, de: die Apotheke }
+      - { id: al-giorno, it: al giorno, de: am Tag }
+      - { id: bastare, it: bastare, de: genügen }
+      - { id: lo-sciroppo, it: lo sciroppo, de: der Hustensaft }
+    sentences:
+      - id: s19
+        it: Quante ne devo prendere?
+        de: Wie viele davon muss ich nehmen?
+        alt: [ Quante devo prenderne?, Quanti ne devo prendere? ]
+        gap: [ ne, le, li ]
+        why: Es geht um eine Menge, also *ne*.
+        rule: ne
+      - id: s20
+        it: Ne prenda due al giorno.
+        de: Nehmen Sie zwei davon am Tag.
+        alt: [ Ne prenda due ogni giorno. ]
+        gap: [ Ne, Le, La ]
+        why: Es geht um eine Menge, also *ne*.
+        rule: ne
+      - id: s21
+        it: La farmacia è ancora aperta?
+        de: Ist die Apotheke noch offen?
+      - id: s22
+        it: Una pastiglia basta.
+        de: Eine Tablette genügt.
+        alt: [ Basta una pastiglia. ]
+      - id: s23
+        it: Sciroppo? Non ne ho più.
+        de: Hustensaft? Ich habe keinen mehr.
+        gap: [ ne, lo, ci ]
+        why: Es geht um eine Menge, also *ne*.
+        rule: ne
+      - id: s24
+        it: Prendo lo sciroppo tre volte al giorno.
+        de: Ich nehme den Hustensaft dreimal am Tag.
+
+  - rule:
+      id: buono-bene
+      title: Gut und besser
+      text:
+        - "*Buono* beschreibt eine Sache, *bene* beschreibt, wie man etwas tut. Im Deutschen heißt beides „gut“."
+        - „Besser“ heißt bei Sachen *migliore* und bei Tätigkeiten *meglio*.
+      examples:
+        - { it: Il caffè è buono., de: Der Kaffee ist gut. }
+        - { it: Cucina bene., de: Er kocht gut. }
+        - { it: un medico migliore, de: ein besserer Arzt }
+        - { it: Oggi sto meglio., de: Heute geht es mir besser. }
+      note: Nach *stare* und anderen Verben steht *bene* oder *meglio*, nach „ist“ steht *buono* oder *migliore*.
+    words:
+      - { id: meglio, it: meglio, de: besser (Adverb) }
+      - { id: migliore, it: migliore, de: besser (Adjektiv) }
+      - { id: sentirsi, it: sentirsi, de: sich fühlen }
+      - { id: lospedale, it: l'ospedale, de: das Krankenhaus }
+      - { id: sano, it: sano, de: gesund }
+    sentences:
+      - id: s25
+        it: Oggi mi sento meglio.
+        de: Heute fühle ich mich besser.
+        alt: [ Mi sento meglio oggi. ]
+        gap: [ meglio, migliore, buono ]
+        why: Wie man sich fühlt, beschreibt *meglio*.
+        rule: buono-bene
+      - id: s26
+        it: Non ho dormito bene.
+        de: Ich habe nicht gut geschlafen.
+        gap: [ bene, buono, migliore ]
+        why: Wie man schläft, beschreibt *bene*.
+        rule: buono-bene
+      - id: s27
+        it: È l'ospedale migliore della città.
+        de: Es ist das beste Krankenhaus der Stadt.
+        alt: [ È il miglior ospedale della città. ]
+        gap: [ migliore, meglio, bene ]
+        why: "*Ospedale* ist eine Sache, also *migliore*."
+        rule: buono-bene
+      - id: s28
+        it: Come si sente?
+        de: Wie fühlen Sie sich?
+        alt: [ Lei come si sente? ]
+      - id: s29
+        it: Mangiare molta verdura è sano.
+        de: Viel Gemüse zu essen ist gesund.
+        alt: [ È sano mangiare molta verdura. ]
+      - id: s30
+        it: Questo sciroppo è buono.
+        de: Dieser Hustensaft schmeckt gut.
+        gap: [ buono, bene, meglio ]
+        why: Der Hustensaft ist eine Sache, also *buono*.
+        rule: buono-bene
+
+dialog:
+  title: In der Apotheke
+  setting: Du bist auf Reisen und hast dich erkältet. In der Apotheke hilft dir Giulia.
+  partner: giulia
+  turns:
+    - it: Buongiorno, come posso aiutarLa?
+      de: Guten Tag, wie kann ich Ihnen helfen?
+    - options:
+        - Ho la tosse e mi fa male la testa.
+        - Ho la valigia e mi fa vedere la foto.
+        - Ho la macchina e mi piace la strada.
+      de: Ich habe Husten und mir tut der Kopf weh.
+      why: In der Apotheke nennst du deine Beschwerden.
+    - it: Da quanto tempo?
+      de: Seit wann?
+    - options:
+        - Da tre giorni.
+        - Per tre euro.
+        - Fra tre giorni.
+      de: Seit drei Tagen.
+      why: Die Beschwerden dauern noch an, also *da*.
+    - it: Ha anche la febbre?
+      de: Haben Sie auch Fieber?
+    - options:
+        - No, per fortuna no.
+        - No, per favore sì.
+        - No, per lui no.
+      de: Nein, zum Glück nicht.
+      why: "*Per fortuna* heißt „zum Glück“."
+    - it: Allora Le do uno sciroppo e delle pastiglie.
+      de: Dann gebe ich Ihnen einen Hustensaft und Tabletten.
+    - options:
+        - Quante ne devo prendere?
+        - Quanti anni ha?
+        - Quante persone ci sono?
+      de: Wie viele davon muss ich nehmen?
+      why: Bei Medikamenten fragst du nach der Menge.
+    - it: Due al giorno, dopo i pasti. E beva molta acqua.
+      de: Zwei am Tag, nach den Mahlzeiten. Und trinken Sie viel Wasser.
+    - options:
+        - Va bene, grazie mille.
+        - Va bene, buon appetito.
+        - Va bene, buon viaggio.
+      de: In Ordnung, vielen Dank.
+      why: Für die Hilfe bedankst du dich.
+
+story:
+  title: Il lunedì di Luca
+  lines:
+    - { it: È lunedì mattina e Luca telefona in ufficio., de: Es ist Montagmorgen und Luca ruft im Büro an. }
+    - { it: Oggi non posso venire. Mi fa male la schiena., de: Heute kann ich nicht kommen. Mir tut der Rücken weh., voice: marco }
+    - { it: Povero! Resta a letto e prendi una medicina., de: Du Armer! Bleib im Bett und nimm ein Medikament. }
+    - { it: "Luca invece esce, perché fa bel tempo.", de: "Luca geht stattdessen aus, weil das Wetter schön ist." }
+    - { it: Gioca a calcio con gli amici per due ore., de: Er spielt zwei Stunden lang mit Freunden Fußball. }
+    - { it: Ma dopo la partita non può più camminare., de: Aber nach dem Spiel kann er nicht mehr laufen. }
+    - { it: Adesso la schiena gli fa male davvero!, de: Jetzt tut ihm der Rücken wirklich weh! }
+    - { it: "Martedì, naturalmente, è restato a letto.", de: Am Dienstag ist er natürlich im Bett geblieben. }
+  questions:
+    - q: Was sagt Luca am Telefon?
+      options:
+        - Er hat Rückenschmerzen.
+        - Er hat Fieber.
+        - Er hat Zahnschmerzen.
+    - q: Was macht er stattdessen?
+      options:
+        - Er spielt Fußball.
+        - Er schläft aus.
+        - Er geht zum Arzt.
+    - q: Was passiert nach dem Spiel?
+      options:
+        - Der Rücken tut ihm wirklich weh.
+        - Er trifft den Chef.
+        - Er geht ins Büro.
+
+tell:
+  title: Als ich krank war
+  task: Erzähl, wie du einmal krank warst.
+  voice: giulia
+  cues:
+    - { de: Was tat dir weh?, it: "Ho avuto …, mi ha fatto male …" }
+    - { de: Wie lange hat es gedauert?, it: "per tre giorni, per una settimana" }
+    - { de: Was hat geholfen?, it: "Ho preso …, ho dormito …" }
+  lines:
+    - { it: L'inverno scorso sono stata malata per una settimana., de: Letzten Winter war ich eine Woche lang krank. }
+    - { it: Ho avuto la febbre e una brutta tosse., de: Ich hatte Fieber und einen schlimmen Husten. }
+    - { it: "Ho dormito molto, e dopo pochi giorni sono stata meglio.", de: "Ich habe viel geschlafen, und nach wenigen Tagen ging es mir besser." }

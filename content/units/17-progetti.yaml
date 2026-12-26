@@ -1,0 +1,344 @@
+id: progetti
+title: Pläne
+subtitle: Über morgen, nächstes Jahr und Träume sprechen
+stage: 4
+
+lessons:
+  - rule:
+      id: tra-zukunft
+      title: "In zwei Tagen: tra"
+      text:
+        - „In zwei Tagen“ heißt *tra due giorni*. Statt *tra* hörst du auch *fra*, beides bedeutet dasselbe.
+        - "Für nahe Pläne genügt die Gegenwart, wie im Deutschen: *Domani parto.* „Nächster“ heißt *prossimo*."
+      examples:
+        - { it: tra un'ora, de: in einer Stunde }
+        - { it: tra due settimane, de: in zwei Wochen }
+        - { it: la settimana prossima, de: nächste Woche }
+        - { it: l'anno prossimo, de: nächstes Jahr }
+      note: "*Fa* blickt zurück, *tra* blickt nach vorn: *due giorni fa, tra due giorni*."
+    words:
+      - { id: prossimo, it: prossimo, de: nächster }
+      - { id: tra, it: tra, de: in (Zeit) }
+      - { id: il-compleanno, it: il compleanno, de: der Geburtstag }
+      - { id: organizzare, it: organizzare, de: organisieren }
+      - { id: il-futuro, it: il futuro, de: die Zukunft }
+    sentences:
+      - id: s01
+        it: Partiamo tra due giorni.
+        de: Wir fahren in zwei Tagen ab.
+        alt: [ Partiamo fra due giorni., Tra due giorni partiamo., Fra due giorni partiamo. ]
+        gap: [ tra, fa, per ]
+        why: „In“ bei der Zukunft heißt *tra*.
+        rule: tra-zukunft
+      - id: s02
+        it: Il mio compleanno è la settimana prossima.
+        de: Mein Geburtstag ist nächste Woche.
+        alt: [ La settimana prossima è il mio compleanno., Il mio compleanno è la prossima settimana. ]
+        gap: [ prossima, prossimo, scorsa ]
+        why: "*Settimana* ist weiblich, also *prossima*."
+        rule: tra-zukunft
+      - id: s03
+        it: Chi organizza la festa?
+        de: Wer organisiert die Party?
+      - id: s04
+        it: Il film comincia tra dieci minuti.
+        de: Der Film beginnt in zehn Minuten.
+        alt: [ Il film comincia fra dieci minuti., Il film inizia tra dieci minuti., Il film inizia fra dieci minuti. ]
+        gap: [ tra, da, fa ]
+        why: „In“ bei der Zukunft heißt *tra*.
+        rule: tra-zukunft
+      - id: s05
+        it: Non penso spesso al futuro.
+        de: Ich denke nicht oft an die Zukunft.
+      - id: s06
+        it: L'anno prossimo cambiamo casa.
+        de: Nächstes Jahr ziehen wir um.
+        alt: [ Cambiamo casa l'anno prossimo., Il prossimo anno cambiamo casa. ]
+
+  - rule:
+      id: futur
+      title: "Die Zukunft: parlerò"
+      text:
+        - "Für Pläne und Versprechen gibt es eine eigene Zeit. Ein Wort genügt: *parlerò*, „ich werde sprechen“."
+        - "Bei Verben auf -are wird das a zu e: *parlare, parlerò*. Verben auf -ere und -ire behalten ihren Vokal."
+      examples:
+        - { it: parlerò, de: ich werde sprechen }
+        - { it: parlerai, de: du wirst sprechen }
+        - { it: parlerà, de: "er, sie wird sprechen" }
+        - { it: parleremo, de: wir werden sprechen }
+        - { it: parlerete, de: ihr werdet sprechen }
+        - { it: parleranno, de: sie werden sprechen }
+      note: "Der Akzent auf -ò und -à zeigt, wo du betonst: ganz am Ende."
+    words:
+      - { id: imparare, it: imparare, de: lernen }
+      - { id: costruire, it: costruire, de: bauen }
+      - { id: il-sogno, it: il sogno, de: der Traum }
+      - { id: smettere, it: smettere, de: aufhören }
+      - { id: trasferirsi, it: trasferirsi, de: umziehen }
+    sentences:
+      - id: s07
+        it: Imparerò l'italiano!
+        de: Ich werde Italienisch lernen!
+        alt: [ Imparerò l'italiano bene!, Io imparerò l'italiano! ]
+        gap: [ Imparerò, Imparerà, Imparerai ]
+        why: Bei „ich“ endet das Futur auf -ò.
+        rule: futur
+      - id: s08
+        it: Costruiranno un ponte nuovo.
+        de: Sie werden eine neue Brücke bauen.
+        alt: [ Costruiranno un nuovo ponte. ]
+        gap: [ Costruiranno, Costruiremo, Costruirà ]
+        why: Bei „sie“ in der Mehrzahl endet das Futur auf -anno.
+        rule: futur
+      - id: s09
+        it: Domani parleremo con il capo.
+        de: Morgen werden wir mit dem Chef sprechen.
+        alt: [ Parleremo con il capo domani. ]
+        gap: [ parleremo, parlaremo, parlerò ]
+        why: Aus dem a in *parlare* wird im Futur ein e.
+        rule: futur
+      - id: s10
+        it: Prima o poi smetterà di piovere.
+        de: Früher oder später wird es aufhören zu regnen.
+      - id: s11
+        it: È sempre stato il mio sogno.
+        de: Es war immer mein Traum.
+      - id: s12
+        it: Mia figlia si trasferirà a Milano.
+        de: Meine Tochter wird nach Mailand ziehen.
+
+  - rule:
+      id: futur-unregelmaessig
+      title: "Kurze Formen: sarò, avrò, andrò"
+      text:
+        - Die häufigsten Verben haben im Futur einen kurzen Stamm. Die Endungen bleiben immer gleich.
+        - "Oft fällt einfach ein Vokal weg: *andare* wird zu *andr-*, *avere* zu *avr-*."
+      examples:
+        - { it: "essere: sarò", de: "sein: ich werde sein" }
+        - { it: "avere: avrò", de: "haben: ich werde haben" }
+        - { it: "andare: andrò", de: "gehen: ich werde gehen" }
+        - { it: "fare: farò", de: "machen: ich werde machen" }
+        - { it: "potere: potrò", de: "können: ich werde können" }
+        - { it: "venire: verrò", de: "kommen: ich werde kommen" }
+      note: "*Sarà* hörst du oft auch als Vermutung: *Sarà vero?*, „Ob das wohl stimmt?“"
+    words:
+      - { id: la-pensione, it: la pensione, de: die Rente }
+      - { id: il-giardino, it: il giardino, de: der Garten }
+      - { id: la-fortuna, it: la fortuna, de: das Glück }
+      - { id: laereo, it: l'aereo, de: das Flugzeug }
+      - { id: il-giro-del-mondo, it: il giro del mondo, de: die Weltreise }
+    sentences:
+      - id: s13
+        it: Un giorno sarò in pensione.
+        de: Eines Tages werde ich in Rente sein.
+        gap: [ sarò, sarà, sono ]
+        why: „Ich werde sein“ heißt *sarò*.
+        rule: futur-unregelmaessig
+      - id: s14
+        it: Andremo in aereo.
+        de: Wir werden mit dem Flugzeug reisen.
+        gap: [ Andremo, Andaremo, Andranno ]
+        why: "*Andare* hat im Futur den Stamm *andr-*."
+        rule: futur-unregelmaessig
+      - id: s15
+        it: Farò il giro del mondo.
+        de: Ich werde eine Weltreise machen.
+        gap: [ Farò, Farà, Faccio ]
+        why: „Ich werde machen“ heißt *farò*.
+        rule: futur-unregelmaessig
+      - id: s16
+        it: Avremo una casa con giardino.
+        de: Wir werden ein Haus mit Garten haben.
+        alt: [ Avremo una casa con un giardino., Avremo una casa col giardino. ]
+      - id: s17
+        it: Verrai alla mia festa?
+        de: Wirst du zu meiner Party kommen?
+      - id: s18
+        it: Ci vuole anche un po' di fortuna.
+        de: Man braucht auch ein bisschen Glück.
+
+  - rule:
+      id: pensare-di
+      title: "Ich habe vor: penso di"
+      text:
+        - Nach *penso, spero* und *ho voglia* steht *di* und dann das Verb in der Grundform.
+        - So sagst du „ich habe vor“, „ich hoffe“ und „ich habe Lust“.
+      examples:
+        - { it: Penso di partire domani., de: "Ich habe vor, morgen abzureisen." }
+        - { it: Spero di vederti presto., de: "Ich hoffe, dich bald zu sehen." }
+        - { it: Ho voglia di ballare., de: Ich habe Lust zu tanzen. }
+      note: Das *di* entspricht hier unserem „zu“.
+    words:
+      - { id: pensare, it: pensare, de: denken }
+      - { id: sperare, it: sperare, de: hoffen }
+      - { id: la-voglia, it: la voglia, de: die Lust }
+      - { id: decidere, it: decidere, de: entscheiden }
+      - { id: il-lavoro-nuovo, it: il lavoro nuovo, de: die neue Arbeit }
+    sentences:
+      - id: s19
+        it: Penso di restare a casa.
+        de: Ich habe vor, zu Hause zu bleiben.
+        alt: [ Penso di rimanere a casa. ]
+        gap: [ di, a, per ]
+        why: Nach *penso* steht *di*.
+        rule: pensare-di
+      - id: s20
+        it: Speriamo di trovare un posto.
+        de: Wir hoffen, einen Platz zu finden.
+        gap: [ di, da, a ]
+        why: Nach *speriamo* steht *di*.
+        rule: pensare-di
+      - id: s21
+        it: Hai voglia di uscire?
+        de: Hast du Lust auszugehen?
+        gap: [ di, a, da ]
+        why: Nach *voglia* steht *di*.
+        rule: pensare-di
+      - id: s22
+        it: Non ho ancora deciso.
+        de: Ich habe mich noch nicht entschieden.
+      - id: s23
+        it: Ho deciso di cambiare lavoro.
+        de: Ich habe beschlossen, die Arbeit zu wechseln.
+      - id: s24
+        it: Cosa pensi di fare?
+        de: Was hast du vor?
+        alt: [ Che cosa pensi di fare?, Che pensi di fare? ]
+
+  - rule:
+      id: wenn-futur
+      title: Wenn ich Zeit habe, …
+      text:
+        - "Liegt alles in der Zukunft, stehen im Italienischen beide Teile im Futur: *Se avrò tempo, verrò.*"
+        - "*Appena* heißt hier „sobald“. Auch danach steht das Futur."
+      examples:
+        - { it: "Se pioverà, resteremo a casa.", de: "Wenn es regnet, bleiben wir zu Hause." }
+        - { it: "Quando sarò a Roma, ti chiamerò.", de: "Wenn ich in Rom bin, rufe ich dich an." }
+        - { it: "Appena arriverò, ti scriverò.", de: "Sobald ich ankomme, schreibe ich dir." }
+      note: "In der Umgangssprache geht auch zweimal Gegenwart: *Se piove, resto a casa.*"
+    words:
+      - { id: chiamare, it: chiamare, de: "rufen, anrufen" }
+      - { id: promettere, it: promettere, de: versprechen }
+      - { id: la-notizia, it: la notizia, de: die Neuigkeit }
+      - { id: finalmente, it: finalmente, de: endlich }
+      - { id: insieme-a-te, it: insieme a te, de: zusammen mit dir }
+    sentences:
+      - id: s25
+        it: Quando arriverò, ti chiamerò.
+        de: Wenn ich ankomme, rufe ich dich an.
+        alt: [ Ti chiamerò quando arriverò., Quando arrivo ti chiamo., "Quando arriverò, ti telefonerò." ]
+        gap: [ arriverò, arriverà, arrivato ]
+        why: „Ich“ und Zukunft, also *arriverò*.
+        rule: wenn-futur
+      - id: s26
+        it: Se avremo tempo, visiteremo il museo.
+        de: Wenn wir Zeit haben, besichtigen wir das Museum.
+        alt: [ Visiteremo il museo se avremo tempo., Se abbiamo tempo visitiamo il museo. ]
+        gap: [ avremo, avranno, avrà ]
+        why: „Wir“ und Zukunft, also *avremo*.
+        rule: wenn-futur
+      - id: s27
+        it: Te lo prometto.
+        de: Ich verspreche es dir.
+      - id: s28
+        it: Ho una bella notizia.
+        de: Ich habe eine gute Neuigkeit.
+        alt: [ Ho una buona notizia. ]
+      - id: s29
+        it: Finalmente andremo in vacanza!
+        de: Endlich fahren wir in den Urlaub!
+        alt: [ Finalmente andiamo in vacanza! ]
+      - id: s30
+        it: Se farà bello, andremo al lago.
+        de: Wenn das Wetter schön ist, fahren wir an den See.
+        alt: [ "Se farà bel tempo, andremo al lago.", Andremo al lago se farà bello., Se fa bel tempo andiamo al lago. ]
+        gap: [ andremo, andranno, andrò ]
+        why: „Wir“ und Zukunft, also *andremo*.
+        rule: wenn-futur
+
+dialog:
+  title: Der große Plan
+  setting: Marco hat Neuigkeiten und möchte wissen, was du davon hältst.
+  partner: marco
+  turns:
+    - it: Ho una notizia! Tra un mese mi trasferisco a Lisbona.
+      de: Ich habe Neuigkeiten! In einem Monat ziehe ich nach Lissabon.
+    - options:
+        - Davvero? E cosa farai lì?
+        - Davvero? E cosa facevi ieri?
+        - Davvero? E quanto costa?
+      de: Wirklich? Und was wirst du dort machen?
+      why: Es geht um seine Zukunft, also *farai*.
+    - it: Lavorerò in un piccolo ristorante vicino al mare.
+      de: Ich werde in einem kleinen Restaurant am Meer arbeiten.
+    - options:
+        - Che bello! Ma parli portoghese?
+        - Che bello! Ma hai la febbre?
+        - Che bello! Ma chi ha rotto il bicchiere?
+      de: Wie schön! Aber sprichst du Portugiesisch?
+      why: In Lissabon spricht man Portugiesisch.
+    - it: Non ancora, ma lo imparerò. Verrai a trovarmi?
+      de: Noch nicht, aber ich werde es lernen. Kommst du mich besuchen?
+    - options:
+        - Certo! Verrò in estate.
+        - Certo! Ero in vacanza.
+        - Certo! Sono già tornati.
+      de: Natürlich! Ich komme im Sommer.
+      why: Auf *verrai* antwortest du mit *verrò*.
+    - it: Perfetto. Se farà caldo, andremo in spiaggia.
+      de: Perfekt. Wenn es warm ist, gehen wir an den Strand.
+    - options:
+        - Non vedo l'ora!
+        - Non vedo il libro!
+        - Non vedo la chiave!
+      de: Ich kann es kaum erwarten!
+      why: "*Non vedo l'ora* heißt wörtlich „ich sehe die Stunde nicht“ und bedeutet Vorfreude."
+    - it: Ti scriverò appena arriverò.
+      de: Ich schreibe dir, sobald ich ankomme.
+    - options:
+        - Buona fortuna, Marco!
+        - Buon compleanno, Marco!
+        - Buonanotte, Marco!
+      de: Viel Glück, Marco!
+      why: Für einen Neuanfang wünschst du Glück.
+
+story:
+  title: Il piano perfetto
+  lines:
+    - { it: Domani Luca comincerà una nuova vita., de: Morgen wird Luca ein neues Leben beginnen. }
+    - { it: Mi alzerò alle sei e correrò nel parco., de: Ich werde um sechs aufstehen und im Park laufen., voice: marco }
+    - { it: Mangerò solo verdura e non guarderò la televisione., de: Ich werde nur Gemüse essen und nicht fernsehen., voice: marco }
+    - { it: E quando studierai il portoghese?, de: Und wann wirst du Portugiesisch lernen? }
+    - { it: "Ogni sera, prima di dormire. Te lo prometto!", de: Jeden Abend vor dem Schlafen. Ich verspreche es dir!, voice: marco }
+    - { it: La mattina dopo sua moglie si sveglia alle nove., de: Am nächsten Morgen wacht seine Frau um neun auf. }
+    - { it: "Luca dorme ancora, e sul tavolo c'è una pizza mangiata a metà.", de: "Luca schläft noch, und auf dem Tisch liegt eine halb gegessene Pizza." }
+    - { it: "Buongiorno, amore. Comincerò domani!", de: "Guten Morgen, Schatz. Ich fange morgen an!", voice: marco }
+  questions:
+    - q: Was hat Luca vor?
+      options:
+        - Er will gesünder leben.
+        - Er will verreisen.
+        - Er will kochen lernen.
+    - q: Wann will er Portugiesisch lernen?
+      options:
+        - Jeden Abend vor dem Schlafen
+        - Morgens im Park
+        - Beim Frühstück
+    - q: Was findet seine Frau am nächsten Morgen?
+      options:
+        - Eine halbe Pizza
+        - Viel Gemüse
+        - Einen Brief
+
+tell:
+  title: In fünf Jahren
+  task: Erzähl, wie dein Leben in fünf Jahren aussieht.
+  voice: giulia
+  cues:
+    - { de: Wo wirst du wohnen?, it: "Abiterò a …, in …" }
+    - { de: Was wirst du machen?, it: "Lavorerò …, farò …" }
+    - { de: Was hoffst du?, it: Spero di … }
+  lines:
+    - { it: Tra cinque anni abiterò in una casa vicino al lago., de: In fünf Jahren werde ich in einem Haus am See wohnen. }
+    - { it: Lavorerò di meno e avrò un grande giardino., de: Ich werde weniger arbeiten und einen großen Garten haben. }
+    - { it: Spero di viaggiare molto e di parlare bene l'italiano., de: "Ich hoffe, viel zu reisen und gut Italienisch zu sprechen." }

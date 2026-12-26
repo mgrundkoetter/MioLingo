@@ -1,8 +1,7 @@
 import { useState } from 'react'
 import type { Item } from '../../content'
-import { playComparison, playRecording } from '../../platform/audio'
-import { canRecord } from '../../platform/recorder'
-import { Player } from '../controls'
+import { playComparison } from '../../platform/audio'
+import { Player, Recorder } from '../controls'
 import { useRecorder } from '../hooks'
 
 type Props = { item: Item; recall: boolean; onDone: (results: Record<string, boolean>) => void }
@@ -10,10 +9,11 @@ type Props = { item: Item; recall: boolean; onDone: (results: Record<string, boo
 /** Neue Sätze werden nachgesprochen, bekannte aus dem Deutschen abgerufen. */
 export function SpeakStep({ item, recall, onDone }: Props) {
   const [revealed, setRevealed] = useState(!recall)
-  const { state, url, error, toggle } = useRecorder((recording) => {
+  const recorder = useRecorder((recording) => {
     setRevealed(true)
     void playComparison(item.id, recording)
   })
+  const { state, url } = recorder
   const recording = state === 'recording'
 
   return (
@@ -29,34 +29,13 @@ export function SpeakStep({ item, recall, onDone }: Props) {
         {revealed && !recording && <Player itemId={item.id} autoPlay={!url} />}
       </div>
 
-      {canRecord() && (
-        <div className="recorder">
-          <button className={`mic ${recording ? 'live' : ''}`} disabled={state === 'starting'} onClick={() => void toggle()}>
-            <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
-              {recording ? (
-                <rect x="7" y="7" width="10" height="10" rx="2" fill="currentColor" />
-              ) : (
-                <>
-                  <rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor" />
-                  <path d="M5 11a7 7 0 0 0 14 0M12 18v3" />
-                </>
-              )}
-            </svg>
-            <span className="visually-hidden">{recording ? 'Aufnahme beenden' : 'Aufnehmen'}</span>
+      <Recorder recorder={recorder}>
+        {url && (
+          <button className="btn" onClick={() => void playComparison(item.id, url)}>
+            Vergleichen
           </button>
-          <p aria-live="polite">{error ?? (recording ? 'Sprich jetzt, dann tippe auf Stopp' : url ? 'Noch mal aufnehmen' : 'Tippe und sprich')}</p>
-          {url && !recording && (
-            <div className="player">
-              <button className="btn" onClick={() => void playRecording(url)}>
-                Meine Aufnahme
-              </button>
-              <button className="btn" onClick={() => void playComparison(item.id, url)}>
-                Vergleichen
-              </button>
-            </div>
-          )}
-        </div>
-      )}
+        )}
+      </Recorder>
 
       {revealed ? (
         <div className="bottom split">

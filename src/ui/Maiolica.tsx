@@ -118,11 +118,11 @@ const MOTIFS: ReactNode[] = [
   </>,
 ]
 
-type TileProps = { motif: number; painted?: boolean; inverse?: boolean; warm?: boolean; className?: string }
+type TileProps = { motif: number; painted?: boolean; inverse?: boolean; palette?: string; className?: string }
 
-export function Tile({ motif, painted = true, inverse = false, warm = false, className = '' }: TileProps) {
+export function Tile({ motif, painted = true, inverse = false, palette = '', className = '' }: TileProps) {
   return (
-    <svg viewBox="0 0 100 100" aria-hidden="true" className={`maiolica ${painted ? '' : 'blank'} ${inverse ? 'inverse' : ''} ${warm ? 'warm' : ''} ${className}`}>
+    <svg viewBox="0 0 100 100" aria-hidden="true" className={`maiolica ${painted ? '' : 'blank'} ${inverse ? 'inverse' : ''} ${palette} ${className}`}>
       <rect width="100" height="100" className="ground" />
       {MOTIFS[motif % MOTIFS.length]}
       <rect x=".5" y=".5" width="99" height="99" className="joint" />
@@ -132,10 +132,13 @@ export function Tile({ motif, painted = true, inverse = false, warm = false, cla
 
 export const motifOf = (unitId: string) => units.findIndex((u) => u.id === unitId)
 
+/** Sind alle Motive vergeben, beginnen sie in anderen Farben von vorn. */
+const PALETTES = ['', 'warm', 'verde']
+
 type LessonTileProps = { unitId: string; number: number; painted?: boolean; className?: string }
 
 export const LessonTile = ({ unitId, number, ...rest }: LessonTileProps) => (
-  <Tile motif={motifOf(unitId)} warm={motifOf(unitId) % 16 >= 8} inverse={number % 2 === 0} {...rest} />
+  <Tile motif={motifOf(unitId)} palette={PALETTES[Math.floor(motifOf(unitId) / MOTIFS.length) % PALETTES.length]} inverse={number % 2 === 0} {...rest} />
 )
 
 /** Die Fliesen einer Einheit, bemalt sind die abgeschlossenen Lektionen. */

@@ -64,6 +64,8 @@
 .maiolica.inverse { --ground: var(--color-sky); --second: var(--color-paper); }
 .maiolica.warm { --main: var(--color-coral-deep); --second: var(--color-lemon); --accent: var(--color-cobalt); --coral: var(--color-sky); }
 .maiolica.warm.inverse { --ground: var(--color-lemon); --second: var(--color-paper); }
+.maiolica.verde { --main: var(--color-leaf); --second: var(--color-coral); --accent: var(--color-lemon); --leaf: var(--color-cobalt); --coral: var(--color-cobalt); }
+.maiolica.verde.inverse { --ground: var(--color-leaf-pale); --second: var(--color-paper); }
 .maiolica.blank {
   --ground: var(--color-paper-2); --main: var(--color-paper-3); --second: var(--color-paper-2); --accent: var(--color-paper);
   --leaf: var(--color-paper-3); --coral: var(--color-paper); 
@@ -275,3 +277,7 @@ em { font-family: var(--font-italian); font-size: 1.08em; font-style: normal; fo
 .story .current { background: var(--color-lemon); }
 .story .italian { font-size: 1.2rem; }
 .veiled { height: 14px; margin-block: 17px; display: block; border-radius: var(--radius-pill); background: var(--color-paper-3); }
+
+.cues { display: grid; gap: var(--space-sm); }
+.cues li { padding-left: var(--space-md); border-left: 3px solid var(--color-lemon); font-weight: 600; }
+.cues .italian { display: block; font-size: 1.15rem; }

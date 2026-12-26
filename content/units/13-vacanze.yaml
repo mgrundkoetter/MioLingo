@@ -1,0 +1,346 @@
+id: vacanze
+title: Von Reisen erzählen
+subtitle: Urlaub, Erlebnisse und Eindrücke
+stage: 3
+
+lessons:
+  - rule:
+      id: perfekt-reflexiv
+      title: Sich amüsiert haben
+      text:
+        - "Verben mit *mi, ti, si* bilden die Vergangenheit immer mit *essere*: *mi sono divertito*, wörtlich „mich bin ich amüsiert“."
+        - Das Partizip richtet sich nach der Person, wie bei *sono andato*.
+      examples:
+        - { it: mi sono divertito, de: ich habe mich amüsiert (Mann) }
+        - { it: mi sono divertita, de: ich habe mich amüsiert (Frau) }
+        - { it: ti sei alzato, de: du bist aufgestanden }
+        - { it: ci siamo riposati, de: wir haben uns ausgeruht }
+      note: Im Deutschen heißt es „ich habe mich“, im Italienischen immer *mi sono*.
+    words:
+      - { id: divertirsi, it: divertirsi, de: sich amüsieren }
+      - { id: riposarsi, it: riposarsi, de: sich ausruhen }
+      - { id: la-vacanza, it: la vacanza, de: der Urlaub }
+      - { id: la-spiaggia, it: la spiaggia, de: der Strand }
+      - { id: lisola, it: l'isola, de: die Insel }
+    sentences:
+      - id: s01
+        it: Mi sono divertito molto.
+        de: Ich habe mich sehr amüsiert.
+        alt: [ Mi sono divertita molto., Mi sono divertito tanto., Mi sono divertita tanto. ]
+        gap: [ sono, ho, è ]
+        why: Mit *mi* steht immer *essere*, also *sono*.
+        rule: perfekt-reflexiv
+      - id: s02
+        it: Ci siamo riposati in spiaggia.
+        de: Wir haben uns am Strand ausgeruht.
+        alt: [ Ci siamo riposate in spiaggia., Ci siamo riposati sulla spiaggia., Ci siamo riposate sulla spiaggia. ]
+        gap: [ siamo, abbiamo, sono ]
+        why: Mit *ci* steht *siamo*, denn es geht um „wir“.
+        rule: perfekt-reflexiv
+      - id: s03
+        it: Vi siete divertiti in vacanza?
+        de: Habt ihr euch im Urlaub amüsiert?
+        alt: [ Vi siete divertite in vacanza? ]
+        gap: [ siete, avete, siamo ]
+        why: Mit *vi* steht *siete*, denn es geht um „ihr“.
+        rule: perfekt-reflexiv
+      - id: s04
+        it: L'isola è bellissima.
+        de: Die Insel ist wunderschön.
+      - id: s05
+        it: Anna si è alzata presto.
+        de: Anna ist früh aufgestanden.
+        gap: [ alzata, alzato, alzati ]
+        why: Anna ist eine Frau, also *alzata*.
+        rule: perfekt-reflexiv
+      - id: s06
+        it: La spiaggia non è lontana.
+        de: Der Strand ist nicht weit.
+
+  - rule:
+      id: gia-ancora
+      title: Schon, gerade erst, noch nicht
+      text:
+        - "*Già* (schon), *appena* (gerade erst) und *mai* (nie, jemals) stehen zwischen *ho* und dem Partizip."
+        - "„Noch nicht“ besteht aus zwei Wörtern: *non* vor dem Verb und *ancora* dahinter."
+      examples:
+        - { it: Ho già mangiato., de: Ich habe schon gegessen. }
+        - { it: Sono appena arrivata., de: Ich bin gerade erst angekommen. }
+        - { it: Non ho ancora finito., de: Ich bin noch nicht fertig. }
+        - { it: Sei mai stato a Roma?, de: Warst du schon einmal in Rom? }
+      note: "*Stato* gehört zu *essere* und heißt „gewesen“."
+    words:
+      - { id: gia, it: già, de: schon }
+      - { id: appena, it: appena, de: gerade erst }
+      - { id: ancora, it: ancora, de: noch }
+      - { id: il-museo, it: il museo, de: das Museum }
+      - { id: visitare, it: visitare, de: besichtigen }
+    sentences:
+      - id: s07
+        it: Abbiamo già visitato il museo.
+        de: Wir haben das Museum schon besichtigt.
+        alt: [ Il museo l'abbiamo già visitato. ]
+        gap: [ già, mai, ieri ]
+        why: „Schon“ heißt *già*.
+        rule: gia-ancora
+      - id: s08
+        it: Non ho ancora prenotato.
+        de: Ich habe noch nicht reserviert.
+        gap: [ ancora, già, appena ]
+        why: „Noch nicht“ heißt *non … ancora*.
+        rule: gia-ancora
+      - id: s09
+        it: Sono appena arrivati.
+        de: Sie sind gerade erst angekommen.
+        alt: [ Sono appena arrivate. ]
+        gap: [ appena, ancora, mai ]
+        why: „Gerade erst“ heißt *appena*.
+        rule: gia-ancora
+      - id: s10
+        it: Sei mai stato a Venezia?
+        de: Warst du schon einmal in Venedig?
+        alt: [ Sei mai stata a Venezia?, Sei già stato a Venezia?, Sei già stata a Venezia? ]
+      - id: s11
+        it: Il museo è chiuso il lunedì.
+        de: Das Museum ist montags geschlossen.
+        alt: [ Il lunedì il museo è chiuso., Il museo il lunedì è chiuso. ]
+      - id: s12
+        it: Hai già fatto la valigia?
+        de: Hast du schon den Koffer gepackt?
+        alt: [ Hai già fatto le valigie? ]
+
+  - rule:
+      id: ci-ort
+      title: "Dort und dorthin: ci"
+      text:
+        - "*Ci* ersetzt einen Ort, den man schon kennt. Es heißt „dort“ oder „dorthin“ und steht vor dem Verb."
+        - Du kennst es schon aus *c'è*, wörtlich „dort ist“.
+      examples:
+        - { it: Vai a Roma?, de: Fährst du nach Rom? }
+        - { it: "Sì, ci vado domani.", de: "Ja, ich fahre morgen dorthin." }
+        - { it: Ci sono stato due volte., de: Ich war zweimal dort. }
+      note: "Im Italienischen lässt man *ci* nicht weg: „Ich fahre morgen“ heißt *Ci vado domani*, wenn das Ziel klar ist."
+    words:
+      - { id: la-volta, it: la volta, de: das Mal }
+      - { id: il-paese, it: il paese, de: "das Land, das Dorf" }
+      - { id: lestero, it: l'estero, de: das Ausland }
+      - { id: il-lago, it: il lago, de: der See }
+      - { id: la-barca, it: la barca, de: das Boot }
+    sentences:
+      - id: s13
+        it: Sicilia? Ci vado ogni estate.
+        de: Sizilien? Dorthin fahre ich jeden Sommer.
+        alt: [ Sicilia? Ci vado tutte le estati. ]
+        gap: [ Ci, Lo, Mi ]
+        why: Ein Ort wird durch *ci* ersetzt.
+        rule: ci-ort
+      - id: s14
+        it: Ci siamo andati in barca.
+        de: Wir sind mit dem Boot dorthin gefahren.
+        alt: [ Ci siamo andate in barca. ]
+        gap: [ Ci, Vi, Si ]
+        why: „Dorthin“ heißt *ci*.
+        rule: ci-ort
+      - id: s15
+        it: Ci sono stato tre volte.
+        de: Ich war dreimal dort.
+        alt: [ Ci sono stata tre volte., Sono stato lì tre volte., Sono stata lì tre volte. ]
+      - id: s16
+        it: Il lago è vicino al paese.
+        de: Der See ist in der Nähe des Dorfes.
+      - id: s17
+        it: Quest'anno non andiamo all'estero.
+        de: Dieses Jahr fahren wir nicht ins Ausland.
+        alt: [ Non andiamo all'estero quest'anno. ]
+      - id: s18
+        it: Al lago? Ci andiamo domani.
+        de: An den See? Dorthin fahren wir morgen.
+        alt: [ Al lago? Ci andiamo domani mattina. ]
+        gap: [ andiamo, vado, vanno ]
+        why: „Wir fahren“ heißt *andiamo*.
+        rule: andare
+
+  - rule:
+      id: superlativ
+      title: Der schönste und wunderschön
+      text:
+        - „Der schönste“ ist *il più bello*, also Artikel plus *più*. „Von“ oder „in“ danach heißt *di*.
+        - "Mit -issimo machst du ein Adjektiv sehr stark, ohne zu vergleichen: *bellissimo* heißt „wunderschön“."
+      examples:
+        - { it: il lago più grande d'Italia, de: der größte See Italiens }
+        - { it: la spiaggia più bella, de: der schönste Strand }
+        - { it: buonissimo, de: "sehr gut, köstlich" }
+        - { it: grandissima, de: riesig }
+      note: "Steht das Hauptwort davor, kommt der Artikel nur einmal: *il lago più grande*."
+    words:
+      - { id: famoso, it: famoso, de: berühmt }
+      - { id: antico, it: antico, de: "alt, antik" }
+      - { id: il-panorama, it: il panorama, de: die Aussicht }
+      - { id: la-chiesa, it: la chiesa, de: die Kirche }
+      - { id: il-mondo, it: il mondo, de: die Welt }
+    sentences:
+      - id: s19
+        it: È la chiesa più antica della città.
+        de: Es ist die älteste Kirche der Stadt.
+        alt: [ È la chiesa più vecchia della città. ]
+        gap: [ più, molto, meno ]
+        why: „Die älteste“ heißt *la … più antica*.
+        rule: superlativ
+      - id: s20
+        it: Il panorama è bellissimo.
+        de: Die Aussicht ist wunderschön.
+        gap: [ bellissimo, bellissima, bellissimi ]
+        why: "*Panorama* ist männlich, trotz des -a."
+        rule: superlativ
+      - id: s21
+        it: Questo è il gelato più buono del mondo!
+        de: Das ist das beste Eis der Welt!
+        alt: [ È il gelato più buono del mondo!, Questo è il miglior gelato del mondo!, È il miglior gelato del mondo! ]
+      - id: s22
+        it: È il museo più famoso di Firenze.
+        de: Es ist das berühmteste Museum von Florenz.
+        gap: [ di, in, a ]
+        why: Nach *più famoso* steht *di*.
+        rule: superlativ
+      - id: s23
+        it: La città antica è grandissima.
+        de: Die antike Stadt ist riesig.
+      - id: s24
+        it: Abbiamo visto il mondo dall'alto.
+        de: Wir haben die Welt von oben gesehen.
+
+  - rule:
+      id: perfekt-pronomen
+      title: "Ich habe ihn gesehen: l'ho visto"
+      text:
+        - "*Lo* und *la* werden vor *ho* zu *l'*. Das Partizip zeigt dann, was gemeint ist: *l'ho visto* für ihn, *l'ho vista* für sie."
+        - In der Mehrzahl heißt es *li ho visti* und *le ho viste*, ohne Apostroph.
+      examples:
+        - { it: Il film? L'ho visto., de: Der Film? Ich habe ihn gesehen. }
+        - { it: La chiesa? L'ho vista., de: Die Kirche? Ich habe sie gesehen. }
+        - { it: I biglietti? Li ho comprati., de: Die Fahrkarten? Ich habe sie gekauft. }
+        - { it: Le foto? Le ho fatte ieri., de: Die Fotos? Ich habe sie gestern gemacht. }
+      note: "Ohne Pronomen bleibt das Partizip mit *ho* unverändert: *Ho visto la chiesa.*"
+    words:
+      - { id: perdere, it: perdere, de: verlieren }
+      - { id: lo-zaino, it: lo zaino, de: der Rucksack }
+      - { id: la-guida, it: la guida, de: der Reiseführer }
+      - { id: dimenticare, it: dimenticare, de: vergessen }
+      - { id: la-cartolina, it: la cartolina, de: die Postkarte }
+    sentences:
+      - id: s25
+        it: La guida? L'ho dimenticata.
+        de: Der Reiseführer? Ich habe ihn vergessen.
+        gap: [ dimenticata, dimenticato, dimenticati ]
+        why: "*La guida* ist weiblich, also *dimenticata*."
+        rule: perfekt-pronomen
+      - id: s26
+        it: Lo zaino? L'ho trovato!
+        de: Der Rucksack? Ich habe ihn gefunden!
+        gap: [ trovato, trovata, trovati ]
+        why: "*Lo zaino* ist männlich, also *trovato*."
+        rule: perfekt-pronomen
+      - id: s27
+        it: Le cartoline? Le ho scritte ieri.
+        de: Die Postkarten? Ich habe sie gestern geschrieben.
+        alt: [ Le cartoline? Ieri le ho scritte. ]
+        gap: [ scritte, scritto, scritti ]
+        why: "*Cartoline* ist weiblich und Mehrzahl, also *scritte*."
+        rule: perfekt-pronomen
+      - id: s28
+        it: Ho perso il passaporto.
+        de: Ich habe den Reisepass verloren.
+        alt: [ Ho perso il mio passaporto., Ho perduto il passaporto. ]
+      - id: s29
+        it: I biglietti? Li ho già comprati.
+        de: Die Fahrkarten? Ich habe sie schon gekauft.
+      - id: s30
+        it: Non dimenticare lo zaino!
+        de: Vergiss den Rucksack nicht!
+
+dialog:
+  title: Zurück aus dem Urlaub
+  setting: Marco sieht dich nach dem Urlaub zum ersten Mal wieder.
+  partner: marco
+  turns:
+    - it: Bentornati! Come sono andate le vacanze?
+      de: Willkommen zurück! Wie war der Urlaub?
+    - options:
+        - Benissimo! Siamo stati in Sicilia.
+        - Benissimo! Siamo in ufficio.
+        - Benissimo! Siamo molto alti.
+      de: Sehr gut! Wir waren in Sizilien.
+      why: Er fragt nach dem Urlaub, also erzählst du, wo ihr wart.
+    - it: Che bello! Avete visto l'Etna?
+      de: Wie schön! Habt ihr den Ätna gesehen?
+    - options:
+        - Sì, l'abbiamo visto dalla barca.
+        - Sì, l'abbiamo mangiato al bar.
+        - Sì, l'abbiamo comprato al mercato.
+      de: Ja, wir haben ihn vom Boot aus gesehen.
+      why: Einen Berg kann man sehen, aber nicht kaufen oder essen.
+    - it: Fantastico. E il tempo?
+      de: Fantastisch. Und das Wetter?
+    - options:
+        - Ha fatto sempre caldo.
+        - Non ho tempo oggi.
+        - Alle otto e mezza.
+      de: Es war immer warm.
+      why: "*Il tempo* meint hier das Wetter."
+    - it: Io in Sicilia non ci sono mai stato.
+      de: Ich war noch nie in Sizilien.
+    - options:
+        - Devi andarci! È bellissima.
+        - Devi mangiarla! È buonissima.
+        - Devi leggerlo! È lunghissimo.
+      de: Du musst hinfahren! Es ist wunderschön.
+      why: "*Andarci* heißt „dorthin fahren“."
+    - it: Hai ragione. Mi fai vedere le foto?
+      de: Du hast recht. Zeigst du mir die Fotos?
+    - options:
+        - Certo, eccole!
+        - Certo, eccolo!
+        - Certo, eccomi!
+      de: Natürlich, hier sind sie!
+      why: "*Le foto* ist weiblich und Mehrzahl, also *eccole*."
+
+story:
+  title: La valigia rossa
+  lines:
+    - { it: Giulia è appena arrivata all'aeroporto di Palermo., de: Giulia ist gerade am Flughafen von Palermo angekommen. }
+    - { it: Aspetta la sua valigia rossa., de: Sie wartet auf ihren roten Koffer. }
+    - { it: Eccola! La prende e va in albergo., de: Da ist er! Sie nimmt ihn und fährt ins Hotel. }
+    - { it: "In camera apre la valigia: scarpe da uomo e tre libri di cucina!", de: "Im Zimmer öffnet sie den Koffer: Herrenschuhe und drei Kochbücher!" }
+    - { it: Pronto? Credo di avere la Sua valigia., de: "Hallo? Ich glaube, ich habe Ihren Koffer.", voice: marco }
+    - { it: Si sono incontrati in un bar vicino al mare., de: Sie haben sich in einer Bar am Meer getroffen. }
+    - { it: Lui è un cuoco famoso e ha cucinato per lei., de: Er ist ein berühmter Koch und hat für sie gekocht. }
+    - { it: È stata la cena più buona della vacanza., de: Es war das beste Abendessen des Urlaubs. }
+  questions:
+    - q: Was war in dem Koffer?
+      options:
+        - Herrenschuhe und Kochbücher
+        - Kleider und Postkarten
+        - Nichts
+    - q: Wer hatte Giulias Koffer?
+      options:
+        - Ein Koch
+        - Ein Lehrer
+        - Ihr Bruder
+    - q: Wie ging es aus?
+      options:
+        - Er kochte für sie.
+        - Der Koffer blieb verschwunden.
+        - Sie flog nach Hause.
+
+tell:
+  title: Mein schönster Urlaub
+  task: Erzähl von einem Urlaub, der dir gefallen hat.
+  voice: giulia
+  cues:
+    - { de: Wohin bist du gefahren?, it: "Sono andato / andata a …, in …" }
+    - { de: Was hast du gesehen?, it: "Ho visto …, ho visitato …" }
+    - { de: Was war am schönsten?, it: La cosa più bella è stata … }
+  lines:
+    - { it: L'anno scorso sono andata in Sicilia con mia sorella., de: Letztes Jahr bin ich mit meiner Schwester nach Sizilien gefahren. }
+    - { it: Abbiamo visitato una città antica e ci siamo riposate in spiaggia., de: Wir haben eine antike Stadt besichtigt und uns am Strand ausgeruht. }
+    - { it: La cosa più bella è stata il mare., de: Das Schönste war das Meer. }

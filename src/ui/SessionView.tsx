@@ -12,6 +12,7 @@ import { IntroStep } from './steps/IntroStep'
 import { PairsStep } from './steps/PairsStep'
 import { SpeakStep } from './steps/SpeakStep'
 import { StoryStep } from './steps/StoryStep'
+import { TellStep } from './steps/TellStep'
 import { TilesStep } from './steps/TilesStep'
 import { TypeStep } from './steps/TypeStep'
 
@@ -67,6 +68,8 @@ export function SessionView({ session, onGrade, onQuit, onFinish }: Props) {
         return <DialogStep scene={step.scene} onDone={() => next({})} />
       case 'story':
         return <StoryStep scene={step.scene} onDone={() => next({})} />
+      case 'tell':
+        return <TellStep scene={step.scene} onDone={() => next({})} />
       case 'pairs':
         return <PairsStep items={step.items} graded={step.graded} onDone={next} />
       case 'speak':

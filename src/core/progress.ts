@@ -1,5 +1,5 @@
 import { z } from 'zod'
-import { unitItems, type Unit } from '../content'
+import { unitItems, unitScenes, type Unit } from '../content'
 import { addDays, type Day } from './dates'
 import { MAX_LEVEL, review } from './srs'
 
@@ -23,7 +23,7 @@ export const grade = (progress: Progress, itemId: string, correct: boolean, toda
   cards: { ...progress.cards, [itemId]: review(progress.cards[itemId], correct, today) },
 })
 
-/** Lektionen, Dialoge und Geschichten stehen gemeinsam unter lessons. */
+/** Lektionen, Dialoge, Geschichten und Sprechaufgaben stehen gemeinsam unter lessons. */
 export const finishSession = (progress: Progress, finished: string[], today: Day): Progress => ({
   ...progress,
   days: progress.days.includes(today) ? progress.days : [...progress.days, today],
@@ -39,5 +39,5 @@ export function skipUnit(progress: Progress, unit: Unit, results: Record<string,
     if (results[item.id] === false) cards[item.id] = review(cards[item.id], false, today)
     else cards[item.id] ??= { level: 3, due: addDays(today, 3 + (i % 19)) }
   })
-  return finishSession({ ...progress, cards }, [...unit.lessons, unit.dialog, unit.story].map((l) => l.id), today)
+  return finishSession({ ...progress, cards }, [...unit.lessons, ...unitScenes(unit)].map((l) => l.id), today)
 }

@@ -2,7 +2,7 @@ import { existsSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import audio from '../../content/audio.json'
 import { tokens } from '../core/answer'
-import { sources, unitAudio, unitItems, units } from './index'
+import { sceneLines, sources, unitAudio, unitItems, units, unitScenes } from './index'
 
 const manifest: Record<string, { text: string } | undefined> = audio
 const items = units.flatMap(unitItems)
@@ -39,6 +39,10 @@ describe('Inhalte', () => {
     expect(choices.filter((c) => new Set(c).size !== c.length)).toEqual([])
   })
 
+  it('haben ab Stufe 3 eine Sprechaufgabe', () => {
+    expect(units.filter((u) => u.stage >= 3 && !u.tell).map((u) => u.id)).toEqual([])
+  })
+
   it('verweisen nur auf Regeln, die schon erklärt wurden', () => {
     const known = new Set<string>()
     for (const { rule, sentences } of sources.flatMap((u) => u.lessons)) {
@@ -51,7 +55,7 @@ describe('Inhalte', () => {
   it('haben aktuelle Audiodateien (sonst: npm run audio)', () => {
     const texts = new Map([
       ...items.map((i) => [i.id, i.it] as const),
-      ...units.flatMap((u) => [...u.dialog.turns, ...u.story.lines]).map((l) => [l.audioId, l.it] as const),
+      ...units.flatMap((u) => unitScenes(u).flatMap(sceneLines)).map((l) => [l.audioId, l.it] as const),
     ])
     const ids = units.flatMap(unitAudio)
     expect(ids.filter((id) => manifest[id]?.text !== texts.get(id) || !existsSync(`public/audio/${id}.mp3`))).toEqual([])

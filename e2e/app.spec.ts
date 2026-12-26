@@ -201,8 +201,8 @@ test('alles Nötige liegt für die Nutzung ohne Internet bereit', async ({ page 
   await expect.poll(async () => (await cached()).filter((path) => path.endsWith('.mp3')).length, { timeout: 15_000 }).toBe(clips.length)
 })
 
-test('eigene Aufnahme beim Nachsprechen', async ({ page }) => {
-  await page.addInitScript(() => {
+const fakeMicrophone = (page: Page) =>
+  page.addInitScript(() => {
     const track = { stop: () => document.documentElement.setAttribute('data-mic', 'aus') }
     Object.defineProperty(navigator, 'mediaDevices', { value: { getUserMedia: async () => ({ getTracks: () => [track] }) } })
     class FakeRecorder {
@@ -221,6 +221,9 @@ test('eigene Aufnahme beim Nachsprechen', async ({ page }) => {
     }
     Object.assign(window, { MediaRecorder: FakeRecorder })
   })
+
+test('eigene Aufnahme beim Nachsprechen', async ({ page }) => {
+  await fakeMicrophone(page)
   await page.goto('')
   await button(page, 'Sitzung starten').click()
   while ((await page.locator('h1').textContent()) !== 'Hör zu und sprich nach') await solveStep(page)
@@ -362,4 +365,36 @@ test('freie Übersetzung lässt sich selbst als richtig werten', async ({ page }
   await button(page, 'Prüfen').click()
   await button(page, 'Meine Antwort war auch richtig').click()
   await expect(page.getByText('1 von 1 Wörtern und Sätzen')).toBeVisible()
+})
+
+test('frei erzählen, sich anhören und das Beispiel vergleichen', async ({ page }) => {
+  await fakeMicrophone(page)
+  await seedWith(page, finishedUnit('weekend'))
+  await page.goto('#/einheit/weekend')
+  await page.getByRole('button', { name: /Erzähl selbst/ }).click()
+  const { cues, lines } = units.find((u) => u.id === 'weekend')!.tell!
+
+  await button(page, 'Satzanfänge zeigen').click()
+  await expect(page.getByText(cues[0]!.it)).toBeVisible()
+  await button(page, 'Aufnehmen').click()
+  await expect(button(page, 'Beispiel anhören')).toBeDisabled()
+  await button(page, 'Aufnahme beenden').click()
+  await expect(button(page, 'Meine Aufnahme')).toBeVisible()
+  await button(page, 'Beispiel anhören').click()
+  await expect(page.getByText(lines[0]!.it)).toBeVisible()
+  await button(page, 'Fertig').click()
+  await expect(page.getByText('frei auf Italienisch erzählt')).toBeVisible()
+  await button(page, 'Fertig').click()
+  await expect(page.getByRole('button', { name: /Erzähl selbst geschafft/ })).toBeVisible()
+})
+
+test('frei erzählen geht auch ohne Mikrofon', async ({ page }) => {
+  await page.addInitScript(() => Object.assign(window, { MediaRecorder: undefined }))
+  await seedWith(page, finishedUnit('weekend'))
+  await page.goto('#/einheit/weekend')
+  await page.getByRole('button', { name: /Erzähl selbst/ }).click()
+  await expect(button(page, 'Aufnehmen')).toHaveCount(0)
+  await button(page, 'Beispiel anhören').click()
+  await button(page, 'Fertig').click()
+  await expect(page.getByText('frei auf Italienisch erzählt')).toBeVisible()
 })

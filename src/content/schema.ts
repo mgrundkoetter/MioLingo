@@ -53,20 +53,33 @@ const story = z.strictObject({
   questions: z.array(z.strictObject({ q: text, options: z.array(text).length(3) })).min(2),
 })
 
+/** Freie Sprechaufgabe mit Stichpunkten und Beispielantwort. */
+const tell = z.strictObject({
+  title: text,
+  task: text,
+  voice,
+  cues: z.array(z.strictObject({ de: text, it: text })).min(2),
+  lines: z.array(z.strictObject({ it: text, de: text })).min(2),
+})
+
 export const unitSchema = z.strictObject({
   id,
   title: text,
   subtitle: text,
 
-  /** 1 Auffrischen, 2 Alltag */
+  /** 1 Auffrischen, 2 Alltag, 3 Erzählen, 4 Vertiefen */
   stage: z.number().int().min(1),
   lessons: z.array(lesson).min(1),
   dialog,
   story,
+
+  /** Pflicht ab Stufe 3 */
+  tell: tell.optional(),
 })
 
 export type UnitSource = z.infer<typeof unitSchema>
 export type SentenceSource = z.infer<typeof sentence>
 export type DialogSource = z.infer<typeof dialog>
 export type StorySource = z.infer<typeof story>
+export type TellSource = z.infer<typeof tell>
 export type Rule = z.infer<typeof rule>

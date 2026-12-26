@@ -1,4 +1,4 @@
-import { unitSchema, type DialogSource, type Rule, type SentenceSource, type StorySource, type UnitSource } from './schema'
+import { unitSchema, type DialogSource, type Rule, type SentenceSource, type StorySource, type TellSource, type UnitSource } from './schema'
 
 export type Item = {
   id: string
@@ -20,7 +20,8 @@ export type Line = { audioId: string; it: string; de: string }
 type SceneBase = { id: string; unitId: string; title: string }
 export type Dialog = SceneBase & { kind: 'dialog'; setting: string; turns: Turn[] }
 export type Story = SceneBase & { kind: 'story'; lines: Line[]; questions: StorySource['questions'] }
-export type Scene = Dialog | Story
+export type Tell = SceneBase & { kind: 'tell'; task: string; cues: TellSource['cues']; lines: Line[] }
+export type Scene = Dialog | Story | Tell
 
 export type Unit = {
   id: string
@@ -30,6 +31,7 @@ export type Unit = {
   lessons: Lesson[]
   dialog: Dialog
   story: Story
+  tell?: Tell
 }
 
 const buildDialog = (unitId: string, { title, setting, turns }: DialogSource): Dialog => ({
@@ -54,6 +56,16 @@ const buildStory = (unitId: string, { title, lines, questions }: StorySource): S
   questions,
 })
 
+const buildTell = (unitId: string, { title, task, cues, lines }: TellSource): Tell => ({
+  id: `${unitId}/tell`,
+  kind: 'tell',
+  unitId,
+  title,
+  task,
+  cues,
+  lines: lines.map(({ it, de }, i) => ({ it, de, audioId: `${unitId}.tell-${i + 1}` })),
+})
+
 export function buildUnit(source: UnitSource, rules: Map<string, Rule>): Unit {
   const item = (kind: Item['kind'], raw: SentenceSource): Item => ({
     ...raw,
@@ -76,17 +88,23 @@ export function buildUnit(source: UnitSource, rules: Map<string, Rule>): Unit {
     })),
     dialog: buildDialog(source.id, source.dialog),
     story: buildStory(source.id, source.story),
+    tell: source.tell && buildTell(source.id, source.tell),
   }
 }
 
 export const lessonItems = (lesson: Lesson) => [...lesson.words, ...lesson.sentences]
 export const unitItems = (unit: Unit) => unit.lessons.flatMap(lessonItems)
 
+export const unitScenes = (unit: Unit): Scene[] => [unit.dialog, unit.story, ...(unit.tell ? [unit.tell] : [])]
+
+export const sceneLines = (scene: Scene): Line[] => (scene.kind === 'dialog' ? scene.turns : scene.lines)
+
 /** Alles, was in einer Einheit zu hören ist. */
 export const unitAudio = (unit: Unit) => [
   ...unitItems(unit).map((i) => i.id),
-  ...unit.dialog.turns.map((t) => t.audioId),
-  ...unit.story.lines.map((l) => l.audioId),
+  ...unitScenes(unit)
+    .flatMap(sceneLines)
+    .map((l) => l.audioId),
 ]
 
 const files = import.meta.glob<unknown>('/content/units/*.yaml', { eager: true, import: 'default' })

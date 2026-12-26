@@ -1,0 +1,335 @@
+id: lavoro
+title: Arbeit und Kollegen
+subtitle: Termine, Aufgaben und Absprachen
+stage: 3
+
+lessons:
+  - rule:
+      id: gli-le
+      title: "Ihm und ihr: gli und le"
+      text:
+        - "*Gli* heißt „ihm“, *le* heißt „ihr“. Beide stehen vor dem Verb, wie *mi* und *ti*."
+        - „Ihnen“ für mehrere Personen heißt heute meist auch *gli*.
+      examples:
+        - { it: Gli scrivo., de: Ich schreibe ihm. }
+        - { it: Le scrivo., de: Ich schreibe ihr. }
+        - { it: Gli ho telefonato., de: Ich habe ihn angerufen. }
+      note: "Bei *telefonare* und *chiedere* steht im Italienischen „wem“: *Le telefono*, „ich rufe sie an“."
+    words:
+      - { id: telefonare, it: telefonare, de: anrufen }
+      - { id: il-collega, it: il collega, de: der Kollege }
+      - { id: la-collega, it: la collega, de: die Kollegin }
+      - { id: rispondere, it: rispondere, de: antworten }
+      - { id: il-capo, it: il capo, de: der Chef }
+    sentences:
+      - id: s01
+        it: Le telefono domani.
+        de: Ich rufe sie morgen an.
+        alt: [ Domani le telefono. ]
+        gap: [ Le, Gli, La ]
+        why: "*Telefonare* verlangt „wem“, bei einer Frau also *le*."
+        rule: gli-le
+      - id: s02
+        it: Gli ho scritto ieri.
+        de: Ich habe ihm gestern geschrieben.
+        alt: [ Ieri gli ho scritto. ]
+        gap: [ Gli, Le, Lo ]
+        why: „Ihm“ heißt *gli*.
+        rule: gli-le
+      - id: s03
+        it: Il capo non mi ha risposto.
+        de: Der Chef hat mir nicht geantwortet.
+      - id: s04
+        it: La mia collega è in ufficio.
+        de: Meine Kollegin ist im Büro.
+      - id: s05
+        it: Cosa le hai detto?
+        de: Was hast du ihr gesagt?
+        alt: [ Che cosa le hai detto?, Che le hai detto? ]
+        gap: [ le, gli, la ]
+        why: „Ihr“ heißt *le*.
+        rule: gli-le
+      - id: s06
+        it: Gli piace il suo lavoro.
+        de: Ihm gefällt seine Arbeit.
+        alt: [ Il suo lavoro gli piace. ]
+
+  - rule:
+      id: sapere-conoscere
+      title: Zwei Wörter für kennen und wissen
+      text:
+        - "*Sapere* heißt „wissen“, vor einem Verb auch „können“ im Sinn von gelernt haben."
+        - "*Conoscere* heißt „kennen“ und steht bei Personen und Orten."
+      examples:
+        - { it: So nuotare., de: Ich kann schwimmen. }
+        - { it: Sai dov'è?, de: "Weißt du, wo es ist?" }
+        - { it: Conosco Marco., de: Ich kenne Marco. }
+        - { it: Conosce bene Roma., de: Er kennt Rom gut. }
+      note: "*Posso nuotare* heißt „ich darf“ oder „es ist gerade möglich“. *So nuotare* heißt „ich habe es gelernt“."
+    words:
+      - { id: sapere, it: sapere, de: "wissen, können" }
+      - { id: conoscere, it: conoscere, de: kennen }
+      - { id: il-numero, it: il numero, de: die Nummer }
+      - { id: la-riunione, it: la riunione, de: die Besprechung }
+      - { id: tradurre, it: tradurre, de: übersetzen }
+    sentences:
+      - id: s07
+        it: Conosci il nuovo collega?
+        de: Kennst du den neuen Kollegen?
+        gap: [ Conosci, Sai, Conosco ]
+        why: Bei Personen steht *conoscere*.
+        rule: sapere-conoscere
+      - id: s08
+        it: Non so dov'è la riunione.
+        de: Ich weiß nicht, wo die Besprechung ist.
+        alt: [ Non so dove sia la riunione. ]
+        gap: [ so, conosco, sai ]
+        why: Wissen heißt *sapere*, „ich weiß“ also *so*.
+        rule: sapere-conoscere
+      - id: s09
+        it: Sai parlare inglese?
+        de: Kannst du Englisch sprechen?
+        alt: [ Sai parlare l'inglese? ]
+        gap: [ Sai, Conosci, So ]
+        why: Etwas Gelerntes können heißt *sapere*.
+        rule: sapere-conoscere
+      - id: s10
+        it: Conosco bene questa città.
+        de: Ich kenne diese Stadt gut.
+      - id: s11
+        it: Hai il suo numero?
+        de: Hast du seine Nummer?
+      - id: s12
+        it: Chi sa tradurre questa lettera?
+        de: Wer kann diesen Brief übersetzen?
+
+  - rule:
+      id: perfekt-modal
+      title: Ich musste, ich konnte
+      text:
+        - „Ich musste arbeiten“ heißt *ho dovuto lavorare*. Das zweite Verb bleibt in der Grundform.
+        - Genauso gehen *ho potuto* (ich konnte) und *ho voluto* (ich wollte).
+      examples:
+        - { it: Ho dovuto aspettare., de: Ich musste warten. }
+        - { it: Non ho potuto dormire., de: Ich konnte nicht schlafen. }
+        - { it: Ha voluto pagare lui., de: Er wollte unbedingt bezahlen. }
+      note: Bei Verben mit *essere* sagt man oft *sono dovuto andare*. *Ho dovuto andare* hört man auch.
+    words:
+      - { id: il-progetto, it: il progetto, de: das Projekt }
+      - { id: la-mail, it: la mail, de: die E-Mail }
+      - { id: il-computer, it: il computer, de: der Computer }
+      - { id: lappuntamento, it: l'appuntamento, de: der Termin }
+      - { id: mandare, it: mandare, de: schicken }
+    sentences:
+      - id: s13
+        it: Ho dovuto lavorare fino a tardi.
+        de: Ich musste bis spät arbeiten.
+        gap: [ dovuto, devo, dovere ]
+        why: Nach *ho* steht das Partizip *dovuto*.
+        rule: perfekt-modal
+      - id: s14
+        it: Non abbiamo potuto finire il progetto.
+        de: Wir konnten das Projekt nicht beenden.
+        gap: [ potuto, potere, possiamo ]
+        why: Nach *abbiamo* steht das Partizip *potuto*.
+        rule: perfekt-modal
+      - id: s15
+        it: Ho mandato la mail stamattina.
+        de: Ich habe die E-Mail heute Morgen geschickt.
+        alt: [ Stamattina ho mandato la mail., Ho mandato l'e-mail stamattina., Stamattina ho mandato l'e-mail. ]
+      - id: s16
+        it: Il computer non funziona.
+        de: Der Computer funktioniert nicht.
+      - id: s17
+        it: Ha dovuto spostare l'appuntamento.
+        de: Sie musste den Termin verschieben.
+        gap: [ Ha, È, Ho ]
+        why: „Sie hat“ heißt *ha*.
+        rule: perfekt-modal
+      - id: s18
+        it: Ho un appuntamento alle tre.
+        de: Ich habe um drei einen Termin.
+        alt: [ Alle tre ho un appuntamento. ]
+
+  - rule:
+      id: relativ-che
+      title: "Der Mann, der …: che"
+      text:
+        - "*Che* verbindet zwei Sätze und steht für „der, die, das, den“. Es ändert sich nie."
+        - Anders als im Deutschen bleibt das Verb an seinem Platz, und meist steht kein Komma.
+      examples:
+        - { it: il collega che lavora con me, de: "der Kollege, der mit mir arbeitet" }
+        - { it: la mail che ho scritto, de: "die E-Mail, die ich geschrieben habe" }
+        - { it: le persone che conosco, de: "die Leute, die ich kenne" }
+      note: Im Deutschen darf man „die ich kenne“ nicht kürzen, im Italienischen das *che* auch nicht.
+    words:
+      - { id: la-persona, it: la persona, de: die Person }
+      - { id: lazienda, it: l'azienda, de: die Firma }
+      - { id: guadagnare, it: guadagnare, de: verdienen }
+      - { id: interessante, it: interessante, de: interessant }
+      - { id: il-documento, it: il documento, de: das Dokument }
+    sentences:
+      - id: s19
+        it: È una persona che lavora molto.
+        de: Es ist eine Person, die viel arbeitet.
+        alt: [ È una persona che lavora tanto. ]
+        gap: [ che, chi, cosa ]
+        why: „Die“ als Verbindung heißt *che*. *Chi* fragt nur „wer“.
+        rule: relativ-che
+      - id: s20
+        it: Dov'è il documento che hai scritto?
+        de: Wo ist das Dokument, das du geschrieben hast?
+        gap: [ che, chi, quale ]
+        why: „Das“ als Verbindung heißt *che*.
+        rule: relativ-che
+      - id: s21
+        it: Ho un lavoro che mi piace.
+        de: Ich habe eine Arbeit, die mir gefällt.
+      - id: s22
+        it: L'azienda è molto interessante.
+        de: Die Firma ist sehr interessant.
+      - id: s23
+        it: Conosco la collega che parla tedesco.
+        de: Ich kenne die Kollegin, die Deutsch spricht.
+        alt: [ Conosco la collega che parla il tedesco. ]
+        gap: [ che, chi, la ]
+        why: „Die“ als Verbindung heißt *che*.
+        rule: relativ-che
+      - id: s24
+        it: Quanto guadagni al mese?
+        de: Wie viel verdienst du im Monat?
+
+  - rule:
+      id: verbinden
+      title: Weil, also, aber
+      text:
+        - "*Perché* heißt „warum“ und auch „weil“. *Quindi* heißt „also“, *però* heißt „aber“."
+        - Das Verb bleibt nach allen dreien an seinem normalen Platz.
+      examples:
+        - { it: Resto a casa perché sono stanco., de: "Ich bleibe zu Hause, weil ich müde bin." }
+        - { it: "È tardi, quindi vado.", de: "Es ist spät, also gehe ich." }
+        - { it: "È caro, però è bello.", de: "Es ist teuer, aber schön." }
+      note: "*Ma* und *però* heißen beide „aber“. *Però* betont den Gegensatz etwas mehr."
+    words:
+      - { id: perche, it: perché, de: "weil, warum" }
+      - { id: quindi, it: quindi, de: "also, deshalb" }
+      - { id: pero, it: però, de: "aber, jedoch" }
+      - { id: cambiare, it: cambiare, de: "wechseln, ändern" }
+      - { id: occupato, it: occupato, de: "beschäftigt, besetzt" }
+    sentences:
+      - id: s25
+        it: Non vengo perché devo lavorare.
+        de: Ich komme nicht, weil ich arbeiten muss.
+        gap: [ perché, quindi, però ]
+        why: „Weil“ heißt *perché*.
+        rule: verbinden
+      - id: s26
+        it: È occupata, quindi la chiamo dopo.
+        de: Sie ist beschäftigt, also rufe ich sie später an.
+        alt: [ "È occupata, quindi le telefono dopo.", "È occupata, quindi la chiamo più tardi." ]
+        gap: [ quindi, perché, però ]
+        why: Es folgt daraus, also *quindi*.
+        rule: verbinden
+      - id: s27
+        it: Il lavoro è difficile, però mi piace.
+        de: Die Arbeit ist schwierig, aber sie gefällt mir.
+        alt: [ "Il lavoro è difficile, ma mi piace." ]
+        gap: [ però, perché, quindi ]
+        why: Ein Gegensatz, also *però*.
+        rule: verbinden
+      - id: s28
+        it: Vorrei cambiare lavoro.
+        de: Ich würde gern die Arbeit wechseln.
+      - id: s29
+        it: Perché hai cambiato idea?
+        de: Warum hast du deine Meinung geändert?
+      - id: s30
+        it: Il capo è occupato fino alle cinque.
+        de: Der Chef ist bis fünf beschäftigt.
+
+dialog:
+  title: Der verschobene Termin
+  setting: Marco ist dein Kollege. Er sucht dich vor der Besprechung.
+  partner: marco
+  turns:
+    - it: Ciao, sai dov'è la riunione?
+      de: Hallo, weißt du, wo die Besprechung ist?
+    - options:
+        - No, mi dispiace, non lo so.
+        - No, mi dispiace, non lo conosco.
+        - No, mi dispiace, non lo compro.
+      de: Nein, tut mir leid, das weiß ich nicht.
+      why: „Ich weiß es nicht“ heißt *non lo so*.
+    - it: Hai chiesto a Giulia?
+      de: Hast du Giulia gefragt?
+    - options:
+        - Le ho scritto, però non mi ha risposto.
+        - Le ho mangiate, però sono fredde.
+        - Le ho perse, quindi non ho le chiavi.
+      de: Ich habe ihr geschrieben, aber sie hat mir nicht geantwortet.
+      why: "*Le* heißt hier „ihr“, also Giulia."
+    - it: Strano. Ah, ecco un messaggio del capo!
+      de: Seltsam. Ah, da ist eine Nachricht vom Chef!
+    - options:
+        - Cosa ha scritto?
+        - Quanto costa?
+        - Dove abita?
+      de: Was hat er geschrieben?
+      why: Du möchtest wissen, was in der Nachricht steht.
+    - it: Ha dovuto spostare la riunione a domani.
+      de: Er musste die Besprechung auf morgen verschieben.
+    - options:
+        - Quindi adesso siamo liberi!
+        - Quindi adesso è domenica!
+        - Quindi adesso ho trent'anni!
+      de: Also haben wir jetzt frei!
+      why: Wenn die Besprechung ausfällt, habt ihr Zeit.
+    - it: Esatto. Conosci il bar nuovo in piazza?
+      de: Genau. Kennst du die neue Bar am Platz?
+    - options:
+        - No, ma ci vengo volentieri.
+        - No, ma le scrivo volentieri.
+        - No, ma lo mangio volentieri.
+      de: Nein, aber ich komme gern mit dorthin.
+      why: "*Ci* steht für den Ort, die Bar."
+
+story:
+  title: Il primo giorno
+  lines:
+    - { it: Oggi è il primo giorno di Anna in una nuova azienda., de: Heute ist Annas erster Tag in einer neuen Firma. }
+    - { it: Al bar davanti all'ufficio incontra un signore gentile., de: In der Bar vor dem Büro trifft sie einen netten Herrn. }
+    - { it: "Sono nervosa, perché non conosco nessuno.", de: "Ich bin nervös, weil ich niemanden kenne." }
+    - { it: Com'è il capo?, de: Wie ist der Chef?, voice: marco }
+    - { it: "Non lo so, però dicono che è molto difficile.", de: "Ich weiß es nicht, aber man sagt, dass er sehr schwierig ist." }
+    - { it: Il signore ride e le paga il caffè., de: Der Herr lacht und bezahlt ihr den Kaffee. }
+    - { it: Alle nove Anna entra nella stanza della riunione., de: Um neun betritt Anna den Besprechungsraum. }
+    - { it: "Buongiorno, Anna. Sono io il capo difficile!", de: "Guten Morgen, Anna. Ich bin der schwierige Chef!", voice: marco }
+  questions:
+    - q: Warum ist Anna nervös?
+      options:
+        - Sie kennt niemanden.
+        - Sie ist zu spät.
+        - Sie hat ihren Computer vergessen.
+    - q: Was macht der Herr in der Bar?
+      options:
+        - Er bezahlt ihren Kaffee.
+        - Er erzählt von seiner Familie.
+        - Er gibt ihr seine Nummer.
+    - q: Wer ist er?
+      options:
+        - Der Chef
+        - Der Kellner
+        - Ein Kunde
+
+tell:
+  title: Meine Arbeit
+  task: Erzähl von deiner Arbeit und von einem anstrengenden Tag.
+  voice: marco
+  cues:
+    - { de: Was machst du beruflich?, it: "Lavoro in …, sono …" }
+    - { de: Was gefällt dir daran?, it: Mi piace perché … }
+    - { de: Was musstest du neulich tun?, it: Ieri ho dovuto … }
+  lines:
+    - { it: Lavoro in un'azienda che vende computer., de: "Ich arbeite in einer Firma, die Computer verkauft." }
+    - { it: Il lavoro mi piace perché i colleghi sono simpatici., de: "Die Arbeit gefällt mir, weil die Kollegen nett sind." }
+    - { it: Ieri però ho dovuto lavorare fino a tardi., de: Gestern musste ich aber bis spät arbeiten. }

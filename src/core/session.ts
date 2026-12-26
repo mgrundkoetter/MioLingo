@@ -1,4 +1,4 @@
-import { lessonItems, unitItems, type Dialog, type Item, type Lesson, type Scene, type Story, type Unit } from '../content'
+import { lessonItems, unitItems, unitScenes, type Dialog, type Item, type Lesson, type Scene, type Story, type Tell, type Unit } from '../content'
 import { tokens } from './answer'
 import type { Rule } from '../content/schema'
 import type { Day } from './dates'
@@ -16,6 +16,7 @@ export type Step =
   | { type: 'speak'; item: Item; recall: boolean }
   | { type: 'dialog'; scene: Dialog }
   | { type: 'story'; scene: Story }
+  | { type: 'tell'; scene: Tell }
 
 export type SessionMode =
   | { kind: 'daily' }
@@ -57,16 +58,19 @@ export function unitsToKeep(units: Unit[], progress: Progress): Unit[] {
 export const nextLesson = (units: Unit[], progress: Progress): Lesson | undefined =>
   units.flatMap((u) => u.lessons).find((l) => !progress.lessons[l.id])
 
-/** Der Dialog kommt nach der dritten Lektion einer Einheit, die Geschichte nach der letzten. */
+/** Der Dialog kommt nach der dritten Lektion einer Einheit, alles andere nach der letzten. */
 export function openScenes(unit: Unit, progress: Progress): Scene[] {
   const done = unit.lessons.filter((l) => progress.lessons[l.id]).length
-  return [...(done >= 3 ? [unit.dialog] : []), ...(done === unit.lessons.length ? [unit.story] : [])]
+  return unitScenes(unit).filter((s) => done >= (s.kind === 'dialog' ? 3 : unit.lessons.length))
 }
 
 export const nextScene = (units: Unit[], progress: Progress): Scene | undefined =>
   units.flatMap((u) => openScenes(u, progress)).find((s) => !progress.lessons[s.id])
 
-const sceneStep = (scene: Scene): Step => (scene.kind === 'dialog' ? { type: 'dialog', scene } : { type: 'story', scene })
+function sceneStep(scene: Scene): Step {
+  if (scene.kind === 'dialog') return { type: 'dialog', scene }
+  return scene.kind === 'story' ? { type: 'story', scene } : { type: 'tell', scene }
+}
 
 /** Kleinschreibung am Satzanfang, damit die Kachel nicht verrät, wo sie hingehört. */
 function answerTiles(item: Item): string[] {
@@ -148,7 +152,7 @@ export function buildSession(units: Unit[], progress: Progress, today: Day, mode
     return { steps: test ? testSteps(test, rng) : [], test }
   }
   if (mode.kind === 'scene') {
-    const scene = units.flatMap((u): Scene[] => [u.dialog, u.story]).find((s) => s.id === mode.sceneId)
+    const scene = units.flatMap(unitScenes).find((s) => s.id === mode.sceneId)
     return { steps: scene ? [sceneStep(scene)] : [], scene }
   }
 

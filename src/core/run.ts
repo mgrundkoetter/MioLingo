@@ -1,3 +1,4 @@
+import { sceneLines } from '../content'
 import type { Step } from './session'
 
 /** Laufende Sitzung: falsch beantwortete Schritte wandern ans Ende, außer im Test. */
@@ -16,9 +17,9 @@ export function stepAudio(step: Step): string[] {
     case 'pairs':
       return step.items.map((i) => i.id)
     case 'dialog':
-      return step.scene.turns.map((t) => t.audioId)
     case 'story':
-      return step.scene.lines.map((l) => l.audioId)
+    case 'tell':
+      return sceneLines(step.scene).map((l) => l.audioId)
     default:
       return [step.item.id]
   }

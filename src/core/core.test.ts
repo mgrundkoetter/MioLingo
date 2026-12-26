@@ -189,6 +189,11 @@ describe('buildSession', () => {
     expect(types(build(after(3), { kind: 'daily' }).steps).at(-1)).toBe('dialog')
     expect(types(build(finishSession(after(3), [unit!.dialog.id], today), { kind: 'daily' }).steps)).not.toContain('dialog')
   })
+  it('bietet ab Stufe 3 am Ende auch die Sprechaufgabe an', () => {
+    const unit = units.find((u) => u.stage === 3)!
+    const done = finishSession(emptyProgress(), unit.lessons.map((l) => l.id), today)
+    expect(openScenes(unit, done).map((s) => s.kind)).toEqual(['dialog', 'story', 'tell'])
+  })
   it('prüft beim Überspringen Wörter und Sätze der Einheit', () => {
     const { steps, test } = build(emptyProgress(), { kind: 'test', unitId: 'famiglia' })
     expect(test?.id).toBe('famiglia')

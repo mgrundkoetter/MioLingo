@@ -1,0 +1,351 @@
+id: weekend
+title: Das Wochenende
+subtitle: Erzählen, was du gemacht hast
+stage: 3
+
+lessons:
+  - rule:
+      id: perfekt-avere
+      title: "Vergangenes erzählen: ho mangiato"
+      text:
+        - "Was vorbei ist, erzählst du fast wie im Deutschen: *ho* plus Partizip. „Ich habe gegessen“ heißt *ho mangiato*."
+        - Bei Verben auf -are endet das Partizip auf -ato. Anders als im Deutschen steht es direkt hinter *ho*.
+      examples:
+        - { it: ho parlato, de: ich habe gesprochen }
+        - { it: hai mangiato, de: du hast gegessen }
+        - { it: ha cucinato, de: "er, sie hat gekocht" }
+        - { it: abbiamo giocato, de: wir haben gespielt }
+      note: "Es gibt keinen zweiten Teil am Satzende: *Ho mangiato una pizza*, wörtlich „ich habe gegessen eine Pizza“."
+    words:
+      - { id: incontrare, it: incontrare, de: treffen }
+      - { id: il-fine-settimana, it: il fine settimana, de: das Wochenende }
+      - { id: la-festa, it: la festa, de: die Party }
+      - { id: il-ristorante, it: il ristorante, de: das Restaurant }
+      - { id: ieri-sera, it: ieri sera, de: gestern Abend }
+    sentences:
+      - id: s01
+        it: Ho mangiato una pizza.
+        de: Ich habe eine Pizza gegessen.
+        gap: [ mangiato, mangiare, mangio ]
+        why: Nach *ho* steht das Partizip auf -ato.
+        rule: perfekt-avere
+      - id: s02
+        it: Ieri sera abbiamo cucinato insieme.
+        de: Gestern Abend haben wir zusammen gekocht.
+        alt: [ Abbiamo cucinato insieme ieri sera., Ieri sera abbiamo cucinato assieme. ]
+        gap: [ abbiamo, avete, hanno ]
+        why: „Wir haben“ heißt *abbiamo*.
+        rule: perfekt-avere
+      - id: s03
+        it: Cosa hai comprato?
+        de: Was hast du gekauft?
+        alt: [ Che cosa hai comprato?, Cos'hai comprato?, Che hai comprato? ]
+        gap: [ hai, ho, ha ]
+        why: „Du hast“ heißt *hai*.
+        rule: perfekt-avere
+      - id: s04
+        it: Ho incontrato un vecchio amico.
+        de: Ich habe einen alten Freund getroffen.
+        gap: [ incontrato, incontrare, incontra ]
+        why: Nach *ho* steht das Partizip auf -ato.
+        rule: perfekt-avere
+      - id: s05
+        it: La festa è sabato sera.
+        de: Die Party ist am Samstagabend.
+      - id: s06
+        it: Hanno giocato a calcio tutto il giorno.
+        de: Sie haben den ganzen Tag Fußball gespielt.
+        alt: [ Hanno giocato a calcio per tutto il giorno., Tutto il giorno hanno giocato a calcio. ]
+
+  - rule:
+      id: perfekt-ere-ire
+      title: Partizip auf -uto und -ito
+      text:
+        - Verben auf -ere bilden das Partizip meist mit -uto, Verben auf -ire mit -ito. Der Vokal der Grundform hilft dir also wieder.
+        - Das *ho* davor bleibt gleich.
+      examples:
+        - { it: "vendere: venduto", de: "verkaufen: verkauft" }
+        - { it: "ricevere: ricevuto", de: "bekommen: bekommen" }
+        - { it: "dormire: dormito", de: "schlafen: geschlafen" }
+        - { it: "finire: finito", de: "beenden: beendet" }
+      note: -are wird zu -ato, -ere zu -uto, -ire zu -ito.
+    words:
+      - { id: vendere, it: vendere, de: verkaufen }
+      - { id: ricevere, it: ricevere, de: bekommen }
+      - { id: il-regalo, it: il regalo, de: das Geschenk }
+      - { id: il-messaggio, it: il messaggio, de: die Nachricht }
+      - { id: bene, it: bene, de: gut }
+    sentences:
+      - id: s07
+        it: Hai dormito bene?
+        de: Hast du gut geschlafen?
+        gap: [ dormito, dormuto, dormato ]
+        why: "*Dormire* endet auf -ire, also *dormito*."
+        rule: perfekt-ere-ire
+      - id: s08
+        it: Ho ricevuto un regalo.
+        de: Ich habe ein Geschenk bekommen.
+        gap: [ ricevuto, ricevito, ricevato ]
+        why: "*Ricevere* endet auf -ere, also *ricevuto*."
+        rule: perfekt-ere-ire
+      - id: s09
+        it: Paolo ha venduto la macchina.
+        de: Paolo hat das Auto verkauft.
+        alt: [ Paolo ha venduto la sua macchina., Paolo ha venduto l'auto. ]
+        gap: [ venduto, vendito, vendato ]
+        why: "*Vendere* endet auf -ere, also *venduto*."
+        rule: perfekt-ere-ire
+      - id: s10
+        it: Abbiamo finito il lavoro.
+        de: Wir haben die Arbeit beendet.
+      - id: s11
+        it: Non ho ricevuto il tuo messaggio.
+        de: Ich habe deine Nachricht nicht bekommen.
+      - id: s12
+        it: Avete sentito la musica?
+        de: Habt ihr die Musik gehört?
+
+  - rule:
+      id: perfekt-unregelmaessig
+      title: "Kurze Partizipien: fatto, visto"
+      text:
+        - Einige häufige Verben haben ein eigenes, kurzes Partizip. Du lernst sie am besten wie Vokabeln.
+        - "Im Deutschen ist es genauso: „nehmen, genommen“ folgt auch keiner einfachen Regel."
+      examples:
+        - { it: "fare: fatto", de: "machen: gemacht" }
+        - { it: "vedere: visto", de: "sehen: gesehen" }
+        - { it: "prendere: preso", de: "nehmen: genommen" }
+        - { it: "leggere: letto", de: "lesen: gelesen" }
+        - { it: "scrivere: scritto", de: "schreiben: geschrieben" }
+        - { it: "bere: bevuto", de: "trinken: getrunken" }
+    words:
+      - { id: la-torta, it: la torta, de: der Kuchen }
+      - { id: la-lettera, it: la lettera, de: der Brief }
+      - { id: lo-spettacolo, it: lo spettacolo, de: die Vorstellung }
+      - { id: lautobus, it: l'autobus, de: der Bus }
+      - { id: divertente, it: divertente, de: "lustig, unterhaltsam" }
+    sentences:
+      - id: s13
+        it: Cosa hai fatto ieri?
+        de: Was hast du gestern gemacht?
+        alt: [ Che cosa hai fatto ieri?, Ieri cosa hai fatto?, Cos'hai fatto ieri?, Che hai fatto ieri? ]
+        gap: [ fatto, fare, faciuto ]
+        why: Das Partizip von *fare* heißt *fatto*.
+        rule: perfekt-unregelmaessig
+      - id: s14
+        it: Abbiamo visto un film divertente.
+        de: Wir haben einen lustigen Film gesehen.
+        gap: [ visto, vediuto, vedere ]
+        why: Das Partizip von *vedere* heißt *visto*.
+        rule: perfekt-unregelmaessig
+      - id: s15
+        it: Ho preso l'autobus.
+        de: Ich habe den Bus genommen.
+        gap: [ preso, prenduto, prendo ]
+        why: Das Partizip von *prendere* heißt *preso*.
+        rule: perfekt-unregelmaessig
+      - id: s16
+        it: Mia nonna ha scritto una lettera.
+        de: Meine Oma hat einen Brief geschrieben.
+      - id: s17
+        it: Hai letto questo libro?
+        de: Hast du dieses Buch gelesen?
+        gap: [ letto, leggiuto, leggi ]
+        why: Das Partizip von *leggere* heißt *letto*.
+        rule: perfekt-unregelmaessig
+      - id: s18
+        it: Chi ha fatto la torta?
+        de: Wer hat den Kuchen gemacht?
+
+  - rule:
+      id: perfekt-essere
+      title: "Ich bin gegangen: sono andato"
+      text:
+        - Bei *andare, venire, uscire, arrivare, partire* und *restare* steht *sono* statt *ho*, ähnlich wie „ich bin gegangen“.
+        - "Dann richtet sich das Ende des Partizips nach der Person: Ein Mann sagt *sono andato*, eine Frau *sono andata*."
+      examples:
+        - { it: Marco è andato., de: Marco ist gegangen. }
+        - { it: Lucia è andata., de: Lucia ist gegangen. }
+        - { it: Siamo andati., de: Wir sind gegangen. }
+        - { it: Le ragazze sono andate., de: Die Mädchen sind gegangen. }
+      note: Bei gemischten Gruppen steht -i, nur bei reinen Frauengruppen -e.
+    words:
+      - { id: il-centro, it: il centro, de: das Zentrum }
+      - { id: il-teatro, it: il teatro, de: das Theater }
+      - { id: la-ragazza, it: la ragazza, de: das Mädchen }
+      - { id: il-ragazzo, it: il ragazzo, de: der Junge }
+      - { id: tornare, it: tornare, de: zurückkommen }
+    sentences:
+      - id: s19
+        it: Lucia è andata al mare.
+        de: Lucia ist ans Meer gefahren.
+        gap: [ andata, andato, andate ]
+        why: Lucia ist eine Frau, also *andata*.
+        rule: perfekt-essere
+      - id: s20
+        it: Sono andato a teatro.
+        de: Ich bin ins Theater gegangen.
+        alt: [ Sono andata a teatro., Sono andato al teatro., Sono andata al teatro. ]
+        gap: [ Sono, Ho, Sto ]
+        why: "*Andare* bildet die Vergangenheit mit *essere*, also *sono*."
+        rule: perfekt-essere
+      - id: s21
+        it: I ragazzi sono usciti ieri sera.
+        de: Die Jungen sind gestern Abend ausgegangen.
+        alt: [ Ieri sera i ragazzi sono usciti. ]
+        gap: [ usciti, uscito, uscite ]
+        why: Die Jungen sind mehrere, also *usciti*.
+        rule: perfekt-essere
+      - id: s22
+        it: Marco è tornato tardi.
+        de: Marco ist spät zurückgekommen.
+        gap: [ tornato, tornata, tornati ]
+        why: Marco ist ein Mann, also *tornato*.
+        rule: perfekt-essere
+      - id: s23
+        it: Siamo restati a casa.
+        de: Wir sind zu Hause geblieben.
+        alt: [ Siamo rimasti a casa., Siamo restate a casa., Siamo rimaste a casa. ]
+      - id: s24
+        it: Il teatro è in centro.
+        de: Das Theater ist im Zentrum.
+
+  - rule:
+      id: wann-war-das
+      title: Gestern, letzte Woche, vor zwei Tagen
+      text:
+        - "*Fa* heißt „vor“ und steht hinter der Zeitangabe: *due giorni fa*, wörtlich „zwei Tage es macht“."
+        - "*Scorso* heißt „letzter“ und passt sich an: *sabato scorso, la settimana scorsa*."
+      examples:
+        - { it: due giorni fa, de: vor zwei Tagen }
+        - { it: un anno fa, de: vor einem Jahr }
+        - { it: il mese scorso, de: letzten Monat }
+        - { it: la settimana scorsa, de: letzte Woche }
+      note: "*Prima di* heißt auch „vor“, aber nur bei Ereignissen: *prima della cena*."
+    words:
+      - { id: scorso, it: scorso, de: "letzter, vergangener" }
+      - { id: fa, it: fa, de: vor (Zeit) }
+      - { id: lanno, it: l'anno, de: das Jahr }
+      - { id: laltro-ieri, it: l'altro ieri, de: vorgestern }
+      - { id: stamattina, it: stamattina, de: heute Morgen }
+    sentences:
+      - id: s25
+        it: Sono arrivato due giorni fa.
+        de: Ich bin vor zwei Tagen angekommen.
+        alt: [ Sono arrivata due giorni fa., Due giorni fa sono arrivato., Due giorni fa sono arrivata. ]
+        gap: [ fa, prima, scorso ]
+        why: „Vor“ bei einer Zeitspanne heißt *fa* und steht dahinter.
+        rule: wann-war-das
+      - id: s26
+        it: La settimana scorsa ho lavorato molto.
+        de: Letzte Woche habe ich viel gearbeitet.
+        alt: [ Ho lavorato molto la settimana scorsa., La scorsa settimana ho lavorato molto., Ho lavorato molto la scorsa settimana. ]
+        gap: [ scorsa, scorso, fa ]
+        why: "*Settimana* ist weiblich, also *scorsa*."
+        rule: wann-war-das
+      - id: s27
+        it: Stamattina ho fatto colazione al bar.
+        de: Heute Morgen habe ich in der Bar gefrühstückt.
+        alt: [ Ho fatto colazione al bar stamattina., Questa mattina ho fatto colazione al bar. ]
+      - id: s28
+        it: L'altro ieri ha piovuto.
+        de: Vorgestern hat es geregnet.
+        alt: [ L'altro ieri è piovuto., Ha piovuto l'altro ieri. ]
+      - id: s29
+        it: Un anno fa abbiamo comprato la casa.
+        de: Vor einem Jahr haben wir das Haus gekauft.
+        alt: [ Abbiamo comprato la casa un anno fa. ]
+      - id: s30
+        it: Il mese scorso siamo andati a Napoli.
+        de: Letzten Monat sind wir nach Neapel gefahren.
+        alt: [ Siamo andati a Napoli il mese scorso., Lo scorso mese siamo andati a Napoli., Il mese scorso siamo andate a Napoli. ]
+        gap: [ scorso, scorsa, fa ]
+        why: "*Mese* ist männlich, also *scorso*."
+        rule: wann-war-das
+
+dialog:
+  title: Montagmorgen
+  setting: Giulia trifft dich am Montag im Büro und ist neugierig.
+  partner: giulia
+  turns:
+    - it: Buongiorno! Com'è andato il fine settimana?
+      de: Guten Morgen! Wie war das Wochenende?
+    - options:
+        - Bene, grazie! Ho visto un bel film.
+        - Bene, grazie! Vorrei un bel film.
+        - Bene, grazie! Domani è lunedì.
+      de: Gut, danke! Ich habe einen schönen Film gesehen.
+      why: Sie fragt nach etwas Vergangenem, also antwortest du mit *ho visto*.
+    - it: Ah, al cinema? Con chi?
+      de: Ah, im Kino? Mit wem?
+    - options:
+        - Con due amici.
+        - Con due biglietti.
+        - Con due euro.
+      de: Mit zwei Freunden.
+      why: "*Con chi* fragt nach Personen."
+    - it: E dopo cosa avete fatto?
+      de: Und was habt ihr danach gemacht?
+    - options:
+        - Abbiamo mangiato una pizza in centro.
+        - Abbiamo due biglietti per il treno.
+        - Abbiamo un ufficio in centro.
+      de: Wir haben im Zentrum eine Pizza gegessen.
+      why: "*Cosa avete fatto* fragt nach einer Handlung."
+    - it: Che bello! Io sono restata a casa. Ho dormito tutto il giorno.
+      de: Wie schön! Ich bin zu Hause geblieben. Ich habe den ganzen Tag geschlafen.
+    - options:
+        - Anche quello è un bel fine settimana!
+        - Anche quello è un bel vestito!
+        - Anche quello è un bel regalo!
+      de: Auch das ist ein schönes Wochenende!
+      why: Ihr sprecht über das Wochenende.
+    - it: Hai ragione. Allora, buon lavoro!
+      de: Du hast recht. Also, gutes Arbeiten!
+    - options:
+        - Grazie, anche a te!
+        - Grazie, due giorni fa!
+        - Grazie, sono le nove!
+      de: Danke, dir auch!
+      why: Einen guten Wunsch gibst du mit *anche a te* zurück.
+
+story:
+  title: La festa sbagliata
+  lines:
+    - { it: Sabato scorso Paolo ha ricevuto un messaggio., de: Letzten Samstag hat Paolo eine Nachricht bekommen. }
+    - { it: "Festa a casa mia, alle nove. Porta una torta!", de: "Party bei mir zu Hause, um neun. Bring einen Kuchen mit!", voice: giulia }
+    - { it: Paolo ha comprato una bella torta ed è uscito., de: Paolo hat einen schönen Kuchen gekauft und ist ausgegangen. }
+    - { it: Alle nove è arrivato e ha suonato alla porta., de: Um neun ist er angekommen und hat an der Tür geklingelt. }
+    - { it: Buonasera! Dov'è la festa?, de: Guten Abend! Wo ist die Party?, voice: marco }
+    - { it: La festa? Ma la festa è domenica!, de: Die Party? Aber die Party ist am Sonntag! }
+    - { it: "Allora hanno mangiato la torta insieme, in due.", de: "Da haben sie den Kuchen zusammen gegessen, zu zweit." }
+    - { it: Domenica Paolo è tornato con un'altra torta., de: Am Sonntag ist Paolo mit einem anderen Kuchen zurückgekommen. }
+  questions:
+    - q: Was sollte Paolo mitbringen?
+      options:
+        - Einen Kuchen
+        - Eine Flasche Wein
+        - Musik
+    - q: Was war das Problem?
+      options:
+        - Er kam einen Tag zu früh.
+        - Er hatte die falsche Adresse.
+        - Er kam zu spät.
+    - q: Was machten die beiden mit dem Kuchen?
+      options:
+        - Sie aßen ihn zusammen.
+        - Sie warfen ihn weg.
+        - Sie stellten ihn in den Kühlschrank.
+
+tell:
+  title: Mein Wochenende
+  task: Erzähl von deinem letzten Wochenende.
+  voice: marco
+  cues:
+    - { de: Wo warst du?, it: Sono andato / andata … }
+    - { de: Was hast du gemacht?, it: "Ho fatto …, ho visto …" }
+    - { de: Mit wem warst du zusammen?, it: Ho incontrato … }
+  lines:
+    - { it: Sabato sono andato in centro e ho incontrato un amico., de: Am Samstag bin ich ins Zentrum gegangen und habe einen Freund getroffen. }
+    - { it: Abbiamo mangiato una pizza e poi abbiamo visto un film., de: Wir haben eine Pizza gegessen und dann einen Film gesehen. }
+    - { it: Domenica sono restato a casa e ho dormito molto., de: Am Sonntag bin ich zu Hause geblieben und habe viel geschlafen. }
