@@ -5,11 +5,10 @@ MioLingo hilft dir, jeden Tag ein bisschen Italienisch zu üben. Die App ist fü
 **[MioLingo öffnen](https://mgrundkoetter.github.io/MioLingo/)**
 
 <p>
-  <img src="docs/start.png" width="19%" alt="Startseite mit der nächsten Lektion und dem Knopf „Sitzung starten“">
-  <img src="docs/regel.png" width="19%" alt="Kurze Erklärung zu questo und quello mit Beispielen">
-  <img src="docs/satz.png" width="19%" alt="Übung: einen Satz aus Wörtern zusammensetzen">
-  <img src="docs/dialog.png" width="19%" alt="Dialog in einer Bar mit drei möglichen Antworten">
-  <img src="docs/bild.png" width="19%" alt="Bild von Burano, dem noch vier Fliesen fehlen">
+  <img src="docs/start.png" width="24%" alt="Startseite mit der nächsten Lektion und dem Knopf „Sitzung starten“">
+  <img src="docs/regel.png" width="24%" alt="Kurze Erklärung zu questo und quello mit Beispielen">
+  <img src="docs/satz.png" width="24%" alt="Übung: ein Wort wird an seine Stelle im Satz gezogen">
+  <img src="docs/dialog.png" width="24%" alt="Dialog in einer Bar mit drei möglichen Antworten">
 </p>
 
 ## So lernst du
@@ -23,7 +22,17 @@ Tippe auf „Sitzung starten“, den Rest stellt die App zusammen. Zuerst kommen
 - **Dialoge und Geschichten:** In jeder Einheit führst du ein kleines Gespräch und hörst eine Geschichte.
 - **Erzähl selbst:** Ab Stufe 3 erzählst du frei, zum Beispiel von deinem Wochenende. Stichpunkte helfen dir, danach hörst du ein Beispiel.
 
-Mit jeder Lektion legst du vier Fliesen eines Bilds, zum Beispiel vom Kolosseum, von der Amalfiküste oder von Sizilien. Dialog und Geschichte machen es fertig. Jede Einheit hat ihr eigenes Bild. Wenn du mal einen Tag auslässt, geht deine Serie nicht verloren.
+## Deine Bilder
+
+Zu jeder Einheit gehört ein Bild aus Italien, zum Beispiel das Kolosseum, die Amalfiküste oder Sizilien. Jede Lektion deckt vier Fliesen davon auf. Mit Dialog und Geschichte wird das Bild fertig.
+
+<p>
+  <img src="docs/bild.png" width="24%" alt="Einheit „Familie“, vom Bild mit bunten Häusern sind 18 von 24 Fliesen aufgedeckt">
+  <img src="docs/fertig.png" width="24%" alt="Abschluss einer Sitzung mit dem fertigen Bild der Amalfiküste">
+  <img src="docs/bilder.png" width="24%" alt="Startseite mit fertigen und angefangenen Bildern">
+</p>
+
+Wenn du mal einen Tag auslässt, geht deine Serie nicht verloren.
 
 ## Inhalte
 
