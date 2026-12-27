@@ -2,7 +2,7 @@ import { existsSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import audio from '../../content/audio.json'
 import { tokens } from '../core/answer'
-import { sceneLines, sources, unitAudio, unitItems, units, unitScenes } from './index'
+import { examAudio, exams, sceneLines, sources, unitAudio, unitItems, units, unitScenes, unitWords } from './index'
 
 const manifest: Record<string, { text: string } | undefined> = audio
 const items = units.flatMap(unitItems)
@@ -14,7 +14,7 @@ describe('Inhalte', () => {
   })
 
   it.each(units.map((u) => [u.id, u] as const))('%s: Wortpaare sind innerhalb der Einheit eindeutig', (_, unit) => {
-    const words = unit.lessons.flatMap((l) => l.words)
+    const words = unitWords(unit)
     expect(new Set(words.map((w) => w.it)).size).toBe(words.length)
     expect(new Set(words.map((w) => w.de)).size).toBe(words.length)
   })
@@ -35,7 +35,7 @@ describe('Inhalte', () => {
   })
 
   it('haben in Dialogen und Fragen verschiedene Antworten', () => {
-    const choices = units.flatMap((u) => [...u.dialog.turns.flatMap((t) => (t.options ? [t.options] : [])), ...[...u.story.questions, ...u.lessons.map((l) => l.discovery.question), u.listening.gist, ...u.listening.details].map((q) => q.options)])
+    const choices = units.flatMap((u) => [...u.dialog.turns.flatMap((t) => (t.options ? [t.options] : [])), ...[...u.story.questions, ...u.lessons.map((l) => l.discovery.question), u.listening.gist, ...u.listening.details, ...u.reading.questions].map((q) => q.options)]).concat(exams.flatMap((e) => e.listening.questions.map((q) => q.options)))
     expect(choices.filter((c) => new Set(c).size !== c.length)).toEqual([])
   })
 
@@ -47,13 +47,22 @@ describe('Inhalte', () => {
     }
   })
 
-  it('übersetzen jedes Wort in Dialogen, Geschichten und Hörstücken', () => {
+  it('übersetzen jedes Wort in Dialogen und Texten', () => {
     const count = (text?: string) => text?.split(' ').length
     for (const [i, { id, literal }] of sources.entries()) {
-      const { dialog, story, listening } = units[i]!
-      expect([literal.dialog.length, literal.story.length, literal.listening.length], id).toEqual([dialog.turns.length, story.lines.length, listening.lines.length])
-      for (const line of [dialog, story, listening].flatMap(sceneLines)) expect(count(line.literal), line.it).toBe(count(line.it))
+      const { dialog, story, listening, reading } = units[i]!
+      expect([literal.dialog.length, literal.story.length, literal.listening.length, literal.reading.length], id).toEqual([dialog, story, listening, reading].map((s) => sceneLines(s).length))
+      for (const line of [dialog, story, listening, reading].flatMap(sceneLines)) expect(count(line.literal), line.it).toBe(count(line.it))
     }
+  })
+
+  it('führen in Lesetexten nur Wörter ein, die es noch nicht gab', () => {
+    const known = new Set(units.flatMap((u) => u.lessons).flatMap((l) => l.words).map((w) => w.it))
+    expect(units.flatMap((u) => u.reading.words).filter((w) => known.has(w.it)).map((w) => w.id)).toEqual([])
+  })
+
+  it('haben je Stufe einen Test', () => {
+    expect(exams.map((e) => e.stage)).toEqual([...new Set(units.map((u) => u.stage))])
   })
 
   it('haben je ein Bild', () => {
@@ -77,8 +86,9 @@ describe('Inhalte', () => {
     const texts = new Map([
       ...items.map((i) => [i.id, i.it] as const),
       ...units.flatMap((u) => unitScenes(u).flatMap(sceneLines)).map((l) => [l.audioId, l.it] as const),
+      ...exams.flatMap((e) => [e.listening, e.writing, e.speaking]).flatMap((part) => part.lines).map((l) => [l.audioId, l.it] as const),
     ])
-    const ids = units.flatMap(unitAudio)
+    const ids = [...units.flatMap(unitAudio), ...exams.flatMap(examAudio)]
     expect(ids.filter((id) => manifest[id]?.text !== texts.get(id) || !existsSync(`public/audio/${id}.mp3`))).toEqual([])
     expect(Object.keys(manifest)).toHaveLength(ids.length)
   })

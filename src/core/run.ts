@@ -1,4 +1,4 @@
-import { sceneLines } from '../content'
+import { examAudio, sceneLines } from '../content'
 import { isScene, type Step } from './session'
 
 /** Laufende Sitzung: falsch beantwortete Schritte kommen am Ende wieder, aber vor einem Dialog. Im Test nicht. */
@@ -22,8 +22,13 @@ export function stepAudio(step: Step): string[] {
     case 'roleplay':
     case 'story':
     case 'listening':
+    case 'reading':
     case 'tell':
       return sceneLines(step.scene).map((l) => l.audioId)
+    case 'exam-listening':
+      return examAudio(step.exam)
+    case 'exam-task':
+      return []
     default:
       return [step.item.id]
   }

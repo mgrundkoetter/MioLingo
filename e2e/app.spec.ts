@@ -2,10 +2,10 @@ import { readdirSync, readFileSync } from 'node:fs'
 import { expect, test, type Locator, type Page } from '@playwright/test'
 import { parse } from 'yaml'
 import { tokens } from '../src/core/answer'
-import type { UnitSource } from '../src/content/schema'
+import type { ExamSource, UnitSource } from '../src/content/schema'
 
 const units = readdirSync('content/units').sort().map((f) => parse(readFileSync(`content/units/${f}`, 'utf8')) as UnitSource)
-const words = units.flatMap((u) => u.lessons).flatMap((l) => l.words)
+const words = units.flatMap((u) => [...u.lessons, u.reading]).flatMap((l) => l.words)
 const sentences = units.flatMap((u) => u.lessons).flatMap((l) => l.sentences)
 
 const button = (page: Page, name: string) => page.getByRole('button', { name, exact: true })
@@ -251,6 +251,8 @@ test('alles Nötige liegt für die Nutzung ohne Internet bereit', async ({ page 
     ...u.dialog.turns,
     ...u.story.lines,
     ...u.listening.lines,
+    ...u.reading.words,
+    ...u.reading.lines,
   ])
   await expect.poll(async () => (await cached()).filter((path) => path.endsWith('.mp3')).length, { timeout: 15_000 }).toBe(clips.length)
 })
@@ -411,6 +413,9 @@ test('Hörgeschichte mit Fragen', async ({ page }) => {
     await expect(page.getByText('Richtig verstanden')).toBeVisible()
     await button(page, 'Weiter').click()
   }
+  await button(page, 'Wort für Wort').click()
+  await expect(page.locator('.word-by-word').first()).toBeVisible()
+  await button(page, 'Ganze Sätze').click()
   await button(page, 'Fertig').click()
   await expect(page.getByText('eine ganze Geschichte')).toBeVisible()
   await expect(page.getByText('Eine neue Fliese')).toBeVisible()
@@ -601,9 +606,9 @@ test('Lektionen und alle Übungen legen das Bild einer Einheit', async ({ page }
   const done = finishedUnit('al-bar')
   await seedWith(page, done)
   await page.goto('#/einheit/al-bar')
-  await expect(picture).toHaveAccessibleName('Bild mit 20 von 24 Fliesen')
-  await expect(picture.locator('.cover')).toHaveCount(4)
-  const lessons = { ...done.lessons, 'al-bar/dialog': '2020-01-01', 'al-bar/story': '2020-01-01', 'al-bar/listening': '2020-01-01' }
+  await expect(picture).toHaveAccessibleName('Bild mit 19 von 24 Fliesen')
+  await expect(picture.locator('.cover')).toHaveCount(5)
+  const lessons = { ...done.lessons, 'al-bar/dialog': '2020-01-01', 'al-bar/story': '2020-01-01', 'al-bar/listening': '2020-01-01', 'al-bar/reading': '2020-01-01' }
   await seedWith(page, { ...done, lessons })
   await page.reload()
   await expect(picture).toHaveAccessibleName('Bild mit 23 von 24 Fliesen')
@@ -748,4 +753,129 @@ test('Rätselfrage führt zur Regel', async ({ page }) => {
   await expect(page.getByText('Nicht ganz')).toBeVisible()
   await button(page, 'Zur Regel').click()
   await expect(page.getByRole('heading', { name: rule.title })).toBeVisible()
+})
+
+test('Lesetext führt Wörter ein und fragt nach dem Inhalt', async ({ page }) => {
+  await seedWith(page, finishedUnit('al-bar'))
+  await page.goto('#/einheit/al-bar')
+  await page.getByRole('button', { name: /Lesetext/ }).click()
+  for (let i = 0; i < 2; i++) {
+    await button(page, 'Weiter').click()
+    await solvePairs(page)
+  }
+  const { lines, questions } = units.find((u) => u.id === 'al-bar')!.reading
+  await expect(page.getByText(lines[0]!.it)).toBeVisible()
+  await expect(page.getByText(lines[0]!.de)).toHaveCount(0)
+  await button(page, 'Wort für Wort').click()
+  await expect(page.locator('.word-by-word')).toHaveCount(lines.length)
+  await button(page, 'Zu den Fragen').click()
+  for (const { options } of questions) {
+    await button(page, options[0]!).click()
+    await button(page, 'Weiter').click()
+  }
+  await expect(page.getByText(lines[0]!.de)).toBeVisible()
+  await button(page, 'Fertig').click()
+  await expect(page.getByText('zehn neue Wörter')).toBeVisible()
+  await expect(page.getByText('Eine neue Fliese')).toBeVisible()
+  const { cards } = await page.evaluate(() => JSON.parse(localStorage.getItem('miolingo.progress')!))
+  expect(Object.keys(cards)).toContain('al-bar.la-tazza')
+})
+
+/** Merkt sich am Dokument, welcher Clip zuletzt lief. */
+const trackAudio = (page: Page) =>
+  page.addInitScript(() => {
+    caches.open = () => Promise.reject(new Error('aus'))
+    const blobs = new Map<Blob, string>()
+    const urls = new Map<string, string>()
+    const { fetch } = window
+    window.fetch = async (...args) => {
+      const response = await fetch(...args)
+      const id = /audio\/(.+)\.mp3/.exec(String(args[0]))?.[1]
+      const blob = response.blob.bind(response)
+      if (id) response.blob = async () => blob().then((b) => (blobs.set(b, id), b))
+      return response
+    }
+    const create = URL.createObjectURL.bind(URL)
+    URL.createObjectURL = (object) => {
+      const url = create(object)
+      const id = object instanceof Blob && blobs.get(object)
+      if (id) urls.set(url, id)
+      return url
+    }
+    const { play } = HTMLMediaElement.prototype
+    HTMLMediaElement.prototype.play = function () {
+      document.documentElement.dataset.clip = urls.get(this.src) ?? ''
+      return play.call(this)
+    }
+  })
+
+const exam = (parse(readFileSync('content/exams.yaml', 'utf8')) as ExamSource[])[0]!
+const firstStage = {
+  ...stored,
+  cards: {},
+  lessons: Object.fromEntries(units.filter((u) => u.stage === 1).flatMap((u) => u.lessons.map((_, i) => [`${u.id}/${i + 1}`, '2020-01-01']))),
+}
+
+/** Löst den Stufentest. Ohne `byEar` bleiben die Diktate aus. */
+async function solveExam(page: Page, byEar: boolean) {
+  await button(page, 'Anhören').click()
+  await button(page, 'Zu den Fragen').click()
+  for (const { options } of exam.listening.questions) {
+    await button(page, options[0]!).click()
+    await button(page, 'Weiter').click()
+  }
+  const items = new Map(units.flatMap((u) => u.lessons.flatMap((l) => l.sentences).map((s) => [`${u.id}.${s.id}`, s])))
+  for (let i = 0; i < 4; i++) {
+    await expect(page.locator('h1')).toHaveText('Schreib, was du hörst')
+    if (!byEar) {
+      await button(page, 'Kann gerade nicht hören').click()
+      continue
+    }
+    await button(page, 'Anhören').click()
+    await expect(page.locator('html')).toHaveAttribute('data-clip', /\.s\d+/)
+    await page.getByLabel('Deine Antwort').fill(items.get((await page.locator('html').getAttribute('data-clip'))!)!.it)
+    await button(page, 'Prüfen').click()
+    await button(page, 'Weiter').click()
+  }
+  for (let i = 0; i < 5; i++) await solveStep(page)
+  const finishTask = async (points: string[]) => {
+    await button(page, 'Vergleichen').click()
+    for (const point of points) await page.getByLabel(point).check()
+    await button(page, 'Weiter').click()
+  }
+  await expect(button(page, 'Vergleichen')).toBeDisabled()
+  await page.getByLabel('Dein Text').fill('Ciao, sono Alex.')
+  await finishTask(exam.writing.points)
+  for (let i = 0; i < 4; i++) await solveStep(page)
+  await finishTask(exam.speaking.points.slice(1))
+}
+
+test('Stufentest bestehen', async ({ page }) => {
+  await fastAudio(page)
+  await trackAudio(page)
+  await seedWith(page, firstStage)
+  await page.goto('')
+  await button(page, 'Test starten').click()
+  await solveExam(page, true)
+  await expect(page.getByRole('heading', { name: 'Ben fatto!' })).toBeVisible()
+  await expect(page.locator('.scores li')).toHaveText(['Hören8 von 8', 'Schreiben8 von 8', 'Sprechen6 von 7'])
+  const { cards, exams } = await page.evaluate(() => JSON.parse(localStorage.getItem('miolingo.progress')!))
+  expect(Object.keys(exams)).toEqual(['1'])
+  expect(Object.keys(cards).filter((id) => id.startsWith('exam'))).toEqual([])
+  expect(Object.keys(cards)).toHaveLength(13)
+  await button(page, 'Fertig').click()
+  await page.getByText('Stufe 1, Auffrischen').first().click()
+  await expect(page.getByText('Bestanden', { exact: true })).toBeVisible()
+})
+
+test('Stufentest scheitert an einem einzelnen Bereich', async ({ page }) => {
+  await fastAudio(page)
+  await seedWith(page, firstStage)
+  await page.goto('')
+  await button(page, 'Test starten').click()
+  await solveExam(page, false)
+  await expect(page.getByRole('heading', { name: 'Quasi!' })).toBeVisible()
+  await expect(page.locator('.scores li').first()).toHaveText('Hören4 von 8')
+  await expect(page.getByText('im Hörmodus noch einmal')).toBeVisible()
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('miolingo.progress')!).exams)).toBeUndefined()
 })

@@ -396,6 +396,45 @@ listening:
     - "Die Katze bekommt jeden Morgen Milch."
     - "Vor dem Weggehen sollst du alle Fenster schließen."
 
+reading:
+  title: "L'appartamento di Sofia"
+  words:
+    - { id: lappartamento, it: "l'appartamento", de: "die Wohnung" }
+    - { id: il-piano, it: "il piano", de: "das Stockwerk" }
+    - { id: la-scala, it: "la scala", de: "die Treppe" }
+    - { id: la-sedia, it: "la sedia", de: "der Stuhl" }
+    - { id: la-parete, it: "la parete", de: "die Wand" }
+    - { id: il-tappeto, it: "il tappeto", de: "der Teppich" }
+    - { id: il-rumore, it: "il rumore", de: "der Lärm" }
+    - { id: luminoso, it: "luminoso", de: "hell" }
+    - { id: comodo, it: "comodo", de: "bequem" }
+    - { id: sopra, it: "sopra", de: "über, oben" }
+  lines:
+    - { it: "Sofia ha un appartamento nuovo al terzo piano.", de: "Sofia hat eine neue Wohnung im dritten Stock." }
+    - { it: "Non c'è l'ascensore, ogni giorno fa le scale.", de: "Es gibt keinen Aufzug, jeden Tag nimmt sie die Treppe." }
+    - { it: "Il salotto è grande e luminoso.", de: "Das Wohnzimmer ist groß und hell." }
+    - { it: "Accanto al divano ci sono due sedie comode.", de: "Neben dem Sofa stehen zwei bequeme Stühle." }
+    - { it: "Sulla parete c'è una foto di Roma.", de: "An der Wand hängt ein Foto von Rom." }
+    - { it: "Il gatto si riposa sempre sul tappeto.", de: "Die Katze ruht sich immer auf dem Teppich aus." }
+    - { it: "Sopra abita un vicino con la chitarra.", de: "Darüber wohnt ein Nachbar mit Gitarre." }
+    - { it: "Ogni sera suona, ma per Sofia non è un rumore.", de: "Er spielt jeden Abend, aber für Sofia ist das kein Lärm." }
+  questions:
+    - q: "Wie kommt Sofia in ihre Wohnung?"
+      options:
+        - "Über die Treppe"
+        - "Mit dem Aufzug"
+        - "Durch den Garten"
+    - q: "Was hängt an der Wand?"
+      options:
+        - "Ein Foto von Rom"
+        - "Ein Spiegel"
+        - "Eine Uhr"
+    - q: "Wie findet Sofia die Musik des Nachbarn?"
+      options:
+        - "Sie stört sie nicht."
+        - "Sie ist ihr viel zu laut."
+        - "Sie macht sie traurig."
+
 literal:
   dialog:
     - "Hallo, komm-herein! Dies ist das mein Haus neue."
@@ -425,3 +464,12 @@ literal:
     - "Die Katze schläft immer unter dem Bett."
     - "Bevor zu hinausgehen musst schließen alle die Fenster."
     - "Danke tausend, bis bald!"
+  reading:
+    - "Sofia hat eine Wohnung neue in-dem dritten Stock."
+    - "Nicht da-ist der-Aufzug, jeden Tag macht die Treppen."
+    - "Das Wohnzimmer ist groß und hell."
+    - "Neben an-dem Sofa da sind zwei Stühle bequeme."
+    - "Auf-der Wand da-ist ein Foto von Rom."
+    - "Die Katze sich ausruht immer auf-dem Teppich."
+    - "Darüber wohnt ein Nachbar mit der Gitarre."
+    - "Jeden Abend spielt, aber für Sofia nicht ist ein Lärm."

@@ -394,6 +394,45 @@ listening:
     - "Zum Nachtisch gibt es Zitronenkuchen."
     - "Das Menü kostet 25 Euro mit Wasser und Kaffee."
 
+reading:
+  title: "Una cena per due"
+  words:
+    - { id: il-cuoco, it: "il cuoco", de: "der Koch" }
+    - { id: la-minestra, it: "la minestra", de: "die Suppe" }
+    - { id: il-contorno, it: "il contorno", de: "die Beilage" }
+    - { id: la-patata, it: "la patata", de: "die Kartoffel" }
+    - { id: il-fungo, it: "il fungo", de: "der Pilz" }
+    - { id: il-tovagliolo, it: "il tovagliolo", de: "die Serviette" }
+    - { id: assaggiare, it: "assaggiare", de: "kosten, probieren" }
+    - { id: squisito, it: "squisito", de: "köstlich" }
+    - { id: la-specialita, it: "la specialità", de: "die Spezialität" }
+    - { id: scegliere, it: "scegliere", de: "auswählen" }
+  lines:
+    - { it: "Carla e Dino vogliono mangiare fuori.", de: "Carla und Dino wollen auswärts essen." }
+    - { it: "Il cameriere consiglia la specialità della casa.", de: "Der Kellner empfiehlt die Spezialität des Hauses." }
+    - { it: "È una minestra di funghi. Volete assaggiare?", de: "Es ist eine Pilzsuppe. Möchtet ihr probieren?" }
+    - { it: "Carla sceglie la minestra, Dino vuole la carne.", de: "Carla wählt die Suppe, Dino will das Fleisch." }
+    - { it: "Come contorno prendo le patate al forno.", de: "Als Beilage nehme ich Ofenkartoffeln." }
+    - { it: "Mi porta un altro tovagliolo, per favore?", de: "Bringen Sie mir bitte noch eine Serviette?" }
+    - { it: "È tutto squisito, complimenti al cuoco!", de: "Alles ist köstlich, Kompliment an den Koch!" }
+    - { it: "Il dolce è troppo grande per due persone.", de: "Der Nachtisch ist zu groß für zwei Personen." }
+  questions:
+    - q: "Was empfiehlt der Kellner?"
+      options:
+        - "Eine Pilzsuppe"
+        - "Einen Fisch"
+        - "Nudeln mit Tomaten"
+    - q: "Welche Beilage wird bestellt?"
+      options:
+        - "Kartoffeln"
+        - "Salat"
+        - "Gemüse"
+    - q: "Was ist mit dem Nachtisch?"
+      options:
+        - "Er ist zu groß."
+        - "Er ist zu süß."
+        - "Er ist schon aus."
+
 literal:
   dialog:
     - "Guten-Abend! Habt eine Reservierung?"
@@ -423,3 +462,12 @@ literal:
     - "Der Nachtisch von-dem Haus ist ein Kuchen mit-der Zitrone."
     - "Das Menü kostet fünfundzwanzig Euro, mit dem-Wasser und dem Kaffee."
     - "Wollen bestellen sofort?"
+  reading:
+    - "Carla und Dino wollen essen draußen."
+    - "Der Kellner empfiehlt die Spezialität von-dem Haus."
+    - "Ist eine Suppe von Pilzen. Wollt kosten?"
+    - "Carla wählt die Suppe, Dino will das Fleisch."
+    - "Als Beilage nehme die Kartoffeln in-dem Ofen."
+    - "Mir bringt eine andere Serviette, für Gefallen?"
+    - "Ist alles köstlich, Komplimente an-den Koch!"
+    - "Der Nachtisch ist zu groß für zwei Personen."

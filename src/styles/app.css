@@ -93,6 +93,11 @@
 .wall a { display: grid; gap: var(--space-xs); text-decoration: none; }
 .wall a > span > span { display: block; }
 
+.stage { display: grid; gap: var(--space-lg); padding-bottom: var(--space-md); }
+.scores { display: grid; gap: var(--space-sm); }
+.scores li { display: grid; grid-template-columns: 6rem minmax(0, 1fr) 4.5rem; align-items: center; gap: var(--space-sm); }
+.scores li > :last-child { text-align: right; font-variant-numeric: tabular-nums; }
+
 .week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--space-xs); }
 .week li { display: grid; justify-items: center; gap: var(--space-2xs); }
 .week .maiolica { border-radius: 10px; }
@@ -149,7 +154,7 @@
 .player.large .listen svg { width: 48px; height: 48px; }
 .player.large .listen span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
-input[type="text"] {
+input[type="text"], textarea {
   width: 100%;
   min-height: 60px;
   padding-inline: var(--space-md);
@@ -159,7 +164,8 @@ input[type="text"] {
   color: var(--color-ink);
   font: 550 1.3rem var(--font-italian);
 }
-input::placeholder { color: var(--color-muted); opacity: 1; }
+textarea { padding-block: var(--space-sm); resize: vertical; line-height: 1.5; }
+input::placeholder, textarea::placeholder { color: var(--color-muted); opacity: 1; }
 
 progress { appearance: none; flex: 1; height: 14px; border: 0; border-radius: var(--radius-pill); overflow: hidden; background: var(--color-paper-3); }
 progress::-webkit-progress-bar { background: var(--color-paper-3); }
@@ -282,7 +288,7 @@ span.chip { display: inline-flex; align-items: center; }
 .live::after { content: ""; position: absolute; inset: 0; border: 4px solid var(--color-error); border-radius: 50%; pointer-events: none; animation: pulse 1.4s var(--ease-out) infinite; }
 @keyframes pulse { to { transform: scale(1.35); opacity: 0; } }
 
-.check { min-height: 44px; display: flex; align-items: center; gap: var(--space-sm); }
+.check { min-height: 44px; padding-block: var(--space-xs); display: flex; align-items: center; gap: var(--space-sm); }
 .check input { flex: none; width: 22px; height: 22px; accent-color: var(--color-cobalt); }
 .assessment { min-height: 3.2em; display: flex; align-items: center; justify-content: center; gap: var(--space-sm); font-weight: 700; text-align: center; }
 .listening { height: 24px; display: flex; align-items: center; gap: 3px; }

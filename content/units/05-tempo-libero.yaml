@@ -398,6 +398,45 @@ listening:
     - "Man kann zuschauen oder mitspielen."
     - "Das Fest kostet fünf Euro, das Spiel nichts."
 
+reading:
+  title: "Sabato al parco"
+  words:
+    - { id: il-parco, it: "il parco", de: "der Park" }
+    - { id: il-gruppo, it: "il gruppo", de: "die Gruppe" }
+    - { id: il-cinema, it: "il cinema", de: "das Kino" }
+    - { id: disegnare, it: "disegnare", de: "zeichnen" }
+    - { id: la-storia, it: "la storia", de: "die Geschichte" }
+    - { id: allegro, it: "allegro", de: "fröhlich" }
+    - { id: vincere, it: "vincere", de: "gewinnen" }
+    - { id: la-squadra, it: "la squadra", de: "die Mannschaft" }
+    - { id: aprire, it: "aprire", de: "öffnen" }
+    - { id: ascoltare, it: "ascoltare", de: "zuhören, anhören" }
+  lines:
+    - { it: "Il sabato Elena va al parco con gli amici.", de: "Samstags geht Elena mit Freunden in den Park." }
+    - { it: "È un gruppo allegro: tutti amano lo sport.", de: "Es ist eine fröhliche Gruppe: Alle lieben Sport." }
+    - { it: "Giulio apre un libro e legge una storia.", de: "Giulio öffnet ein Buch und liest eine Geschichte." }
+    - { it: "Sara disegna gli alberi e ascolta la musica.", de: "Sara zeichnet die Bäume und hört Musik." }
+    - { it: "I ragazzi giocano a calcio.", de: "Die Jungen spielen Fußball." }
+    - { it: "La squadra di Elena vince spesso.", de: "Elenas Mannschaft gewinnt oft." }
+    - { it: "La sera vanno al cinema o a ballare.", de: "Abends gehen sie ins Kino oder tanzen." }
+    - { it: "E a te, cosa piace fare il sabato?", de: "Und du, was machst du samstags gern?" }
+  questions:
+    - q: "Was macht Giulio im Park?"
+      options:
+        - "Er liest."
+        - "Er zeichnet."
+        - "Er spielt Gitarre."
+    - q: "Wie spielt Elenas Mannschaft?"
+      options:
+        - "Sie gewinnt oft."
+        - "Sie verliert meistens."
+        - "Sie spielt nur selten."
+    - q: "Wohin geht die Gruppe am Abend?"
+      options:
+        - "Ins Kino oder tanzen"
+        - "Ins Theater"
+        - "Nach Hause"
+
 literal:
   dialog:
     - "Hallo! Was machst dieses Ende Woche?"
@@ -427,3 +466,12 @@ literal:
     - "Könnt anschauen das Spiel oder spielen auch ihr."
     - "Das Fest kostet fünf Euro, das Spiel nicht kostet nichts."
     - "Also, uns sehen am Strand!"
+  reading:
+    - "Den Samstag Elena geht in-den Park mit den Freunden."
+    - "Ist eine Gruppe fröhliche: alle lieben den Sport."
+    - "Giulio öffnet ein Buch und liest eine Geschichte."
+    - "Sara zeichnet die Bäume und hört die Musik."
+    - "Die Jungen spielen an Fußball."
+    - "Die Mannschaft von Elena gewinnt oft."
+    - "Den Abend gehen in-das Kino oder zu tanzen."
+    - "Und an dich, was gefällt tun den Samstag?"

@@ -391,6 +391,45 @@ listening:
     - "In den Bergen schneit es noch."
     - "Morgen ist es windig, und die Sonne kommt zurück."
 
+reading:
+  title: "Una domenica di pioggia"
+  words:
+    - { id: la-pioggia, it: "la pioggia", de: "der Regen" }
+    - { id: il-temporale, it: "il temporale", de: "das Gewitter" }
+    - { id: la-nebbia, it: "la nebbia", de: "der Nebel" }
+    - { id: il-grado, it: "il grado", de: "der Grad" }
+    - { id: asciutto, it: "asciutto", de: "trocken" }
+    - { id: bagnato, it: "bagnato", de: "nass" }
+    - { id: fuori, it: "fuori", de: "draußen" }
+    - { id: dentro, it: "dentro", de: "drinnen" }
+    - { id: la-coperta, it: "la coperta", de: "die Decke" }
+    - { id: la-stagione, it: "la stagione", de: "die Jahreszeit" }
+  lines:
+    - { it: "È novembre e fuori c'è la nebbia.", de: "Es ist November und draußen ist Nebel." }
+    - { it: "Ci sono solo otto gradi.", de: "Es sind nur acht Grad." }
+    - { it: "Paolo sta facendo una passeggiata con il cane.", de: "Paolo macht gerade einen Spaziergang mit dem Hund." }
+    - { it: "Poi arriva un temporale con molta pioggia.", de: "Dann kommt ein Gewitter mit viel Regen." }
+    - { it: "L'ombrello è a casa e il cane è bagnato!", de: "Der Regenschirm ist zu Hause und der Hund ist nass!" }
+    - { it: "Adesso sono dentro, al caldo.", de: "Jetzt sind sie drinnen, im Warmen." }
+    - { it: "Il cane dorme sotto una coperta asciutta.", de: "Der Hund schläft unter einer trockenen Decke." }
+    - { it: "Paolo dice: l'autunno è una stagione per dormire!", de: "Paolo sagt: Der Herbst ist eine Jahreszeit zum Schlafen!" }
+  questions:
+    - q: "Wie ist das Wetter am Anfang?"
+      options:
+        - "Neblig"
+        - "Sonnig"
+        - "Es schneit."
+    - q: "Was hat Paolo zu Hause gelassen?"
+      options:
+        - "Den Regenschirm"
+        - "Die Jacke"
+        - "Den Schlüssel"
+    - q: "Wo ist der Hund am Ende?"
+      options:
+        - "Unter einer Decke"
+        - "Noch draußen"
+        - "Auf dem Sofa"
+
 literal:
   dialog:
     - "Morgen gehen in Gebirge?"
@@ -420,3 +459,12 @@ literal:
     - "In Gebirge schneit noch."
     - "Morgen da-ist Wind, aber kehrt-zurück die Sonne."
     - "Guten Tag an alle!"
+  reading:
+    - "Ist November und draußen da-ist der Nebel."
+    - "Da sind nur acht Grad."
+    - "Paolo ist machend einen Spaziergang mit dem Hund."
+    - "Dann kommt ein Gewitter mit vielem Regen."
+    - "Der-Regenschirm ist zu Hause und der Hund ist nass!"
+    - "Jetzt sind drinnen, in-dem Warmen."
+    - "Der Hund schläft unter einer Decke trockenen."
+    - "Paolo sagt: der-Herbst ist eine Jahreszeit für schlafen!"

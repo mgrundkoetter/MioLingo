@@ -279,6 +279,45 @@ listening:
     - "Im Unterricht wird nur Italienisch gesprochen."
     - "Man darf immer fragen."
 
+reading:
+  title: "Un messaggio da Siena"
+  words:
+    - { id: la-germania, it: "la Germania", de: "Deutschland" }
+    - { id: il-corso, it: "il corso", de: "der Kurs" }
+    - { id: facile, it: "facile", de: "leicht, einfach" }
+    - { id: simpatico, it: "simpatico", de: "nett" }
+    - { id: studiare, it: "studiare", de: "studieren, lernen" }
+    - { id: qui, it: "qui", de: "hier" }
+    - { id: anche, it: "anche", de: "auch" }
+    - { id: ma, it: "ma", de: "aber" }
+    - { id: con, it: "con", de: "mit" }
+    - { id: contento, it: "contento", de: "zufrieden" }
+  lines:
+    - { it: "Ciao, sono Anna e sono tedesca.", de: "Hallo, ich bin Anna und ich bin Deutsche." }
+    - { it: "Abito in Germania, ma oggi sono in Italia.", de: "Ich wohne in Deutschland, aber heute bin ich in Italien." }
+    - { it: "Qui studio la lingua italiana.", de: "Hier lerne ich die italienische Sprache." }
+    - { it: "Il corso non è facile, ma parlo un po'.", de: "Der Kurs ist nicht leicht, aber ich spreche ein bisschen." }
+    - { it: "L'insegnante è una signora molto simpatica.", de: "Die Lehrerin ist eine sehr nette Dame." }
+    - { it: "Anche Paul è uno studente.", de: "Auch Paul ist ein Student." }
+    - { it: "Lavora in un ufficio e studia con me.", de: "Er arbeitet in einem Büro und lernt mit mir." }
+    - { it: "Oggi siamo stanchi, ma contenti.", de: "Heute sind wir müde, aber zufrieden." }
+  questions:
+    - q: "Wo wohnt Anna?"
+      options:
+        - "In Deutschland"
+        - "In Rom"
+        - "In der Schweiz"
+    - q: "Wie findet Anna den Kurs?"
+      options:
+        - "Nicht leicht"
+        - "Sehr leicht"
+        - "Langweilig"
+    - q: "Was macht Paul außer dem Kurs?"
+      options:
+        - "Er arbeitet in einem Büro."
+        - "Er arbeitet in einer Bar."
+        - "Er unterrichtet Italienisch."
+
 literal:
   dialog:
     - "Hallo! Ich bin Marco. Und du, wie dich nennst?"
@@ -308,3 +347,12 @@ literal:
     - "Aber in Klasse sprechen nur Italienisch!"
     - "Nicht versteht ein Wort? Kein Problem, könnt immer fragen."
     - "Und jetzt trifft an euch: wie euch nennt?"
+  reading:
+    - "Hallo, bin Anna und bin deutsch."
+    - "Wohne in Deutschland, aber heute bin in Italien."
+    - "Hier lerne die Sprache italienische."
+    - "Der Kurs nicht ist leicht, aber spreche ein wenig."
+    - "Die-Lehrkraft ist eine Dame sehr nette."
+    - "Auch Paul ist ein Student."
+    - "Arbeitet in einem Büro und lernt mit mir."
+    - "Heute sind müde, aber zufrieden."

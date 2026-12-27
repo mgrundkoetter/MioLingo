@@ -384,6 +384,45 @@ listening:
     - "Wer zwei Hemden kauft, bezahlt nur das teurere."
     - "Das Geschäft schließt um halb acht."
 
+reading:
+  title: "Nella vetrina"
+  words:
+    - { id: la-maglietta, it: "la maglietta", de: "das T-Shirt" }
+    - { id: la-cintura, it: "la cintura", de: "der Gürtel" }
+    - { id: grigio, it: "grigio", de: "grau" }
+    - { id: marrone, it: "marrone", de: "braun" }
+    - { id: il-colore, it: "il colore", de: "die Farbe" }
+    - { id: elegante, it: "elegante", de: "elegant" }
+    - { id: stretto, it: "stretto", de: "eng" }
+    - { id: la-vetrina, it: "la vetrina", de: "das Schaufenster" }
+    - { id: costare, it: "costare", de: "kosten" }
+    - { id: il-camerino, it: "il camerino", de: "die Umkleide" }
+  lines:
+    - { it: "Marta guarda una vetrina in centro.", de: "Marta schaut sich im Zentrum ein Schaufenster an." }
+    - { it: "Vede un vestito elegante, ma costa molto.", de: "Sie sieht ein elegantes Kleid, aber es kostet viel." }
+    - { it: "La maglietta grigia costa meno.", de: "Das graue T-Shirt kostet weniger." }
+    - { it: "Va nel camerino e la prova.", de: "Sie geht in die Umkleide und probiert es an." }
+    - { it: "È troppo stretta! Vorrei una taglia più grande.", de: "Es ist zu eng! Ich hätte es gern eine Größe größer." }
+    - { it: "Di che colore? Verde, blu o marrone?", de: "In welcher Farbe? Grün, Blau oder Braun?" }
+    - { it: "Blu, grazie. È un bel colore.", de: "Blau, danke. Das ist eine schöne Farbe." }
+    - { it: "Con la cintura marrone è perfetta.", de: "Mit dem braunen Gürtel ist es perfekt." }
+  questions:
+    - q: "Was ist mit dem eleganten Kleid?"
+      options:
+        - "Es kostet viel."
+        - "Es ist zu eng."
+        - "Es ist zu kurz."
+    - q: "Was stimmt mit dem T-Shirt nicht?"
+      options:
+        - "Es ist zu eng."
+        - "Es ist zu lang."
+        - "Es ist zu teuer."
+    - q: "Welche Farbe wählt Marta am Ende?"
+      options:
+        - "Blau"
+        - "Grün"
+        - "Grau"
+
 literal:
   dialog:
     - "Guten-Tag, kann helfen-Ihnen?"
@@ -412,3 +451,12 @@ literal:
     - "Sucht einige Schuhe neue? Sind im ersten Stock."
     - "Kauft zwei Hemden? Dann zahlt nur das mehr teure."
     - "Das Geschäft schließt um-die sieben und halb."
+  reading:
+    - "Marta schaut ein Schaufenster in Zentrum."
+    - "Sieht ein Kleid elegantes, aber kostet viel."
+    - "Das T-Shirt graue kostet weniger."
+    - "Geht in-die Umkleide und es probiert."
+    - "Ist zu eng! Möchte eine Größe mehr große."
+    - "Von welcher Farbe? Grün, blau oder braun?"
+    - "Blau, danke. Ist eine schöne Farbe."
+    - "Mit dem Gürtel braunen ist perfekt."

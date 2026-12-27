@@ -427,6 +427,45 @@ tell:
     - { it: Abbiamo mangiato una pizza e poi abbiamo visto un film., de: Wir haben eine Pizza gegessen und dann einen Film gesehen. }
     - { it: Domenica sono restato a casa e ho dormito molto., de: Am Sonntag bin ich zu Hause geblieben und habe viel geschlafen. }
 
+reading:
+  title: "Una gita nel bosco"
+  words:
+    - { id: la-gita, it: "la gita", de: "der Ausflug" }
+    - { id: il-bosco, it: "il bosco", de: "der Wald" }
+    - { id: il-sentiero, it: "il sentiero", de: "der Weg" }
+    - { id: il-prato, it: "il prato", de: "die Wiese" }
+    - { id: la-ruota, it: "la ruota", de: "das Rad, der Reifen" }
+    - { id: rompere, it: "rompere", de: "kaputt machen" }
+    - { id: riparare, it: "riparare", de: "reparieren" }
+    - { id: gentile, it: "gentile", de: "freundlich" }
+    - { id: il-tramonto, it: "il tramonto", de: "der Sonnenuntergang" }
+    - { id: lento, it: "lento", de: "langsam" }
+  lines:
+    - { it: "Domenica scorsa abbiamo fatto una gita nel bosco.", de: "Letzten Sonntag haben wir einen Ausflug in den Wald gemacht." }
+    - { it: "Siamo partiti presto con le biciclette.", de: "Wir sind früh mit den Fahrrädern losgefahren." }
+    - { it: "Abbiamo mangiato i panini su un prato.", de: "Wir haben die Brötchen auf einer Wiese gegessen." }
+    - { it: "Sul sentiero ho rotto una ruota.", de: "Auf dem Weg ist mir ein Reifen kaputtgegangen." }
+    - { it: "Un signore gentile ha riparato la bicicletta.", de: "Ein freundlicher Herr hat das Fahrrad repariert." }
+    - { it: "Il ritorno è stato lento, ma bello.", de: "Die Rückfahrt war langsam, aber schön." }
+    - { it: "Alle otto abbiamo visto il tramonto.", de: "Um acht haben wir den Sonnenuntergang gesehen." }
+    - { it: "E lunedì ho dormito fino a tardi!", de: "Und am Montag habe ich lange geschlafen!" }
+  questions:
+    - q: "Wohin ging der Ausflug?"
+      options:
+        - "In den Wald"
+        - "Ans Meer"
+        - "In die Stadt"
+    - q: "Was ist unterwegs passiert?"
+      options:
+        - "Ein Reifen ging kaputt."
+        - "Es hat geregnet."
+        - "Sie haben sich verlaufen."
+    - q: "Wer hat geholfen?"
+      options:
+        - "Ein freundlicher Herr"
+        - "Ein Polizist"
+        - "Eine Freundin"
+
 literal:
   dialog:
     - "Guten-Tag! Wie-ist gegangen das Ende Woche?"
@@ -456,3 +495,12 @@ literal:
     - "Aber haben verloren den-letzten Zug!"
     - "Also haben geschlafen in Hotel und sind zurückgekehrt Sonntag."
     - "Und du, was hast gemacht?"
+  reading:
+    - "Sonntag letzten haben gemacht einen Ausflug in-den Wald."
+    - "Sind losgefahren früh mit den Fahrrädern."
+    - "Haben gegessen die Brötchen auf einer Wiese."
+    - "Auf-dem Weg habe kaputtgemacht einen Reifen."
+    - "Ein Herr freundlicher hat repariert das Fahrrad."
+    - "Die Rückkehr ist gewesen langsam, aber schön."
+    - "Um-die acht haben gesehen den Sonnenuntergang."
+    - "Und Montag habe geschlafen bis zu spät!"

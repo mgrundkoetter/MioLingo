@@ -3,6 +3,7 @@ import type { Line } from '../content'
 import { playAudio, playRecording, playSequence } from '../platform/audio'
 import { canRecord } from '../platform/recorder'
 import type { useRecorder } from './hooks'
+import { LineText } from './LineText'
 
 export const BackLink = () => (
   <nav className="topbar">
@@ -37,8 +38,10 @@ export const SoundError = () => <p role="alert">Der Ton ließ sich nicht abspiel
 /** Als ref: setzt den Fokus, sobald das Element erscheint. */
 export const focusOnMount = (element: HTMLElement | null) => element?.focus({ preventScroll: true })
 
+type LinesProps = { lines: Line[]; disabled?: boolean; autoPlay?: boolean; literally?: boolean; translated?: boolean }
+
 /** Italienische Sätze mit Übersetzung, ein Tipp spielt sie ab. */
-export function Lines({ lines, disabled, autoPlay = false }: { lines: Line[]; disabled?: boolean; autoPlay?: boolean }) {
+export function Lines({ lines, disabled, autoPlay = false, literally, translated }: LinesProps) {
   const [failed, setFailed] = useState(false)
 
   useEffect(() => {
@@ -53,16 +56,26 @@ export function Lines({ lines, disabled, autoPlay = false }: { lines: Line[]; di
         {lines.map((l) => (
           <li key={l.audioId}>
             <button disabled={disabled} onClick={() => void playAudio(l.audioId).then((ok) => setFailed(!ok))}>
-              <span className="italian" lang="it">
-                {l.it}
-              </span>
-              <span className="small">{l.de}</span>
+              <LineText line={l} literally={literally} translated={translated} />
             </button>
           </li>
         ))}
       </ol>
       {failed && <SoundError />}
     </>
+  )
+}
+
+/** Text zum Lesen, umschaltbar auf Wort für Wort. Ohne `translated` steht zuerst nur das Italienische da. */
+export function ReadableLines({ lines, translated = true }: { lines: Line[]; translated?: boolean }) {
+  const [literally, setLiterally] = useState(false)
+  return (
+    <div>
+      <button className="link" onClick={() => setLiterally(!literally)}>
+        {literally ? (translated ? 'Ganze Sätze' : 'Nur Italienisch') : 'Wort für Wort'}
+      </button>
+      <Lines lines={lines} literally={literally} translated={translated} />
+    </div>
   )
 }
 

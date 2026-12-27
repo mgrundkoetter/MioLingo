@@ -279,6 +279,45 @@ listening:
     - "Das macht fünf Euro."
     - "Sie muss bar bezahlen."
 
+reading:
+  title: "Una pausa al bar"
+  words:
+    - { id: la-tazza, it: "la tazza", de: "die Tasse" }
+    - { id: il-te, it: "il tè", de: "der Tee" }
+    - { id: il-limone, it: "il limone", de: "die Zitrone" }
+    - { id: il-succo, it: "il succo", de: "der Saft" }
+    - { id: larancia, it: "l'arancia", de: "die Orange" }
+    - { id: il-tramezzino, it: "il tramezzino", de: "das Sandwich" }
+    - { id: la-sete, it: "la sete", de: "der Durst" }
+    - { id: buono, it: "buono", de: "gut, lecker" }
+    - { id: subito, it: "subito", de: "sofort" }
+    - { id: solo, it: "solo", de: "nur" }
+  lines:
+    - { it: "Anna ha sete e Marco ha fame.", de: "Anna hat Durst und Marco hat Hunger." }
+    - { it: "Buongiorno! Vorrei un tè con il limone.", de: "Guten Tag! Ich hätte gern einen Tee mit Zitrone." }
+    - { it: "Per me un succo d'arancia, per favore.", de: "Für mich einen Orangensaft, bitte." }
+    - { it: "Avete un tramezzino con il formaggio?", de: "Haben Sie ein Sandwich mit Käse?" }
+    - { it: "Certo, arriva subito!", de: "Natürlich, kommt sofort!" }
+    - { it: "Il tè è molto caldo, anche la tazza.", de: "Der Tee ist sehr heiß, die Tasse auch." }
+    - { it: "Il tramezzino è buono, ma è piccolo.", de: "Das Sandwich ist lecker, aber klein." }
+    - { it: "Posso pagare con la carta? No, solo in contanti.", de: "Kann ich mit Karte bezahlen? Nein, nur bar." }
+  questions:
+    - q: "Was wird zuerst bestellt?"
+      options:
+        - "Ein Tee mit Zitrone"
+        - "Ein Kaffee mit Milch"
+        - "Ein Orangensaft"
+    - q: "Wie ist das Sandwich?"
+      options:
+        - "Lecker, aber klein"
+        - "Groß, aber trocken"
+        - "Kalt und teuer"
+    - q: "Wie kann man bezahlen?"
+      options:
+        - "Nur bar"
+        - "Nur mit Karte"
+        - "Mit Karte und bar"
+
 literal:
   dialog:
     - "Guten-Tag! Was nehmen?"
@@ -310,3 +349,12 @@ literal:
     - "Sofort. Sind fünf Euro."
     - "Kann zahlen mit der Karte?"
     - "Heute nein, mir tut-leid. Nur Bargeld."
+  reading:
+    - "Anna hat Durst und Marco hat Hunger."
+    - "Guten-Tag! Möchte einen Tee mit der Zitrone."
+    - "Für mich einen Saft von-Orange, für Gefallen."
+    - "Habt ein Sandwich mit dem Käse?"
+    - "Sicher, kommt sofort!"
+    - "Der Tee ist sehr heiß, auch die Tasse."
+    - "Das Sandwich ist lecker, aber ist klein."
+    - "Kann bezahlen mit der Karte? Nein, nur in Bargeld."

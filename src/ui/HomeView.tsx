@@ -1,13 +1,15 @@
-import { units, type Lesson, type Unit } from '../content'
+import { units, type Unit } from '../content'
 import { addDays, type Day } from '../core/dates'
 import { CELLS, laidCells } from '../core/picture'
+import { isExamOpen } from '../core/exam'
 import type { Progress } from '../core/progress'
-import { dueItems, heardScenes, nextLesson, type SessionMode } from '../core/session'
+import { dueItems, heardScenes, nextLesson, nextUp, type SessionMode } from '../core/session'
 import { MIN_WORDS, SPRINT_SECONDS, sprintWords } from '../core/sprint'
 import { streak } from '../core/streak'
 import { needsInstall } from '../platform/install'
 import { Frieze } from './Maiolica'
 import { Picture } from './Picture'
+import { SCENE_NAMES } from './sceneNames'
 import { Week, WordProgress } from './Stats'
 
 type Props = {
@@ -16,8 +18,6 @@ type Props = {
   onStart: (mode: SessionMode) => void
   onSprint: () => void
 }
-
-const unitTitle = (lesson: Lesson) => units.find((u) => u.id === lesson.unitId)!.title
 
 function greeting() {
   const hour = new Date().getHours()
@@ -58,11 +58,53 @@ const Wall = ({ units, progress }: { units: Unit[]; progress: Progress }) => (
   </ul>
 )
 
+const germanDay = (day: Day) => day.split('-').reverse().join('.')
+
+type StageProps = { stage: number; progress: Progress; onStart: Props['onStart'] }
+
+function ExamNote({ stage, progress, onStart }: StageProps) {
+  const open = isExamOpen(units, stage, progress)
+  const passed = progress.exams?.[stage]
+  const text = passed
+    ? `Geschafft am ${germanDay(passed)}. Du kannst ihn jederzeit wiederholen.`
+    : open
+      ? 'Du hast alle Lektionen dieser Stufe geschafft. Zeig in etwa zehn Minuten, was sitzt: hören, schreiben und sprechen.'
+      : 'Öffnet, wenn du alle Lektionen dieser Stufe geschafft hast.'
+  return (
+    <section className="note">
+      <div className="caption">
+        <h2>Test zu Stufe {stage}</h2>
+        {passed && <span className="strong">Bestanden</span>}
+      </div>
+      <p>{text}</p>
+      {open && (
+        <button className="btn" onClick={() => onStart({ kind: 'exam', stage })}>
+          {passed ? 'Wiederholen' : 'Test starten'}
+        </button>
+      )}
+    </section>
+  )
+}
+
+/** Ein offener Test steht weiter oben auf der Seite, damit man ihn findet. */
+const isExamDue = (stage: number, progress: Progress) => isExamOpen(units, stage, progress) && !progress.exams?.[stage]
+
+const Stage = ({ stage, progress, onStart }: StageProps) => (
+  <div className="stage">
+    <Wall units={units.filter((u) => u.stage === stage)} progress={progress} />
+    {!isExamDue(stage, progress) && <ExamNote stage={stage} progress={progress} onStart={onStart} />}
+  </div>
+)
+
 export function HomeView({ progress, today, onStart, onSprint }: Props) {
   const due = dueItems(units, progress, today).length
-  const lesson = nextLesson(units, progress)
-  const stage = units.find((u) => u.id === lesson?.unitId)?.stage ?? units.at(-1)!.stage
+  const { lesson, scene } = nextUp(units, progress, today)
+  const reading = scene?.kind === 'reading' ? scene : undefined
+  const next = lesson ?? reading
+  const nextUnit = units.find((u) => u.id === next?.unitId)
+  const stage = units.find((u) => u.id === nextLesson(units, progress)?.unitId)?.stage ?? units.at(-1)!.stage
   const otherStages = [...new Set(units.map((u) => u.stage))].filter((s) => s !== stage)
+  const examDue = [...new Set(units.map((u) => u.stage))].find((s) => isExamDue(s, progress))
   const started = Object.keys(progress.cards).length > 0
 
   return (
@@ -86,15 +128,18 @@ export function HomeView({ progress, today, onStart, onSprint }: Props) {
           <p>{message(progress, today)}</p>
         </div>
 
-        {lesson && (
+        {next && nextUnit && (
           <div className="next">
-            <Picture unit={units.find((u) => u.id === lesson.unitId)!} progress={progress} />
+            <Picture unit={nextUnit} progress={progress} />
             <div>
               <p className="strong">
-                {unitTitle(lesson)}, Lektion {lesson.number}
+                {nextUnit.title}, {lesson ? `Lektion ${lesson.number}` : SCENE_NAMES.reading}
               </p>
               <p className="italian" lang="it">
-                {lesson.words.map((w) => w.it).join(', ')}
+                {next.words
+                  .slice(0, 5)
+                  .map((w) => w.it)
+                  .join(', ')}
               </p>
             </div>
           </div>
@@ -126,6 +171,8 @@ export function HomeView({ progress, today, onStart, onSprint }: Props) {
 
       <Week progress={progress} today={today} />
 
+      {examDue && <ExamNote stage={examDue} progress={progress} onStart={onStart} />}
+
       {sprintWords(units, progress).length >= MIN_WORDS && (
         <section className="note">
           <div className="caption">
@@ -154,11 +201,11 @@ export function HomeView({ progress, today, onStart, onSprint }: Props) {
       <section>
         <h2>Deine Bilder</h2>
         <p className="small">{STAGES[stage - 1]}</p>
-        <Wall units={units.filter((u) => u.stage === stage)} progress={progress} />
+        <Stage stage={stage} progress={progress} onStart={onStart} />
         {otherStages.map((s) => (
           <details key={s}>
             <summary>{STAGES[s - 1]}</summary>
-            <Wall units={units.filter((u) => u.stage === s)} progress={progress} />
+            <Stage stage={s} progress={progress} onStart={onStart} />
           </details>
         ))}
       </section>

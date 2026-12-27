@@ -398,6 +398,45 @@ listening:
     - "Mit Koffer nimmst du besser den Bus Nummer 7."
     - "Die Haltestelle ist gleich rechts."
 
+reading:
+  title: "Il treno per Bologna"
+  words:
+    - { id: il-ritardo, it: "il ritardo", de: "die Verspätung" }
+    - { id: il-treno, it: "il treno", de: "der Zug" }
+    - { id: la-stazione, it: "la stazione", de: "der Bahnhof" }
+    - { id: il-posto, it: "il posto", de: "der Sitzplatz" }
+    - { id: il-bagaglio, it: "il bagaglio", de: "das Gepäck" }
+    - { id: il-controllore, it: "il controllore", de: "der Schaffner" }
+    - { id: scendere, it: "scendere", de: "aussteigen" }
+    - { id: salire, it: "salire", de: "einsteigen" }
+    - { id: vicino, it: "vicino", de: "nah" }
+    - { id: la-cartina, it: "la cartina", de: "der Stadtplan" }
+  lines:
+    - { it: "Il treno per Bologna ha venti minuti di ritardo.", de: "Der Zug nach Bologna hat zwanzig Minuten Verspätung." }
+    - { it: "Alla stazione fa freddo e Lucia aspetta.", de: "Am Bahnhof ist es kalt und Lucia wartet." }
+    - { it: "Finalmente sale con il suo bagaglio.", de: "Endlich steigt sie mit ihrem Gepäck ein." }
+    - { it: "Scusi, è libero questo posto?", de: "Entschuldigung, ist dieser Platz frei?" }
+    - { it: "Il controllore viene da Napoli e parla volentieri.", de: "Der Schaffner kommt aus Neapel und redet gern." }
+    - { it: "A Bologna Lucia scende e guarda la cartina.", de: "In Bologna steigt Lucia aus und schaut auf den Stadtplan." }
+    - { it: "L'albergo è vicino: ci vogliono cinque minuti a piedi.", de: "Das Hotel ist nah: Zu Fuß dauert es fünf Minuten." }
+    - { it: "Vada sempre dritto, signora, e buon viaggio!", de: "Gehen Sie immer geradeaus, und gute Reise!" }
+  questions:
+    - q: "Wie viel Verspätung hat der Zug?"
+      options:
+        - "Zwanzig Minuten"
+        - "Fünf Minuten"
+        - "Eine Stunde"
+    - q: "Woher kommt der Schaffner?"
+      options:
+        - "Aus Neapel"
+        - "Aus Bologna"
+        - "Aus Rom"
+    - q: "Wie kommt Lucia zum Hotel?"
+      options:
+        - "Zu Fuß"
+        - "Mit dem Bus"
+        - "Mit dem Taxi"
+
 literal:
   dialog:
     - "Guten-Abend, willkommen! Habt eine Reservierung?"
@@ -427,3 +466,12 @@ literal:
     - "Zu Füßen es brauchen zwanzig Minuten."
     - "Aber mit dem Koffer nehmen-Sie den-Bus Nummer sieben!"
     - "Die Haltestelle ist hier nach rechts."
+  reading:
+    - "Der Zug für Bologna hat zwanzig Minuten von Verspätung."
+    - "An-dem Bahnhof macht kalt und Lucia wartet."
+    - "Endlich steigt-ein mit dem ihrem Gepäck."
+    - "Entschuldigen-Sie, ist frei dieser Platz?"
+    - "Der Schaffner kommt von Neapel und spricht gern."
+    - "In Bologna Lucia steigt-aus und schaut den Stadtplan."
+    - "Das-Hotel ist nah: es brauchen fünf Minuten zu Füßen."
+    - "Gehen-Sie immer geradeaus, Dame, und gute Reise!"

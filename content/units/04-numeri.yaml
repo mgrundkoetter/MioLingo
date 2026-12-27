@@ -269,6 +269,45 @@ listening:
     - "Er fährt von Gleis vier statt von Gleis zwei."
     - "Der Zug nach Mailand fährt um zehn von Gleis fünf."
 
+reading:
+  title: "La giornata di Luca"
+  words:
+    - { id: undici, it: "undici", de: "elf" }
+    - { id: dodici, it: "dodici", de: "zwölf" }
+    - { id: venti, it: "venti", de: "zwanzig" }
+    - { id: cento, it: "cento", de: "hundert" }
+    - { id: il-giorno, it: "il giorno", de: "der Tag" }
+    - { id: lorologio, it: "l'orologio", de: "die Uhr" }
+    - { id: alzarsi, it: "alzarsi", de: "aufstehen" }
+    - { id: cominciare, it: "cominciare", de: "anfangen" }
+    - { id: la-lezione, it: "la lezione", de: "der Unterricht" }
+    - { id: il-pranzo, it: "il pranzo", de: "das Mittagessen" }
+  lines:
+    - { it: "Luca si alza presto: alle sei e venti.", de: "Luca steht früh auf: um zwanzig nach sechs." }
+    - { it: "Guarda l'orologio: è già tardi!", de: "Er schaut auf die Uhr: Es ist schon spät!" }
+    - { it: "La lezione comincia alle otto.", de: "Der Unterricht beginnt um acht." }
+    - { it: "Gli studenti sono cento.", de: "Es sind hundert Studenten." }
+    - { it: "Alle undici Luca mangia un panino.", de: "Um elf isst Luca ein belegtes Brötchen." }
+    - { it: "Il pranzo è alle dodici e mezza.", de: "Mittagessen gibt es um halb eins." }
+    - { it: "Il pomeriggio Luca lavora in un bar.", de: "Nachmittags arbeitet Luca in einer Bar." }
+    - { it: "Che giorno è domani? Sabato, finalmente!", de: "Welcher Tag ist morgen? Endlich Samstag!" }
+  questions:
+    - q: "Wann steht Luca auf?"
+      options:
+        - "Um zwanzig nach sechs"
+        - "Um zehn nach sechs"
+        - "Um zwanzig nach sieben"
+    - q: "Wann gibt es Mittagessen?"
+      options:
+        - "Um halb eins"
+        - "Um halb zwölf"
+        - "Um eins"
+    - q: "Was macht Luca am Nachmittag?"
+      options:
+        - "Er arbeitet in einer Bar."
+        - "Er lernt zu Hause."
+        - "Er spielt Fußball."
+
 literal:
   dialog:
     - "Hallo! Hast Zeit morgen Abend?"
@@ -295,3 +334,12 @@ literal:
     - "Achtung: heute nicht fährt-ab vom Gleis zwei."
     - "Der Zug für Mailand fährt-ab um-die zehn vom Gleis fünf."
     - "Gute Reise!"
+  reading:
+    - "Luca sich erhebt früh: um-die sechs und zwanzig."
+    - "Schaut die-Uhr: ist schon spät!"
+    - "Der Unterricht beginnt um-die acht."
+    - "Die Studenten sind hundert."
+    - "Um-die elf Luca isst ein Brötchen."
+    - "Das Mittagessen ist um-die zwölf und halb."
+    - "Den Nachmittag Luca arbeitet in einer Bar."
+    - "Welcher Tag ist morgen? Samstag, endlich!"

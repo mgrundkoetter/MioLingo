@@ -9,11 +9,14 @@ import { CloseButton, Player } from './controls'
 import { Mixed, RuleBody } from './RuleBody'
 import { DialogStep } from './steps/DialogStep'
 import { DiscoverStep } from './steps/DiscoverStep'
+import { ExamListeningStep } from './steps/ExamListeningStep'
+import { ExamTaskStep } from './steps/ExamTaskStep'
 import { ExplainStep } from './steps/ExplainStep'
 import { GapStep } from './steps/GapStep'
 import { IntroStep } from './steps/IntroStep'
 import { ListeningStep } from './steps/ListeningStep'
 import { PairsStep } from './steps/PairsStep'
+import { ReadingStep } from './steps/ReadingStep'
 import { RoleplayStep } from './steps/RoleplayStep'
 import { SpeakStep } from './steps/SpeakStep'
 import { StoryStep } from './steps/StoryStep'
@@ -40,7 +43,7 @@ const HINTS: Record<Verdict, string> = {
 }
 
 export function SessionView({ session, onGrade, onExercisesDone, onQuit, onFinish }: Props) {
-  const [run, setRun] = useState(() => startRun(session.steps, !session.test))
+  const [run, setRun] = useState(() => startRun(session.steps, !session.test && !session.exam))
   const [turn, setTurn] = useState(0)
   const [verdict, setVerdict] = useState<Verdict>()
   const step = run.queue[0]!
@@ -92,6 +95,12 @@ export function SessionView({ session, onGrade, onExercisesDone, onQuit, onFinis
         return <StoryStep scene={step.scene} onDone={() => next({})} />
       case 'listening':
         return <ListeningStep scene={step.scene} onDone={() => next({})} />
+      case 'reading':
+        return <ReadingStep scene={step.scene} onDone={() => next({})} />
+      case 'exam-listening':
+        return <ExamListeningStep exam={step.exam} onDone={next} />
+      case 'exam-task':
+        return <ExamTaskStep exam={step.exam} skill={step.skill} onDone={next} />
       case 'tell':
         return <TellStep scene={step.scene} onDone={() => next({})} />
       case 'pairs':

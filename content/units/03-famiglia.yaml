@@ -279,6 +279,45 @@ listening:
     - "Es gibt einen großen, netten Hund."
     - "Marco fragt, ob du auch kommst."
 
+reading:
+  title: "Siamo in nove"
+  words:
+    - { id: il-nipote, it: "il nipote", de: "der Enkel, der Neffe" }
+    - { id: la-zia, it: "la zia", de: "die Tante" }
+    - { id: il-cugino, it: "il cugino", de: "der Cousin" }
+    - { id: la-cucina, it: "la cucina", de: "die Küche" }
+    - { id: divorziato, it: "divorziato", de: "geschieden" }
+    - { id: leta, it: "l'età", de: "das Alter" }
+    - { id: il-gemello, it: "il gemello", de: "der Zwilling" }
+    - { id: tranquillo, it: "tranquillo", de: "ruhig" }
+    - { id: abbracciare, it: "abbracciare", de: "umarmen" }
+    - { id: sempre, it: "sempre", de: "immer" }
+  lines:
+    - { it: "Questa è la mia famiglia: siamo in nove.", de: "Das ist meine Familie: Wir sind zu neunt." }
+    - { it: "I miei nonni hanno una casa tranquilla a Siena.", de: "Meine Großeltern haben ein ruhiges Haus in Siena." }
+    - { it: "Mia zia è divorziata e abita con loro.", de: "Meine Tante ist geschieden und wohnt bei ihnen." }
+    - { it: "I suoi figli sono gemelli e hanno dieci anni.", de: "Ihre Söhne sind Zwillinge und zehn Jahre alt." }
+    - { it: "La domenica siamo tutti in cucina.", de: "Sonntags sind wir alle in der Küche." }
+    - { it: "La cucina è piccola, ma il tavolo è grande.", de: "Die Küche ist klein, aber der Tisch ist groß." }
+    - { it: "La nonna abbraccia sempre i nipoti.", de: "Die Großmutter umarmt immer die Enkel." }
+    - { it: "E tu? Che età hanno i tuoi cugini?", de: "Und du? Wie alt sind deine Cousins?" }
+  questions:
+    - q: "Wo wohnen die Großeltern?"
+      options:
+        - "In Siena"
+        - "In Rom"
+        - "In Neapel"
+    - q: "Wie alt sind die Zwillinge?"
+      options:
+        - "Zehn"
+        - "Neun"
+        - "Zwölf"
+    - q: "Wo ist die Familie am Sonntag?"
+      options:
+        - "In der Küche"
+        - "Im Garten"
+        - "Im Restaurant"
+
 literal:
   dialog:
     - "Schau, diese ist die meine Familie."
@@ -307,3 +346,12 @@ literal:
     - "Mein Großvater hat neunzig-Jahre und erzählt immer die gleiche Geschichte!"
     - "Und dann da-ist der Hund: ist sehr groß, aber ist sympathisch."
     - "Kommst auch du?"
+  reading:
+    - "Diese ist die meine Familie: sind in neun."
+    - "Die meine Großeltern haben ein Haus ruhiges in Siena."
+    - "Meine Tante ist geschieden und wohnt mit ihnen."
+    - "Die ihre Söhne sind Zwillinge und haben zehn Jahre."
+    - "Den Sonntag sind alle in Küche."
+    - "Die Küche ist klein, aber der Tisch ist groß."
+    - "Die Großmutter umarmt immer die Enkel."
+    - "Und du? Welches Alter haben die deine Cousins?"
