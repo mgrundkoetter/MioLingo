@@ -33,7 +33,7 @@
  },
  "conoscersi.s04": {
   "text": "Buonasera, come stai?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "conoscersi.s05": {
   "text": "Sto bene, grazie.",
@@ -69,7 +69,7 @@
  },
  "conoscersi.s08": {
   "text": "Sono di Berlino.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "conoscersi.s09": {
   "text": "Dove abiti?",
@@ -81,7 +81,7 @@
  },
  "conoscersi.s11": {
   "text": "Lucia è italiana.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "conoscersi.s12": {
   "text": "Roma è una città molto bella.",
@@ -97,7 +97,7 @@
  },
  "conoscersi.un-po": {
   "text": "un po'",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "conoscersi.la-lingua": {
   "text": "la lingua",
@@ -105,7 +105,7 @@
  },
  "conoscersi.scusa": {
   "text": "scusa",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "conoscersi.s13": {
   "text": "Parli tedesco?",
@@ -117,7 +117,7 @@
  },
  "conoscersi.s15": {
   "text": "Scusa, non capisco.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "conoscersi.s16": {
   "text": "Puoi ripetere, per favore?",
@@ -149,11 +149,11 @@
  },
  "conoscersi.lufficio": {
   "text": "l'ufficio",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "conoscersi.s19": {
   "text": "Che lavoro fai?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "conoscersi.s20": {
   "text": "Lavoro in un ufficio.",
@@ -165,7 +165,7 @@
  },
  "conoscersi.s22": {
   "text": "Dove lavori?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "conoscersi.s23": {
   "text": "Mia sorella è insegnante.",
@@ -177,7 +177,7 @@
  },
  "conoscersi.lamico": {
   "text": "l'amico",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "conoscersi.lamica": {
   "text": "l'amica",
@@ -201,7 +201,7 @@
  },
  "conoscersi.s26": {
   "text": "Oggi sono un po' stanco.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "conoscersi.s27": {
   "text": "Noi siamo amici.",
@@ -245,7 +245,7 @@
  },
  "conoscersi.anche": {
   "text": "anche",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "conoscersi.ma": {
   "text": "ma",
@@ -421,7 +421,7 @@
  },
  "al-bar.s03": {
   "text": "Vorrei un bicchiere d'acqua.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "al-bar.s04": {
   "text": "Prendi un caffè?",
@@ -437,15 +437,15 @@
  },
  "al-bar.la-birra": {
   "text": "la birra",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "al-bar.il-vino": {
   "text": "il vino",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "al-bar.il-latte": {
   "text": "il latte",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "al-bar.lo-zucchero": {
   "text": "lo zucchero",
@@ -453,11 +453,11 @@
  },
  "al-bar.bere": {
   "text": "bere",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "al-bar.s07": {
   "text": "Cosa bevi?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "al-bar.s08": {
   "text": "Bevo una birra.",
@@ -469,7 +469,7 @@
  },
  "al-bar.s10": {
   "text": "Vorrei un tè con latte.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "al-bar.s11": {
   "text": "Il vino rosso è buono.",
@@ -493,7 +493,7 @@
  },
  "al-bar.il-pane": {
   "text": "il pane",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "al-bar.la-fame": {
   "text": "la fame",
@@ -505,7 +505,7 @@
  },
  "al-bar.s14": {
   "text": "Hai sete?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "al-bar.s15": {
   "text": "Mangio un panino con formaggio.",
@@ -521,7 +521,7 @@
  },
  "al-bar.s18": {
   "text": "Noi mangiamo una pizza.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "al-bar.il-conto": {
   "text": "il conto",
@@ -529,7 +529,7 @@
  },
  "al-bar.pagare": {
   "text": "pagare",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "al-bar.quanto": {
   "text": "quanto",
@@ -553,7 +553,7 @@
  },
  "al-bar.s21": {
   "text": "Posso pagare con la carta?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "al-bar.s22": {
   "text": "Costa tre euro.",
@@ -585,11 +585,11 @@
  },
  "al-bar.freddo": {
   "text": "freddo",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "al-bar.s25": {
   "text": "Un tavolo per due, per favore.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "al-bar.s26": {
   "text": "Il cameriere è gentile.",
@@ -605,7 +605,7 @@
  },
  "al-bar.s29": {
   "text": "Il caffè è ancora caldo.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "al-bar.s30": {
   "text": "Prendo un gelato al limone.",
@@ -729,7 +729,7 @@
  },
  "al-bar.listening-1": {
   "text": "Scusi, vorrei un panino al formaggio.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "al-bar.listening-2": {
   "text": "Mi dispiace, i panini sono finiti.",
@@ -737,7 +737,7 @@
  },
  "al-bar.listening-3": {
   "text": "Allora prendo un cornetto e un tè.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "al-bar.listening-4": {
   "text": "Il tè caldo o freddo?",
@@ -745,7 +745,7 @@
  },
  "al-bar.listening-5": {
   "text": "Freddo, con limone e senza zucchero, per favore.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "al-bar.listening-6": {
   "text": "Subito. Sono cinque euro.",
@@ -753,7 +753,7 @@
  },
  "al-bar.listening-7": {
   "text": "Posso pagare con la carta?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "al-bar.listening-8": {
   "text": "Oggi no, mi dispiace. Solo contanti.",
@@ -805,7 +805,7 @@
  },
  "famiglia.il-fratello": {
   "text": "il fratello",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "famiglia.la-sorella": {
   "text": "la sorella",
@@ -825,7 +825,7 @@
  },
  "famiglia.s04": {
   "text": "Mio padre lavora molto.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "famiglia.s05": {
   "text": "La mia famiglia è grande.",
@@ -853,7 +853,7 @@
  },
  "famiglia.sposato": {
   "text": "sposato",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "famiglia.s07": {
   "text": "Sei sposato?",
@@ -861,7 +861,7 @@
  },
  "famiglia.s08": {
   "text": "Abbiamo due figli.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "famiglia.s09": {
   "text": "I miei genitori abitano a Milano.",
@@ -873,7 +873,7 @@
  },
  "famiglia.s11": {
   "text": "La loro figlia studia a Bologna.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "famiglia.s12": {
   "text": "Mio figlio va a scuola.",
@@ -893,11 +893,11 @@
  },
  "famiglia.vecchio": {
   "text": "vecchio",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "famiglia.giovane": {
   "text": "giovane",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "famiglia.s13": {
   "text": "Quanti anni hai?",
@@ -909,7 +909,7 @@
  },
  "famiglia.s15": {
   "text": "Lo zio Carlo è ancora giovane.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "famiglia.s16": {
   "text": "Il nonno racconta una storia.",
@@ -929,7 +929,7 @@
  },
  "famiglia.il-cane": {
   "text": "il cane",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "famiglia.il-gatto": {
   "text": "il gatto",
@@ -937,7 +937,7 @@
  },
  "famiglia.grande": {
   "text": "grande",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "famiglia.piccolo": {
   "text": "piccolo",
@@ -945,7 +945,7 @@
  },
  "famiglia.s19": {
   "text": "Il cane è in giardino.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "famiglia.s20": {
   "text": "I gatti sono piccoli.",
@@ -957,7 +957,7 @@
  },
  "famiglia.s22": {
   "text": "Sono a casa.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "famiglia.s23": {
   "text": "Avete un cane?",
@@ -969,7 +969,7 @@
  },
  "famiglia.la-moglie": {
   "text": "la moglie",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "famiglia.il-marito": {
   "text": "il marito",
@@ -993,7 +993,7 @@
  },
  "famiglia.s26": {
   "text": "Suo marito parla tedesco.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "famiglia.s27": {
   "text": "Mangiamo sempre insieme.",
@@ -1021,7 +1021,7 @@
  },
  "famiglia.s33": {
   "text": "Quello è mio fratello.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "famiglia.il-nipote": {
   "text": "il nipote",
@@ -1033,15 +1033,15 @@
  },
  "famiglia.il-cugino": {
   "text": "il cugino",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "famiglia.la-cucina": {
   "text": "la cucina",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "famiglia.divorziato": {
   "text": "divorziato",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "famiglia.leta": {
   "text": "l'età",
@@ -1053,11 +1053,11 @@
  },
  "famiglia.tranquillo": {
   "text": "tranquillo",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "famiglia.abbracciare": {
   "text": "abbracciare",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "famiglia.sempre": {
   "text": "sempre",
@@ -1217,7 +1217,7 @@
  },
  "numeri.s02": {
   "text": "Siamo in quattro.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "numeri.s03": {
   "text": "Ho tre gatti.",
@@ -1233,11 +1233,11 @@
  },
  "numeri.s06": {
   "text": "Qual è il tuo numero?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "numeri.s31": {
   "text": "Quanto costa quel biglietto?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "numeri.s32": {
   "text": "Quello zaino costa cinque euro.",
@@ -1297,7 +1297,7 @@
  },
  "numeri.la-sera": {
   "text": "la sera",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "numeri.la-notte": {
   "text": "la notte",
@@ -1309,7 +1309,7 @@
  },
  "numeri.s13": {
   "text": "A che ora ceniamo?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "numeri.s14": {
   "text": "Ceniamo alle otto di sera.",
@@ -1325,7 +1325,7 @@
  },
  "numeri.s17": {
   "text": "Lavoro dalle nove alle cinque.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "numeri.s18": {
   "text": "Nel pomeriggio studio italiano.",
@@ -1337,7 +1337,7 @@
  },
  "numeri.venerdi": {
   "text": "venerdì",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "numeri.sabato": {
   "text": "sabato",
@@ -1357,7 +1357,7 @@
  },
  "numeri.s20": {
   "text": "Oggi è venerdì.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "numeri.s21": {
   "text": "Sabato andiamo al mare.",
@@ -1373,7 +1373,7 @@
  },
  "numeri.s24": {
   "text": "Il museo è chiuso il lunedì.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "numeri.domani": {
   "text": "domani",
@@ -1381,7 +1381,7 @@
  },
  "numeri.ieri": {
   "text": "ieri",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "numeri.tardi": {
   "text": "tardi",
@@ -1389,7 +1389,7 @@
  },
  "numeri.presto": {
   "text": "presto",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "numeri.libero": {
   "text": "libero",
@@ -1409,7 +1409,7 @@
  },
  "numeri.s28": {
   "text": "Domani mi alzo presto.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "numeri.s29": {
   "text": "Mi dispiace, non ho tempo.",
@@ -1589,7 +1589,7 @@
  },
  "tempo-libero.il-libro": {
   "text": "il libro",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.il-giornale": {
   "text": "il giornale",
@@ -1601,7 +1601,7 @@
  },
  "tempo-libero.s01": {
   "text": "Leggo un libro.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.s02": {
   "text": "Marta legge il giornale.",
@@ -1617,7 +1617,7 @@
  },
  "tempo-libero.s05": {
   "text": "I bambini leggono molto.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.s06": {
   "text": "Scrivo una lettera a mia madre.",
@@ -1633,15 +1633,15 @@
  },
  "tempo-libero.sentire": {
   "text": "sentire",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.la-musica": {
   "text": "la musica",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.la-canzone": {
   "text": "la canzone",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.s07": {
   "text": "Dormi ancora?",
@@ -1653,7 +1653,7 @@
  },
  "tempo-libero.s09": {
   "text": "Sento la musica.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.s10": {
   "text": "Il film finisce tardi.",
@@ -1665,7 +1665,7 @@
  },
  "tempo-libero.s12": {
   "text": "Mio figlio dorme fino alle dieci.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.ballare": {
   "text": "ballare",
@@ -1673,11 +1673,11 @@
  },
  "tempo-libero.cantare": {
   "text": "cantare",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.correre": {
   "text": "correre",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.il-film": {
   "text": "il film",
@@ -1701,7 +1701,7 @@
  },
  "tempo-libero.s16": {
   "text": "Mi piacciono i film italiani.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.s17": {
   "text": "Mia sorella canta molto bene.",
@@ -1713,7 +1713,7 @@
  },
  "tempo-libero.nuotare": {
   "text": "nuotare",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.il-mare": {
   "text": "il mare",
@@ -1749,7 +1749,7 @@
  },
  "tempo-libero.s23": {
   "text": "Mi piace molto la montagna.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.s24": {
   "text": "Mio padre va a lavorare in treno.",
@@ -1769,7 +1769,7 @@
  },
  "tempo-libero.la-chitarra": {
   "text": "la chitarra",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.la-partita": {
   "text": "la partita",
@@ -1785,7 +1785,7 @@
  },
  "tempo-libero.s27": {
   "text": "Stasera guardiamo la partita.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.s28": {
   "text": "Giochiamo a carte?",
@@ -1797,7 +1797,7 @@
  },
  "tempo-libero.s30": {
   "text": "Sai suonare la chitarra?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.il-parco": {
   "text": "il parco",
@@ -1817,15 +1817,15 @@
  },
  "tempo-libero.la-storia": {
   "text": "la storia",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.allegro": {
   "text": "allegro",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.vincere": {
   "text": "vincere",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.la-squadra": {
   "text": "la squadra",
@@ -1941,35 +1941,35 @@
  },
  "tempo-libero.reading-1": {
   "text": "Il sabato Elena va al parco con gli amici.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.reading-2": {
   "text": "È un gruppo allegro: tutti amano lo sport.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.reading-3": {
   "text": "Giulio apre un libro e legge una storia.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.reading-4": {
   "text": "Sara disegna gli alberi e ascolta la musica.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.reading-5": {
   "text": "I ragazzi giocano a calcio.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.reading-6": {
   "text": "La squadra di Elena vince spesso.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.reading-7": {
   "text": "La sera vanno al cinema o a ballare.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo-libero.reading-8": {
   "text": "E a te, cosa piace fare il sabato?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.la-pasta": {
   "text": "la pasta",
@@ -1993,7 +1993,7 @@
  },
  "cucina.s01": {
   "text": "Compro del pane.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.s02": {
   "text": "Mangiamo della pasta.",
@@ -2009,7 +2009,7 @@
  },
  "cucina.s05": {
   "text": "Il pesce è fresco oggi.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.s06": {
   "text": "Vuoi dell'acqua?",
@@ -2045,7 +2045,7 @@
  },
  "cucina.s09": {
   "text": "Manca un po' di sale.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.s10": {
   "text": "Il bicchiere è sul tavolo.",
@@ -2057,7 +2057,7 @@
  },
  "cucina.s12": {
   "text": "Abbiamo due bottiglie di latte.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.fare": {
   "text": "fare",
@@ -2077,7 +2077,7 @@
  },
  "cucina.la-ricetta": {
   "text": "la ricetta",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.s13": {
   "text": "Cosa fai stasera?",
@@ -2093,7 +2093,7 @@
  },
  "cucina.s16": {
   "text": "È una ricetta di mia nonna.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.s17": {
   "text": "Facciamo una torta?",
@@ -2117,7 +2117,7 @@
  },
  "cucina.la-frutta": {
   "text": "la frutta",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.dolce": {
   "text": "dolce",
@@ -2141,7 +2141,7 @@
  },
  "cucina.s23": {
   "text": "Mio figlio non mangia verdura.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.s24": {
   "text": "Perché non mangi niente?",
@@ -2153,15 +2153,15 @@
  },
  "cucina.il-minuto": {
   "text": "il minuto",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.pronto": {
   "text": "pronto",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.il-forno": {
   "text": "il forno",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.aspettare": {
   "text": "aspettare",
@@ -2177,7 +2177,7 @@
  },
  "cucina.s27": {
   "text": "La cena è pronta!",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.s28": {
   "text": "Dobbiamo aspettare dieci minuti.",
@@ -2189,15 +2189,15 @@
  },
  "cucina.s30": {
   "text": "La pasta deve cuocere otto minuti.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.la-cipolla": {
   "text": "la cipolla",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.laglio": {
   "text": "l'aglio",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.lolio": {
   "text": "l'olio",
@@ -2213,7 +2213,7 @@
  },
  "cucina.mettere": {
   "text": "mettere",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.aggiungere": {
   "text": "aggiungere",
@@ -2221,7 +2221,7 @@
  },
  "cucina.lingrediente": {
   "text": "l'ingrediente",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.fresco": {
   "text": "fresco",
@@ -2229,7 +2229,7 @@
  },
  "cucina.il-basilico": {
   "text": "il basilico",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.dialog-1": {
   "text": "Allora, facciamo la pasta al pomodoro?",
@@ -2333,39 +2333,39 @@
  },
  "cucina.reading-1": {
   "text": "Gli ingredienti sono pochi, ma freschi.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.reading-2": {
   "text": "Devi comprare dei pomodori, una cipolla e dell'aglio.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.reading-3": {
   "text": "Prima tagli la cipolla e l'aglio.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.reading-4": {
   "text": "Poi metti un po' d'olio nella padella.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.reading-5": {
   "text": "Aggiungi i pomodori e aspetti dieci minuti.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.reading-6": {
   "text": "Nella pentola fai la pasta con del sale.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.reading-7": {
   "text": "Alla fine aggiungi il basilico fresco.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "cucina.reading-8": {
   "text": "La nonna non usa mai il formaggio!",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.la-camicia": {
   "text": "la camicia",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.la-giacca": {
   "text": "la giacca",
@@ -2397,7 +2397,7 @@
  },
  "vestiti.s04": {
   "text": "Il cane nero è di Paolo.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.s05": {
   "text": "I pomodori sono ancora verdi.",
@@ -2413,7 +2413,7 @@
  },
  "vestiti.blu": {
   "text": "blu",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.giallo": {
   "text": "giallo",
@@ -2421,7 +2421,7 @@
  },
  "vestiti.la-gonna": {
   "text": "la gonna",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.i-pantaloni": {
   "text": "i pantaloni",
@@ -2433,7 +2433,7 @@
  },
  "vestiti.s08": {
   "text": "La gonna rossa è troppo corta.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.s09": {
   "text": "Il limone è giallo.",
@@ -2445,7 +2445,7 @@
  },
  "vestiti.s11": {
   "text": "Mi piace il vino rosso.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.s12": {
   "text": "Questi pantaloni sono molto comodi.",
@@ -2457,7 +2457,7 @@
  },
  "vestiti.meno": {
   "text": "meno",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.alto": {
   "text": "alto",
@@ -2481,7 +2481,7 @@
  },
  "vestiti.s15": {
   "text": "Il prezzo è troppo alto.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.s16": {
   "text": "Questi pantaloni sono larghi.",
@@ -2517,7 +2517,7 @@
  },
  "vestiti.s19": {
   "text": "Che bel vestito!",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.s20": {
   "text": "Il tuo cappello è molto bello.",
@@ -2529,7 +2529,7 @@
  },
  "vestiti.s22": {
   "text": "Hai una bella borsa.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.s23": {
   "text": "Le scarpe nere sono di mia sorella.",
@@ -2541,7 +2541,7 @@
  },
  "vestiti.provare": {
   "text": "provare",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.la-taglia": {
   "text": "la taglia",
@@ -2549,7 +2549,7 @@
  },
  "vestiti.portare": {
   "text": "portare",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.corto": {
   "text": "corto",
@@ -2565,7 +2565,7 @@
  },
  "vestiti.s26": {
   "text": "Che taglia porta?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.s27": {
   "text": "La giacca è cara, ma la compro.",
@@ -2609,7 +2609,7 @@
  },
  "vestiti.stretto": {
   "text": "stretto",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.la-vetrina": {
   "text": "la vetrina",
@@ -2617,7 +2617,7 @@
  },
  "vestiti.costare": {
   "text": "costare",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.il-camerino": {
   "text": "il camerino",
@@ -2625,7 +2625,7 @@
  },
  "vestiti.dialog-1": {
   "text": "Buongiorno, posso aiutarLa?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.dialog-2": {
   "text": "Sì, cerco una giacca.",
@@ -2633,7 +2633,7 @@
  },
  "vestiti.dialog-3": {
   "text": "Di che colore?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.dialog-4": {
   "text": "Blu o nera.",
@@ -2641,7 +2641,7 @@
  },
  "vestiti.dialog-5": {
   "text": "Che taglia porta?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.dialog-6": {
   "text": "La M.",
@@ -2649,7 +2649,7 @@
  },
  "vestiti.dialog-7": {
   "text": "Ecco, questa è molto bella.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.dialog-8": {
   "text": "Posso provarla?",
@@ -2657,7 +2657,7 @@
  },
  "vestiti.dialog-9": {
   "text": "Certo. Allora, come va?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.dialog-10": {
   "text": "Va bene, la prendo.",
@@ -2665,7 +2665,7 @@
  },
  "vestiti.dialog-11": {
   "text": "Perfetto, sono ottanta euro.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vestiti.story-1": {
   "text": "Marco ha una giacca nuova, bella e molto cara.",
@@ -2781,7 +2781,7 @@
  },
  "tempo.s03": {
   "text": "Il cielo è blu.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo.s04": {
   "text": "C'è troppo vento.",
@@ -2809,7 +2809,7 @@
  },
  "tempo.brutto": {
   "text": "brutto",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo.lombrello": {
   "text": "l'ombrello",
@@ -2817,7 +2817,7 @@
  },
  "tempo.s07": {
   "text": "Che tempo fa?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo.s08": {
   "text": "Oggi fa molto caldo.",
@@ -2829,7 +2829,7 @@
  },
  "tempo.s10": {
   "text": "Dov'è il mio ombrello?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo.s11": {
   "text": "Hai freddo?",
@@ -2849,7 +2849,7 @@
  },
  "tempo.la-neve": {
   "text": "la neve",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo.guardare": {
   "text": "guardare",
@@ -2857,7 +2857,7 @@
  },
  "tempo.la-finestra": {
   "text": "la finestra",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo.s13": {
   "text": "Sta piovendo.",
@@ -2865,7 +2865,7 @@
  },
  "tempo.s14": {
   "text": "Cosa stai facendo?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo.s15": {
   "text": "Sto guardando un film.",
@@ -2881,7 +2881,7 @@
  },
  "tempo.s18": {
   "text": "I bambini giocano nella neve.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo.la-primavera": {
   "text": "la primavera",
@@ -2893,7 +2893,7 @@
  },
  "tempo.lautunno": {
   "text": "l'autunno",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo.linverno": {
   "text": "l'inverno",
@@ -2913,7 +2913,7 @@
  },
  "tempo.s21": {
   "text": "In inverno nevica spesso.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo.s22": {
   "text": "La primavera è bellissima qui.",
@@ -2929,7 +2929,7 @@
  },
  "tempo.se": {
   "text": "se",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo.quando": {
   "text": "quando",
@@ -2949,7 +2949,7 @@
  },
  "tempo.s25": {
   "text": "Se piove, resto a casa.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo.s26": {
   "text": "Quando torni?",
@@ -2965,7 +2965,7 @@
  },
  "tempo.s29": {
   "text": "Domani mattina fa bel tempo.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo.s30": {
   "text": "Quando fa caldo, mangio un gelato.",
@@ -2973,7 +2973,7 @@
  },
  "tempo.la-pioggia": {
   "text": "la pioggia",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo.il-temporale": {
   "text": "il temporale",
@@ -2989,11 +2989,11 @@
  },
  "tempo.asciutto": {
   "text": "asciutto",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo.bagnato": {
   "text": "bagnato",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo.fuori": {
   "text": "fuori",
@@ -3005,7 +3005,7 @@
  },
  "tempo.la-coperta": {
   "text": "la coperta",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "tempo.la-stagione": {
   "text": "la stagione",
@@ -3145,7 +3145,7 @@
  },
  "ristorante.ordinare": {
   "text": "ordinare",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ristorante.il-menu": {
   "text": "il menù",
@@ -3173,7 +3173,7 @@
  },
  "ristorante.s03": {
   "text": "Possiamo avere il menù?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ristorante.s04": {
   "text": "Mia figlia vuole solo il primo.",
@@ -3197,11 +3197,11 @@
  },
  "ristorante.la-fragola": {
   "text": "la fragola",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ristorante.il-supermercato": {
   "text": "il supermercato",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ristorante.la-busta": {
   "text": "la busta",
@@ -3209,7 +3209,7 @@
  },
  "ristorante.s07": {
   "text": "Vado al mercato.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ristorante.s08": {
   "text": "Deve pagare alla cassa.",
@@ -3221,7 +3221,7 @@
  },
  "ristorante.s10": {
   "text": "Il supermercato chiude alle otto.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ristorante.s11": {
   "text": "Vuole una busta?",
@@ -3237,7 +3237,7 @@
  },
  "ristorante.la-forchetta": {
   "text": "la forchetta",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ristorante.il-coltello": {
   "text": "il coltello",
@@ -3245,7 +3245,7 @@
  },
  "ristorante.il-cucchiaio": {
   "text": "il cucchiaio",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ristorante.linsalata": {
   "text": "l'insalata",
@@ -3257,7 +3257,7 @@
  },
  "ristorante.s14": {
   "text": "Il coltello è sul tavolo.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ristorante.s15": {
   "text": "Manca una forchetta.",
@@ -3273,7 +3273,7 @@
  },
  "ristorante.s18": {
   "text": "Posso avere un cucchiaio?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ristorante.consigliare": {
   "text": "consigliare",
@@ -3305,7 +3305,7 @@
  },
  "ristorante.s21": {
   "text": "Le consiglio il pesce.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ristorante.s22": {
   "text": "Ti do la mia forchetta.",
@@ -3325,7 +3325,7 @@
  },
  "ristorante.troppo": {
   "text": "troppo",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ristorante.il-tavolo-libero": {
   "text": "il tavolo libero",
@@ -3341,7 +3341,7 @@
  },
  "ristorante.s25": {
   "text": "C'è troppo sale nella pasta.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ristorante.s26": {
   "text": "Quante persone siete?",
@@ -3357,7 +3357,7 @@
  },
  "ristorante.s29": {
   "text": "La carne è troppo cara.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ristorante.s30": {
   "text": "C'è uno sconto?",
@@ -3385,7 +3385,7 @@
  },
  "ristorante.il-tovagliolo": {
   "text": "il tovagliolo",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ristorante.assaggiare": {
   "text": "assaggiare",
@@ -3541,7 +3541,7 @@
  },
  "casa.il-divano": {
   "text": "il divano",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.accanto-a": {
   "text": "accanto a",
@@ -3549,7 +3549,7 @@
  },
  "casa.dietro": {
   "text": "dietro",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.la-lampada": {
   "text": "la lampada",
@@ -3569,7 +3569,7 @@
  },
  "casa.s04": {
   "text": "Il tavolo è davanti alla finestra.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.s05": {
   "text": "Il divano nuovo è molto comodo.",
@@ -3581,7 +3581,7 @@
  },
  "casa.svegliarsi": {
   "text": "svegliarsi",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.lavarsi": {
   "text": "lavarsi",
@@ -3605,7 +3605,7 @@
  },
  "casa.s08": {
   "text": "I bambini si lavano in bagno.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.s09": {
   "text": "A che ora vi svegliate?",
@@ -3617,7 +3617,7 @@
  },
  "casa.s11": {
   "text": "Il bagno è accanto alla cucina.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.s12": {
   "text": "La domenica non ci svegliamo presto.",
@@ -3625,7 +3625,7 @@
  },
  "casa.prima": {
   "text": "prima",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.dopo": {
   "text": "dopo",
@@ -3633,11 +3633,11 @@
  },
  "casa.pulire": {
   "text": "pulire",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.la-doccia": {
   "text": "la doccia",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.riposare": {
   "text": "riposare",
@@ -3653,7 +3653,7 @@
  },
  "casa.s15": {
   "text": "Faccio la doccia la mattina.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.s16": {
   "text": "Sabato puliamo la casa.",
@@ -3689,7 +3689,7 @@
  },
  "casa.s19": {
   "text": "Ogni giorno prendo l'autobus.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.s20": {
   "text": "Lavora tutto il giorno.",
@@ -3701,7 +3701,7 @@
  },
  "casa.s22": {
   "text": "Facciamo la spesa ogni settimana.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.s23": {
   "text": "Il mio vicino è molto gentile.",
@@ -3721,7 +3721,7 @@
  },
  "casa.trovare": {
   "text": "trovare",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.lasciugamano": {
   "text": "l'asciugamano",
@@ -3729,7 +3729,7 @@
  },
  "casa.larmadio": {
   "text": "l'armadio",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.s25": {
   "text": "Cerco le chiavi e non le trovo.",
@@ -3737,7 +3737,7 @@
  },
  "casa.s26": {
   "text": "I piatti? Li lavo dopo.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.s27": {
   "text": "Gli asciugamani sono nell'armadio.",
@@ -3777,7 +3777,7 @@
  },
  "casa.il-tappeto": {
   "text": "il tappeto",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.il-rumore": {
   "text": "il rumore",
@@ -3789,11 +3789,11 @@
  },
  "casa.comodo": {
   "text": "comodo",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.sopra": {
   "text": "sopra",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.dialog-1": {
   "text": "Ciao, entra! Questa è la mia casa nuova.",
@@ -3869,31 +3869,31 @@
  },
  "casa.listening-1": {
   "text": "Ciao! Le chiavi sono dalla vicina, la signora Conti.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.listening-2": {
   "text": "Il bagno è accanto alla cucina.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.listening-3": {
   "text": "Gli asciugamani sono nell'armadio, dietro la porta.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.listening-4": {
   "text": "Ogni mattina devi dare il latte al gatto.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.listening-5": {
   "text": "Il gatto dorme sempre sotto il letto.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.listening-6": {
   "text": "Prima di uscire devi chiudere tutte le finestre.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.listening-7": {
   "text": "Grazie mille, a presto!",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "casa.reading-1": {
   "text": "Sofia ha un appartamento nuovo al terzo piano.",
@@ -3945,11 +3945,11 @@
  },
  "viaggi.il-passaporto": {
   "text": "il passaporto",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.s01": {
   "text": "Vieni con noi?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.s02": {
   "text": "Vengo anch'io!",
@@ -3965,7 +3965,7 @@
  },
  "viaggi.s05": {
   "text": "Mio padre viene all'aeroporto.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.s06": {
   "text": "Ha il passaporto?",
@@ -3977,7 +3977,7 @@
  },
  "viaggi.il-binario": {
   "text": "il binario",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.partire": {
   "text": "partire",
@@ -4001,7 +4001,7 @@
  },
  "viaggi.s09": {
   "text": "Domani vado dal medico.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.s10": {
   "text": "Un biglietto per Firenze, per favore.",
@@ -4013,11 +4013,11 @@
  },
  "viaggi.s12": {
   "text": "Il treno da Milano è in ritardo.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.la-macchina": {
   "text": "la macchina",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.la-bicicletta": {
   "text": "la bicicletta",
@@ -4033,7 +4033,7 @@
  },
  "viaggi.la-fermata": {
   "text": "la fermata",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.s13": {
   "text": "Vado al lavoro in bicicletta.",
@@ -4049,7 +4049,7 @@
  },
  "viaggi.s16": {
   "text": "Veniamo in macchina.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.s17": {
   "text": "Questa strada è chiusa.",
@@ -4061,7 +4061,7 @@
  },
  "viaggi.girare": {
   "text": "girare",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.a-destra": {
   "text": "a destra",
@@ -4073,7 +4073,7 @@
  },
  "viaggi.dritto": {
   "text": "dritto",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.la-piazza": {
   "text": "la piazza",
@@ -4097,7 +4097,7 @@
  },
  "viaggi.s23": {
   "text": "L'albergo è in piazza, a sinistra.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.s24": {
   "text": "Il museo è vicino alla piazza.",
@@ -4109,11 +4109,11 @@
  },
  "viaggi.prenotare": {
   "text": "prenotare",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.la-notte": {
   "text": "la notte",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.lontano": {
   "text": "lontano",
@@ -4133,7 +4133,7 @@
  },
  "viaggi.s27": {
   "text": "Ci vuole un'ora in treno.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.s28": {
   "text": "Vorrei prenotare una camera.",
@@ -4145,7 +4145,7 @@
  },
  "viaggi.s30": {
   "text": "Restiamo due notti.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.il-ritardo": {
   "text": "il ritardo",
@@ -4185,11 +4185,11 @@
  },
  "viaggi.la-cartina": {
   "text": "la cartina",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.dialog-1": {
   "text": "Buonasera, benvenuti! Avete una prenotazione?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.dialog-2": {
   "text": "Sì, una camera per due notti.",
@@ -4197,7 +4197,7 @@
  },
  "viaggi.dialog-3": {
   "text": "Perfetto. Mi dà il passaporto, per favore?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.dialog-4": {
   "text": "Certo, eccolo.",
@@ -4205,7 +4205,7 @@
  },
  "viaggi.dialog-5": {
   "text": "Grazie. La camera è al terzo piano.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.dialog-6": {
   "text": "C'è l'ascensore?",
@@ -4213,7 +4213,7 @@
  },
  "viaggi.dialog-7": {
   "text": "Sì, è qui a destra. La colazione è dalle sette alle dieci.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.dialog-8": {
   "text": "Grazie. E il centro è lontano?",
@@ -4221,7 +4221,7 @@
  },
  "viaggi.dialog-9": {
   "text": "No, ci vogliono dieci minuti a piedi.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.dialog-10": {
   "text": "Benissimo, allora andiamo a piedi.",
@@ -4289,35 +4289,35 @@
  },
  "viaggi.reading-1": {
   "text": "Il treno per Bologna ha venti minuti di ritardo.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.reading-2": {
   "text": "Alla stazione fa freddo e Lucia aspetta.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.reading-3": {
   "text": "Finalmente sale con il suo bagaglio.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.reading-4": {
   "text": "Scusi, è libero questo posto?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.reading-5": {
   "text": "Il controllore viene da Napoli e parla volentieri.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.reading-6": {
   "text": "A Bologna Lucia scende e guarda la cartina.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.reading-7": {
   "text": "L'albergo è vicino: ci vogliono cinque minuti a piedi.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "viaggi.reading-8": {
   "text": "Vada sempre dritto, signora, e buon viaggio!",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "weekend.incontrare": {
   "text": "incontrare",
@@ -4349,7 +4349,7 @@
  },
  "weekend.s03": {
   "text": "Cosa hai comprato?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "weekend.s04": {
   "text": "Ho incontrato un vecchio amico.",
@@ -4373,7 +4373,7 @@
  },
  "weekend.il-regalo": {
   "text": "il regalo",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "weekend.il-messaggio": {
   "text": "il messaggio",
@@ -4381,11 +4381,11 @@
  },
  "weekend.bene": {
   "text": "bene",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "weekend.s07": {
   "text": "Hai dormito bene?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "weekend.s08": {
   "text": "Ho ricevuto un regalo.",
@@ -4397,7 +4397,7 @@
  },
  "weekend.s10": {
   "text": "Abbiamo finito il lavoro.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "weekend.s11": {
   "text": "Non ho ricevuto il tuo messaggio.",
@@ -4417,7 +4417,7 @@
  },
  "weekend.lo-spettacolo": {
   "text": "lo spettacolo",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "weekend.lautobus": {
   "text": "l'autobus",
@@ -4433,7 +4433,7 @@
  },
  "weekend.s14": {
   "text": "Abbiamo visto un film divertente.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "weekend.s15": {
   "text": "Ho preso l'autobus.",
@@ -4449,7 +4449,7 @@
  },
  "weekend.s18": {
   "text": "Chi ha fatto la torta?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "weekend.il-centro": {
   "text": "il centro",
@@ -4481,7 +4481,7 @@
  },
  "weekend.s21": {
   "text": "I ragazzi sono usciti ieri sera.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "weekend.s22": {
   "text": "Marco è tornato tardi.",
@@ -4505,11 +4505,11 @@
  },
  "weekend.lanno": {
   "text": "l'anno",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "weekend.laltro-ieri": {
   "text": "l'altro ieri",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "weekend.stamattina": {
   "text": "stamattina",
@@ -4517,7 +4517,7 @@
  },
  "weekend.s25": {
   "text": "Sono arrivato due giorni fa.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "weekend.s26": {
   "text": "La settimana scorsa ho lavorato molto.",
@@ -4533,7 +4533,7 @@
  },
  "weekend.s29": {
   "text": "Un anno fa abbiamo comprato la casa.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "weekend.s30": {
   "text": "Il mese scorso siamo andati a Napoli.",
@@ -4565,15 +4565,15 @@
  },
  "weekend.riparare": {
   "text": "riparare",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "weekend.gentile": {
   "text": "gentile",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "weekend.il-tramonto": {
   "text": "il tramonto",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "weekend.lento": {
   "text": "lento",
@@ -4737,7 +4737,7 @@
  },
  "vacanze.la-spiaggia": {
   "text": "la spiaggia",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vacanze.lisola": {
   "text": "l'isola",
@@ -4749,7 +4749,7 @@
  },
  "vacanze.s02": {
   "text": "Ci siamo riposati in spiaggia.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vacanze.s03": {
   "text": "Vi siete divertiti in vacanza?",
@@ -4765,7 +4765,7 @@
  },
  "vacanze.s06": {
   "text": "La spiaggia non è lontana.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vacanze.gia": {
   "text": "già",
@@ -4773,7 +4773,7 @@
  },
  "vacanze.appena": {
   "text": "appena",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vacanze.ancora": {
   "text": "ancora",
@@ -4781,7 +4781,7 @@
  },
  "vacanze.il-museo": {
   "text": "il museo",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vacanze.visitare": {
   "text": "visitare",
@@ -4833,7 +4833,7 @@
  },
  "vacanze.s13": {
   "text": "In Sicilia? Ci vado ogni estate.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vacanze.s14": {
   "text": "Ci siamo andati in barca.",
@@ -4849,7 +4849,7 @@
  },
  "vacanze.s17": {
   "text": "Quest'anno non andiamo all'estero.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vacanze.s18": {
   "text": "Al lago? Ci andiamo domani.",
@@ -4881,7 +4881,7 @@
  },
  "vacanze.s20": {
   "text": "Il panorama è bellissimo.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vacanze.s21": {
   "text": "Questo è il gelato più buono del mondo!",
@@ -4897,11 +4897,11 @@
  },
  "vacanze.s24": {
   "text": "Abbiamo visto il mondo dall'alto.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vacanze.perdere": {
   "text": "perdere",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vacanze.lo-zaino": {
   "text": "lo zaino",
@@ -4917,7 +4917,7 @@
  },
  "vacanze.la-cartolina": {
   "text": "la cartolina",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vacanze.s25": {
   "text": "La guida? L'ho dimenticata.",
@@ -4933,7 +4933,7 @@
  },
  "vacanze.s28": {
   "text": "Ho perso il passaporto.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vacanze.s29": {
   "text": "I biglietti? Li ho già comprati.",
@@ -4953,7 +4953,7 @@
  },
  "vacanze.abbronzarsi": {
   "text": "abbronzarsi",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vacanze.il-traghetto": {
   "text": "il traghetto",
@@ -4973,7 +4973,7 @@
  },
  "vacanze.la-stella": {
   "text": "la stella",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "vacanze.pulito": {
   "text": "pulito",
@@ -5149,7 +5149,7 @@
  },
  "lavoro.s01": {
   "text": "Anna? Le telefono domani.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.s02": {
   "text": "Gli ho scritto ieri.",
@@ -5165,7 +5165,7 @@
  },
  "lavoro.s05": {
   "text": "Cosa le hai detto?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.s06": {
   "text": "Gli piace il suo lavoro.",
@@ -5201,7 +5201,7 @@
  },
  "lavoro.s09": {
   "text": "Sai parlare inglese?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.s10": {
   "text": "Conosco bene questa città.",
@@ -5213,7 +5213,7 @@
  },
  "lavoro.s12": {
   "text": "Chi sa tradurre questa lettera?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.il-progetto": {
   "text": "il progetto",
@@ -5249,7 +5249,7 @@
  },
  "lavoro.s16": {
   "text": "Il computer non funziona.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.s17": {
   "text": "Ha dovuto spostare l'appuntamento.",
@@ -5261,7 +5261,7 @@
  },
  "lavoro.la-persona": {
   "text": "la persona",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.lazienda": {
   "text": "l'azienda",
@@ -5297,7 +5297,7 @@
  },
  "lavoro.s23": {
   "text": "Conosco la collega che parla tedesco.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.s24": {
   "text": "Quanto guadagni al mese?",
@@ -5333,7 +5333,7 @@
  },
  "lavoro.s27": {
   "text": "Il lavoro è difficile, però mi piace.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.s28": {
   "text": "Vorrei cambiare lavoro.",
@@ -5345,11 +5345,11 @@
  },
  "lavoro.s30": {
   "text": "Il capo è occupato fino alle cinque.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.il-contratto": {
   "text": "il contratto",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.lo-stipendio": {
   "text": "lo stipendio",
@@ -5357,7 +5357,7 @@
  },
  "lavoro.la-scrivania": {
   "text": "la scrivania",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.la-stampante": {
   "text": "la stampante",
@@ -5373,7 +5373,7 @@
  },
  "lavoro.nervoso": {
   "text": "nervoso",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.funzionare": {
   "text": "funzionare",
@@ -5385,7 +5385,7 @@
  },
  "lavoro.linizio": {
   "text": "l'inizio",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.dialog-1": {
   "text": "Ciao, sai dov'è la riunione?",
@@ -5461,63 +5461,63 @@
  },
  "lavoro.listening-1": {
   "text": "Buongiorno, sono Elena, dall'ufficio.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.listening-2": {
   "text": "Il capo ha dovuto spostare la riunione.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.listening-3": {
   "text": "Non è più oggi alle tre, ma domani alle dieci.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.listening-4": {
   "text": "Siamo al secondo piano, perché la stanza grande è occupata.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.listening-5": {
   "text": "Può mandarmi il documento che ha scritto?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.listening-6": {
   "text": "Il capo lo vuole leggere prima della riunione.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.listening-7": {
   "text": "Grazie, a domani!",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.reading-1": {
   "text": "Ieri Davide ha cominciato un nuovo lavoro.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.reading-2": {
   "text": "All'inizio è stato nervoso, perché non conosce nessuno.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.reading-3": {
   "text": "Prima ha dovuto firmare il contratto.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.reading-4": {
   "text": "Poi il capo gli ha presentato i colleghi.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.reading-5": {
   "text": "Ha una scrivania grande, ma la stampante non funziona.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.reading-6": {
   "text": "Una collega che lavora lì da anni lo ha aiutato.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.reading-7": {
   "text": "Lo stipendio è buono e le ferie sono lunghe.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.reading-8": {
   "text": "Quindi Davide è molto contento.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "lavoro.tell-1": {
   "text": "Lavoro in un'azienda che vende computer.",
@@ -5565,7 +5565,7 @@
  },
  "salute.s04": {
   "text": "Al bambino fa male la pancia.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "salute.s05": {
   "text": "Mi fa male un dente.",
@@ -5593,7 +5593,7 @@
  },
  "salute.respirare": {
   "text": "respirare",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "salute.s07": {
   "text": "Prendi questa medicina!",
@@ -5601,7 +5601,7 @@
  },
  "salute.s08": {
   "text": "Mangia più frutta!",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "salute.s09": {
   "text": "Non fumare qui!",
@@ -5613,7 +5613,7 @@
  },
  "salute.s11": {
   "text": "Vai a letto presto!",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "salute.s12": {
   "text": "Respira con calma.",
@@ -5649,7 +5649,7 @@
  },
  "salute.s15": {
   "text": "Da quanto tempo hai la tosse?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "salute.s16": {
   "text": "Mio figlio è malato.",
@@ -5681,11 +5681,11 @@
  },
  "salute.lo-sciroppo": {
   "text": "lo sciroppo",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "salute.s19": {
   "text": "Quante ne devo prendere?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "salute.s20": {
   "text": "Ne prenda due al giorno.",
@@ -5697,7 +5697,7 @@
  },
  "salute.s22": {
   "text": "Una pastiglia basta.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "salute.s23": {
   "text": "Sciroppo? Non ne ho più.",
@@ -5721,7 +5721,7 @@
  },
  "salute.lospedale": {
   "text": "l'ospedale",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "salute.sano": {
   "text": "sano",
@@ -5733,7 +5733,7 @@
  },
  "salute.s26": {
   "text": "Non ho dormito bene.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "salute.s27": {
   "text": "È l'ospedale migliore della città.",
@@ -5765,7 +5765,7 @@
  },
  "salute.locchio": {
   "text": "l'occhio",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "salute.la-gamba": {
   "text": "la gamba",
@@ -5785,7 +5785,7 @@
  },
  "salute.il-sonno": {
   "text": "il sonno",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "salute.grave": {
   "text": "grave",
@@ -5957,7 +5957,7 @@
  },
  "ricordi.s02": {
   "text": "Mio nonno leggeva molto.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ricordi.s03": {
   "text": "Dormivo sempre fino a tardi.",
@@ -5973,7 +5973,7 @@
  },
  "ricordi.s06": {
   "text": "Andavo a scuola in bicicletta.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ricordi.timido": {
   "text": "timido",
@@ -5981,7 +5981,7 @@
  },
  "ricordi.il-gioco": {
   "text": "il gioco",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ricordi.ricco": {
   "text": "ricco",
@@ -5989,7 +5989,7 @@
  },
  "ricordi.povero": {
   "text": "povero",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ricordi.la-nostalgia": {
   "text": "la nostalgia",
@@ -6025,7 +6025,7 @@
  },
  "ricordi.il-negozio": {
   "text": "il negozio",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ricordi.il-fiume": {
   "text": "il fiume",
@@ -6041,7 +6041,7 @@
  },
  "ricordi.s13": {
   "text": "Qui c'era un negozio.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ricordi.s14": {
   "text": "C'erano molti alberi.",
@@ -6057,7 +6057,7 @@
  },
  "ricordi.s17": {
   "text": "Il ponte è molto antico.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ricordi.s18": {
   "text": "C'era una volta un re.",
@@ -6073,11 +6073,11 @@
  },
  "ricordi.litigare": {
   "text": "litigare",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ricordi.ridere": {
   "text": "ridere",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ricordi.raccontare": {
   "text": "raccontare",
@@ -6089,7 +6089,7 @@
  },
  "ricordi.s20": {
   "text": "Di solito mangiavamo insieme.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ricordi.s21": {
   "text": "La nonna raccontava sempre storie.",
@@ -6105,7 +6105,7 @@
  },
  "ricordi.s24": {
   "text": "Abbiamo riso tutta la sera.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ricordi.mentre": {
   "text": "mentre",
@@ -6117,7 +6117,7 @@
  },
  "ricordi.allimprovviso": {
   "text": "all'improvviso",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ricordi.il-telefono": {
   "text": "il telefono",
@@ -6141,7 +6141,7 @@
  },
  "ricordi.s28": {
   "text": "All'improvviso è caduto un albero.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ricordi.s29": {
   "text": "Pioveva, quindi abbiamo preso un taxi.",
@@ -6165,15 +6165,15 @@
  },
  "ricordi.il-contadino": {
   "text": "il contadino",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ricordi.la-favola": {
   "text": "la favola",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ricordi.il-camino": {
   "text": "il camino",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "ricordi.accendere": {
   "text": "accendere",
@@ -6361,7 +6361,7 @@
  },
  "progetti.s02": {
   "text": "Il mio compleanno è la settimana prossima.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "progetti.s03": {
   "text": "Chi organizza la festa?",
@@ -6377,11 +6377,11 @@
  },
  "progetti.s06": {
   "text": "L'anno prossimo cambiamo casa.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "progetti.imparare": {
   "text": "imparare",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "progetti.costruire": {
   "text": "costruire",
@@ -6441,11 +6441,11 @@
  },
  "progetti.il-giro-del-mondo": {
   "text": "il giro del mondo",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "progetti.s13": {
   "text": "Un giorno sarò in pensione.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "progetti.s14": {
   "text": "Andremo in aereo.",
@@ -6461,7 +6461,7 @@
  },
  "progetti.s17": {
   "text": "Verrai alla mia festa?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "progetti.s18": {
   "text": "Ci vuole anche un po' di fortuna.",
@@ -6481,11 +6481,11 @@
  },
  "progetti.decidere": {
   "text": "decidere",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "progetti.il-lavoro-nuovo": {
   "text": "il lavoro nuovo",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "progetti.s19": {
   "text": "Penso di restare a casa.",
@@ -6493,7 +6493,7 @@
  },
  "progetti.s20": {
   "text": "Speriamo di trovare un posto.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "progetti.s21": {
   "text": "Hai voglia di uscire?",
@@ -6509,7 +6509,7 @@
  },
  "progetti.s24": {
   "text": "Cosa pensi di fare?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "progetti.chiamare": {
   "text": "chiamare",
@@ -6517,7 +6517,7 @@
  },
  "progetti.promettere": {
   "text": "promettere",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "progetti.la-notizia": {
   "text": "la notizia",
@@ -6545,7 +6545,7 @@
  },
  "progetti.s28": {
   "text": "Ho una bella notizia.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "progetti.s29": {
   "text": "Finalmente andremo in vacanza!",
@@ -6561,7 +6561,7 @@
  },
  "progetti.laffitto": {
   "text": "l'affitto",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "progetti.risparmiare": {
   "text": "risparmiare",
@@ -6569,7 +6569,7 @@
  },
  "progetti.il-trasloco": {
   "text": "il trasloco",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "progetti.il-balcone": {
   "text": "il balcone",
@@ -6593,7 +6593,7 @@
  },
  "progetti.dipingere": {
   "text": "dipingere",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "progetti.dialog-1": {
   "text": "Ho una notizia! Tra un mese mi trasferisco a Lisbona.",
@@ -6761,7 +6761,7 @@
  },
  "opinioni.s01": {
   "text": "Secondo me è troppo caro.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.s02": {
   "text": "Secondo te chi ha ragione?",
@@ -6777,7 +6777,7 @@
  },
  "opinioni.s05": {
   "text": "La tua opinione è importante.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.s06": {
   "text": "Secondo noi hai ragione tu.",
@@ -6797,7 +6797,7 @@
  },
  "opinioni.ripetere": {
   "text": "ripetere",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.il-favore": {
   "text": "il favore",
@@ -6813,7 +6813,7 @@
  },
  "opinioni.s09": {
   "text": "Potrebbe ripetere, per favore?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.s10": {
   "text": "Grazie per il consiglio.",
@@ -6825,11 +6825,11 @@
  },
  "opinioni.s12": {
   "text": "Dovrei spiegare meglio il problema.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.preferire": {
   "text": "preferire",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.vivere": {
   "text": "vivere",
@@ -6837,7 +6837,7 @@
  },
  "opinioni.la-vita": {
   "text": "la vita",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.lesperienza": {
   "text": "l'esperienza",
@@ -6861,7 +6861,7 @@
  },
  "opinioni.s16": {
   "text": "Che cosa faresti tu?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.s17": {
   "text": "La vita in campagna è tranquilla.",
@@ -6877,7 +6877,7 @@
  },
  "opinioni.dipendere": {
   "text": "dipendere",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.sicuro": {
   "text": "sicuro",
@@ -6889,7 +6889,7 @@
  },
  "opinioni.la-domanda": {
   "text": "la domanda",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.s19": {
   "text": "Credo di sì.",
@@ -6909,7 +6909,7 @@
  },
  "opinioni.s23": {
   "text": "Spero di no!",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.s24": {
   "text": "Forse hai ragione.",
@@ -6917,7 +6917,7 @@
  },
  "opinioni.vero": {
   "text": "vero",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.giusto": {
   "text": "giusto",
@@ -6945,7 +6945,7 @@
  },
  "opinioni.s27": {
   "text": "Non penso che sia possibile.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.s28": {
   "text": "Voglio sapere la verità.",
@@ -6957,11 +6957,11 @@
  },
  "opinioni.s30": {
   "text": "È vero, l'ho visto anch'io.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.il-traffico": {
   "text": "il traffico",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.laria": {
   "text": "l'aria",
@@ -6977,7 +6977,7 @@
  },
  "opinioni.il-vantaggio": {
   "text": "il vantaggio",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.lo-svantaggio": {
   "text": "lo svantaggio",
@@ -6989,7 +6989,7 @@
  },
  "opinioni.discutere": {
   "text": "discutere",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.convincere": {
   "text": "convincere",
@@ -7077,7 +7077,7 @@
  },
  "opinioni.listening-2": {
   "text": "Non sono d'accordo. Molte persone non possono camminare bene.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.listening-3": {
   "text": "Potrebbero prendere l'autobus.",
@@ -7085,7 +7085,7 @@
  },
  "opinioni.listening-4": {
   "text": "Forse, ma ci sono troppo pochi autobus.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.listening-5": {
   "text": "Su questo hai ragione.",
@@ -7093,7 +7093,7 @@
  },
  "opinioni.listening-6": {
   "text": "E i negozi? Penso che sia un problema per loro.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.listening-7": {
   "text": "In altre città i negozi hanno più clienti di prima.",
@@ -7101,39 +7101,39 @@
  },
  "opinioni.listening-8": {
   "text": "Davvero? Allora potremmo provare per un mese.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.reading-1": {
   "text": "Pietro e Laura discutono spesso su dove vivere.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.reading-2": {
   "text": "Secondo Pietro la città ha solo vantaggi.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.reading-3": {
   "text": "C'è sempre gente e non è mai noioso.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.reading-4": {
   "text": "Laura pensa che il traffico sia uno svantaggio enorme.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.reading-5": {
   "text": "Le piacerebbe vivere nel silenzio, con l'aria pulita.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.reading-6": {
   "text": "Dice che sarebbe meglio anche per l'ambiente.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.reading-7": {
   "text": "Pietro non è convinto: senza macchina come faresti?",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.reading-8": {
   "text": "Forse dovrebbero cercare una casa in un piccolo paese.",
-  "voice": "giulia"
+  "voice": "sofia"
  },
  "opinioni.tell-1": {
   "text": "Secondo me si vive bene in città, perché ci sono teatri e ristoranti.",
