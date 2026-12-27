@@ -784,7 +784,7 @@ test('Lesetext führt Wörter ein und fragt nach dem Inhalt', async ({ page }) =
 /** Merkt sich am Dokument, welcher Clip zuletzt lief. */
 const trackAudio = (page: Page) =>
   page.addInitScript(() => {
-    caches.open = () => Promise.reject(new Error('aus'))
+    CacheStorage.prototype.open = () => Promise.reject(new Error('aus'))
     const blobs = new Map<Blob, string>()
     const urls = new Map<string, string>()
     const { fetch } = window
