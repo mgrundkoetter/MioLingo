@@ -13,9 +13,17 @@ MioLingo hilft dir, jeden Tag ein bisschen Italienisch zu üben. Die App ist fü
 
 ## So lernst du
 
+<p>
+  <img src="docs/raetsel.png" width="24%" alt="Rätselfrage zu zwei Beispielsätzen: Wo steht die Farbe?">
+  <img src="docs/hoerverstehen.png" width="24%" alt="Hörverstehen: Wegbeschreibung mit drei Fragen zum genauen Hinhören">
+  <img src="docs/hoeren.png" width="24%" alt="Hörmodus mit deutscher Übersetzung unter jedem italienischen Wort">
+  <img src="docs/sprint.png" width="24%" alt="Paare-Sprint mit Restzeit und sieben gefundenen Paaren">
+</p>
+
 Tippe auf „Sitzung starten“, den Rest stellt die App zusammen. Zuerst kommen Wörter und Sätze dran, die du sonst bald vergessen würdest. Danach folgt eine neue Lektion.
 
 - **Neue Wörter:** Jede Lektion bringt fünf Wörter, die du dir anhören kannst.
+- **Eine Rätselfrage:** Du siehst ein oder zwei Sätze und versuchst, das Muster selbst zu erkennen.
 - **Eine Regel:** Eine kurze Erklärung auf Deutsch zeigt, wie etwas funktioniert. Die Regeln bauen aufeinander auf.
 - **Abwechslung:** Du ordnest Paare zu, baust Sätze, füllst Lücken, schreibst nach Gehör und sprichst nach.
 - **Deine Aussprache:** Du kannst dich aufnehmen und mit dem Original vergleichen. Auf Wunsch zeigt dir die App, welche Wörter gut zu verstehen waren. Das schaltest du in den Einstellungen ein. Die Aufnahme bleibt auf deinem Gerät.
@@ -31,7 +39,7 @@ Tippe auf „Sitzung starten“, den Rest stellt die App zusammen. Zuerst kommen
 Zu jeder Einheit gehört ein Bild aus Italien, zum Beispiel das Kolosseum, die Amalfiküste oder Sizilien. Jede Lektion und jede Übung unter „Anwenden“ deckt Fliesen davon auf. Fertig ist es erst, wenn du alles geschafft hast.
 
 <p>
-  <img src="docs/bild.png" width="24%" alt="Einheit „Familie“, vom Bild mit bunten Häusern sind 18 von 24 Fliesen aufgedeckt">
+  <img src="docs/bild.png" width="24%" alt="Einheit „Familie“, vom Bild mit bunten Häusern sind 17 von 24 Fliesen aufgedeckt">
   <img src="docs/fertig.png" width="24%" alt="Abschluss einer Sitzung mit dem fertigen Bild der Amalfiküste">
   <img src="docs/bilder.png" width="24%" alt="Startseite mit fertigen und angefangenen Bildern">
 </p>

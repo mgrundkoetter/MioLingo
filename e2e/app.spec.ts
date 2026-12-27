@@ -413,6 +413,8 @@ test('Hörgeschichte mit Fragen', async ({ page }) => {
   }
   await button(page, 'Fertig').click()
   await expect(page.getByText('eine ganze Geschichte')).toBeVisible()
+  await expect(page.getByText('Eine neue Fliese')).toBeVisible()
+  await expect(page.locator('.lifting')).toHaveCSS('opacity', '0')
 })
 
 /** Jede Aufnahme endet fast sofort. Die kurze Pause lässt wie beim echten Laden erst „emptied“ durch. */

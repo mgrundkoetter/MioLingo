@@ -139,6 +139,7 @@
 
 .link { min-height: 44px; padding: 0; border: 0; background: none; color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
 .skip { align-self: center; order: 1; color: var(--color-muted); }
+.btn:enabled + .skip { display: none; }
 
 .player { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
 .player p { flex-basis: 100%; }
