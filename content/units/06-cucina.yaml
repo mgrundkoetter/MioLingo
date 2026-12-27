@@ -403,6 +403,45 @@ listening:
     - "Es fehlt noch Obst für den Nachtisch."
     - "Das Essen ist um acht fertig."
 
+reading:
+  title: "Il sugo della nonna"
+  words:
+    - { id: la-cipolla, it: "la cipolla", de: "die Zwiebel" }
+    - { id: laglio, it: "l'aglio", de: "der Knoblauch" }
+    - { id: lolio, it: "l'olio", de: "das Öl" }
+    - { id: la-pentola, it: "la pentola", de: "der Topf" }
+    - { id: la-padella, it: "la padella", de: "die Pfanne" }
+    - { id: mettere, it: "mettere", de: "legen, stellen" }
+    - { id: aggiungere, it: "aggiungere", de: "hinzufügen" }
+    - { id: lingrediente, it: "l'ingrediente", de: "die Zutat" }
+    - { id: fresco, it: "fresco", de: "frisch" }
+    - { id: il-basilico, it: "il basilico", de: "das Basilikum" }
+  lines:
+    - { it: "Gli ingredienti sono pochi, ma freschi.", de: "Es sind wenige Zutaten, aber frische." }
+    - { it: "Devi comprare dei pomodori, una cipolla e dell'aglio.", de: "Du musst Tomaten, eine Zwiebel und Knoblauch kaufen." }
+    - { it: "Prima tagli la cipolla e l'aglio.", de: "Zuerst schneidest du die Zwiebel und den Knoblauch." }
+    - { it: "Poi metti un po' d'olio nella padella.", de: "Dann gibst du etwas Öl in die Pfanne." }
+    - { it: "Aggiungi i pomodori e aspetti dieci minuti.", de: "Du fügst die Tomaten hinzu und wartest zehn Minuten." }
+    - { it: "Nella pentola fai la pasta con del sale.", de: "Im Topf kochst du die Nudeln mit Salz." }
+    - { it: "Alla fine aggiungi il basilico fresco.", de: "Am Ende gibst du das frische Basilikum dazu." }
+    - { it: "La nonna non usa mai il formaggio!", de: "Oma nimmt nie Käse!" }
+  questions:
+    - q: "Was machst du zuerst?"
+      options:
+        - "Zwiebel und Knoblauch schneiden"
+        - "Die Nudeln kochen"
+        - "Das Basilikum waschen"
+    - q: "Wie lange brauchen die Tomaten?"
+      options:
+        - "Zehn Minuten"
+        - "Zwanzig Minuten"
+        - "Eine Stunde"
+    - q: "Was nimmt die Großmutter nie?"
+      options:
+        - "Käse"
+        - "Salz"
+        - "Öl"
+
 literal:
   dialog:
     - "Also, machen die Nudeln mit-der Tomate?"
@@ -432,3 +471,12 @@ literal:
     - "Das Brot und das Salz da sind schon."
     - "Ah, und etwas Obst für den Nachtisch!"
     - "Das Abendessen ist fertig um-die acht. Bis nachher!"
+  reading:
+    - "Die Zutaten sind wenige, aber frische."
+    - "Musst kaufen von-den Tomaten, eine Zwiebel und von-dem-Knoblauch."
+    - "Zuerst schneidest die Zwiebel und den-Knoblauch."
+    - "Dann stellst ein wenig von-Öl in-die Pfanne."
+    - "Hinzufügst die Tomaten und wartest zehn Minuten."
+    - "In-dem Topf machst die Nudeln mit von-dem Salz."
+    - "Zu-dem Ende hinzufügst das Basilikum frische."
+    - "Die Großmutter nicht benutzt nie den Käse!"

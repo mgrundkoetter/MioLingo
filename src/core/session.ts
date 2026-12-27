@@ -1,7 +1,8 @@
-import { lessonItems, unitItems, unitScenes, type Dialog, type Discovery, type Item, type Lesson, type Listening, type Roleplay, type Scene, type Story, type Tell, type Unit } from '../content'
+import { exams, lessonItems, unitItems, unitScenes, type Dialog, type Discovery, type Exam, type Item, type Lesson, type Listening, type Reading, type Roleplay, type Scene, type Story, type Tell, type Unit } from '../content'
 import { tokens } from './answer'
 import type { Rule } from '../content/schema'
 import { addDays, type Day } from './dates'
+import type { Skill, Skills } from './exam'
 import type { Progress } from './progress'
 import { shuffle, type Rng } from './random'
 import { isDue } from './srs'
@@ -19,7 +20,10 @@ export type Step =
   | { type: 'roleplay'; scene: Roleplay }
   | { type: 'story'; scene: Story }
   | { type: 'listening'; scene: Listening }
+  | { type: 'reading'; scene: Reading }
   | { type: 'tell'; scene: Tell }
+  | { type: 'exam-listening'; exam: Exam }
+  | { type: 'exam-task'; exam: Exam; skill: 'writing' | 'speaking' }
 
 export const isScene = (step: Step) => 'scene' in step
 
@@ -29,9 +33,10 @@ export type SessionMode =
   | { kind: 'lesson'; lessonId: string }
   | { kind: 'scene'; sceneId: string }
   | { kind: 'test'; unitId: string }
+  | { kind: 'exam'; stage: number }
 
 /** `isNew` gilt für eine Lektion, die noch keine Fliese hat. */
-export type Session = { steps: Step[]; lesson?: Lesson; isNew?: boolean; scene?: Scene; test?: Unit }
+export type Session = { steps: Step[]; lesson?: Lesson; isNew?: boolean; scene?: Scene; test?: Unit; exam?: { stage: number; skills: Skills } }
 
 const REVIEWS_WITH_LESSON = 14
 const REVIEWS_ONLY = 20
@@ -47,6 +52,9 @@ const ROLEPLAY_AFTER = 3
 const FREE_LEVEL = 3
 
 const TEST_SENTENCES = 10
+
+/** Sätze aus der Stufe, dazu kommen die Fragen zum Hörtext und die beiden freien Aufgaben. */
+const EXAM_SENTENCES: Record<Skill, number> = { listening: 4, writing: 5, speaking: 4 }
 
 const PRONOUNS = new Set(['io', 'tu', 'lui', 'lei', 'noi', 'voi', 'loro'])
 
@@ -78,16 +86,39 @@ export function openScenes(unit: Unit, progress: Progress): Scene[] {
 
 /** Die neueste Einheit zuerst, damit Szenen übersprungener Einheiten die aktuellen nicht aufhalten. */
 export function nextScene(units: Unit[], progress: Progress, today: Day): Scene | undefined {
-  const isRipe = (s: Scene) => s.kind !== 'roleplay' || addDays(progress.lessons[`${s.unitId}/dialog`]!, ROLEPLAY_AFTER) <= today
+  const lesson = nextLesson(units, progress)
+  const previous = units[units.findIndex((u) => u.id === lesson?.unitId) - 1]
+  const isRipe = (s: Scene) => {
+    if (s.kind === 'roleplay') return addDays(progress.lessons[`${s.unitId}/dialog`]!, ROLEPLAY_AFTER) <= today
+
+    // Lesetexte bringen neue Wörter. Die von früher übersprungenen Einheiten sollen neue Lektionen nicht verdrängen.
+    return s.kind !== 'reading' || !lesson || s.unitId === previous?.id
+  }
   return units
     .toReversed()
     .flatMap((u) => openScenes(u, progress))
     .find((s) => !progress.lessons[s.id] && isRipe(s))
 }
 
+/** Was die tägliche Sitzung Neues bringt. Ein Lesetext hat eigene neue Wörter und ersetzt deshalb die Lektion. */
+export function nextUp(units: Unit[], progress: Progress, today: Day): { lesson?: Lesson; scene?: Scene } {
+  const scene = nextScene(units, progress, today)
+  return { lesson: scene?.kind === 'reading' ? undefined : nextLesson(units, progress), scene }
+}
+
 /** Bekannte Texte für den Hörmodus. */
 export const heardScenes = (units: Unit[], progress: Progress): Scene[] =>
-  units.flatMap(unitScenes).filter((s) => ['dialog', 'story', 'listening'].includes(s.kind) && progress.lessons[s.id])
+  units.flatMap(unitScenes).filter((s) => ['dialog', 'story', 'listening', 'reading'].includes(s.kind) && progress.lessons[s.id])
+
+const introSteps = (words: Item[]): Step[] => [
+  { type: 'intro', items: words },
+  { type: 'pairs', items: words, graded: words.map((w) => w.id) },
+]
+
+function sceneSteps(scene: Scene): Step[] {
+  if (scene.kind === 'reading') return [...introSteps(scene.words.slice(0, PAIRS)), ...introSteps(scene.words.slice(PAIRS)), sceneStep(scene)]
+  return [sceneStep(scene)]
+}
 
 function sceneStep(scene: Scene): Step {
   switch (scene.kind) {
@@ -99,6 +130,8 @@ function sceneStep(scene: Scene): Step {
       return { type: 'story', scene }
     case 'listening':
       return { type: 'listening', scene }
+    case 'reading':
+      return { type: 'reading', scene }
     case 'tell':
       return { type: 'tell', scene }
   }
@@ -182,14 +215,43 @@ function testSteps(unit: Unit, rng: Rng): Step[] {
   ]
 }
 
+/** Hören, Schreiben, Sprechen: jeweils einzelne Sätze der Stufe und eine größere Aufgabe. */
+function examSession(units: Unit[], exam: Exam, rng: Rng): Session {
+  const sentences = shuffle(units.filter((u) => u.stage === exam.stage).flatMap((u) => u.lessons).flatMap((l) => l.sentences), rng)
+  const skills: Skills = {}
+  const take = (skill: Skill, toStep: (item: Item) => Step) =>
+    sentences.splice(0, EXAM_SENTENCES[skill]).map((item) => {
+      skills[item.id] = skill
+      return toStep(item)
+    })
+  for (const i of exam.listening.questions.keys()) skills[examResultId(exam, 'listening', i)] = 'listening'
+  for (const skill of ['writing', 'speaking'] as const) for (const i of exam[skill].points.keys()) skills[examResultId(exam, skill, i)] = skill
+
+  const steps: Step[] = [
+    { type: 'exam-listening', exam },
+    ...take('listening', (item) => ({ type: 'type', item, prompt: 'audio' })),
+    ...take('writing', (item) => ({ type: 'type', item, prompt: 'text' })),
+    { type: 'exam-task', exam, skill: 'writing' },
+    ...take('speaking', (item) => ({ type: 'speak', item, recall: true })),
+    { type: 'exam-task', exam, skill: 'speaking' },
+  ]
+  return { steps, exam: { stage: exam.stage, skills } }
+}
+
+export const examResultId = (exam: Exam, skill: Skill, index: number) => `${exam.id}.${skill}.${index + 1}`
+
 export function buildSession(units: Unit[], progress: Progress, today: Day, mode: SessionMode, rng: Rng): Session {
   if (mode.kind === 'test') {
     const test = units.find((u) => u.id === mode.unitId)
     return { steps: test ? testSteps(test, rng) : [], test }
   }
+  if (mode.kind === 'exam') {
+    const exam = exams.find((e) => e.stage === mode.stage)
+    return exam ? examSession(units, exam, rng) : { steps: [] }
+  }
   if (mode.kind === 'scene') {
     const scene = units.flatMap(unitScenes).find((s) => s.id === mode.sceneId)
-    return { steps: scene ? [sceneStep(scene)] : [], scene }
+    return { steps: scene ? sceneSteps(scene) : [], scene }
   }
 
   const unitOf = (item: Item) => units.find((u) => u.id === item.unitId)!
@@ -198,20 +260,22 @@ export function buildSession(units: Unit[], progress: Progress, today: Day, mode
   const known = all.filter((i) => progress.cards[i.id])
   const due = dueItems(units, progress, today)
 
-  let lesson: Lesson | undefined
+  const { lesson: following, scene }: ReturnType<typeof nextUp> = mode.kind === 'daily' && due.length < BACKLOG ? nextUp(units, progress, today) : {}
+  const newWords = scene?.kind === 'reading' ? scene.words : []
+
+  let lesson = following
   let reviews: Item[]
   if (mode.kind === 'lesson') {
     lesson = units.flatMap((u) => u.lessons).find((l) => l.id === mode.lessonId)
     reviews = []
   } else {
-    if (mode.kind === 'daily' && due.length < BACKLOG) lesson = nextLesson(units, progress)
-    const limit = lesson ? REVIEWS_WITH_LESSON : REVIEWS_ONLY
+    const limit = lesson || newWords.length ? REVIEWS_WITH_LESSON : REVIEWS_ONLY
     const byDue = known.toSorted((a, b) => progress.cards[a.id]!.due.localeCompare(progress.cards[b.id]!.due))
-    reviews = (due.length || lesson ? due : byDue).slice(0, limit)
+    reviews = (due.length || lesson || newWords.length ? due : byDue).slice(0, limit)
   }
 
-  const inLesson = new Set(lesson ? lessonItems(lesson).map((i) => i.id) : [])
-  reviews = reviews.filter((i) => !inLesson.has(i.id))
+  const fresh = new Set([...(lesson ? lessonItems(lesson) : []), ...newWords].map((i) => i.id))
+  reviews = reviews.filter((i) => !fresh.has(i.id))
 
   const dueSentences = reviews.filter((i) => i.kind === 'sentence')
   const knownWords = known.filter((i) => i.kind === 'word')
@@ -224,16 +288,14 @@ export function buildSession(units: Unit[], progress: Progress, today: Day, mode
 
   if (lesson) {
     steps.push(
-      { type: 'intro', items: lesson.words },
-      { type: 'pairs', items: lesson.words, graded: lesson.words.map((w) => w.id) },
+      ...introSteps(lesson.words),
       { type: 'discover', discovery: lesson.discovery },
       { type: 'explain', rule: lesson.rule },
       ...sentenceSteps(lesson.sentences, 0, levelOf, unitOf, rng, true),
     )
   }
 
-  const scene = mode.kind === 'daily' && due.length < BACKLOG ? nextScene(units, progress, today) : undefined
-  if (scene) steps.push(sceneStep(scene))
+  if (scene) steps.push(...sceneSteps(scene))
 
   return { steps, lesson, isNew: lesson && !progress.lessons[lesson.id], scene }
 }

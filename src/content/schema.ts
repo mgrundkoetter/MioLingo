@@ -75,6 +75,9 @@ const listening = z.strictObject({
   points: z.array(text).min(3),
 })
 
+/** Lesetext ohne neue Regel, der zehn weitere Wörter einführt. */
+const reading = z.strictObject({ title: text, words: z.array(word).length(10), lines: z.array(line).min(6), questions: z.array(question).min(2) })
+
 /** Freie Sprechaufgabe mit Stichpunkten und Beispielantwort. */
 const tell = z.strictObject({
   title: text,
@@ -98,20 +101,35 @@ export const unitSchema = z.strictObject({
   dialog,
   story,
   listening,
+  reading,
 
   /** Pflicht ab Stufe 3 */
   tell: tell.optional(),
 
   /** Wort für Wort übersetzt, je Zeile mit gleich vielen Wörtern wie im Italienischen */
-  literal: z.strictObject({ dialog: z.array(text), story: z.array(text), listening: z.array(text) }),
+  literal: z.strictObject({ dialog: z.array(text), story: z.array(text), listening: z.array(text), reading: z.array(text) }),
 })
 
+/** Freie Aufgabe im Stufentest, die man anhand der Punkte selbst prüft */
+const examTask = z.strictObject({ task: text, voice, points: z.array(text).length(3), lines: z.array(line).min(2) })
+
+export const examSchema = z.strictObject({
+  stage: z.number().int().min(1),
+  listening: z.strictObject({ title: text, setting: text, voice, lines: z.array(line).min(5), questions: z.array(question).length(4) }),
+  writing: examTask,
+  speaking: examTask,
+})
+
+export type ExamSource = z.infer<typeof examSchema>
+
 export type UnitSource = z.infer<typeof unitSchema>
+export type WordSource = z.infer<typeof word>
 export type SentenceSource = z.infer<typeof sentence>
 export type DialogSource = z.infer<typeof dialog>
 export type StorySource = z.infer<typeof story>
 export type ListeningSource = z.infer<typeof listening>
 export type Question = z.infer<typeof question>
+export type ReadingSource = z.infer<typeof reading>
 export type LiteralSource = UnitSource['literal']
 export type TellSource = z.infer<typeof tell>
 export type Rule = z.infer<typeof rule>

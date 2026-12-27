@@ -1,4 +1,4 @@
-import type { Item, Unit } from '../content'
+import { unitWords, type Item, type Unit } from '../content'
 import type { Progress } from './progress'
 import { shuffle, type Rng } from './random'
 
@@ -19,7 +19,10 @@ export type Slot = { item: Item; done: boolean }
 export type Board = { it: Slot[]; de: Slot[]; deck: Item[]; solved: number }
 
 export const sprintWords = (units: Unit[], progress: Progress): Item[] =>
-  units.flatMap((u) => u.lessons).flatMap((l) => l.words.filter((w) => progress.lessons[l.id] || progress.cards[w.id]))
+  units.flatMap((unit) => {
+    const begun = new Set([...unit.lessons, unit.reading].filter((part) => progress.lessons[part.id]).flatMap((part) => part.words))
+    return unitWords(unit).filter((w) => begun.has(w) || progress.cards[w.id])
+  })
 
 /** Unsichere Wörter kommen eher früh an die Reihe. */
 export function sprintDeck(words: Item[], progress: Progress, rng: Rng): Item[] {

@@ -421,6 +421,45 @@ tell:
     - { it: Abbiamo visitato una città antica e ci siamo riposate in spiaggia., de: Wir haben eine antike Stadt besichtigt und uns am Strand ausgeruht. }
     - { it: La cosa più bella è stata il mare., de: Das Schönste war das Meer. }
 
+reading:
+  title: "Due settimane in Sardegna"
+  words:
+    - { id: la-sabbia, it: "la sabbia", de: "der Sand" }
+    - { id: londa, it: "l'onda", de: "die Welle" }
+    - { id: abbronzarsi, it: "abbronzarsi", de: "braun werden" }
+    - { id: il-traghetto, it: "il traghetto", de: "die Fähre" }
+    - { id: il-porto, it: "il porto", de: "der Hafen" }
+    - { id: la-tenda, it: "la tenda", de: "das Zelt" }
+    - { id: il-campeggio, it: "il campeggio", de: "der Campingplatz" }
+    - { id: la-stella, it: "la stella", de: "der Stern" }
+    - { id: pulito, it: "pulito", de: "sauber" }
+    - { id: indimenticabile, it: "indimenticabile", de: "unvergesslich" }
+  lines:
+    - { it: "Quest'estate siamo andati in Sardegna.", de: "Diesen Sommer sind wir nach Sardinien gefahren." }
+    - { it: "Il traghetto è partito di notte dal porto di Genova.", de: "Die Fähre ist nachts vom Hafen von Genua abgefahren." }
+    - { it: "Abbiamo dormito in tenda, in un campeggio tranquillo.", de: "Wir haben im Zelt geschlafen, auf einem ruhigen Campingplatz." }
+    - { it: "Il mare è pulitissimo e la sabbia è bianca.", de: "Das Meer ist sehr sauber und der Sand ist weiß." }
+    - { it: "I bambini hanno giocato con le onde.", de: "Die Kinder haben mit den Wellen gespielt." }
+    - { it: "Io mi sono abbronzata e mi sono riposata.", de: "Ich bin braun geworden und habe mich ausgeruht." }
+    - { it: "Una notte abbiamo guardato le stelle sulla spiaggia.", de: "Eines Nachts haben wir am Strand die Sterne angeschaut." }
+    - { it: "È stata la vacanza più bella, davvero indimenticabile!", de: "Es war der schönste Urlaub, wirklich unvergesslich!" }
+  questions:
+    - q: "Wie sind sie nach Sardinien gekommen?"
+      options:
+        - "Mit der Fähre"
+        - "Mit dem Flugzeug"
+        - "Mit dem Zug"
+    - q: "Wo haben sie geschlafen?"
+      options:
+        - "Im Zelt"
+        - "Im Hotel"
+        - "Bei Freunden"
+    - q: "Was haben sie eines Nachts gemacht?"
+      options:
+        - "Die Sterne angeschaut"
+        - "Im Meer gebadet"
+        - "Am Strand getanzt"
+
 literal:
   dialog:
     - "Willkommen-zurück! Wie sind gegangen die Ferien?"
@@ -450,3 +489,12 @@ literal:
     - "Das Boot fährt-wieder-ab um-die fünf."
     - "Das-Jahr letzte haben vergessen eine Person auf-der-Insel!"
     - "Also schaut gut die-Uhrzeit!"
+  reading:
+    - "Diesen-Sommer sind gegangen in Sardinien."
+    - "Die Fähre ist abgefahren von Nacht von-dem Hafen von Genua."
+    - "Haben geschlafen in Zelt, in einem Campingplatz ruhigen."
+    - "Das Meer ist sehr-sauber und der Sand ist weiß."
+    - "Die Kinder haben gespielt mit den Wellen."
+    - "Ich mich bin gebräunt und mich bin ausgeruht."
+    - "Eine Nacht haben geschaut die Sterne auf-dem Strand."
+    - "Ist gewesen der Urlaub mehr schöne, wirklich unvergesslich!"

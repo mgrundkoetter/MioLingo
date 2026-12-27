@@ -421,6 +421,45 @@ tell:
     - { it: Lavorerò di meno e avrò un grande giardino., de: Ich werde weniger arbeiten und einen großen Garten haben. }
     - { it: Spero di viaggiare molto e di parlare bene l'italiano., de: "Ich hoffe, viel zu reisen und gut Italienisch zu sprechen." }
 
+reading:
+  title: "Rita cambia casa"
+  words:
+    - { id: il-quartiere, it: "il quartiere", de: "das Viertel" }
+    - { id: laffitto, it: "l'affitto", de: "die Miete" }
+    - { id: risparmiare, it: "risparmiare", de: "sparen" }
+    - { id: il-trasloco, it: "il trasloco", de: "der Umzug" }
+    - { id: il-balcone, it: "il balcone", de: "der Balkon" }
+    - { id: la-pianta, it: "la pianta", de: "die Pflanze" }
+    - { id: invitare, it: "invitare", de: "einladen" }
+    - { id: il-cambiamento, it: "il cambiamento", de: "die Veränderung" }
+    - { id: il-coraggio, it: "il coraggio", de: "der Mut" }
+    - { id: dipingere, it: "dipingere", de: "malen, streichen" }
+  lines:
+    - { it: "Tra un mese Rita cambierà casa.", de: "In einem Monat wird Rita umziehen." }
+    - { it: "L'affitto sarà più basso, così potrà risparmiare.", de: "Die Miete wird niedriger sein, so wird sie sparen können." }
+    - { it: "Il nuovo quartiere è tranquillo e verde.", de: "Das neue Viertel ist ruhig und grün." }
+    - { it: "Prima del trasloco dipingerà le pareti di giallo.", de: "Vor dem Umzug wird sie die Wände gelb streichen." }
+    - { it: "Sul balcone metterà tante piante.", de: "Auf den Balkon wird sie viele Pflanzen stellen." }
+    - { it: "Quando tutto sarà pronto, inviterà gli amici.", de: "Wenn alles fertig ist, wird sie die Freunde einladen." }
+    - { it: "Ci vuole coraggio per un cambiamento così grande.", de: "Für eine so große Veränderung braucht man Mut." }
+    - { it: "Ma Rita pensa di essere felice lì.", de: "Aber Rita glaubt, dass sie dort glücklich wird." }
+  questions:
+    - q: "Wann zieht Rita um?"
+      options:
+        - "In einem Monat"
+        - "In einem Jahr"
+        - "Nächste Woche"
+    - q: "Welchen Vorteil hat die neue Wohnung?"
+      options:
+        - "Die Miete ist niedriger."
+        - "Der Weg zur Arbeit ist kürzer."
+        - "Der Garten ist größer."
+    - q: "Was macht Rita vor dem Umzug?"
+      options:
+        - "Sie streicht die Wände."
+        - "Sie kauft neue Möbel."
+        - "Sie lädt die Nachbarn ein."
+
 literal:
   dialog:
     - "Habe eine Neuigkeit! In einem Monat mich verlege nach Lissabon."
@@ -450,3 +489,12 @@ literal:
     - "Wirst-können schlafen in Haus meinem."
     - "Sobald wirst-haben die Fahrkarten vom Zug, ruf-mich-an!"
     - "Hoffe zu sehen-dich bald!"
+  reading:
+    - "In einem Monat Rita wird-wechseln Haus."
+    - "Die-Miete wird-sein mehr niedrig, so wird-können sparen."
+    - "Das neue Viertel ist ruhig und grün."
+    - "Vor von-dem Umzug wird-streichen die Wände von Gelb."
+    - "Auf-den Balkon wird-stellen viele Pflanzen."
+    - "Wenn alles wird-sein fertig, wird-einladen die Freunde."
+    - "Es braucht Mut für eine Veränderung so große."
+    - "Aber Rita denkt zu sein glücklich dort."

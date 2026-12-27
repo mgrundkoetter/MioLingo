@@ -425,6 +425,45 @@ tell:
     - { it: Ogni pomeriggio giocavo a calcio con mio fratello., de: Jeden Nachmittag spielte ich mit meinem Bruder Fußball. }
     - { it: "Una volta, mentre giocavamo, ho perso una scarpa nel fiume.", de: "Einmal, während wir spielten, habe ich einen Schuh im Fluss verloren." }
 
+reading:
+  title: "La casa dei nonni"
+  words:
+    - { id: il-cortile, it: "il cortile", de: "der Hof" }
+    - { id: la-gallina, it: "la gallina", de: "das Huhn" }
+    - { id: il-cavallo, it: "il cavallo", de: "das Pferd" }
+    - { id: il-contadino, it: "il contadino", de: "der Bauer" }
+    - { id: la-favola, it: "la favola", de: "das Märchen" }
+    - { id: il-camino, it: "il camino", de: "der Kamin" }
+    - { id: accendere, it: "accendere", de: "anzünden, anmachen" }
+    - { id: il-fuoco, it: "il fuoco", de: "das Feuer" }
+    - { id: crescere, it: "crescere", de: "wachsen, aufwachsen" }
+    - { id: il-profumo, it: "il profumo", de: "der Duft" }
+  lines:
+    - { it: "Da bambina passavo ogni estate dai nonni.", de: "Als Kind verbrachte ich jeden Sommer bei den Großeltern." }
+    - { it: "Nel cortile c'erano le galline e un vecchio cavallo.", de: "Im Hof gab es Hühner und ein altes Pferd." }
+    - { it: "Mio nonno faceva il contadino ed era sempre allegro.", de: "Mein Großvater war Bauer und immer fröhlich." }
+    - { it: "La sera accendeva il fuoco nel camino.", de: "Abends machte er Feuer im Kamin." }
+    - { it: "Mentre la nonna cucinava, lui raccontava una favola.", de: "Während Oma kochte, erzählte er ein Märchen." }
+    - { it: "Mi ricordo ancora il profumo del pane.", de: "Ich erinnere mich noch an den Duft des Brotes." }
+    - { it: "I nipoti sono cresciuti e la casa è vuota.", de: "Die Enkel sind groß geworden und das Haus ist leer." }
+    - { it: "Ma una volta all'anno torniamo tutti lì.", de: "Aber einmal im Jahr kommen wir alle dorthin zurück." }
+  questions:
+    - q: "Welche Tiere gab es im Hof?"
+      options:
+        - "Hühner und ein Pferd"
+        - "Katzen und Hunde"
+        - "Kühe und Schweine"
+    - q: "Was machte der Großvater am Abend?"
+      options:
+        - "Er machte Feuer und erzählte Märchen."
+        - "Er las die Zeitung."
+        - "Er backte Brot."
+    - q: "Wie oft kommt die Familie heute dorthin?"
+      options:
+        - "Einmal im Jahr"
+        - "Jede Woche"
+        - "Gar nicht mehr"
+
 literal:
   dialog:
     - "Was-für schönes Foto! Wer ist diese Person mit dem Hut?"
@@ -454,3 +493,12 @@ literal:
     - "Da-war viel Wind und meine Mutter weinte."
     - "Plötzlich haben gesehen das Boot."
     - "Mein Vater lachte: das Boot war voll von Fischen!"
+  reading:
+    - "Als Mädchen verbrachte jeden Sommer bei-den Großeltern."
+    - "In-dem Hof da-waren die Hühner und ein altes Pferd."
+    - "Mein Großvater machte den Bauern und war immer fröhlich."
+    - "Den Abend anzündete das Feuer in-dem Kamin."
+    - "Während die Großmutter kochte, er erzählte ein Märchen."
+    - "Mich erinnere noch den Duft von-dem Brot."
+    - "Die Enkel sind gewachsen und das Haus ist leer."
+    - "Aber ein Mal in-dem-Jahr zurückkommen alle dort."

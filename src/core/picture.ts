@@ -12,10 +12,9 @@ export const CELLS = 24
 export function cellOwners(unit: Unit): string[] {
   const scenes = unitScenes(unit)
   const byLessons = CELLS - scenes.length
-  const perLesson = Math.ceil(byLessons / unit.lessons.length)
   const owners: string[] = []
   for (let i = 0; i < CELLS; i++) {
-    owners[(i * 7) % CELLS] = i < byLessons ? unit.lessons[Math.floor(i / perLesson)]!.id : scenes[i - byLessons]!.id
+    owners[(i * 7) % CELLS] = i < byLessons ? unit.lessons[Math.floor((i * unit.lessons.length) / byLessons)]!.id : scenes[i - byLessons]!.id
   }
   return owners
 }

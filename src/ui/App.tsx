@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
-import { unitAudio, units } from '../content'
+import { examAudio, exams, unitAudio, unitItems, units } from '../content'
 import { toDay } from '../core/dates'
-import { finishSession, finishSprint, grade, PASS_RATE, skipUnit } from '../core/progress'
+import { examScores, isExamOpen } from '../core/exam'
+import { finishSession, finishSprint, grade, PASS_RATE, passExam, skipUnit } from '../core/progress'
 import { seeded } from '../core/random'
 import { answered, firstTry, type Run } from '../core/run'
 import { buildSession, unitsToKeep, type Session, type SessionMode } from '../core/session'
@@ -16,6 +17,8 @@ import { SettingsView } from './SettingsView'
 import { UnitView } from './UnitView'
 import { useHash, useToday, useUpdates } from './hooks'
 
+const itemIds = new Set(units.flatMap(unitItems).map((i) => i.id))
+
 export function App() {
   const [progress, setProgress] = useState(loadProgress)
   const [session, setSession] = useState<Session>()
@@ -26,14 +29,13 @@ export function App() {
 
   useEffect(() => saveProgress(progress), [progress])
 
-  const kept = unitsToKeep(units, progress)
-    .map((u) => u.id)
-    .join()
+  const openExams = exams.filter((e) => isExamOpen(units, e.stage, progress))
+  const kept = [...unitsToKeep(units, progress), ...openExams].map((part) => part.id).join()
   useEffect(() => {
     const ids = kept.split(',')
     const keep = () => {
       if (navigator.onLine && document.visibilityState === 'visible') {
-        keepAudio(units.filter((u) => ids.includes(u.id)).flatMap(unitAudio)).catch(() => {})
+        keepAudio([...units.filter((u) => ids.includes(u.id)).flatMap(unitAudio), ...exams.filter((e) => ids.includes(e.id)).flatMap(examAudio)]).catch(() => {})
       }
     }
     keep()
@@ -45,16 +47,20 @@ export function App() {
     }
   }, [kept])
 
-  const finish = (run: Run, { lesson, isNew, scene, test }: Session) => {
+  const finish = (run: Run, { lesson, isNew, scene, test, exam }: Session) => {
     const day = toDay(new Date())
-    const passed = test && firstTry(run) >= PASS_RATE * answered(run)
+    const passed = exam ? examScores(exam.skills, run.results).every((s) => s.passed) : test && firstTry(run) >= PASS_RATE * answered(run)
     const finished = [lesson, scene].flatMap((part) => part?.id ?? [])
     const fresh = (test && passed ? test.lessons.filter((l) => !progress.lessons[l.id]) : [isNew ? lesson : undefined, scene && !progress.lessons[scene.id] ? scene : undefined]).flatMap(
       (part) => part?.id ?? [],
     )
-    setProgress((p) => (test && passed ? skipUnit(p, test, run.results, day) : finishSession(p, finished, day)))
+    setProgress((p) => {
+      if (test && passed) return skipUnit(p, test, run.results, day)
+      const done = finishSession(p, finished, day)
+      return exam && passed ? passExam(done, exam.stage, day) : done
+    })
     setSession(undefined)
-    setResult({ run, session: { steps: [], lesson, scene, test }, fresh, passed })
+    setResult({ run, session: { steps: [], lesson, scene, test, exam }, fresh, passed })
   }
 
   const start = (mode: SessionMode) => {
@@ -72,7 +78,7 @@ export function App() {
     return (
       <SessionView
         session={session}
-        onGrade={(id, correct) => !session.test && setProgress((p) => grade(p, id, correct, toDay(new Date())))}
+        onGrade={(id, correct) => !session.test && itemIds.has(id) && setProgress((p) => grade(p, id, correct, toDay(new Date())))}
         onExercisesDone={() => setProgress((p) => finishSession(p, session.lesson ? [session.lesson.id] : [], toDay(new Date())))}
         onQuit={() => {
           stopAudio()

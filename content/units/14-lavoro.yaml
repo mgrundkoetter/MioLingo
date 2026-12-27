@@ -411,6 +411,45 @@ tell:
     - { it: Il lavoro mi piace perché i colleghi sono simpatici., de: "Die Arbeit gefällt mir, weil die Kollegen nett sind." }
     - { it: Ieri però ho dovuto lavorare fino a tardi., de: Gestern musste ich aber bis spät arbeiten. }
 
+reading:
+  title: "Il primo giorno di Davide"
+  words:
+    - { id: il-contratto, it: "il contratto", de: "der Vertrag" }
+    - { id: lo-stipendio, it: "lo stipendio", de: "das Gehalt" }
+    - { id: la-scrivania, it: "la scrivania", de: "der Schreibtisch" }
+    - { id: la-stampante, it: "la stampante", de: "der Drucker" }
+    - { id: le-ferie, it: "le ferie", de: "die Urlaubstage" }
+    - { id: firmare, it: "firmare", de: "unterschreiben" }
+    - { id: nervoso, it: "nervoso", de: "nervös" }
+    - { id: funzionare, it: "funzionare", de: "funktionieren" }
+    - { id: presentare, it: "presentare", de: "vorstellen" }
+    - { id: linizio, it: "l'inizio", de: "der Anfang" }
+  lines:
+    - { it: "Ieri Davide ha cominciato un nuovo lavoro.", de: "Gestern hat Davide eine neue Arbeit begonnen." }
+    - { it: "All'inizio è stato nervoso, perché non conosce nessuno.", de: "Am Anfang war er nervös, weil er niemanden kennt." }
+    - { it: "Prima ha dovuto firmare il contratto.", de: "Zuerst musste er den Vertrag unterschreiben." }
+    - { it: "Poi il capo gli ha presentato i colleghi.", de: "Dann hat ihm der Chef die Kollegen vorgestellt." }
+    - { it: "Ha una scrivania grande, ma la stampante non funziona.", de: "Er hat einen großen Schreibtisch, aber der Drucker funktioniert nicht." }
+    - { it: "Una collega che lavora lì da anni lo ha aiutato.", de: "Eine Kollegin, die dort seit Jahren arbeitet, hat ihm geholfen." }
+    - { it: "Lo stipendio è buono e le ferie sono lunghe.", de: "Das Gehalt ist gut und der Urlaub ist lang." }
+    - { it: "Quindi Davide è molto contento.", de: "Also ist Davide sehr zufrieden." }
+  questions:
+    - q: "Warum war Davide am Anfang nervös?"
+      options:
+        - "Er kennt dort niemanden."
+        - "Er kam zu spät."
+        - "Er hatte den Vertrag vergessen."
+    - q: "Was funktioniert nicht?"
+      options:
+        - "Der Drucker"
+        - "Der Computer"
+        - "Der Aufzug"
+    - q: "Wie findet Davide die neue Stelle?"
+      options:
+        - "Er ist sehr zufrieden."
+        - "Ihm ist das Gehalt zu niedrig."
+        - "Er möchte wieder gehen."
+
 literal:
   dialog:
     - "Hallo, weißt wo-ist die Besprechung?"
@@ -440,3 +479,12 @@ literal:
     - "Können schicken-mir das Dokument das haben geschrieben?"
     - "Der Chef es will lesen vor von-der Besprechung."
     - "Danke, bis morgen!"
+  reading:
+    - "Gestern Davide hat begonnen eine neue Arbeit."
+    - "An-dem-Anfang ist gewesen nervös, weil nicht kennt niemanden."
+    - "Zuerst hat gemusst unterschreiben den Vertrag."
+    - "Dann der Chef ihm hat vorgestellt die Kollegen."
+    - "Hat einen Schreibtisch großen, aber der Drucker nicht funktioniert."
+    - "Eine Kollegin die arbeitet dort seit Jahren ihn hat geholfen."
+    - "Das Gehalt ist gut und die Urlaubstage sind lange."
+    - "Also Davide ist sehr zufrieden."

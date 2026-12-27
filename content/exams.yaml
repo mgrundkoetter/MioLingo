@@ -1,0 +1,167 @@
+# Ein Test je Stufe. Der Hörtext kommt vorher nirgends vor und nutzt nur Grammatik bis zu dieser Stufe.
+
+- stage: 1
+  listening:
+    title: Un invito a cena
+    setting: Giulia hat dir eine Sprachnachricht geschickt.
+    voice: giulia
+    lines:
+      - { it: "Ciao, sono Giulia! Hai tempo sabato sera?", de: "Hallo, hier ist Giulia! Hast du am Samstagabend Zeit?" }
+      - { it: Facciamo una cena a casa mia alle otto., de: Wir machen um acht ein Abendessen bei mir. }
+      - { it: Mio fratello cucina il pesce e io faccio un dolce., de: Mein Bruder kocht Fisch und ich mache einen Nachtisch. }
+      - { it: Puoi portare una bottiglia di vino bianco?, de: Kannst du eine Flasche Weißwein mitbringen? }
+      - { it: La casa è gialla e ha una porta verde., de: Das Haus ist gelb und hat eine grüne Tür. }
+      - { it: "Se piove, non mangiamo fuori, ma in cucina.", de: "Wenn es regnet, essen wir nicht draußen, sondern in der Küche." }
+      - { it: "A sabato! Ah, il mio cane è grande, ma è molto tranquillo.", de: "Bis Samstag! Ach ja, mein Hund ist groß, aber ganz ruhig." }
+    questions:
+      - { q: Wann ist das Essen?, options: [ Am Samstag um acht, Am Sonntag um acht, Am Samstag um sieben ] }
+      - { q: Wer kocht den Fisch?, options: [ Giulias Bruder, Giulia selbst, Giulias Mutter ] }
+      - { q: Was sollst du mitbringen?, options: [ Weißwein, Einen Nachtisch, Brot ] }
+      - { q: "Was passiert, wenn es regnet?", options: [ Alle essen in der Küche., Das Essen fällt aus., Alle gehen ins Restaurant. ] }
+  writing:
+    task: Stell dich und deine Familie vor. Vier oder fünf Sätze genügen.
+    voice: marco
+    points:
+      - "Ich habe geschrieben, wie ich heiße und wo ich wohne."
+      - Ich habe mindestens zwei Personen aus meiner Familie genannt.
+      - "Ich habe geschrieben, was ich in meiner Freizeit gern mache."
+    lines:
+      - { it: "Ciao, sono Marco e abito a Torino.", de: "Hallo, ich bin Marco und wohne in Turin." }
+      - { it: Ho una sorella e due figli., de: Ich habe eine Schwester und zwei Kinder. }
+      - { it: Mia sorella ha trent'anni e lavora in un ufficio., de: Meine Schwester ist dreißig und arbeitet in einem Büro. }
+      - { it: Nel tempo libero mi piace leggere e cucinare., de: In meiner Freizeit lese und koche ich gern. }
+  speaking:
+    task: Du bist in einer Bar. Bestell etwas zu essen und zu trinken und frag dann nach der Rechnung.
+    voice: giulia
+    points:
+      - Ich habe gegrüßt und höflich bestellt.
+      - Ich habe etwas zu essen und etwas zu trinken genannt.
+      - Ich habe nach der Rechnung gefragt.
+    lines:
+      - { it: "Buongiorno! Vorrei un cappuccino e un cornetto, per favore.", de: "Guten Tag! Ich hätte gern einen Cappuccino und ein Hörnchen, bitte." }
+      - { it: Avete anche un succo d'arancia?, de: Haben Sie auch einen Orangensaft? }
+      - { it: "Posso avere il conto? Grazie!", de: "Kann ich die Rechnung haben? Danke!" }
+
+- stage: 2
+  listening:
+    title: Una chiamata dall'albergo
+    setting: Das Hotel ruft an und erklärt dir deine Anreise.
+    voice: marco
+    lines:
+      - { it: "Buongiorno, qui è l'albergo Miramare.", de: "Guten Tag, hier ist das Hotel Miramare." }
+      - { it: La Sua camera è pronta dalle tre del pomeriggio., de: Ihr Zimmer ist ab drei Uhr nachmittags fertig. }
+      - { it: Dalla stazione può prendere l'autobus numero dodici., de: Vom Bahnhof können Sie den Bus Nummer zwölf nehmen. }
+      - { it: Scenda in piazza Garibaldi e poi giri a sinistra., de: Steigen Sie an der Piazza Garibaldi aus und biegen Sie dann links ab. }
+      - { it: "A piedi ci vuole mezz'ora, con la valigia è troppo.", de: "Zu Fuß dauert es eine halbe Stunde, mit dem Koffer ist das zu viel." }
+      - { it: La colazione è dalle sette alle dieci., de: Frühstück gibt es von sieben bis zehn. }
+      - { it: "Il ristorante è chiuso il lunedì, ma Le consiglio una trattoria qui vicino.", de: "Das Restaurant ist montags geschlossen, aber ich empfehle Ihnen eine Trattoria hier in der Nähe." }
+    questions:
+      - { q: Ab wann ist das Zimmer fertig?, options: [ Ab drei Uhr, Ab zwei Uhr, Ab sieben Uhr ] }
+      - { q: Wie sollst du zum Hotel kommen?, options: [ Mit dem Bus, Zu Fuß, Mit dem Taxi ] }
+      - { q: Wohin gehst du an der Piazza Garibaldi?, options: [ Nach links, Nach rechts, Geradeaus ] }
+      - { q: Was ist am Montag anders?, options: [ Das Restaurant ist geschlossen., Es gibt kein Frühstück., Der Bus fährt nicht. ] }
+  writing:
+    task: Beschreib deine Wohnung und einen normalen Tag. Vier oder fünf Sätze genügen.
+    voice: marco
+    points:
+      - "Ich habe geschrieben, wo in der Wohnung etwas steht."
+      - Ich habe mindestens zwei Uhrzeiten genannt.
+      - Ich habe ein Verb wie *mi alzo* oder *mi lavo* benutzt.
+    lines:
+      - { it: Il mio appartamento ha tre stanze e un balcone., de: Meine Wohnung hat drei Zimmer und einen Balkon. }
+      - { it: Il divano è accanto alla finestra., de: Das Sofa steht neben dem Fenster. }
+      - { it: Mi alzo alle sette e faccio colazione., de: Ich stehe um sieben auf und frühstücke. }
+      - { it: Dopo il lavoro faccio la spesa e alle otto ceno., de: Nach der Arbeit kaufe ich ein und um acht esse ich zu Abend. }
+  speaking:
+    task: Eine Frau fragt dich auf der Straße nach dem Weg zum Bahnhof. Erklär ihn ihr höflich.
+    voice: giulia
+    points:
+      - Ich habe die Sie-Form benutzt.
+      - Ich habe mindestens zwei Richtungen genannt.
+      - "Ich habe gesagt, wie lange es dauert."
+    lines:
+      - { it: Vada dritto fino alla piazza., de: Gehen Sie geradeaus bis zum Platz. }
+      - { it: Poi giri a destra e prenda la seconda strada a sinistra., de: Dann biegen Sie rechts ab und nehmen die zweite Straße links. }
+      - { it: A piedi ci vogliono dieci minuti., de: Zu Fuß dauert es zehn Minuten. }
+
+- stage: 3
+  listening:
+    title: Saluti da Palermo
+    setting: Giulia ist im Urlaub und schickt dir eine Sprachnachricht.
+    voice: giulia
+    lines:
+      - { it: "Ciao! Finalmente siamo arrivati a Palermo.", de: "Hallo! Endlich sind wir in Palermo angekommen." }
+      - { it: L'aereo è partito con tre ore di ritardo., de: Das Flugzeug ist mit drei Stunden Verspätung gestartet. }
+      - { it: "In aeroporto ho perso il telefono, ma una signora l'ha trovato.", de: "Am Flughafen habe ich mein Telefon verloren, aber eine Frau hat es gefunden." }
+      - { it: Ieri abbiamo visitato il mercato e la chiesa più antica della città., de: Gestern haben wir den Markt und die älteste Kirche der Stadt besichtigt. }
+      - { it: Stamattina Paolo si è svegliato con il mal di pancia., de: Heute Morgen ist Paolo mit Bauchschmerzen aufgewacht. }
+      - { it: "Ha mangiato troppi gelati, quindi oggi resta a letto.", de: "Er hat zu viel Eis gegessen, deshalb bleibt er heute im Bett." }
+      - { it: Io sono andata in spiaggia da sola e mi sono divertita., de: Ich bin allein an den Strand gegangen und hatte Spaß. }
+    questions:
+      - { q: Was war mit dem Flug?, options: [ Er hatte drei Stunden Verspätung., Er ist ausgefallen., Er war pünktlich. ] }
+      - { q: Was ist mit Giulias Telefon passiert?, options: [ Eine Frau hat es gefunden., Jemand hat es gestohlen., Es ist kaputtgegangen. ] }
+      - { q: Warum bleibt Paolo im Bett?, options: [ Er hat zu viel Eis gegessen., Er hat Fieber., Er hat schlecht geschlafen. ] }
+      - { q: Was hat Giulia heute gemacht?, options: [ Sie war allein am Strand., Sie hat eine Kirche besichtigt., Sie ist bei Paolo geblieben. ] }
+  writing:
+    task: "Schreib einer Freundin von einer Reise oder einem Ausflug, den du gemacht hast."
+    voice: marco
+    points:
+      - "Ich habe geschrieben, wohin und wann ich gefahren bin."
+      - "Ich habe zwei Dinge mit *ho* oder *abbiamo* erzählt."
+      - Ich habe ein Verb mit *sono* oder *siamo* benutzt und die Endung angepasst.
+    lines:
+      - { it: L'anno scorso sono andato a Verona con un'amica., de: Letztes Jahr bin ich mit einer Freundin nach Verona gefahren. }
+      - { it: Abbiamo visitato il centro e abbiamo mangiato molto bene., de: Wir haben das Zentrum besichtigt und sehr gut gegessen. }
+      - { it: "Il secondo giorno ha piovuto, quindi siamo restati in albergo.", de: "Am zweiten Tag hat es geregnet, deshalb sind wir im Hotel geblieben." }
+  speaking:
+    task: "Du bist krank und rufst bei der Arbeit an. Erklär, was los ist."
+    voice: giulia
+    points:
+      - "Ich habe gesagt, was mir wehtut."
+      - "Ich habe gesagt, seit wann."
+      - "Ich habe gesagt, wie lange ich zu Hause bleibe."
+    lines:
+      - { it: "Buongiorno, oggi non posso venire in ufficio.", de: "Guten Tag, ich kann heute nicht ins Büro kommen." }
+      - { it: Ho la febbre da ieri sera e mi fa male la testa., de: Ich habe seit gestern Abend Fieber und mir tut der Kopf weh. }
+      - { it: Devo restare a letto fino a venerdì., de: Ich muss bis Freitag im Bett bleiben. }
+
+- stage: 4
+  listening:
+    title: Tornare al paese
+    setting: Ein älterer Herr erzählt im Zug aus seinem Leben.
+    voice: marco
+    lines:
+      - { it: "Quando ero giovane, vivevo in un piccolo paese di montagna.", de: "Als ich jung war, lebte ich in einem kleinen Bergdorf." }
+      - { it: "C'erano una scuola, una chiesa e un solo negozio.", de: "Es gab eine Schule, eine Kirche und nur ein Geschäft." }
+      - { it: A vent'anni mi sono trasferito a Torino per lavorare in fabbrica., de: "Mit zwanzig bin ich nach Turin gezogen, um in der Fabrik zu arbeiten." }
+      - { it: "Pensavo di restare due anni, invece sono passati quarant'anni.", de: "Ich wollte zwei Jahre bleiben, stattdessen sind vierzig Jahre vergangen." }
+      - { it: L'anno prossimo andrò in pensione e tornerò al paese., de: Nächstes Jahr gehe ich in Rente und kehre ins Dorf zurück. }
+      - { it: "Mia moglie preferirebbe restare in città, vicino ai nipoti.", de: "Meine Frau würde lieber in der Stadt bleiben, in der Nähe der Enkel." }
+      - { it: Credo che sia una decisione difficile per tutti e due., de: "Ich glaube, dass es für uns beide eine schwere Entscheidung ist." }
+    questions:
+      - { q: Wo lebte der Mann als junger Mensch?, options: [ In einem Bergdorf, Am Meer, In Turin ] }
+      - { q: Warum ist er nach Turin gezogen?, options: [ Um in der Fabrik zu arbeiten, Um zu studieren, Wegen seiner Frau ] }
+      - { q: Was hat er nächstes Jahr vor?, options: [ In Rente gehen und zurückkehren, Ein Haus in Turin kaufen, Noch zwei Jahre arbeiten ] }
+      - { q: Was möchte seine Frau?, options: [ In der Stadt bleiben, Auch zurück ins Dorf, Ans Meer ziehen ] }
+  writing:
+    task: Vergleich dein Leben als Kind mit heute und schreib auch etwas über deine Zukunft.
+    voice: giulia
+    points:
+      - "Ich habe zwei Dinge von früher erzählt, etwa mit *ero* oder *giocavo*."
+      - Ich habe etwas über mein Leben heute geschrieben.
+      - Ich habe einen Plan für die Zukunft genannt.
+    lines:
+      - { it: Da bambina abitavo in campagna e giocavo sempre fuori., de: Als Kind wohnte ich auf dem Land und spielte immer draußen. }
+      - { it: Adesso vivo in città e lavoro molto., de: Jetzt lebe ich in der Stadt und arbeite viel. }
+      - { it: L'anno prossimo imparerò a suonare la chitarra., de: Nächstes Jahr werde ich Gitarre spielen lernen. }
+  speaking:
+    task: "Lebt man besser in der Stadt oder auf dem Land? Sag deine Meinung."
+    voice: marco
+    points:
+      - "Ich habe meine Meinung gesagt, etwa mit *secondo me* oder *penso che*."
+      - Ich habe einen Grund genannt.
+      - "Ich habe gesagt, was ich gern hätte oder tun würde."
+    lines:
+      - { it: Secondo me è meglio vivere in città., de: Meiner Meinung nach lebt man besser in der Stadt. }
+      - { it: "Ci sono più negozi, cinema e teatri.", de: "Es gibt mehr Geschäfte, Kinos und Theater." }
+      - { it: Però mi piacerebbe avere un giardino., de: Aber ich hätte gern einen Garten. }

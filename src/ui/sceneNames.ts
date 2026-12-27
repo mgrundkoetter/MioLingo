@@ -5,5 +5,6 @@ export const SCENE_NAMES: Record<Scene['kind'], string> = {
   roleplay: 'Rollenspiel',
   story: 'Hörgeschichte',
   listening: 'Hörverstehen',
+  reading: 'Lesetext',
   tell: 'Erzähl selbst',
 }

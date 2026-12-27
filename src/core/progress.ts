@@ -13,6 +13,9 @@ const progressSchema = z.object({
 
   /** Meiste Paare im Sprint. Ältere Lernstände kennen das Feld nicht. */
   sprintBest: z.number().int().positive().optional(),
+
+  /** Tag, an dem der Test einer Stufe zuerst bestanden wurde */
+  exams: z.record(z.string(), day).optional(),
 })
 
 export type Progress = z.infer<typeof progressSchema>
@@ -30,7 +33,9 @@ export const grade = (progress: Progress, itemId: string, correct: boolean, toda
 export const finishSprint = (progress: Progress, solved: number): Progress =>
   solved > (progress.sprintBest ?? 0) ? { ...progress, sprintBest: solved } : progress
 
-/** Lektionen, Dialoge, Geschichten und Sprechaufgaben stehen gemeinsam unter lessons. */
+export const passExam = (progress: Progress, stage: number, today: Day): Progress => ({ ...progress, exams: { [stage]: today, ...progress.exams } })
+
+/** Lektionen und Szenen stehen gemeinsam unter lessons. */
 export const finishSession = (progress: Progress, finished: string[], today: Day): Progress => ({
   ...progress,
   days: progress.days.includes(today) ? progress.days : [...progress.days, today],

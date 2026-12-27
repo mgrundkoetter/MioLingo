@@ -1,4 +1,4 @@
-import { unitSchema, type DialogSource, type ListeningSource, type LiteralSource, type Question, type Rule, type SentenceSource, type StorySource, type TellSource, type UnitSource } from './schema'
+import { examSchema, unitSchema, type DialogSource, type ExamSource, type ListeningSource, type LiteralSource, type Question, type ReadingSource, type Rule, type SentenceSource, type StorySource, type TellSource, type UnitSource, type WordSource } from './schema'
 
 export type { Question }
 
@@ -26,7 +26,17 @@ export type Roleplay = SceneBase & { kind: 'roleplay'; setting: string; turns: T
 export type Story = SceneBase & { kind: 'story'; lines: Line[]; questions: Question[] }
 export type Listening = SceneBase & Omit<ListeningSource, 'lines'> & { kind: 'listening'; lines: Line[]; retellIn: 'de' | 'it' }
 export type Tell = SceneBase & { kind: 'tell'; task: string; cues: TellSource['cues']; lines: Line[] }
-export type Scene = Dialog | Roleplay | Story | Listening | Tell
+export type Reading = SceneBase & { kind: 'reading'; words: Item[]; lines: Line[]; questions: Question[] }
+export type Scene = Dialog | Roleplay | Story | Listening | Reading | Tell
+
+export type ExamTask = { task: string; points: string[]; lines: Line[] }
+export type Exam = {
+  id: string
+  stage: number
+  listening: { title: string; setting: string; lines: Line[]; questions: Question[] }
+  writing: ExamTask
+  speaking: ExamTask
+}
 
 export type Unit = {
   id: string
@@ -39,6 +49,7 @@ export type Unit = {
   roleplay: Roleplay
   story: Story
   listening: Listening
+  reading: Reading
   tell?: Tell
 }
 
@@ -77,6 +88,16 @@ const buildListening = (unitId: string, source: ListeningSource, literal: Litera
   lines: source.lines.map(({ it, de }, i) => ({ it, de, literal: literal[i], audioId: `${unitId}.listening-${i + 1}` })),
 })
 
+const buildReading = (unitId: string, { title, lines, questions }: ReadingSource, words: Item[], literal: LiteralSource['reading']): Reading => ({
+  id: `${unitId}/reading`,
+  kind: 'reading',
+  unitId,
+  title,
+  words,
+  lines: lines.map(({ it, de }, i) => ({ it, de, literal: literal[i], audioId: `${unitId}.reading-${i + 1}` })),
+  questions,
+})
+
 const buildTell = (unitId: string, { title, task, cues, lines }: TellSource): Tell => ({
   id: `${unitId}/tell`,
   kind: 'tell',
@@ -98,6 +119,7 @@ export function buildUnit(source: UnitSource, rules: Map<string, Rule>, synonyms
     unitId: source.id,
   })
 
+  const word = (w: WordSource) => item('word', { ...w, alt: synonyms.get(w.de)?.filter((it) => it !== w.it) })
   const dialog = buildDialog(source.id, source.dialog, source.literal.dialog)
   const buildLesson = (lesson: UnitSource['lessons'][number], i: number): Lesson => {
     const sentences = lesson.sentences.map((s) => item('sentence', s))
@@ -111,7 +133,7 @@ export function buildUnit(source: UnitSource, rules: Map<string, Rule>, synonyms
         question: { q: discover.q, options: discover.options },
         items: sentences.filter((s) => discover.sentences.some((id) => s.id === `${source.id}.${id}`)),
       },
-      words: lesson.words.map((w) => item('word', { ...w, alt: synonyms.get(w.de)?.filter((it) => it !== w.it) })),
+      words: lesson.words.map(word),
       sentences,
     }
   }
@@ -123,15 +145,17 @@ export function buildUnit(source: UnitSource, rules: Map<string, Rule>, synonyms
     roleplay: { ...dialog, kind: 'roleplay', id: `${source.id}/roleplay` },
     story: buildStory(source.id, source.story, source.literal.story),
     listening: buildListening(source.id, source.listening, source.literal.listening, source.stage),
+    reading: buildReading(source.id, source.reading, source.reading.words.map(word), source.literal.reading),
     tell: source.tell && buildTell(source.id, source.tell),
   }
 }
 
 export const lessonItems = (lesson: Lesson) => [...lesson.words, ...lesson.sentences]
-export const unitItems = (unit: Unit) => unit.lessons.flatMap(lessonItems)
+export const unitItems = (unit: Unit) => [...unit.lessons.flatMap(lessonItems), ...unit.reading.words]
+export const unitWords = (unit: Unit) => unitItems(unit).filter((i) => i.kind === 'word')
 
 export const unitScenes = (unit: Unit): Scene[] => 
-  [unit.dialog, unit.roleplay, unit.story, unit.listening, unit.tell].filter((scene) => scene !== undefined)
+  [unit.dialog, unit.roleplay, unit.story, unit.listening, unit.reading, unit.tell].filter((scene) => scene !== undefined)
 
 export const sceneLines = (scene: Scene): Line[] => ('turns' in scene ? scene.turns : scene.lines)
 
@@ -154,6 +178,22 @@ export const sources: UnitSource[] = Object.keys(files)
 const rules = new Map(sources.flatMap((u) => u.lessons).map(({ rule }) => [rule.id, rule]))
 
 const synonyms = new Map<string, string[]>()
-for (const { it, de } of sources.flatMap((u) => u.lessons).flatMap((l) => l.words)) synonyms.set(de, [...(synonyms.get(de) ?? []), it])
+for (const { it, de } of sources.flatMap((u) => [...u.lessons, u.reading]).flatMap((l) => l.words)) synonyms.set(de, [...(synonyms.get(de) ?? []), it])
 
 export const units: Unit[] = sources.map((source) => buildUnit(source, rules, synonyms))
+
+const examFiles = import.meta.glob<ExamSource[]>('/content/exams.yaml', { eager: true, import: 'default' })
+
+const buildExam = (source: ExamSource): Exam => {
+  const id = `exam-${source.stage}`
+  const part = <P extends { lines: { it: string; de: string }[] }>(name: string, { lines, ...rest }: P) => ({
+    ...rest,
+    lines: lines.map(({ it, de }, i): Line => ({ it, de, audioId: `${id}.${name}-${i + 1}` })),
+  })
+  return { id, stage: source.stage, listening: part('listening', source.listening), writing: part('writing', source.writing), speaking: part('speaking', source.speaking) }
+}
+
+/** Je Stufe ein Test */
+export const exams: Exam[] = Object.values(examFiles).flat().map((source) => buildExam(examSchema.parse(source)))
+
+export const examAudio = ({ listening, writing, speaking }: Exam) => [listening, writing, speaking].flatMap((part) => part.lines).map((l) => l.audioId)

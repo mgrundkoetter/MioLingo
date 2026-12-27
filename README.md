@@ -15,9 +15,14 @@ MioLingo hilft dir, jeden Tag ein bisschen Italienisch zu üben. Die App ist fü
 
 <p>
   <img src="docs/raetsel.png" width="24%" alt="Rätselfrage zu zwei Beispielsätzen: Wo steht die Farbe?">
+  <img src="docs/lesetext.png" width="24%" alt="Lesetext mit deutscher Übersetzung unter jedem italienischen Wort">
   <img src="docs/hoerverstehen.png" width="24%" alt="Hörverstehen: Wegbeschreibung mit drei Fragen zum genauen Hinhören">
-  <img src="docs/hoeren.png" width="24%" alt="Hörmodus mit deutscher Übersetzung unter jedem italienischen Wort">
+</p>
+
+<p align="center">
+  <img src="docs/hoeren.png" width="24%" alt="Hörmodus zum Zuhören unterwegs, mit deutscher Übersetzung unter jedem italienischen Wort">
   <img src="docs/sprint.png" width="24%" alt="Paare-Sprint mit Restzeit und sieben gefundenen Paaren">
+  <img src="docs/stufentest.png" width="24%" alt="Stufentest: ein eigener kurzer Text und ein Beispiel zum Vergleichen">
 </p>
 
 Tippe auf „Sitzung starten“, den Rest stellt die App zusammen. Zuerst kommen Wörter und Sätze dran, die du sonst bald vergessen würdest. Danach folgt eine neue Lektion.
@@ -29,9 +34,11 @@ Tippe auf „Sitzung starten“, den Rest stellt die App zusammen. Zuerst kommen
 - **Deine Aussprache:** Du kannst dich aufnehmen und mit dem Original vergleichen. Auf Wunsch zeigt dir die App, welche Wörter gut zu verstehen waren. Das schaltest du in den Einstellungen ein. Die Aufnahme bleibt auf deinem Gerät.
 - **Dialoge und Geschichten:** In jeder Einheit führst du ein kleines Gespräch und hörst eine Geschichte.
 - **Hörverstehen:** Du hörst eine Durchsage, eine Sprachnachricht oder ein Gespräch am Nebentisch und gibst wieder, was gesagt wurde. Ab Stufe 3 erzählst du es auf Italienisch nach.
+- **Lesetexte:** Zu jeder Einheit gibt es einen kurzen Text mit zehn weiteren Wörtern. Auf Wunsch steht unter jedem Wort die Übersetzung.
 - **Erzähl selbst:** Ab Stufe 3 erzählst du frei, zum Beispiel von deinem Wochenende. Stichpunkte helfen dir, danach hörst du ein Beispiel.
 - **Rollenspiel:** Einige Tage nach einem Dialog sprichst du deine Rolle darin selbst.
 - **Hörmodus:** Geschichten und Dialoge, die du schon kennst, laufen am Stück, zum Beispiel beim Spazieren. Beim Mitlesen kannst du dir jedes Wort einzeln übersetzen lassen.
+- **Stufentest:** Am Ende jeder Stufe prüfst du, was beim Hören, Schreiben und Sprechen sitzt.
 - **Paare-Sprint:** Für zwischendurch findest du in 90 Sekunden so viele Wortpaare wie möglich und jagst deinen eigenen Rekord.
 
 ## Deine Bilder
@@ -88,7 +95,7 @@ Jeder Push auf `main` wird nach grünen Tests veröffentlicht. Geplant wird übe
 
 ## Inhalte ergänzen
 
-Jede Einheit ist eine Datei in `content/units/`. Dazu gehört ein Bild `content/pictures/<id>.svg` im Format 600 x 400. Nach einer Änderung an italienischen Texten `npm run audio` ausführen und die neuen Dateien mit einchecken.
+Jede Einheit ist eine Datei in `content/units/`. Die Tests je Stufe stehen in `content/exams.yaml`. Zu einer Einheit gehört ein Bild `content/pictures/<id>.svg` im Format 600 x 400. Nach einer Änderung an italienischen Texten `npm run audio` ausführen und die neuen Dateien mit einchecken.
 
 ```yaml
 - id: s01
@@ -102,7 +109,7 @@ Jede Einheit ist eine Datei in `content/units/`. Dazu gehört ein Bild `content/
 
 Jede Lektion beginnt mit genau einer Regel (`rule`), die auf den vorigen aufbaut. Sie erscheint nach den neuen Wörtern und vor den Sätzen.
 
-Am Ende der Datei stehen ein Dialog (`dialog`) und eine Hörgeschichte (`story`), ab Stufe 3 auch eine Sprechaufgabe (`tell`). Bei Antworten und Fragen ist immer die erste Option richtig, die App mischt sie.
+Am Ende der Datei stehen ein Dialog (`dialog`), eine Hörgeschichte (`story`), ein Hörstück (`listening`) und ein Lesetext mit zehn weiteren Wörtern (`reading`), ab Stufe 3 auch eine Sprechaufgabe (`tell`). Bei Antworten und Fragen ist immer die erste Option richtig, die App mischt sie.
 
 ## Dank
 

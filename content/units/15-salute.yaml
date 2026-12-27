@@ -417,6 +417,45 @@ tell:
     - { it: Ho avuto la febbre e una brutta tosse., de: Ich hatte Fieber und einen schlimmen Husten. }
     - { it: "Ho dormito molto, e dopo pochi giorni sono stata meglio.", de: "Ich habe viel geschlafen, und nach wenigen Tagen ging es mir besser." }
 
+reading:
+  title: "Nina non sta bene"
+  words:
+    - { id: la-visita, it: "la visita", de: "die Untersuchung" }
+    - { id: la-gola, it: "la gola", de: "der Hals" }
+    - { id: lorecchio, it: "l'orecchio", de: "das Ohr" }
+    - { id: locchio, it: "l'occhio", de: "das Auge" }
+    - { id: la-gamba, it: "la gamba", de: "das Bein" }
+    - { id: linfluenza, it: "l'influenza", de: "die Grippe" }
+    - { id: debole, it: "debole", de: "schwach" }
+    - { id: guarire, it: "guarire", de: "gesund werden" }
+    - { id: il-sonno, it: "il sonno", de: "der Schlaf" }
+    - { id: grave, it: "grave", de: "schlimm, ernst" }
+  lines:
+    - { it: "Da tre giorni Nina si sente debole.", de: "Seit drei Tagen fühlt sich Nina schwach." }
+    - { it: "Le fanno male la gola, le gambe e gli occhi.", de: "Ihr tun der Hals, die Beine und die Augen weh." }
+    - { it: "Non sente bene da un orecchio.", de: "Auf einem Ohr hört sie nicht gut." }
+    - { it: "Dopo la visita il medico dice: è l'influenza.", de: "Nach der Untersuchung sagt der Arzt: Es ist die Grippe." }
+    - { it: "Non è grave, ma resta a letto.", de: "Es ist nicht schlimm, aber bleib im Bett." }
+    - { it: "Bevi molto tè e prendi lo sciroppo.", de: "Trink viel Tee und nimm den Hustensaft." }
+    - { it: "Il sonno è la medicina migliore.", de: "Schlaf ist die beste Medizin." }
+    - { it: "Dopo una settimana Nina è guarita.", de: "Nach einer Woche ist Nina wieder gesund." }
+  questions:
+    - q: "Seit wann fühlt Nina sich schwach?"
+      options:
+        - "Seit drei Tagen"
+        - "Seit einer Woche"
+        - "Seit gestern"
+    - q: "Was hat Nina?"
+      options:
+        - "Eine Grippe"
+        - "Eine Erkältung"
+        - "Zahnschmerzen"
+    - q: "Was ist für den Arzt die beste Medizin?"
+      options:
+        - "Schlaf"
+        - "Tee"
+        - "Hustensaft"
+
 literal:
   dialog:
     - "Guten-Tag, wie kann helfen-Ihnen?"
@@ -445,3 +484,12 @@ literal:
     - "Trinken-Sie viel Wasser und bleiben-Sie im Bett bis zu Donnerstag."
     - "Kein Meer und kein Eis, mir tut-leid!"
     - "Wenn haben noch das Fieber Freitag, mich anrufen-Sie."
+  reading:
+    - "Seit drei Tagen Nina sich fühlt schwach."
+    - "Ihr machen schlecht der Hals, die Beine und die Augen."
+    - "Nicht hört gut von einem Ohr."
+    - "Nach der Untersuchung der Arzt sagt: ist die-Grippe."
+    - "Nicht ist schlimm, aber bleib in Bett."
+    - "Trink viel Tee und nimm den Hustensaft."
+    - "Der Schlaf ist die Medizin beste."
+    - "Nach einer Woche Nina ist gesund-geworden."

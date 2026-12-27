@@ -422,6 +422,45 @@ tell:
     - { it: Però la vita in campagna è più tranquilla., de: Das Leben auf dem Land ist aber ruhiger. }
     - { it: Mi piacerebbe vivere in un piccolo paese vicino a una grande città., de: Ich würde gern in einem kleinen Dorf in der Nähe einer großen Stadt leben. }
 
+reading:
+  title: "Città o campagna?"
+  words:
+    - { id: il-traffico, it: "il traffico", de: "der Verkehr" }
+    - { id: laria, it: "l'aria", de: "die Luft" }
+    - { id: il-silenzio, it: "il silenzio", de: "die Stille" }
+    - { id: la-gente, it: "la gente", de: "die Leute" }
+    - { id: il-vantaggio, it: "il vantaggio", de: "der Vorteil" }
+    - { id: lo-svantaggio, it: "lo svantaggio", de: "der Nachteil" }
+    - { id: lambiente, it: "l'ambiente", de: "die Umwelt" }
+    - { id: discutere, it: "discutere", de: "diskutieren" }
+    - { id: convincere, it: "convincere", de: "überzeugen" }
+    - { id: noioso, it: "noioso", de: "langweilig" }
+  lines:
+    - { it: "Pietro e Laura discutono spesso su dove vivere.", de: "Pietro und Laura diskutieren oft, wo sie leben wollen." }
+    - { it: "Secondo Pietro la città ha solo vantaggi.", de: "Pietro meint, dass die Stadt nur Vorteile hat." }
+    - { it: "C'è sempre gente e non è mai noioso.", de: "Es sind immer Leute da und es ist nie langweilig." }
+    - { it: "Laura pensa che il traffico sia uno svantaggio enorme.", de: "Laura denkt, dass der Verkehr ein riesiger Nachteil ist." }
+    - { it: "Le piacerebbe vivere nel silenzio, con l'aria pulita.", de: "Sie würde gern in der Stille leben, mit sauberer Luft." }
+    - { it: "Dice che sarebbe meglio anche per l'ambiente.", de: "Sie sagt, dass es auch für die Umwelt besser wäre." }
+    - { it: "Pietro non è convinto: senza macchina come faresti?", de: "Pietro ist nicht überzeugt: Wie würdest du es ohne Auto machen?" }
+    - { it: "Forse dovrebbero cercare una casa in un piccolo paese.", de: "Vielleicht sollten sie ein Haus in einem kleinen Dorf suchen." }
+  questions:
+    - q: "Was gefällt Pietro an der Stadt?"
+      options:
+        - "Es ist nie langweilig."
+        - "Die Luft ist sauber."
+        - "Die Wohnungen sind billig."
+    - q: "Was stört Laura?"
+      options:
+        - "Der Verkehr"
+        - "Die Miete"
+        - "Die Nachbarn"
+    - q: "Was könnten die beiden tun?"
+      options:
+        - "In ein kleines Dorf ziehen"
+        - "Ein größeres Auto kaufen"
+        - "Getrennt wohnen"
+
 literal:
   dialog:
     - "Nach dir man lebt besser in Stadt oder in Land?"
@@ -452,3 +491,12 @@ literal:
     - "Und die Geschäfte? Denke dass sei ein Problem für sie."
     - "In anderen Städten die Geschäfte haben mehr Kunden als vorher."
     - "Wirklich? Dann könnten versuchen für einen Monat."
+  reading:
+    - "Pietro und Laura diskutieren oft über wo leben."
+    - "Laut Pietro die Stadt hat nur Vorteile."
+    - "Da-ist immer Leute und nicht ist nie langweilig."
+    - "Laura denkt dass der Verkehr sei ein Nachteil riesiger."
+    - "Ihr würde-gefallen leben in-der Stille, mit der-Luft sauberen."
+    - "Sagt dass wäre besser auch für die-Umwelt."
+    - "Pietro nicht ist überzeugt: ohne Auto wie würdest-machen?"
+    - "Vielleicht sollten suchen ein Haus in einem kleinen Dorf."

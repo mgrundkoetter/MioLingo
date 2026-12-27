@@ -4,26 +4,10 @@ import type { Progress } from '../core/progress'
 import { heardScenes } from '../core/session'
 import { controlPlayer, joinAudio, onPlayer, pausePlayer, playJoined, playerTime, resumePlayer, seekPlayer, stopAudio, unlockAudio, type Joined } from '../platform/audio'
 import { BackLink, SoundError } from './controls'
+import { LineText } from './LineText'
 import { SCENE_NAMES } from './sceneNames'
 
 const unitTitle = (scene: Scene) => units.find((u) => u.id === scene.unitId)!.title
-
-/** Unter jedem italienischen Wort steht das deutsche, die Wortstellung bleibt italienisch. */
-function WordByWord({ it, de }: { it: string; de: string }) {
-  const german = de.split(' ')
-  return (
-    <span className="word-by-word">
-      {it.split(' ').map((word, i) => (
-        <span key={i}>
-          <span className="italian" lang="it">
-            {word}
-          </span>
-          <span className="small">{german[i]!.replaceAll('-', '\u00a0')}</span>
-        </span>
-      ))}
-    </span>
-  )
-}
 
 /** Bekannte Texte am Stück, ohne Aufgabe. Jedes Stück ist eine einzige Tondatei, damit es bei gesperrtem Bildschirm weiterläuft. */
 export function ListenView({ progress }: { progress: Progress }) {
@@ -156,16 +140,7 @@ export function ListenView({ progress }: { progress: Progress }) {
           {sceneLines(scene).map((l, i) => (
             <li key={l.audioId} className={line === i ? 'current' : ''}>
               <button onClick={() => seekPlayer(starts.current[i] ?? 0)}>
-                {literally && l.literal ? (
-                  <WordByWord it={l.it} de={l.literal} />
-                ) : (
-                  <>
-                    <span className="italian" lang="it">
-                      {l.it}
-                    </span>
-                    <span className="small">{l.de}</span>
-                  </>
-                )}
+                <LineText line={l} literally={literally} />
               </button>
             </li>
           ))}
