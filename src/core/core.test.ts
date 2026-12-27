@@ -31,6 +31,14 @@ describe('dates', () => {
   })
 })
 
+describe('Stile', () => {
+  it('verwenden nur Werte, die es gibt', () => {
+    const css = ['tokens', 'base', 'app'].map((f) => readFileSync(`src/styles/${f}.css`, 'utf8')).join('\n')
+    const defined = new Set([...css.matchAll(/(--[\w-]+)\s*:/g)].map((m) => m[1]))
+    expect([...css.matchAll(/var\((--[\w-]+)/g)].map((m) => m[1]).filter((name) => !defined.has(name))).toEqual([])
+  })
+})
+
 describe('Bilder', () => {
   it('verteilen alle Fliesen auf Lektionen und Szenen', () => {
     for (const unit of units) {
