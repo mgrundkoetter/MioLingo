@@ -37,8 +37,8 @@ describe('Bilder', () => {
       const owners = cellOwners(unit)
       const count = (id: string) => owners.filter((o) => o === id).length
       expect(owners).toHaveLength(CELLS)
-      expect(unit.lessons.map((l) => count(l.id))).toEqual(unit.lessons.map(() => 4))
-      expect(unitScenes(unit).every((s) => count(s.id) > 0 === ['dialog', 'story', 'tell'].includes(s.kind))).toBe(true)
+      expect(unitScenes(unit).map((s) => count(s.id))).toEqual(unitScenes(unit).map(() => 1))
+      expect(unit.lessons.every((l) => [3, 4].includes(count(l.id)))).toBe(true)
     }
   })
   it('legen mit jeder Lektion in jeder Reihe eine Fliese', () => {

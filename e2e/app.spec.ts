@@ -594,14 +594,18 @@ test('fehlender Ton wird in der Hörgeschichte gemeldet', async ({ page }) => {
   await expect(button(page, 'Zu den Fragen')).toBeDisabled()
 })
 
-test('Lektionen, Dialog und Geschichte legen das Bild einer Einheit', async ({ page }) => {
+test('Lektionen und alle Übungen legen das Bild einer Einheit', async ({ page }) => {
   const picture = page.locator('.picture').first()
   const done = finishedUnit('al-bar')
   await seedWith(page, done)
   await page.goto('#/einheit/al-bar')
   await expect(picture).toHaveAccessibleName('Bild mit 20 von 24 Fliesen')
   await expect(picture.locator('.cover')).toHaveCount(4)
-  await seedWith(page, { ...done, lessons: { ...done.lessons, 'al-bar/dialog': '2020-01-01', 'al-bar/story': '2020-01-01' } })
+  const lessons = { ...done.lessons, 'al-bar/dialog': '2020-01-01', 'al-bar/story': '2020-01-01', 'al-bar/listening': '2020-01-01' }
+  await seedWith(page, { ...done, lessons })
+  await page.reload()
+  await expect(picture).toHaveAccessibleName('Bild mit 23 von 24 Fliesen')
+  await seedWith(page, { ...done, lessons: { ...lessons, 'al-bar/roleplay': '2020-01-01' } })
   await page.reload()
   await expect(picture).toHaveAccessibleName('Kaffee aus der Moka')
   await expect(page.getByText('Il caffè', { exact: true })).toBeVisible()
