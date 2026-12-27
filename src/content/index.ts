@@ -1,6 +1,6 @@
-import { examSchema, unitSchema, type DialogSource, type ExamSource, type ListeningSource, type LiteralSource, type Question, type ReadingSource, type Rule, type SentenceSource, type StorySource, type TellSource, type UnitSource, type WordSource } from './schema'
+import { examSchema, figureSchema, unitSchema, type DialogSource, type ExamSource, type ListeningSource, type LiteralSource, type Question, type ReadingSource, type Rule, type SentenceSource, type StorySource, type TellSource, type UnitSource, type Voice, type WordSource } from './schema'
 
-export type { Question }
+export type { Question, Voice }
 
 export type Item = {
   id: string
@@ -18,11 +18,11 @@ export type Discovery = { items: Item[]; question: Question }
 export type Lesson = { id: string; number: number; unitId: string; rule: Rule; discovery: Discovery; words: Item[]; sentences: Item[] }
 
 export type Turn = Line & { options?: string[]; why?: string }
-export type Line = { audioId: string; it: string; de: string; literal?: string }
+export type Line = { audioId: string; it: string; de: string; literal?: string; voice?: Voice }
 
 type SceneBase = { id: string; unitId: string; title: string }
-export type Dialog = SceneBase & { kind: 'dialog'; setting: string; turns: Turn[] }
-export type Roleplay = SceneBase & { kind: 'roleplay'; setting: string; turns: Turn[] }
+export type Dialog = SceneBase & { kind: 'dialog'; setting: string; partner: Voice; turns: Turn[] }
+export type Roleplay = SceneBase & { kind: 'roleplay'; setting: string; partner: Voice; turns: Turn[] }
 export type Story = SceneBase & { kind: 'story'; lines: Line[]; questions: Question[] }
 export type Listening = SceneBase & Omit<ListeningSource, 'lines'> & { kind: 'listening'; lines: Line[]; retellIn: 'de' | 'it' }
 export type Tell = SceneBase & { kind: 'tell'; task: string; cues: TellSource['cues']; lines: Line[] }
@@ -33,7 +33,7 @@ export type ExamTask = { task: string; points: string[]; lines: Line[] }
 export type Exam = {
   id: string
   stage: number
-  listening: { title: string; setting: string; lines: Line[]; questions: Question[] }
+  listening: { title: string; setting: string; figure?: Voice; lines: Line[]; questions: Question[] }
   writing: ExamTask
   speaking: ExamTask
 }
@@ -53,12 +53,13 @@ export type Unit = {
   tell?: Tell
 }
 
-const buildDialog = (unitId: string, { title, setting, turns }: DialogSource, literal: LiteralSource['dialog']): Dialog => ({
+const buildDialog = (unitId: string, { title, setting, partner, turns }: DialogSource, literal: LiteralSource['dialog']): Dialog => ({
   id: `${unitId}/dialog`,
   kind: 'dialog',
   unitId,
   title,
   setting,
+  partner,
   turns: turns.map((turn, i) => ({
     ...turn,
     it: 'options' in turn ? turn.options[0]! : turn.it,
@@ -67,12 +68,15 @@ const buildDialog = (unitId: string, { title, setting, turns }: DialogSource, li
   })),
 })
 
+/** Erzählt die Geschichten, wie in clips.mjs. */
+export const NARRATOR: Voice = 'giulia'
+
 const buildStory = (unitId: string, { title, lines, questions }: StorySource, literal: LiteralSource['story']): Story => ({
   id: `${unitId}/story`,
   kind: 'story',
   unitId,
   title,
-  lines: lines.map(({ it, de }, i) => ({ it, de, literal: literal[i], audioId: `${unitId}.story-${i + 1}` })),
+  lines: lines.map(({ it, de, voice = NARRATOR }, i) => ({ it, de, voice, literal: literal[i], audioId: `${unitId}.story-${i + 1}` })),
   questions,
 })
 
@@ -197,3 +201,13 @@ const buildExam = (source: ExamSource): Exam => {
 export const exams: Exam[] = Object.values(examFiles).flat().map((source) => buildExam(examSchema.parse(source)))
 
 export const examAudio = ({ listening, writing, speaking }: Exam) => [listening, writing, speaking].flatMap((part) => part.lines).map((l) => l.audioId)
+
+const figureFiles = import.meta.glob<unknown[]>('/content/figures.yaml', { eager: true, import: 'default' })
+
+export type FigureLine = Line & { voice: Voice; name: string }
+
+/** Die wiederkehrenden Figuren mit einem Satz, in dem sie sich vorstellen. */
+export const figures: FigureLine[] = Object.values(figureFiles)
+  .flat()
+  .map((source) => figureSchema.parse(source))
+  .map((figure) => ({ ...figure, audioId: `figure.${figure.voice}` }))

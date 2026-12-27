@@ -365,6 +365,7 @@ story:
 listening:
   title: "Nachricht im Supermarkt"
   setting: "Du bist im Supermarkt. Deine Mitbewohnerin Giulia schickt dir eine Sprachnachricht."
+  figure: giulia
   lines:
     - { it: "Ciao! Sei ancora al supermercato?", de: "Hallo! Bist du noch im Supermarkt?" }
     - { it: "Stasera faccio la pasta, ma non abbiamo più pomodori.", de: "Heute Abend mache ich Nudeln, aber wir haben keine Tomaten mehr." }

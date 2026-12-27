@@ -4,6 +4,7 @@
   listening:
     title: Un invito a cena
     setting: Giulia hat dir eine Sprachnachricht geschickt.
+    figure: giulia
     voice: giulia
     lines:
       - { it: "Ciao, sono Giulia! Hai tempo sabato sera?", de: "Hallo, hier ist Giulia! Hast du am Samstagabend Zeit?" }
@@ -88,6 +89,7 @@
   listening:
     title: Saluti da Palermo
     setting: Giulia ist im Urlaub und schickt dir eine Sprachnachricht.
+    figure: giulia
     voice: giulia
     lines:
       - { it: "Ciao! Finalmente siamo arrivati a Palermo.", de: "Hallo! Endlich sind wir in Palermo angekommen." }

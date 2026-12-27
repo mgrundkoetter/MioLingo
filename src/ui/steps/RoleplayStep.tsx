@@ -13,7 +13,7 @@ const nextMine = (turns: Turn[], from: number) => {
 }
 
 /** Der bekannte Dialog noch einmal, die eigene Rolle spricht man jetzt frei. */
-export function RoleplayStep({ scene: { title, setting, turns }, onDone }: { scene: Roleplay; onDone: () => void }) {
+export function RoleplayStep({ scene: { title, setting, partner, turns }, onDone }: { scene: Roleplay; onDone: () => void }) {
   const [at, setAt] = useState(() => nextMine(turns, 0))
   const [heard, setHeard] = useState(0)
   const [failed, setFailed] = useState(false)
@@ -40,7 +40,7 @@ export function RoleplayStep({ scene: { title, setting, turns }, onDone }: { sce
       </div>
       <ol className="chat">
         {turns.slice(0, at).map((turn) => (
-          <Bubble key={turn.audioId} turn={turn} onPlay={() => void playAudio(turn.audioId).then((ok) => setFailed(!ok))} />
+          <Bubble key={turn.audioId} turn={turn} partner={partner} onPlay={() => void playAudio(turn.audioId).then((ok) => setFailed(!ok))} />
         ))}
       </ol>
       {failed && <SoundError />}

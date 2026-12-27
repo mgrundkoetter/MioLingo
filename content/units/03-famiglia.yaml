@@ -241,6 +241,7 @@ story:
 listening:
   title: "Eine Nachricht von Marco"
   setting: "Dein Freund Marco schickt dir eine Sprachnachricht."
+  figure: marco
   lines:
     - { it: "Ciao! Domenica mangiamo tutti a casa dei miei genitori.", de: "Hallo! Am Sonntag essen wir alle bei meinen Eltern.", voice: marco }
     - { it: "Ci sono anche mia sorella Elena e suo marito.", de: "Meine Schwester Elena und ihr Mann sind auch da.", voice: marco }

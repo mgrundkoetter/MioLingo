@@ -1,8 +1,8 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
 import { useRegisterSW } from 'virtual:pwa-register/react'
 import type { Line } from '../content'
 import { toDay } from '../core/dates'
-import { playSequence, stopAudio } from '../platform/audio'
+import { currentClip, playSequence, stopAudio, watchClip } from '../platform/audio'
 import { startRecording, type Recording } from '../platform/recorder'
 
 /** Der heutige Tag, auch wenn die App über Nacht offen bleibt. */
@@ -52,6 +52,9 @@ export function useUpdates(idle: boolean) {
     if (ready && idle) void updateServiceWorker(true)
   }, [ready, idle, updateServiceWorker])
 }
+
+/** Gilt, solange dieser Clip zu hören ist. */
+export const useClip = (audioId?: string) => useSyncExternalStore(watchClip, () => audioId !== undefined && currentClip() === audioId)
 
 /** Sperrt kurz nach einem Wechsel, damit ein Doppeltipp nicht den nächsten Knopf trifft. */
 export function useTapGuard(key: unknown) {

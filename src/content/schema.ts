@@ -45,7 +45,7 @@ const lesson = z.strictObject({
   sentences: z.array(sentence).min(1),
 })
 
-const voice = z.enum(['marco', 'giulia'])
+const voice = z.enum(['marco', 'giulia', 'sofia', 'leo'])
 
 /** Das Gegenüber spricht, oder man wählt die eigene Antwort. Die erste Option ist richtig. */
 const turn = z.union([
@@ -60,9 +60,13 @@ const line = z.strictObject({ it: text, de: text, voice: voice.optional() })
 const story = z.strictObject({ title: text, lines: z.array(line).min(5), questions: z.array(question).min(2) })
 
 /** Hörstück aus dem Alltag, etwa eine Durchsage oder eine Sprachnachricht. */
+/** Bekannte Figur, die das ganze Stück spricht. Fremde bleiben ohne Gesicht. */
+const figure = voice.optional()
+
 const listening = z.strictObject({
   title: text,
   setting: text,
+  figure,
   lines: z.array(line).min(5),
 
   /** Frage zum Ganzen nach dem ersten Hören */
@@ -115,13 +119,17 @@ const examTask = z.strictObject({ task: text, voice, points: z.array(text).lengt
 
 export const examSchema = z.strictObject({
   stage: z.number().int().min(1),
-  listening: z.strictObject({ title: text, setting: text, voice, lines: z.array(line).min(5), questions: z.array(question).length(4) }),
+  listening: z.strictObject({ title: text, setting: text, figure, voice, lines: z.array(line).min(5), questions: z.array(question).length(4) }),
   writing: examTask,
   speaking: examTask,
 })
 
 export type ExamSource = z.infer<typeof examSchema>
 
+/** Stellt eine der wiederkehrenden Figuren vor. */
+export const figureSchema = z.strictObject({ voice, name: text, it: text, de: text })
+
+export type Voice = z.infer<typeof voice>
 export type UnitSource = z.infer<typeof unitSchema>
 export type WordSource = z.infer<typeof word>
 export type SentenceSource = z.infer<typeof sentence>

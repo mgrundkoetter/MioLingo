@@ -10,6 +10,24 @@ const SILENCE =
 const STORE = 'miolingo-audio'
 
 const player = new Audio()
+
+/** Der Clip, der gerade zu hören ist */
+let clip: string | undefined
+const watchers = new Set<() => void>()
+
+function setClip(id?: string) {
+  clip = id
+  watchers.forEach((notify) => notify())
+}
+
+for (const event of ['ended', 'pause']) player.addEventListener(event, () => setClip())
+
+export const currentClip = () => clip
+export function watchClip(notify: () => void) {
+  watchers.add(notify)
+  return () => void watchers.delete(notify)
+}
+
 const cache = new Map<string, Promise<string>>()
 let latest = 0
 
@@ -64,14 +82,16 @@ export function unlockAudio() {
 
 export const preloadAudio = (itemIds: string[]) => itemIds.forEach((id) => void source(id).catch(() => {}))
 
-async function play(url: string | Promise<string>, rate = 1): Promise<boolean> {
+async function play(url: string | Promise<string>, { rate = 1, id }: { rate?: number; id?: string } = {}): Promise<boolean> {
   const request = ++latest
   try {
     const src = await url
     if (request !== latest) return true
+    setClip()
     player.src = src
     player.defaultPlaybackRate = player.playbackRate = rate
     await player.play()
+    if (request === latest) setClip(id)
     return true
   } catch (error) {
     // Ein neuer Abspielbefehl bricht den alten ab, das ist kein Fehler.
@@ -80,18 +100,18 @@ async function play(url: string | Promise<string>, rate = 1): Promise<boolean> {
 }
 
 /** Liefert false, wenn der Ton nicht abgespielt werden konnte. */
-export const playAudio = (itemId: string, slow = false) => play(source(itemId), slow ? 0.65 : 1)
+export const playAudio = (itemId: string, slow = false) => play(source(itemId), { rate: slow ? 0.65 : 1, id: itemId })
 
 export const playRecording = (url: string) => play(url)
 
 export type Playback = 'done' | 'stopped' | 'failed'
 
 /** Spielt mehrere Aufnahmen nacheinander. Bricht ab, sobald etwas anderes startet oder der Ton fehlt. */
-async function playInOrder(urls: (() => string | Promise<string>)[], onStart?: (index: number) => void): Promise<Playback> {
-  for (const [i, url] of urls.entries()) {
+async function playInOrder(clips: { url: () => string | Promise<string>; id?: string }[], onStart?: (index: number) => void): Promise<Playback> {
+  for (const [i, { url, id }] of clips.entries()) {
     onStart?.(i)
     const request = latest + 1
-    const audible = await play(url())
+    const audible = await play(url(), { id })
     if (request !== latest) return 'stopped'
     if (!audible) return 'failed'
     if (!player.paused) {
@@ -106,12 +126,12 @@ async function playInOrder(urls: (() => string | Promise<string>)[], onStart?: (
 
 export const playSequence = (itemIds: string[], onStart?: (index: number) => void) =>
   playInOrder(
-    itemIds.map((id) => () => source(id)),
+    itemIds.map((id) => ({ id, url: () => source(id) })),
     onStart,
   )
 
 /** Spielt das Original und direkt danach die eigene Aufnahme. */
-export const playComparison = (itemId: string, recordingUrl: string) => playInOrder([() => source(itemId), () => recordingUrl])
+export const playComparison = (itemId: string, recordingUrl: string) => playInOrder([{ url: () => source(itemId) }, { url: () => recordingUrl }])
 
 export function stopAudio() {
   latest++

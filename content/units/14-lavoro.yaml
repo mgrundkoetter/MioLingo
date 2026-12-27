@@ -362,13 +362,13 @@ listening:
   title: "Anruf aus dem Büro"
   setting: "Du arbeitest in einer Firma in Turin. Auf deiner Mailbox ist eine Nachricht von Elena aus dem Büro."
   lines:
-    - { it: "Buongiorno, sono Elena, dall'ufficio.", de: "Guten Tag, hier ist Elena aus dem Büro." }
-    - { it: "Il capo ha dovuto spostare la riunione.", de: "Der Chef musste die Besprechung verschieben." }
-    - { it: "Non è più oggi alle tre, ma domani alle dieci.", de: "Sie ist nicht mehr heute um drei, sondern morgen um zehn." }
-    - { it: "Siamo al secondo piano, perché la stanza grande è occupata.", de: "Wir sind im zweiten Stock, weil der große Raum besetzt ist." }
-    - { it: "Può mandarmi il documento che ha scritto?", de: "Können Sie mir das Dokument schicken, das Sie geschrieben haben?" }
-    - { it: "Il capo lo vuole leggere prima della riunione.", de: "Der Chef will es vor der Besprechung lesen." }
-    - { it: "Grazie, a domani!", de: "Danke, bis morgen!" }
+    - { it: "Buongiorno, sono Elena, dall'ufficio.", de: "Guten Tag, hier ist Elena aus dem Büro.", voice: sofia }
+    - { it: "Il capo ha dovuto spostare la riunione.", de: "Der Chef musste die Besprechung verschieben.", voice: sofia }
+    - { it: "Non è più oggi alle tre, ma domani alle dieci.", de: "Sie ist nicht mehr heute um drei, sondern morgen um zehn.", voice: sofia }
+    - { it: "Siamo al secondo piano, perché la stanza grande è occupata.", de: "Wir sind im zweiten Stock, weil der große Raum besetzt ist.", voice: sofia }
+    - { it: "Può mandarmi il documento che ha scritto?", de: "Können Sie mir das Dokument schicken, das Sie geschrieben haben?", voice: sofia }
+    - { it: "Il capo lo vuole leggere prima della riunione.", de: "Der Chef will es vor der Besprechung lesen.", voice: sofia }
+    - { it: "Grazie, a domani!", de: "Danke, bis morgen!", voice: sofia }
   gist:
     q: "Warum ruft Elena an?"
     options:

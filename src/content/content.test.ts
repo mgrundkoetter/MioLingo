@@ -2,7 +2,7 @@ import { existsSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import audio from '../../content/audio.json'
 import { tokens } from '../core/answer'
-import { examAudio, exams, sceneLines, sources, unitAudio, unitItems, units, unitScenes, unitWords } from './index'
+import { examAudio, exams, figures, sceneLines, sources, unitAudio, unitItems, units, unitScenes, unitWords } from './index'
 
 const manifest: Record<string, { text: string } | undefined> = audio
 const items = units.flatMap(unitItems)
@@ -87,8 +87,9 @@ describe('Inhalte', () => {
       ...items.map((i) => [i.id, i.it] as const),
       ...units.flatMap((u) => unitScenes(u).flatMap(sceneLines)).map((l) => [l.audioId, l.it] as const),
       ...exams.flatMap((e) => [e.listening, e.writing, e.speaking]).flatMap((part) => part.lines).map((l) => [l.audioId, l.it] as const),
+      ...figures.map((f) => [f.audioId, f.it] as const),
     ])
-    const ids = [...units.flatMap(unitAudio), ...exams.flatMap(examAudio)]
+    const ids = [...units.flatMap(unitAudio), ...exams.flatMap(examAudio), ...figures.map((f) => f.audioId)]
     expect(ids.filter((id) => manifest[id]?.text !== texts.get(id) || !existsSync(`public/audio/${id}.mp3`))).toEqual([])
     expect(Object.keys(manifest)).toHaveLength(ids.length)
   })

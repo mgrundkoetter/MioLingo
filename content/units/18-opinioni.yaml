@@ -372,13 +372,13 @@ listening:
   setting: "Im Radio streiten zwei Gäste über das Zentrum ihrer Stadt."
   lines:
     - { it: "Secondo me il centro dovrebbe essere senza macchine.", de: "Meiner Meinung nach sollte das Zentrum ohne Autos sein.", voice: marco }
-    - { it: "Non sono d'accordo. Molte persone non possono camminare bene.", de: "Ich bin nicht einverstanden. Viele Leute können nicht gut laufen." }
+    - { it: "Non sono d'accordo. Molte persone non possono camminare bene.", de: "Ich bin nicht einverstanden. Viele Leute können nicht gut laufen.", voice: sofia }
     - { it: "Potrebbero prendere l'autobus.", de: "Sie könnten den Bus nehmen.", voice: marco }
-    - { it: "Forse, ma ci sono troppo pochi autobus.", de: "Vielleicht, aber es gibt zu wenige Busse." }
+    - { it: "Forse, ma ci sono troppo pochi autobus.", de: "Vielleicht, aber es gibt zu wenige Busse.", voice: sofia }
     - { it: "Su questo hai ragione.", de: "Damit hast du recht.", voice: marco }
-    - { it: "E i negozi? Penso che sia un problema per loro.", de: "Und die Geschäfte? Ich denke, dass es für sie ein Problem ist." }
+    - { it: "E i negozi? Penso che sia un problema per loro.", de: "Und die Geschäfte? Ich denke, dass es für sie ein Problem ist.", voice: sofia }
     - { it: "In altre città i negozi hanno più clienti di prima.", de: "In anderen Städten haben die Geschäfte mehr Kunden als vorher.", voice: marco }
-    - { it: "Davvero? Allora potremmo provare per un mese.", de: "Wirklich? Dann könnten wir es einen Monat lang versuchen." }
+    - { it: "Davvero? Allora potremmo provare per un mese.", de: "Wirklich? Dann könnten wir es einen Monat lang versuchen.", voice: sofia }
   gist:
     q: "Worüber reden die beiden?"
     options:

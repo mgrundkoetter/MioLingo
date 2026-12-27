@@ -286,7 +286,7 @@ lessons:
 dialog:
   title: Ankunft im Hotel
   setting: Du stehst an der Rezeption eines kleinen Hotels in Florenz.
-  partner: giulia
+  partner: sofia
   turns:
     - it: Buonasera, benvenuti! Avete una prenotazione?
       de: Guten Abend, willkommen! Haben Sie reserviert?

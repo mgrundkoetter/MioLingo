@@ -1,12 +1,12 @@
-import { unitItems, units, type Unit } from '../content'
-import type { Day } from '../core/dates'
+import { figures, unitItems, units, type Unit } from '../content'
+import { dayNumber, type Day } from '../core/dates'
 import { examScores, type Skill } from '../core/exam'
 import { CELLS, cellOwners, laidCells } from '../core/picture'
 import type { Progress } from '../core/progress'
 import { answered, firstTry, type Run } from '../core/run'
 import type { Session } from '../core/session'
 import { Lines } from './controls'
-import { Tile } from './Maiolica'
+import { Figure } from './Figure'
 import { Picture, PictureTitle } from './Picture'
 import { Week } from './Stats'
 
@@ -87,7 +87,7 @@ export function DoneView({ result, progress, today, onClose }: Props) {
   return (
     <main className="page finish">
       <section className="hero">
-        {!painted.length && <Tile motif={0} className="fresh big" />}
+        <Figure who={figures[dayNumber(today) % figures.length]!.voice} className="fresh big" />
         <h1 className="display" lang="it">
           {passed === false ? 'Quasi!' : 'Ben fatto!'}
         </h1>

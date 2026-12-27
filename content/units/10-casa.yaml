@@ -360,13 +360,13 @@ listening:
   title: "Lucias Wohnung"
   setting: "Du wohnst ein paar Tage in Lucias Wohnung. Sie ist verreist und schickt dir eine Sprachnachricht."
   lines:
-    - { it: "Ciao! Le chiavi sono dalla vicina, la signora Conti.", de: "Hallo! Die Schlüssel sind bei der Nachbarin, Frau Conti." }
-    - { it: "Il bagno è accanto alla cucina.", de: "Das Bad ist neben der Küche." }
-    - { it: "Gli asciugamani sono nell'armadio, dietro la porta.", de: "Die Handtücher sind im Schrank, hinter der Tür." }
-    - { it: "Ogni mattina devi dare il latte al gatto.", de: "Jeden Morgen musst du der Katze Milch geben." }
-    - { it: "Il gatto dorme sempre sotto il letto.", de: "Die Katze schläft immer unter dem Bett." }
-    - { it: "Prima di uscire devi chiudere tutte le finestre.", de: "Bevor du gehst, musst du alle Fenster schließen." }
-    - { it: "Grazie mille, a presto!", de: "Vielen Dank, bis bald!" }
+    - { it: "Ciao! Le chiavi sono dalla vicina, la signora Conti.", de: "Hallo! Die Schlüssel sind bei der Nachbarin, Frau Conti.", voice: sofia }
+    - { it: "Il bagno è accanto alla cucina.", de: "Das Bad ist neben der Küche.", voice: sofia }
+    - { it: "Gli asciugamani sono nell'armadio, dietro la porta.", de: "Die Handtücher sind im Schrank, hinter der Tür.", voice: sofia }
+    - { it: "Ogni mattina devi dare il latte al gatto.", de: "Jeden Morgen musst du der Katze Milch geben.", voice: sofia }
+    - { it: "Il gatto dorme sempre sotto il letto.", de: "Die Katze schläft immer unter dem Bett.", voice: sofia }
+    - { it: "Prima di uscire devi chiudere tutte le finestre.", de: "Bevor du gehst, musst du alle Fenster schließen.", voice: sofia }
+    - { it: "Grazie mille, a presto!", de: "Vielen Dank, bis bald!", voice: sofia }
   gist:
     q: "Worum geht es in der Nachricht?"
     options:

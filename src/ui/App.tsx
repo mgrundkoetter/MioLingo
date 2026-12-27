@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { examAudio, exams, unitAudio, unitItems, units } from '../content'
+import { examAudio, exams, figures, unitAudio, unitItems, units } from '../content'
 import { toDay } from '../core/dates'
 import { examScores, isExamOpen } from '../core/exam'
 import { finishSession, finishSprint, grade, PASS_RATE, passExam, skipUnit } from '../core/progress'
@@ -35,7 +35,7 @@ export function App() {
     const ids = kept.split(',')
     const keep = () => {
       if (navigator.onLine && document.visibilityState === 'visible') {
-        keepAudio([...units.filter((u) => ids.includes(u.id)).flatMap(unitAudio), ...exams.filter((e) => ids.includes(e.id)).flatMap(examAudio)]).catch(() => {})
+        keepAudio([...figures.map((f) => f.audioId), ...units.filter((u) => ids.includes(u.id)).flatMap(unitAudio), ...exams.filter((e) => ids.includes(e.id)).flatMap(examAudio)]).catch(() => {})
       }
     }
     keep()

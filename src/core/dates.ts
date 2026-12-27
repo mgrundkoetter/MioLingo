@@ -12,6 +12,9 @@ export function addDays(day: Day, n: number): Day {
   return date.toISOString().slice(0, 10)
 }
 
+/** Fortlaufende Nummer eines Tages. */
+export const dayNumber = (day: Day) => Date.parse(`${day}T00:00:00Z`) / 86_400_000
+
 /** Montag bis Sonntag der Woche, in der der Tag liegt. */
 export function weekOf(day: Day): Day[] {
   const weekday = (new Date(`${day}T00:00:00Z`).getUTCDay() + 6) % 7

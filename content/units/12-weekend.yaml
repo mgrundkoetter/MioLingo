@@ -377,6 +377,7 @@ story:
 listening:
   title: "Ein Ausflug nach Verona"
   setting: "Deine Freundin Giulia erzählt dir in einer Sprachnachricht von ihrem Wochenende."
+  figure: giulia
   lines:
     - { it: "Ciao! Che fine settimana!", de: "Hallo! Was für ein Wochenende!" }
     - { it: "Sabato sono andata a Verona con mia sorella.", de: "Am Samstag bin ich mit meiner Schwester nach Verona gefahren." }
