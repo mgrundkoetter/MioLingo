@@ -8,7 +8,7 @@ type Props = { exam: Exam; onDone: (results: Record<string, boolean>) => void }
 
 /** Ein unbekannter Text mit vier Fragen. */
 export function ExamListeningStep({ exam, onDone }: Props) {
-  const { title, setting, lines, questions } = exam.listening
+  const { title, setting, figure, lines, questions } = exam.listening
   const [asking, setAsking] = useState(false)
   const results = useRef<Record<string, boolean>>({})
 
@@ -22,7 +22,7 @@ export function ExamListeningStep({ exam, onDone }: Props) {
     )
   }
   return (
-    <Listen title={title} text={`${setting} Hör so oft zu, wie du möchtest. Achte auf diese Fragen:`} lines={lines} next="Zu den Fragen" onNext={() => setAsking(true)}>
+    <Listen title={title} text={`${setting} Hör so oft zu, wie du möchtest. Achte auf diese Fragen:`} figure={figure} lines={lines} next="Zu den Fragen" onNext={() => setAsking(true)}>
       <QuestionPreview questions={questions} />
     </Listen>
   )

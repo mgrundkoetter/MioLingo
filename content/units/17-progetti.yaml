@@ -370,6 +370,7 @@ story:
 listening:
   title: "Eine große Neuigkeit"
   setting: "Dein Freund Marco hat dir eine Sprachnachricht geschickt."
+  figure: marco
   lines:
     - { it: "Ho una bella notizia: tra due mesi mi sposo!", de: "Ich habe eine gute Neuigkeit: In zwei Monaten heirate ich!", voice: marco }
     - { it: "La festa sarà il dieci giugno, in campagna.", de: "Das Fest wird am zehnten Juni sein, auf dem Land.", voice: marco }

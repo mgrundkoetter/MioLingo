@@ -21,13 +21,13 @@ export function ListeningStep({ scene, onDone }: { scene: Listening; onDone: () 
   // Vor dem zweiten Hören stehen die Fragen schon da, damit man gezielt zuhört.
   if (stage === 'second') {
     return (
-      <Listen key={stage} title="Hör noch einmal genau hin" text="Achte diesmal auf diese Fragen:" lines={scene.lines} next="Zu den Fragen" onNext={() => setStage('details')}>
+      <Listen key={stage} title="Hör noch einmal genau hin" text="Achte diesmal auf diese Fragen:" figure={scene.figure} lines={scene.lines} next="Zu den Fragen" onNext={() => setStage('details')}>
         <QuestionPreview questions={scene.details} />
       </Listen>
     )
   }
   return (
-    <Listen key={stage} title={scene.title} text={scene.setting} lines={scene.lines} next="Zur Frage" onNext={() => setStage('gist')}>
+    <Listen key={stage} title={scene.title} text={scene.setting} figure={scene.figure} lines={scene.lines} next="Zur Frage" onNext={() => setStage('gist')}>
       <p>Hör erst einmal nur zu. Es reicht, wenn du grob verstehst, worum es geht.</p>
     </Listen>
   )

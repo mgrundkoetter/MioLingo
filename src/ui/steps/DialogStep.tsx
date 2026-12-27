@@ -53,7 +53,7 @@ export function DialogStep({ scene, onDone }: { scene: Dialog; onDone: () => voi
       </div>
       <ol className="chat">
         {turns.slice(0, solved ? at + 1 : at).map((turn) => (
-          <Bubble key={turn.audioId} turn={turn} onPlay={() => play(turn)} />
+          <Bubble key={turn.audioId} turn={turn} partner={scene.partner} onPlay={() => play(turn)} />
         ))}
       </ol>
 

@@ -13,6 +13,8 @@ MioLingo hilft dir, jeden Tag ein bisschen Italienisch zu üben. Die App ist fü
 
 ## So lernst du
 
+Marco, Giulia, Sofia und der kleine Leo begleiten dich. Sie sprechen mit dir, erzählen Geschichten und begrüßen dich auf der Startseite.
+
 <p>
   <img src="docs/raetsel.png" width="24%" alt="Rätselfrage zu zwei Beispielsätzen: Wo steht die Farbe?">
   <img src="docs/lesetext.png" width="24%" alt="Lesetext mit deutscher Übersetzung unter jedem italienischen Wort">

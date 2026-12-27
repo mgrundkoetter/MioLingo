@@ -235,6 +235,9 @@ test('fremde Datei wird als Backup abgelehnt', async ({ page }) => {
   await expect(page.getByText('kein MioLingo-Backup')).toBeVisible()
 })
 
+/** So viele Figuren stellen sich auf der Startseite vor. */
+const FIGURES = 4
+
 test('alles Nötige liegt für die Nutzung ohne Internet bereit', async ({ page }) => {
   await page.goto('')
   await page.evaluate(() => navigator.serviceWorker.ready.then(() => undefined))
@@ -254,7 +257,7 @@ test('alles Nötige liegt für die Nutzung ohne Internet bereit', async ({ page 
     ...u.reading.words,
     ...u.reading.lines,
   ])
-  await expect.poll(async () => (await cached()).filter((path) => path.endsWith('.mp3')).length, { timeout: 15_000 }).toBe(clips.length)
+  await expect.poll(async () => (await cached()).filter((path) => path.endsWith('.mp3')).length, { timeout: 15_000 }).toBe(clips.length + FIGURES)
 })
 
 const fakeMicrophone = (page: Page) =>
@@ -879,3 +882,36 @@ test('Stufentest scheitert an einem einzelnen Bereich', async ({ page }) => {
   await expect(page.getByText('im Hörmodus noch einmal')).toBeVisible()
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('miolingo.progress')!).exams)).toBeUndefined()
 })
+
+test('Figuren stellen sich vor und bewegen beim Sprechen den Mund', async ({ page }) => {
+  // Der Ton läuft, bis der Test ihn beendet.
+  await page.addInitScript(() => {
+    HTMLMediaElement.prototype.play = async function () {
+      Object.assign(window, { endAudio: () => this.dispatchEvent(new Event('ended')) })
+    }
+  })
+  await seedWith(page, finishedUnit('famiglia'))
+  await page.goto('')
+  await page.getByRole('button', { name: /anhören$/ }).click()
+  await expect(page.locator('.hero')).toContainText(/Ciao, sono (Marco|Giulia|Sofia|Leo)!/)
+  await expect(page.locator('.face .talking')).toBeVisible()
+  await page.evaluate(() => (window as unknown as { endAudio: () => void }).endAudio())
+  await expect(page.locator('.face .talking')).toHaveCount(0)
+
+  await page.goto('#/einheit/famiglia')
+  await page.getByRole('button', { name: /^Dialog/ }).click()
+  await expect(page.locator('.said .giulia.talking')).toHaveCount(1)
+  await expect(page.locator('.mine .figure')).toHaveCount(0)
+})
+
+for (const width of [320, 375, 393]) {
+  test(`Startseite bleibt bei ${width} Punkten Breite im Rahmen`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 700 })
+    await page.clock.setFixedTime(new Date('2026-12-27T09:00:00'))
+    await page.goto('./')
+    const right = async (target: Locator) => (await target.boundingBox())!.x + (await target.boundingBox())!.width
+    expect(await right(button(page, 'Sitzung starten'))).toBeLessThanOrEqual(width - 16)
+    expect(await right(page.locator('.face'))).toBeLessThanOrEqual(width - 16)
+    expect(await page.locator('h1').evaluate((h) => h.scrollWidth <= h.clientWidth && h.clientHeight < 60)).toBe(true)
+  })
+}

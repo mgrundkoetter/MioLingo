@@ -274,7 +274,7 @@ lessons:
 dialog:
   title: Im Modegeschäft
   setting: Du suchst in Mailand eine Jacke. Die Verkäuferin kommt auf dich zu.
-  partner: giulia
+  partner: sofia
   turns:
     - it: Buongiorno, posso aiutarLa?
       de: Guten Tag, kann ich Ihnen helfen?

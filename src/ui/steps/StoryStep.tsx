@@ -1,6 +1,7 @@
 import { useState } from 'react'
-import type { Story } from '../../content'
+import { NARRATOR, type Story } from '../../content'
 import { playAudio, stopAudio } from '../../platform/audio'
+import { Figure } from '../Figure'
 import { ListenButton, SoundError } from '../controls'
 import { useSequence } from '../hooks'
 import { QuestionList } from './Question'
@@ -17,11 +18,14 @@ export function StoryStep({ scene, onDone }: { scene: Story; onDone: () => void 
 
   return (
     <>
-      <div>
-        <h1 lang="it" className="display-small">
-          {scene.title}
-        </h1>
-        <p>Hör dir die Geschichte an. Du musst nicht jedes Wort verstehen.</p>
+      <div className="told">
+        <div>
+          <h1 lang="it" className="display-small">
+            {scene.title}
+          </h1>
+          <p>Hör dir die Geschichte an. Du musst nicht jedes Wort verstehen.</p>
+        </div>
+        <Figure who={NARRATOR} talking={line !== undefined && scene.lines[line]!.voice === NARRATOR} />
       </div>
 
       <div className="player large">

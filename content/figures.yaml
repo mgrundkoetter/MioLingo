@@ -1,0 +1,4 @@
+- { voice: marco, name: Marco, it: "Ciao, sono Marco! Abito a Torino e mi piace cucinare.", de: "Hallo, ich bin Marco! Ich wohne in Turin und koche gern." }
+- { voice: giulia, name: Giulia, it: "Ciao, sono Giulia! Lavoro in ufficio e il sabato vado al mare.", de: "Hallo, ich bin Giulia! Ich arbeite im Büro und samstags fahre ich ans Meer." }
+- { voice: sofia, name: Sofia, it: "Ciao, sono Sofia! Studio a Firenze e lavoro in un albergo.", de: "Hallo, ich bin Sofia! Ich studiere in Florenz und arbeite in einem Hotel." }
+- { voice: leo, name: Leo, it: "Ciao, sono Leo! Marco è mio zio e ho dieci anni.", de: "Hallo, ich bin Leo! Marco ist mein Onkel und ich bin zehn Jahre alt." }

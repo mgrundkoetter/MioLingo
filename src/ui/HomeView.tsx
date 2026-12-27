@@ -1,5 +1,6 @@
-import { units, type Unit } from '../content'
-import { addDays, type Day } from '../core/dates'
+import { useState } from 'react'
+import { figures, units, type Unit } from '../content'
+import { addDays, dayNumber, type Day } from '../core/dates'
 import { CELLS, laidCells } from '../core/picture'
 import { isExamOpen } from '../core/exam'
 import type { Progress } from '../core/progress'
@@ -7,6 +8,9 @@ import { dueItems, heardScenes, nextLesson, nextUp, type SessionMode } from '../
 import { MIN_WORDS, SPRINT_SECONDS, sprintWords } from '../core/sprint'
 import { streak } from '../core/streak'
 import { needsInstall } from '../platform/install'
+import { playAudio } from '../platform/audio'
+import { Figure } from './Figure'
+import { useClip } from './hooks'
 import { Frieze } from './Maiolica'
 import { Picture } from './Picture'
 import { SCENE_NAMES } from './sceneNames'
@@ -30,6 +34,40 @@ function message(progress: Progress, today: Day) {
   if (!progress.days.length) return 'Mit jeder Lektion legst du neue Fliesen. So entstehen nach und nach Bilder aus Italien.'
   if (days >= 2 && progress.days.includes(addDays(today, -1))) return `Du bist seit ${days} Tagen dran. Heute wieder?`
   return 'Schön, dass du wieder da bist.'
+}
+
+/** Jeden Tag grüßt eine andere Figur. Ein Tipp, und sie stellt sich vor. */
+function Welcome({ progress, today }: { progress: Progress; today: Day }) {
+  const figure = figures[dayNumber(today) % figures.length]!
+  const [introduced, setIntroduced] = useState(false)
+  const talking = useClip(figure.audioId)
+  const introduce = () => {
+    setIntroduced(true)
+    void playAudio(figure.audioId)
+  }
+
+  return (
+    <div className="told">
+      <div>
+        <h1 className="display" lang="it">
+          {greeting()}
+        </h1>
+        {introduced ? (
+          <p className="introduction" aria-live="polite">
+            <span className="italian" lang="it">
+              {figure.it}
+            </span>
+            <span className="small">{figure.de}</span>
+          </p>
+        ) : (
+          <p>{message(progress, today)}</p>
+        )}
+      </div>
+      <button className="face" onClick={introduce} aria-label={`${figure.name} anhören`}>
+        <Figure who={figure.voice} talking={talking} />
+      </button>
+    </div>
+  )
 }
 
 function dueText(due: number) {
@@ -121,12 +159,7 @@ export function HomeView({ progress, today, onStart, onSprint }: Props) {
           </a>
         </header>
 
-        <div>
-          <h1 className="display" lang="it">
-            {greeting()}
-          </h1>
-          <p>{message(progress, today)}</p>
-        </div>
+        <Welcome progress={progress} today={today} />
 
         {next && nextUnit && (
           <div className="next">
