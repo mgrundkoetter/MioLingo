@@ -1,5 +1,6 @@
 """Transcribes a clip and decides whether it matches its text."""
 
+import os
 import re
 import subprocess
 import unicodedata
@@ -9,15 +10,23 @@ import mlx_whisper
 import numpy
 
 MODEL = "mlx-community/whisper-large-v3-turbo"
-NUMBERS = dict(enumerate(
+LANGUAGE = os.environ.get("SPRACHE", "it")
+ITALIAN = dict(enumerate(
     "uno due tre quattro cinque sei sette otto nove dieci undici dodici tredici quattordici quindici "
     "sedici diciassette diciotto diciannove venti".split(), start=1))
-NUMBERS |= {30: "trenta", 40: "quaranta", 50: "cinquanta", 80: "ottanta", 100: "cento"}
+ITALIAN |= {30: "trenta", 40: "quaranta", 50: "cinquanta", 80: "ottanta", 100: "cento"}
+ENGLISH = dict(enumerate(
+    "one two three four five six seven eight nine ten eleven twelve".split(), start=1)) | {20: "twenty"}
+NUMBERS = {"it": ITALIAN, "en": ENGLISH}[LANGUAGE]
+
+# Britische Schreibung und Titel, die das Modell anders notiert
+SAME = {"en": {"favorite": "favourite", "mister": "mr"}}.get(LANGUAGE, {})
 
 
 def plain(text: str) -> str:
     """Ignores accents, the silent h and whether numbers are spelled out."""
     text = unicodedata.normalize("NFD", text.lower())
+    text = re.sub(r"\w+", lambda m: SAME.get(m[0], m[0]), text)
     text = re.sub(r"\b\d+\b", lambda m: NUMBERS.get(int(m[0]), m[0]), text)
     return re.sub(r"[^a-gi-z0-9]", "", text)
 
@@ -27,4 +36,4 @@ def transcribe(path: Path) -> str:
         ["ffmpeg", "-loglevel", "error", "-i", path, "-af", "adelay=300,apad=pad_dur=0.3",
          "-f", "f32le", "-ac", "1", "-ar", "16000", "-"])
     audio = numpy.frombuffer(raw, numpy.float32).copy()
-    return mlx_whisper.transcribe(audio, path_or_hf_repo=MODEL, language="it", temperature=0.0)["text"].strip()
+    return mlx_whisper.transcribe(audio, path_or_hf_repo=MODEL, language=LANGUAGE, temperature=0.0)["text"].strip()

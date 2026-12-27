@@ -1,0 +1,356 @@
+id: my-weekend
+title: Mein Wochenende
+subtitle: Erzählen, was gestern und am Wochenende war
+stage: 1
+picture: { en: The White Cliffs of Dover, de: Die Kreidefelsen von Dover }
+lessons:
+  - rule:
+      id: was-were
+      title: "war: was, were"
+      text:
+        - "„Sein“ hat in der Vergangenheit zwei Formen: *was* bei *I*, *he*, *she* und *it*, sonst *were*."
+        - "Mit „nicht“ heißt es *wasn't* und *weren't*."
+      examples:
+        - { en: "I was tired.", de: "Ich war müde." }
+        - { en: "You were late.", de: "Du warst zu spät." }
+        - { en: "It wasn't cold.", de: "Es war nicht kalt." }
+      note: "Fragen gehen wie bei *are* und *is*: *Were you at home?*"
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Beide Sätze handeln von früher. Wovon hängt „was“ oder „were“ ab?"
+      options:
+        - "Von der Person, wie bei „is“ und „are“"
+        - "Davon, wie lange es her ist"
+        - "Davon, ob es schön war"
+    words:
+      - { id: yesterday, en: "yesterday", de: "gestern" }
+      - { id: weather, en: "weather", de: "Wetter" }
+      - { id: weekend, en: "weekend", de: "Wochenende" }
+      - { id: boring, en: "boring", de: "langweilig" }
+      - { id: great, en: "great", de: "toll" }
+    sentences:
+      - { id: s01, en: "The weather was great.", de: "Das Wetter war toll.", gap: [ was, were, are ], why: "*The weather* ist ein *it*, also *was*.", rule: was-were }
+      - { id: s02, en: "We were at home yesterday.", de: "Wir waren gestern zu Hause.", alt: [ "Yesterday we were at home." ], gap: [ were, was, is ], why: "Zu *we* gehört *were*.", rule: was-were }
+      - { id: s03, en: "Was the film boring?", de: "War der Film langweilig?", alt: [ "Was the movie boring?" ] }
+      - { id: s04, en: "I wasn't at school on Friday.", de: "Ich war am Freitag nicht in der Schule.", alt: [ "On Friday I wasn't at school." ] }
+      - { id: s05, en: "How was your weekend?", de: "Wie war dein Wochenende?" }
+      - { id: s06, en: "Where were you yesterday?", de: "Wo warst du gestern?", gap: [ were, was, are ], why: "Zu *you* gehört *were*.", rule: was-were }
+  - rule:
+      id: past-ed
+      title: "Vergangenheit mit -ed"
+      text:
+        - "Was vorbei ist, steht in der Vergangenheit. Bei den meisten Verben hängst du dafür -ed an."
+        - "Die Form ist für alle gleich, auch bei *he*, *she* und *it*. Ein -s gibt es hier nicht."
+      examples:
+        - { en: "I play. I played.", de: "Ich spiele. Ich habe gespielt." }
+        - { en: "She helps. She helped.", de: "Sie hilft. Sie hat geholfen." }
+        - { en: "We cook. We cooked.", de: "Wir kochen. Wir haben gekocht." }
+      note: "Im Deutschen sagen wir „ich habe gespielt“. Im Englischen genügt ein Wort: *I played*."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Wie wird aus „visit“ und „stay“ die Vergangenheit?"
+      options:
+        - "Mit „-ed“ am Ende"
+        - "Mit „have“ davor"
+        - "Mit „-ing“ am Ende"
+    words:
+      - { id: to-visit, en: "to visit", de: "besuchen" }
+      - { id: to-stay, en: "to stay", de: "bleiben" }
+      - { id: to-help, en: "to help", de: "helfen" }
+      - { id: to-cook, en: "to cook", de: "kochen" }
+      - { id: last-week, en: "last week", de: "letzte Woche" }
+    sentences:
+      - { id: s07, en: "We visited my grandma.", de: "Wir haben meine Oma besucht.", alt: [ "We visited my gran.", "We visited my granny.", "We visited my grandmother." ], gap: [ visited, visit, visiting ], why: "Es ist vorbei, also mit -ed.", rule: past-ed }
+      - { id: s08, en: "I stayed in bed on Sunday.", de: "Ich bin am Sonntag im Bett geblieben.", alt: [ "On Sunday I stayed in bed." ] }
+      - { id: s09, en: "Ben helped his dad.", de: "Ben hat seinem Vater geholfen.", alt: [ "Ben helped his father." ], gap: [ helped, helps, helping ], why: "Er hat schon geholfen, also *helped*.", rule: past-ed }
+      - { id: s10, en: "My uncle cooked for everybody.", de: "Mein Onkel hat für alle gekocht.", alt: [ "My uncle cooked for everyone." ] }
+      - { id: s11, en: "It rained last week.", de: "Letzte Woche hat es geregnet.", alt: [ "Last week it rained." ], gap: [ rained, rains, raining ], why: "*Last week* ist vorbei, also mit -ed.", rule: past-ed }
+      - { id: s12, en: "They played football.", de: "Sie haben Fußball gespielt.", alt: [ "They played soccer." ] }
+  - rule:
+      id: past-irregular
+      title: "Unregelmäßig: went, saw, had"
+      text:
+        - "Viele häufige Verben haben eine eigene Form statt -ed. Die lernst du am besten als Paar."
+        - "Auch sie sind für alle Personen gleich."
+      examples:
+        - { en: "go, went", de: "gehen, ging" }
+        - { en: "see, saw", de: "sehen, sah" }
+        - { en: "have, had", de: "haben, hatte" }
+        - { en: "buy, bought", de: "kaufen, kaufte" }
+      note: "Weitere Paare sind *take, took* und *come, came*."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Du kennst „go“ und „see“. Was ist hier in der Vergangenheit anders?"
+      options:
+        - "Das ganze Wort ändert sich."
+        - "Es kommt „-ed“ dazu."
+        - "Nichts, man erkennt es am Datum."
+    words:
+      - { id: beach, en: "beach", de: "Strand" }
+      - { id: lighthouse, en: "lighthouse", de: "Leuchtturm" }
+      - { id: train, en: "train", de: "Zug" }
+      - { id: to-see, en: "to see", de: "sehen" }
+      - { id: to-buy, en: "to buy", de: "kaufen" }
+    sentences:
+      - { id: s13, en: "We went to the beach.", de: "Wir sind zum Strand gegangen.", gap: [ went, go, going ], why: "*Go* ist unregelmäßig: *go, went*.", rule: past-irregular }
+      - { id: s14, en: "I saw a big lighthouse.", de: "Ich habe einen großen Leuchtturm gesehen.", gap: [ saw, see, seeing ], why: "*See* ist unregelmäßig: *see, saw*.", rule: past-irregular }
+      - { id: s15, en: "Ruby bought an ice cream.", de: "Ruby hat ein Eis gekauft.", gap: [ bought, buys, buy ], why: "*Buy* ist unregelmäßig: *buy, bought*.", rule: past-irregular }
+      - { id: s16, en: "We took the train.", de: "Wir haben den Zug genommen." }
+      - { id: s17, en: "We had a lot of fun.", de: "Wir hatten viel Spaß.", alt: [ "We had lots of fun.", "We had much fun." ] }
+      - { id: s18, en: "They came home late.", de: "Sie sind spät nach Hause gekommen." }
+  - rule:
+      id: didnt
+      title: "Nein in der Vergangenheit: didn't"
+      text:
+        - "„Nicht“ sagst du in der Vergangenheit mit *didn't*, und zwar bei allen Personen."
+        - "Danach steht die Grundform. Die Vergangenheit steckt schon in *didn't*."
+      examples:
+        - { en: "I went. I didn't go.", de: "Ich ging. Ich ging nicht." }
+        - { en: "She saw it. She didn't see it.", de: "Sie sah es. Sie sah es nicht." }
+      note: "*Was* und *were* brauchen kein *didn't*: *I wasn't there.*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Nach „didn't“ steht „find“ und „buy“. Was fällt dir auf?"
+      options:
+        - "Das Verb steht in der Grundform."
+        - "Das Verb steht in der Vergangenheit."
+        - "Das Verb hat ein „-s“."
+    words:
+      - { id: to-find, en: "to find", de: "finden" }
+      - { id: to-forget, en: "to forget", de: "vergessen" }
+      - { id: key, en: "key", de: "Schlüssel" }
+      - { id: money, en: "money", de: "Geld" }
+      - { id: phone, en: "phone", de: "Handy" }
+    sentences:
+      - { id: s19, en: "I didn't find my key.", de: "Ich habe meinen Schlüssel nicht gefunden.", gap: [ find, found, finds ], why: "Nach *didn't* steht die Grundform.", rule: didnt }
+      - { id: s20, en: "She didn't buy anything.", de: "Sie hat nichts gekauft.", alt: [ "She bought nothing." ], gap: [ buy, bought, buys ], why: "Nach *didn't* steht die Grundform.", rule: didnt }
+      - { id: s21, en: "He forgot his phone.", de: "Er hat sein Handy vergessen.", alt: [ "He forgot his mobile.", "He forgot his mobile phone." ] }
+      - { id: s22, en: "We didn't have any money.", de: "Wir hatten kein Geld.", alt: [ "We had no money." ] }
+      - { id: s23, en: "The bus didn't come.", de: "Der Bus ist nicht gekommen.", gap: [ "didn't", "wasn't", "doesn't" ], why: "Vor der Grundform *come* steht in der Vergangenheit *didn't*.", rule: didnt }
+      - { id: s24, en: "I found ten pounds.", de: "Ich habe zehn Pfund gefunden." }
+  - rule:
+      id: did-questions
+      title: "Fragen: Did you …?"
+      text:
+        - "Fragen in der Vergangenheit beginnen mit *did*. Danach kommen die Person und das Verb in der Grundform."
+        - "Ein Fragewort steht noch davor: *Where did you go?*"
+      examples:
+        - { en: "Did you sleep well?", de: "Hast du gut geschlafen?" }
+        - { en: "What did he say?", de: "Was hat er gesagt?" }
+      note: "Fragst du nach dem, was passiert ist, brauchst du kein *did*: *What happened?*"
+    discover:
+      sentences: [ s25, s28 ]
+      q: "Welches Wort zeigt in beiden Fragen, dass es vorbei ist?"
+      options:
+        - "did"
+        - "you"
+        - "when"
+    words:
+      - { id: to-happen, en: "to happen", de: "passieren" }
+      - { id: to-meet, en: "to meet", de: "treffen" }
+      - { id: when, en: "when", de: "wann" }
+      - { id: why, en: "why", de: "warum" }
+      - { id: then, en: "then", de: "dann" }
+    sentences:
+      - { id: s25, en: "Did you see the film?", de: "Hast du den Film gesehen?", alt: [ "Did you see the movie?" ], gap: [ Did, Do, Were ], why: "Es ist vorbei und *see* steht in der Grundform, also *did*.", rule: did-questions }
+      - { id: s26, en: "What did you do yesterday?", de: "Was hast du gestern gemacht?" }
+      - { id: s27, en: "Where did you meet Ruby?", de: "Wo hast du Ruby getroffen?", gap: [ meet, met, meeting ], why: "Nach *did* steht die Grundform.", rule: did-questions }
+      - { id: s28, en: "When did they come home?", de: "Wann sind sie nach Hause gekommen?", gap: [ did, do, were ], why: "Vor der Grundform *come* steht in der Vergangenheit *did*.", rule: did-questions }
+      - { id: s29, en: "What happened then?", de: "Was ist dann passiert?" }
+      - { id: s30, en: "Why were you late?", de: "Warum warst du zu spät?", gap: [ were, did, was ], why: "Bei „sein“ steht kein *did*. Zu *you* gehört *were*.", rule: was-were }
+
+dialog:
+  title: Montagmorgen
+  setting: Es ist Montag. Ben wartet mit dir auf den Schulbus.
+  partner: ben
+  turns:
+    - en: Hey! How was your weekend?
+      de: Hey! Wie war dein Wochenende?
+    - options:
+        - It was great, thanks.
+        - It's Monday, thanks.
+        - It was half past nine.
+      de: Es war toll, danke.
+      why: "Auf *How was …?* sagst du, wie es war."
+    - en: What did you do?
+      de: Was hast du gemacht?
+    - options:
+        - We went to the beach.
+        - We've got two rulers.
+        - We're late again.
+      de: Wir waren am Strand.
+      why: "Er fragt nach der Vergangenheit, also *went*."
+    - en: Cool! Did you swim?
+      de: Cool! Bist du geschwommen?
+    - options:
+        - No, the water was too cold.
+        - No, the train was too late.
+        - No, I don't like maths.
+      de: Nein, das Wasser war zu kalt.
+      why: Du erklärst, warum du nicht im Wasser warst.
+    - en: I stayed at home. It was so boring.
+      de: Ich bin zu Hause geblieben. Es war so langweilig.
+    - options:
+        - Why didn't you call me?
+        - Why didn't you buy the beach?
+        - Why are you wearing a tie?
+      de: Warum hast du mich nicht angerufen?
+      why: Ihm war langweilig. Ihr hättet euch treffen können.
+    - en: I didn't find my phone. It was in the fridge!
+      de: Ich habe mein Handy nicht gefunden. Es war im Kühlschrank!
+    - options:
+        - In the fridge? How did that happen?
+        - In the fridge? Yes, I'm hungry.
+        - In the fridge? Where do you live?
+      de: Im Kühlschrank? Wie ist das passiert?
+      why: "*How did that happen?* heißt „Wie ist das passiert?“"
+    - en: My little sister played with it. Now it's a very cool phone!
+      de: Meine kleine Schwester hat damit gespielt. Jetzt ist es ein sehr cooles Handy!
+
+story:
+  title: Ruby and the seagull
+  lines:
+    - { en: "Last Saturday Ruby went to the beach with her dad.", de: "Letzten Samstag ging Ruby mit ihrem Vater an den Strand." }
+    - { en: "They bought fish and chips and sat on a wall.", de: "Sie kauften Fish and Chips und setzten sich auf eine Mauer." }
+    - { en: "A big seagull landed next to them.", de: "Eine große Möwe landete neben ihnen." }
+    - { en: "Look, Dad! It's so cute!", de: "Schau, Papa! Sie ist so süß!", voice: ruby }
+    - { en: "Ruby took a photo of the sea and the lighthouse.", de: "Ruby machte ein Foto vom Meer und vom Leuchtturm." }
+    - { en: "Then she looked at her lunch.", de: "Dann schaute sie nach ihrem Mittagessen." }
+    - { en: "Dad! Where are my chips?", de: "Papa! Wo sind meine Pommes?", voice: ruby }
+    - { en: "The seagull was very happy.", de: "Die Möwe war sehr zufrieden." }
+  questions:
+    - q: Wo aßen Ruby und ihr Vater?
+      options:
+        - Auf einer Mauer am Strand
+        - In einem Restaurant
+        - Im Zug
+    - q: Wovon machte Ruby ein Foto?
+      options:
+        - Vom Meer und vom Leuchtturm
+        - Von ihrem Vater
+        - Von den Pommes
+    - q: Wer hat wohl die Pommes gegessen?
+      options:
+        - Die Möwe
+        - Der Vater
+        - Ein Hund
+
+listening:
+  title: "Eine Nachricht von Ruby"
+  setting: "Ruby war übers Wochenende weg und schickt dir eine Sprachnachricht."
+  figure: ruby
+  lines:
+    - { en: "Hi, it's Ruby! We're home again.", de: "Hallo, hier ist Ruby! Wir sind wieder zu Hause.", voice: ruby }
+    - { en: "We were in Dover at the weekend.", de: "Wir waren am Wochenende in Dover.", voice: ruby }
+    - { en: "On Saturday the weather was awful, so we visited the castle.", de: "Am Samstag war das Wetter furchtbar, also haben wir die Burg besucht.", voice: ruby }
+    - { en: "My brother forgot his jacket and he was so cold!", de: "Mein Bruder hat seine Jacke vergessen und ihm war so kalt!", voice: ruby }
+    - { en: "On Sunday we walked to the lighthouse and saw France.", de: "Am Sonntag sind wir zum Leuchtturm gelaufen und haben Frankreich gesehen.", voice: ruby }
+    - { en: "I bought something for you.", de: "Ich habe etwas für dich gekauft.", voice: ruby }
+    - { en: "See you tomorrow!", de: "Bis morgen!", voice: ruby }
+  gist:
+    q: "Was erzählt Ruby?"
+    options:
+      - "Was sie am Wochenende in Dover erlebt hat"
+      - "Was sie nächstes Wochenende vorhat"
+      - "Warum sie morgen nicht zur Schule kommt"
+  details:
+    - q: "Was machte die Familie am Samstag?"
+      options:
+        - "Sie besuchte die Burg."
+        - "Sie ging schwimmen."
+        - "Sie blieb im Hotel."
+    - q: "Was vergaß Rubys Bruder?"
+      options:
+        - "Seine Jacke"
+        - "Sein Handy"
+        - "Sein Geld"
+    - q: "Was sahen sie am Sonntag?"
+      options:
+        - "Frankreich"
+        - "Eine Möwe"
+        - "Einen Film"
+  points:
+    - "Ruby war mit ihrer Familie in Dover."
+    - "Am Samstag war schlechtes Wetter, sie waren in der Burg."
+    - "Ihr Bruder hatte keine Jacke dabei."
+    - "Am Sonntag liefen sie zum Leuchtturm und sahen Frankreich."
+    - "Ruby hat dir etwas mitgebracht."
+
+reading:
+  title: "A wet weekend"
+  words:
+    - { id: tent, en: "tent", de: "Zelt" }
+    - { id: to-camp, en: "to camp", de: "zelten" }
+    - { id: rain, en: "rain", de: "Regen" }
+    - { id: wet, en: "wet", de: "nass" }
+    - { id: dry, en: "dry", de: "trocken" }
+    - { id: farmer, en: "farmer", de: "Bauer, Bäuerin" }
+    - { id: to-laugh, en: "to laugh", de: "lachen" }
+    - { id: barn, en: "barn", de: "Scheune" }
+    - { id: sheep, en: "sheep", de: "Schaf" }
+    - { id: to-sleep, en: "to sleep", de: "schlafen" }
+  lines:
+    - { en: "Last weekend we camped on a farm in Wales.", de: "Letztes Wochenende haben wir auf einem Bauernhof in Wales gezeltet." }
+    - { en: "We had a small tent and two big dogs.", de: "Wir hatten ein kleines Zelt und zwei große Hunde." }
+    - { en: "In the night the rain came.", de: "In der Nacht kam der Regen." }
+    - { en: "At two o'clock everything was wet.", de: "Um zwei Uhr war alles nass." }
+    - { en: "The farmer laughed and opened her barn.", de: "Die Bäuerin lachte und öffnete ihre Scheune." }
+    - { en: "We slept there with twenty sheep.", de: "Wir schliefen dort mit zwanzig Schafen." }
+    - { en: "It was warm and dry, but very noisy.", de: "Es war warm und trocken, aber sehr laut." }
+    - { en: "The sheep didn't sleep at all!", de: "Die Schafe schliefen überhaupt nicht!" }
+  questions:
+    - q: "Wo war das Zelt?"
+      options:
+        - "Auf einem Bauernhof in Wales"
+        - "Am Strand von Dover"
+        - "Im Garten"
+    - q: "Was passierte in der Nacht?"
+      options:
+        - "Es fing an zu regnen."
+        - "Die Hunde liefen weg."
+        - "Das Zelt brannte."
+    - q: "Warum war es in der Scheune laut?"
+      options:
+        - "Wegen der Schafe"
+        - "Wegen des Regens"
+        - "Wegen der Hunde"
+
+literal:
+  dialog:
+    - "Hey! Wie war dein Wochenende?"
+    - "Es war toll, danke."
+    - "Was tatest du tun?"
+    - "Wir gingen zu dem Strand."
+    - "Cool! Tatest du schwimmen?"
+    - "Nein, das Wasser war zu kalt."
+    - "Ich blieb an Zuhause. Es war so langweilig."
+    - "Warum tatest-nicht du anrufen mich?"
+    - "Ich tat-nicht finden mein Handy. Es war in dem Kühlschrank!"
+    - "In dem Kühlschrank? Wie tat das passieren?"
+    - "Meine kleine Schwester spielte mit ihm. Jetzt es-ist ein sehr cooles Handy!"
+  story:
+    - "Letzten Samstag Ruby ging zu dem Strand mit ihrem Papa."
+    - "Sie kauften Fisch und Pommes und saßen auf einer Mauer."
+    - "Eine große Möwe landete nächst zu ihnen."
+    - "Schau, Papa! Sie-ist so süß!"
+    - "Ruby nahm ein Foto von dem Meer und dem Leuchtturm."
+    - "Dann sie schaute auf ihr Mittagessen."
+    - "Papa! Wo sind meine Pommes?"
+    - "Die Möwe war sehr glücklich."
+  listening:
+    - "Hallo, es-ist Ruby! Wir-sind zuhause wieder."
+    - "Wir waren in Dover an dem Wochenende."
+    - "An Samstag das Wetter war furchtbar, also wir besuchten die Burg."
+    - "Mein Bruder vergaß seine Jacke und er war so kalt!"
+    - "An Sonntag wir liefen zu dem Leuchtturm und sahen Frankreich."
+    - "Ich kaufte etwas für dich."
+    - "Sehe dich morgen!"
+  reading:
+    - "Letztes Wochenende wir zelteten auf einem Bauernhof in Wales."
+    - "Wir hatten ein kleines Zelt und zwei große Hunde."
+    - "In der Nacht der Regen kam."
+    - "Um zwei Uhr alles war nass."
+    - "Die Bäuerin lachte und öffnete ihre Scheune."
+    - "Wir schliefen dort mit zwanzig Schafen."
+    - "Es war warm und trocken, aber sehr laut."
+    - "Die Schafe taten-nicht schlafen bei allem!"

@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { units } from '../content'
+import { corners, turns } from '../../src/ui/motif'
 
 // Jede Fliese misst 100 x 100. Die Muster sind an den Kanten symmetrisch und
 // setzen sich deshalb in der Nachbarfliese fort. Farben: siehe .maiolica in app.css.
@@ -7,15 +7,9 @@ import { units } from '../content'
 const LEAF = 'M0 0C10 -13 26 -13 36 0C26 13 10 13 0 0Z'
 const LEMON = 'M20 50C24 47 28 31 50 31C72 31 76 47 80 50C76 53 72 69 50 69C28 69 24 53 20 50Z'
 
-const turns = (count: number, draw: (angle: number) => ReactNode, offset = 0) =>
-  Array.from({ length: count }, (_, i) => <g key={i} transform={`rotate(${offset + (i * 360) / count} 50 50)`}>{draw(i)}</g>)
-
-const corners = (radius: number, className: string) =>
-  [0, 100].flatMap((x) => [0, 100].map((y) => <circle key={`${x}${y}`} cx={x} cy={y} r={radius} className={className} />))
-
 const leaf = (scale: number, start = 0) => <path d={LEAF} transform={`translate(${50 + start} 50) scale(${scale})`} />
 
-const MOTIFS: ReactNode[] = [
+export const MOTIFS: ReactNode[] = [
   // Stern
   <>
     {corners(30, 'main')}
@@ -116,34 +110,3 @@ const MOTIFS: ReactNode[] = [
     {corners(11, 'main')}
   </>,
 ]
-
-type TileProps = { motif: number; painted?: boolean; inverse?: boolean; palette?: string; className?: string }
-
-export function Tile({ motif, painted = true, inverse = false, palette = '', className = '' }: TileProps) {
-  return (
-    <svg viewBox="0 0 100 100" aria-hidden="true" className={`maiolica ${painted ? palette : 'blank'} ${inverse ? 'inverse' : ''} ${className}`}>
-      <rect width="100" height="100" className="ground" />
-      {MOTIFS[motif % MOTIFS.length]}
-      <rect x=".5" y=".5" width="99" height="99" className="joint" />
-    </svg>
-  )
-}
-
-export const motifOf = (unitId: string) => units.findIndex((u) => u.id === unitId)
-
-/** Sind alle Motive vergeben, beginnen sie in anderen Farben von vorn. */
-const PALETTES = ['', 'warm', 'verde']
-
-type LessonTileProps = { unitId: string; number: number; painted?: boolean; className?: string }
-
-export const LessonTile = ({ unitId, number, ...rest }: LessonTileProps) => (
-  <Tile motif={motifOf(unitId)} palette={PALETTES[Math.floor(motifOf(unitId) / MOTIFS.length) % PALETTES.length]} inverse={number % 2 === 0} {...rest} />
-)
-
-export const Frieze = () => (
-  <div className="frieze">
-    {Array.from({ length: 14 }, (_, i) => (
-      <Tile key={i} motif={0} inverse={i % 2 === 1} />
-    ))}
-  </div>
-)

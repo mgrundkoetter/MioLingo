@@ -11,7 +11,9 @@
     "noUnusedParameters": true,
     "skipLibCheck": true,
     "noEmit": true,
+    "resolveJsonModule": true,
+    "paths": { "#sprache/*": ["./sprachen/it/*"] },
     "types": ["vite/client", "vite-plugin-pwa/client", "node"]
   },
-  "include": ["src", "e2e", "*.ts"]
+  "include": ["src", "e2e", "sprachen", "*.ts"]
 }

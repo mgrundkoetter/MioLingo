@@ -1,6 +1,7 @@
+import { language } from '../language'
 import { emptyProgress, parseProgress, type Progress } from '../core/progress'
 
-const KEY = 'miolingo.progress'
+const KEY = `${language.storage}.progress`
 
 export function loadProgress(): Progress {
   const json = localStorage.getItem(KEY)

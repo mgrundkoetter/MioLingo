@@ -1,10 +1,11 @@
 import type { Rule } from '../content/schema'
+import { language } from '../language'
 
-/** Setzt *italienische Wörter* innerhalb deutscher Erklärungen ab. */
+/** Setzt *fremde Wörter* innerhalb deutscher Erklärungen ab. */
 export const Mixed = ({ text }: { text: string }) =>
   text.split('*').map((part, i) =>
     i % 2 ? (
-      <em key={i} lang="it">
+      <em key={i} lang={language.code}>
         {part}
       </em>
     ) : (
@@ -22,8 +23,8 @@ export const RuleBody = ({ rule }: { rule: Rule }) => (
     <dl className="examples">
       {rule.examples.map((example, i) => (
         <div key={i}>
-          <dt className="italian" lang="it">
-            {example.it}
+          <dt className="foreign" lang={language.code}>
+            {example.text}
           </dt>
           <dd>{example.de}</dd>
         </div>

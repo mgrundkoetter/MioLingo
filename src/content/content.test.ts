@@ -1,7 +1,9 @@
 import { existsSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import audio from '../../content/audio.json'
-import { tokens } from '../core/answer'
+import audio from '#sprache/audio.json'
+import { packDir } from '../../tools/pack.mjs'
+import { language } from '../language'
+import { tokens } from '../core/tokens'
 import { examAudio, exams, figures, sceneLines, sources, unitAudio, unitItems, units, unitScenes, unitWords } from './index'
 
 const manifest: Record<string, { text: string } | undefined> = audio
@@ -15,13 +17,13 @@ describe('Inhalte', () => {
 
   it.each(units.map((u) => [u.id, u] as const))('%s: Wortpaare sind innerhalb der Einheit eindeutig', (_, unit) => {
     const words = unitWords(unit)
-    expect(new Set(words.map((w) => w.it)).size).toBe(words.length)
+    expect(new Set(words.map((w) => w.text)).size).toBe(words.length)
     expect(new Set(words.map((w) => w.de)).size).toBe(words.length)
   })
 
   it.each(items.filter((i) => i.gap).map((i) => [i.id, i] as const))('%s: Lücke ist eindeutig', (_, item) => {
     const [answer, ...wrong] = item.gap!
-    expect(tokens(item.it).filter((t) => t === answer)).toHaveLength(1)
+    expect(tokens(item.text).filter((t) => t === answer)).toHaveLength(1)
     expect(wrong).not.toContain(answer)
   })
 
@@ -29,7 +31,7 @@ describe('Inhalte', () => {
     expect(items.filter((i) => i.gap && !i.why).map((i) => i.id)).toEqual([])
   })
 
-  it('zeichnen italienische Wörter in Erklärungen paarig mit * aus', () => {
+  it('zeichnen fremde Wörter in Erklärungen paarig mit * aus', () => {
     const texts = [...items.map((i) => i.why ?? ''), ...units.flatMap((u) => u.dialog.turns).map((t) => t.why ?? ''), ...units.flatMap((u) => u.lessons).flatMap(({ rule }) => [...rule.text, rule.note ?? ''])]
     expect(texts.filter((t) => t.split('*').length % 2 === 0)).toEqual([])
   })
@@ -52,21 +54,22 @@ describe('Inhalte', () => {
     for (const [i, { id, literal }] of sources.entries()) {
       const { dialog, story, listening, reading } = units[i]!
       expect([literal.dialog.length, literal.story.length, literal.listening.length, literal.reading.length], id).toEqual([dialog, story, listening, reading].map((s) => sceneLines(s).length))
-      for (const line of [dialog, story, listening, reading].flatMap(sceneLines)) expect(count(line.literal), line.it).toBe(count(line.it))
+      for (const line of [dialog, story, listening, reading].flatMap(sceneLines)) expect(count(line.literal), line.text).toBe(count(line.text))
     }
   })
 
   it('führen in Lesetexten nur Wörter ein, die es noch nicht gab', () => {
-    const known = new Set(units.flatMap((u) => u.lessons).flatMap((l) => l.words).map((w) => w.it))
-    expect(units.flatMap((u) => u.reading.words).filter((w) => known.has(w.it)).map((w) => w.id)).toEqual([])
+    const known = new Set(units.flatMap((u) => u.lessons).flatMap((l) => l.words).map((w) => w.text))
+    expect(units.flatMap((u) => u.reading.words).filter((w) => known.has(w.text)).map((w) => w.id)).toEqual([])
   })
 
-  it('haben je Stufe einen Test', () => {
+  // Englisch ist noch eine Probe mit zwei Einheiten.
+  it.skipIf(language.code === 'en')('haben je Stufe einen Test', () => {
     expect(exams.map((e) => e.stage)).toEqual([...new Set(units.map((u) => u.stage))])
   })
 
   it('haben je ein Bild', () => {
-    expect(units.filter((u) => !existsSync(`content/pictures/${u.id}.svg`)).map((u) => u.id)).toEqual([])
+    expect(units.filter((u) => !existsSync(`${packDir()}pictures/${u.id}.svg`)).map((u) => u.id)).toEqual([])
   })
 
   it('haben ab Stufe 3 eine Sprechaufgabe', () => {
@@ -78,19 +81,19 @@ describe('Inhalte', () => {
     for (const { rule, sentences } of sources.flatMap((u) => u.lessons)) {
       expect(known, 'doppelte Regel').not.toContain(rule.id)
       known.add(rule.id)
-      for (const s of sentences) if (s.rule) expect(known, s.it).toContain(s.rule)
+      for (const s of sentences) if (s.rule) expect(known, s.text).toContain(s.rule)
     }
   })
 
   it('haben aktuelle Audiodateien (sonst: npm run audio)', () => {
     const texts = new Map([
-      ...items.map((i) => [i.id, i.it] as const),
-      ...units.flatMap((u) => unitScenes(u).flatMap(sceneLines)).map((l) => [l.audioId, l.it] as const),
-      ...exams.flatMap((e) => [e.listening, e.writing, e.speaking]).flatMap((part) => part.lines).map((l) => [l.audioId, l.it] as const),
-      ...figures.map((f) => [f.audioId, f.it] as const),
+      ...items.map((i) => [i.id, i.text] as const),
+      ...units.flatMap((u) => unitScenes(u).flatMap(sceneLines)).map((l) => [l.audioId, l.text] as const),
+      ...exams.flatMap((e) => [e.listening, e.writing, e.speaking]).flatMap((part) => part.lines).map((l) => [l.audioId, l.text] as const),
+      ...figures.map((f) => [f.audioId, f.text] as const),
     ])
     const ids = [...units.flatMap(unitAudio), ...exams.flatMap(examAudio), ...figures.map((f) => f.audioId)]
-    expect(ids.filter((id) => manifest[id]?.text !== texts.get(id) || !existsSync(`public/audio/${id}.mp3`))).toEqual([])
+    expect(ids.filter((id) => manifest[id]?.text !== texts.get(id) || !existsSync(`${packDir()}public/audio/${id}.mp3`))).toEqual([])
     expect(Object.keys(manifest)).toHaveLength(ids.length)
   })
 })

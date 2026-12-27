@@ -5,8 +5,9 @@ import { seeded } from '../core/random'
 import { needsRefill, PENALTY_SECONDS, refill, solve, SPRINT_SECONDS, sprintDeck, sprintWords, startBoard, type Slot } from '../core/sprint'
 import { playAudio, preloadAudio, stopAudio } from '../platform/audio'
 import { CloseButton, Lines } from './controls'
+import { language } from '../language'
 
-type Side = 'it' | 'de'
+type Side = 'text' | 'de'
 type Choice = { side: Side; id: string }
 type Props = { progress: Progress; onFinish: (solved: number) => void; onClose: () => void }
 
@@ -63,14 +64,14 @@ function Round({ progress, onFinish, onClose, onRestart }: Props & { onRestart: 
   }, [board, game])
 
   const pick = (choice: Choice) => {
-    if (choice.side === 'it') void playAudio(choice.id)
+    if (choice.side === 'text') void playAudio(choice.id)
     setClash([])
     if (!selected || selected.side === choice.side) return setSelected(choice)
     setSelected(undefined)
     if (selected.id === choice.id) return setBoard((b) => solve(b, choice.id))
     setClash([selected, choice])
     setLeft((ms) => ms - PENALTY_SECONDS * 1000)
-    const word = board.it.find((s) => s.item.id === (choice.side === 'it' ? choice.id : selected.id))!.item
+    const word = board.text.find((s) => s.item.id === (choice.side === 'text' ? choice.id : selected.id))!.item
     setMissed((list) => (list.includes(word) ? list : [...list, word]))
   }
 
@@ -79,8 +80,8 @@ function Round({ progress, onFinish, onClose, onRestart }: Props & { onRestart: 
     return (
       <main className="page finish">
         <section className="hero">
-          <h1 className="display" lang="it">
-            {record ? 'Nuovo record!' : 'Tempo scaduto!'}
+          <h1 className="display" lang={language.code}>
+            {record ? language.sprint.record : language.sprint.over}
           </h1>
           <p className="score">{board.solved}</p>
           <p>{board.solved === 1 ? 'Paar gefunden' : 'Paare gefunden'}</p>
@@ -89,7 +90,7 @@ function Round({ progress, onFinish, onClose, onRestart }: Props & { onRestart: 
         {missed.length > 0 && (
           <section>
             <h2>Noch wacklig</h2>
-            <Lines lines={missed.map(({ id, it, de }) => ({ audioId: id, it, de }))} />
+            <Lines lines={missed.map(({ id, text, de }) => ({ audioId: id, text, de }))} />
           </section>
         )}
         <div className="bottom split">
@@ -106,7 +107,7 @@ function Round({ progress, onFinish, onClose, onRestart }: Props & { onRestart: 
 
   const seconds = Math.ceil(left / 1000)
   const column = (side: Side, slots: Slot[]) => (
-    <div className="column" lang={side}>
+    <div className="column" lang={side === 'de' ? 'de' : language.code}>
       {slots.map(({ item, done }) => {
         const is = (choice?: Choice) => choice?.side === side && choice.id === item.id
         return (
@@ -139,7 +140,7 @@ function Round({ progress, onFinish, onClose, onRestart }: Props & { onRestart: 
           </p>
         </div>
         <div className="pairs sprint">
-          {column('it', board.it)}
+          {column('text', board.text)}
           {column('de', board.de)}
         </div>
         <p role="status">{clash.length > 0 && `Das passt nicht zusammen, ${PENALTY_SECONDS} Sekunden Abzug.`}</p>

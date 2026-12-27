@@ -6,6 +6,7 @@ import { Bubble } from '../Bubble'
 import { focusOnMount, SoundError } from '../controls'
 import { useTapGuard } from '../hooks'
 import { Mixed } from '../RuleBody'
+import { language } from '../../language'
 
 const nextChoice = (turns: Turn[], from: number) => {
   const at = turns.findIndex((t, i) => i >= from && t.options)
@@ -32,7 +33,7 @@ export function DialogStep({ scene, onDone }: { scene: Dialog; onDone: () => voi
   }, [turns, heard, at])
 
   const choose = (option: string) => {
-    if (option !== current!.it) return setWrong([...wrong, option])
+    if (option !== current!.text) return setWrong([...wrong, option])
     setSolved(true)
     play(current!)
   }
@@ -60,7 +61,7 @@ export function DialogStep({ scene, onDone }: { scene: Dialog; onDone: () => voi
       {failed && <SoundError />}
 
       {current && !solved && (
-        <div key={at} ref={heard ? focusOnMount : undefined} tabIndex={-1} className="bottom column" lang="it" role="group" aria-label="Deine Antwort">
+        <div key={at} ref={heard ? focusOnMount : undefined} tabIndex={-1} className="bottom column" lang={language.code} role="group" aria-label="Deine Antwort">
           {orders[at]!.map((option) => (
             <button key={option} className={`choice ${wrong.includes(option) ? 'clash' : ''}`} disabled={wrong.includes(option)} onClick={() => choose(option)}>
               {option}

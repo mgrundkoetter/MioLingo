@@ -1,0 +1,810 @@
+{
+ "my-school.classmate": {
+  "text": "classmate",
+  "voice": "ben"
+ },
+ "my-school.subject": {
+  "text": "subject",
+  "voice": "khan"
+ },
+ "my-school.break": {
+  "text": "break",
+  "voice": "rose"
+ },
+ "my-school.late": {
+  "text": "late",
+  "voice": "ruby"
+ },
+ "my-school.favourite": {
+  "text": "favourite",
+  "voice": "ben"
+ },
+ "my-school.s01": {
+  "text": "I'm new here.",
+  "voice": "khan"
+ },
+ "my-school.s02": {
+  "text": "Are you in my class?",
+  "voice": "ben"
+ },
+ "my-school.s03": {
+  "text": "She is my classmate.",
+  "voice": "ruby"
+ },
+ "my-school.s04": {
+  "text": "We're late again.",
+  "voice": "rose"
+ },
+ "my-school.s05": {
+  "text": "Maths isn't my favourite subject.",
+  "voice": "khan"
+ },
+ "my-school.s06": {
+  "text": "The break is too short.",
+  "voice": "ben"
+ },
+ "my-school.timetable": {
+  "text": "timetable",
+  "voice": "ben"
+ },
+ "my-school.pencil-case": {
+  "text": "pencil case",
+  "voice": "khan"
+ },
+ "my-school.ruler": {
+  "text": "ruler",
+  "voice": "ruby"
+ },
+ "my-school.homework": {
+  "text": "homework",
+  "voice": "khan"
+ },
+ "my-school.lesson": {
+  "text": "lesson",
+  "voice": "khan"
+ },
+ "my-school.s07": {
+  "text": "I have got a new timetable.",
+  "voice": "ruby"
+ },
+ "my-school.s08": {
+  "text": "Ben has got two rulers.",
+  "voice": "rose"
+ },
+ "my-school.s09": {
+  "text": "Have you got a pencil case?",
+  "voice": "khan"
+ },
+ "my-school.s10": {
+  "text": "We haven't got any homework today.",
+  "voice": "ruby"
+ },
+ "my-school.s11": {
+  "text": "The lesson is boring.",
+  "voice": "rose"
+ },
+ "my-school.s12": {
+  "text": "She hasn't got a ruler.",
+  "voice": "khan"
+ },
+ "my-school.to-start": {
+  "text": "to start",
+  "voice": "khan"
+ },
+ "my-school.to-teach": {
+  "text": "to teach",
+  "voice": "rose"
+ },
+ "my-school.to-walk": {
+  "text": "to walk",
+  "voice": "rose"
+ },
+ "my-school.usually": {
+  "text": "usually",
+  "voice": "rose"
+ },
+ "my-school.early": {
+  "text": "early",
+  "voice": "rose"
+ },
+ "my-school.s13": {
+  "text": "School starts at half past eight.",
+  "voice": "ben"
+ },
+ "my-school.s14": {
+  "text": "Mr Khan teaches maths.",
+  "voice": "ruby"
+ },
+ "my-school.s15": {
+  "text": "I usually walk to school.",
+  "voice": "rose"
+ },
+ "my-school.s16": {
+  "text": "Ruby gets up early.",
+  "voice": "khan"
+ },
+ "my-school.s17": {
+  "text": "We eat lunch at one o'clock.",
+  "voice": "ben"
+ },
+ "my-school.s18": {
+  "text": "My brother always watches TV.",
+  "voice": "ruby"
+ },
+ "my-school.library": {
+  "text": "library",
+  "voice": "rose"
+ },
+ "my-school.to-borrow": {
+  "text": "to borrow",
+  "voice": "rose"
+ },
+ "my-school.to-understand": {
+  "text": "to understand",
+  "voice": "khan"
+ },
+ "my-school.question": {
+  "text": "question",
+  "voice": "ruby"
+ },
+ "my-school.answer": {
+  "text": "answer",
+  "voice": "ruby"
+ },
+ "my-school.s19": {
+  "text": "Do you understand the question?",
+  "voice": "rose"
+ },
+ "my-school.s20": {
+  "text": "I don't know the answer.",
+  "voice": "ben"
+ },
+ "my-school.s21": {
+  "text": "Does Ben like English?",
+  "voice": "ruby"
+ },
+ "my-school.s22": {
+  "text": "She doesn't go to the library.",
+  "voice": "rose"
+ },
+ "my-school.s23": {
+  "text": "Can I borrow your pen?",
+  "voice": "khan"
+ },
+ "my-school.s24": {
+  "text": "Where do you live?",
+  "voice": "ben"
+ },
+ "my-school.to-wait": {
+  "text": "to wait",
+  "voice": "rose"
+ },
+ "my-school.to-wear": {
+  "text": "to wear",
+  "voice": "ben"
+ },
+ "my-school.to-listen": {
+  "text": "to listen",
+  "voice": "ben"
+ },
+ "my-school.noisy": {
+  "text": "noisy",
+  "voice": "ruby"
+ },
+ "my-school.at-the-moment": {
+  "text": "at the moment",
+  "voice": "ruby"
+ },
+ "my-school.s25": {
+  "text": "I'm waiting for the bus.",
+  "voice": "ruby"
+ },
+ "my-school.s26": {
+  "text": "Ruby is wearing a green jumper.",
+  "voice": "rose"
+ },
+ "my-school.s27": {
+  "text": "They aren't listening.",
+  "voice": "khan"
+ },
+ "my-school.s28": {
+  "text": "What are you doing?",
+  "voice": "ben"
+ },
+ "my-school.s29": {
+  "text": "The class is very noisy at the moment.",
+  "voice": "ruby"
+ },
+ "my-school.s30": {
+  "text": "We're doing a test.",
+  "voice": "khan"
+ },
+ "my-school.uniform": {
+  "text": "uniform",
+  "voice": "khan"
+ },
+ "my-school.pupil": {
+  "text": "pupil",
+  "voice": "ruby"
+ },
+ "my-school.same": {
+  "text": "same",
+  "voice": "ruby"
+ },
+ "my-school.tie": {
+  "text": "tie",
+  "voice": "khan"
+ },
+ "my-school.comfortable": {
+  "text": "comfortable",
+  "voice": "ruby"
+ },
+ "my-school.bell": {
+  "text": "bell",
+  "voice": "rose"
+ },
+ "my-school.to-ring": {
+  "text": "to ring",
+  "voice": "ruby"
+ },
+ "my-school.canteen": {
+  "text": "canteen",
+  "voice": "ruby"
+ },
+ "my-school.playground": {
+  "text": "playground",
+  "voice": "rose"
+ },
+ "my-school.to-hate": {
+  "text": "to hate",
+  "voice": "khan"
+ },
+ "my-school.dialog-1": {
+  "text": "Hi! Are you new here?",
+  "voice": "ruby"
+ },
+ "my-school.dialog-2": {
+  "text": "Yes, I am. My name's Alex.",
+  "voice": "ben"
+ },
+ "my-school.dialog-3": {
+  "text": "I'm Ruby. Where are you from?",
+  "voice": "ruby"
+ },
+ "my-school.dialog-4": {
+  "text": "I'm from Germany.",
+  "voice": "ben"
+ },
+ "my-school.dialog-5": {
+  "text": "Cool! Have you got your timetable?",
+  "voice": "ruby"
+ },
+ "my-school.dialog-6": {
+  "text": "Yes, here it is.",
+  "voice": "ben"
+ },
+ "my-school.dialog-7": {
+  "text": "Oh no, maths with Mr Khan! He gives us so much homework.",
+  "voice": "ruby"
+ },
+ "my-school.dialog-8": {
+  "text": "Is he nice?",
+  "voice": "ben"
+ },
+ "my-school.dialog-9": {
+  "text": "Yes, he is. He's very funny. Do you like maths?",
+  "voice": "ruby"
+ },
+ "my-school.dialog-10": {
+  "text": "Not really. I like English.",
+  "voice": "ben"
+ },
+ "my-school.dialog-11": {
+  "text": "Then you can help me with English! Come on, we're late!",
+  "voice": "ruby"
+ },
+ "my-school.story-1": {
+  "text": "It's Monday morning and Ben is late.",
+  "voice": "rose"
+ },
+ "my-school.story-2": {
+  "text": "He runs into the classroom and sits down.",
+  "voice": "rose"
+ },
+ "my-school.story-3": {
+  "text": "The teacher is writing on the board.",
+  "voice": "rose"
+ },
+ "my-school.story-4": {
+  "text": "Why is everybody so tall today?",
+  "voice": "ben"
+ },
+ "my-school.story-5": {
+  "text": "The teacher turns around and smiles.",
+  "voice": "rose"
+ },
+ "my-school.story-6": {
+  "text": "Good morning! This is Year Eleven.",
+  "voice": "khan"
+ },
+ "my-school.story-7": {
+  "text": "Ben's face goes red.",
+  "voice": "rose"
+ },
+ "my-school.story-8": {
+  "text": "Stay here, Ben! We're doing a test.",
+  "voice": "khan"
+ },
+ "my-school.listening-1": {
+  "text": "Good morning, everybody! This is Mr Khan.",
+  "voice": "khan"
+ },
+ "my-school.listening-2": {
+  "text": "The library is closed today.",
+  "voice": "khan"
+ },
+ "my-school.listening-3": {
+  "text": "The chess club meets in room twelve at one o'clock.",
+  "voice": "khan"
+ },
+ "my-school.listening-4": {
+  "text": "Please don't run in the corridors.",
+  "voice": "khan"
+ },
+ "my-school.listening-5": {
+  "text": "We've got a blue pencil case here in the office.",
+  "voice": "khan"
+ },
+ "my-school.listening-6": {
+  "text": "Is it yours? Then come and get it.",
+  "voice": "khan"
+ },
+ "my-school.listening-7": {
+  "text": "Have a nice day!",
+  "voice": "khan"
+ },
+ "my-school.reading-1": {
+  "text": "At my school all pupils wear the same uniform.",
+  "voice": "khan"
+ },
+ "my-school.reading-2": {
+  "text": "It's a green jumper, a white shirt and a tie.",
+  "voice": "khan"
+ },
+ "my-school.reading-3": {
+  "text": "I hate the tie, but the jumper is comfortable.",
+  "voice": "khan"
+ },
+ "my-school.reading-4": {
+  "text": "The bell rings at half past eight.",
+  "voice": "khan"
+ },
+ "my-school.reading-5": {
+  "text": "At one o'clock we eat in the canteen.",
+  "voice": "khan"
+ },
+ "my-school.reading-6": {
+  "text": "Today it's pizza and everybody is happy.",
+  "voice": "khan"
+ },
+ "my-school.reading-7": {
+  "text": "After lunch we play football in the playground.",
+  "voice": "khan"
+ },
+ "my-school.reading-8": {
+  "text": "And you? Do you wear a uniform?",
+  "voice": "khan"
+ },
+ "my-weekend.yesterday": {
+  "text": "yesterday",
+  "voice": "ben"
+ },
+ "my-weekend.weather": {
+  "text": "weather",
+  "voice": "rose"
+ },
+ "my-weekend.weekend": {
+  "text": "weekend",
+  "voice": "ruby"
+ },
+ "my-weekend.boring": {
+  "text": "boring",
+  "voice": "ruby"
+ },
+ "my-weekend.great": {
+  "text": "great",
+  "voice": "khan"
+ },
+ "my-weekend.s01": {
+  "text": "The weather was great.",
+  "voice": "rose"
+ },
+ "my-weekend.s02": {
+  "text": "We were at home yesterday.",
+  "voice": "khan"
+ },
+ "my-weekend.s03": {
+  "text": "Was the film boring?",
+  "voice": "ben"
+ },
+ "my-weekend.s04": {
+  "text": "I wasn't at school on Friday.",
+  "voice": "ruby"
+ },
+ "my-weekend.s05": {
+  "text": "How was your weekend?",
+  "voice": "rose"
+ },
+ "my-weekend.s06": {
+  "text": "Where were you yesterday?",
+  "voice": "khan"
+ },
+ "my-weekend.to-visit": {
+  "text": "to visit",
+  "voice": "ruby"
+ },
+ "my-weekend.to-stay": {
+  "text": "to stay",
+  "voice": "ruby"
+ },
+ "my-weekend.to-help": {
+  "text": "to help",
+  "voice": "ruby"
+ },
+ "my-weekend.to-cook": {
+  "text": "to cook",
+  "voice": "ben"
+ },
+ "my-weekend.last-week": {
+  "text": "last week",
+  "voice": "ruby"
+ },
+ "my-weekend.s07": {
+  "text": "We visited my grandma.",
+  "voice": "ben"
+ },
+ "my-weekend.s08": {
+  "text": "I stayed in bed on Sunday.",
+  "voice": "ruby"
+ },
+ "my-weekend.s09": {
+  "text": "Ben helped his dad.",
+  "voice": "rose"
+ },
+ "my-weekend.s10": {
+  "text": "My uncle cooked for everybody.",
+  "voice": "ben"
+ },
+ "my-weekend.s11": {
+  "text": "It rained last week.",
+  "voice": "ruby"
+ },
+ "my-weekend.s12": {
+  "text": "They played football.",
+  "voice": "rose"
+ },
+ "my-weekend.beach": {
+  "text": "beach",
+  "voice": "ruby"
+ },
+ "my-weekend.lighthouse": {
+  "text": "lighthouse",
+  "voice": "rose"
+ },
+ "my-weekend.train": {
+  "text": "train",
+  "voice": "rose"
+ },
+ "my-weekend.to-see": {
+  "text": "to see",
+  "voice": "ruby"
+ },
+ "my-weekend.to-buy": {
+  "text": "to buy",
+  "voice": "ben"
+ },
+ "my-weekend.s13": {
+  "text": "We went to the beach.",
+  "voice": "khan"
+ },
+ "my-weekend.s14": {
+  "text": "I saw a big lighthouse.",
+  "voice": "ben"
+ },
+ "my-weekend.s15": {
+  "text": "Ruby bought an ice cream.",
+  "voice": "ruby"
+ },
+ "my-weekend.s16": {
+  "text": "We took the train.",
+  "voice": "rose"
+ },
+ "my-weekend.s17": {
+  "text": "We had a lot of fun.",
+  "voice": "khan"
+ },
+ "my-weekend.s18": {
+  "text": "They came home late.",
+  "voice": "ben"
+ },
+ "my-weekend.to-find": {
+  "text": "to find",
+  "voice": "ruby"
+ },
+ "my-weekend.to-forget": {
+  "text": "to forget",
+  "voice": "ruby"
+ },
+ "my-weekend.key": {
+  "text": "key",
+  "voice": "ruby"
+ },
+ "my-weekend.money": {
+  "text": "money",
+  "voice": "rose"
+ },
+ "my-weekend.phone": {
+  "text": "phone",
+  "voice": "ben"
+ },
+ "my-weekend.s19": {
+  "text": "I didn't find my key.",
+  "voice": "ruby"
+ },
+ "my-weekend.s20": {
+  "text": "She didn't buy anything.",
+  "voice": "khan"
+ },
+ "my-weekend.s21": {
+  "text": "He forgot his phone.",
+  "voice": "ben"
+ },
+ "my-weekend.s22": {
+  "text": "We didn't have any money.",
+  "voice": "ruby"
+ },
+ "my-weekend.s23": {
+  "text": "The bus didn't come.",
+  "voice": "rose"
+ },
+ "my-weekend.s24": {
+  "text": "I found ten pounds.",
+  "voice": "khan"
+ },
+ "my-weekend.to-happen": {
+  "text": "to happen",
+  "voice": "rose"
+ },
+ "my-weekend.to-meet": {
+  "text": "to meet",
+  "voice": "khan"
+ },
+ "my-weekend.when": {
+  "text": "when",
+  "voice": "rose"
+ },
+ "my-weekend.why": {
+  "text": "why",
+  "voice": "rose"
+ },
+ "my-weekend.then": {
+  "text": "then",
+  "voice": "ruby"
+ },
+ "my-weekend.s25": {
+  "text": "Did you see the film?",
+  "voice": "ben"
+ },
+ "my-weekend.s26": {
+  "text": "What did you do yesterday?",
+  "voice": "ruby"
+ },
+ "my-weekend.s27": {
+  "text": "Where did you meet Ruby?",
+  "voice": "rose"
+ },
+ "my-weekend.s28": {
+  "text": "When did they come home?",
+  "voice": "khan"
+ },
+ "my-weekend.s29": {
+  "text": "What happened then?",
+  "voice": "ben"
+ },
+ "my-weekend.s30": {
+  "text": "Why were you late?",
+  "voice": "rose"
+ },
+ "my-weekend.tent": {
+  "text": "tent",
+  "voice": "khan"
+ },
+ "my-weekend.to-camp": {
+  "text": "to camp",
+  "voice": "ruby"
+ },
+ "my-weekend.rain": {
+  "text": "rain",
+  "voice": "ben"
+ },
+ "my-weekend.wet": {
+  "text": "wet",
+  "voice": "ben"
+ },
+ "my-weekend.dry": {
+  "text": "dry",
+  "voice": "ruby"
+ },
+ "my-weekend.farmer": {
+  "text": "farmer",
+  "voice": "khan"
+ },
+ "my-weekend.to-laugh": {
+  "text": "to laugh",
+  "voice": "khan"
+ },
+ "my-weekend.barn": {
+  "text": "barn",
+  "voice": "khan"
+ },
+ "my-weekend.sheep": {
+  "text": "sheep",
+  "voice": "ruby"
+ },
+ "my-weekend.to-sleep": {
+  "text": "to sleep",
+  "voice": "ruby"
+ },
+ "my-weekend.dialog-1": {
+  "text": "Hey! How was your weekend?",
+  "voice": "ben"
+ },
+ "my-weekend.dialog-2": {
+  "text": "It was great, thanks.",
+  "voice": "ruby"
+ },
+ "my-weekend.dialog-3": {
+  "text": "What did you do?",
+  "voice": "ben"
+ },
+ "my-weekend.dialog-4": {
+  "text": "We went to the beach.",
+  "voice": "ruby"
+ },
+ "my-weekend.dialog-5": {
+  "text": "Cool! Did you swim?",
+  "voice": "ben"
+ },
+ "my-weekend.dialog-6": {
+  "text": "No, the water was too cold.",
+  "voice": "ruby"
+ },
+ "my-weekend.dialog-7": {
+  "text": "I stayed at home. It was so boring.",
+  "voice": "ben"
+ },
+ "my-weekend.dialog-8": {
+  "text": "Why didn't you call me?",
+  "voice": "ruby"
+ },
+ "my-weekend.dialog-9": {
+  "text": "I didn't find my phone. It was in the fridge!",
+  "voice": "ben"
+ },
+ "my-weekend.dialog-10": {
+  "text": "In the fridge? How did that happen?",
+  "voice": "ruby"
+ },
+ "my-weekend.dialog-11": {
+  "text": "My little sister played with it. Now it's a very cool phone!",
+  "voice": "ben"
+ },
+ "my-weekend.story-1": {
+  "text": "Last Saturday Ruby went to the beach with her dad.",
+  "voice": "rose"
+ },
+ "my-weekend.story-2": {
+  "text": "They bought fish and chips and sat on a wall.",
+  "voice": "rose"
+ },
+ "my-weekend.story-3": {
+  "text": "A big seagull landed next to them.",
+  "voice": "rose"
+ },
+ "my-weekend.story-4": {
+  "text": "Look, Dad! It's so cute!",
+  "voice": "ruby"
+ },
+ "my-weekend.story-5": {
+  "text": "Ruby took a photo of the sea and the lighthouse.",
+  "voice": "rose"
+ },
+ "my-weekend.story-6": {
+  "text": "Then she looked at her lunch.",
+  "voice": "rose"
+ },
+ "my-weekend.story-7": {
+  "text": "Dad! Where are my chips?",
+  "voice": "ruby"
+ },
+ "my-weekend.story-8": {
+  "text": "The seagull was very happy.",
+  "voice": "rose"
+ },
+ "my-weekend.listening-1": {
+  "text": "Hi, it's Ruby! We're home again.",
+  "voice": "ruby"
+ },
+ "my-weekend.listening-2": {
+  "text": "We were in Dover at the weekend.",
+  "voice": "ruby"
+ },
+ "my-weekend.listening-3": {
+  "text": "On Saturday the weather was awful, so we visited the castle.",
+  "voice": "ruby"
+ },
+ "my-weekend.listening-4": {
+  "text": "My brother forgot his jacket and he was so cold!",
+  "voice": "ruby"
+ },
+ "my-weekend.listening-5": {
+  "text": "On Sunday we walked to the lighthouse and saw France.",
+  "voice": "ruby"
+ },
+ "my-weekend.listening-6": {
+  "text": "I bought something for you.",
+  "voice": "ruby"
+ },
+ "my-weekend.listening-7": {
+  "text": "See you tomorrow!",
+  "voice": "ruby"
+ },
+ "my-weekend.reading-1": {
+  "text": "Last weekend we camped on a farm in Wales.",
+  "voice": "rose"
+ },
+ "my-weekend.reading-2": {
+  "text": "We had a small tent and two big dogs.",
+  "voice": "rose"
+ },
+ "my-weekend.reading-3": {
+  "text": "In the night the rain came.",
+  "voice": "rose"
+ },
+ "my-weekend.reading-4": {
+  "text": "At two o'clock everything was wet.",
+  "voice": "rose"
+ },
+ "my-weekend.reading-5": {
+  "text": "The farmer laughed and opened her barn.",
+  "voice": "rose"
+ },
+ "my-weekend.reading-6": {
+  "text": "We slept there with twenty sheep.",
+  "voice": "rose"
+ },
+ "my-weekend.reading-7": {
+  "text": "It was warm and dry, but very noisy.",
+  "voice": "rose"
+ },
+ "my-weekend.reading-8": {
+  "text": "The sheep didn't sleep at all!",
+  "voice": "rose"
+ },
+ "figure.ruby": {
+  "text": "Hi, I'm Ruby! I live in London and I love football.",
+  "voice": "ruby"
+ },
+ "figure.ben": {
+  "text": "Hey, I'm Ben! I've got two dogs and I'm always late.",
+  "voice": "ben"
+ },
+ "figure.khan": {
+  "text": "Hello, I'm Mr Khan. I teach maths and I play the guitar.",
+  "voice": "khan"
+ },
+ "figure.rose": {
+  "text": "Hello, dear! I'm Rose, Ben's grandma. I tell the best stories.",
+  "voice": "rose"
+ }
+}

@@ -1,10 +1,13 @@
 import { useState } from 'react'
+import { units } from '../content'
 import type { Day } from '../core/dates'
-import { emptyProgress, parseProgress, type Progress } from '../core/progress'
+import { belongsTo, emptyProgress, parseProgress, type Progress } from '../core/progress'
 import { exportProgress } from '../platform/storage'
 import { BackLink } from './controls'
+import { isInstalled } from '../platform/install'
 import { MicrophoneSettings } from './MicrophoneSettings'
 import { PronunciationSettings } from './PronunciationSettings'
+import { language, otherApps } from '../language'
 
 type Props = { progress: Progress; today: Day; onReplace: (progress: Progress) => void }
 
@@ -19,6 +22,10 @@ export function SettingsView({ progress, today, onReplace }: Props) {
     setMessage('')
     try {
       const loaded = parseProgress(await file.text())
+      if (!belongsTo(units, loaded)) {
+        setPending(undefined)
+        return setMessage('Dieses Backup gehört zu einer anderen Sprache.')
+      }
       setPending({
         progress: loaded,
         question: `Das Backup enthält ${Object.keys(loaded.cards).length} geübte Inhalte. Dein jetziger Lernstand wird ersetzt.`,
@@ -26,12 +33,12 @@ export function SettingsView({ progress, today, onReplace }: Props) {
       })
     } catch {
       setPending(undefined)
-      setMessage('Diese Datei ist kein MioLingo-Backup.')
+      setMessage('Diese Datei ist kein Backup dieser App.')
     }
   }
 
   const save = () =>
-    exportProgress(progress, `miolingo-${today}.json`).catch(() => setMessage('Das Backup ließ sich nicht sichern.'))
+    exportProgress(progress, `${language.storage}-${today}.json`).catch(() => setMessage('Das Backup ließ sich nicht sichern.'))
 
   return (
     <main className="page">
@@ -70,9 +77,22 @@ export function SettingsView({ progress, today, onReplace }: Props) {
           <li>Öffne „Kurzbefehle“ und tippe unten auf „Automation“, dann auf das Plus.</li>
           <li>Wähle „Tageszeit“, stelle deine Uhrzeit und „Täglich“ ein.</li>
           <li>Wähle „Sofort ausführen“, damit keine Rückfrage kommt.</li>
-          <li>Füge die Aktion „Mitteilung anzeigen“ hinzu und schreib zum Beispiel „Zeit für Italienisch“.</li>
+          <li>Füge die Aktion „Mitteilung anzeigen“ hinzu und schreib zum Beispiel „Zeit für {language.language}“.</li>
         </ol>
       </section>
+
+      {otherApps.map((app) => (
+        <section key={app.code} className="note">
+          <h2>{app.name}</h2>
+          <p>Die gleiche App für {app.language}, mit eigenem Lernstand. Öffne in Safari diese Adresse und leg sie auf den Home-Bildschirm:</p>
+          <p className="strong">{location.host + app.path}</p>
+          {!isInstalled() && (
+            <a className="btn" href={app.path}>
+              {app.name} öffnen
+            </a>
+          )}
+        </section>
+      ))}
 
       <section className="note">
         <h2>Neu beginnen</h2>

@@ -1,3 +1,4 @@
+import { language } from '../language'
 import versions from 'virtual:audio-versions'
 import { joinClips } from '../core/mp3'
 
@@ -7,7 +8,7 @@ import { joinClips } from '../core/mp3'
 const SILENCE =
   'data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQIAAACAgA=='
 
-const STORE = 'miolingo-audio'
+const STORE = `${language.storage}-audio`
 
 const player = new Audio()
 
@@ -150,7 +151,7 @@ export async function joinAudio(itemIds: string[]): Promise<Joined> {
 /** Spielt ein verbundenes Stück und zeigt es auf dem Sperrbildschirm an. */
 export function playJoined(piece: Promise<Joined>, about: { title: string; album: string }) {
   setAudioSession('playback')
-  if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({ ...about, artist: 'MioLingo' })
+  if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({ ...about, artist: language.name })
   return play(piece.then(({ url }) => url))
 }
 

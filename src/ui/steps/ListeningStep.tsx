@@ -6,6 +6,7 @@ import { useRecorder } from '../hooks'
 import { Listen, QuestionPreview } from './Listen'
 import { Question, QuestionList } from './Question'
 import { Transcript } from './Transcript'
+import { language } from '../../language'
 
 type Stage = 'first' | 'gist' | 'second' | 'details' | 'retell' | 'text'
 
@@ -43,11 +44,11 @@ function Retell({ scene, onNext }: { scene: Listening; onNext: () => void }) {
         <h1 ref={focusOnMount} tabIndex={-1}>
           Was wurde gesagt?
         </h1>
-        {scene.retellIn === 'de' ? (
+        {scene.retellTranslated ? (
           <p>Erzähl laut auf Deutsch, was du verstanden hast. Wenn du magst, nimm dich dabei auf.</p>
         ) : (
           <p>
-            Erzähl es laut auf Italienisch. Zwei oder drei einfache Sätze genügen, zum Beispiel mit <span lang="it">„Ho sentito che …“</span>. Was dir noch fehlt, sagst du auf Deutsch.
+            Erzähl es laut auf {language.language}. Zwei oder drei einfache Sätze genügen, zum Beispiel mit <span lang={language.code}>„{language.retell}“</span>. Was dir noch fehlt, sagst du auf Deutsch.
           </p>
         )}
       </div>

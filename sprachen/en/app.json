@@ -1,0 +1,11 @@
+{
+  "code": "en",
+  "name": "MyLingo",
+  "path": "/MioLingo/en/",
+  "storage": "mylingo",
+  "language": "Englisch",
+  "description": "Jeden Tag ein bisschen Englisch",
+  "color": "#0c4635",
+  "speech": "English",
+  "narrator": "rose"
+}

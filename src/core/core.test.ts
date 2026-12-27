@@ -1,7 +1,9 @@
 import { readFileSync } from 'node:fs'
+import { languages, packDir } from '../../tools/pack.mjs'
 import { describe, expect, it } from 'vitest'
 import { unitAudio, unitItems, units, unitScenes } from '../content'
-import { checkAnswer, tokens, needsArticle } from './answer'
+import { checkAnswer, needsArticle } from './answer'
+import { tokens } from './tokens'
 import { addDays, toDay, weekOf } from './dates'
 import { nearestIndex } from './flow'
 import { hint, isSilent, rate } from './pronunciation'
@@ -33,8 +35,9 @@ describe('dates', () => {
 })
 
 describe('Stile', () => {
-  it('verwenden nur Werte, die es gibt', () => {
-    const css = ['tokens', 'base', 'app'].map((f) => readFileSync(`src/styles/${f}.css`, 'utf8')).join('\n')
+  it.each(languages)('verwenden nur Werte, die es gibt (%s)', (language) => {
+    const files = [...['tokens', 'base', 'app'].map((f) => `src/styles/${f}.css`), `${packDir(language)}theme.css`]
+    const css = files.map((f) => readFileSync(f, 'utf8')).join('\n')
     const defined = new Set([...css.matchAll(/(--[\w-]+)\s*:/g)].map((m) => m[1]))
     expect([...css.matchAll(/var\((--[\w-]+)/g)].map((m) => m[1]).filter((name) => !defined.has(name))).toEqual([])
   })
@@ -59,7 +62,7 @@ describe('Bilder', () => {
 
 describe('needsArticle', () => {
   it('gilt nur für Wörter mit Artikel', () => {
-    const check = (it: string, kind = 'word') => needsArticle({ kind, it })
+    const check = (text: string, kind = 'word') => needsArticle({ kind, text })
     expect(['il conto', "l'acqua", 'lo zio', 'i genitori'].every((w) => check(w))).toBe(true)
     expect(['leggere', 'lunedì', 'un po\''].some((w) => check(w))).toBe(false)
     expect(check('Il pane è fresco.', 'sentence')).toBe(false)
@@ -67,7 +70,7 @@ describe('needsArticle', () => {
 })
 
 describe('mp3', () => {
-  const file = (id: string) => new Uint8Array(readFileSync(`public/audio/${id}.mp3`))
+  const file = (id: string) => new Uint8Array(readFileSync(`${packDir()}public/audio/${id}.mp3`))
 
   it('findet in jedem Clip nur Frames im erwarteten Format', () => {
     for (const id of units.flatMap(unitAudio)) {
@@ -95,11 +98,11 @@ describe('Paare-Sprint', () => {
     const rng = seeded(3)
     let board = startBoard(words, sprintDeck(words, progress, rng), rng)
     for (let i = 0; i < 60; i++) {
-      const ids = board.it.map((s) => s.item.id)
+      const ids = board.text.map((s) => s.item.id)
       expect(board.de.map((s) => s.item.id).toSorted()).toEqual(ids.toSorted())
-      expect(new Set(board.it.map((s) => s.item.it)).size).toBe(5)
-      expect(new Set(board.it.map((s) => s.item.de)).size).toBe(5)
-      board = solve(board, board.it.find((s) => !s.done)!.item.id)
+      expect(new Set(board.text.map((s) => s.item.text)).size).toBe(5)
+      expect(new Set(board.text.map((s) => s.item.de)).size).toBe(5)
+      board = solve(board, board.text.find((s) => !s.done)!.item.id)
       if (needsRefill(board)) board = refill(board, words, rng)
     }
     expect(board.solved).toBe(60)
@@ -109,13 +112,13 @@ describe('Paare-Sprint', () => {
     for (let seed = 0; seed < 40; seed++) {
       const rng = seeded(seed)
       let board = startBoard(words, sprintDeck(words, progress, rng), rng)
-      const first = board.it[0]!.item.id
-      const second = board.it[1]!.item.id
+      const first = board.text[0]!.item.id
+      const second = board.text[1]!.item.id
       board = solve(board, first)
       expect(needsRefill(board)).toBe(false)
       const place = board.de.findIndex((s) => s.item.id === first)
       board = refill(solve(board, second), words, rng)
-      if (board.it[0]!.item.id !== board.de[place]!.item.id) crossed++
+      if (board.text[0]!.item.id !== board.de[place]!.item.id) crossed++
     }
     expect(crossed).toBeGreaterThan(10)
     expect(crossed).toBeLessThan(30)
@@ -295,7 +298,7 @@ describe('buildSession', () => {
       for (const step of build(emptyProgress(), { kind: 'lesson', lessonId: lesson.id }).steps) {
         if (step.type !== 'tiles') continue
         const pool = step.tiles.map((t) => t.toLowerCase())
-        for (const token of tokens(step.item.it)) {
+        for (const token of tokens(step.item.text)) {
           const at = pool.indexOf(token.toLowerCase())
           expect(at, `${step.item.id}: ${token}`).toBeGreaterThanOrEqual(0)
           pool.splice(at, 1)

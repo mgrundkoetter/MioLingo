@@ -1,0 +1,4 @@
+- { voice: ruby, name: Ruby, en: "Hi, I'm Ruby! I live in London and I love football.", de: "Hallo, ich bin Ruby! Ich wohne in London und liebe Fußball." }
+- { voice: ben, name: Ben, en: "Hey, I'm Ben! I've got two dogs and I'm always late.", de: "Hey, ich bin Ben! Ich habe zwei Hunde und bin immer zu spät." }
+- { voice: khan, name: Mr Khan, en: "Hello, I'm Mr Khan. I teach maths and I play the guitar.", de: "Hallo, ich bin Herr Khan. Ich unterrichte Mathe und spiele Gitarre." }
+- { voice: rose, name: Oma Rose, en: "Hello, dear! I'm Rose, Ben's grandma. I tell the best stories.", de: "Hallo, mein Schatz! Ich bin Rose, Bens Oma. Ich erzähle die besten Geschichten." }

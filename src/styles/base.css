@@ -27,4 +27,4 @@ button:disabled { cursor: default; }
 }
 
 /* Die iPhone-Statusleiste zeigt weiße Schrift und braucht überall dunklen Grund. */
-body::before { content: ""; position: fixed; inset: 0 0 auto; z-index: var(--z-raised); height: env(safe-area-inset-top); background: var(--color-cobalt); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; z-index: var(--z-raised); height: env(safe-area-inset-top); background: var(--color-brand); }

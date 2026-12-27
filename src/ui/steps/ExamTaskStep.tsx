@@ -5,6 +5,7 @@ import { playRecording } from '../../platform/audio'
 import { focusOnMount, Lines, Recorder } from '../controls'
 import { useRecorder, useTapGuard } from '../hooks'
 import { Mixed } from '../RuleBody'
+import { language } from '../../language'
 
 type Props = { exam: Exam; skill: 'writing' | 'speaking'; onDone: (results: Record<string, boolean>) => void }
 
@@ -30,10 +31,10 @@ export function ExamTaskStep({ exam, skill, onDone }: Props) {
 
       {writing ? (
         <textarea
-          lang="it"
+          lang={language.code}
           rows={6}
           aria-label="Dein Text"
-          placeholder="Auf Italienisch"
+          placeholder={`Auf ${language.language}`}
           autoComplete="off"
           autoCorrect="off"
           spellCheck={false}

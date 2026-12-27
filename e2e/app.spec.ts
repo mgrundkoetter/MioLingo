@@ -1,70 +1,11 @@
-import { readdirSync, readFileSync } from 'node:fs'
+import { readFileSync } from 'node:fs'
 import { expect, test, type Locator, type Page } from '@playwright/test'
-import { parse } from 'yaml'
-import { tokens } from '../src/core/answer'
-import type { ExamSource, UnitSource } from '../src/content/schema'
+import { button, solver } from './solve'
+import { readContent } from '../tools/pack.mjs'
+import { tokens } from '../src/core/tokens'
+import type { ExamSource } from '../src/content/schema'
 
-const units = readdirSync('content/units').sort().map((f) => parse(readFileSync(`content/units/${f}`, 'utf8')) as UnitSource)
-const words = units.flatMap((u) => [...u.lessons, u.reading]).flatMap((l) => l.words)
-const sentences = units.flatMap((u) => u.lessons).flatMap((l) => l.sentences)
-
-const button = (page: Page, name: string) => page.getByRole('button', { name, exact: true })
-
-async function solvePairs(page: Page) {
-  for (const text of await page.locator('.column[lang=it] button').allTextContents()) {
-    await button(page, text).click()
-    const shown = await page.locator('.column:not([lang=it]) button').allTextContents()
-    await button(page, words.find((w) => w.it === text && shown.includes(w.de))!.de).click()
-  }
-  await button(page, 'Weiter').click()
-}
-
-async function solveTiles(page: Page) {
-  const pool = await page.locator('.pool button').allTextContents()
-  const lower = pool.map((t) => t.toLowerCase())
-  const prompt = page.locator('.prompt .phrase')
-  const german = (await prompt.count()) ? await prompt.textContent() : undefined
-  const [sentence] = sentences
-    .filter((s) => (german ? s.de === german : true) && tokens(s.it).every((t) => lower.includes(t.toLowerCase())))
-    .toSorted((a, b) => tokens(b.it).length - tokens(a.it).length)
-  if (!sentence) throw new Error(`Keine Lösung für ${german ?? pool.join(' ')}`)
-  for (const token of tokens(sentence.it)) {
-    await page.locator('.pool button:enabled').filter({ hasText: new RegExp(`^${token}$`, 'i') }).first().click()
-  }
-  await button(page, 'Prüfen').click()
-  await expect(page.getByRole('heading', { name: 'Richtig', exact: true })).toBeVisible()
-  await button(page, 'Weiter').click()
-}
-
-async function solveGap(page: Page) {
-  const german = await page.locator('.prompt p').last().textContent()
-  await button(page, sentences.find((s) => s.de === german)!.gap![0]!).click()
-  await button(page, 'Prüfen').click()
-  await button(page, 'Weiter').click()
-}
-
-/** Löst den aktuellen Schritt, liefert false nach dem Ende der Sitzung. */
-async function solveStep(page: Page) {
-  const heading = await page.locator('h1').textContent()
-  if (await button(page, 'Verstanden').count()) await button(page, 'Verstanden').click()
-  else if (heading === 'Neue Wörter') await button(page, 'Weiter').click()
-  else if (heading === 'Finde die Paare') await solvePairs(page)
-  else if (heading === 'Übersetze den Satz' || heading === 'Was hörst du?') await solveTiles(page)
-  else if (heading === 'Was fehlt?') await solveGap(page)
-  else if (heading === 'Hör zu und sprich nach') await button(page, 'Ging gut').click()
-  else if (heading === 'Sag es auf Italienisch') {
-    await button(page, 'Lösung zeigen').click()
-    await button(page, 'Ging gut').click()
-  } else if (heading === 'Schreib es auf Italienisch') {
-    const german = await page.locator('.prompt .phrase').textContent()
-    await page.getByLabel('Deine Antwort').fill([...words, ...sentences].find((i) => i.de === german)!.it)
-    await button(page, 'Prüfen').click()
-    await expect(page.getByRole('heading', { name: 'Richtig', exact: true })).toBeVisible()
-    await button(page, 'Weiter').click()
-  } else if (await button(page, 'Gleich zur Regel').count()) await button(page, 'Gleich zur Regel').click()
-  else return false
-  return true
-}
+const { units, words, sentences, solvePairs, solveStep } = solver('it')
 
 const stored = {
   version: 1,
@@ -232,7 +173,7 @@ test('Backup sichern, löschen und laden', async ({ page }) => {
 test('fremde Datei wird als Backup abgelehnt', async ({ page }) => {
   await page.goto('#/einstellungen')
   await page.getByLabel('Backup laden').setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{}') })
-  await expect(page.getByText('kein MioLingo-Backup')).toBeVisible()
+  await expect(page.getByText('kein Backup dieser App')).toBeVisible()
 })
 
 /** So viele Figuren stellen sich auf der Startseite vor. */
@@ -336,7 +277,7 @@ test('Bewertung der Aussprache mit Anzeige während der Wartezeit', async ({ pag
   await page.goto('')
   await button(page, 'Sitzung starten').click()
   while ((await page.locator('h1').textContent()) !== 'Hör zu und sprich nach') await solveStep(page)
-  const [first] = tokens((await page.locator('.prompt .italian').textContent())!)
+  const [first] = tokens((await page.locator('.prompt .foreign').textContent())!)
 
   const top = async () => (await page.locator('.mic').boundingBox())!.y
   const before = await top()
@@ -459,7 +400,7 @@ test('Hörverstehen: zweimal hören, wiedergeben, nachlesen', async ({ page }) =
 
   await expect(page.getByText(setting)).toBeVisible()
   await expect(button(page, 'Zur Frage')).toBeDisabled()
-  await expect(page.getByText(lines[0]!.it)).toHaveCount(0)
+  await expect(page.getByText(lines[0]!.text)).toHaveCount(0)
   expect((await page.getByLabel('Fortschritt beim Hören').boundingBox())!.height).toBeLessThan(20)
   await button(page, 'Anhören').click()
   await button(page, 'Zur Frage').click()
@@ -558,13 +499,13 @@ test('frei erzählen, sich anhören und das Beispiel vergleichen', async ({ page
   const { cues, lines } = units.find((u) => u.id === 'weekend')!.tell!
 
   await button(page, 'Satzanfänge zeigen').click()
-  await expect(page.getByText(cues[0]!.it)).toBeVisible()
+  await expect(page.getByText(cues[0]!.text)).toBeVisible()
   await button(page, 'Aufnehmen').click()
   await expect(button(page, 'Beispiel anhören')).toBeDisabled()
   await button(page, 'Aufnahme beenden').click()
   await expect(button(page, 'Meine Aufnahme')).toBeVisible()
   await button(page, 'Beispiel anhören').click()
-  await expect(page.getByText(lines[0]!.it)).toBeVisible()
+  await expect(page.getByText(lines[0]!.text)).toBeVisible()
   await button(page, 'Fertig').click()
   await expect(page.getByText('frei auf Italienisch erzählt')).toBeVisible()
   await button(page, 'Fertig').click()
@@ -632,7 +573,7 @@ test('Paare-Sprint mit Nachschub, Abzug, Ende und Rekord', async ({ page }) => {
   const german = page.locator('.column[lang=de] button:enabled')
   const partner = async (it: string) => {
     const shown = await german.allTextContents()
-    return words.find((w) => w.it === it && shown.includes(w.de))!.de
+    return words.find((w) => w.text === it && shown.includes(w.de))!.de
   }
   for (let i = 1; i <= 4; i++) {
     const it = (await italian.first().textContent())!
@@ -767,7 +708,7 @@ test('Lesetext führt Wörter ein und fragt nach dem Inhalt', async ({ page }) =
     await solvePairs(page)
   }
   const { lines, questions } = units.find((u) => u.id === 'al-bar')!.reading
-  await expect(page.getByText(lines[0]!.it)).toBeVisible()
+  await expect(page.getByText(lines[0]!.text)).toBeVisible()
   await expect(page.getByText(lines[0]!.de)).toHaveCount(0)
   await button(page, 'Wort für Wort').click()
   await expect(page.locator('.word-by-word')).toHaveCount(lines.length)
@@ -812,7 +753,7 @@ const trackAudio = (page: Page) =>
     }
   })
 
-const exam = (parse(readFileSync('content/exams.yaml', 'utf8')) as ExamSource[])[0]!
+const exam = (readContent('exams.yaml') as ExamSource[])[0]!
 const firstStage = {
   ...stored,
   cards: {},
@@ -836,7 +777,7 @@ async function solveExam(page: Page, byEar: boolean) {
     }
     await button(page, 'Anhören').click()
     await expect(page.locator('html')).toHaveAttribute('data-clip', /\.s\d+/)
-    await page.getByLabel('Deine Antwort').fill(items.get((await page.locator('html').getAttribute('data-clip'))!)!.it)
+    await page.getByLabel('Deine Antwort').fill(items.get((await page.locator('html').getAttribute('data-clip'))!)!.text)
     await button(page, 'Prüfen').click()
     await button(page, 'Weiter').click()
   }

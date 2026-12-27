@@ -2,11 +2,12 @@ import { unitScenes, type Scene, type Unit } from '../content'
 import { CELLS, laidCells } from '../core/picture'
 import type { Progress } from '../core/progress'
 import { openScenes, type SessionMode } from '../core/session'
-import { LessonTile } from './Maiolica'
+import { LessonTile } from './Tile'
 import { Picture, PictureTitle } from './Picture'
 import { RuleBody } from './RuleBody'
 import { BackLink } from './controls'
 import { SCENE_NAMES } from './sceneNames'
+import { language } from '../language'
 
 type Props = { unit: Unit; progress: Progress; onStart: (mode: SessionMode) => void }
 
@@ -52,8 +53,8 @@ export function UnitView({ unit, progress, onStart }: Props) {
                   <span>
                     <span className="strong">Lektion {lesson.number}</span>
                     {done && <span className="small"> geschafft</span>}
-                    <span className="italian" lang="it">
-                      {lesson.words.map((w) => w.it).join(', ')}
+                    <span className="foreign" lang={language.code}>
+                      {lesson.words.map((w) => w.text).join(', ')}
                     </span>
                   </span>
                 </button>

@@ -2,6 +2,7 @@ import { useState } from 'react'
 import type { Item } from '../../content'
 import { checkAnswer, needsArticle, type Verdict } from '../../core/answer'
 import { Player } from '../controls'
+import { language } from '../../language'
 
 type Props = { item: Item; prompt: 'text' | 'audio'; checked: boolean; onCheck: (verdict: Verdict) => void }
 
@@ -13,18 +14,18 @@ export function TypeStep({ item, prompt, checked, onCheck }: Props) {
       className="step"
       onSubmit={(e) => {
         e.preventDefault()
-        if (text.trim() && !checked) onCheck(checkAnswer(text, prompt === 'text' ? [item.it, ...item.alt] : [item.it]))
+        if (text.trim() && !checked) onCheck(checkAnswer(text, prompt === 'text' ? [item.text, ...item.alt] : [item.text]))
       }}
     >
-      <h1>{prompt === 'audio' ? 'Schreib, was du hörst' : 'Schreib es auf Italienisch'}</h1>
+      <h1>{prompt === 'audio' ? 'Schreib, was du hörst' : `Schreib es auf ${language.language}`}</h1>
       <div className="prompt">
         {prompt === 'audio' ? <Player itemId={item.id} autoPlay large /> : <p className="phrase">{item.de}</p>}
       </div>
       <input
         type="text"
-        lang="it"
+        lang={language.code}
         aria-label="Deine Antwort"
-        placeholder={prompt === 'text' && needsArticle(item) ? 'Mit Artikel' : 'Auf Italienisch'}
+        placeholder={prompt === 'text' && needsArticle(item) ? 'Mit Artikel' : `Auf ${language.language}`}
         autoCapitalize="off"
         autoComplete="off"
         autoCorrect="off"

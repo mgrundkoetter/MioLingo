@@ -1,8 +1,9 @@
+import { language } from '../language'
 import { setAudioSession } from './audio'
 
 export const canRecord = () => !!navigator.mediaDevices?.getUserMedia && 'MediaRecorder' in window
 
-const KEY = 'miolingo.mikrofon'
+const KEY = `${language.storage}.mikrofon`
 
 /** Bleibt das Mikrofon zwischen den Aufnahmen einer Sitzung an, fragt iOS nicht jedes Mal neu. */
 export const isMicKept = () => localStorage.getItem(KEY) === 'an'
