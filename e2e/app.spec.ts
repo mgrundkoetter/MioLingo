@@ -903,3 +903,15 @@ test('Figuren stellen sich vor und bewegen beim Sprechen den Mund', async ({ pag
   await expect(page.locator('.said .giulia.talking')).toHaveCount(1)
   await expect(page.locator('.mine .figure')).toHaveCount(0)
 })
+
+for (const width of [320, 375, 393]) {
+  test(`Startseite bleibt bei ${width} Punkten Breite im Rahmen`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 700 })
+    await page.clock.setFixedTime(new Date('2026-12-27T09:00:00'))
+    await page.goto('./')
+    const right = async (target: Locator) => (await target.boundingBox())!.x + (await target.boundingBox())!.width
+    expect(await right(button(page, 'Sitzung starten'))).toBeLessThanOrEqual(width - 16)
+    expect(await right(page.locator('.face'))).toBeLessThanOrEqual(width - 16)
+    expect(await page.locator('h1').evaluate((h) => h.scrollWidth <= h.clientWidth && h.clientHeight < 60)).toBe(true)
+  })
+}

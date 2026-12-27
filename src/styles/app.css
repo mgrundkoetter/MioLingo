@@ -28,6 +28,7 @@
   margin-inline: calc(-1 * var(--space-md));
   padding: calc(env(safe-area-inset-top) + var(--space-xs)) var(--space-md) var(--space-lg);
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-lg);
   background: var(--color-cobalt);
   color: var(--color-paper);
@@ -119,6 +120,10 @@
 .figure { display: block; width: 100%; border-radius: var(--radius-control); --skin: var(--color-skin); }
 .told { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-md); }
 .told > :first-child { flex: 1; min-width: 0; }
+
+/* „Buongiorno!“ passt auf jedem iPhone neben die Figur. */
+.told .display { font-size: clamp(2rem, (100vw - 132px) / 5.9, var(--text-3xl)); }
+
 .told > .figure, .face { flex: none; width: 84px; }
 .introduction span { display: block; }
 .introduction .small { margin-top: var(--space-2xs); }

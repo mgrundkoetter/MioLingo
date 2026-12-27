@@ -7362,5 +7362,21 @@
  "exam-4.speaking-3": {
   "text": "Però mi piacerebbe avere un giardino.",
   "voice": "marco"
+ },
+ "figure.marco": {
+  "text": "Ciao, sono Marco! Abito a Torino e mi piace cucinare.",
+  "voice": "marco"
+ },
+ "figure.giulia": {
+  "text": "Ciao, sono Giulia! Lavoro in ufficio e il sabato vado al mare.",
+  "voice": "giulia"
+ },
+ "figure.sofia": {
+  "text": "Ciao, sono Sofia! Studio a Firenze e lavoro in un albergo.",
+  "voice": "sofia"
+ },
+ "figure.leo": {
+  "text": "Ciao, sono Leo! Marco è mio zio e ho dieci anni.",
+  "voice": "leo"
  }
 }
