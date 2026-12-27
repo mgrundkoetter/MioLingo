@@ -28,7 +28,7 @@ Tippe auf „Sitzung starten“, den Rest stellt die App zusammen. Zuerst kommen
 
 ## Deine Bilder
 
-Zu jeder Einheit gehört ein Bild aus Italien, zum Beispiel das Kolosseum, die Amalfiküste oder Sizilien. Jede Lektion deckt vier Fliesen davon auf. Mit Dialog und Geschichte wird das Bild fertig.
+Zu jeder Einheit gehört ein Bild aus Italien, zum Beispiel das Kolosseum, die Amalfiküste oder Sizilien. Jede Lektion und jede Übung unter „Anwenden“ deckt Fliesen davon auf. Fertig ist es erst, wenn du alles geschafft hast.
 
 <p>
   <img src="docs/bild.png" width="24%" alt="Einheit „Familie“, vom Bild mit bunten Häusern sind 18 von 24 Fliesen aufgedeckt">

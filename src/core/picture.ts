@@ -1,22 +1,21 @@
-import { unitScenes, type Scene, type Unit } from '../content'
+import { unitScenes, type Unit } from '../content'
 import type { Progress } from './progress'
 
 /** Jedes Bild besteht aus 6 x 4 Fliesen. */
 export const COLUMNS = 6
 export const CELLS = 24
 
-/** Fliesen je Lektion. Den Rest teilen sich Dialog, Geschichte und Sprechaufgabe, Hörstück und Rollenspiel legen keine. */
-const PER_LESSON = 4
-
-const PAINTING: Scene['kind'][] = ['dialog', 'story', 'tell']
-
-/** Zu jeder Fliese die Übung, die sie legt. Der Siebenerschritt verteilt sie über die ganze Fläche. */
+/**
+ * Zu jeder Fliese die Übung, die sie legt. Jede Szene legt eine, den Rest teilen sich die Lektionen,
+ * so ist das Bild erst mit der letzten Übung fertig. Der Siebenerschritt verteilt sie über die ganze Fläche.
+ */
 export function cellOwners(unit: Unit): string[] {
-  const scenes = unitScenes(unit).filter((s) => PAINTING.includes(s.kind))
+  const scenes = unitScenes(unit)
+  const byLessons = CELLS - scenes.length
+  const perLesson = Math.ceil(byLessons / unit.lessons.length)
   const owners: string[] = []
   for (let i = 0; i < CELLS; i++) {
-    const lesson = unit.lessons[Math.floor(i / PER_LESSON)]
-    owners[(i * 7) % CELLS] = lesson?.id ?? scenes[i % scenes.length]!.id
+    owners[(i * 7) % CELLS] = i < byLessons ? unit.lessons[Math.floor(i / perLesson)]!.id : scenes[i - byLessons]!.id
   }
   return owners
 }

@@ -28,7 +28,7 @@ export function UnitView({ unit, progress, onStart }: Props) {
       </header>
       <section className="bleed">
         <Picture unit={unit} progress={progress} />
-        {laid < CELLS ? <p className="small">{laid} von {CELLS} Fliesen. Jede Lektion legt vier, den Rest ergeben die Übungen unter „Anwenden“.</p> : <PictureTitle unit={unit} progress={progress} />}
+        {laid < CELLS ? <p className="small">{laid} von {CELLS} Fliesen. Fertig ist das Bild, wenn du alle Lektionen und alle Übungen unter „Anwenden“ geschafft hast.</p> : <PictureTitle unit={unit} progress={progress} />}
       </section>
 
       {!complete && (
