@@ -3,6 +3,7 @@ import type { Tell } from '../../content'
 import { playRecording, playSequence, stopAudio } from '../../platform/audio'
 import { Lines, Recorder, SoundError } from '../controls'
 import { useRecorder, useTapGuard } from '../hooks'
+import { language } from '../../language'
 
 /** Frei erzählen, sich anhören und danach eine Beispielantwort vergleichen. */
 export function TellStep({ scene, onDone }: { scene: Tell; onDone: () => void }) {
@@ -26,8 +27,8 @@ export function TellStep({ scene, onDone }: { scene: Tell; onDone: () => void })
           <li key={cue.de}>
             {cue.de}
             {help && (
-              <span className="italian" lang="it">
-                {cue.it}
+              <span className="foreign" lang={language.code}>
+                {cue.text}
               </span>
             )}
           </li>

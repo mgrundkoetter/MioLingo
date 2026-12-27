@@ -1,13 +1,14 @@
 import { z } from 'zod'
+import { LOOKS } from '#sprache/looks'
 
 const id = z.string().regex(/^[a-z0-9-]+$/)
 const text = z.string().trim().min(1)
 
-const word = z.strictObject({ id, it: text, de: text })
+const word = z.strictObject({ id, text, de: text })
 
 const sentence = z.strictObject({
   id,
-  it: text,
+  text,
   de: text,
 
   /** Weitere richtige Antworten. */
@@ -27,7 +28,7 @@ const rule = z.strictObject({
   id,
   title: text,
   text: z.array(text).min(1).max(3),
-  examples: z.array(z.strictObject({ it: text, de: text })).min(2),
+  examples: z.array(z.strictObject({ text, de: text })).min(2),
 
   /** Merkhilfe oder häufige Falle. */
   note: text.optional(),
@@ -45,17 +46,17 @@ const lesson = z.strictObject({
   sentences: z.array(sentence).min(1),
 })
 
-const voice = z.enum(['marco', 'giulia', 'sofia', 'leo'])
+const voice = z.enum(Object.keys(LOOKS))
 
 /** Das Gegenüber spricht, oder man wählt die eigene Antwort. Die erste Option ist richtig. */
 const turn = z.union([
-  z.strictObject({ it: text, de: text }),
+  z.strictObject({ text, de: text }),
   z.strictObject({ de: text, options: z.array(text).length(3), why: text }),
 ])
 
 const dialog = z.strictObject({ title: text, setting: text, partner: voice, turns: z.array(turn).min(4) })
 
-const line = z.strictObject({ it: text, de: text, voice: voice.optional() })
+const line = z.strictObject({ text, de: text, voice: voice.optional() })
 
 const story = z.strictObject({ title: text, lines: z.array(line).min(5), questions: z.array(question).min(2) })
 
@@ -87,8 +88,8 @@ const tell = z.strictObject({
   title: text,
   task: text,
   voice,
-  cues: z.array(z.strictObject({ de: text, it: text })).min(2),
-  lines: z.array(z.strictObject({ it: text, de: text })).min(2),
+  cues: z.array(z.strictObject({ de: text, text })).min(2),
+  lines: z.array(z.strictObject({ text, de: text })).min(2),
 })
 
 export const unitSchema = z.strictObject({
@@ -99,8 +100,8 @@ export const unitSchema = z.strictObject({
   /** 1 Auffrischen, 2 Alltag, 3 Erzählen, 4 Vertiefen */
   stage: z.number().int().min(1),
 
-  /** Bildtitel, das Bild liegt unter content/pictures. */
-  picture: z.strictObject({ it: text, de: text }),
+  /** Bildtitel, das Bild liegt unter pictures. */
+  picture: z.strictObject({ text, de: text }),
   lessons: z.array(lesson).min(1),
   dialog,
   story,
@@ -110,7 +111,7 @@ export const unitSchema = z.strictObject({
   /** Pflicht ab Stufe 3 */
   tell: tell.optional(),
 
-  /** Wort für Wort übersetzt, je Zeile mit gleich vielen Wörtern wie im Italienischen */
+  /** Wort für Wort übersetzt, je Zeile mit gleich vielen Wörtern wie im Original */
   literal: z.strictObject({ dialog: z.array(text), story: z.array(text), listening: z.array(text), reading: z.array(text) }),
 })
 
@@ -127,7 +128,7 @@ export const examSchema = z.strictObject({
 export type ExamSource = z.infer<typeof examSchema>
 
 /** Stellt eine der wiederkehrenden Figuren vor. */
-export const figureSchema = z.strictObject({ voice, name: text, it: text, de: text })
+export const figureSchema = z.strictObject({ voice, name: text, text, de: text })
 
 export type Voice = z.infer<typeof voice>
 export type UnitSource = z.infer<typeof unitSchema>

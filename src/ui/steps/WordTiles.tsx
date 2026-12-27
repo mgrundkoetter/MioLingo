@@ -1,6 +1,7 @@
 import { useLayoutEffect, useRef, useState, type PointerEvent } from 'react'
-import { tokens } from '../../core/answer'
+import { tokens } from '../../core/tokens'
 import { nearestIndex } from '../../core/flow'
+import { language } from '../../language'
 
 type Props = { tiles: string[]; solution: string; chosen: number[]; disabled: boolean; onChange: (chosen: number[]) => void }
 
@@ -116,7 +117,7 @@ export function WordTiles({ tiles, solution, chosen, disabled, onChange }: Props
       <div className="answer">
         <Spacer words={tiles} />
         <Spacer words={tokens(solution)} />
-        <div className="words" lang="it" role="group" aria-label="Deine Antwort" ref={answer}>
+        <div className="words" lang={language.code} role="group" aria-label="Deine Antwort" ref={answer}>
           {chosen.map((tile, i) => (
             <button
               key={tile}
@@ -141,7 +142,7 @@ export function WordTiles({ tiles, solution, chosen, disabled, onChange }: Props
         </div>
       </div>
 
-      <div className="pool words" lang="it" role="group" aria-label="Wörter zur Auswahl" ref={pool}>
+      <div className="pool words" lang={language.code} role="group" aria-label="Wörter zur Auswahl" ref={pool}>
         {tiles.map((tile, i) => (
           <button
             key={i}

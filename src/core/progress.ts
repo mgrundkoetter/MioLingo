@@ -24,6 +24,12 @@ export const emptyProgress = (): Progress => ({ version: 1, cards: {}, lessons: 
 
 export const parseProgress = (json: string): Progress => progressSchema.parse(JSON.parse(json))
 
+/** Ein Backup einer anderen Sprache enthält nur unbekannte Inhalte. */
+export function belongsTo(units: Unit[], { cards, lessons }: Progress) {
+  const ids = [...Object.keys(cards), ...Object.keys(lessons)]
+  return !ids.length || ids.some((id) => units.some((u) => id.startsWith(`${u.id}.`) || id.startsWith(`${u.id}/`)))
+}
+
 export const grade = (progress: Progress, itemId: string, correct: boolean, today: Day): Progress => ({
   ...progress,
   cards: { ...progress.cards, [itemId]: review(progress.cards[itemId], correct, today) },

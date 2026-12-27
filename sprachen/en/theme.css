@@ -1,0 +1,17 @@
+@import "@fontsource-variable/cabin";
+
+/* Viktorianische Bodenfliesen: Flaschengrün, Senf und Creme. Die Cabin ist an die Schrift der Londoner U-Bahn angelehnt. */
+:root {
+  --color-paper-2: oklch(95% 0.018 150);
+  --color-paper-3: oklch(89% 0.032 155);
+  --color-rule: oklch(81% 0.04 158);
+  --color-ink: oklch(26% 0.045 170);
+  --color-muted: oklch(44% 0.035 168);
+  --color-brand: oklch(36% 0.075 168);
+  --color-brand-deep: oklch(29% 0.06 168);
+  --color-sky: oklch(79% 0.065 195);
+  --color-accent: oklch(83% 0.145 78);
+  --color-accent-deep: oklch(75% 0.15 70);
+
+  --font-foreign: "Cabin Variable", "Gill Sans", "Trebuchet MS", sans-serif;
+}

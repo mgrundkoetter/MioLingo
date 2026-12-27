@@ -2,13 +2,14 @@
 # requires-python = ">=3.10,<3.14"
 # dependencies = ["mlx-audio", "mlx-whisper", "soundfile"]
 # ///
-"""Records missing or outdated clips into public/audio and removes orphans.
+"""Records missing or outdated clips into the language pack and removes orphans.
 
 Needs a Mac with Apple Silicon. Every take is transcribed, and takes that do
 not match their text are repeated. Pass clip ids to record them again.
 """
 
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -21,14 +22,15 @@ from mlx_audio.tts.utils import load_model
 from listen import plain, transcribe
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
-OUT = ROOT / "public/audio"
-MANIFEST = ROOT / "content/audio.json"
+PACK = HERE.parents[1] / "sprachen" / os.environ.get("SPRACHE", "it")
+APP = json.loads((PACK / "app.json").read_text())
+OUT = PACK / "public/audio"
+MANIFEST = PACK / "audio.json"
 MODEL = "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit"
 TAKES = 5
 
 # Die Stimmen sind mit Qwen3-TTS VoiceDesign entworfen, nicht aufgenommen.
-VOICES = json.loads((HERE / "voices/voices.json").read_text())
+VOICES = json.loads((PACK / "voices/voices.json").read_text())
 
 
 def encode(wav: Path, mp3: Path) -> None:
@@ -45,8 +47,8 @@ def record(model, clip: dict, mp3: Path) -> None:
     # Der Punkt gibt Einzelwörtern ein sauberes Ende.
     text = clip["text"] if clip["text"][-1] in ".!?" else f"{clip['text']}."
     chunks = model.generate(
-        text=text, lang_code="Italian", max_tokens=400,
-        ref_audio=str(HERE / f"voices/{clip['voice']}.wav"), ref_text=VOICES[clip["voice"]])
+        text=text, lang_code=APP["speech"], max_tokens=400,
+        ref_audio=str(PACK / f"voices/{clip['voice']}.wav"), ref_text=VOICES[clip["voice"]])
     audio = numpy.concatenate([numpy.array(c.audio) for c in chunks])
     with tempfile.NamedTemporaryFile(suffix=".wav") as wav:
         soundfile.write(wav.name, audio, model.sample_rate)

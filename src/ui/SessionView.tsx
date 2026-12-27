@@ -23,6 +23,7 @@ import { StoryStep } from './steps/StoryStep'
 import { TellStep } from './steps/TellStep'
 import { TilesStep } from './steps/TilesStep'
 import { TypeStep } from './steps/TypeStep'
+import { language } from '../language'
 
 type Props = {
   session: Session
@@ -34,11 +35,9 @@ type Props = {
   onFinish: (run: Run) => void
 }
 
-const PRAISE = ['Esatto!', 'Perfetto!', 'Giusto!', 'Ottimo!', 'Benissimo!']
-
 const HINTS: Record<Verdict, string> = {
   correct: 'Richtig',
-  accent: 'Richtig, achte auf Akzente und Apostrophe',
+  accent: language.nearly,
   wrong: 'Noch nicht ganz',
 }
 
@@ -138,13 +137,13 @@ export function SessionView({ session, onGrade, onExercisesDone, onQuit, onFinis
       {verdict && 'item' in step && (
         <section className={`feedback ${verdict === 'wrong' ? 'wrong' : 'right'}`} aria-live="polite">
           {verdict !== 'wrong' && (
-            <p className="praise" lang="it">
-              {PRAISE[turn % PRAISE.length]}
+            <p className="praise" lang={language.code}>
+              {language.praise[turn % language.praise.length]}
             </p>
           )}
           <h2>{HINTS[verdict]}</h2>
-          <p className="phrase italian" lang="it">
-            {step.item.it}
+          <p className="phrase foreign" lang={language.code}>
+            {step.item.text}
           </p>
           <p>{step.item.de}</p>
           {step.item.why && (step.type === 'gap' || verdict === 'wrong') && (

@@ -4,6 +4,7 @@ import { playAudio, playRecording, playSequence } from '../platform/audio'
 import { canRecord } from '../platform/recorder'
 import type { useRecorder } from './hooks'
 import { LineText } from './LineText'
+import { language } from '../language'
 
 export const BackLink = () => (
   <nav className="topbar">
@@ -40,7 +41,7 @@ export const focusOnMount = (element: HTMLElement | null) => element?.focus({ pr
 
 type LinesProps = { lines: Line[]; disabled?: boolean; autoPlay?: boolean; literally?: boolean; translated?: boolean }
 
-/** Italienische Sätze mit Übersetzung, ein Tipp spielt sie ab. */
+/** Sätze mit Übersetzung, ein Tipp spielt sie ab. */
 export function Lines({ lines, disabled, autoPlay = false, literally, translated }: LinesProps) {
   const [failed, setFailed] = useState(false)
 
@@ -66,13 +67,13 @@ export function Lines({ lines, disabled, autoPlay = false, literally, translated
   )
 }
 
-/** Text zum Lesen, umschaltbar auf Wort für Wort. Ohne `translated` steht zuerst nur das Italienische da. */
+/** Text zum Lesen, umschaltbar auf Wort für Wort. Ohne `translated` steht zuerst nur das Original da. */
 export function ReadableLines({ lines, translated = true }: { lines: Line[]; translated?: boolean }) {
   const [literally, setLiterally] = useState(false)
   return (
     <div>
       <button className="link" onClick={() => setLiterally(!literally)}>
-        {literally ? (translated ? 'Ganze Sätze' : 'Nur Italienisch') : 'Wort für Wort'}
+        {literally ? (translated ? 'Ganze Sätze' : `Nur ${language.language}`) : 'Wort für Wort'}
       </button>
       <Lines lines={lines} literally={literally} translated={translated} />
     </div>

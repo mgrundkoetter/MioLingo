@@ -1,0 +1,17 @@
+@import "@fontsource-variable/bodoni-moda/opsz.css";
+
+/* Majolika: Glasur, Kobalt und Zitrone */
+:root {
+  --color-paper-2: oklch(95% 0.02 255);
+  --color-paper-3: oklch(90% 0.035 255);
+  --color-rule: oklch(83% 0.045 257);
+  --color-ink: oklch(27% 0.09 264);
+  --color-muted: oklch(45% 0.055 262);
+  --color-brand: oklch(39% 0.16 264);
+  --color-brand-deep: oklch(32% 0.14 264);
+  --color-sky: oklch(78% 0.09 248);
+  --color-accent: oklch(87% 0.165 93);
+  --color-accent-deep: oklch(80% 0.165 85);
+
+  --font-foreign: "Bodoni Moda Variable", "Bodoni 72", Didot, serif;
+}

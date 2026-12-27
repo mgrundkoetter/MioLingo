@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { figures, units, type Unit } from '../content'
+import { exams, figures, units, type Unit } from '../content'
 import { addDays, dayNumber, type Day } from '../core/dates'
 import { CELLS, laidCells } from '../core/picture'
 import { isExamOpen } from '../core/exam'
@@ -11,10 +11,11 @@ import { needsInstall } from '../platform/install'
 import { playAudio } from '../platform/audio'
 import { Figure } from './Figure'
 import { useClip } from './hooks'
-import { Frieze } from './Maiolica'
+import { Frieze } from './Tile'
 import { Picture } from './Picture'
 import { SCENE_NAMES } from './sceneNames'
 import { Week, WordProgress } from './Stats'
+import { language } from '../language'
 
 type Props = {
   progress: Progress
@@ -25,13 +26,13 @@ type Props = {
 
 function greeting() {
   const hour = new Date().getHours()
-  return hour >= 5 && hour < 17 ? 'Buongiorno!' : 'Buonasera!'
+  return hour >= 5 && hour < 17 ? language.greeting.day : language.greeting.evening
 }
 
 function message(progress: Progress, today: Day) {
   const days = streak(progress.days, today)
   if (progress.days.includes(today)) return 'Für heute geschafft.'
-  if (!progress.days.length) return 'Mit jeder Lektion legst du neue Fliesen. So entstehen nach und nach Bilder aus Italien.'
+  if (!progress.days.length) return language.promise
   if (days >= 2 && progress.days.includes(addDays(today, -1))) return `Du bist seit ${days} Tagen dran. Heute wieder?`
   return 'Schön, dass du wieder da bist.'
 }
@@ -49,13 +50,13 @@ function Welcome({ progress, today }: { progress: Progress; today: Day }) {
   return (
     <div className="told">
       <div>
-        <h1 className="display" lang="it">
+        <h1 className="display" lang={language.code}>
           {greeting()}
         </h1>
         {introduced ? (
           <p className="introduction" aria-live="polite">
-            <span className="italian" lang="it">
-              {figure.it}
+            <span className="foreign" lang={language.code}>
+              {figure.text}
             </span>
             <span className="small">{figure.de}</span>
           </p>
@@ -75,7 +76,7 @@ function dueText(due: number) {
   return due === 1 ? '1 Wiederholung fällig' : `${due} Wiederholungen fällig`
 }
 
-const STAGES = ['Stufe 1, Auffrischen', 'Stufe 2, Alltag', 'Stufe 3, Erzählen', 'Stufe 4, Vertiefen']
+const stageName = (stage: number) => `Stufe ${stage}, ${language.stages[stage - 1]}`
 
 const Wall = ({ units, progress }: { units: Unit[]; progress: Progress }) => (
   <ul className="wall">
@@ -103,6 +104,7 @@ type StageProps = { stage: number; progress: Progress; onStart: Props['onStart']
 function ExamNote({ stage, progress, onStart }: StageProps) {
   const open = isExamOpen(units, stage, progress)
   const passed = progress.exams?.[stage]
+  if (!exams.some((e) => e.stage === stage)) return null
   const text = passed
     ? `Geschafft am ${germanDay(passed)}. Du kannst ihn jederzeit wiederholen.`
     : open
@@ -125,7 +127,7 @@ function ExamNote({ stage, progress, onStart }: StageProps) {
 }
 
 /** Ein offener Test steht weiter oben auf der Seite, damit man ihn findet. */
-const isExamDue = (stage: number, progress: Progress) => isExamOpen(units, stage, progress) && !progress.exams?.[stage]
+const isExamDue = (stage: number, progress: Progress) => exams.some((e) => e.stage === stage) && isExamOpen(units, stage, progress) && !progress.exams?.[stage]
 
 const Stage = ({ stage, progress, onStart }: StageProps) => (
   <div className="stage">
@@ -149,7 +151,7 @@ export function HomeView({ progress, today, onStart, onSprint }: Props) {
     <main className="page">
       <section className="hero">
         <header className="topbar">
-          <span className="wordmark">MioLingo</span>
+          <span className="wordmark">{language.name}</span>
           <a className="icon" href="#/einstellungen" aria-label="Einstellungen">
             <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
               <path d="M4 7h9M19 7h1M4 17h1M11 17h9" />
@@ -168,17 +170,17 @@ export function HomeView({ progress, today, onStart, onSprint }: Props) {
               <p className="strong">
                 {nextUnit.title}, {lesson ? `Lektion ${lesson.number}` : SCENE_NAMES.reading}
               </p>
-              <p className="italian" lang="it">
+              <p className="foreign" lang={language.code}>
                 {next.words
                   .slice(0, 5)
-                  .map((w) => w.it)
+                  .map((w) => w.text)
                   .join(', ')}
               </p>
             </div>
           </div>
         )}
 
-        <button className="btn lemon" onClick={() => onStart({ kind: 'daily' })}>
+        <button className="btn accent" onClick={() => onStart({ kind: 'daily' })}>
           {progress.days.includes(today) ? 'Noch eine Sitzung' : 'Sitzung starten'}
         </button>
         {started && (
@@ -233,11 +235,11 @@ export function HomeView({ progress, today, onStart, onSprint }: Props) {
 
       <section>
         <h2>Deine Bilder</h2>
-        <p className="small">{STAGES[stage - 1]}</p>
+        <p className="small">{stageName(stage)}</p>
         <Stage stage={stage} progress={progress} onStart={onStart} />
         {otherStages.map((s) => (
           <details key={s}>
-            <summary>{STAGES[s - 1]}</summary>
+            <summary>{stageName(s)}</summary>
             <Stage stage={s} progress={progress} onStart={onStart} />
           </details>
         ))}

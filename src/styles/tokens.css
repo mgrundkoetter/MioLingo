@@ -1,18 +1,8 @@
 :root {
   color-scheme: light;
 
-  /* Farben: Glasur, Kobalt, Zitrone, Blatt, Koralle */
+  /* Grundfarben, gefärbte Töne und Schrift stehen in der theme.css der Sprache. */
   --color-paper: oklch(98.5% 0.006 95);
-  --color-paper-2: oklch(95% 0.02 255);
-  --color-paper-3: oklch(90% 0.035 255);
-  --color-rule: oklch(83% 0.045 257);
-  --color-ink: oklch(27% 0.09 264);
-  --color-muted: oklch(45% 0.055 262);
-  --color-cobalt: oklch(39% 0.16 264);
-  --color-cobalt-deep: oklch(32% 0.14 264);
-  --color-sky: oklch(78% 0.09 248);
-  --color-lemon: oklch(87% 0.165 93);
-  --color-lemon-deep: oklch(80% 0.165 85);
   --color-leaf: oklch(50% 0.11 152);
   --color-leaf-pale: oklch(94% 0.045 150);
   --color-coral: oklch(64% 0.17 34);
@@ -24,14 +14,15 @@
   /* Haut und Haare der Figuren */
   --color-skin: oklch(80% 0.075 58);
   --color-skin-light: oklch(87% 0.05 62);
-  --color-skin-shade: oklch(71% 0.09 52);
+  --color-skin-tan: oklch(71% 0.09 58);
+  --color-skin-deep: oklch(52% 0.085 48);
   --color-hair-dark: oklch(28% 0.035 50);
   --color-hair-brown: oklch(38% 0.07 45);
   --color-hair-red: oklch(52% 0.13 42);
   --color-hair-chestnut: oklch(45% 0.085 55);
+  --color-hair-blond: oklch(74% 0.12 75);
+  --color-hair-grey: oklch(86% 0.012 250);
 
-  /* Italienisch steht in Bodoni, Deutsch in Manrope. */
-  --font-italian: "Bodoni Moda Variable", "Bodoni 72", Didot, serif;
   --font-body: "Manrope Variable", ui-sans-serif, system-ui, sans-serif;
 
   --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.2rem; --text-xl: 1.6rem; --text-2xl: 2rem; --text-3xl: 3rem;

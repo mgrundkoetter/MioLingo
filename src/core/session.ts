@@ -1,7 +1,8 @@
 import { exams, lessonItems, unitItems, unitScenes, type Dialog, type Discovery, type Exam, type Item, type Lesson, type Listening, type Reading, type Roleplay, type Scene, type Story, type Tell, type Unit } from '../content'
-import { tokens } from './answer'
+import { tokens } from './tokens'
 import type { Rule } from '../content/schema'
 import { addDays, type Day } from './dates'
+import { language } from '../language'
 import type { Skill, Skills } from './exam'
 import type { Progress } from './progress'
 import { shuffle, type Rng } from './random'
@@ -56,7 +57,7 @@ const TEST_SENTENCES = 10
 /** Sätze aus der Stufe, dazu kommen die Fragen zum Hörtext und die beiden freien Aufgaben. */
 const EXAM_SENTENCES: Record<Skill, number> = { listening: 4, writing: 5, speaking: 4 }
 
-const PRONOUNS = new Set(['io', 'tu', 'lui', 'lei', 'noi', 'voi', 'loro'])
+const PRONOUNS = new Set(language.pronouns)
 
 export function dueItems(units: Unit[], progress: Progress, today: Day): Item[] {
   return units
@@ -139,14 +140,14 @@ function sceneStep(scene: Scene): Step {
 
 /** Kleinschreibung am Satzanfang, damit die Kachel nicht verrät, wo sie hingehört. */
 function answerTiles(item: Item): string[] {
-  const [first = '', ...rest] = tokens(item.it)
-  const isName = tokens(item.de).includes(first)
+  const [first = '', ...rest] = tokens(item.text)
+  const isName = tokens(item.de).includes(first) || language.capitals.includes(first)
   return [isName ? first : first.toLowerCase(), ...rest]
 }
 
 function tilesFor(item: Item, unit: Unit, rng: Rng): string[] {
   const answer = answerTiles(item)
-  const taken = new Set([item.it, ...item.alt].flatMap(tokens).map((t) => t.toLowerCase()))
+  const taken = new Set([item.text, ...item.alt].flatMap(tokens).map((t) => t.toLowerCase()))
   const others = unit.lessons
     .flatMap((l) => l.sentences)
     .flatMap(answerTiles)
@@ -191,7 +192,7 @@ function wordSteps(words: Item[], known: Item[], rng: Rng): Step[] {
     const graded = group.map((w) => w.id)
     for (const word of shuffle(known, rng)) {
       if (group.length >= PAIRS) break
-      if (!words.includes(word) && !group.some((g) => g.de === word.de || g.it === word.it)) group.push(word)
+      if (!words.includes(word) && !group.some((g) => g.de === word.de || g.text === word.text)) group.push(word)
     }
     steps.push({ type: 'pairs', items: group, graded })
   }

@@ -1,3 +1,4 @@
+import { language } from '../language'
 import { isSilent, type SpokenWord } from '../core/pronunciation'
 import type { Request, Response } from './pronunciation.worker'
 
@@ -44,7 +45,7 @@ export async function scorePronunciation(url: string, text: string): Promise<Spo
   return isSilent(audio) ? [] : ask({ type: 'score', audio, text })
 }
 
-const KEY = 'miolingo.aussprache'
+const KEY = `${language.storage}.aussprache`
 
 export const isPronunciationOn = () => localStorage.getItem(KEY) === 'an'
 

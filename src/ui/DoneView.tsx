@@ -9,6 +9,7 @@ import { Lines } from './controls'
 import { Figure } from './Figure'
 import { Picture, PictureTitle } from './Picture'
 import { Week } from './Stats'
+import { language } from '../language'
 
 /** `fresh` sind die Lektionen und Szenen, die gerade zum ersten Mal geschafft wurden. */
 export type Result = { run: Run; session: Session; fresh: string[]; passed?: boolean }
@@ -55,7 +56,7 @@ function ExamResult({ run, skills }: { run: Run; skills: Record<string, Skill> }
       {missed.length > 0 && (
         <section>
           <h2>Kommt bald wieder</h2>
-          <Lines lines={missed.map(({ id, it, de }) => ({ audioId: id, it, de }))} />
+          <Lines lines={missed.map(({ id, text, de }) => ({ audioId: id, text, de }))} />
         </section>
       )}
     </>
@@ -70,12 +71,12 @@ function summary({ session, passed }: Result) {
       : `„${session.test.title}“ sitzt noch nicht ganz. Geh die Lektionen durch, vieles wird dir schnell wieder einfallen.`
   }
   if (session.lesson) return undefined
-  if (session.scene?.kind === 'dialog') return 'Du hast ein ganzes Gespräch auf Italienisch geführt.'
+  if (session.scene?.kind === 'dialog') return `Du hast ein ganzes Gespräch auf ${language.language} geführt.`
   if (session.scene?.kind === 'roleplay') return 'Du hast deine Rolle im Gespräch selbst gesprochen.'
-  if (session.scene?.kind === 'story') return 'Du hast eine ganze Geschichte auf Italienisch gehört.'
-  if (session.scene?.kind === 'listening') return 'Du hast Italienisch wie im Alltag gehört und wiedergegeben.'
-  if (session.scene?.kind === 'reading') return 'Du hast einen Text auf Italienisch gelesen und zehn neue Wörter kennengelernt.'
-  if (session.scene?.kind === 'tell') return 'Du hast frei auf Italienisch erzählt.'
+  if (session.scene?.kind === 'story') return `Du hast eine ganze Geschichte auf ${language.language} gehört.`
+  if (session.scene?.kind === 'listening') return `Du hast ${language.language} wie im Alltag gehört und wiedergegeben.`
+  if (session.scene?.kind === 'reading') return `Du hast einen Text auf ${language.language} gelesen und zehn neue Wörter kennengelernt.`
+  if (session.scene?.kind === 'tell') return `Du hast frei auf ${language.language} erzählt.`
   return undefined
 }
 
@@ -88,8 +89,8 @@ export function DoneView({ result, progress, today, onClose }: Props) {
     <main className="page finish">
       <section className="hero">
         <Figure who={figures[dayNumber(today) % figures.length]!.voice} className="fresh big" />
-        <h1 className="display" lang="it">
-          {passed === false ? 'Quasi!' : 'Ben fatto!'}
+        <h1 className="display" lang={language.code}>
+          {passed === false ? language.done.failed : language.done.passed}
         </h1>
         {text && <p>{text}</p>}
         {!result.session.exam && answered(run) > 0 && (

@@ -2,6 +2,7 @@ import { useState } from 'react'
 import type { Turn, Voice } from '../content'
 import { Figure } from './Figure'
 import { useClip } from './hooks'
+import { language } from '../language'
 
 type Props = { turn: Turn; partner: Voice; onPlay: () => void }
 
@@ -13,8 +14,8 @@ export function Bubble({ turn, partner, onPlay }: Props) {
     <li className={mine ? '' : 'said'}>
       {!mine && <Figure who={partner} talking={talking} />}
       <div className={`bubble ${mine ? 'mine' : ''}`}>
-        <button className="italian" lang="it" onClick={onPlay}>
-          {turn.it}
+        <button className="foreign" lang={language.code} onClick={onPlay}>
+          {turn.text}
         </button>
         {translated ? (
           <p>{turn.de}</p>

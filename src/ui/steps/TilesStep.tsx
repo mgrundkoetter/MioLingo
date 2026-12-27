@@ -8,7 +8,7 @@ type Props = { step: Extract<Step, { type: 'tiles' }>; checked: boolean; onCheck
 
 export function TilesStep({ step: { item, tiles, prompt }, checked, onCheck }: Props) {
   const [chosen, setChosen] = useState<number[]>([])
-  const submit = () => onCheck(checkAnswer(chosen.map((i) => tiles[i]).join(' '), [item.it, ...item.alt]))
+  const submit = () => onCheck(checkAnswer(chosen.map((i) => tiles[i]).join(' '), [item.text, ...item.alt]))
 
   return (
     <>
@@ -17,7 +17,7 @@ export function TilesStep({ step: { item, tiles, prompt }, checked, onCheck }: P
         {prompt === 'audio' ? <Player itemId={item.id} autoPlay large /> : <p className="phrase">{item.de}</p>}
       </div>
 
-      <WordTiles tiles={tiles} solution={item.it} chosen={chosen} disabled={checked} onChange={setChosen} />
+      <WordTiles tiles={tiles} solution={item.text} chosen={chosen} disabled={checked} onChange={setChosen} />
 
       {!checked && (
         <button className="btn primary bottom" disabled={!chosen.length} onClick={submit}>

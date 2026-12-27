@@ -6,6 +6,7 @@ import { ListenButton, SoundError } from '../controls'
 import { useSequence } from '../hooks'
 import { QuestionList } from './Question'
 import { Transcript } from './Transcript'
+import { language } from '../../language'
 
 /** Erst hören, dann Fragen beantworten, zuletzt alles nachlesen. */
 export function StoryStep({ scene, onDone }: { scene: Story; onDone: () => void }) {
@@ -20,7 +21,7 @@ export function StoryStep({ scene, onDone }: { scene: Story; onDone: () => void 
     <>
       <div className="told">
         <div>
-          <h1 lang="it" className="display-small">
+          <h1 lang={language.code} className="display-small">
             {scene.title}
           </h1>
           <p>Hör dir die Geschichte an. Du musst nicht jedes Wort verstehen.</p>
@@ -42,12 +43,12 @@ export function StoryStep({ scene, onDone }: { scene: Story; onDone: () => void 
           <li key={l.audioId} className={line === i ? 'current' : ''}>
             {showText ? (
               <button onClick={() => void playAudio(l.audioId).then((ok) => setFailed(!ok))}>
-                <span className="italian" lang="it">
-                  {l.it}
+                <span className="foreign" lang={language.code}>
+                  {l.text}
                 </span>
               </button>
             ) : (
-              <span className="veiled" style={{ inlineSize: `${Math.min(100, 20 + l.it.length * 1.6)}%` }} />
+              <span className="veiled" style={{ inlineSize: `${Math.min(100, 20 + l.text.length * 1.6)}%` }} />
             )}
           </li>
         ))}

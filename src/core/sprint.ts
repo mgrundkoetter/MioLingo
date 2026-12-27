@@ -16,7 +16,7 @@ const ROWS = 5
 const REFILL_FROM = 2
 
 export type Slot = { item: Item; done: boolean }
-export type Board = { it: Slot[]; de: Slot[]; deck: Item[]; solved: number }
+export type Board = { text: Slot[]; de: Slot[]; deck: Item[]; solved: number }
 
 export const sprintWords = (units: Unit[], progress: Progress): Item[] =>
   units.flatMap((unit) => {
@@ -33,7 +33,7 @@ export function sprintDeck(words: Item[], progress: Progress, rng: Rng): Item[] 
 /** Zieht Wörter, die sich in keiner Sprache mit den sichtbaren verwechseln lassen. */
 function draw(deck: Item[], words: Item[], visible: Item[], count: number, rng: Rng) {
   const drawn: Item[] = []
-  const fits = (item: Item) => [...visible, ...drawn].every((v) => v.it !== item.it && v.de !== item.de)
+  const fits = (item: Item) => [...visible, ...drawn].every((v) => v.text !== item.text && v.de !== item.de)
   let rest = deck
   while (drawn.length < count) {
     let index = rest.findIndex(fits)
@@ -51,23 +51,23 @@ const slot = (item: Item): Slot => ({ item, done: false })
 
 export function startBoard(words: Item[], deck: Item[], rng: Rng): Board {
   const { drawn, rest } = draw(deck, words, [], ROWS, rng)
-  return { it: drawn.map(slot), de: shuffle(drawn, rng).map(slot), deck: rest, solved: 0 }
+  return { text: drawn.map(slot), de: shuffle(drawn, rng).map(slot), deck: rest, solved: 0 }
 }
 
 export function solve(board: Board, id: string): Board {
   const mark = (slots: Slot[]) => slots.map((s) => (s.item.id === id ? { ...s, done: true } : s))
-  return { ...board, it: mark(board.it), de: mark(board.de), solved: board.solved + 1 }
+  return { ...board, text: mark(board.text), de: mark(board.de), solved: board.solved + 1 }
 }
 
-export const needsRefill = (board: Board) => board.it.filter((s) => s.done).length >= REFILL_FROM
+export const needsRefill = (board: Board) => board.text.filter((s) => s.done).length >= REFILL_FROM
 
 /** Ersetzt alle gelösten Paare, rechts in neuer Reihenfolge. */
 export function refill(board: Board, words: Item[], rng: Rng): Board {
-  const count = board.it.filter((s) => s.done).length
-  const { drawn, rest } = draw(board.deck, words, board.it.map((s) => s.item), count, rng)
+  const count = board.text.filter((s) => s.done).length
+  const { drawn, rest } = draw(board.deck, words, board.text.map((s) => s.item), count, rng)
   const place = (slots: Slot[], items: Item[]) => {
     const next = [...items]
     return slots.map((s) => (s.done ? slot(next.shift()!) : s))
   }
-  return { ...board, it: place(board.it, drawn), de: place(board.de, shuffle(drawn, rng)), deck: rest }
+  return { ...board, text: place(board.text, drawn), de: place(board.de, shuffle(drawn, rng)), deck: rest }
 }

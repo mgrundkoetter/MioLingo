@@ -3,7 +3,7 @@ import { weekOf, type Day } from '../core/dates'
 import type { Progress } from '../core/progress'
 import { isSecure } from '../core/srs'
 import { streak } from '../core/streak'
-import { Tile } from './Maiolica'
+import { Tile } from './Tile'
 
 const WEEKDAYS = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So']
 

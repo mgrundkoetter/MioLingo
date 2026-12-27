@@ -1,0 +1,71 @@
+import { expect, type Page } from '@playwright/test'
+import { readUnits } from '../tools/pack.mjs'
+import { tokens } from '../src/core/tokens'
+import type { UnitSource } from '../src/content/schema'
+
+export const button = (page: Page, name: string) => page.getByRole('button', { name, exact: true })
+
+/** Kennt die Inhalte einer Sprache und löst damit die Übungen. */
+export function solver(language: string) {
+  const units = readUnits(language) as UnitSource[]
+  const words = units.flatMap((u) => [...u.lessons, u.reading]).flatMap((l) => l.words)
+  const sentences = units.flatMap((u) => u.lessons).flatMap((l) => l.sentences)
+
+  async function solvePairs(page: Page) {
+    for (const text of await page.locator(`.column[lang=${language}] button`).allTextContents()) {
+      await button(page, text).click()
+      const shown = await page.locator(`.column:not([lang=${language}]) button`).allTextContents()
+      await button(page, words.find((w) => w.text === text && shown.includes(w.de))!.de).click()
+    }
+    await button(page, 'Weiter').click()
+  }
+
+  async function solveTiles(page: Page) {
+    const pool = await page.locator('.pool button').allTextContents()
+    const lower = pool.map((t) => t.toLowerCase())
+    const prompt = page.locator('.prompt .phrase')
+    const german = (await prompt.count()) ? await prompt.textContent() : undefined
+    const [sentence] = sentences
+      .filter((s) => (german ? s.de === german : true) && tokens(s.text).every((t) => lower.includes(t.toLowerCase())))
+      .toSorted((a, b) => tokens(b.text).length - tokens(a.text).length)
+    if (!sentence) throw new Error(`Keine Lösung für ${german ?? pool.join(' ')}`)
+    for (const token of tokens(sentence.text)) {
+      await page.locator('.pool button:enabled').filter({ hasText: new RegExp(`^${token}$`, 'i') }).first().click()
+    }
+    await button(page, 'Prüfen').click()
+    await expect(page.getByRole('heading', { name: 'Richtig', exact: true })).toBeVisible()
+    await button(page, 'Weiter').click()
+  }
+
+  async function solveGap(page: Page) {
+    const german = await page.locator('.prompt p').last().textContent()
+    await button(page, sentences.find((s) => s.de === german)!.gap![0]!).click()
+    await button(page, 'Prüfen').click()
+    await button(page, 'Weiter').click()
+  }
+
+  /** Löst den aktuellen Schritt, liefert false nach dem Ende der Sitzung. */
+  async function solveStep(page: Page) {
+    const heading = await page.locator('h1').textContent()
+    if (await button(page, 'Verstanden').count()) await button(page, 'Verstanden').click()
+    else if (heading === 'Neue Wörter') await button(page, 'Weiter').click()
+    else if (heading === 'Finde die Paare') await solvePairs(page)
+    else if (heading === 'Übersetze den Satz' || heading === 'Was hörst du?') await solveTiles(page)
+    else if (heading === 'Was fehlt?') await solveGap(page)
+    else if (heading === 'Hör zu und sprich nach') await button(page, 'Ging gut').click()
+    else if (heading?.startsWith('Sag es auf')) {
+      await button(page, 'Lösung zeigen').click()
+      await button(page, 'Ging gut').click()
+    } else if (heading?.startsWith('Schreib es auf')) {
+      const german = await page.locator('.prompt .phrase').textContent()
+      await page.getByLabel('Deine Antwort').fill([...words, ...sentences].find((i) => i.de === german)!.text)
+      await button(page, 'Prüfen').click()
+      await expect(page.getByRole('heading', { name: 'Richtig', exact: true })).toBeVisible()
+      await button(page, 'Weiter').click()
+    } else if (await button(page, 'Gleich zur Regel').count()) await button(page, 'Gleich zur Regel').click()
+    else return false
+    return true
+  }
+
+  return { units, words, sentences, solvePairs, solveTiles, solveGap, solveStep }
+}

@@ -6,6 +6,7 @@ import { Bubble } from '../Bubble'
 import { focusOnMount, Player, Recorder, SoundError } from '../controls'
 import { useTapGuard } from '../hooks'
 import { useSpeaking } from '../useSpeaking'
+import { language } from '../../language'
 
 const nextMine = (turns: Turn[], from: number) => {
   const at = turns.findIndex((t, i) => i >= from && t.options)
@@ -56,7 +57,7 @@ export function RoleplayStep({ scene: { title, setting, partner, turns }, onDone
 }
 
 function MyTurn({ turn, focus, guarded, onNext }: { turn: Turn; focus: boolean; guarded: boolean; onNext: () => void }) {
-  const { recorder, recording, revealed, reveal, assessment, compare } = useSpeaking({ text: turn.it, audioId: turn.audioId, rated: true, open: false })
+  const { recorder, recording, revealed, reveal, assessment, compare } = useSpeaking({ text: turn.text, audioId: turn.audioId, rated: true, open: false })
 
   // Nach dem Auflösen wächst der Bereich, „Weiter“ soll sichtbar bleiben.
   useEffect(() => {
@@ -65,9 +66,9 @@ function MyTurn({ turn, focus, guarded, onNext }: { turn: Turn; focus: boolean; 
 
   return (
     <section className="my-turn bottom" ref={focus ? focusOnMount : undefined} tabIndex={-1} aria-label="Du bist dran">
-      <p className="small">Sag auf Italienisch</p>
+      <p className="small">Sag auf {language.language}</p>
       <p className={revealed ? undefined : 'phrase'}>{turn.de}</p>
-      {revealed && <RatedPhrase text={turn.it} assessment={assessment} />}
+      {revealed && <RatedPhrase text={turn.text} assessment={assessment} />}
       {revealed && !recording && <Player itemId={turn.audioId} autoPlay={!recorder.url} />}
       <AssessmentStatus assessment={assessment} />
       <Recorder recorder={recorder}>

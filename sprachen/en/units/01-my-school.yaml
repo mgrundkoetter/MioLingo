@@ -1,0 +1,359 @@
+id: my-school
+title: Meine Schule
+subtitle: Über Schule, Fächer und den Alltag sprechen
+stage: 1
+picture: { en: Tower Bridge in London, de: Die Tower Bridge in London }
+lessons:
+  - rule:
+      id: be
+      title: "sein: am, are, is"
+      text:
+        - "„Sein“ hat drei Formen: *I am*, *he/she/it is* und bei allen anderen *are*."
+        - "Beim Sprechen zieht man zusammen: *I'm*, *you're*, *she's*. Nein sagst du mit *not*: *isn't*, *aren't*."
+      examples:
+        - { en: "I'm twelve.", de: "Ich bin zwölf." }
+        - { en: "You're funny.", de: "Du bist lustig." }
+        - { en: "She's at school.", de: "Sie ist in der Schule." }
+        - { en: "They aren't here.", de: "Sie sind nicht hier." }
+      note: "Bei Fragen tauschen beide den Platz: *You are late.* wird zu *Are you late?*"
+    discover:
+      sentences: [ s02, s03 ]
+      q: "Warum steht einmal „are“ und einmal „is“?"
+      options:
+        - "Es hängt davon ab, um wen es geht."
+        - "„Are“ steht nur in Fragen."
+        - "„Is“ ist die Vergangenheit."
+    words:
+      - { id: classmate, en: "classmate", de: "Mitschüler, Mitschülerin" }
+      - { id: subject, en: "subject", de: "Schulfach" }
+      - { id: break, en: "break", de: "Pause" }
+      - { id: late, en: "late", de: "zu spät" }
+      - { id: favourite, en: "favourite", de: "Lieblings-" }
+    sentences:
+      - { id: s01, en: "I'm new here.", de: "Ich bin neu hier." }
+      - { id: s02, en: "Are you in my class?", de: "Bist du in meiner Klasse?", gap: [ Are, Is, Am ], why: "Zu *you* gehört immer *are*.", rule: be }
+      - { id: s03, en: "She is my classmate.", de: "Sie ist meine Mitschülerin.", gap: [ is, are, am ], why: "Bei *he*, *she* und *it* steht *is*.", rule: be }
+      - { id: s04, en: "We're late again.", de: "Wir sind schon wieder zu spät." }
+      - { id: s05, en: "Maths isn't my favourite subject.", de: "Mathe ist nicht mein Lieblingsfach.", alt: [ "Math isn't my favorite subject." ] }
+      - { id: s06, en: "The break is too short.", de: "Die Pause ist zu kurz.", gap: [ is, are, am ], why: "*The break* ist eine einzelne Sache, also *is*.", rule: be }
+  - rule:
+      id: have-got
+      title: "haben: have got, has got"
+      text:
+        - "„Ich habe“ heißt *I have got*, kurz *I've got*. Bei *he*, *she* und *it* wird daraus *has got*."
+        - "Für die Frage kommt *have* nach vorn, für „nicht“ hängst du *not* an: *haven't got*, *hasn't got*."
+      examples:
+        - { en: "I've got a dog.", de: "Ich habe einen Hund." }
+        - { en: "He's got a bike.", de: "Er hat ein Fahrrad." }
+        - { en: "Have you got a pen?", de: "Hast du einen Stift?" }
+        - { en: "She hasn't got a brother.", de: "Sie hat keinen Bruder." }
+      note: "*He's* kann *he is* oder *he has* heißen. Steht *got* dahinter, ist es *he has*."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Was ändert sich, wenn nicht ich etwas habe, sondern Ben?"
+      options:
+        - "Aus „have“ wird „has“."
+        - "Aus „got“ wird „get“."
+        - "Es ändert sich nichts."
+    words:
+      - { id: timetable, en: "timetable", de: "Stundenplan" }
+      - { id: pencil-case, en: "pencil case", de: "Federmäppchen" }
+      - { id: ruler, en: "ruler", de: "Lineal" }
+      - { id: homework, en: "homework", de: "Hausaufgaben" }
+      - { id: lesson, en: "lesson", de: "Unterrichtsstunde" }
+    sentences:
+      - { id: s07, en: "I have got a new timetable.", de: "Ich habe einen neuen Stundenplan.", alt: [ "I have a new timetable." ] }
+      - { id: s08, en: "Ben has got two rulers.", de: "Ben hat zwei Lineale.", alt: [ "Ben has two rulers." ], gap: [ has, have, is ], why: "Ben ist ein *he*, also *has got*.", rule: have-got }
+      - { id: s09, en: "Have you got a pencil case?", de: "Hast du ein Federmäppchen?", alt: [ "Do you have a pencil case?" ], gap: [ Have, Has, Are ], why: "Zu *you* gehört *have*.", rule: have-got }
+      - { id: s10, en: "We haven't got any homework today.", de: "Wir haben heute keine Hausaufgaben.", alt: [ "We don't have any homework today.", "We have no homework today.", "We've got no homework today." ] }
+      - { id: s11, en: "The lesson is boring.", de: "Die Stunde ist langweilig." }
+      - { id: s12, en: "She hasn't got a ruler.", de: "Sie hat kein Lineal.", alt: [ "She doesn't have a ruler." ], gap: [ "hasn't", "haven't", "isn't" ], why: "Zu *she* gehört *has*, mit „nicht“ also *hasn't*.", rule: have-got }
+  - rule:
+      id: simple-present
+      title: "He, she, it: das s muss mit"
+      text:
+        - "Was regelmäßig passiert, steht in der einfachen Gegenwart. Bei *he*, *she* und *it* bekommt das Verb ein -s."
+        - "Nach einem Zischlaut wie in *teach* oder *watch* ist es -es: *she teaches*."
+      examples:
+        - { en: "I play football.", de: "Ich spiele Fußball." }
+        - { en: "He plays football.", de: "Er spielt Fußball." }
+        - { en: "She watches TV.", de: "Sie schaut fern." }
+      note: "Wörter wie *always*, *usually* und *never* stehen vor dem Verb: *I always walk to school.*"
+    discover:
+      sentences: [ s14, s15 ]
+      q: "Wann bekommt das Verb eine Endung?"
+      options:
+        - "Wenn eine andere Person etwas tut, zum Beispiel Mr Khan."
+        - "Wenn ich selbst etwas tue."
+        - "Wenn es gerade jetzt passiert."
+    words:
+      - { id: to-start, en: "to start", de: "anfangen" }
+      - { id: to-teach, en: "to teach", de: "unterrichten" }
+      - { id: to-walk, en: "to walk", de: "zu Fuß gehen" }
+      - { id: usually, en: "usually", de: "normalerweise" }
+      - { id: early, en: "early", de: "früh" }
+    sentences:
+      - { id: s13, en: "School starts at half past eight.", de: "Die Schule fängt um halb neun an.", alt: [ "School begins at half past eight." ], gap: [ starts, start, starting ], why: "*School* ist ein *it*, also mit -s.", rule: simple-present }
+      - { id: s14, en: "Mr Khan teaches maths.", de: "Herr Khan unterrichtet Mathe.", alt: [ "Mr Khan teaches math." ], gap: [ teaches, teach, teaching ], why: "Mr Khan ist ein *he*. Nach *ch* steht -es.", rule: simple-present }
+      - { id: s15, en: "I usually walk to school.", de: "Ich gehe normalerweise zu Fuß zur Schule.", alt: [ "Usually I walk to school.", "I normally walk to school." ] }
+      - { id: s16, en: "Ruby gets up early.", de: "Ruby steht früh auf.", gap: [ gets, get, getting ], why: "Ruby ist eine *she*, also *gets*.", rule: simple-present }
+      - { id: s17, en: "We eat lunch at one o'clock.", de: "Wir essen um ein Uhr zu Mittag.", alt: [ "We have lunch at one o'clock." ] }
+      - { id: s18, en: "My brother always watches TV.", de: "Mein Bruder schaut immer fern.", gap: [ watches, watch, watching ], why: "*My brother* ist ein *he*. Nach *ch* steht -es.", rule: simple-present }
+  - rule:
+      id: do-does
+      title: "Fragen und Nein: do, does"
+      text:
+        - "Für Fragen brauchst du *do* am Anfang, für „nicht“ *don't*. Bei *he*, *she* und *it* heißt es *does* und *doesn't*."
+        - "Das -s steckt dann schon in *does*. Das Verb selbst bleibt ohne Endung."
+      examples:
+        - { en: "Do you like pizza?", de: "Magst du Pizza?" }
+        - { en: "Does she like pizza?", de: "Mag sie Pizza?" }
+        - { en: "I don't like pizza.", de: "Ich mag keine Pizza." }
+        - { en: "He doesn't like pizza.", de: "Er mag keine Pizza." }
+      note: "*Am*, *are*, *is* und *can* brauchen kein *do*: *Are you ready? Can you swim?*"
+    discover:
+      sentences: [ s19, s21 ]
+      q: "Womit fangen beide Fragen an?"
+      options:
+        - "Mit einem Hilfswort, das es im Deutschen nicht gibt"
+        - "Mit einem Fragewort wie „warum“"
+        - "Mit dem Verb, wie im Deutschen"
+    words:
+      - { id: library, en: "library", de: "Bücherei" }
+      - { id: to-borrow, en: "to borrow", de: "ausleihen" }
+      - { id: to-understand, en: "to understand", de: "verstehen" }
+      - { id: question, en: "question", de: "Frage" }
+      - { id: answer, en: "answer", de: "Antwort" }
+    sentences:
+      - { id: s19, en: "Do you understand the question?", de: "Verstehst du die Frage?", gap: [ Do, Are, Does ], why: "Fragen mit *you* beginnen mit *do*.", rule: do-does }
+      - { id: s20, en: "I don't know the answer.", de: "Ich weiß die Antwort nicht." }
+      - { id: s21, en: "Does Ben like English?", de: "Mag Ben Englisch?", gap: [ Does, Do, Is ], why: "Ben ist ein *he*, also *does*.", rule: do-does }
+      - { id: s22, en: "She doesn't go to the library.", de: "Sie geht nicht in die Bücherei.", gap: [ go, goes, going ], why: "Das -s steckt schon in *doesn't*, das Verb bleibt ohne Endung.", rule: do-does }
+      - { id: s23, en: "Can I borrow your pen?", de: "Kann ich deinen Stift ausleihen?", alt: [ "May I borrow your pen?", "Can I borrow your pencil?" ] }
+      - { id: s24, en: "Where do you live?", de: "Wo wohnst du?", gap: [ do, are, does ], why: "Auch nach einem Fragewort steht *do*.", rule: do-does }
+  - rule:
+      id: progressive
+      title: "Gerade jetzt: -ing"
+      text:
+        - "Was in diesem Moment passiert, sagst du mit *am*, *are* oder *is* und dem Verb mit -ing."
+        - "Im Deutschen setzt man dafür „gerade“ dazu: *I'm reading* heißt „ich lese gerade“."
+      examples:
+        - { en: "I'm reading a book.", de: "Ich lese gerade ein Buch." }
+        - { en: "She isn't sleeping.", de: "Sie schläft gerade nicht." }
+        - { en: "Are they playing?", de: "Spielen sie gerade?" }
+      note: "*I play football* heißt: regelmäßig. *I'm playing football* heißt: jetzt gerade."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Beide Sätze beschreiben, was gerade passiert. Woran sieht man das?"
+      options:
+        - "Am Verb hängt „-ing“."
+        - "Am Verb hängt ein „-s“."
+        - "Am Anfang steht „now“."
+    words:
+      - { id: to-wait, en: "to wait", de: "warten" }
+      - { id: to-wear, en: "to wear", de: "tragen, anhaben" }
+      - { id: to-listen, en: "to listen", de: "zuhören" }
+      - { id: noisy, en: "noisy", de: "laut" }
+      - { id: at-the-moment, en: "at the moment", de: "im Moment" }
+    sentences:
+      - { id: s25, en: "I'm waiting for the bus.", de: "Ich warte gerade auf den Bus.", gap: [ waiting, wait, waits ], why: "Es passiert gerade, also *I'm* und -ing.", rule: progressive }
+      - { id: s26, en: "Ruby is wearing a green jumper.", de: "Ruby trägt gerade einen grünen Pullover.", alt: [ "Ruby is wearing a green sweater.", "Ruby is wearing a green pullover." ], gap: [ wearing, wear, wears ], why: "Nach *is* steht das Verb hier mit -ing.", rule: progressive }
+      - { id: s27, en: "They aren't listening.", de: "Sie hören gerade nicht zu.", alt: [ "They're not listening." ] }
+      - { id: s28, en: "What are you doing?", de: "Was machst du gerade?", gap: [ are, do, is ], why: "Vor *you* und einem Verb mit -ing steht *are*.", rule: progressive }
+      - { id: s29, en: "The class is very noisy at the moment.", de: "Die Klasse ist im Moment sehr laut.", alt: [ "At the moment the class is very noisy.", "The class is very loud at the moment." ] }
+      - { id: s30, en: "We're doing a test.", de: "Wir schreiben gerade eine Arbeit.", alt: [ "We're writing a test.", "We're taking a test." ] }
+
+dialog:
+  title: Der erste Schultag
+  setting: Du bist neu an einer Schule in London. In der Pause spricht Ruby dich an.
+  partner: ruby
+  turns:
+    - en: Hi! Are you new here?
+      de: Hallo! Bist du neu hier?
+    - options:
+        - Yes, I am. My name's Alex.
+        - Yes, I have. It's red.
+        - No, thank you. I'm not hungry.
+      de: Ja. Ich heiße Alex.
+      why: "Auf *Are you …?* antwortest du mit *I am*."
+    - en: I'm Ruby. Where are you from?
+      de: Ich bin Ruby. Woher kommst du?
+    - options:
+        - I'm from Germany.
+        - I'm in the library.
+        - I'm twelve years old.
+      de: Ich komme aus Deutschland.
+      why: "*Where … from?* fragt nach der Herkunft."
+    - en: Cool! Have you got your timetable?
+      de: Cool! Hast du deinen Stundenplan?
+    - options:
+        - Yes, here it is.
+        - Yes, I'm late.
+        - Yes, she is.
+      de: Ja, hier ist er.
+      why: Sie möchte deinen Stundenplan sehen.
+    - en: Oh no, maths with Mr Khan! He gives us so much homework.
+      de: Oh nein, Mathe bei Herrn Khan! Er gibt uns so viele Hausaufgaben.
+    - options:
+        - Is he nice?
+        - Is it raining?
+        - Is she your sister?
+      de: Ist er nett?
+      why: Es geht um den Lehrer, also *he*.
+    - en: Yes, he is. He's very funny. Do you like maths?
+      de: Ja. Er ist sehr lustig. Magst du Mathe?
+    - options:
+        - Not really. I like English.
+        - Not really. I'm waiting for the bus.
+        - Not really. It's half past eight.
+      de: Nicht wirklich. Ich mag Englisch.
+      why: Sie fragt, welches Fach du magst.
+    - en: Then you can help me with English! Come on, we're late!
+      de: Dann kannst du mir in Englisch helfen! Komm, wir sind spät dran!
+
+story:
+  title: The wrong classroom
+  lines:
+    - { en: "It's Monday morning and Ben is late.", de: "Es ist Montagmorgen und Ben ist spät dran." }
+    - { en: "He runs into the classroom and sits down.", de: "Er rennt ins Klassenzimmer und setzt sich." }
+    - { en: "The teacher is writing on the board.", de: "Der Lehrer schreibt gerade an die Tafel." }
+    - { en: "Why is everybody so tall today?", de: "Warum sind heute alle so groß?", voice: ben }
+    - { en: "The teacher turns around and smiles.", de: "Der Lehrer dreht sich um und lächelt." }
+    - { en: "Good morning! This is Year Eleven.", de: "Guten Morgen! Das hier ist die elfte Klasse.", voice: khan }
+    - { en: "Ben's face goes red.", de: "Ben wird rot im Gesicht." }
+    - { en: "Stay here, Ben! We're doing a test.", de: "Bleib hier, Ben! Wir schreiben gerade eine Arbeit.", voice: khan }
+  questions:
+    - q: Warum rennt Ben?
+      options:
+        - Er ist spät dran.
+        - Er hat Sport.
+        - Er sucht seine Tasche.
+    - q: Was fällt ihm im Klassenzimmer auf?
+      options:
+        - Alle sind so groß.
+        - Alle sind so laut.
+        - Niemand ist da.
+    - q: Wo ist Ben gelandet?
+      options:
+        - In einer elften Klasse
+        - In der Bücherei
+        - Im Lehrerzimmer
+
+listening:
+  title: "Durchsage in der Schule"
+  setting: "Du sitzt im Klassenzimmer. Aus dem Lautsprecher spricht Mr Khan."
+  figure: khan
+  lines:
+    - { en: "Good morning, everybody! This is Mr Khan.", de: "Guten Morgen zusammen! Hier spricht Herr Khan.", voice: khan }
+    - { en: "The library is closed today.", de: "Die Bücherei ist heute geschlossen.", voice: khan }
+    - { en: "The chess club meets in room twelve at one o'clock.", de: "Die Schach-AG trifft sich um ein Uhr in Raum zwölf.", voice: khan }
+    - { en: "Please don't run in the corridors.", de: "Bitte rennt nicht auf den Fluren.", voice: khan }
+    - { en: "We've got a blue pencil case here in the office.", de: "Wir haben hier im Büro ein blaues Federmäppchen.", voice: khan }
+    - { en: "Is it yours? Then come and get it.", de: "Ist es deins? Dann komm und hol es ab.", voice: khan }
+    - { en: "Have a nice day!", de: "Einen schönen Tag!", voice: khan }
+  gist:
+    q: "Worum geht es in der Durchsage?"
+    options:
+      - "Was heute an der Schule wichtig ist"
+      - "Um einen Ausflug nach London"
+      - "Um das Essen in der Mensa"
+  details:
+    - q: "Was ist heute geschlossen?"
+      options:
+        - "Die Bücherei"
+        - "Die Sporthalle"
+        - "Das Büro"
+    - q: "Wo trifft sich die Schach-AG?"
+      options:
+        - "In Raum zwölf"
+        - "In Raum eins"
+        - "In der Bücherei"
+    - q: "Was wurde gefunden?"
+      options:
+        - "Ein blaues Federmäppchen"
+        - "Ein grüner Pullover"
+        - "Ein roter Schlüssel"
+  points:
+    - "Die Bücherei ist heute zu."
+    - "Die Schach-AG trifft sich um ein Uhr in Raum zwölf."
+    - "Auf den Fluren soll niemand rennen."
+    - "Im Büro liegt ein blaues Federmäppchen."
+
+reading:
+  title: "Ruby's school"
+  words:
+    - { id: uniform, en: "uniform", de: "Uniform" }
+    - { id: pupil, en: "pupil", de: "Schüler, Schülerin" }
+    - { id: same, en: "same", de: "gleich" }
+    - { id: tie, en: "tie", de: "Krawatte" }
+    - { id: comfortable, en: "comfortable", de: "bequem" }
+    - { id: bell, en: "bell", de: "Klingel" }
+    - { id: to-ring, en: "to ring", de: "klingeln" }
+    - { id: canteen, en: "canteen", de: "Mensa" }
+    - { id: playground, en: "playground", de: "Schulhof" }
+    - { id: to-hate, en: "to hate", de: "hassen" }
+  lines:
+    - { en: "At my school all pupils wear the same uniform.", de: "An meiner Schule tragen alle die gleiche Uniform." }
+    - { en: "It's a green jumper, a white shirt and a tie.", de: "Sie besteht aus einem grünen Pullover, einem weißen Hemd und einer Krawatte." }
+    - { en: "I hate the tie, but the jumper is comfortable.", de: "Ich hasse die Krawatte, aber der Pullover ist bequem." }
+    - { en: "The bell rings at half past eight.", de: "Es klingelt um halb neun." }
+    - { en: "At one o'clock we eat in the canteen.", de: "Um ein Uhr essen wir in der Mensa." }
+    - { en: "Today it's pizza and everybody is happy.", de: "Heute gibt es Pizza und alle freuen sich." }
+    - { en: "After lunch we play football in the playground.", de: "Nach dem Mittagessen spielen wir auf dem Schulhof Fußball." }
+    - { en: "And you? Do you wear a uniform?", de: "Und du? Trägst du eine Uniform?" }
+  questions:
+    - q: "Was mag Ruby an der Uniform nicht?"
+      options:
+        - "Die Krawatte"
+        - "Den Pullover"
+        - "Das Hemd"
+    - q: "Wann klingelt es?"
+      options:
+        - "Um halb neun"
+        - "Um halb acht"
+        - "Um acht"
+    - q: "Was machen sie nach dem Mittagessen?"
+      options:
+        - "Sie spielen Fußball."
+        - "Sie gehen nach Hause."
+        - "Sie lesen in der Bücherei."
+
+literal:
+  dialog:
+    - "Hallo! Bist du neu hier?"
+    - "Ja, ich bin. Mein Name-ist Alex."
+    - "Ich-bin Ruby. Wo bist du von?"
+    - "Ich-bin von Deutschland."
+    - "Cool! Hast du bekommen deinen Stundenplan?"
+    - "Ja, hier er ist."
+    - "Oh nein, Mathe mit Herr Khan! Er gibt uns so viel Hausaufgaben."
+    - "Ist er nett?"
+    - "Ja, er ist. Er-ist sehr lustig. Tust du mögen Mathe?"
+    - "Nicht wirklich. Ich mag Englisch."
+    - "Dann du kannst helfen mir mit Englisch! Komm weiter, wir-sind spät!"
+  story:
+    - "Es-ist Montag Morgen und Ben ist spät."
+    - "Er rennt in das Klassenzimmer und sitzt nieder."
+    - "Der Lehrer ist schreibend an die Tafel."
+    - "Warum ist jeder so groß heute?"
+    - "Der Lehrer dreht herum und lächelt."
+    - "Guten Morgen! Dies ist Jahrgang Elf."
+    - "Bens Gesicht wird rot."
+    - "Bleib hier, Ben! Wir-sind machend einen Test."
+  listening:
+    - "Guten Morgen, jeder! Dies ist Herr Khan."
+    - "Die Bücherei ist geschlossen heute."
+    - "Die Schach AG trifft in Raum zwölf um ein Uhr."
+    - "Bitte nicht rennen in den Fluren."
+    - "Wir-haben bekommen ein blaues Stift Etui hier in dem Büro."
+    - "Ist es deins? Dann komm und hol es."
+    - "Hab einen schönen Tag!"
+  reading:
+    - "An meiner Schule alle Schüler tragen die gleiche Uniform."
+    - "Es-ist ein grüner Pullover, ein weißes Hemd und eine Krawatte."
+    - "Ich hasse die Krawatte, aber der Pullover ist bequem."
+    - "Die Klingel klingelt um halb nach acht."
+    - "Um ein Uhr wir essen in der Mensa."
+    - "Heute es-ist Pizza und jeder ist glücklich."
+    - "Nach Mittagessen wir spielen Fußball in dem Schulhof."
+    - "Und du? Tust du tragen eine Uniform?"

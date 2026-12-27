@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { Verdict } from '../../core/answer'
 import type { Step } from '../../core/session'
+import { language } from '../../language'
 
 type Props = { step: Extract<Step, { type: 'gap' }>; checked: boolean; onCheck: (verdict: Verdict) => void }
 
@@ -22,13 +23,13 @@ function splitAt(sentence: string, word: string): [string, string] {
 export function GapStep({ step: { item, options }, checked, onCheck }: Props) {
   const [choice, setChoice] = useState<string>()
   const answer = item.gap![0]!
-  const [before, after] = splitAt(item.it, answer)
+  const [before, after] = splitAt(item.text, answer)
 
   return (
     <>
       <h1>Was fehlt?</h1>
       <div className="prompt">
-        <p className="phrase italian" lang="it">
+        <p className="phrase foreign" lang={language.code}>
           {before}
           <span className="gap">{choice ?? <span className="visually-hidden">Lücke</span>}</span>
           {after}
@@ -36,7 +37,7 @@ export function GapStep({ step: { item, options }, checked, onCheck }: Props) {
         <p>{item.de}</p>
       </div>
 
-      <div className="column" lang="it">
+      <div className="column" lang={language.code}>
         {options.map((option) => (
           <button key={option} className="choice" aria-pressed={choice === option} disabled={checked} onClick={() => setChoice(option)}>
             {option}

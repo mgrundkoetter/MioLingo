@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { hint, rate, type Rating, type SpokenWord } from '../core/pronunciation'
 import { isPronunciationOn, scorePronunciation } from '../platform/pronunciation'
+import { language } from '../language'
 
 export type Assessment = { state: 'none' | 'busy' | 'failed' } | { state: 'done'; words: SpokenWord[] }
 
@@ -31,7 +32,7 @@ const RATINGS: Record<Rating, string> = { clear: '', unclear: ' (undeutlich)', m
 
 /** Der Satz, nach einer Bewertung Wort für Wort eingefärbt. */
 export const RatedPhrase = ({ text, assessment }: { text: string; assessment: Assessment }) => (
-  <p className="phrase italian" lang="it">
+  <p className="phrase foreign" lang={language.code}>
     {assessment.state === 'done' && assessment.words.length
       ? assessment.words.map(({ word, score }, i) => (
           <span key={i}>

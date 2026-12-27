@@ -4,6 +4,7 @@ import { stopAudio } from '../../platform/audio'
 import { focusOnMount, ReadableLines } from '../controls'
 import { QuestionList } from './Question'
 import { Transcript } from './Transcript'
+import { language } from '../../language'
 
 /** Lesen, Fragen beantworten, mit Übersetzung vergleichen. Die neuen Wörter kamen schon davor. */
 export function ReadingStep({ scene, onDone }: { scene: Reading; onDone: () => void }) {
@@ -15,7 +16,7 @@ export function ReadingStep({ scene, onDone }: { scene: Reading; onDone: () => v
   return (
     <>
       <div>
-        <h1 ref={focusOnMount} tabIndex={-1} lang="it" className="display-small">
+        <h1 ref={focusOnMount} tabIndex={-1} lang={language.code} className="display-small">
           {scene.title}
         </h1>
         <p>Lies den Text laut. Tippe einen Satz an, um ihn zu hören.</p>

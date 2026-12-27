@@ -1,3 +1,4 @@
+import app from '#sprache/app.json'
 import { AutoProcessor, AutoTokenizer, env, Tensor, WhisperForConditionalGeneration, type ProgressInfo } from '@huggingface/transformers'
 import wasmModule from 'onnxruntime-web/ort-wasm-simd-threaded.mjs?url'
 import wasm from 'onnxruntime-web/ort-wasm-simd-threaded.wasm?url'
@@ -7,7 +8,7 @@ export type Request = { id: number; type: 'load' } | { id: number; type: 'score'
 export type Response = { id: number; progress: number } | { id: number; words: SpokenWord[] } | { id: number; error: string }
 
 const MODEL = 'onnx-community/whisper-base'
-const PROMPT = ['<|startoftranscript|>', '<|it|>', '<|transcribe|>', '<|notimestamps|>']
+const PROMPT = ['<|startoftranscript|>', `<|${app.code}|>`, '<|transcribe|>', '<|notimestamps|>']
 
 env.allowLocalModels = false
 env.backends.onnx.wasm!.wasmPaths = { mjs: new URL(wasmModule, self.location.href).href, wasm: new URL(wasm, self.location.href).href }

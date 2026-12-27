@@ -6,6 +6,7 @@ import { controlPlayer, joinAudio, onPlayer, pausePlayer, playJoined, playerTime
 import { BackLink, SoundError } from './controls'
 import { LineText } from './LineText'
 import { SCENE_NAMES } from './sceneNames'
+import { language } from '../language'
 
 const unitTitle = (scene: Scene) => units.find((u) => u.id === scene.unitId)!.title
 
@@ -105,7 +106,7 @@ export function ListenView({ progress }: { progress: Progress }) {
 
       {scenes.length > 0 && (
         <section className="listening-bar">
-          <p className="strong" lang={scene ? 'it' : undefined}>
+          <p className="strong" lang={scene ? language.code : undefined}>
             {scene?.title ?? (scenes.length === 1 ? 'Ein Stück' : `${scenes.length} Stücke`)}
           </p>
           <div className="player">

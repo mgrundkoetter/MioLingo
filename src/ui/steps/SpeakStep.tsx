@@ -3,6 +3,7 @@ import { needsArticle } from '../../core/answer'
 import { AssessmentStatus, RatedPhrase } from '../Assessment'
 import { Player, Recorder } from '../controls'
 import { useSpeaking } from '../useSpeaking'
+import { language } from '../../language'
 
 type Props = { item: Item; recall: boolean; onDone: (results: Record<string, boolean>) => void }
 
@@ -10,13 +11,13 @@ type Props = { item: Item; recall: boolean; onDone: (results: Record<string, boo
 export function SpeakStep({ item, recall, onDone }: Props) {
   // Für einzelne Wörter ist die Bewertung zu unzuverlässig.
   const rated = item.kind === 'sentence'
-  const { recorder, recording, revealed, reveal, assessment, compare } = useSpeaking({ text: item.it, audioId: item.id, rated, open: !recall })
+  const { recorder, recording, revealed, reveal, assessment, compare } = useSpeaking({ text: item.text, audioId: item.id, rated, open: !recall })
 
   return (
     <>
-      <h1>{recall ? 'Sag es auf Italienisch' : 'Hör zu und sprich nach'}</h1>
+      <h1>{recall ? `Sag es auf ${language.language}` : 'Hör zu und sprich nach'}</h1>
       <div className="prompt">
-        {revealed && <RatedPhrase text={item.it} assessment={assessment} />}
+        {revealed && <RatedPhrase text={item.text} assessment={assessment} />}
         <p className={revealed ? undefined : 'phrase'}>{item.de}</p>
         {!revealed && needsArticle(item) && <p className="small">Mit Artikel</p>}
         {revealed && !recording && <Player itemId={item.id} autoPlay={!recorder.url} />}

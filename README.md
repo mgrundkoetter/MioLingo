@@ -66,6 +66,16 @@ Wenn du mal einen Tag auslässt, geht deine Serie nicht verloren.
 
 Du kannst schon etwas Italienisch? Öffne eine Einheit und tippe auf „Kann ich schon“. Nach einem kurzen Test darfst du sie überspringen.
 
+## Englisch
+
+Für Englisch gibt es die Schwester-App **[MyLingo](https://mgrundkoetter.github.io/MioLingo/en/)**. Sie funktioniert genauso, hat aber eigene Figuren, eigene Bilder und einen eigenen Lernstand. Bisher sind es zwei Einheiten zum Ausprobieren: Meine Schule und Mein Wochenende.
+
+<p>
+  <img src="docs/englisch-start.png" width="24%" alt="Startseite von MyLingo in Grün mit der nächsten Lektion">
+  <img src="docs/englisch-dialog.png" width="24%" alt="Englischer Dialog mit Ruby am ersten Schultag">
+  <img src="docs/englisch-bild.png" width="24%" alt="Einheit „Meine Schule“ mit dem halb aufgedeckten Bild der Tower Bridge">
+</p>
+
 ## Auf dem iPhone einrichten
 
 1. Öffne die [App](https://mgrundkoetter.github.io/MioLingo/) in Safari.
@@ -93,11 +103,13 @@ npm run dev
 | `npm run audio` | Fehlende oder geänderte Audiodateien erzeugen (Mac mit Apple Silicon, `uv` und `ffmpeg`) |
 | `npm run audio:check` | Alle Aufnahmen per Spracherkennung prüfen |
 
+Alle Befehle gelten für Italienisch. Mit `SPRACHE=en` davor, zum Beispiel `SPRACHE=en npm run dev`, gelten sie für Englisch. `npm run build` und `npm test` nehmen beide Sprachen.
+
 Jeder Push auf `main` wird nach grünen Tests veröffentlicht. Geplant wird über [Issues](https://github.com/mgrundkoetter/MioLingo/issues) und [Milestones](https://github.com/mgrundkoetter/MioLingo/milestones).
 
 ## Inhalte ergänzen
 
-Jede Einheit ist eine Datei in `content/units/`. Die Tests je Stufe stehen in `content/exams.yaml`. Zu einer Einheit gehört ein Bild `content/pictures/<id>.svg` im Format 600 x 400. Nach einer Änderung an italienischen Texten `npm run audio` ausführen und die neuen Dateien mit einchecken.
+Jede Sprache hat einen Ordner in `sprachen/`, für Italienisch ist es `sprachen/it/`. Eine Einheit ist eine Datei in `units/`, die Tests je Stufe stehen in `exams.yaml`. Zu einer Einheit gehört ein Bild `pictures/<id>.svg` im Format 600 x 400. Nach einer Änderung an den Texten `npm run audio` ausführen und die neuen Dateien mit einchecken.
 
 ```yaml
 - id: s01
@@ -115,4 +127,4 @@ Am Ende der Datei stehen ein Dialog (`dialog`), eine Hörgeschichte (`story`), e
 
 ## Dank
 
-Die Stimmen Marco und Giulia gehören keinen echten Menschen. Sie sind mit [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) (Apache 2.0) entworfen und erzeugt. Die Schriften sind Bodoni Moda und Manrope (OFL).
+Die Stimmen gehören keinen echten Menschen. Sie sind mit [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) (Apache 2.0) entworfen und erzeugt. Die Schriften sind Bodoni Moda, Cabin und Manrope (OFL).
