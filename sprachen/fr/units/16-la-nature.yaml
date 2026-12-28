@@ -2,7 +2,10 @@ id: la-nature
 title: Träume und Natur
 subtitle: "Höflich bitten und sagen, was du gern tun würdest"
 stage: 4
-picture: { fr: "Le rocher Percé", de: "Der Felsen von Percé am Atlantik" }
+picture:
+  fr: "Le rocher Percé"
+  de: "Der Felsen von Percé am Atlantik"
+  about: "Der Felsen steht am Atlantik, im Osten der Provinz Québec, und ist über 400 Meter lang. Früher hatte er noch einen zweiten Bogen, der 1845 einstürzte. Auf der Insel daneben brüten Zehntausende Basstölpel."
 lessons:
   - rule:
       id: hoeflich

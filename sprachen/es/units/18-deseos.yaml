@@ -2,7 +2,10 @@ id: deseos
 title: "Wünsche"
 subtitle: "Wünschen, hoffen, warnen und Abschied nehmen"
 stage: 4
-picture: { es: "El monte Fitz Roy", de: "Der Fitz Roy in Patagonien" }
+picture:
+  es: "El monte Fitz Roy"
+  de: "Der Fitz Roy in Patagonien"
+  about: "Der Fitz Roy ist 3.405 Meter hoch. Die Ureinwohner nannten ihn Chaltén, den „rauchenden Berg“, weil an der Spitze fast immer Wolken hängen. Der spätere Name erinnert an den Kapitän, mit dem Charles Darwin um die Welt segelte."
 lessons:
   - rule:
       id: quiero-que

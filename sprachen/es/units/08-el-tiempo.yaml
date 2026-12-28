@@ -2,7 +2,10 @@ id: el-tiempo
 title: "Wetter und Jahreszeiten"
 subtitle: "Über Wetter, Monate und Pläne sprechen"
 stage: 3
-picture: { es: "El oasis de Huacachina", de: "Die Oase Huacachina" }
+picture:
+  es: "El oasis de Huacachina"
+  de: "Die Oase Huacachina"
+  about: "Rund um den kleinen See liegt nur Wüste, mit Dünen so hoch wie Kirchtürme. Eine Legende erzählt, dass er aus dem Spiegel einer Prinzessin entstand. Heute sausen Besucher auf Brettern die Dünen hinunter."
 lessons:
   - rule:
       id: wetter

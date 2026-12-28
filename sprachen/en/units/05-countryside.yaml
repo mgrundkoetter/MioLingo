@@ -2,7 +2,10 @@ id: countryside
 title: Auf dem Land
 subtitle: Tiere und Orte vergleichen, sagen, wie jemand etwas tut
 stage: 2
-picture: { en: The Cliffs of Moher, de: Die Klippen von Moher in Irland }
+picture:
+  en: "The Cliffs of Moher"
+  de: "Die Klippen von Moher in Irland"
+  about: "Die Klippen im Westen Irlands ragen bis zu 214 Meter aus dem Atlantik. Im Frühling und Sommer nisten hier Tausende Seevögel, darunter Papageitaucher. In einem Harry-Potter-Film waren die Klippen auch schon zu sehen."
 lessons:
   - rule:
       id: comparative

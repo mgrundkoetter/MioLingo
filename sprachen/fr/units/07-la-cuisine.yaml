@@ -2,7 +2,10 @@ id: la-cuisine
 title: Essen und Kochen
 subtitle: "Zutaten, Mengen und Hilfe in der Küche"
 stage: 3
-picture: { fr: "Le jet d'eau de Genève", de: "Der Jet d'eau in Genf" }
+picture:
+  fr: "Le jet d'eau de Genève"
+  de: "Der Jet d'eau in Genf"
+  about: "Die Fontäne schießt 140 Meter hoch. In jeder Sekunde fliegen 500 Liter Wasser in die Luft. Entstanden ist sie im 19. Jahrhundert als Ventil: Wenn ein Wasserwerk zu viel Druck hatte, ließ man ihn hier ab."
 lessons:
   - rule:
       id: boire-mettre

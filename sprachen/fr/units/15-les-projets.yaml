@@ -2,7 +2,10 @@ id: les-projets
 title: Pläne
 subtitle: "Über morgen, nächstes Jahr und Träume sprechen"
 stage: 4
-picture: { fr: "Les chutes du Niagara", de: "Die Niagarafälle" }
+picture:
+  fr: "Les chutes du Niagara"
+  de: "Die Niagarafälle"
+  about: "Die Niagarafälle liegen zwischen Kanada und den USA. Am größten Fall stürzt das Wasser rund 50 Meter tief. 1901 ließ sich die Lehrerin Annie Taylor in einem Fass hinuntertreiben, an ihrem 63. Geburtstag, und überlebte."
 lessons:
   - rule:
       id: futur

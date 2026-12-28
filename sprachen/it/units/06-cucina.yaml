@@ -2,7 +2,10 @@ id: cucina
 title: Essen und Kochen
 subtitle: Zutaten, Mengen und Rezepte
 stage: 1
-picture: { it: La pizza Margherita, de: Die Pizza Margherita }
+picture:
+  it: "La pizza Margherita"
+  de: "Die Pizza Margherita"
+  about: "Tomate, Mozzarella und Basilikum haben die Farben der italienischen Flagge. Der Legende nach backte ein Pizzabäcker in Neapel diese Pizza 1889 für Königin Margherita. Die Kunst der Pizzabäcker aus Neapel gehört heute zum Kulturerbe der UNESCO."
 
 lessons:
   - rule:

@@ -2,7 +2,10 @@ id: opinions
 title: "Meinungen"
 subtitle: "Zustimmen, widersprechen und Vermutungen äußern"
 stage: 4
-picture: { en: "Flinders Street Station in Melbourne", de: "Der Bahnhof Flinders Street in Melbourne" }
+picture:
+  en: "Flinders Street Station in Melbourne"
+  de: "Der Bahnhof Flinders Street in Melbourne"
+  about: "Der gelbe Bahnhof mit der grünen Kuppel ist seit 1910 fertig. Über dem Eingang zeigen viele Uhren, wann die nächsten Züge fahren. „Wir treffen uns unter den Uhren“, sagt man in Melbourne bis heute."
 lessons:
   - rule:
       id: i-agree

@@ -2,7 +2,10 @@ id: les-cadeaux
 title: Geschenke und Geschäfte
 subtitle: Einkaufen, vergleichen und auswählen
 stage: 2
-picture: { fr: Dinant et la Meuse, de: Dinant an der Maas }
+picture:
+  fr: "Dinant et la Meuse"
+  de: "Dinant an der Maas"
+  about: "Dinant liegt zwischen dem Fluss Maas und einem steilen Felsen mit einer Festung. Hier wurde 1814 Adolphe Sax geboren, der Erfinder des Saxofons. Berühmt sind auch die Kekse der Stadt, sie sind so hart, dass man sie besser lutscht als beißt."
 lessons:
   - rule:
       id: mengen

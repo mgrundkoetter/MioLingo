@@ -2,7 +2,10 @@ id: stormy-coast
 title: Sturm an der Küste
 subtitle: Vom Wetter reden und erzählen, was gerade los war
 stage: 2
-picture: { en: Fanad Lighthouse, de: Der Leuchtturm von Fanad im Norden Irlands }
+picture:
+  en: "Fanad Lighthouse"
+  de: "Der Leuchtturm von Fanad im Norden Irlands"
+  about: "Der Leuchtturm steht in Donegal, ganz im Norden der Insel. Gebaut wurde er, nachdem 1811 vor der Küste ein Kriegsschiff gesunken war. Überlebt haben soll nur der Papagei des Kapitäns. Seit 1817 leuchtet der Turm den Schiffen."
 lessons:
   - rule:
       id: will

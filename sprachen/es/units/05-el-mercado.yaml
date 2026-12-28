@@ -2,7 +2,10 @@ id: el-mercado
 title: Auf dem Markt
 subtitle: Einkaufen, vergleichen und vom Alltag erzählen
 stage: 2
-picture: { es: "Las calles de Guanajuato", de: "Die bunten Häuser von Guanajuato" }
+picture:
+  es: "Las calles de Guanajuato"
+  de: "Die bunten Häuser von Guanajuato"
+  about: "Guanajuato wurde durch Silber reich, das man in den Bergen ringsum fand. Viele Straßen laufen unter der Stadt durch Tunnel, wo früher ein Fluss floss. Eine Gasse ist so schmal, dass man sich von Balkon zu Balkon küssen kann."
 lessons:
   - rule:
       id: este-ese

@@ -2,7 +2,10 @@ id: dreams
 title: "Was wäre, wenn"
 subtitle: "Träumen, wünschen und Rat geben"
 stage: 4
-picture: { en: "The Twelve Apostles", de: "Die Zwölf Apostel an der Great Ocean Road" }
+picture:
+  en: "The Twelve Apostles"
+  de: "Die Zwölf Apostel an der Great Ocean Road"
+  about: "Wind und Wellen haben diese Felsen aus der Küste gewaschen. Zwölf waren es nie, der Name klang nur gut. 2005 stürzte einer von ihnen ins Meer. Früher hieß die Gruppe „Die Sau und ihre Ferkel“."
 lessons:
   - rule:
       id: would-could

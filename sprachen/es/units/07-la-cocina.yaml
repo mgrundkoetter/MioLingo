@@ -2,7 +2,10 @@ id: la-cocina
 title: "Essen und Kochen"
 subtitle: "Vom Kochen erzählen, Rezepte verstehen und Tipps geben"
 stage: 3
-picture: { es: "La costa de Lima", de: "Die Steilküste von Lima" }
+picture:
+  es: "La costa de Lima"
+  de: "Die Steilküste von Lima"
+  about: "Lima liegt auf hohen Klippen über dem Pazifik, und Gleitschirmflieger nutzen den Wind. Es regnet hier fast nie, obwohl der Himmel im Winter monatelang grau ist. Berühmt ist Ceviche, roher Fisch in Limettensaft."
 lessons:
   - rule:
       id: perfekt

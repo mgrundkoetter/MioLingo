@@ -2,7 +2,10 @@ id: recuerdos
 title: "Erinnerungen"
 subtitle: "Erzählen, wie es früher war"
 stage: 4
-picture: { es: "El barrio de La Boca", de: "Das Viertel La Boca in Buenos Aires" }
+picture:
+  es: "El barrio de La Boca"
+  de: "Das Viertel La Boca in Buenos Aires"
+  about: "In La Boca lebten viele Einwanderer aus Italien. Für ihre Häuser aus Blech nahmen sie, was im Hafen an Schiffsfarbe übrig war, deshalb ist alles so bunt. Auf der Straße wird Tango getanzt."
 lessons:
   - rule:
       id: imperfekt-ar

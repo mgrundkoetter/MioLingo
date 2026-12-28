@@ -2,7 +2,10 @@ id: le-temps
 title: Wetter und Jahreszeiten
 subtitle: "Über Wetter, Monate und Ausflüge sprechen"
 stage: 3
-picture: { fr: "Le château de Chillon", de: "Schloss Chillon am Genfersee" }
+picture:
+  fr: "Le château de Chillon"
+  de: "Schloss Chillon am Genfersee"
+  about: "Das Schloss steht auf einem Felsen direkt am Ufer des Genfersees und wurde schon im 12. Jahrhundert erwähnt. Im Keller war ein Mann jahrelang an eine Säule gekettet. Der Dichter Lord Byron schrieb darüber ein berühmtes Gedicht."
 lessons:
   - rule:
       id: wetter

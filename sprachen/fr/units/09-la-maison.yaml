@@ -2,7 +2,10 @@ id: la-maison
 title: Wohnen und Tagesablauf
 subtitle: "Räume beschreiben und vom Morgen bis zum Abend erzählen"
 stage: 3
-picture: { fr: "La ville de Gruyères", de: "Das Städtchen Greyerz" }
+picture:
+  fr: "La ville de Gruyères"
+  de: "Das Städtchen Greyerz"
+  about: "Aus dieser Gegend kommt der Käse, der so heißt wie die Stadt: Gruyère, auf Deutsch Greyerzer. Im Wappen steht ein Kranich, auf Französisch *grue*. Autos müssen vor dem Städtchen parken."
 lessons:
   - rule:
       id: reflexiv

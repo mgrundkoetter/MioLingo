@@ -2,7 +2,10 @@ id: plans
 title: "Pläne"
 subtitle: "Dich verabreden und sagen, was passieren wird oder könnte"
 stage: 4
-picture: { en: "The Great Barrier Reef", de: "Das Great Barrier Reef" }
+picture:
+  en: "The Great Barrier Reef"
+  de: "Das Great Barrier Reef"
+  about: "Das größte Korallenriff der Erde ist über 2.300 Kilometer lang. Korallen sehen aus wie Pflanzen, sind aber winzige Tiere. Hier leben rund 1.500 Fischarten. Weil das Meer wärmer wird, ist das Riff in Gefahr."
 lessons:
   - rule:
       id: meeting-tomorrow

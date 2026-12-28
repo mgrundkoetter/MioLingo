@@ -2,7 +2,10 @@ id: wildlife
 title: "Tiere und Natur"
 subtitle: "Beschreiben, was gemacht wird, und über Natur sprechen"
 stage: 4
-picture: { en: "Uluru", de: "Der Uluru im roten Zentrum Australiens" }
+picture:
+  en: "Uluru"
+  de: "Der Uluru im roten Zentrum Australiens"
+  about: "Der Uluru ist ein einziger Felsen, 348 Meter hoch, und der größte Teil liegt unter der Erde. Für die Anangu, die hier seit sehr langer Zeit leben, ist er heilig. Seit 2019 darf deshalb niemand mehr hinaufklettern."
 lessons:
   - rule:
       id: passive-present

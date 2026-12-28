@@ -2,7 +2,10 @@ id: rules
 title: "Schule und Regeln"
 subtitle: "Sagen, was erlaubt ist, Rat geben und Dinge genau beschreiben"
 stage: 3
-picture: { en: "Chicago and Lake Michigan", de: "Die Skyline von Chicago am Michigansee" }
+picture:
+  en: "Chicago and Lake Michigan"
+  de: "Die Skyline von Chicago am Michigansee"
+  about: "1871 brannte ein großer Teil von Chicago ab. Beim Wiederaufbau entstand hier 1885 eines der ersten Hochhäuser der Welt. Das Wasser davor sieht aus wie ein Meer, ist aber der Michigansee, und das andere Ufer sieht man meist nicht."
 lessons:
   - rule:
       id: must-not-need-not

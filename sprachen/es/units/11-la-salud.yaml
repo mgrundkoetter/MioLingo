@@ -2,7 +2,10 @@ id: la-salud
 title: "Gesundheit"
 subtitle: "Sagen, was wehtut, Rat geben und zum Arzt gehen"
 stage: 3
-picture: { es: "El lago Titicaca", de: "Der Titicacasee" }
+picture:
+  es: "El lago Titicaca"
+  de: "Der Titicacasee"
+  about: "Der Titicacasee liegt auf über 3.800 Metern zwischen Peru und Bolivien. Die Uros leben hier auf Inseln, die sie selbst aus Schilf bauen. Unten verfault das Schilf, deshalb legen sie oben immer neues nach."
 lessons:
   - rule:
       id: doler

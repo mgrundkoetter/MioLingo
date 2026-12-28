@@ -2,7 +2,10 @@ id: la-sante
 title: Gesundheit
 subtitle: "Sagen, was wehtut, und gute Ratschläge geben"
 stage: 3
-picture: { fr: "Les vignes de Lavaux", de: "Die Weinberge von Lavaux am Genfersee" }
+picture:
+  fr: "Les vignes de Lavaux"
+  de: "Die Weinberge von Lavaux am Genfersee"
+  about: "Schon vor fast tausend Jahren legten Mönche hier die ersten Terrassen für den Wein an. Man sagt, in Lavaux scheinen drei Sonnen: die am Himmel, die im See gespiegelte und die Wärme der Steinmauern."
 lessons:
   - rule:
       id: avoir-mal

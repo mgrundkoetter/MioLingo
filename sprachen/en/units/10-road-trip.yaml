@@ -2,7 +2,10 @@ id: road-trip
 title: "Unterwegs im Auto"
 subtitle: "Von Reisen erzählen, Wege beschreiben und nach Entfernungen fragen"
 stage: 3
-picture: { en: "Monument Valley", de: "Monument Valley im Westen der USA" }
+picture:
+  en: "Monument Valley"
+  de: "Monument Valley im Westen der USA"
+  about: "Die roten Felsen stehen an der Grenze zwischen Utah und Arizona und sind bis zu 300 Meter hoch. Das Land gehört zum Gebiet der Navajo. Viele kennen das Tal aus alten Westernfilmen, die hier gedreht wurden."
 lessons:
   - rule:
       id: for-since

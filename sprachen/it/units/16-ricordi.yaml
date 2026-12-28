@@ -2,7 +2,10 @@ id: ricordi
 title: Erinnerungen
 subtitle: Von früher erzählen und beschreiben
 stage: 4
-picture: { it: Il Duomo di Firenze, de: Der Dom von Florenz }
+picture:
+  it: "Il Duomo di Firenze"
+  de: "Der Dom von Florenz"
+  about: "Die Kuppel des Doms wurde 1436 fertig und ist bis heute die größte gemauerte Kuppel der Welt. Filippo Brunelleschi baute sie ohne ein stützendes Holzgerüst. Wie genau das ging, verriet er nicht."
 
 lessons:
   - rule:

@@ -2,7 +2,10 @@ id: les-opinions
 title: Meinungen
 subtitle: "Sagen, was du denkst, zustimmen und widersprechen"
 stage: 4
-picture: { fr: "Le lac Moraine", de: "Der Moraine Lake in den Rocky Mountains" }
+picture:
+  fr: "Le lac Moraine"
+  de: "Der Moraine Lake in den Rocky Mountains"
+  about: "Der See ist so türkis, weil Gletscher Gestein zu feinem Mehl zerreiben, das im Wasser schwebt. Zehn Gipfel stehen um ihn herum. Sie waren früher auf dem kanadischen 20-Dollar-Schein zu sehen."
 lessons:
   - rule:
       id: je-trouve-que

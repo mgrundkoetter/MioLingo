@@ -2,7 +2,10 @@ id: feeling-ill
 title: "Gesund und krank"
 subtitle: "Sagen, wie es dir geht, und beim Arzt zurechtkommen"
 stage: 3
-picture: { en: "The Golden Gate Bridge in San Francisco", de: "Die Golden Gate Bridge in San Francisco" }
+picture:
+  en: "The Golden Gate Bridge in San Francisco"
+  de: "Die Golden Gate Bridge in San Francisco"
+  about: "Als die Brücke 1937 eröffnet wurde, hatte sie die längste Spannweite der Welt. Ihre Farbe heißt „International Orange“ und ist auch im Nebel gut zu sehen. Den gibt es hier vor allem im Sommer oft."
 lessons:
   - rule:
       id: feel-look

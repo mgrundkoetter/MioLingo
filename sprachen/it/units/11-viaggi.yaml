@@ -2,7 +2,10 @@ id: viaggi
 title: Wege, Bahn und Hotel
 subtitle: Unterwegs in Italien
 stage: 2
-picture: { it: La gondola, de: Die Gondel in Venedig }
+picture:
+  it: "La gondola"
+  de: "Die Gondel in Venedig"
+  about: "Eine Gondel ist etwa elf Meter lang und schief gebaut: Die linke Seite ist breiter als die rechte. Das gleicht aus, dass der Gondoliere nur auf einer Seite rudert. So fährt das Boot trotzdem geradeaus."
 
 lessons:
   - rule:

@@ -2,7 +2,10 @@ id: memories
 title: "Erinnerungen"
 subtitle: "Erzählen, was vorher war und was jemand gesagt hat"
 stage: 4
-picture: { en: "The Sydney Opera House", de: "Die Oper von Sydney" }
+picture:
+  en: "The Sydney Opera House"
+  de: "Die Oper von Sydney"
+  about: "Den Entwurf zeichnete der Däne Jørn Utzon. Der Bau sollte vier Jahre dauern, am Ende wurden es vierzehn, eröffnet wurde 1973. Auf den Dächern liegen über eine Million Fliesen, ein bisschen wie in dieser App."
 lessons:
   - rule:
       id: past-perfect

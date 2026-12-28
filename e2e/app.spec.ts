@@ -575,10 +575,12 @@ test('Lektionen und alle Übungen legen das Bild einer Einheit', async ({ page }
   await seedWith(page, { ...done, lessons })
   await page.reload()
   await expect(picture).toHaveAccessibleName('Bild mit 23 von 24 Fliesen')
+  await expect(page.getByText(/Alfonso Bialetti/)).toHaveCount(0)
   await seedWith(page, { ...done, lessons: { ...lessons, 'al-bar/roleplay': '2020-01-01' } })
   await page.reload()
   await expect(picture).toHaveAccessibleName('Kaffee aus der Moka')
   await expect(page.getByText('Il caffè', { exact: true })).toBeVisible()
+  await expect(page.getByText(/Alfonso Bialetti/)).toBeVisible()
 })
 
 test('Paare-Sprint mit Nachschub, Abzug, Ende und Rekord', async ({ page }) => {

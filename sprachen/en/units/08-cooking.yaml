@@ -2,7 +2,10 @@ id: cooking
 title: "Essen und Kochen"
 subtitle: "Mengen nennen, Rezepte verstehen und zusammen kochen"
 stage: 3
-picture: { en: "A steamboat on the Mississippi", de: "Ein Raddampfer auf dem Mississippi in New Orleans" }
+picture:
+  en: "A steamboat on the Mississippi"
+  de: "Ein Raddampfer auf dem Mississippi in New Orleans"
+  about: "Im 19. Jahrhundert brachten Raddampfer Baumwolle und Reisende über den Mississippi. Der Schriftsteller Mark Twain war hier Lotse. Sein Künstlername war ein Ruf der Schiffer und bedeutete, dass das Wasser tief genug ist. New Orleans gilt außerdem als Geburtsort des Jazz."
 lessons:
   - rule:
       id: a-cup-of

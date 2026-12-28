@@ -2,7 +2,10 @@ id: un-dia-normal
 title: "Wohnen und Tagesablauf"
 subtitle: "Von deinem Tag und deiner Wohnung erzählen"
 stage: 3
-picture: { es: "Arequipa y el volcán Misti", de: "Arequipa mit dem Vulkan Misti" }
+picture:
+  es: "Arequipa y el volcán Misti"
+  de: "Arequipa mit dem Vulkan Misti"
+  about: "Arequipa heißt auch „die weiße Stadt“, weil viele Häuser aus hellem Vulkangestein gebaut sind. Der Vulkan Misti dahinter ist 5.822 Meter hoch. Er gilt noch als aktiv."
 lessons:
   - rule:
       id: stammwechsel

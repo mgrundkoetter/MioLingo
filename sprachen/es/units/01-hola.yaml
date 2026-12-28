@@ -2,7 +2,10 @@ id: hola
 title: Kennenlernen
 subtitle: Begrüßen, dich vorstellen und Fragen stellen
 stage: 1
-picture: { es: "La Plaza de España de Sevilla", de: "Die Plaza de España in Sevilla" }
+picture:
+  es: "La Plaza de España de Sevilla"
+  de: "Die Plaza de España in Sevilla"
+  about: "Der Platz wurde für die große Ausstellung von 1929 gebaut. An der Mauer hat fast jede spanische Provinz eine eigene Bank mit bunten Kacheln. Wer Star Wars mag, erkennt ihn wieder: Er war dort der Palast auf dem Planeten Naboo."
 lessons:
   - rule:
       id: ser

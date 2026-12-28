@@ -2,7 +2,10 @@ id: trip-to-dublin
 title: Reise nach Dublin
 subtitle: Pläne machen, Zeiten nennen und im Café bestellen
 stage: 2
-picture: { en: The Ha'penny Bridge in Dublin, de: Die Ha'penny Bridge in Dublin }
+picture:
+  en: "The Ha'penny Bridge in Dublin"
+  de: "Die Ha'penny Bridge in Dublin"
+  about: "Die Fußgängerbrücke führt seit 1816 über den Fluss Liffey. Wer hinüberwollte, zahlte einen halben Penny, auf Englisch *ha'penny*. Erst 1919 wurde der Übergang kostenlos, der Name blieb."
 lessons:
   - rule:
       id: going-to

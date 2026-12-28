@@ -2,7 +2,10 @@ id: opiniones
 title: "Meinungen"
 subtitle: "Sagen, was du denkst, bezweifelst und wichtig findest"
 stage: 4
-picture: { es: "El faro del fin del mundo", de: "Der Leuchtturm bei Ushuaia" }
+picture:
+  es: "El faro del fin del mundo"
+  de: "Der Leuchtturm bei Ushuaia"
+  about: "Der Leuchtturm steht auf einer kleinen Felseninsel im Beagle-Kanal, ganz im Süden Argentiniens. Viele halten ihn für den Leuchtturm am Ende der Welt aus dem Roman von Jules Verne. Der stand aber weiter östlich auf der Staateninsel."
 lessons:
   - rule:
       id: creo-que

@@ -2,6 +2,7 @@ import type { Unit } from '../content'
 import { CELLS, cellOwners, COLUMNS, laidCells } from '../core/picture'
 import type { Progress } from '../core/progress'
 import { language } from '../language'
+import { Mixed } from './RuleBody'
 
 const files = import.meta.glob<string>('#sprache/pictures/*.svg', { eager: true, query: '?url', import: 'default' })
 
@@ -42,11 +43,16 @@ export function Picture({ unit, progress, fresh = [] }: Props) {
 /** Was zu sehen ist, verrät erst das fertige Bild. */
 export const PictureTitle = ({ unit, progress }: Pick<Props, 'unit' | 'progress'>) =>
   laidCells(unit, progress) === CELLS && (
-    <p>
-      <span className="foreign" lang={language.code}>
-        {unit.picture.text}
-      </span>
-      <br />
-      {unit.picture.de}
-    </p>
+    <div className="about-picture">
+      <p>
+        <span className="foreign" lang={language.code}>
+          {unit.picture.text}
+        </span>
+        <br />
+        <span className="strong">{unit.picture.de}</span>
+      </p>
+      <p>
+        <Mixed text={unit.picture.about} />
+      </p>
+    </div>
   )

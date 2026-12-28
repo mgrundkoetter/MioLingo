@@ -2,7 +2,10 @@ id: au-revoir
 title: Abschied
 subtitle: "Wünsche, Ratschläge und ein letzter gemeinsamer Abend"
 stage: 4
-picture: { fr: "Une aurore boréale à Peggy's Cove", de: "Nordlicht über dem Leuchtturm von Peggy's Cove" }
+picture:
+  fr: "Une aurore boréale à Peggy's Cove"
+  de: "Nordlicht über dem Leuchtturm von Peggy's Cove"
+  about: "Der Leuchtturm steht seit 1915 auf den Granitfelsen von Nova Scotia. Lange war darin im Sommer sogar ein Postamt. Nordlichter entstehen, wenn Teilchen von der Sonne auf die Luft treffen. So weit im Süden sieht man sie nur selten."
 lessons:
   - rule:
       id: me-le

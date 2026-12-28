@@ -2,7 +2,10 @@ id: la-montagne
 title: Von Reisen erzählen
 subtitle: "Berichten, was du unterwegs erlebt hast"
 stage: 3
-picture: { fr: "Le Cervin", de: "Das Matterhorn" }
+picture:
+  fr: "Le Cervin"
+  de: "Das Matterhorn"
+  about: "Das Matterhorn ist 4.478 Meter hoch, über den Gipfel läuft die Grenze zwischen der Schweiz und Italien. 1865 standen zum ersten Mal Menschen oben. Beim Abstieg riss ein Seil, vier der sieben Bergsteiger starben."
 lessons:
   - rule:
       id: reflexiv-vergangenheit

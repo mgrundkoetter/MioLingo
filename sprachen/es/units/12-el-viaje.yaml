@@ -2,7 +2,10 @@ id: el-viaje
 title: "Von Reisen erzählen"
 subtitle: "Erlebnisse, Pannen und Eindrücke schildern"
 stage: 3
-picture: { es: "Machu Picchu", de: "Machu Picchu" }
+picture:
+  es: "Machu Picchu"
+  de: "Machu Picchu"
+  about: "Die Inka bauten Machu Picchu im 15. Jahrhundert auf einem Bergrücken, ohne Räder und ohne Werkzeug aus Eisen. Rund hundert Jahre später verließen sie es wieder. Die spanischen Eroberer haben die Stadt wohl nie gefunden."
 lessons:
   - rule:
       id: unregelmaessig-2

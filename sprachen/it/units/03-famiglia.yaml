@@ -2,7 +2,10 @@ id: famiglia
 title: Familie
 subtitle: Über Familie, Alter und Zuhause sprechen
 stage: 1
-picture: { it: Le case di Burano, de: Die bunten Häuser von Burano }
+picture:
+  it: "Le case di Burano"
+  de: "Die bunten Häuser von Burano"
+  about: "Burano ist eine kleine Insel in der Lagune von Venedig, bekannt für feine Spitze. Man erzählt, die Fischer hätten ihre Häuser so bunt gestrichen, um sie im Nebel wiederzufinden. Wer hier neu streichen will, muss die Farbe genehmigen lassen."
 lessons:
   - rule:
       id: mein-dein

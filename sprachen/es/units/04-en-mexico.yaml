@@ -2,7 +2,10 @@ id: en-mexico
 title: Unterwegs in Mexiko
 subtitle: Nach dem Weg fragen, Karten kaufen und ankommen
 stage: 2
-picture: { es: "La pirámide de Chichén Itzá", de: "Die Pyramide von Chichén Itzá" }
+picture:
+  es: "La pirámide de Chichén Itzá"
+  de: "Die Pyramide von Chichén Itzá"
+  about: "Die Maya bauten diese Pyramide vor rund tausend Jahren als Kalender. Alle Stufen zusammen ergeben 365, so viele wie die Tage im Jahr. Zum Frühlings- und Herbstanfang kriecht ein Schatten wie eine Schlange die Treppe hinunter."
 lessons:
   - rule:
       id: ortsangaben

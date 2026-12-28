@@ -2,7 +2,10 @@ id: new-york
 title: "Ankunft in New York"
 subtitle: "Erzählen, was du schon erlebt hast"
 stage: 3
-picture: { en: "The Statue of Liberty", de: "Die Freiheitsstatue in New York" }
+picture:
+  en: "The Statue of Liberty"
+  de: "Die Freiheitsstatue in New York"
+  about: "Die Freiheitsstatue war ein Geschenk aus Frankreich und steht seit 1886 im Hafen von New York. Ihr Gerüst entwarf Gustave Eiffel, der auch den Eiffelturm baute. Die Haut ist aus Kupfer und war am Anfang braun. Grün wurde sie erst an der Luft."
 lessons:
   - rule:
       id: present-perfect

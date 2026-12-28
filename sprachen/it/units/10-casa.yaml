@@ -2,7 +2,10 @@ id: casa
 title: Wohnen und Tagesablauf
 subtitle: Räume, Möbel und ein ganzer Tag
 stage: 2
-picture: { it: I trulli di Alberobello, de: Die Trulli von Alberobello }
+picture:
+  it: "I trulli di Alberobello"
+  de: "Die Trulli von Alberobello"
+  about: "Die Trulli stehen in Apulien, im Absatz des italienischen Stiefels. Ihre runden Dächer sind aus Stein, ganz ohne Mörtel. So ließen sie sich angeblich schnell abbauen, wenn jemand Steuern für das Haus eintreiben wollte."
 
 lessons:
   - rule:

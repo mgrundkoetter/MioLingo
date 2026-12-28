@@ -2,7 +2,10 @@ id: la-fiesta
 title: "Einladungen und Feste"
 subtitle: "Höflich bitten, vorschlagen und Rat geben"
 stage: 4
-picture: { es: "Los viñedos de Mendoza", de: "Die Weinberge von Mendoza vor den Anden" }
+picture:
+  es: "Los viñedos de Mendoza"
+  de: "Die Weinberge von Mendoza vor den Anden"
+  about: "Aus Mendoza kommt der größte Teil des argentinischen Weins, vor allem der rote Malbec. Es regnet hier wenig, deshalb bewässert man die Reben mit Schmelzwasser aus den Anden. In der Nähe steht der Aconcagua, mit 6.961 Metern der höchste Berg Amerikas."
 lessons:
   - rule:
       id: hoeflich

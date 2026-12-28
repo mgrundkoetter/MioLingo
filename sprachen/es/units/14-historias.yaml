@@ -2,7 +2,10 @@ id: historias
 title: "Geschichten erzählen"
 subtitle: "Hintergrund und Ereignis verbinden und spannend erzählen"
 stage: 4
-picture: { es: "Las cataratas de Iguazú", de: "Die Wasserfälle von Iguazú" }
+picture:
+  es: "Las cataratas de Iguazú"
+  de: "Die Wasserfälle von Iguazú"
+  about: "Iguazú besteht aus rund 275 einzelnen Wasserfällen an der Grenze zwischen Argentinien und Brasilien. Der höchste misst etwa 80 Meter, mehr als die Niagarafälle. Der Name kommt aus dem Guaraní und bedeutet „großes Wasser“."
 lessons:
   - rule:
       id: imperfekt-indefinido

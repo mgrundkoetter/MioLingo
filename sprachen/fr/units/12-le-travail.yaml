@@ -2,7 +2,10 @@ id: le-travail
 title: Arbeit und Schule
 subtitle: "Über Berufe, Aufgaben und Kollegen sprechen"
 stage: 3
-picture: { fr: "La vieille ville de Fribourg", de: "Die Altstadt von Freiburg im Üechtland" }
+picture:
+  fr: "La vieille ville de Fribourg"
+  de: "Die Altstadt von Freiburg im Üechtland"
+  about: "In Freiburg spricht man Französisch und Deutsch, der Fluss heißt Sarine oder Saane. Eine kleine Standseilbahn verbindet Unterstadt und Oberstadt. Sie fährt seit 1899 ohne Motor, angetrieben mit dem Abwasser der Stadt."
 lessons:
   - rule:
       id: savoir-connaitre

@@ -31,7 +31,7 @@ describe('Inhalte', () => {
   })
 
   it('zeichnen fremde Wörter in Erklärungen paarig mit * aus', () => {
-    const texts = [...items.map((i) => i.why ?? ''), ...units.flatMap((u) => u.dialog.turns).map((t) => t.why ?? ''), ...units.flatMap((u) => u.lessons).flatMap(({ rule }) => [...rule.text, rule.note ?? ''])]
+    const texts = [...units.map((u) => u.picture.about), ...items.map((i) => i.why ?? ''), ...units.flatMap((u) => u.dialog.turns).map((t) => t.why ?? ''), ...units.flatMap((u) => u.lessons).flatMap(({ rule }) => [...rule.text, rule.note ?? ''])]
     expect(texts.filter((t) => t.split('*').length % 2 === 0)).toEqual([])
   })
 

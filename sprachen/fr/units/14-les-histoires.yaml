@@ -2,7 +2,10 @@ id: les-histoires
 title: Geschichten erzählen
 subtitle: "Spannend berichten, was los war und was dann passierte"
 stage: 4
-picture: { fr: "Le vieux port de Montréal", de: "Der alte Hafen von Montréal" }
+picture:
+  fr: "Le vieux port de Montréal"
+  de: "Der alte Hafen von Montréal"
+  about: "Montréal ist die größte Stadt Nordamerikas, in der die meisten Menschen Französisch sprechen. Am alten Hafen kamen früher Schiffe mit Pelzen und Getreide an. Heute fährt man hier Riesenrad und im Winter Schlittschuh."
 lessons:
   - rule:
       id: imparfait-passe-compose

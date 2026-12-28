@@ -2,7 +2,10 @@ id: les-souvenirs
 title: Erinnerungen
 subtitle: "Von früher erzählen und beschreiben, wie es war"
 stage: 4
-picture: { fr: "Le château Frontenac à Québec", de: "Das Château Frontenac in Québec" }
+picture:
+  fr: "Le château Frontenac à Québec"
+  de: "Das Château Frontenac in Québec"
+  about: "Es sieht aus wie ein Schloss, war aber von Anfang an ein Hotel. Eine Eisenbahngesellschaft eröffnete es 1893, um reiche Reisende anzulocken. Québec ist außerdem berühmt für seine Altstadt mit einer Stadtmauer rundherum."
 lessons:
   - rule:
       id: imparfait

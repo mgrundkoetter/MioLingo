@@ -2,7 +2,10 @@ id: chez-papi
 title: Ferien bei Papi
 subtitle: Über Familie, Essen und Pläne sprechen
 stage: 1
-picture: { fr: Le Mont-Saint-Michel, de: Der Mont-Saint-Michel in der Normandie }
+picture:
+  fr: "Le Mont-Saint-Michel"
+  de: "Der Mont-Saint-Michel in der Normandie"
+  about: "Auf der kleinen Felseninsel steht seit über tausend Jahren ein Kloster. Zwischen Ebbe und Flut liegen hier bis zu 14 Meter, so viel wie an kaum einem anderen Ort in Europa. Nach der Revolution war das Kloster lange ein Gefängnis."
 lessons:
   - rule:
       id: possessiv

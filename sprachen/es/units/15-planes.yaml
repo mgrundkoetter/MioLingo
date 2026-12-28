@@ -2,7 +2,10 @@ id: planes
 title: "Pläne"
 subtitle: "Über morgen, nächstes Jahr und Bedingungen sprechen"
 stage: 4
-picture: { es: "El glaciar Perito Moreno", de: "Der Gletscher Perito Moreno" }
+picture:
+  es: "El glaciar Perito Moreno"
+  de: "Der Gletscher Perito Moreno"
+  about: "Der Gletscher ist etwa 30 Kilometer lang, seine Eiswand ragt um die 60 Meter aus dem Wasser. Manchmal schiebt er sich bis ans andere Ufer und staut den See. Dann bohrt sich das Wasser einen Tunnel, und die Eisbrücke bricht mit Getöse ein."
 lessons:
   - rule:
       id: futur

@@ -2,7 +2,10 @@ id: tempo-libero
 title: Freizeit und Hobbys
 subtitle: Über Vorlieben und Pläne sprechen
 stage: 1
-picture: { it: La Vespa, de: Die Vespa }
+picture:
+  it: "La Vespa"
+  de: "Die Vespa"
+  about: "Die Firma Piaggio baute die erste Vespa 1946 in der Toskana. Der Motor klang, und die schmale Taille sah aus wie bei einer Wespe, auf Italienisch *vespa*. So soll der Roller zu seinem Namen gekommen sein."
 
 lessons:
   - rule:

@@ -2,7 +2,10 @@ id: ayer
 title: Was gestern war
 subtitle: Erzählen, was du im Urlaub erlebt hast
 stage: 2
-picture: { es: "La playa de Tulum", de: "Der Strand von Tulum" }
+picture:
+  es: "La playa de Tulum"
+  de: "Der Strand von Tulum"
+  about: "Über dem Strand stehen die Ruinen einer Stadt der Maya, mit Mauern an drei Seiten und dem Meer an der vierten. Händler kamen in Kanus hierher. Im Sommer legen Meeresschildkröten nachts ihre Eier in den Sand."
 lessons:
   - rule:
       id: vergangenheit-ar
