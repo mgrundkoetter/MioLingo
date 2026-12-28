@@ -111,6 +111,10 @@ Deine begonnenen und die nächsten Einheiten funktionieren auch ohne Internet, s
 
 Dein Lernstand liegt nur auf deinem Gerät. Wenn du die App löschst, ist er weg. Sichere ihn deshalb ab und zu unter Einstellungen als Backup.
 
+## Fehler melden
+
+Dir ist ein falscher Text, eine schlechte Aufnahme oder ein Fehler in der App aufgefallen? Tippe in der App ganz unten auf „Fehler melden“ oder öffne das [Formular](https://github.com/mgrundkoetter/MioLingo/issues/new?template=fehler.yml). Du brauchst dafür ein kostenloses Konto bei GitHub. Die Version steht neben dem Link und wird aus der App heraus schon eingetragen.
+
 ---
 
 # Für Entwickler

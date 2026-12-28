@@ -1,0 +1,54 @@
+name: Fehler melden
+description: Etwas stimmt nicht, zum Beispiel ein Text, eine Aufnahme oder die App selbst.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke, dass du dir die Zeit nimmst! Deine Meldung ist öffentlich. Schreib deshalb bitte nichts Persönliches hinein.
+
+  - type: input
+    id: version
+    attributes:
+      label: App und Version
+      description: Steht in der App ganz unten auf der Startseite und in den Einstellungen. Kommst du aus der App, ist das Feld schon ausgefüllt.
+      placeholder: MioLingo 2026.12.28-a1b2c3d
+    validations:
+      required: true
+
+  - type: dropdown
+    id: art
+    attributes:
+      label: Worum geht es?
+      options:
+        - Ein Text oder eine Übersetzung ist falsch
+        - Eine richtige Antwort wird nicht angenommen
+        - Eine Aufnahme klingt falsch
+        - Die App funktioniert nicht richtig
+        - Etwas anderes
+    validations:
+      required: true
+
+  - type: input
+    id: stelle
+    attributes:
+      label: Wo ist es dir aufgefallen?
+      description: Einheit, Lektion oder Seite. Bei Texten und Aufnahmen hilft der genaue Satz.
+      placeholder: "In der Bar, Lektion 2: Vorrei un caffè, per favore."
+    validations:
+      required: true
+
+  - type: textarea
+    id: beschreibung
+    attributes:
+      label: Was ist passiert?
+      description: Schreib auch dazu, was du stattdessen erwartet hast. Bildschirmfotos kannst du hier einfügen.
+    validations:
+      required: true
+
+  - type: input
+    id: geraet
+    attributes:
+      label: Gerät
+      description: Nur nötig, wenn die App nicht richtig funktioniert.
+      placeholder: iPhone 15, iOS 26, vom Home-Bildschirm geöffnet

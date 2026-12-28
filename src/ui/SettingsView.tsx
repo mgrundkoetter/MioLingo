@@ -8,6 +8,7 @@ import { isInstalled } from '../platform/install'
 import { MicrophoneSettings } from './MicrophoneSettings'
 import { PronunciationSettings } from './PronunciationSettings'
 import { language, otherApps } from '../language'
+import { appVersion, reportUrl } from './report'
 
 type Props = { progress: Progress; today: Day; onReplace: (progress: Progress) => void }
 
@@ -79,6 +80,17 @@ export function SettingsView({ progress, today, onReplace }: Props) {
           <li>Wähle „Sofort ausführen“, damit keine Rückfrage kommt.</li>
           <li>Füge die Aktion „Mitteilung anzeigen“ hinzu und schreib zum Beispiel „Zeit für {language.language}“.</li>
         </ol>
+      </section>
+
+      <section className="note">
+        <h2>Fehler melden</h2>
+        <p>Ist dir ein falscher Text, eine schlechte Aufnahme oder ein Fehler in der App aufgefallen? Sag es uns auf GitHub. Du brauchst dafür ein kostenloses Konto.</p>
+        <p>
+          Deine Version: <span className="strong">{appVersion}</span>
+        </p>
+        <a className="btn" href={reportUrl} target="_blank" rel="noreferrer">
+          Fehler melden
+        </a>
       </section>
 
       {otherApps.map((app) => (
