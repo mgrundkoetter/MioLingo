@@ -1,0 +1,373 @@
+id: working-abroad
+title: "Praktikum im Ausland"
+subtitle: "Dich bewerben, im Job zurechtkommen und höflich schreiben"
+stage: 3
+schoolOnly: true
+picture:
+  en: "Table Mountain in Cape Town"
+  de: "Der Tafelberg in Kapstadt"
+  about: "Der Tafelberg ist oben fast ganz flach und gut 1.000 Meter hoch. Seit 1929 fährt eine Seilbahn hinauf. Liegen Wolken auf dem Gipfel, sagen die Leute in Kapstadt, der Berg habe sein Tischtuch aufgelegt. Englisch ist eine von mehreren Amtssprachen Südafrikas."
+lessons:
+  - rule:
+      id: supposed-to
+      title: "Sollen: be supposed to, ought to"
+      text:
+        - "Erwartet jemand etwas von dir, heißt „sollen“ *be supposed to*: *I'm supposed to start at eight.* Mit *was* war es so geplant: *He was supposed to call.*"
+        - "*Ought to* bedeutet fast dasselbe wie *should*: Es wäre gut oder richtig. *You ought to thank her.*"
+      examples:
+        - { en: "You're supposed to wear a hat.", de: "Du sollst einen Hut tragen." }
+        - { en: "We aren't supposed to eat here.", de: "Wir sollen hier nicht essen." }
+        - { en: "You ought to see a doctor.", de: "Du solltest zum Arzt gehen." }
+      note: "Fragst du „Soll ich …?“, sagst du *Shall I …?*: *Shall I help you?*"
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Ist es ein eigener Wunsch oder erwartet es jemand?"
+      options:
+        - "Jemand erwartet es."
+        - "Es ist ein eigener Wunsch."
+        - "Es ist ein Zufall."
+    words:
+      - { id: internship, en: "internship", de: "Praktikum" }
+      - { id: boss, en: "boss", de: "Chef, Chefin" }
+      - { id: colleague, en: "colleague", de: "Kollege, Kollegin" }
+      - { id: shift, en: "shift", de: "Schicht" }
+      - { id: duty, en: "duty", de: "Pflicht, Aufgabe" }
+    sentences:
+      - { id: s01, en: "I'm supposed to be at work at eight.", de: "Ich soll um acht bei der Arbeit sein.", alt: [ "At eight I'm supposed to be at work." ], gap: [ "supposed", "suppose", "supposing" ], why: "„Sollen“ heißt *be supposed to*.", rule: supposed-to }
+      - { id: s02, en: "My colleagues are very friendly.", de: "Meine Kollegen sind sehr freundlich." }
+      - { id: s03, en: "We aren't supposed to use our phones during the shift.", de: "Wir sollen während der Schicht unsere Handys nicht benutzen.", alt: [ "During the shift we aren't supposed to use our phones." ], gap: [ "to", "for", "that" ], why: "Nach *supposed* steht *to* mit der Grundform.", rule: supposed-to }
+      - { id: s04, en: "You ought to tell your boss.", de: "Du solltest es deiner Chefin sagen.", alt: [ "You should tell your boss." ], gap: [ "ought", "should", "must" ], why: "Vor *to* passt nur *ought*.", rule: supposed-to }
+      - { id: s05, en: "Shall I make some coffee?", de: "Soll ich Kaffee machen?", alt: [ "Shall I make coffee?" ], gap: [ "Shall", "Am", "Have" ], why: "„Soll ich …?“ heißt *Shall I …?*", rule: supposed-to }
+      - { id: s06, en: "Answering the phone is one of my duties.", de: "Ans Telefon zu gehen, ist eine meiner Aufgaben.", alt: [ "One of my duties is answering the phone." ] }
+  - rule:
+      id: have-done
+      title: "Machen lassen: have it done"
+      text:
+        - "Macht es jemand anders für dich, sagst du *have*, dann die Sache, dann die dritte Form: *I have my hair cut*, ich lasse mir die Haare schneiden."
+        - "*Have* passt sich der Zeit an: *She had her bike repaired*, sie ließ ihr Rad reparieren."
+      examples:
+        - { en: "We're having the kitchen painted.", de: "Wir lassen gerade die Küche streichen." }
+        - { en: "He had his photo taken.", de: "Er ließ sich fotografieren." }
+        - { en: "You should have your eyes tested.", de: "Du solltest deine Augen testen lassen." }
+      note: "Die Reihenfolge ist wichtig: *I had cut my hair* heißt „Ich hatte mir die Haare selbst geschnitten“."
+    discover:
+      sentences: [ s07, s09 ]
+      q: "Wer macht die Arbeit?"
+      options:
+        - "Jemand anders"
+        - "Die Person am Satzanfang selbst"
+        - "Alle zusammen"
+    words:
+      - { id: hairdresser, en: "hairdresser", de: "Friseur, Friseurin" }
+      - { id: certificate, en: "certificate", de: "Zeugnis, Bescheinigung" }
+      - { id: passport-photo, en: "passport photo", de: "Passfoto" }
+      - { id: to-translate, en: "to translate", de: "übersetzen" }
+      - { id: to-deliver, en: "to deliver", de: "liefern" }
+    sentences:
+      - { id: s07, en: "I had my certificate translated.", de: "Ich habe mein Zeugnis übersetzen lassen.", gap: [ "translated", "translate", "translating" ], why: "Nach der Sache steht die dritte Form.", rule: have-done }
+      - { id: s08, en: "The hairdresser is closed on Mondays.", de: "Der Friseur hat montags geschlossen.", alt: [ "On Mondays the hairdresser is closed.", "The hairdresser's is closed on Mondays." ] }
+      - { id: s09, en: "We're having the food delivered.", de: "Wir lassen uns das Essen liefern.", gap: [ "having", "being", "making" ], why: "„Machen lassen“ heißt *have something done*.", rule: have-done }
+      - { id: s10, en: "She has her hair cut every month.", de: "Sie lässt sich jeden Monat die Haare schneiden.", alt: [ "Every month she has her hair cut." ], gap: [ "has", "lets", "makes" ], why: "Jemand anders macht es für sie, also *has*.", rule: have-done }
+      - { id: s11, en: "I need two passport photos.", de: "Ich brauche zwei Passfotos." }
+      - { id: s12, en: "He had his suit cleaned for the interview.", de: "Er ließ seinen Anzug für das Gespräch reinigen.", alt: [ "For the interview he had his suit cleaned." ], gap: [ "cleaned", "clean", "cleaning" ], why: "Nach der Sache steht die dritte Form.", rule: have-done }
+  - rule:
+      id: willing-forced
+      title: "Bereit, gezwungen, verpflichtet"
+      text:
+        - "Ob jemand etwas will oder muss, sagst du auch mit *be* und einem genauen Wort: *be willing to* (bereit sein), *be forced to* (gezwungen sein), *be obliged to* (verpflichtet sein)."
+        - "*Be* passt sich an wie immer, danach steht *to* und die Grundform."
+      examples:
+        - { en: "I'm willing to learn.", de: "Ich bin bereit zu lernen." }
+        - { en: "They were forced to leave.", de: "Sie waren gezwungen zu gehen." }
+        - { en: "You aren't obliged to answer.", de: "Du bist nicht verpflichtet zu antworten." }
+      note: "Im Alltag reicht oft *want to* oder *have to*. Diese Wörter klingen genauer und ernster."
+    discover:
+      sentences: [ s13, s15 ]
+      q: "Vergleiche „willing“ und „forced“. Was unterscheidet die beiden?"
+      options:
+        - "Ob jemand es freiwillig tut"
+        - "Wann jemand es tut"
+        - "Wie oft jemand es tut"
+    words:
+      - { id: willing, en: "willing", de: "bereit, gewillt" }
+      - { id: to-force, en: "to force", de: "zwingen" }
+      - { id: obliged, en: "obliged", de: "verpflichtet" }
+      - { id: salary, en: "salary", de: "Gehalt" }
+      - { id: overtime, en: "overtime", de: "Überstunden" }
+    sentences:
+      - { id: s13, en: "Are you willing to work at weekends?", de: "Sind Sie bereit, am Wochenende zu arbeiten?", alt: [ "Are you willing to work at the weekend?", "Are you willing to work on weekends?" ], gap: [ "willing", "want", "will" ], why: "„Bereit sein“ heißt *be willing to*.", rule: willing-forced }
+      - { id: s14, en: "The salary is quite low.", de: "Das Gehalt ist ziemlich niedrig.", alt: [ "The salary is pretty low." ] }
+      - { id: s15, en: "He was forced to look for a new job.", de: "Er war gezwungen, sich eine neue Arbeit zu suchen.", gap: [ "forced", "forcing", "force" ], why: "„Gezwungen sein“ heißt *be forced to*, mit der dritten Form.", rule: willing-forced }
+      - { id: s16, en: "You aren't obliged to work overtime.", de: "Du bist nicht verpflichtet, Überstunden zu machen.", alt: [ "You aren't obliged to do overtime." ], gap: [ "to", "for", "at" ], why: "Nach *obliged* steht *to* mit der Grundform.", rule: willing-forced }
+      - { id: s17, en: "We did a lot of overtime in December.", de: "Wir haben im Dezember viele Überstunden gemacht.", alt: [ "In December we did a lot of overtime.", "We worked a lot of overtime in December." ] }
+      - { id: s18, en: "Nobody can force you to stay.", de: "Niemand kann dich zwingen zu bleiben.", alt: [ "No one can force you to stay." ], gap: [ "stay", "staying", "stayed" ], why: "Nach *force you to* steht die Grundform.", rule: willing-forced }
+  - rule:
+      id: stop-ing-to
+      title: "Stop doing oder stop to do?"
+      text:
+        - "Bei einigen Verben ändert die Form den Sinn. *Stop doing* heißt „aufhören“, *stop to do* heißt „anhalten, um etwas zu tun“."
+        - "*Remember* und *forget*: Mit *to* geht es um etwas, das du noch tun musst: *Remember to call!* Mit -ing erinnerst du dich an früher: *I remember calling him.*"
+      examples:
+        - { en: "Stop talking!", de: "Hör auf zu reden!" }
+        - { en: "We stopped to eat.", de: "Wir hielten an, um zu essen." }
+        - { en: "I'll never forget seeing the sea.", de: "Ich werde nie vergessen, wie ich das Meer sah." }
+      note: "*Try to do* heißt „sich bemühen“, *try doing* „etwas ausprobieren“: *Try turning it off.*"
+    discover:
+      sentences: [ s19, s21 ]
+      q: "Einmal steht -ing, einmal „to“. In welchem Satz ist die Handlung noch zu erledigen?"
+      options:
+        - "Im Satz mit „to“"
+        - "Im Satz mit -ing"
+        - "In beiden"
+    words:
+      - { id: tray, en: "tray", de: "Tablett" }
+      - { id: apron, en: "apron", de: "Schürze" }
+      - { id: waiter, en: "waiter", de: "Kellner" }
+      - { id: tip, en: "tip", de: "Trinkgeld" }
+      - { id: to-lock, en: "to lock", de: "abschließen" }
+    sentences:
+      - { id: s19, en: "I remember dropping my first tray.", de: "Ich erinnere mich, wie ich mein erstes Tablett fallen ließ.", alt: [ "I remember how I dropped my first tray." ], gap: [ "dropping", "drop", "dropped" ], why: "Du erinnerst dich an früher, also -ing.", rule: stop-ing-to }
+      - { id: s20, en: "The guests left a big tip.", de: "Die Gäste ließen ein großes Trinkgeld da.", alt: [ "The guests left a large tip." ] }
+      - { id: s21, en: "Don't forget to lock the door!", de: "Vergiss nicht, die Tür abzuschließen!", alt: [ "Remember to lock the door!" ], gap: [ "lock", "locking", "locked" ], why: "Du musst es noch tun, also *to* mit der Grundform.", rule: stop-ing-to }
+      - { id: s22, en: "The waiter stopped smiling when he saw the bill.", de: "Der Kellner hörte auf zu lächeln, als er die Rechnung sah.", alt: [ "When he saw the bill, the waiter stopped smiling." ], gap: [ "smiling", "smile", "smiled" ], why: "„Aufhören“ heißt *stop* mit -ing.", rule: stop-ing-to }
+      - { id: s23, en: "On the way we stopped to buy an apron.", de: "Unterwegs hielten wir an, um eine Schürze zu kaufen.", alt: [ "We stopped on the way to buy an apron." ], gap: [ "buy", "buying", "bought" ], why: "Ihr habt angehalten, um etwas zu tun, also *to* und die Grundform.", rule: stop-ing-to }
+      - { id: s24, en: "The waiter carried four plates on one arm.", de: "Der Kellner trug vier Teller auf einem Arm." }
+  - rule:
+      id: formal-informal
+      title: "Förmlich oder locker?"
+      text:
+        - "Einem Freund schreibst du *Hi Ben* und *I'm* oder *can't*. In einer Bewerbung schreibst du alles aus: *Dear Ms Bell, I am writing to …*"
+        - "Auch die Wörter wechseln: *get* wird zu *receive*, *ask for* zu *request*, *I want* zu *I would like*."
+      examples:
+        - { en: "Hi! Thanks for your message.", de: "Hi! Danke für deine Nachricht." }
+        - { en: "Thank you for your letter.", de: "Vielen Dank für Ihren Brief." }
+        - { en: "Dear Sir or Madam", de: "Sehr geehrte Damen und Herren" }
+      note: "Kennst du den Namen nicht, endet der Brief mit *Yours faithfully*, sonst mit *Yours sincerely*. An Freunde schreibst du *Best wishes* oder *Love*."
+    discover:
+      sentences: [ s25, s27 ]
+      q: "Beide Sätze stehen in einer Bewerbung. Was fällt an „I am“ und „would like“ auf?"
+      options:
+        - "Sie sind ausgeschrieben, nicht verkürzt."
+        - "Sie stehen in der Vergangenheit."
+        - "Sie klingen wie unter Freunden."
+    words:
+      - { id: application, en: "application", de: "Bewerbung" }
+      - { id: to-apply-for, en: "to apply for", de: "sich bewerben um" }
+      - { id: experience, en: "experience", de: "Erfahrung" }
+      - { id: available, en: "available", de: "verfügbar" }
+      - { id: yours-faithfully, en: "Yours faithfully", de: "Mit freundlichen Grüßen" }
+    sentences:
+      - { id: s25, en: "I am writing to apply for the internship.", de: "Ich schreibe Ihnen, um mich um das Praktikum zu bewerben.", gap: [ "for", "on", "about" ], why: "„Sich bewerben um“ heißt *apply for*.", rule: formal-informal }
+      - { id: s26, en: "I have some experience with children.", de: "Ich habe etwas Erfahrung mit Kindern.", gap: [ "experience", "experiences", "experienced" ], why: "*Experience* im Sinn von „Übung“ hat keine Mehrzahl.", rule: formal-informal }
+      - { id: s27, en: "I would like to work abroad.", de: "Ich würde gern im Ausland arbeiten.", gap: [ "work", "working", "worked" ], why: "Nach *would like to* steht die Grundform.", rule: formal-informal }
+      - { id: s28, en: "I am available from July to September.", de: "Ich bin von Juli bis September verfügbar.", alt: [ "From July to September I am available." ], gap: [ "to", "at", "since" ], why: "„Von … bis“ heißt *from … to*.", rule: formal-informal }
+      - { id: s29, en: "Please find my application attached.", de: "Anbei finden Sie meine Bewerbung." }
+      - { id: s30, en: "I look forward to your reply.", de: "Ich freue mich auf Ihre Antwort.", alt: [ "I am looking forward to your reply." ] }
+
+dialog:
+  title: "Der erste Arbeitstag"
+  setting: "Du machst ein Praktikum in einem kleinen Hotel in Kapstadt. Die Chefin begrüßt dich."
+  partner: rose
+  turns:
+    - en: "Good morning! You must be our new intern."
+      de: "Guten Morgen! Sie sind bestimmt unser neuer Praktikant oder unsere neue Praktikantin."
+    - options:
+        - "Good morning. What am I supposed to do first?"
+        - "Good morning. What do I supposed to do first?"
+        - "Good morning. What am I suppose to do first?"
+      de: "Guten Morgen. Was soll ich als Erstes tun?"
+      why: "„Sollen“ heißt *be supposed to*, also *am I supposed to*."
+    - en: "Take these trays to the kitchen. And don't forget to smile!"
+      de: "Bringen Sie diese Tabletts in die Küche. Und vergessen Sie nicht zu lächeln!"
+    - options:
+        - "Of course. Shall I wear an apron?"
+        - "Of course. Do I shall wear an apron?"
+        - "Of course. Shall I wearing an apron?"
+      de: "Natürlich. Soll ich eine Schürze tragen?"
+      why: "„Soll ich …?“ heißt *Shall I …?*"
+    - en: "Yes, but we're having them washed. Take my husband's."
+      de: "Ja, aber wir lassen sie gerade waschen. Nehmen Sie die von meinem Mann."
+    - options:
+        - "Thank you. I'm willing to work at weekends too."
+        - "Thank you. I willing to work at weekends too."
+        - "Thank you. I'm willing work at weekends too."
+      de: "Danke. Ich bin auch bereit, am Wochenende zu arbeiten."
+      why: "„Bereit sein“ heißt *be willing to*."
+    - en: "Lovely! Have you got any experience with difficult guests?"
+      de: "Wunderbar! Haben Sie Erfahrung mit schwierigen Gästen?"
+    - options:
+        - "A little. I've got three brothers."
+        - "A few. I've got three brothers."
+        - "A little. I've got three brother."
+      de: "Ein bisschen. Ich habe drei Brüder."
+      why: "*Experience* kann man nicht zählen, also *a little*."
+    - en: "Perfect. The guest in room five has stopped paying and started stealing."
+      de: "Perfekt. Der Gast in Zimmer fünf zahlt nicht mehr und hat angefangen zu stehlen."
+    - options:
+        - "Oh! Ought we to call the police?"
+        - "Oh! Ought we call the police?"
+        - "Oh! Ought we to calling the police?"
+      de: "Oh! Sollten wir die Polizei rufen?"
+      why: "Zu *ought* gehört immer *to*."
+    - en: "No, a banana is enough. He's a baboon."
+      de: "Nein, eine Banane reicht. Er ist ein Pavian."
+
+story:
+  title: "The wrong application"
+  lines:
+    - { en: "Ben wanted to work at a radio station, so he wrote two letters.", de: "Ben wollte bei einem Radiosender arbeiten, also schrieb er zwei Briefe." }
+    - { en: "The first one was formal and began with “Dear Sir or Madam”.", de: "Der erste war förmlich und begann mit „Sehr geehrte Damen und Herren“." }
+    - { en: "The second one was for Ruby.", de: "Der zweite war für Ruby." }
+    - { en: "Hi! I'm supposed to sound serious, but I only want the job because of the free concerts!", de: "Hi! Ich soll ernst klingen, aber ich will den Job nur wegen der kostenlosen Konzerte!", voice: ben }
+    - { en: "He remembered to buy stamps, but he forgot to check the envelopes.", de: "Er dachte daran, Briefmarken zu kaufen, vergaß aber, die Umschläge zu prüfen." }
+    - { en: "The next day Ruby received a very polite letter.", de: "Am nächsten Tag bekam Ruby einen sehr höflichen Brief." }
+    - { en: "You are willing to work hard and make tea for me? Wonderful!", de: "Du bist bereit, hart zu arbeiten und mir Tee zu machen? Wunderbar!", voice: ruby }
+    - { en: "The radio station answered too. They were tired of formal letters, and he got the job.", de: "Der Radiosender antwortete auch. Sie hatten förmliche Briefe satt, und er bekam die Stelle." }
+  questions:
+    - q: "Warum will Ben den Job?"
+      options:
+        - "Wegen der kostenlosen Konzerte"
+        - "Wegen des Gehalts"
+        - "Wegen Ruby"
+    - q: "Was vergaß er?"
+      options:
+        - "Die Umschläge zu prüfen"
+        - "Briefmarken zu kaufen"
+        - "Seinen Namen zu schreiben"
+    - q: "Wie ging es aus?"
+      options:
+        - "Er bekam die Stelle."
+        - "Der Sender lehnte ab."
+        - "Ruby bekam die Stelle."
+
+listening:
+  title: "Nachricht vom Chef"
+  setting: "Du arbeitest in einem Café am Meer. Dein Chef hat dir auf die Mailbox gesprochen."
+  lines:
+    - { en: "Hello, this is Mr Naidoo from the café.", de: "Hallo, hier ist Herr Naidoo vom Café.", voice: khan }
+    - { en: "You're supposed to start at nine tomorrow, but we need you at seven.", de: "Eigentlich sollst du morgen um neun anfangen, aber wir brauchen dich um sieben.", voice: khan }
+    - { en: "A colleague is ill, and the bread is being delivered early.", de: "Ein Kollege ist krank, und das Brot wird früh geliefert.", voice: khan }
+    - { en: "You aren't obliged to come, but we'd be very grateful.", de: "Du bist nicht verpflichtet zu kommen, aber wir wären sehr dankbar.", voice: khan }
+    - { en: "The key is at the hairdresser's next door.", de: "Der Schlüssel liegt beim Friseur nebenan.", voice: khan }
+    - { en: "Remember to turn off the alarm, or you'll wake up the whole street.", de: "Denk daran, die Alarmanlage auszuschalten, sonst weckst du die ganze Straße.", voice: khan }
+    - { en: "And please stop feeding the seagulls. They've started ordering coffee!", de: "Und hör bitte auf, die Möwen zu füttern. Sie bestellen inzwischen schon Kaffee!", voice: khan }
+  gist:
+    q: "Was möchte der Chef?"
+    options:
+      - "Dass du früher kommst"
+      - "Dass du zu Hause bleibst"
+      - "Dass du den Laden putzt"
+  details:
+    - q: "Warum braucht er dich früher?"
+      options:
+        - "Ein Kollege ist krank."
+        - "Es kommen viele Gäste."
+        - "Der Schlüssel ist weg."
+    - q: "Wo ist der Schlüssel?"
+      options:
+        - "Beim Friseur nebenan"
+        - "Unter der Matte"
+        - "Beim Bäcker"
+    - q: "Was sollst du nicht mehr tun?"
+      options:
+        - "Die Möwen füttern"
+        - "Kaffee trinken"
+        - "Laut singen"
+  points:
+    - "Du sollst um sieben statt um neun kommen."
+    - "Ein Kollege ist krank und das Brot kommt früh."
+    - "Du bist nicht dazu verpflichtet."
+    - "Der Schlüssel liegt beim Friseur."
+    - "Du sollst die Alarmanlage ausschalten."
+
+reading:
+  title: "Forty hungry penguins"
+  words:
+    - { id: penguin, en: "penguin", de: "Pinguin" }
+    - { id: rescue-centre, en: "rescue centre", de: "Auffangstation" }
+    - { id: bucket, en: "bucket", de: "Eimer" }
+    - { id: beak, en: "beak", de: "Schnabel" }
+    - { id: boots, en: "boots", de: "Stiefel" }
+    - { id: to-bite, en: "to bite", de: "beißen" }
+    - { id: smelly, en: "smelly", de: "stinkend" }
+    - { id: stubborn, en: "stubborn", de: "stur" }
+    - { id: towel, en: "towel", de: "Handtuch" }
+    - { id: cleaner, en: "cleaner", de: "Putzkraft" }
+  lines:
+    - { en: "After school Ruby went to South Africa to work at a rescue centre for penguins.", de: "Nach der Schule ging Ruby nach Südafrika, um in einer Auffangstation für Pinguine zu arbeiten." }
+    - { en: "On her first day she was given boots, a towel and a smelly bucket of fish.", de: "Am ersten Tag bekam sie Stiefel, ein Handtuch und einen stinkenden Eimer voll Fisch." }
+    - { en: "She was supposed to feed forty birds before lunch.", de: "Vor dem Mittagessen sollte sie vierzig Vögel füttern." }
+    - { en: "Most of them opened their beaks, but number twelve was stubborn.", de: "Die meisten machten den Schnabel auf, aber Nummer zwölf war stur." }
+    - { en: "He bit her finger, stole the towel and refused to eat.", de: "Er biss sie in den Finger, klaute das Handtuch und wollte nicht fressen." }
+    - { en: "Ruby tried singing, and suddenly he stopped biting.", de: "Ruby versuchte es mit Singen, und plötzlich hörte er auf zu beißen." }
+    - { en: "Three months later she had to say goodbye to him on the beach.", de: "Drei Monate später musste sie sich am Strand von ihm verabschieden." }
+    - { en: "He didn't look back, but he still had my towel!", de: "Er hat sich nicht umgeschaut, aber mein Handtuch hatte er noch!", voice: ruby }
+  questions:
+    - q: "Wo arbeitete Ruby?"
+      options:
+        - "In einer Auffangstation für Pinguine"
+        - "In einem Zoo in London"
+        - "Auf einem Fischmarkt"
+    - q: "Was half bei Nummer zwölf?"
+      options:
+        - "Singen"
+        - "Ein größerer Fisch"
+        - "Warten"
+    - q: "Was nahm der Pinguin mit?"
+      options:
+        - "Das Handtuch"
+        - "Den Eimer"
+        - "Einen Stiefel"
+
+tell:
+  title: "Mein Praktikum"
+  task: "Erzähl in einem Vorstellungsgespräch, wer du bist und warum du dich bewirbst."
+  voice: khan
+  cues:
+    - { de: "Warum bewirbst du dich?", en: "I am applying for … because …" }
+    - { de: "Welche Erfahrung hast du?", en: "I have some experience with …" }
+    - { de: "Was würdest du tun?", en: "I am willing to …" }
+  lines:
+    - { en: "I am applying for this internship because I am interested in animals.", de: "Ich bewerbe mich um dieses Praktikum, weil ich mich für Tiere interessiere." }
+    - { en: "I have some experience with dogs, and I am good at working in a team.", de: "Ich habe etwas Erfahrung mit Hunden und kann gut im Team arbeiten." }
+    - { en: "I am willing to get up early. I will even clean the cages.", de: "Ich bin bereit, früh aufzustehen. Ich putze sogar die Käfige." }
+
+literal:
+  dialog:
+    - "Guten Morgen! Sie müssen sein unser neuer Praktikant."
+    - "Guten Morgen. Was bin ich gedacht zu tun zuerst?"
+    - "Nehmen-Sie diese Tabletts zu der Küche. Und tue-nicht vergessen zu lächeln!"
+    - "Von Kurs. Soll ich tragen eine Schürze?"
+    - "Ja, aber wir-sind habend sie gewaschen. Nehmen-Sie meines Mannes."
+    - "Danke Ihnen. Ich-bin bereit zu arbeiten an Wochenenden auch."
+    - "Lieblich! Haben Sie bekommen irgendwelche Erfahrung mit schwierigen Gästen?"
+    - "Ein bisschen. Ich-habe bekommen drei Brüder."
+    - "Perfekt. Der Gast in Zimmer fünf hat gestoppt zahlend und begonnen stehlend."
+    - "Oh! Sollten wir zu rufen die Polizei?"
+    - "Nein, eine Banane ist genug. Er-ist ein Pavian."
+  story:
+    - "Ben wollte zu arbeiten an einer Radio Station, also er schrieb zwei Briefe."
+    - "Der erste eine war förmlich und begann mit „Lieber Herr oder Dame“."
+    - "Der zweite eine war für Ruby."
+    - "Hi! Ich-bin gedacht zu klingen ernst, aber ich nur will den Job wegen von den freien Konzerten!"
+    - "Er erinnerte zu kaufen Marken, aber er vergaß zu prüfen die Umschläge."
+    - "Den nächsten Tag Ruby erhielt einen sehr höflichen Brief."
+    - "Du bist bereit zu arbeiten hart und machen Tee für mich? Wunderbar!"
+    - "Die Radio Station antwortete auch. Sie waren müde von förmlichen Briefen, und er bekam den Job."
+  listening:
+    - "Hallo, dies ist Herr Naidoo von dem Café."
+    - "Du-bist gedacht zu starten um neun morgen, aber wir brauchen dich um sieben."
+    - "Ein Kollege ist krank, und das Brot ist seiend geliefert früh."
+    - "Du bist-nicht verpflichtet zu kommen, aber wir-würden sein sehr dankbar."
+    - "Der Schlüssel ist an des Friseurs nächste Tür."
+    - "Erinnere zu drehen aus den Alarm, oder du-wirst wecken auf die ganze Straße."
+    - "Und bitte stoppe fütternd die Möwen. Sie-haben begonnen bestellend Kaffee!"
+  reading:
+    - "Nach Schule Ruby ging zu Süd Afrika zu arbeiten an einer Rettungs Station für Pinguine."
+    - "An ihrem ersten Tag sie war gegeben Stiefel, ein Handtuch und einen stinkenden Eimer von Fisch."
+    - "Sie war gedacht zu füttern vierzig Vögel vor Mittagessen."
+    - "Die-meisten von ihnen öffneten ihre Schnäbel, aber Nummer zwölf war stur."
+    - "Er biss ihren Finger, stahl das Handtuch und weigerte-sich zu essen."
+    - "Ruby versuchte singend, und plötzlich er stoppte beißend."
+    - "Drei Monate später sie hatte zu sagen Auf-Wiedersehen zu ihm an dem Strand."
+    - "Er tat-nicht schauen zurück, aber er noch hatte mein Handtuch!"

@@ -1,0 +1,374 @@
+id: on-the-screen
+title: "Serien, Videos und Netz"
+subtitle: "Über Medien reden und wiedergeben, was andere gesagt haben"
+stage: 3
+schoolOnly: true
+picture:
+  en: "The Hollywood Sign in Los Angeles"
+  de: "Der Hollywood-Schriftzug in Los Angeles"
+  about: "Der Schriftzug wurde 1923 als Werbung für neue Häuser aufgestellt und lautete damals „Hollywoodland“. 1949 entfernte man die letzten vier Buchstaben. Die Buchstaben sind knapp 14 Meter hoch."
+lessons:
+  - rule:
+      id: backshift-past
+      title: "Er sagte, er habe es gesehen: had seen"
+      text:
+        - "Erzählt jemand von früher und du gibst es weiter, rutscht das Verb noch eine Stufe zurück: *I saw it* wird zu *He said that he had seen it*."
+        - "Auch aus *I have seen it* wird *had seen*. Aus *must* wird *had to*."
+      examples:
+        - { en: "“I missed it.” – She said she had missed it.", de: "„Ich habe es verpasst.“ – Sie sagte, sie habe es verpasst." }
+        - { en: "“I've finished.” – He said he had finished.", de: "„Ich bin fertig.“ – Er sagte, er sei fertig." }
+        - { en: "“I must go.” – She said she had to go.", de: "„Ich muss gehen.“ – Sie sagte, sie müsse gehen." }
+      note: "Beginnt der Satz mit *he says*, verschiebt sich nichts: *He says he saw it.*"
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Jemand hat von etwas Vergangenem erzählt. Welche Form steht nach „said that“ und „told me that“?"
+      options:
+        - "„had“ und die dritte Form"
+        - "„has“ und die dritte Form"
+        - "„will“ und die Grundform"
+    words:
+      - { id: episode, en: "episode", de: "Folge" }
+      - { id: series, en: "series", de: "Serie" }
+      - { id: review, en: "review", de: "Kritik, Besprechung" }
+      - { id: channel, en: "channel", de: "Sender, Kanal" }
+      - { id: presenter, en: "presenter", de: "Moderator, Moderatorin" }
+    sentences:
+      - { id: s01, en: "Ben said that he had missed the last episode.", de: "Ben sagte, dass er die letzte Folge verpasst hatte.", alt: [ "Ben said that he had missed the final episode." ], gap: [ "had", "has", "have" ], why: "Er erzählte von früher, also rutscht es zurück zu *had*.", rule: backshift-past }
+      - { id: s02, en: "This series is better than the book.", de: "Diese Serie ist besser als das Buch.", alt: [ "The series is better than the book." ], gap: [ "than", "as", "then" ], why: "Nach *better* heißt „als“ *than*.", rule: backshift-past }
+      - { id: s03, en: "She told me that she had seen the film twice.", de: "Sie erzählte mir, dass sie den Film zweimal gesehen hatte.", gap: [ "seen", "saw", "see" ], why: "Nach *had* steht die dritte Form.", rule: backshift-past }
+      - { id: s04, en: "The presenter said that he had to stop.", de: "Der Moderator sagte, dass er aufhören müsse.", alt: [ "The presenter said that he had to finish." ], gap: [ "had", "must", "has" ], why: "Aus *must* wird *had to*.", rule: backshift-past }
+      - { id: s05, en: "I read a terrible review of the film.", de: "Ich habe eine schreckliche Kritik über den Film gelesen.", alt: [ "I've read a terrible review of the film.", "I read a terrible film review." ] }
+      - { id: s06, en: "What's on the other channel?", de: "Was läuft auf dem anderen Sender?" }
+  - rule:
+      id: reported-time-words
+      title: "Aus morgen wird the next day"
+      text:
+        - "Gibst du später weiter, was jemand gesagt hat, passen Wörter wie „morgen“ nicht mehr. Aus *tomorrow* wird *the next day*, aus *yesterday* *the day before*."
+        - "Aus *today* wird *that day*, aus *here* *there* und aus *this* oft *that*."
+      examples:
+        - { en: "“I'll call tomorrow.” – He said he would call the next day.", de: "„Ich rufe morgen an.“ – Er sagte, er würde am nächsten Tag anrufen." }
+        - { en: "“I saw her yesterday.” – He said he had seen her the day before.", de: "„Ich habe sie gestern gesehen.“ – Er sagte, er habe sie am Tag davor gesehen." }
+        - { en: "“I live here.” – She said she lived there.", de: "„Ich wohne hier.“ – Sie sagte, sie wohne dort." }
+      note: "Erzählst du es noch am selben Tag und am selben Ort, bleiben *tomorrow* und *here* stehen."
+    discover:
+      sentences: [ s07, s09 ]
+      q: "Ursprünglich hieß es „tomorrow“ und „yesterday“. Was steht jetzt am Ende?"
+      options:
+        - "„the next day“ und „the day before“"
+        - "„today“ und „now“"
+        - "„tomorrow“ und „yesterday“"
+    words:
+      - { id: studio, en: "studio", de: "Studio" }
+      - { id: interview, en: "interview", de: "Interview, Gespräch" }
+      - { id: subtitle, en: "subtitle", de: "Untertitel" }
+      - { id: to-record, en: "to record", de: "aufnehmen" }
+      - { id: live, en: "live", de: "live, direkt übertragen" }
+    sentences:
+      - { id: s07, en: "She said that the interview would be live the next day.", de: "Sie sagte, dass das Interview am nächsten Tag live sein würde.", gap: [ "next", "tomorrow", "last" ], why: "Aus *tomorrow* wird *the next day*.", rule: reported-time-words }
+      - { id: s08, en: "I always watch films with subtitles.", de: "Ich schaue Filme immer mit Untertiteln.", alt: [ "I always watch films with the subtitles on." ] }
+      - { id: s09, en: "He said that they had recorded it the day before.", de: "Er sagte, dass sie es am Tag davor aufgenommen hatten.", alt: [ "He said that they had recorded it the previous day." ], gap: [ "before", "yesterday", "ago" ], why: "Aus *yesterday* wird *the day before*.", rule: reported-time-words }
+      - { id: s10, en: "We're recording a new song in the studio.", de: "Wir nehmen im Studio ein neues Lied auf.", alt: [ "In the studio we're recording a new song." ], gap: [ "recording", "record", "recorded" ], why: "Es läuft gerade, also mit -ing.", rule: reported-time-words }
+      - { id: s11, en: "Ruby said she was busy that day.", de: "Ruby sagte, sie sei an dem Tag beschäftigt.", alt: [ "Ruby said that she was busy that day.", "Ruby said she was busy on that day." ], gap: [ "that", "this", "today" ], why: "Aus *today* wird *that day*.", rule: reported-time-words }
+      - { id: s12, en: "The interview was very short.", de: "Das Interview war sehr kurz." }
+  - rule:
+      id: promise-to
+      title: "Er versprach zu …: promise, offer, refuse"
+      text:
+        - "Oft sagt ein einziges Verb, was jemand vorhatte. Nach *promise* (versprechen), *offer* (anbieten) und *refuse* (sich weigern) steht *to* mit der Grundform: *He promised to call.*"
+        - "„Nicht“ steht vor dem *to*: *She promised not to tell anyone.*"
+      examples:
+        - { en: "“I'll help you.” – He offered to help me.", de: "„Ich helfe dir.“ – Er bot an, mir zu helfen." }
+        - { en: "“No, I won't say it.” – She refused to say it.", de: "„Nein, das sage ich nicht.“ – Sie weigerte sich, es zu sagen." }
+        - { en: "He promised not to be late.", de: "Er versprach, nicht zu spät zu kommen." }
+      note: "Anders als bei *tell* und *ask* brauchst du hier keine Person: *He told me to wait*, aber *He offered to wait*."
+    discover:
+      sentences: [ s13, s15 ]
+      q: "Wie geht es nach „promised“ und „refused“ weiter?"
+      options:
+        - "Mit „to“ und der Grundform"
+        - "Mit -ing"
+        - "Mit „that“ und „will“"
+    words:
+      - { id: to-refuse, en: "to refuse", de: "sich weigern, ablehnen" }
+      - { id: to-upload, en: "to upload", de: "hochladen" }
+      - { id: to-post, en: "to post", de: "posten, veröffentlichen" }
+      - { id: to-delete, en: "to delete", de: "löschen" }
+      - { id: comment, en: "comment", de: "Kommentar" }
+    sentences:
+      - { id: s13, en: "He promised to delete the video.", de: "Er versprach, das Video zu löschen.", gap: [ "to", "for", "that" ], why: "Nach *promise* steht *to* mit der Grundform.", rule: promise-to }
+      - { id: s14, en: "Don't post photos of other people without asking.", de: "Poste keine Fotos von anderen, ohne zu fragen.", alt: [ "Don't post photos of others without asking." ], gap: [ "asking", "ask", "asked" ], why: "Nach *without* steht -ing.", rule: promise-to }
+      - { id: s15, en: "She refused to answer the comments.", de: "Sie weigerte sich, auf die Kommentare zu antworten.", alt: [ "She refused to reply to the comments." ], gap: [ "answer", "answering", "answered" ], why: "Nach *refuse to* steht die Grundform.", rule: promise-to }
+      - { id: s16, en: "Ben offered to upload the photos.", de: "Ben bot an, die Fotos hochzuladen.", gap: [ "upload", "uploading", "uploads" ], why: "Nach *offer to* steht die Grundform.", rule: promise-to }
+      - { id: s17, en: "I promised not to show it to anyone.", de: "Ich habe versprochen, es niemandem zu zeigen.", alt: [ "I promised not to show it to anybody.", "I promised not to show anyone." ] }
+      - { id: s18, en: "There are three hundred comments under the video.", de: "Unter dem Video stehen dreihundert Kommentare.", alt: [ "Under the video there are three hundred comments.", "There are 300 comments under the video." ] }
+  - rule:
+      id: admit-ing
+      title: "Er gab es zu: admit, deny, suggest"
+      text:
+        - "Nach *admit* (zugeben), *deny* (abstreiten) und *suggest* (vorschlagen) steht -ing: *He admitted breaking the lamp.*"
+        - "Mit *that* und einem ganzen Satz geht es auch: *He admitted that he had broken the lamp.*"
+      examples:
+        - { en: "She denied taking the money.", de: "Sie stritt ab, das Geld genommen zu haben." }
+        - { en: "He suggested watching a film.", de: "Er schlug vor, einen Film zu schauen." }
+        - { en: "He admitted reading my messages.", de: "Er gab zu, meine Nachrichten gelesen zu haben." }
+      note: "Sag nie *He suggested me to go*. Richtig ist *He suggested going* oder *He suggested that I should go*."
+    discover:
+      sentences: [ s19, s21 ]
+      q: "Welche Form hat das Verb direkt nach „admitted“ und „suggested“?"
+      options:
+        - "Die Form mit -ing"
+        - "„to“ und die Grundform"
+        - "Die dritte Form"
+    words:
+      - { id: to-admit, en: "to admit", de: "zugeben" }
+      - { id: to-deny, en: "to deny", de: "abstreiten" }
+      - { id: to-suggest, en: "to suggest", de: "vorschlagen" }
+      - { id: password, en: "password", de: "Passwort" }
+      - { id: to-click-on, en: "to click on", de: "anklicken" }
+    sentences:
+      - { id: s19, en: "Ben admitted using my password.", de: "Ben gab zu, mein Passwort benutzt zu haben.", alt: [ "Ben admitted that he had used my password." ], gap: [ "using", "use", "used" ], why: "Nach *admit* steht -ing.", rule: admit-ing }
+      - { id: s20, en: "Never click on a link from a stranger.", de: "Klick nie auf einen Link von einem Fremden.", alt: [ "Never click on links from strangers." ], gap: [ "on", "at", "to" ], why: "„Anklicken“ heißt *click on*.", rule: admit-ing }
+      - { id: s21, en: "Ruby suggested making a video together.", de: "Ruby schlug vor, zusammen ein Video zu machen.", alt: [ "Ruby suggested that we should make a video together." ], gap: [ "making", "make", "made" ], why: "Nach *suggest* steht -ing.", rule: admit-ing }
+      - { id: s22, en: "He denied writing the comment.", de: "Er stritt ab, den Kommentar geschrieben zu haben.", alt: [ "He denied that he had written the comment." ], gap: [ "writing", "write", "written" ], why: "Nach *deny* steht -ing.", rule: admit-ing }
+      - { id: s23, en: "You should change your password.", de: "Du solltest dein Passwort ändern." }
+      - { id: s24, en: "I must admit that you're right.", de: "Ich muss zugeben, dass du recht hast.", alt: [ "I have to admit that you're right." ] }
+  - rule:
+      id: verb-prepositions
+      title: "Verben mit festem Partner: depend on"
+      text:
+        - "Viele Verben haben ein festes kleines Wort. Es passt oft nicht zum Deutschen: *wait for* (warten auf), *depend on* (abhängen von), *believe in* (glauben an)."
+        - "In Fragen steht das kleine Wort am Ende: *What are you waiting for?* Danach steht ein Verb mit -ing: *I dreamed of winning.*"
+      examples:
+        - { en: "It depends on the weather.", de: "Es hängt vom Wetter ab." }
+        - { en: "Do you believe in ghosts?", de: "Glaubst du an Geister?" }
+        - { en: "What are you looking at?", de: "Was schaust du an?" }
+      note: "Lern das kleine Wort immer gleich mit: nicht *depend*, sondern *depend on*."
+    discover:
+      sentences: [ s25, s27 ]
+      q: "Das eine Mal heißt es im Deutschen „von“, das andere Mal „auf“. Was steht im Englischen?"
+      options:
+        - "Beide Male „on“"
+        - "„from“ und „on“"
+        - "Beide Male „of“"
+    words:
+      - { id: to-depend-on, en: "to depend on", de: "abhängen von" }
+      - { id: to-concentrate-on, en: "to concentrate on", de: "sich konzentrieren auf" }
+      - { id: to-believe-in, en: "to believe in", de: "glauben an" }
+      - { id: to-complain-about, en: "to complain about", de: "sich beschweren über" }
+      - { id: to-pay-attention-to, en: "to pay attention to", de: "achten auf" }
+    sentences:
+      - { id: s25, en: "It depends on the price.", de: "Es hängt vom Preis ab.", alt: [ "That depends on the price." ], gap: [ "on", "from", "of" ], why: "„Abhängen von“ heißt *depend on*.", rule: verb-prepositions }
+      - { id: s26, en: "My parents complain about my phone.", de: "Meine Eltern beschweren sich über mein Handy.", gap: [ "about", "over", "on" ], why: "„Sich beschweren über“ heißt *complain about*.", rule: verb-prepositions }
+      - { id: s27, en: "I can't concentrate on my homework.", de: "Ich kann mich nicht auf meine Hausaufgaben konzentrieren.", gap: [ "on", "at", "to" ], why: "„Sich konzentrieren auf“ heißt *concentrate on*.", rule: verb-prepositions }
+      - { id: s28, en: "Don't believe in everything you see online!", de: "Glaub nicht an alles, was du im Netz siehst!" }
+      - { id: s29, en: "What are you waiting for?", de: "Worauf wartest du?", gap: [ "for", "on", "at" ], why: "„Warten auf“ heißt *wait for*, und *for* steht am Ende.", rule: verb-prepositions }
+      - { id: s30, en: "Nobody paid attention to the news.", de: "Niemand achtete auf die Nachrichten.", alt: [ "No one paid attention to the news." ] }
+
+dialog:
+  title: "Das peinliche Video"
+  setting: "Ruby ruft dich an. Im Netz ist ein Video von ihr aufgetaucht."
+  partner: ruby
+  turns:
+    - en: "Have you seen it? Somebody has posted a video of me!"
+      de: "Hast du es gesehen? Jemand hat ein Video von mir gepostet!"
+    - options:
+        - "Oh no! Who uploaded it?"
+        - "Oh no! Who did upload it?"
+        - "Oh no! Who uploading it?"
+      de: "Oh nein! Wer hat es hochgeladen?"
+      why: "Fragst du nach der Person, die es tut, brauchst du kein *did*."
+    - en: "Ben. He told me that he had deleted it!"
+      de: "Ben. Er hat mir gesagt, er hätte es gelöscht!"
+    - options:
+        - "What did he say when you called him?"
+        - "What said he when you called him?"
+        - "What did he said when you called him?"
+      de: "Was hat er gesagt, als du ihn angerufen hast?"
+      why: "Nach *did* steht die Grundform."
+    - en: "He admitted posting it, but he refused to say why."
+      de: "Er hat zugegeben, es gepostet zu haben, wollte aber nicht sagen, warum."
+    - options:
+        - "That's not fair. What are you doing in the video?"
+        - "That's not fair. What do you doing in the video?"
+        - "That's not fair. What you are doing in the video?"
+      de: "Das ist nicht fair. Was machst du denn in dem Video?"
+      why: "Du fragst, was gerade zu sehen ist: *What are you doing?*"
+    - en: "I'm singing in the shower. With a hairbrush!"
+      de: "Ich singe unter der Dusche. Mit einer Haarbürste!"
+    - options:
+        - "Tell him to delete it now."
+        - "Say him to delete it now."
+        - "Tell him delete it now."
+      de: "Sag ihm, er soll es jetzt löschen."
+      why: "„Sag ihm, er soll“ heißt *tell him to*."
+    - en: "Wait, there's a new comment. It's from a famous singer!"
+      de: "Warte, da ist ein neuer Kommentar. Von einer berühmten Sängerin!"
+    - options:
+        - "Really? What does she say?"
+        - "Really? What does she says?"
+        - "Really? What do she say?"
+      de: "Echt? Was schreibt sie?"
+      why: "Nach *does* steht die Grundform."
+    - en: "She says my hairbrush is great. She wants to know where I bought it!"
+      de: "Sie schreibt, meine Haarbürste ist toll. Sie will wissen, wo ich sie gekauft habe!"
+
+story:
+  title: "Mr Khan is famous"
+  lines:
+    - { en: "On Monday everybody at school was talking about a video.", de: "Am Montag redeten in der Schule alle über ein Video." }
+    - { en: "It showed Mr Khan with his guitar, and a million people had watched it.", de: "Es zeigte Herrn Khan mit seiner Gitarre, und eine Million Menschen hatten es gesehen." }
+    - { en: "The head teacher asked the class who had uploaded it.", de: "Der Schulleiter fragte die Klasse, wer es hochgeladen hatte." }
+    - { en: "Ben denied doing it, and Ruby said that she had been ill the day before.", de: "Ben stritt es ab, und Ruby sagte, sie sei am Tag davor krank gewesen." }
+    - { en: "I don't even know his password!", de: "Ich kenne ja nicht mal sein Passwort!", voice: ben }
+    - { en: "Mr Khan went red and offered to explain.", de: "Herr Khan wurde rot und bot an, es zu erklären." }
+    - { en: "All right, I uploaded it myself. I only wanted my mother to see it!", de: "Na gut, ich habe es selbst hochgeladen. Ich wollte nur, dass meine Mutter es sieht!", voice: khan }
+    - { en: "She still hasn't watched it. She says the song is too long.", de: "Sie hat es immer noch nicht gesehen. Sie sagt, das Lied ist zu lang." }
+  questions:
+    - q: "Was war in dem Video zu sehen?"
+      options:
+        - "Mr Khan mit Gitarre"
+        - "Ruby beim Singen"
+        - "Der Schulleiter beim Tanzen"
+    - q: "Was sagte Ben?"
+      options:
+        - "Er sei es nicht gewesen."
+        - "Er habe es gelöscht."
+        - "Er kenne das Lied nicht."
+    - q: "Wer hat das Video hochgeladen?"
+      options:
+        - "Mr Khan selbst"
+        - "Seine Mutter"
+        - "Der Schulleiter"
+
+listening:
+  title: "Tipps für sichere Passwörter"
+  setting: "Im Schulradio gibt Ben Tipps für das Internet."
+  figure: ben
+  lines:
+    - { en: "Hi, I'm Ben, and today I'm talking about passwords.", de: "Hi, ich bin Ben, und heute rede ich über Passwörter.", voice: ben }
+    - { en: "Last week a friend told me that somebody had used her account.", de: "Letzte Woche erzählte mir eine Freundin, dass jemand ihr Konto benutzt hatte.", voice: ben }
+    - { en: "I asked her what her password was, and she said it was her dog's name.", de: "Ich fragte sie nach ihrem Passwort, und sie sagte, es sei der Name ihres Hundes.", voice: ben }
+    - { en: "Please don't do that! Your password should be long and different for every website.", de: "Macht das bitte nicht! Euer Passwort sollte lang sein und für jede Seite anders.", voice: ben }
+    - { en: "Never tell anyone your password, and don't click on links from strangers.", de: "Verratet niemandem euer Passwort und klickt nicht auf Links von Fremden.", voice: ben }
+    - { en: "If something feels wrong, talk to an adult.", de: "Wenn sich etwas komisch anfühlt, sprecht mit einem Erwachsenen.", voice: ben }
+    - { en: "And if you've written your password on your desk, like me, clean it now!", de: "Und wenn ihr euer Passwort wie ich auf den Tisch geschrieben habt, putzt ihn sofort!", voice: ben }
+  gist:
+    q: "Worüber spricht Ben?"
+    options:
+      - "Wie man sein Konto im Netz schützt"
+      - "Wie man ein Video dreht"
+      - "Wie man seinen Hund erzieht"
+  details:
+    - q: "Welches Passwort hatte die Freundin?"
+      options:
+        - "Den Namen ihres Hundes"
+        - "Ihren Geburtstag"
+        - "Das Wort „Passwort“"
+    - q: "Wie sollte ein Passwort sein?"
+      options:
+        - "Lang und für jede Seite anders"
+        - "Kurz und leicht zu merken"
+        - "Überall gleich"
+    - q: "Wo hat Ben sein Passwort aufgeschrieben?"
+      options:
+        - "Auf dem Tisch"
+        - "In einem Heft"
+        - "Auf der Hand"
+  points:
+    - "Jemand hat das Konto einer Freundin benutzt."
+    - "Ihr Passwort war der Name ihres Hundes."
+    - "Ein Passwort sollte lang und überall anders sein."
+    - "Man soll nicht auf Links von Fremden klicken."
+    - "Ist etwas komisch, redet man mit einem Erwachsenen."
+
+reading:
+  title: "A weekend without a phone"
+  words:
+    - { id: battery, en: "battery", de: "Akku, Batterie" }
+    - { id: charger, en: "charger", de: "Ladegerät" }
+    - { id: signal, en: "signal", de: "Empfang, Signal" }
+    - { id: board-game, en: "board game", de: "Brettspiel" }
+    - { id: notification, en: "notification", de: "Benachrichtigung" }
+    - { id: addicted, en: "addicted", de: "süchtig" }
+    - { id: to-unplug, en: "to unplug", de: "den Stecker ziehen" }
+    - { id: candlelight, en: "candlelight", de: "Kerzenlicht" }
+    - { id: silence, en: "silence", de: "Stille" }
+    - { id: cable, en: "cable", de: "Kabel" }
+  lines:
+    - { en: "Ruby's mother said that the whole family was addicted to their phones.", de: "Rubys Mutter sagte, die ganze Familie sei süchtig nach ihren Handys." }
+    - { en: "She suggested spending a weekend in a hut without a signal.", de: "Sie schlug vor, ein Wochenende in einer Hütte ohne Empfang zu verbringen." }
+    - { en: "Before they left, she unplugged the television and hid every charger and cable.", de: "Bevor sie losfuhren, zog sie den Stecker des Fernsehers und versteckte jedes Ladegerät und Kabel." }
+    - { en: "On the first evening nobody knew what to do in all that silence.", de: "Am ersten Abend wusste in der ganzen Stille niemand, was man tun sollte." }
+    - { en: "Then Ruby found an old board game, and they played by candlelight until midnight.", de: "Dann fand Ruby ein altes Brettspiel, und sie spielten bei Kerzenlicht bis Mitternacht." }
+    - { en: "Suddenly there was a sound, and everybody looked up.", de: "Plötzlich war ein Geräusch zu hören, und alle schauten auf." }
+    - { en: "That was a notification! Whose phone is that?", de: "Das war eine Benachrichtigung! Wessen Handy ist das?", voice: ruby }
+    - { en: "Her mother refused to answer, but her pocket was glowing.", de: "Ihre Mutter wollte nicht antworten, aber ihre Tasche leuchtete." }
+  questions:
+    - q: "Was schlug Rubys Mutter vor?"
+      options:
+        - "Ein Wochenende ohne Empfang"
+        - "Ein neues Handy für alle"
+        - "Einen Abend im Kino"
+    - q: "Was taten sie am ersten Abend?"
+      options:
+        - "Sie spielten ein Brettspiel."
+        - "Sie sahen fern."
+        - "Sie gingen früh schlafen."
+    - q: "Wer hatte noch ein Handy an?"
+      options:
+        - "Die Mutter"
+        - "Ruby"
+        - "Der Bruder"
+
+tell:
+  title: "Meine Lieblingsserie"
+  task: "Erzähl von einer Serie oder einem Kanal und was andere darüber gesagt haben."
+  voice: ben
+  cues:
+    - { de: "Worum geht es?", en: "It's about …" }
+    - { de: "Was haben andere gesagt?", en: "My friend said that …" }
+    - { de: "Wie viel schaust du?", en: "It depends on …" }
+  lines:
+    - { en: "My favourite series is about a girl who can talk to animals.", de: "Meine Lieblingsserie handelt von einem Mädchen, das mit Tieren sprechen kann." }
+    - { en: "My brother said that he had never seen anything so silly.", de: "Mein Bruder sagte, er habe noch nie so etwas Albernes gesehen." }
+    - { en: "But last night he admitted watching three episodes without me!", de: "Aber gestern Abend gab er zu, dass er drei Folgen ohne mich geschaut hatte!" }
+
+literal:
+  dialog:
+    - "Hast du gesehen es? Jemand hat gepostet ein Video von mir!"
+    - "Oh nein! Wer lud-hoch es?"
+    - "Ben. Er sagte mir dass er hatte gelöscht es!"
+    - "Was tat er sagen als du riefst ihn?"
+    - "Er gab-zu postend es, aber er weigerte-sich zu sagen warum."
+    - "Das-ist nicht fair. Was bist du tuend in dem Video?"
+    - "Ich-bin singend in der Dusche. Mit einer Haarbürste!"
+    - "Sag ihm zu löschen es jetzt."
+    - "Warte, dort-ist ein neuer Kommentar. Es-ist von einem berühmten Sänger!"
+    - "Wirklich? Was tut sie sagen?"
+    - "Sie sagt meine Haarbürste ist großartig. Sie will zu wissen wo ich kaufte sie!"
+  story:
+    - "An Montag jeder an Schule war redend über ein Video."
+    - "Es zeigte Herrn Khan mit seiner Gitarre, und eine Million Leute hatten geschaut es."
+    - "Der Haupt Lehrer fragte die Klasse wer hatte hochgeladen es."
+    - "Ben bestritt tuend es, und Ruby sagte dass sie hatte gewesen krank den Tag davor."
+    - "Ich tue-nicht sogar wissen sein Passwort!"
+    - "Herr Khan ging rot und bot-an zu erklären."
+    - "Alles richtig, ich lud-hoch es selbst. Ich nur wollte meine Mutter zu sehen es!"
+    - "Sie noch hat-nicht geschaut es. Sie sagt das Lied ist zu lang."
+  listening:
+    - "Hi, ich-bin Ben, und heute ich-bin redend über Passwörter."
+    - "Letzte Woche eine Freundin sagte mir dass jemand hatte benutzt ihr Konto."
+    - "Ich fragte sie was ihr Passwort war, und sie sagte es war ihres Hundes Name."
+    - "Bitte tue-nicht tun das! Euer Passwort sollte sein lang und verschieden für jede Webseite."
+    - "Niemals sagt jemandem euer Passwort, und tue-nicht klicken auf Links von Fremden."
+    - "Wenn etwas fühlt falsch, sprecht zu einem Erwachsenen."
+    - "Und wenn ihr-habt geschrieben euer Passwort auf euren Schreibtisch, wie ich, putzt ihn jetzt!"
+  reading:
+    - "Rubys Mutter sagte dass die ganze Familie war süchtig zu ihren Handys."
+    - "Sie schlug-vor verbringend ein Wochenende in einer Hütte ohne ein Signal."
+    - "Bevor sie gingen, sie zog-aus den Fernseher und versteckte jedes Ladegerät und Kabel."
+    - "An dem ersten Abend niemand wusste was zu tun in all der Stille."
+    - "Dann Ruby fand ein altes Brett Spiel, und sie spielten bei Kerzenlicht bis Mitternacht."
+    - "Plötzlich dort war ein Geräusch, und jeder schaute auf."
+    - "Das war eine Benachrichtigung! Wessen Handy ist das?"
+    - "Ihre Mutter weigerte-sich zu antworten, aber ihre Tasche war leuchtend."

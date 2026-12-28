@@ -60,3 +60,110 @@ grades:
       - { id: phone, title: "Telefonieren", lessons: [ media-and-environment/1 ] }
       - { id: jobs, title: "Berufe und Hausarbeit", lessons: [ media-and-environment/2, media-and-environment/3 ] }
       - { id: environment, title: "Umwelt, Computer, Anleitungen", lessons: [ media-and-environment/4, media-and-environment/5 ] }
+
+  - title: Klasse 7
+    units: [ road-trip, feeling-ill, the-big-game, wildlife, our-planet, memories, growing-up ]
+    grammar:
+      - { id: perfect-since-for, title: "present perfect: since, for", lessons: [ road-trip/1, new-york/5 ] }
+      - { id: perfect-progressive, title: "present perfect progressive", lessons: [ growing-up/2, goodbye/1 ] }
+      - { id: past-perfect, title: "past perfect", lessons: [ memories/1, memories/2 ] }
+      - { id: past-perfect-progressive, title: "past perfect progressive", lessons: [ growing-up/1 ] }
+      - { id: passive, title: "passive voice und by-agent", lessons: [ wildlife/1, wildlife/2, our-planet/1, our-planet/3 ] }
+      - { id: passive-modals, title: "passive with modals", lessons: [ our-planet/2 ] }
+      - { id: passive-objects, title: "passive: verbs with two objects", lessons: [ our-planet/4 ] }
+      - { id: passive-prepositions, title: "passive: verbs with prepositions", lessons: [ our-planet/5 ] }
+      - { id: adverbial-clauses, title: "adverbial clauses: until, so that", lessons: [ feeling-ill/4, growing-up/3, growing-up/4 ] }
+      - { id: could-able, title: "could, be able to", lessons: [ feeling-ill/3 ] }
+      - { id: verb-patterns, title: "gerund und infinitive", lessons: [ road-trip/2, road-trip/3 ] }
+      - { id: reflexive, title: "reflexive und emphasizing pronouns", lessons: [ feeling-ill/2, body-and-friends/5 ] }
+      - { id: relative-whose, title: "relative clauses: whose, where", lessons: [ wildlife/4 ] }
+      - { id: articles, title: "definite und zero article", lessons: [ wildlife/3 ] }
+      - { id: quantifiers, title: "each, every, all, whole", lessons: [ wildlife/5 ] }
+      - { id: phrasal-verbs, title: "phrasal verbs", lessons: [ feeling-ill/5 ] }
+      - { id: used-to, title: "used to", lessons: [ the-big-game/1 ] }
+      - { id: so-such, title: "so, such, both, neither, one", lessons: [ the-big-game/2, the-big-game/3, the-big-game/5 ] }
+      - { id: question-tags, title: "question tags", lessons: [ the-big-game/4 ] }
+    themes:
+      - { id: first-love, title: "Freundschaft und erste Liebe", lessons: [ growing-up ] }
+      - { id: protect-nature, title: "Umwelt und Umweltschutz", lessons: [ our-planet ] }
+      - { id: nature, title: "Tiere und Landschaften", lessons: [ wildlife ] }
+      - { id: road, title: "Unterwegs: Wege und Entfernungen", lessons: [ road-trip/1, road-trip/4, road-trip/5 ] }
+      - { id: doctor, title: "Beim Arzt", lessons: [ feeling-ill ] }
+      - { id: sports, title: "Sport und Hobbys", lessons: [ the-big-game ] }
+      - { id: past-stories, title: "Von früher erzählen", lessons: [ memories/1, memories/2, growing-up/1 ] }
+
+  - title: Klasse 8
+    units: [ plans, on-the-screen, big-cities, dreams, great-ideas ]
+    grammar:
+      - { id: reported-speech, title: "reported speech: backshift", lessons: [ memories/3, on-the-screen/1, on-the-screen/2 ] }
+      - { id: reported-questions, title: "reported questions", lessons: [ memories/4 ] }
+      - { id: reported-commands, title: "reported commands und promises", lessons: [ memories/5, on-the-screen/3, on-the-screen/4 ] }
+      - { id: verbs-prepositions, title: "verbs with prepositions", lessons: [ on-the-screen/5, goodbye/2 ] }
+      - { id: contact-clauses, title: "contact clauses", lessons: [ big-cities/1 ] }
+      - { id: non-defining, title: "non-defining relative clauses", lessons: [ big-cities/2 ] }
+      - { id: uncountable, title: "countable und uncountable nouns", lessons: [ big-cities/3, cooking/1 ] }
+      - { id: british-american, title: "British und American English", lessons: [ big-cities/4 ] }
+      - { id: state-verbs, title: "state verbs", lessons: [ big-cities/5 ] }
+      - { id: adjectives-verbs, title: "adjectives after look, taste, feel", lessons: [ feeling-ill/1, growing-up/5 ] }
+      - { id: would-wish, title: "would, I wish, would rather", lessons: [ dreams/1, dreams/3, dreams/4, dreams/5 ] }
+      - { id: conditional-3, title: "conditional clauses III", lessons: [ goodbye/4, dreams/2 ] }
+      - { id: modals-perfect, title: "modals und perfect infinitive", lessons: [ great-ideas/1, great-ideas/2 ] }
+      - { id: gerund-preposition, title: "gerund after prepositions", lessons: [ great-ideas/3, goodbye/2 ] }
+      - { id: infinitives, title: "infinitives: how to, the first to", lessons: [ great-ideas/4 ] }
+      - { id: participles, title: "participles as adjectives", lessons: [ great-ideas/5 ] }
+      - { id: time-clauses, title: "when, as soon as, unless", lessons: [ plans/3, plans/5 ] }
+      - { id: might, title: "might", lessons: [ plans/4 ] }
+      - { id: future-meaning, title: "present tense with future meaning", lessons: [ plans/1, plans/2 ] }
+    themes:
+      - { id: media, title: "Fernsehen, Videos und Internet", lessons: [ on-the-screen ] }
+      - { id: metropolis, title: "Leben in der Großstadt", lessons: [ big-cities/1, big-cities/3, big-cities/5 ] }
+      - { id: immigration, title: "Zuwanderung und Minderheiten", lessons: [ big-cities/2, big-cities/5 ] }
+      - { id: inventions, title: "Erfinder und Erfindungen", lessons: [ great-ideas/1, great-ideas/3, great-ideas/4, great-ideas/5 ] }
+      - { id: history, title: "Geschichte: Römer in Britannien", lessons: [ great-ideas/2 ] }
+      - { id: usa, title: "Leben in den USA", lessons: [ big-cities/4, new-york, road-trip ] }
+      - { id: wishes, title: "Träume und Wünsche", lessons: [ dreams ] }
+      - { id: making-plans, title: "Pläne und Verabredungen", lessons: [ plans ] }
+
+  - title: Klasse 9
+    units: [ opinions, goodbye, working-abroad, under-pressure ]
+    grammar:
+      - { id: supposed-to, title: "be supposed to, ought to, shall", lessons: [ working-abroad/1, rules/3 ] }
+      - { id: willing-forced, title: "be willing, forced, obliged to", lessons: [ working-abroad/3 ] }
+      - { id: have-done, title: "have something done", lessons: [ working-abroad/2 ] }
+      - { id: let-make, title: "let, make, allow", lessons: [ goodbye/3, under-pressure/1, rules/2 ] }
+      - { id: stop-remember, title: "stop, remember, forget, try", lessons: [ working-abroad/4 ] }
+      - { id: object-infinitive, title: "want, expect someone to do", lessons: [ under-pressure/1 ] }
+      - { id: perception, title: "verbs of perception: see, hear", lessons: [ under-pressure/2 ] }
+      - { id: rest-motion, title: "sit, stand, come + participle", lessons: [ under-pressure/3 ] }
+      - { id: gerund-subject, title: "gerund with its own subject", lessons: [ under-pressure/4 ] }
+      - { id: emotional-progressive, title: "always + progressive", lessons: [ under-pressure/5 ] }
+      - { id: formal-informal, title: "formal und informal English", lessons: [ working-abroad/5 ] }
+      - { id: indirect-questions, title: "indirect questions", lessons: [ opinions/5 ] }
+      - { id: agreeing, title: "I agree, so do I, neither do I", lessons: [ opinions/1, opinions/2 ] }
+      - { id: must-cant-be, title: "must be, can't be", lessons: [ opinions/4 ] }
+      - { id: by-until, title: "by und until", lessons: [ goodbye/5 ] }
+    themes:
+      - { id: application, title: "Bewerbung und Lebenslauf", lessons: [ working-abroad/3, working-abroad/5 ] }
+      - { id: work-experience, title: "Praktikum und Arbeit im Ausland", lessons: [ working-abroad ] }
+      - { id: host-family, title: "Gastfamilie und Abschied", lessons: [ goodbye ] }
+      - { id: peer-pressure, title: "Gruppendruck und Mutproben", lessons: [ under-pressure/1, under-pressure/2 ] }
+      - { id: identity, title: "Identität und Stress", lessons: [ under-pressure/3, under-pressure/4, under-pressure/5 ] }
+      - { id: discussion, title: "Diskutieren und Stellung nehmen", lessons: [ opinions ] }
+
+  - title: Klasse 10
+    units: [ making-headlines, world-of-tomorrow ]
+    grammar:
+      - { id: participle-clauses, title: "participle clauses", lessons: [ making-headlines/1, making-headlines/2 ] }
+      - { id: inversion, title: "inversion: never have I", lessons: [ making-headlines/3 ] }
+      - { id: emphatic-do, title: "emphatic do", lessons: [ making-headlines/4 ] }
+      - { id: connectives, title: "connectives: however, therefore", lessons: [ opinions/3, making-headlines/5 ] }
+      - { id: future-progressive, title: "future progressive", lessons: [ world-of-tomorrow/1 ] }
+      - { id: future-perfect, title: "future perfect", lessons: [ world-of-tomorrow/2 ] }
+      - { id: said-to, title: "is said to, is expected to", lessons: [ world-of-tomorrow/3 ] }
+      - { id: word-formation, title: "word formation: prefixes, suffixes", lessons: [ world-of-tomorrow/4 ] }
+      - { id: paraphrasing, title: "paraphrasing", lessons: [ world-of-tomorrow/5 ] }
+    themes:
+      - { id: news, title: "Nachrichten und Falschmeldungen", lessons: [ making-headlines/2, making-headlines/4 ] }
+      - { id: civil-rights, title: "Bürgerrechte und Politik", lessons: [ making-headlines/1, making-headlines/3, making-headlines/5 ] }
+      - { id: technology, title: "Technik und Zukunft", lessons: [ world-of-tomorrow/1, world-of-tomorrow/4, world-of-tomorrow/5 ] }
+      - { id: science, title: "Medizin, Gene und KI", lessons: [ world-of-tomorrow/2, world-of-tomorrow/3 ] }

@@ -1,0 +1,373 @@
+id: world-of-tomorrow
+title: "Die Welt von morgen"
+subtitle: "Über Technik und Zukunft reden, Vermutungen wiedergeben und Wörter umschreiben"
+stage: 4
+schoolOnly: true
+picture:
+  en: "Kennedy Space Center in Florida"
+  de: "Das Kennedy Space Center in Florida"
+  about: "Von hier startete am 16. Juli 1969 Apollo 11 zum Mond. Vier Tage später betrat Neil Armstrong als erster Mensch dessen Oberfläche. Die große Montagehalle ist 160 Meter hoch und gehört zu den größten Gebäuden der Welt."
+lessons:
+  - rule:
+      id: future-progressive
+      title: "Dann bin ich gerade dabei: will be doing"
+      text:
+        - "Etwas wird zu einem bestimmten Zeitpunkt in der Zukunft gerade laufen: Dann nimmst du *will be* und -ing: *This time tomorrow I'll be flying.*"
+        - "Es bleibt bei allen Personen gleich. „Nicht“ heißt *won't be*."
+      examples:
+        - { en: "At eight we'll be eating.", de: "Um acht essen wir gerade." }
+        - { en: "She'll be sleeping when you arrive.", de: "Sie schläft, wenn du ankommst." }
+        - { en: "Will you be using the computer?", de: "Brauchst du den Computer?" }
+      note: "Eine Frage mit *Will you be …ing?* klingt höflich, weil sie nur nach dem Plan fragt."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Was passiert zu dem genannten Zeitpunkt?"
+      options:
+        - "Etwas läuft gerade."
+        - "Etwas ist schon fertig."
+        - "Etwas ist verboten."
+    words:
+      - { id: drone, en: "drone", de: "Drohne" }
+      - { id: satellite, en: "satellite", de: "Satellit" }
+      - { id: robot, en: "robot", de: "Roboter" }
+      - { id: self-driving, en: "self-driving", de: "selbstfahrend" }
+      - { id: to-commute, en: "to commute", de: "pendeln" }
+    sentences:
+      - { id: s01, en: "This time next week I'll be flying to Florida.", de: "Nächste Woche um diese Zeit fliege ich gerade nach Florida.", alt: [ "I'll be flying to Florida this time next week." ], gap: [ "flying", "fly", "flown" ], why: "Es läuft dann gerade, also *will be* und -ing.", rule: future-progressive }
+      - { id: s02, en: "Drones already deliver medicine.", de: "Drohnen liefern schon Medikamente.", gap: [ "deliver", "delivers", "delivering" ], why: "*Drones* ist Mehrzahl, also ohne -s.", rule: future-progressive }
+      - { id: s03, en: "In 2050 we will be sitting in self-driving cars.", de: "2050 werden wir in selbstfahrenden Autos sitzen.", alt: [ "We will be sitting in self-driving cars in 2050." ], gap: [ "be", "been", "have" ], why: "Zwischen *will* und der Form mit -ing steht *be*.", rule: future-progressive }
+      - { id: s04, en: "Robots won't be doing our homework.", de: "Roboter werden nicht unsere Hausaufgaben machen.", gap: [ "doing", "do", "done" ], why: "Nach *won't be* steht -ing.", rule: future-progressive }
+      - { id: s05, en: "The satellite is as big as a bus.", de: "Der Satellit ist so groß wie ein Bus." }
+      - { id: s06, en: "My parents commute by train.", de: "Meine Eltern pendeln mit dem Zug." }
+  - rule:
+      id: future-perfect
+      title: "Bis dahin ist es fertig: will have done"
+      text:
+        - "Etwas wird in der Zukunft zu einem Zeitpunkt schon fertig sein: Dann nimmst du *will have* und die dritte Form: *By 2050 they will have built a new city.*"
+        - "Den Zeitpunkt nennst du oft mit *by*: *by Friday*, bis Freitag."
+      examples:
+        - { en: "I'll have finished by six.", de: "Bis sechs bin ich fertig." }
+        - { en: "By then she will have left.", de: "Bis dahin ist sie weg." }
+        - { en: "They won't have solved it by May.", de: "Bis Mai haben sie es nicht gelöst." }
+      note: "*Have* bleibt immer gleich, auch bei *she*: *she will have left*."
+    discover:
+      sentences: [ s07, s09 ]
+      q: "Was ist zu dem genannten Zeitpunkt?"
+      options:
+        - "Etwas ist schon fertig."
+        - "Etwas läuft gerade noch."
+        - "Etwas fängt erst an."
+    words:
+      - { id: researcher, en: "researcher", de: "Forscher, Forscherin" }
+      - { id: disease, en: "disease", de: "Krankheit" }
+      - { id: to-solve, en: "to solve", de: "lösen" }
+      - { id: to-replace, en: "to replace", de: "ersetzen" }
+      - { id: decade, en: "decade", de: "Jahrzehnt" }
+    sentences:
+      - { id: s07, en: "By 2040 robots will have replaced many workers.", de: "Bis 2040 werden Roboter viele Arbeiter ersetzt haben.", alt: [ "Robots will have replaced many workers by 2040." ], gap: [ "replaced", "replace", "replacing" ], why: "Es ist dann schon fertig, also *will have* und die dritte Form.", rule: future-perfect }
+      - { id: s08, en: "Researchers are looking for new medicines.", de: "Forscher suchen nach neuen Medikamenten.", alt: [ "Researchers are looking for new medicine." ] }
+      - { id: s09, en: "By Friday we will have solved the problem.", de: "Bis Freitag werden wir das Problem gelöst haben.", alt: [ "We will have solved the problem by Friday." ], gap: [ "have", "be", "had" ], why: "Zwischen *will* und der dritten Form steht *have*.", rule: future-perfect }
+      - { id: s10, en: "This disease will soon have disappeared.", de: "Diese Krankheit wird bald verschwunden sein.", alt: [ "Soon this disease will have disappeared." ], gap: [ "disappeared", "disappear", "disappearing" ], why: "Nach *will have* steht die dritte Form.", rule: future-perfect }
+      - { id: s11, en: "Prices have changed a lot in the last decade.", de: "Die Preise haben sich im letzten Jahrzehnt stark verändert.", alt: [ "In the last decade prices have changed a lot." ] }
+      - { id: s12, en: "By the end of the year I'll have read fifty books.", de: "Bis Ende des Jahres habe ich fünfzig Bücher gelesen.", alt: [ "I'll have read fifty books by the end of the year." ], gap: [ "By", "Until", "At" ], why: "Spätestens dann ist es fertig, also *by*.", rule: future-perfect }
+  - rule:
+      id: said-to
+      title: "Es soll so sein: is said to"
+      text:
+        - "Gibst du weiter, was man allgemein sagt oder erwartet, nimmst du *is said to*, *is expected to* oder *is believed to* und die Grundform: *She is said to be a genius.*"
+        - "Damit sagst du: Ich habe es gehört, ich weiß es nicht sicher."
+      examples:
+        - { en: "The robot is said to be very clever.", de: "Der Roboter soll sehr klug sein." }
+        - { en: "Prices are expected to rise.", de: "Man erwartet, dass die Preise steigen." }
+        - { en: "He is believed to live in Texas.", de: "Man glaubt, dass er in Texas lebt." }
+      note: "Geht es um früher, steht *have* und die dritte Form: *She is said to have met Einstein.*"
+    discover:
+      sentences: [ s13, s15 ]
+      q: "Weiß der Sprecher das selbst ganz genau?"
+      options:
+        - "Nein, er gibt weiter, was andere sagen oder erwarten."
+        - "Ja, er hat es selbst gesehen."
+        - "Ja, denn er hat es entschieden."
+    words:
+      - { id: artificial-intelligence, en: "artificial intelligence", de: "künstliche Intelligenz" }
+      - { id: data, en: "data", de: "Daten" }
+      - { id: gene, en: "gene", de: "Gen" }
+      - { id: vaccine, en: "vaccine", de: "Impfstoff" }
+      - { id: to-predict, en: "to predict", de: "vorhersagen" }
+    sentences:
+      - { id: s13, en: "The new vaccine is said to be safe.", de: "Der neue Impfstoff soll sicher sein.", alt: [ "People say that the new vaccine is safe." ], gap: [ "said", "say", "saying" ], why: "„Soll sein“ heißt hier *is said to be*.", rule: said-to }
+      - { id: s14, en: "Can artificial intelligence predict the weather?", de: "Kann künstliche Intelligenz das Wetter vorhersagen?", gap: [ "predict", "predicts", "predicting" ], why: "Nach *can* steht die Grundform.", rule: said-to }
+      - { id: s15, en: "Temperatures are expected to rise.", de: "Es wird erwartet, dass die Temperaturen steigen.", alt: [ "The temperatures are expected to rise." ], gap: [ "to", "that", "for" ], why: "Nach *are expected* steht *to* mit der Grundform.", rule: said-to }
+      - { id: s16, en: "Our genes come from both parents.", de: "Unsere Gene stammen von beiden Eltern.", alt: [ "We get our genes from both parents." ] }
+      - { id: s17, en: "This app is believed to collect our data.", de: "Man glaubt, dass diese App unsere Daten sammelt.", gap: [ "collect", "collects", "collecting" ], why: "Nach *is believed to* steht die Grundform.", rule: said-to }
+      - { id: s18, en: "Never share your personal data online.", de: "Gib deine persönlichen Daten nie im Netz weiter.", alt: [ "Never share personal data online." ] }
+  - rule:
+      id: word-building
+      title: "Wörter bauen: un-, re-, -less, -ful"
+      text:
+        - "Vorsilben ändern den Sinn: *un-* und *im-* heißen „nicht“ (*unhappy, impossible*), *re-* „noch einmal“ (*rebuild*)."
+        - "Nachsilben ändern die Wortart: *-ful* heißt „voll“, *-less* „ohne“, *-able* „machbar“, und *-ness* macht ein Nomen: *careful, careless, washable, kindness*."
+      examples:
+        - { en: "use, useful, useless", de: "Nutzen, nützlich, nutzlos" }
+        - { en: "happy, unhappy, happiness", de: "glücklich, unglücklich, Glück" }
+        - { en: "build, rebuild", de: "bauen, wieder aufbauen" }
+      note: "Zwei Wörter kannst du auch zusammensetzen: *spaceship, self-driving*. Oft errätst du so ein neues Wort ohne Wörterbuch."
+    discover:
+      sentences: [ s19, s21 ]
+      q: "Welche Bedeutung hat „-less“ und welche „-able“?"
+      options:
+        - "„ohne“ und „machbar“"
+        - "„voll“ und „nicht“"
+        - "„noch einmal“ und „nie“"
+    words:
+      - { id: useless, en: "useless", de: "nutzlos" }
+      - { id: harmful, en: "harmful", de: "schädlich" }
+      - { id: affordable, en: "affordable", de: "bezahlbar" }
+      - { id: happiness, en: "happiness", de: "Glück" }
+      - { id: to-rebuild, en: "to rebuild", de: "wieder aufbauen" }
+    sentences:
+      - { id: s19, en: "Without electricity this phone is useless.", de: "Ohne Strom ist dieses Handy nutzlos.", alt: [ "This phone is useless without electricity." ], gap: [ "useless", "useful", "user" ], why: "Ohne Strom hat es keinen Nutzen, also *-less*.", rule: word-building }
+      - { id: s20, en: "Money can't buy happiness.", de: "Glück kann man nicht kaufen.", alt: [ "You can't buy happiness." ], gap: [ "happiness", "happy", "happily" ], why: "Hier brauchst du das Nomen, also *-ness*.", rule: word-building }
+      - { id: s21, en: "Electric cars must become affordable.", de: "Elektroautos müssen bezahlbar werden.", gap: [ "affordable", "afford", "affords" ], why: "*-able* heißt, dass man es sich leisten kann.", rule: word-building }
+      - { id: s22, en: "Too much screen time can be harmful.", de: "Zu viel Zeit am Bildschirm kann schädlich sein." }
+      - { id: s23, en: "They rebuilt the bridge after the storm.", de: "Sie bauten die Brücke nach dem Sturm wieder auf.", alt: [ "After the storm they rebuilt the bridge." ] }
+      - { id: s24, en: "The end of the film was unexpected.", de: "Das Ende des Films kam unerwartet.", alt: [ "The ending of the film was unexpected." ], gap: [ "unexpected", "expect", "expecting" ], why: "„Un-“ heißt auch im Englischen *un-*.", rule: word-building }
+  - rule:
+      id: paraphrase
+      title: "Das Wort fehlt dir? Umschreib es!"
+      text:
+        - "Fehlt dir ein Wort, sag, was es ist und was man damit macht: *It's a thing you use for cutting paper. It's a person who repairs cars.*"
+        - "Oft helfen auch *It's a kind of …* (eine Art von), *It looks like …* und *It's the opposite of …* (das Gegenteil von)."
+      examples:
+        - { en: "It's something you use for opening bottles.", de: "Damit öffnet man Flaschen." }
+        - { en: "It's a kind of big cat.", de: "Es ist eine Art große Katze." }
+        - { en: "It's the opposite of “cheap”.", de: "Es ist das Gegenteil von „billig“." }
+      note: "Kommst du nicht weiter, frag: *What do you call it when …?* oder *What's the word for …?*"
+    discover:
+      sentences: [ s25, s27 ]
+      q: "In den Sätzen fehlt der genaue Name. Was erfährst du stattdessen?"
+      options:
+        - "Was man damit macht oder was es für ein Mensch ist"
+        - "Was es kostet"
+        - "Wer es erfunden hat"
+    words:
+      - { id: kind-of, en: "kind of", de: "eine Art von" }
+      - { id: opposite, en: "opposite", de: "Gegenteil" }
+      - { id: liquid, en: "liquid", de: "Flüssigkeit" }
+      - { id: gadget, en: "gadget", de: "technisches Spielzeug" }
+      - { id: to-describe, en: "to describe", de: "beschreiben" }
+    sentences:
+      - { id: s25, en: "It's a gadget you use for finding your keys.", de: "Das ist ein Gerät, mit dem man seine Schlüssel findet.", alt: [ "It's a gadget for finding your keys." ], gap: [ "for", "to", "with" ], why: "Der Zweck steht mit *for* und -ing.", rule: paraphrase }
+      - { id: s26, en: "What's the opposite of dangerous?", de: "Was ist das Gegenteil von gefährlich?", gap: [ "of", "from", "to" ], why: "„Gegenteil von“ heißt *opposite of*.", rule: paraphrase }
+      - { id: s27, en: "It's a person who works in space.", de: "Das ist ein Mensch, der im Weltraum arbeitet.", alt: [ "It's someone who works in space.", "It's a person that works in space." ], gap: [ "who", "which", "what" ], why: "Es geht um einen Menschen, also *who*.", rule: paraphrase }
+      - { id: s28, en: "It's a kind of liquid.", de: "Es ist eine Art Flüssigkeit.", alt: [ "It's a sort of liquid." ], gap: [ "kind", "kindness", "kindly" ], why: "„Eine Art“ heißt *a kind of*.", rule: paraphrase }
+      - { id: s29, en: "Can you describe it?", de: "Kannst du es beschreiben?", alt: [ "Could you describe it?" ] }
+      - { id: s30, en: "I don't know the word, but it looks like a spoon.", de: "Ich kenne das Wort nicht, aber es sieht aus wie ein Löffel.", alt: [ "I don't know the word, but it looks a bit like a spoon." ] }
+
+dialog:
+  title: "Der neue Mitbewohner"
+  setting: "Mr Khan hat sich einen Haushaltsroboter gekauft und zeigt ihn dir."
+  partner: khan
+  turns:
+    - en: "Meet Bertie! He's said to be the cleverest robot in the world."
+      de: "Darf ich vorstellen: Bertie! Er soll der klügste Roboter der Welt sein."
+    - options:
+        - "Wow! What can he do?"
+        - "Wow! What can he does?"
+        - "Wow! What he can do?"
+      de: "Wow! Was kann er denn?"
+      why: "Nach *can* steht die Grundform, und in der Frage steht *can* vor der Person."
+    - en: "Everything! By tonight he will have cleaned the whole house."
+      de: "Alles! Bis heute Abend hat er das ganze Haus geputzt."
+    - options:
+        - "And what will you be doing?"
+        - "And what will you be do?"
+        - "And what will you being doing?"
+      de: "Und was machen Sie in der Zeit?"
+      why: "Es läuft dann gerade, also *will be* und -ing."
+    - en: "I'll be lying on the sofa, playing my guitar."
+      de: "Ich liege dann auf dem Sofa und spiele Gitarre."
+    - options:
+        - "What's that thing in his hand?"
+        - "What that thing is in his hand?"
+        - "What's that think in his hand?"
+      de: "Was ist das Ding in seiner Hand?"
+      why: "In der Frage steht *is* gleich nach *what*."
+    - en: "It's a kind of brush. You use it for washing plates."
+      de: "Das ist eine Art Bürste. Damit spült man Teller."
+    - options:
+        - "But he's brushing the cat!"
+        - "But he's brush the cat!"
+        - "But he brushing the cat!"
+      de: "Aber er bürstet die Katze!"
+      why: "Es passiert gerade, also *is* und -ing."
+    - en: "Oh dear. Bertie, stop!"
+      de: "Oje. Bertie, hör auf!"
+    - options:
+        - "I think the cat likes it."
+        - "I think the cat like it."
+        - "I think the cat is liking it."
+      de: "Ich glaube, der Katze gefällt es."
+      why: "*Like* steht nicht mit -ing, und bei *the cat* bekommt es ein -s."
+    - en: "Well, by next week he will have replaced me completely!"
+      de: "Na ja, bis nächste Woche hat er mich völlig ersetzt!"
+
+story:
+  title: "The perfect essay"
+  lines:
+    - { en: "Ben had to write an essay about the future, but he preferred to play football.", de: "Ben musste einen Aufsatz über die Zukunft schreiben, aber er spielte lieber Fußball." }
+    - { en: "Artificial intelligence will have finished it before I've tied my shoes!", de: "Die künstliche Intelligenz ist damit fertig, bevor ich mir die Schuhe gebunden habe!", voice: ben }
+    - { en: "The next day Mr Khan read the essay aloud.", de: "Am nächsten Tag las Herr Khan den Aufsatz laut vor." }
+    - { en: "“In 2050 I will be living on Mars with my wife and my four grandchildren.”", de: "„2050 werde ich mit meiner Frau und meinen vier Enkeln auf dem Mars leben.“", voice: khan }
+    - { en: "“As a teacher I have worked at this school for thirty years.”", de: "„Als Lehrer arbeite ich seit dreißig Jahren an dieser Schule.“", voice: khan }
+    - { en: "The whole class was laughing, and Ben was looking for a hole in the floor.", de: "Die ganze Klasse lachte, und Ben suchte ein Loch im Boden." }
+    - { en: "It's said to be very clever. But it thinks I'm you!", de: "Sie soll sehr klug sein. Aber sie hält mich für Sie!", voice: ben }
+    - { en: "Then you won't mind marking thirty tests tonight, Mr Khan!", de: "Dann macht es Ihnen sicher nichts aus, heute Abend dreißig Tests zu korrigieren, Herr Khan!", voice: khan }
+  questions:
+    - q: "Warum schrieb Ben den Aufsatz nicht selbst?"
+      options:
+        - "Er wollte lieber Fußball spielen."
+        - "Er war krank."
+        - "Er hatte das Thema vergessen."
+    - q: "Was stimmte an dem Text nicht?"
+      options:
+        - "Er klang, als wäre Ben ein Lehrer."
+        - "Er war auf Deutsch."
+        - "Er war viel zu kurz."
+    - q: "Was soll Ben jetzt tun?"
+      options:
+        - "Dreißig Tests korrigieren"
+        - "Den Boden putzen"
+        - "Zum Mars fliegen"
+
+listening:
+  title: "Zukunft im Radio"
+  setting: "In einer Radiosendung erzählt eine Forscherin, wie wir in dreißig Jahren leben könnten."
+  lines:
+    - { en: "In thirty years we'll be living very differently.", de: "In dreißig Jahren werden wir ganz anders leben.", voice: ruby }
+    - { en: "Self-driving buses will have replaced most cars in the big cities.", de: "Selbstfahrende Busse werden in den Großstädten die meisten Autos ersetzt haben.", voice: ruby }
+    - { en: "Doctors will be using artificial intelligence every day.", de: "Ärzte werden jeden Tag künstliche Intelligenz benutzen.", voice: ruby }
+    - { en: "It's expected to find some diseases earlier than humans can.", de: "Man erwartet, dass sie manche Krankheiten früher findet als Menschen.", voice: ruby }
+    - { en: "Changing human genes is more difficult, because we don't know all the risks.", de: "Menschliche Gene zu verändern ist schwieriger, weil wir nicht alle Risiken kennen.", voice: ruby }
+    - { en: "Therefore, we need good laws, not just good gadgets.", de: "Deshalb brauchen wir gute Gesetze und nicht nur gute Geräte.", voice: ruby }
+    - { en: "And my coffee machine? I'm afraid it still won't be listening to me.", de: "Und meine Kaffeemaschine? Die hört dann leider immer noch nicht auf mich.", voice: ruby }
+  gist:
+    q: "Worüber spricht die Forscherin?"
+    options:
+      - "Über das Leben in dreißig Jahren"
+      - "Über ihre Schulzeit"
+      - "Über eine Reise zum Mars"
+  details:
+    - q: "Was ersetzt in Großstädten die meisten Autos?"
+      options:
+        - "Selbstfahrende Busse"
+        - "Drohnen"
+        - "Fahrräder"
+    - q: "Wobei hilft künstliche Intelligenz den Ärzten?"
+      options:
+        - "Krankheiten früher zu finden"
+        - "Rechnungen zu schreiben"
+        - "Kaffee zu kochen"
+    - q: "Was brauchen wir laut der Forscherin?"
+      options:
+        - "Gute Gesetze"
+        - "Mehr Autos"
+        - "Größere Städte"
+  points:
+    - "In dreißig Jahren leben wir ganz anders."
+    - "Selbstfahrende Busse haben viele Autos ersetzt."
+    - "Künstliche Intelligenz hilft Ärzten."
+    - "Beim Verändern von Genen kennt man nicht alle Risiken."
+    - "Deshalb brauchen wir gute Gesetze."
+
+reading:
+  title: "A golden record in space"
+  words:
+    - { id: spacecraft, en: "spacecraft", de: "Raumsonde, Raumschiff" }
+    - { id: record, en: "record", de: "Schallplatte" }
+    - { id: greeting, en: "greeting", de: "Gruß" }
+    - { id: alien, en: "alien", de: "Außerirdischer, Außerirdische" }
+    - { id: planet, en: "planet", de: "Planet" }
+    - { id: golden, en: "golden", de: "golden" }
+    - { id: to-launch, en: "to launch", de: "starten (Rakete)" }
+    - { id: star, en: "star", de: "Stern" }
+    - { id: solar-system, en: "solar system", de: "Sonnensystem" }
+    - { id: distance, en: "distance", de: "Entfernung" }
+  lines:
+    - { en: "In 1977 two spacecraft were launched to visit the big planets.", de: "1977 wurden zwei Raumsonden gestartet, um die großen Planeten zu besuchen." }
+    - { en: "Each of them is carrying a golden record for aliens.", de: "Jede von ihnen hat eine goldene Schallplatte für Außerirdische an Bord." }
+    - { en: "On it there are greetings in 55 languages, music by Bach and the sound of whales.", de: "Darauf sind Grüße in 55 Sprachen, Musik von Bach und die Laute von Walen." }
+    - { en: "Voyager 1 has already travelled a greater distance than any other machine.", de: "Voyager 1 hat schon eine größere Entfernung zurückgelegt als jede andere Maschine." }
+    - { en: "In about 40,000 years it will be flying past another star.", de: "In etwa 40.000 Jahren wird sie an einem anderen Stern vorbeifliegen." }
+    - { en: "By then it will have been silent for a very long time.", de: "Bis dahin wird sie schon sehr lange verstummt sein." }
+    - { en: "Imagine the first message from outside our solar system!", de: "Stell dir die erste Nachricht von außerhalb unseres Sonnensystems vor!", voice: ruby }
+    - { en: "“Thanks for the record. Have you got anything by the Beatles?”", de: "„Danke für die Platte. Habt ihr auch was von den Beatles?“", voice: ben }
+  questions:
+    - q: "Was ist auf der Schallplatte?"
+      options:
+        - "Grüße, Musik und Walgesänge"
+        - "Fotos von Politikern"
+        - "Ein Lied der Beatles"
+    - q: "Wann fliegt Voyager 1 an einem anderen Stern vorbei?"
+      options:
+        - "In etwa 40.000 Jahren"
+        - "In 55 Jahren"
+        - "Nächstes Jahr"
+    - q: "Was hätte Bens Außerirdischer gern?"
+      options:
+        - "Etwas von den Beatles"
+        - "Mehr von Bach"
+        - "Eine Einladung"
+
+tell:
+  title: "Mein Leben in zwanzig Jahren"
+  task: "Erzähl, wie du in zwanzig Jahren leben wirst und was sich bis dahin verändert hat."
+  voice: ruby
+  cues:
+    - { de: "Was machst du dann gerade?", en: "In twenty years I'll be …" }
+    - { de: "Was hast du bis dahin geschafft?", en: "By then I'll have …" }
+    - { de: "Was erwartet man von der Technik?", en: "Robots are expected to …" }
+  lines:
+    - { en: "In twenty years I'll be living in a small house by the sea.", de: "In zwanzig Jahren wohne ich in einem kleinen Haus am Meer." }
+    - { en: "By then I'll have travelled around the world, and I'll be working as an engineer.", de: "Bis dahin bin ich um die Welt gereist, und ich arbeite als Ingenieurin." }
+    - { en: "Robots are expected to do the housework. But I'll still be cooking myself!", de: "Roboter sollen den Haushalt machen. Aber kochen werde ich immer noch selbst!" }
+
+literal:
+  dialog:
+    - "Triff Bertie! Er-ist gesagt zu sein der klügste Roboter in der Welt."
+    - "Wow! Was kann er tun?"
+    - "Alles! Bis heute-Abend er wird haben geputzt das ganze Haus."
+    - "Und was werden Sie sein tuend?"
+    - "Ich-werde sein liegend auf dem Sofa, spielend meine Gitarre."
+    - "Was-ist das Ding in seiner Hand?"
+    - "Es-ist eine Art von Bürste. Du benutzt es für waschend Teller."
+    - "Aber er-ist bürstend die Katze!"
+    - "Oh Lieber. Bertie, stopp!"
+    - "Ich denke die Katze mag es."
+    - "Nun, bis nächste Woche er wird haben ersetzt mich vollständig!"
+  story:
+    - "Ben hatte zu schreiben einen Aufsatz über die Zukunft, aber er bevorzugte zu spielen Fußball."
+    - "Künstliche Intelligenz wird haben beendet es bevor ich-habe gebunden meine Schuhe!"
+    - "Den nächsten Tag Herr Khan las den Aufsatz laut."
+    - "„In 2050 ich werde sein lebend auf Mars mit meiner Frau und meinen vier Enkelkindern.“"
+    - "„Als ein Lehrer ich habe gearbeitet an dieser Schule für dreißig Jahre.“"
+    - "Die ganze Klasse war lachend, und Ben war suchend für ein Loch in dem Boden."
+    - "Es-ist gesagt zu sein sehr klug. Aber es denkt ich-bin Sie!"
+    - "Dann Sie werden-nicht stören korrigierend dreißig Tests heute-Abend, Herr Khan!"
+  listening:
+    - "In dreißig Jahren wir-werden sein lebend sehr anders."
+    - "Selbstfahrende Busse werden haben ersetzt die-meisten Autos in den großen Städten."
+    - "Ärzte werden sein benutzend künstliche Intelligenz jeden Tag."
+    - "Es-ist erwartet zu finden einige Krankheiten früher als Menschen können."
+    - "Ändernd menschliche Gene ist mehr schwierig, weil wir tun-nicht wissen alle die Risiken."
+    - "Deshalb, wir brauchen gute Gesetze, nicht nur gute Geräte."
+    - "Und meine Kaffee Maschine? Ich-bin ängstlich es noch wird-nicht sein hörend zu mir."
+  reading:
+    - "In 1977 zwei Raumsonden waren gestartet zu besuchen die großen Planeten."
+    - "Jede von ihnen ist tragend eine goldene Schallplatte für Außerirdische."
+    - "Auf ihr dort sind Grüße in 55 Sprachen, Musik von Bach und der Klang von Walen."
+    - "Voyager 1 hat schon gereist eine größere Entfernung als jede andere Maschine."
+    - "In ungefähr 40.000 Jahren es wird sein fliegend vorbei einem-anderen Stern."
+    - "Bis dann es wird haben gewesen still für eine sehr lange Zeit."
+    - "Stell-vor die erste Nachricht von außerhalb unserem Sonnen System!"
+    - "„Danke für die Platte. Habt ihr bekommen irgendetwas von den Beatles?“"

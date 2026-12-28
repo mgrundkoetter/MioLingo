@@ -1,0 +1,373 @@
+id: making-headlines
+title: "Schlagzeilen und Bürgerrechte"
+subtitle: "Über Medien und Politik schreiben, betonen und Gründe verbinden"
+stage: 4
+schoolOnly: true
+picture:
+  en: "The Lincoln Memorial in Washington, D.C."
+  de: "Das Lincoln Memorial in Washington, D.C."
+  about: "Das Denkmal für Präsident Abraham Lincoln wurde 1922 eingeweiht. Seine 36 Säulen stehen für die Bundesstaaten, die es bei Lincolns Tod gab. Am 28. August 1963 hielt Martin Luther King hier vor rund 250.000 Menschen seine Rede „I Have a Dream“."
+lessons:
+  - rule:
+      id: participle-clause
+      title: "Kürzer sagen: Walking home, she …"
+      text:
+        - "Beim Schreiben kannst du einen Nebensatz kürzen. Tut die Person etwas, steht -ing: *Walking home, she heard music* statt *When she was walking home …*"
+        - "Wird etwas mit ihr gemacht, steht die dritte Form: *Invited by the king, he travelled to London.*"
+      examples:
+        - { en: "Feeling tired, he went to bed.", de: "Weil er müde war, ging er ins Bett." }
+        - { en: "Built in 1922, the monument is still popular.", de: "Das Denkmal wurde 1922 gebaut und ist immer noch beliebt." }
+        - { en: "the people waiting outside", de: "die Leute, die draußen warten" }
+      note: "Beide Teile müssen zur selben Person gehören. *Walking home, it rained* ist falsch, denn der Regen geht nicht nach Hause."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Einmal steht -ing, einmal die dritte Form. Woran liegt das?"
+      options:
+        - "Daran, ob die Person etwas tut oder etwas mit ihr oder der Sache gemacht wird"
+        - "Daran, ob es heute oder früher ist"
+        - "Daran, ob es eine oder mehrere sind"
+    words:
+      - { id: civil-rights, en: "civil rights", de: "Bürgerrechte" }
+      - { id: protest, en: "protest", de: "Protest" }
+      - { id: to-march, en: "to march", de: "marschieren, demonstrieren" }
+      - { id: to-demand, en: "to demand", de: "fordern" }
+      - { id: leader, en: "leader", de: "Anführer, Anführerin" }
+    sentences:
+      - { id: s01, en: "Marching through the city, they sang old songs.", de: "Während sie durch die Stadt zogen, sangen sie alte Lieder.", alt: [ "While they were marching through the city, they sang old songs." ], gap: [ "Marching", "Marched", "March" ], why: "Sie tun es selbst, also -ing.", rule: participle-clause }
+      - { id: s02, en: "They demanded the same rights for everyone.", de: "Sie forderten die gleichen Rechte für alle.", alt: [ "They demanded the same rights for everybody." ] }
+      - { id: s03, en: "Written in one night, the speech became famous.", de: "Die Rede wurde in einer Nacht geschrieben und wurde berühmt.", gap: [ "Written", "Writing", "Wrote" ], why: "Mit der Rede wurde etwas gemacht, also die dritte Form.", rule: participle-clause }
+      - { id: s04, en: "The people standing at the back couldn't hear the leader.", de: "Die Leute, die hinten standen, konnten die Anführerin nicht hören.", alt: [ "The people who were standing at the back couldn't hear the leader." ], gap: [ "standing", "stood", "stand" ], why: "Kurz für *who were standing*, also -ing.", rule: participle-clause }
+      - { id: s05, en: "Thousands of people joined the protest.", de: "Tausende von Menschen schlossen sich dem Protest an.", alt: [ "Thousands joined the protest." ] }
+      - { id: s06, en: "Knowing the danger, she stayed at home.", de: "Da sie die Gefahr kannte, blieb sie zu Hause.", alt: [ "Because she knew the danger, she stayed at home.", "She stayed at home because she knew the danger." ], gap: [ "Knowing", "Known", "Knew" ], why: "Sie weiß es selbst, also -ing.", rule: participle-clause }
+  - rule:
+      id: participle-conjunction
+      title: "Mit while, when, if: while waiting"
+      text:
+        - "Damit klar ist, wie die Teile zusammenhängen, darf *while, when, if* oder *although* davorstehen: *While waiting for the bus, he read the paper.*"
+        - "Auch hier gilt: selbst tun mit -ing, gemacht werden mit der dritten Form: *When asked, she said nothing.*"
+      examples:
+        - { en: "While reading, he fell asleep.", de: "Beim Lesen schlief er ein." }
+        - { en: "If used carefully, it's safe.", de: "Vorsichtig benutzt ist es sicher." }
+        - { en: "When writing a report, check your facts.", de: "Wenn du einen Bericht schreibst, prüf die Fakten." }
+      note: "Manchmal hat der kurze Teil sein eigenes Wort: *Weather permitting, we'll march tomorrow*, wenn das Wetter es zulässt. Das musst du nur verstehen."
+    discover:
+      sentences: [ s07, s09 ]
+      q: "Was fehlt im kurzen Teil nach „when“ und „while“, verglichen mit einem ganzen Satz?"
+      options:
+        - "Die Person und das Hilfsverb"
+        - "Das Verb"
+        - "Gar nichts"
+    words:
+      - { id: journalist, en: "journalist", de: "Journalist, Journalistin" }
+      - { id: source, en: "source", de: "Quelle" }
+      - { id: statement, en: "statement", de: "Aussage, Erklärung" }
+      - { id: to-publish, en: "to publish", de: "veröffentlichen" }
+      - { id: to-quote, en: "to quote", de: "zitieren" }
+    sentences:
+      - { id: s07, en: "When asked about her source, the journalist smiled.", de: "Als sie nach ihrer Quelle gefragt wurde, lächelte die Journalistin.", alt: [ "When she was asked about her source, the journalist smiled." ], gap: [ "asked", "asking", "ask" ], why: "Sie wurde gefragt, also die dritte Form.", rule: participle-conjunction }
+      - { id: s08, en: "The mayor published a short statement.", de: "Die Bürgermeisterin veröffentlichte eine kurze Erklärung.", alt: [ "The mayor has published a short statement." ] }
+      - { id: s09, en: "While waiting for news, they drank coffee.", de: "Während sie auf Nachrichten warteten, tranken sie Kaffee.", alt: [ "While they were waiting for news, they drank coffee." ], gap: [ "waiting", "waited", "wait" ], why: "Sie warten selbst, also -ing.", rule: participle-conjunction }
+      - { id: s10, en: "If quoted correctly, the sentence sounds harmless.", de: "Richtig zitiert klingt der Satz harmlos.", alt: [ "If it is quoted correctly, the sentence sounds harmless." ], gap: [ "quoted", "quoting", "quotes" ], why: "Der Satz wird zitiert, also die dritte Form.", rule: participle-conjunction }
+      - { id: s11, en: "Always name your sources when writing a report.", de: "Nenn immer deine Quellen, wenn du einen Bericht schreibst.", alt: [ "When writing a report, always name your sources." ], gap: [ "writing", "written", "writes" ], why: "Du schreibst selbst, also -ing.", rule: participle-conjunction }
+      - { id: s12, en: "Never quote a person without checking the words.", de: "Zitiere nie jemanden, ohne die Worte zu prüfen.", alt: [ "Never quote anyone without checking the words." ] }
+  - rule:
+      id: inversion
+      title: "Nie zuvor: Never have I …"
+      text:
+        - "Stellst du *never*, *rarely* (selten) oder *not only* zur Betonung an den Anfang, tauschen Person und Hilfsverb wie in einer Frage: *Never have I seen such a crowd.*"
+        - "Gibt es kein Hilfsverb, nimmst du *do*, *does* oder *did*: *Rarely does he smile.*"
+      examples:
+        - { en: "Never had they felt so free.", de: "Nie zuvor hatten sie sich so frei gefühlt." }
+        - { en: "Not only did she sing, she also danced.", de: "Sie sang nicht nur, sie tanzte auch." }
+        - { en: "Only then did I understand.", de: "Erst da verstand ich es." }
+      note: "Das klingt feierlich und passt in Reden und Texte. Im Gespräch sagst du *I've never seen …*"
+    discover:
+      sentences: [ s13, s15 ]
+      q: "„Never“ und „rarely“ stehen am Anfang. Was passiert mit der Reihenfolge dahinter?"
+      options:
+        - "Sie ist wie in einer Frage."
+        - "Sie bleibt wie immer."
+        - "Das Verb rückt ganz ans Ende."
+    words:
+      - { id: rarely, en: "rarely", de: "selten" }
+      - { id: injustice, en: "injustice", de: "Unrecht, Ungerechtigkeit" }
+      - { id: violence, en: "violence", de: "Gewalt" }
+      - { id: law, en: "law", de: "Gesetz" }
+      - { id: equal, en: "equal", de: "gleich, gleichberechtigt" }
+    sentences:
+      - { id: s13, en: "Never have I heard such a speech.", de: "Nie habe ich so eine Rede gehört.", alt: [ "Never before have I heard such a speech." ], gap: [ "have", "did", "am" ], why: "Zu *heard* als dritter Form gehört *have*, und es steht vor *I*.", rule: inversion }
+      - { id: s14, en: "They fought injustice without violence.", de: "Sie kämpften ohne Gewalt gegen das Unrecht.", alt: [ "They fought against injustice without violence." ] }
+      - { id: s15, en: "Rarely does a law change so quickly.", de: "Selten ändert sich ein Gesetz so schnell.", gap: [ "does", "is", "has" ], why: "*Change* ist die Grundform, also brauchst du *does*.", rule: inversion }
+      - { id: s16, en: "Not only did they march, they also went to court.", de: "Sie demonstrierten nicht nur, sie zogen auch vor Gericht.", gap: [ "did", "were", "had" ], why: "*March* ist die Grundform und es ist vorbei, also *did*.", rule: inversion }
+      - { id: s17, en: "All people are born equal.", de: "Alle Menschen sind von Geburt an gleich." }
+      - { id: s18, en: "Only then did she realise the truth.", de: "Erst da erkannte sie die Wahrheit.", gap: [ "realise", "realised", "realising" ], why: "Nach *did she* steht die Grundform.", rule: inversion }
+  - rule:
+      id: emphatic-do
+      title: "Doch, wirklich: I do believe you"
+      text:
+        - "Willst du etwas betonen oder jemandem widersprechen, stellst du *do, does* oder *did* vor die Grundform: *I do believe you*, ich glaube dir wirklich."
+        - "Beim Sprechen betonst du dieses Wort: *She did call!*, sie hat doch angerufen!"
+      examples:
+        - { en: "I do like your article.", de: "Dein Artikel gefällt mir wirklich." }
+        - { en: "He does work hard.", de: "Er arbeitet wirklich hart." }
+        - { en: "We did warn you!", de: "Wir haben dich doch gewarnt!" }
+      note: "Auch eine Einladung wird damit herzlicher: *Do come in!*, komm doch rein!"
+    discover:
+      sentences: [ s19, s21 ]
+      q: "Es ist keine Frage und kein „nicht“ dabei. Was macht „do“ oder „did“ hier?"
+      options:
+        - "Es betont die Aussage."
+        - "Es macht den Satz höflicher."
+        - "Es verneint den Satz."
+    words:
+      - { id: fake-news, en: "fake news", de: "Falschmeldungen" }
+      - { id: reliable, en: "reliable", de: "zuverlässig" }
+      - { id: to-influence, en: "to influence", de: "beeinflussen" }
+      - { id: to-doubt, en: "to doubt", de: "bezweifeln" }
+      - { id: advertisement, en: "advertisement", de: "Anzeige, Werbung" }
+    sentences:
+      - { id: s19, en: "I do check my sources!", de: "Ich prüfe meine Quellen sehr wohl!", gap: [ "do", "am", "have" ], why: "Vor der Grundform *check* betont *do* die Aussage.", rule: emphatic-do }
+      - { id: s20, en: "Fake news spreads very fast.", de: "Falschmeldungen verbreiten sich sehr schnell.", alt: [ "Fake news spreads very quickly." ], gap: [ "spreads", "spread", "spreading" ], why: "*News* ist im Englischen Einzahl, also mit -s.", rule: emphatic-do }
+      - { id: s21, en: "She did tell the truth.", de: "Sie hat doch die Wahrheit gesagt.", gap: [ "tell", "told", "telling" ], why: "Nach *did* steht die Grundform, auch wenn du betonst.", rule: emphatic-do }
+      - { id: s22, en: "Advertisements do influence us.", de: "Werbung beeinflusst uns wirklich.", alt: [ "Advertising does influence us." ], gap: [ "influence", "influenced", "influencing" ], why: "Nach *do* steht die Grundform.", rule: emphatic-do }
+      - { id: s23, en: "I doubt that this photo is real.", de: "Ich bezweifle, dass dieses Foto echt ist.", alt: [ "I doubt this photo is real.", "I doubt if this photo is real." ] }
+      - { id: s24, en: "Is this website reliable?", de: "Ist diese Webseite zuverlässig?" }
+  - rule:
+      id: therefore-whereas
+      title: "Deshalb, während, trotz: gut verbunden"
+      text:
+        - "*Therefore* (deshalb) nennt eine Folge und beginnt einen neuen Satz. *Whereas* (während) stellt zwei Dinge gegenüber: *She reads the news, whereas he only looks at photos.*"
+        - "*Despite* (trotz) steht vor einem Nomen oder -ing: *despite the rain*, *despite being ill*."
+      examples:
+        - { en: "It was raining. Therefore, few people came.", de: "Es regnete. Deshalb kamen nur wenige Leute." }
+        - { en: "He's rich, whereas she's poor.", de: "Er ist reich, während sie arm ist." }
+        - { en: "Despite the danger, they marched.", de: "Trotz der Gefahr demonstrierten sie." }
+      note: "Vor einem ganzen Satz steht *although*, nie *despite*: *although it was raining*, aber *despite the rain*."
+    discover:
+      sentences: [ s25, s27 ]
+      q: "Was folgt auf „despite“?"
+      options:
+        - "Ein Nomen oder ein Verb mit -ing"
+        - "Ein ganzer Satz mit Person und Verb"
+        - "„of“ und ein Nomen"
+    words:
+      - { id: therefore, en: "therefore", de: "deshalb" }
+      - { id: whereas, en: "whereas", de: "während, wohingegen" }
+      - { id: despite, en: "despite", de: "trotz" }
+      - { id: government, en: "government", de: "Regierung" }
+      - { id: debate, en: "debate", de: "Debatte" }
+    sentences:
+      - { id: s25, en: "Despite the rain, thousands of people came.", de: "Trotz des Regens kamen Tausende von Menschen.", alt: [ "Thousands of people came despite the rain." ], gap: [ "Despite", "Although", "Because" ], why: "Danach steht ein Nomen, also *despite*.", rule: therefore-whereas }
+      - { id: s26, en: "The government lost the debate.", de: "Die Regierung verlor die Debatte.", gap: [ "lost", "lose", "losing" ], why: "Es ist vorbei, also die Vergangenheit von *lose*.", rule: therefore-whereas }
+      - { id: s27, en: "Despite being tired, she finished the article.", de: "Obwohl sie müde war, schrieb sie den Artikel fertig.", alt: [ "She finished the article despite being tired." ], gap: [ "being", "was", "is" ], why: "Nach *despite* bekommt das Verb -ing.", rule: therefore-whereas }
+      - { id: s28, en: "The law was unfair. Therefore, they protested.", de: "Das Gesetz war ungerecht. Deshalb protestierten sie.", gap: [ "Therefore", "Because", "Whereas" ], why: "Der neue Satz nennt die Folge, also *therefore*.", rule: therefore-whereas }
+      - { id: s29, en: "Young people read online, whereas my grandma buys a newspaper.", de: "Junge Leute lesen im Netz, während meine Oma eine Zeitung kauft.", gap: [ "whereas", "despite", "therefore" ], why: "Zwei Dinge werden gegenübergestellt, also *whereas*.", rule: therefore-whereas }
+      - { id: s30, en: "The debate lasted for five hours.", de: "Die Debatte dauerte fünf Stunden.", alt: [ "The debate lasted five hours." ] }
+
+dialog:
+  title: "In der Schülerzeitung"
+  setting: "Du arbeitest mit Ruby an der neuen Ausgabe der Schülerzeitung. Es ist kurz vor Redaktionsschluss."
+  partner: ruby
+  turns:
+    - en: "Listen to this headline: “Head teacher sells school!”"
+      de: "Hör dir diese Schlagzeile an: „Schulleiter verkauft Schule!“"
+    - options:
+        - "I doubt that it's true. What's your source?"
+        - "I doubt that it true. What's your source?"
+        - "I'm doubting that it's true. What your source?"
+      de: "Ich bezweifle, dass das stimmt. Was ist deine Quelle?"
+      why: "*Doubt* steht nicht mit -ing, und „ist“ darf nicht fehlen."
+    - en: "A boy standing next to me heard it from a friend."
+      de: "Ein Junge, der neben mir stand, hat es von einem Freund gehört."
+    - options:
+        - "That isn't very reliable."
+        - "That isn't very rely."
+        - "That doesn't very reliable."
+      de: "Das ist nicht sehr zuverlässig."
+      why: "„Zuverlässig“ heißt *reliable*, und dazu gehört *is*."
+    - en: "But I did call his office!"
+      de: "Aber ich habe doch in seinem Büro angerufen!"
+    - options:
+        - "What did he say when asked about it?"
+        - "What did he say when asking about it?"
+        - "What did he said when asked about it?"
+      de: "Was hat er gesagt, als er danach gefragt wurde?"
+      why: "Er wurde gefragt, also steht nach *when* die dritte Form."
+    - en: "He laughed. Never have I heard anyone laugh so loudly."
+      de: "Er hat gelacht. Nie habe ich jemanden so laut lachen gehört."
+    - options:
+        - "Then we can't publish it."
+        - "Then we can't published it."
+        - "Then we can't to publish it."
+      de: "Dann können wir es nicht veröffentlichen."
+      why: "Nach *can't* steht die Grundform ohne *to*."
+    - en: "Wait, here's his answer in writing. “I am selling my old school bag.”"
+      de: "Warte, hier ist seine Antwort schriftlich. „Ich verkaufe meine alte Schultasche.“"
+    - options:
+        - "One missing word can change everything."
+        - "One missed word can changes everything."
+        - "One missing word can to change everything."
+      de: "Ein fehlendes Wort kann alles ändern."
+      why: "Nach *can* steht die Grundform ohne *to*."
+    - en: "True. Therefore, the headline stays, but we'll add “bag” in very small letters!"
+      de: "Stimmt. Deshalb bleibt die Schlagzeile, aber wir schreiben ganz klein „Tasche“ dazu!"
+
+story:
+  title: "Rose at the march"
+  lines:
+    - { en: "Looking through old photos, Ben found a picture of a huge crowd.", de: "Beim Durchsehen alter Fotos fand Ben ein Bild von einer riesigen Menschenmenge." }
+    - { en: "That's Washington in August 1963. I was visiting my aunt.", de: "Das ist Washington im August 1963. Ich war bei meiner Tante zu Besuch.", voice: rose }
+    - { en: "Never had I seen so many people in one place.", de: "Nie zuvor hatte ich so viele Menschen an einem Ort gesehen.", voice: rose }
+    - { en: "Despite the heat, Rose had walked with the crowd for hours.", de: "Trotz der Hitze war Rose stundenlang mit der Menge mitgelaufen." }
+    - { en: "A man called Martin Luther King spoke about his dream.", de: "Ein Mann namens Martin Luther King sprach über seinen Traum.", voice: rose }
+    - { en: "You really did hear that speech? What was it like?", de: "Du hast diese Rede wirklich gehört? Wie war sie?", voice: ben }
+    - { en: "Standing at the very back, I couldn't see anything. But everybody around me was silent.", de: "Ich stand ganz hinten und konnte nichts sehen. Aber alle um mich herum waren still.", voice: rose }
+    - { en: "Then a stranger lifted me up. That's how I got the photo, dear.", de: "Dann hob mich ein Fremder hoch. So kam ich zu dem Foto, mein Schatz.", voice: rose }
+  questions:
+    - q: "Warum war Rose in Washington?"
+      options:
+        - "Sie besuchte ihre Tante."
+        - "Sie arbeitete als Journalistin."
+        - "Sie ging dort zur Schule."
+    - q: "Wo stand sie bei der Rede?"
+      options:
+        - "Ganz hinten"
+        - "In der ersten Reihe"
+        - "Auf einem Baum"
+    - q: "Wie konnte sie das Foto machen?"
+      options:
+        - "Ein Fremder hob sie hoch."
+        - "Sie kletterte auf eine Lampe."
+        - "Ihre Tante machte es."
+
+listening:
+  title: "Nachrichten oder Werbung?"
+  setting: "In einem Podcast für Schulen erklärt eine Journalistin, wie man Falschmeldungen erkennt."
+  lines:
+    - { en: "Never has it been so easy to publish a story.", de: "Nie war es so einfach, eine Geschichte zu veröffentlichen.", voice: ruby }
+    - { en: "Therefore, you should ask three questions when reading the news.", de: "Deshalb solltet ihr beim Lesen von Nachrichten drei Fragen stellen.", voice: ruby }
+    - { en: "First, who wrote it? A reliable article names its sources.", de: "Erstens: Wer hat es geschrieben? Ein zuverlässiger Artikel nennt seine Quellen.", voice: ruby }
+    - { en: "Second, how does it make you feel? Fake news wants you to be angry.", de: "Zweitens: Was löst es bei euch aus? Falschmeldungen wollen, dass ihr wütend werdet.", voice: ruby }
+    - { en: "Third, does somebody want to sell you something?", de: "Drittens: Will euch jemand etwas verkaufen?", voice: ruby }
+    - { en: "Some advertisements look like news, whereas real news looks rather boring.", de: "Manche Anzeigen sehen wie Nachrichten aus, während echte Nachrichten eher langweilig aussehen.", voice: ruby }
+    - { en: "And do check the date. Yesterday I nearly cancelled a holiday because of a storm in 1987!", de: "Und prüft wirklich das Datum. Gestern hätte ich fast einen Urlaub abgesagt, wegen eines Sturms von 1987!", voice: ruby }
+  gist:
+    q: "Worum geht es im Podcast?"
+    options:
+      - "Wie man Falschmeldungen erkennt"
+      - "Wie man Journalist wird"
+      - "Wie das Wetter wird"
+  details:
+    - q: "Was nennt ein zuverlässiger Artikel?"
+      options:
+        - "Seine Quellen"
+        - "Seinen Preis"
+        - "Die Zahl der Leser"
+    - q: "Was wollen Falschmeldungen?"
+      options:
+        - "Dass man wütend wird"
+        - "Dass man lacht"
+        - "Dass man einschläft"
+    - q: "Was wäre der Sprecherin fast passiert?"
+      options:
+        - "Sie hätte einen Urlaub abgesagt."
+        - "Sie hätte ein Flugzeug verpasst."
+        - "Sie hätte ihr Haus verkauft."
+  points:
+    - "Heute kann jeder leicht etwas veröffentlichen."
+    - "Man fragt zuerst, wer es geschrieben hat."
+    - "Falschmeldungen wollen wütend machen."
+    - "Manche Anzeigen sehen wie Nachrichten aus."
+    - "Man soll auch das Datum prüfen."
+
+reading:
+  title: "The woman who stayed in her seat"
+  words:
+    - { id: boycott, en: "boycott", de: "Boykott" }
+    - { id: segregation, en: "segregation", de: "Rassentrennung" }
+    - { id: to-arrest, en: "to arrest", de: "verhaften" }
+    - { id: driver, en: "driver", de: "Fahrer, Fahrerin" }
+    - { id: passenger, en: "passenger", de: "Fahrgast" }
+    - { id: court, en: "court", de: "Gericht" }
+    - { id: to-obey, en: "to obey", de: "gehorchen" }
+    - { id: unfair, en: "unfair", de: "ungerecht" }
+    - { id: skin, en: "skin", de: "Haut" }
+    - { id: to-end, en: "to end", de: "beenden, enden" }
+  lines:
+    - { en: "In 1955 there was segregation in Montgomery, Alabama.", de: "1955 herrschte in Montgomery, Alabama, Rassentrennung." }
+    - { en: "Black passengers had to give their seats to people with white skin when the bus was full.", de: "Schwarze Fahrgäste mussten Menschen mit weißer Haut ihren Platz überlassen, wenn der Bus voll war." }
+    - { en: "Coming home from work one evening, Rosa Parks refused to stand up.", de: "Als Rosa Parks eines Abends von der Arbeit nach Hause fuhr, weigerte sie sich aufzustehen." }
+    - { en: "The driver called the police, and she was arrested.", de: "Der Fahrer rief die Polizei, und sie wurde verhaftet." }
+    - { en: "Not only did her friends support her, the whole Black community stopped using the buses.", de: "Nicht nur ihre Freunde unterstützten sie, die ganze schwarze Gemeinschaft fuhr nicht mehr Bus." }
+    - { en: "The boycott lasted 381 days, and Martin Luther King became one of its leaders.", de: "Der Boykott dauerte 381 Tage, und Martin Luther King wurde einer seiner Anführer." }
+    - { en: "In the end the highest court in the country said that the law was unfair, and segregation on the buses ended.", de: "Am Ende erklärte das höchste Gericht des Landes das Gesetz für unrecht, und die Rassentrennung in den Bussen endete." }
+    - { en: "She didn't obey, dear, and she did change the world. By sitting down.", de: "Sie hat nicht gehorcht, mein Schatz, und sie hat wirklich die Welt verändert. Durch Sitzenbleiben.", voice: rose }
+  questions:
+    - q: "Was sollte Rosa Parks tun?"
+      options:
+        - "Ihren Platz im Bus aufgeben"
+        - "Den Bus fahren"
+        - "Eine Rede halten"
+    - q: "Wie lange dauerte der Boykott?"
+      options:
+        - "381 Tage"
+        - "Eine Woche"
+        - "Zehn Jahre"
+    - q: "Was entschied das Gericht?"
+      options:
+        - "Das Gesetz war unrecht."
+        - "Die Busse sollten teurer werden."
+        - "Rosa Parks musste umziehen."
+
+tell:
+  title: "Meine Meinung zu sozialen Medien"
+  task: "Halte eine kurze Rede: Beeinflussen soziale Medien uns zu sehr?"
+  voice: ben
+  cues:
+    - { de: "Was ist deine Meinung?", en: "I do believe that …" }
+    - { de: "Was sagen andere?", en: "Some people think …, whereas …" }
+    - { de: "Was folgt daraus?", en: "Therefore, …" }
+  lines:
+    - { en: "I do believe that social media influences us more than we think.", de: "Ich glaube wirklich, dass soziale Medien uns mehr beeinflussen, als wir denken." }
+    - { en: "Some people say they are only fun, whereas others feel sad after using them.", de: "Manche sagen, sie seien nur Spaß, während andere sich danach traurig fühlen." }
+    - { en: "Therefore, we should talk about them at school. Despite my speech, I'll post it tonight!", de: "Deshalb sollten wir in der Schule darüber reden. Trotz meiner Rede poste ich sie heute Abend!" }
+
+literal:
+  dialog:
+    - "Höre zu dieser Schlagzeile: „Haupt Lehrer verkauft Schule!“"
+    - "Ich bezweifle dass es-ist wahr. Was-ist deine Quelle?"
+    - "Ein Junge stehend nächst zu mir hörte es von einem Freund."
+    - "Das ist-nicht sehr zuverlässig."
+    - "Aber ich tat anrufen sein Büro!"
+    - "Was tat er sagen als gefragt über es?"
+    - "Er lachte. Niemals habe ich gehört jemanden lachen so laut."
+    - "Dann wir können-nicht veröffentlichen es."
+    - "Warte, hier-ist seine Antwort in Schreiben. „Ich bin verkaufend meine alte Schul Tasche.“"
+    - "Ein fehlendes Wort kann ändern alles."
+    - "Wahr. Deshalb, die Schlagzeile bleibt, aber wir-werden hinzufügen „Tasche“ in sehr kleinen Buchstaben!"
+  story:
+    - "Schauend durch alte Fotos, Ben fand ein Bild von einer riesigen Menge."
+    - "Das-ist Washington in August 1963. Ich war besuchend meine Tante."
+    - "Niemals hatte ich gesehen so viele Leute an einem Ort."
+    - "Trotz der Hitze, Rose hatte gegangen mit der Menge für Stunden."
+    - "Ein Mann genannt Martin Luther King sprach über seinen Traum."
+    - "Du wirklich tatest hören diese Rede? Was war es wie?"
+    - "Stehend an dem sehr hinten, ich konnte-nicht sehen irgendetwas. Aber jeder um mich war still."
+    - "Dann ein Fremder hob mich auf. Das-ist wie ich bekam das Foto, Schatz."
+  listening:
+    - "Niemals hat es gewesen so leicht zu veröffentlichen eine Geschichte."
+    - "Deshalb, ihr solltet fragen drei Fragen wenn lesend die Nachrichten."
+    - "Zuerst, wer schrieb es? Ein zuverlässiger Artikel nennt seine Quellen."
+    - "Zweitens, wie tut es machen euch fühlen? Falsche Nachricht will euch zu sein wütend."
+    - "Drittens, tut jemand wollen zu verkaufen euch etwas?"
+    - "Einige Anzeigen schauen wie Nachrichten, während echte Nachricht schaut eher langweilig."
+    - "Und tut prüfen das Datum. Gestern ich fast sagte-ab einen Urlaub wegen von einem Sturm in 1987!"
+  reading:
+    - "In 1955 dort war Rassentrennung in Montgomery, Alabama."
+    - "Schwarze Fahrgäste hatten zu geben ihre Sitze zu Leuten mit weißer Haut wenn der Bus war voll."
+    - "Kommend heim von Arbeit einen Abend, Rosa Parks weigerte-sich zu stehen auf."
+    - "Der Fahrer rief die Polizei, und sie war verhaftet."
+    - "Nicht nur taten ihre Freunde unterstützen sie, die ganze schwarze Gemeinschaft stoppte benutzend die Busse."
+    - "Der Boykott dauerte 381 Tage, und Martin Luther King wurde einer von seinen Anführern."
+    - "In dem Ende das höchste Gericht in dem Land sagte dass das Gesetz war ungerecht, und Rassentrennung auf den Bussen endete."
+    - "Sie tat-nicht gehorchen, Schatz, und sie tat ändern die Welt. Durch sitzend hin."

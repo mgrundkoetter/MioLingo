@@ -1,0 +1,374 @@
+id: under-pressure
+title: "Gruppendruck und eigene Wege"
+subtitle: "Über Druck, Streit und Regeln sprechen und Nein sagen"
+stage: 3
+schoolOnly: true
+picture:
+  en: "Niagara Falls"
+  de: "Die Niagarafälle"
+  about: "An der Grenze zwischen Kanada und den USA stürzt der Niagara über drei Wasserfälle. Der größte heißt wegen seiner Form Horseshoe Falls, also Hufeisenfälle. 1901 ließ sich die Lehrerin Annie Edson Taylor als Erste in einem Fass hinuntertreiben und überlebte."
+lessons:
+  - rule:
+      id: want-someone-to
+      title: "Ich will, dass du …: want you to"
+      text:
+        - "„Ich will, dass du kommst“ heißt *I want you to come*. Nach *want* steht die Person und dann *to* mit der Grundform. Ein *that* gibt es hier nicht."
+        - "Genauso gehen *expect* (erwarten), *allow* (erlauben) und *encourage* (ermutigen): *They expect me to win.*"
+      examples:
+        - { en: "She wants me to stay.", de: "Sie will, dass ich bleibe." }
+        - { en: "They don't allow us to smoke.", de: "Sie erlauben uns nicht zu rauchen." }
+        - { en: "I'd like you to help me.", de: "Ich möchte, dass du mir hilfst." }
+      note: "Aus „ich“ wird *me*, aus „er“ *him*: *He wants me to go*, nie *He wants that I go*."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Im Deutschen steht hier „dass“ mit einem ganzen Satz. Was steht im Englischen nach „want“ und „expect“?"
+      options:
+        - "Die Person und „to“ mit der Grundform"
+        - "„that“ und ein ganzer Satz"
+        - "Ein Verb mit -ing"
+    words:
+      - { id: peer-pressure, en: "peer pressure", de: "Gruppendruck" }
+      - { id: dare, en: "dare", de: "Mutprobe" }
+      - { id: to-expect, en: "to expect", de: "erwarten" }
+      - { id: to-encourage, en: "to encourage", de: "ermutigen" }
+      - { id: to-persuade, en: "to persuade", de: "überreden" }
+    sentences:
+      - { id: s01, en: "They want me to do a silly dare.", de: "Sie wollen, dass ich eine alberne Mutprobe mache.", alt: [ "They want me to do a stupid dare." ], gap: [ "me", "I", "my" ], why: "Nach *want* steht *me*, nicht *I*.", rule: want-someone-to }
+      - { id: s02, en: "Peer pressure can be very strong.", de: "Gruppendruck kann sehr stark sein." }
+      - { id: s03, en: "My parents expect me to be home at ten.", de: "Meine Eltern erwarten, dass ich um zehn zu Hause bin.", alt: [ "My parents expect me to be at home at ten." ], gap: [ "to", "that", "for" ], why: "Nach der Person steht *to* mit der Grundform.", rule: want-someone-to }
+      - { id: s04, en: "She encouraged him to say no.", de: "Sie ermutigte ihn, Nein zu sagen.", gap: [ "say", "saying", "said" ], why: "Nach *encourage him to* steht die Grundform.", rule: want-someone-to }
+      - { id: s05, en: "Nobody can persuade me to smoke.", de: "Niemand kann mich zum Rauchen überreden.", alt: [ "No one can persuade me to smoke." ] }
+      - { id: s06, en: "Do you want us to wait?", de: "Willst du, dass wir warten?", alt: [ "Would you like us to wait?" ], gap: [ "us", "we", "our" ], why: "Nach *want* steht *us*, nicht *we*.", rule: want-someone-to }
+  - rule:
+      id: see-someone-ing
+      title: "Ich sah ihn weglaufen: saw him running"
+      text:
+        - "Nach *see, hear, watch, notice* und *feel* steht die Person und dann das Verb mit -ing, wenn du etwas gerade mitbekommst: *I saw him running away.*"
+        - "Im Deutschen sagst du dafür „wie“ oder die Grundform: „Ich sah, wie er weglief“."
+      examples:
+        - { en: "We heard people shouting.", de: "Wir hörten Leute rufen." }
+        - { en: "I can smell something burning.", de: "Ich rieche, dass etwas brennt." }
+        - { en: "She felt somebody touching her bag.", de: "Sie spürte, wie jemand ihre Tasche berührte." }
+      note: "Hast du alles von Anfang bis Ende gesehen, steht die Grundform: *I saw him fall.*"
+    discover:
+      sentences: [ s07, s09 ]
+      q: "Was steht nach „saw them“ und „heard someone“?"
+      options:
+        - "Das Verb mit -ing"
+        - "„to“ und die Grundform"
+        - "„that“ und ein ganzer Satz"
+    words:
+      - { id: gang, en: "gang", de: "Clique, Bande" }
+      - { id: cigarette, en: "cigarette", de: "Zigarette" }
+      - { id: graffiti, en: "graffiti", de: "Graffiti" }
+      - { id: to-spray, en: "to spray", de: "sprühen" }
+      - { id: police, en: "police", de: "Polizei" }
+    sentences:
+      - { id: s07, en: "I saw them spraying graffiti on the wall.", de: "Ich sah, wie sie Graffiti an die Wand sprühten.", alt: [ "I saw them spray graffiti on the wall." ], gap: [ "spraying", "sprayed", "sprays" ], why: "Du hast es gerade mitbekommen, also -ing.", rule: see-someone-ing }
+      - { id: s08, en: "The police are looking for the gang.", de: "Die Polizei sucht die Clique.", gap: [ "are", "is", "has" ], why: "*Police* steht im Englischen mit der Mehrzahl.", rule: see-someone-ing }
+      - { id: s09, en: "We heard someone laughing behind us.", de: "Wir hörten jemanden hinter uns lachen.", alt: [ "We heard somebody laughing behind us.", "Behind us we heard someone laughing." ], gap: [ "laughing", "laughed", "laughs" ], why: "Nach *heard someone* steht -ing.", rule: see-someone-ing }
+      - { id: s10, en: "He offered me a cigarette.", de: "Er bot mir eine Zigarette an.", alt: [ "He offered a cigarette to me." ] }
+      - { id: s11, en: "She watched him walking away.", de: "Sie sah ihm nach, wie er wegging.", alt: [ "She watched him walk away." ], gap: [ "him", "he", "his" ], why: "Nach *watch* steht *him*, nicht *he*.", rule: see-someone-ing }
+      - { id: s12, en: "I don't want to belong to this gang.", de: "Ich will nicht zu dieser Clique gehören.", alt: [ "I don't want to be part of this gang." ] }
+  - rule:
+      id: sit-ing
+      title: "Dasitzen und warten: sat waiting"
+      text:
+        - "Tut jemand zwei Dinge zugleich, etwa sitzen und warten, hängst du das zweite Verb mit -ing an: *She sat waiting.* So geht es mit *sit, stand, lie* und *stay*."
+        - "Auch nach *come* und *go* sagt -ing, wie jemand kommt: *He came running*, er kam angerannt."
+      examples:
+        - { en: "They stood talking at the door.", de: "Sie standen an der Tür und redeten." }
+        - { en: "I lay thinking about it all night.", de: "Ich lag die ganze Nacht wach und dachte darüber nach." }
+        - { en: "The children came running.", de: "Die Kinder kamen angerannt." }
+      note: "Ein *and* ist möglich, klingt aber umständlicher: *She sat and waited.*"
+    discover:
+      sentences: [ s13, s15 ]
+      q: "Wie wird das zweite Verb hier angehängt?"
+      options:
+        - "Direkt mit -ing"
+        - "Mit „to“"
+        - "Mit „that“"
+    words:
+      - { id: to-stare, en: "to stare", de: "starren" }
+      - { id: to-giggle, en: "to giggle", de: "kichern" }
+      - { id: to-lean, en: "to lean", de: "sich lehnen" }
+      - { id: silent, en: "silent", de: "still, schweigend" }
+      - { id: pavement, en: "pavement", de: "Gehweg" }
+    sentences:
+      - { id: s13, en: "He stood staring at his phone.", de: "Er stand da und starrte auf sein Handy.", alt: [ "He stood there staring at his phone." ], gap: [ "staring", "stared", "stare" ], why: "Beides passiert zugleich, also das zweite Verb mit -ing.", rule: sit-ing }
+      - { id: s14, en: "Everybody was silent for a moment.", de: "Einen Moment lang waren alle still.", alt: [ "For a moment everybody was silent.", "Everyone was silent for a moment." ] }
+      - { id: s15, en: "They sat giggling in the last row.", de: "Sie saßen kichernd in der letzten Reihe.", alt: [ "They sat in the last row giggling." ], gap: [ "giggling", "giggle", "giggled" ], why: "Sie saßen und kicherten zugleich, also -ing.", rule: sit-ing }
+      - { id: s16, en: "My friend came running along the pavement.", de: "Mein Freund kam den Gehweg entlanggerannt.", gap: [ "running", "ran", "run" ], why: "Nach *come* sagt -ing, wie jemand kommt.", rule: sit-ing }
+      - { id: s17, en: "Don't lean against that wall!", de: "Lehn dich nicht an diese Wand!", alt: [ "Don't lean against this wall!" ] }
+      - { id: s18, en: "She lay crying on her bed.", de: "Sie lag weinend auf ihrem Bett.", alt: [ "She lay on her bed crying." ], gap: [ "crying", "cried", "cry" ], why: "Sie lag und weinte zugleich, also -ing.", rule: sit-ing }
+  - rule:
+      id: own-subject
+      title: "Dass er raucht: him smoking"
+      text:
+        - "Willst du sagen, wer etwas tut, stellst du die Person vor die Form mit -ing: *I don't like him smoking*, ich mag nicht, dass er raucht."
+        - "Förmlicher klingt *his*, *my* oder *your*: *I don't like his smoking.*"
+      examples:
+        - { en: "Do you mind me sitting here?", de: "Stört es dich, wenn ich hier sitze?" }
+        - { en: "She hates people shouting.", de: "Sie hasst es, wenn Leute schreien." }
+        - { en: "He insisted on us staying.", de: "Er bestand darauf, dass wir bleiben." }
+      note: "Ohne Person geht es um dich selbst: *I don't like smoking* heißt „ich rauche nicht gern“."
+    discover:
+      sentences: [ s19, s21 ]
+      q: "Wer tut hier das, was mit -ing gesagt wird?"
+      options:
+        - "Die Person direkt davor"
+        - "Immer die Person am Satzanfang"
+        - "Niemand"
+    words:
+      - { id: to-object-to, en: "to object to", de: "etwas haben gegen" }
+      - { id: to-insist-on, en: "to insist on", de: "bestehen auf" }
+      - { id: to-interfere, en: "to interfere", de: "sich einmischen" }
+      - { id: piercing, en: "piercing", de: "Piercing" }
+      - { id: privacy, en: "privacy", de: "Privatsphäre" }
+    sentences:
+      - { id: s19, en: "I don't like him reading my messages.", de: "Ich mag es nicht, dass er meine Nachrichten liest.", alt: [ "I don't like his reading my messages." ], gap: [ "reading", "reads", "read" ], why: "Nach *like him* steht hier -ing.", rule: own-subject }
+      - { id: s20, en: "Everyone has a right to privacy.", de: "Jeder hat ein Recht auf Privatsphäre.", alt: [ "Everybody has a right to privacy." ] }
+      - { id: s21, en: "My parents object to me getting a piercing.", de: "Meine Eltern haben etwas dagegen, dass ich ein Piercing bekomme.", alt: [ "My parents object to my getting a piercing." ], gap: [ "getting", "get", "got" ], why: "Nach *object to* steht -ing.", rule: own-subject }
+      - { id: s22, en: "Please don't interfere in our argument.", de: "Misch dich bitte nicht in unseren Streit ein.", alt: [ "Don't interfere in our argument, please." ] }
+      - { id: s23, en: "She insisted on us telling the truth.", de: "Sie bestand darauf, dass wir die Wahrheit sagen.", alt: [ "She insisted on our telling the truth." ], gap: [ "us", "we", "ours" ], why: "Vor der Form mit -ing steht *us*, nicht *we*.", rule: own-subject }
+      - { id: s24, en: "Do you mind me opening the window?", de: "Stört es dich, wenn ich das Fenster öffne?", alt: [ "Do you mind my opening the window?", "Do you mind if I open the window?" ], gap: [ "opening", "open", "opened" ], why: "Nach *mind me* steht -ing.", rule: own-subject }
+  - rule:
+      id: always-ing
+      title: "Ständig: he's always teasing me"
+      text:
+        - "Nervt dich etwas, das jemand ständig tut, sagst du *always* zusammen mit *am, are, is* und -ing: *He's always teasing me*, ständig ärgert er mich."
+        - "Ohne Ärger bleibt es bei der einfachen Gegenwart: *He always helps me.*"
+      examples:
+        - { en: "You're always losing your keys!", de: "Ständig verlierst du deine Schlüssel!" }
+        - { en: "She's always interrupting.", de: "Dauernd unterbricht sie einen." }
+        - { en: "They were always arguing.", de: "Sie haben sich ständig gestritten." }
+      note: "Der Ton macht viel aus: Mit einem Lächeln kann es auch liebevoll klingen."
+    discover:
+      sentences: [ s25, s27 ]
+      q: "„Always“ kennst du mit der einfachen Gegenwart. Was drückt hier die Form mit -ing aus?"
+      options:
+        - "Dass es jemanden nervt"
+        - "Dass es nur einmal passiert"
+        - "Dass es verboten ist"
+    words:
+      - { id: annoying, en: "annoying", de: "nervig" }
+      - { id: to-tease, en: "to tease", de: "necken, ärgern" }
+      - { id: to-criticise, en: "to criticise", de: "kritisieren" }
+      - { id: to-interrupt, en: "to interrupt", de: "unterbrechen" }
+      - { id: stress, en: "stress", de: "Stress" }
+    sentences:
+      - { id: s25, en: "My brother is always teasing me.", de: "Mein Bruder ärgert mich ständig.", gap: [ "teasing", "teased", "tease" ], why: "Es nervt dich, also *is always* und -ing.", rule: always-ing }
+      - { id: s26, en: "Stress can make you ill.", de: "Stress kann krank machen.", gap: [ "make", "makes", "making" ], why: "Nach *can* steht die Grundform.", rule: always-ing }
+      - { id: s27, en: "You're always criticising my clothes!", de: "Ständig kritisierst du meine Kleidung!", gap: [ "criticising", "criticise", "criticised" ], why: "Es nervt dich, also *are always* und -ing.", rule: always-ing }
+      - { id: s28, en: "Please don't interrupt me.", de: "Unterbrich mich bitte nicht.", alt: [ "Don't interrupt me, please." ], gap: [ "interrupt", "interrupting", "interrupted" ], why: "Nach *don't* steht die Grundform.", rule: always-ing }
+      - { id: s29, en: "That noise is really annoying.", de: "Dieses Geräusch ist echt nervig.", alt: [ "This noise is really annoying." ] }
+      - { id: s30, en: "They were always complaining about the music.", de: "Sie haben sich ständig über die Musik beschwert.", gap: [ "always", "ever", "yet" ], why: "„Ständig“ heißt hier *always*.", rule: always-ing }
+
+dialog:
+  title: "Die Mutprobe"
+  setting: "Ben steht nach der Schule am Fluss und schaut aufs Wasser. Du kommst vorbei."
+  partner: ben
+  turns:
+    - en: "Hi. The others want me to jump off the bridge."
+      de: "Hi. Die anderen wollen, dass ich von der Brücke springe."
+    - options:
+        - "What? That's dangerous!"
+        - "What? That's danger!"
+        - "What? That dangerous!"
+      de: "Was? Das ist gefährlich!"
+      why: "„Gefährlich“ heißt *dangerous*, und das Verb darf nicht fehlen."
+    - en: "I know. But I can hear them laughing at me."
+      de: "Ich weiß. Aber ich höre, wie sie mich auslachen."
+    - options:
+        - "Real friends don't expect you to do that."
+        - "Real friends don't expect that you to do that."
+        - "Real friends don't expect you do that."
+      de: "Echte Freunde erwarten das nicht von dir."
+      why: "Nach *expect* steht die Person und dann *to*."
+    - en: "They're always saying that I'm a coward."
+      de: "Ständig sagen sie, ich sei ein Feigling."
+    - options:
+        - "It takes courage to say no."
+        - "It takes courage say no."
+        - "It takes courage to saying no."
+      de: "Es braucht Mut, Nein zu sagen."
+      why: "Hier steht *to* mit der Grundform."
+    - en: "Do you mind me walking home with you?"
+      de: "Stört es dich, wenn ich mit dir nach Hause gehe?"
+    - options:
+        - "Not at all. Let's go!"
+        - "Not at all. Let's going!"
+        - "Yes, a lot. Let's to go!"
+      de: "Überhaupt nicht. Gehen wir!"
+      why: "*Not at all* heißt hier „es stört mich nicht“, nach *let's* steht die Grundform."
+    - en: "Wait. Look at them standing there. Nobody is jumping!"
+      de: "Warte. Schau, wie sie da stehen. Keiner springt!"
+    - options:
+        - "Of course not. They're scared too."
+        - "Of course not. They scared too."
+        - "Of course not. They're scary to."
+      de: "Natürlich nicht. Sie haben auch Angst."
+      why: "„Angst haben“ heißt hier *be scared*, „auch“ schreibt man *too*."
+    - en: "And the water is only knee-deep. I measured it this morning!"
+      de: "Und das Wasser ist nur knietief. Ich habe es heute Morgen gemessen!"
+
+story:
+  title: "The coolest jacket"
+  lines:
+    - { en: "Everybody in Ruby's class was wearing the same expensive jacket.", de: "Alle in Rubys Klasse trugen dieselbe teure Jacke." }
+    - { en: "Ruby saw the others staring at her old coat.", de: "Ruby sah, wie die anderen auf ihren alten Mantel starrten." }
+    - { en: "They're always criticising my clothes. I need that jacket, Grandma Rose!", de: "Ständig kritisieren sie meine Kleidung. Ich brauche diese Jacke, Oma Rose!", voice: ruby }
+    - { en: "I don't want you to be unhappy, dear. Wait here.", de: "Ich will nicht, dass du unglücklich bist, mein Schatz. Warte hier.", voice: rose }
+    - { en: "Rose came back carrying a red leather jacket from 1968.", de: "Rose kam mit einer roten Lederjacke von 1968 zurück." }
+    - { en: "The next day Ruby walked into the classroom, and everybody was silent.", de: "Am nächsten Tag ging Ruby ins Klassenzimmer, und alle waren still." }
+    - { en: "By Friday six girls had asked Rose for old clothes.", de: "Bis Freitag hatten sechs Mädchen Rose nach alten Kleidern gefragt." }
+    - { en: "Now they all look the same again. But my attic is empty at last!", de: "Jetzt sehen wieder alle gleich aus. Aber mein Dachboden ist endlich leer!", voice: rose }
+  questions:
+    - q: "Warum fühlte Ruby sich schlecht?"
+      options:
+        - "Die anderen kritisierten ihre Kleidung."
+        - "Sie hatte ihre Jacke verloren."
+        - "Sie durfte nicht mitkommen."
+    - q: "Was gab Rose ihr?"
+      options:
+        - "Eine alte rote Lederjacke"
+        - "Geld für eine neue Jacke"
+        - "Einen neuen Mantel"
+    - q: "Worüber freut sich Rose am Ende?"
+      options:
+        - "Ihr Dachboden ist leer."
+        - "Alle sehen verschieden aus."
+        - "Ruby hat gute Noten."
+
+listening:
+  title: "Sorgentelefon im Radio"
+  setting: "In einer Radiosendung antwortet Mr Khan auf den Brief einer Schülerin."
+  figure: khan
+  lines:
+    - { en: "Today's letter is from a girl who is under a lot of stress.", de: "Der Brief von heute ist von einem Mädchen, das viel Stress hat.", voice: khan }
+    - { en: "Her friends want her to smoke, and she can't say no.", de: "Ihre Freundinnen wollen, dass sie raucht, und sie kann nicht Nein sagen.", voice: khan }
+    - { en: "At home her parents are always complaining about her grades.", de: "Zu Hause beschweren sich ihre Eltern ständig über ihre Noten.", voice: khan }
+    - { en: "First, you are not alone. Many people feel the same.", de: "Erstens: Du bist nicht allein. Vielen geht es genauso.", voice: khan }
+    - { en: "Practise one short sentence: “No thanks, I don't like it.”", de: "Übe einen kurzen Satz: „Nein danke, ich mag das nicht.“", voice: khan }
+    - { en: "Then talk to an adult you trust, and don't wait until it gets worse.", de: "Dann rede mit einem Erwachsenen, dem du vertraust, und warte nicht, bis es schlimmer wird.", voice: khan }
+    - { en: "And tell your parents that you'd like them to listen, not to shout.", de: "Und sag deinen Eltern, dass sie zuhören sollen und nicht schreien.", voice: khan }
+  gist:
+    q: "Worum geht es im Brief?"
+    options:
+      - "Um Druck von Freunden und Eltern"
+      - "Um einen Streit mit Mr Khan"
+      - "Um eine Reise ohne Eltern"
+  details:
+    - q: "Was wollen die Freundinnen?"
+      options:
+        - "Dass sie raucht"
+        - "Dass sie mehr lernt"
+        - "Dass sie umzieht"
+    - q: "Worüber beschweren sich die Eltern?"
+      options:
+        - "Über die Noten"
+        - "Über die Musik"
+        - "Über das Zimmer"
+    - q: "Mit wem soll sie reden?"
+      options:
+        - "Mit einem Erwachsenen, dem sie vertraut"
+        - "Mit der Polizei"
+        - "Mit niemandem"
+  points:
+    - "Ein Mädchen hat viel Stress."
+    - "Ihre Freundinnen wollen, dass sie raucht."
+    - "Die Eltern beschweren sich über ihre Noten."
+    - "Sie soll einen kurzen Satz zum Neinsagen üben."
+    - "Sie soll mit einem Erwachsenen reden."
+
+reading:
+  title: "Over the falls in a barrel"
+  words:
+    - { id: barrel, en: "barrel", de: "Fass" }
+    - { id: widow, en: "widow", de: "Witwe" }
+    - { id: fame, en: "fame", de: "Ruhm" }
+    - { id: stunt, en: "stunt", de: "Stunt, Kunststück" }
+    - { id: to-survive, en: "to survive", de: "überleben" }
+    - { id: mattress, en: "mattress", de: "Matratze" }
+    - { id: teacher, en: "teacher", de: "Lehrer, Lehrerin" }
+    - { id: manager, en: "manager", de: "Manager" }
+    - { id: cannon, en: "cannon", de: "Kanone" }
+    - { id: to-advise, en: "to advise", de: "raten" }
+  lines:
+    - { en: "In 1901 Annie Taylor was a teacher and a widow without much money.", de: "1901 war Annie Taylor Lehrerin und eine Witwe mit wenig Geld." }
+    - { en: "She hoped that a dangerous stunt would bring her fame.", de: "Sie hoffte, dass ein gefährlicher Stunt ihr Ruhm bringen würde." }
+    - { en: "On her 63rd birthday she climbed into a barrel with a mattress inside.", de: "An ihrem 63. Geburtstag stieg sie in ein Fass mit einer Matratze darin." }
+    - { en: "Thousands of people stood watching when it went over Niagara Falls.", de: "Tausende standen da und sahen zu, als es die Niagarafälle hinunterstürzte." }
+    - { en: "She was the first person to survive this.", de: "Sie war der erste Mensch, der das überlebte." }
+    - { en: "Afterwards she advised everybody not to try it. She would rather stand in front of a cannon!", de: "Danach riet sie allen davon ab. Sie würde sich lieber vor eine Kanone stellen!" }
+    - { en: "But the money didn't come, and her manager ran away with the barrel.", de: "Aber das Geld blieb aus, und ihr Manager lief mit dem Fass davon." }
+    - { en: "I don't want anybody to call me a coward again. I just like dry feet!", de: "Ich will nicht, dass mich noch mal jemand Feigling nennt. Ich habe einfach gern trockene Füße!", voice: ben }
+  questions:
+    - q: "Warum machte Annie Taylor den Stunt?"
+      options:
+        - "Sie hoffte auf Ruhm und Geld."
+        - "Sie hatte eine Wette verloren."
+        - "Ihre Schüler baten sie darum."
+    - q: "Was riet sie danach allen?"
+      options:
+        - "Es nicht zu versuchen"
+        - "Ein größeres Fass zu nehmen"
+        - "Schwimmen zu lernen"
+    - q: "Was tat ihr Manager?"
+      options:
+        - "Er lief mit dem Fass davon."
+        - "Er sprang hinterher."
+        - "Er gab ihr viel Geld."
+
+tell:
+  title: "Als ich Nein gesagt habe"
+  task: "Erzähl von einer Situation, in der andere dich zu etwas drängen wollten."
+  voice: ben
+  cues:
+    - { de: "Was wollten die anderen?", en: "They wanted me to …" }
+    - { de: "Wie hast du dich gefühlt?", en: "I felt …" }
+    - { de: "Was hast du getan?", en: "In the end I …" }
+  lines:
+    - { en: "Last year some boys wanted me to steal sweets from a shop.", de: "Letztes Jahr wollten ein paar Jungen, dass ich in einem Laden Süßigkeiten stehle." }
+    - { en: "I felt nervous, because I could see them waiting outside.", de: "Ich war nervös, weil ich sehen konnte, wie sie draußen warteten." }
+    - { en: "In the end I said no and went home. Now I've got better friends.", de: "Am Ende sagte ich Nein und ging nach Hause. Jetzt habe ich bessere Freunde." }
+
+literal:
+  dialog:
+    - "Hi. Die anderen wollen mich zu springen von der Brücke."
+    - "Was? Das-ist gefährlich!"
+    - "Ich weiß. Aber ich kann hören sie lachend über mich."
+    - "Echte Freunde tun-nicht erwarten dich zu tun das."
+    - "Sie-sind immer sagend dass ich-bin ein Feigling."
+    - "Es nimmt Mut zu sagen nein."
+    - "Tust du stören mich gehend heim mit dir?"
+    - "Nicht an allem. Lass-uns gehen!"
+    - "Warte. Schau auf sie stehend dort. Niemand ist springend!"
+    - "Von Kurs nicht. Sie-sind verängstigt auch."
+    - "Und das Wasser ist nur knietief. Ich maß es diesen Morgen!"
+  story:
+    - "Jeder in Rubys Klasse war tragend die selbe teure Jacke."
+    - "Ruby sah die anderen starrend auf ihren alten Mantel."
+    - "Sie-sind immer kritisierend meine Kleidung. Ich brauche diese Jacke, Oma Rose!"
+    - "Ich tue-nicht wollen dich zu sein unglücklich, Schatz. Warte hier."
+    - "Rose kam zurück tragend eine rote Leder Jacke von 1968."
+    - "Den nächsten Tag Ruby ging in das Klassenzimmer, und jeder war still."
+    - "Bis Freitag sechs Mädchen hatten gefragt Rose um alte Kleidung."
+    - "Jetzt sie alle schauen das selbe wieder. Aber mein Dachboden ist leer zu letzt!"
+  listening:
+    - "Heutiger Brief ist von einem Mädchen das ist unter einer Menge von Stress."
+    - "Ihre Freunde wollen sie zu rauchen, und sie kann-nicht sagen nein."
+    - "An Zuhause ihre Eltern sind immer sich-beschwerend über ihre Noten."
+    - "Zuerst, du bist nicht allein. Viele Leute fühlen das selbe."
+    - "Übe einen kurzen Satz: „Nein danke, ich tue-nicht mögen es.“"
+    - "Dann sprich zu einem Erwachsenen du vertraust, und tue-nicht warten bis es wird schlimmer."
+    - "Und sage deinen Eltern dass du-würdest mögen sie zu zuhören, nicht zu schreien."
+  reading:
+    - "In 1901 Annie Taylor war eine Lehrerin und eine Witwe ohne viel Geld."
+    - "Sie hoffte dass ein gefährlicher Stunt würde bringen ihr Ruhm."
+    - "An ihrem 63. Geburtstag sie kletterte in ein Fass mit einer Matratze innen."
+    - "Tausende von Leuten standen schauend als es ging über Niagara Fälle."
+    - "Sie war die erste Person zu überleben dies."
+    - "Danach sie riet jedem nicht zu versuchen es. Sie würde lieber stehen in Front von einer Kanone!"
+    - "Aber das Geld tat-nicht kommen, und ihr Manager rannte weg mit dem Fass."
+    - "Ich tue-nicht wollen irgendjemanden zu nennen mich einen Feigling wieder. Ich nur mag trockene Füße!"
