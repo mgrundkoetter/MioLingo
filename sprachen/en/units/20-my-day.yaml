@@ -139,7 +139,7 @@ lessons:
         - "Die Zeit darf auch ganz vorn stehen. In die Mitte gehört sie nicht."
       examples:
         - { en: "I go to school at eight.", de: "Ich gehe um acht zur Schule." }
-        - { en: "We were in London last year.", de: "Wir waren letztes Jahr in London." }
+        - { en: "We play in the garden on Sundays.", de: "Wir spielen sonntags im Garten." }
         - { en: "At eight I go to school.", de: "Um acht gehe ich zur Schule." }
       note: "Merkhilfe: O kommt im Alphabet vor Z, also Ort vor Zeit."
     discover:
@@ -207,7 +207,7 @@ dialog:
         - "I'm running now the bus stop!"
         - "I'm sleeping at the bus stop!"
       de: "Ich renne jetzt zur Bushaltestelle!"
-      why: "Erst der Ort, dann die Zeit: *to the bus stop now*."
+      why: "Erst der Ort, dann die Zeit, also *to the bus stop now*."
     - en: "OK. Wait! Where are my shoes?"
       de: "In Ordnung. Warte! Wo sind meine Schuhe?"
 

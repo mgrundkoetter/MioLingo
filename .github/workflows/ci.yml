@@ -8,6 +8,10 @@ on:
 permissions:
   contents: read
 
+# Die Tests brauchen die Laufzeit von onnxruntime für Node nicht, ihr Download bricht manchmal ab.
+env:
+  ONNXRUNTIME_NODE_INSTALL: skip
+
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true

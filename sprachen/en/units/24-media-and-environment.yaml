@@ -164,28 +164,28 @@ lessons:
       - { id: s30, en: "We always recycle our bottles.", de: "Wir geben unsere Flaschen immer zum Recycling." }
 
 dialog:
-  title: "Ein Anruf bei Ruby"
-  setting: "Du rufst bei Ruby an, aber ihre Oma aus Brighton geht ans Telefon."
+  title: "Ein Anruf bei Ben"
+  setting: "Du rufst bei Ben zu Hause an, aber seine Oma geht ans Telefon."
   partner: rose
   turns:
     - en: "Hello? Who's calling, please?"
       de: "Hallo? Wer ist da, bitte?"
     - options:
-        - "Hello, this is Ruby's classmate."
-        - "Hello, I have Ruby's classmate."
-        - "Hello, here am I, Ruby's classmate."
-      de: "Hallo, hier ist jemand aus Rubys Klasse."
+        - "Hello, this is Ben's classmate."
+        - "Hello, I have Ben's classmate."
+        - "Hello, here am I, Ben's classmate."
+      de: "Hallo, hier ist jemand aus Bens Klasse."
       why: "Am Telefon stellst du dich mit *this is* vor."
     - en: "Hello, dear! What can I do for you?"
       de: "Hallo, mein Schatz! Was kann ich für dich tun?"
     - options:
-        - "May I speak to Ruby, please?"
-        - "May I speaking to Ruby, please?"
-        - "May I print Ruby, please?"
-      de: "Kann ich bitte mit Ruby sprechen?"
+        - "May I speak to Ben, please?"
+        - "May I speaking to Ben, please?"
+        - "May I print Ben, please?"
+      de: "Kann ich bitte mit Ben sprechen?"
       why: "Nach *may* steht die Grundform."
-    - en: "She isn't here. She's doing the shopping."
-      de: "Sie ist nicht da. Sie kauft gerade ein."
+    - en: "He isn't here. He's doing the shopping."
+      de: "Er ist nicht da. Er kauft gerade ein."
     - options:
         - "Can I leave a message?"
         - "Can I leave a mistake?"
@@ -208,8 +208,8 @@ dialog:
         - "On Saturday during ten to twelve."
       de: "Am Samstag von zehn bis zwölf."
       why: "„Von … bis“ heißt *from … to*."
-    - en: "I'll tell her. And I'm coming too, with my big gloves!"
-      de: "Ich sage es ihr. Und ich komme auch, mit meinen großen Handschuhen!"
+    - en: "I'll tell him. And I'm coming too, with my big gloves!"
+      de: "Ich sage es ihm. Und ich komme auch, mit meinen großen Handschuhen!"
 
 story:
   title: "The robot and the housework"
@@ -221,7 +221,7 @@ story:
     - { en: "Then it put the socks in the dishwasher.", de: "Dann steckte er die Socken in die Spülmaschine." }
     - { en: "Oh no! You made a big mistake!", de: "Oh nein! Du hast einen großen Fehler gemacht!", voice: ruby }
     - { en: "The robot wrote a message on its screen.", de: "Der Roboter schrieb eine Nachricht auf seinen Bildschirm." }
-    - { en: "Turn me off to save energy, and do it yourself!", de: "Schalte mich aus, um Energie zu sparen, und mach es selbst!", voice: ben }
+    - { en: "Turn me off to save energy, and do it yourself!", de: "Schalte mich aus, um Energie zu sparen, und mach es selbst!", voice: khan }
   questions:
     - q: "Warum baut Ruby einen Roboter?"
       options:
@@ -322,16 +322,16 @@ reading:
 literal:
   dialog:
     - "Hallo? Wer-ist anrufend, bitte?"
-    - "Hallo, dies ist Rubys Mitschulkind."
+    - "Hallo, dies ist Bens Mitschulkind."
     - "Hallo, Schatz! Was kann ich tun für dich?"
-    - "Darf ich sprechen zu Ruby, bitte?"
-    - "Sie ist-nicht hier. Sie-ist tuend das Einkaufen."
+    - "Darf ich sprechen zu Ben, bitte?"
+    - "Er ist-nicht hier. Er-ist tuend das Einkaufen."
     - "Kann ich lassen eine Nachricht?"
     - "Von Kurs. Zuerst, ich brauche einen Stift. OK, geh weiter!"
     - "Wir-sind treffend an dem Fluss zu sammeln Müll."
     - "Was eine gute Idee! Wann?"
     - "An Samstag von zehn zu zwölf."
-    - "Ich-werde erzählen ihr. Und ich-bin kommend auch, mit meinen großen Handschuhen!"
+    - "Ich-werde erzählen ihm. Und ich-bin kommend auch, mit meinen großen Handschuhen!"
   story:
     - "Ruby hasste Hausarbeit, also sie baute einen Roboter."
     - "Zuerst, leere die Spülmaschine. Dann tu die Wäsche!"

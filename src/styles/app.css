@@ -274,6 +274,10 @@ summary { min-height: 52px; display: flex; align-items: center; justify-content:
 summary::-webkit-details-marker { display: none; }
 summary::after { content: "+"; font-size: var(--text-xl); font-weight: 500; }
 [open] > summary::after { content: "–"; }
+.count { margin: 0 var(--space-sm) 0 auto; }
+.topic-actions { padding-block: var(--space-xs) var(--space-md); display: grid; gap: var(--space-sm); }
+.rows .topic-actions .btn { min-height: 52px; padding-inline: var(--space-md); border: 2px solid; text-align: center; }
+.rows .topic-actions .primary { background: var(--color-brand); border-color: var(--color-brand); color: var(--color-paper); }
 .rows .rule { padding-bottom: var(--space-md); }
 .rule { display: grid; gap: var(--space-md); }
 .rule-title { font-size: var(--text-xl); }

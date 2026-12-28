@@ -43,6 +43,7 @@ Tippe auf „Sitzung starten“, den Rest stellt die App zusammen. Zuerst kommen
 - **Rollenspiel:** Einige Tage nach einem Dialog sprichst du deine Rolle darin selbst.
 - **Hörmodus:** Geschichten und Dialoge, die du schon kennst, laufen am Stück, zum Beispiel beim Spazieren. Beim Mitlesen kannst du dir jedes Wort einzeln übersetzen lassen.
 - **Stufentest:** Am Ende jeder Stufe prüfst du, was beim Hören, Schreiben und Sprechen sitzt.
+- **Einstufung:** Du fängst nicht bei null an? Ein Test von etwa fünf Minuten schlägt dir die passende Einheit vor.
 - **Paare-Sprint:** Für zwischendurch findest du in 90 Sekunden so viele Wortpaare wie möglich und jagst deinen eigenen Rekord. Auf dem Weg nach oben warten Bronze, Silber, Gold und Platin.
 
 ## Deine Bilder
@@ -86,6 +87,21 @@ MioLingo hat drei Schwestern. Sie funktionieren genauso, haben aber eigene Figur
   <img src="docs/englisch-dialog.png" width="24%" alt="Englischer Dialog mit Ruby am ersten Schultag">
   <img src="docs/englisch-bild.png" width="24%" alt="Einheit „Meine Schule“ mit dem halb aufgedeckten Bild der Tower Bridge">
 </p>
+
+### Englisch für die Schule
+
+MyLingo hat zusätzlich einen Schulpfad für Klasse 5 und 6. Er folgt dem [Lehrplan für Gymnasien in Sachsen](https://www.schulportal.sachsen.de/lplandb/) und lässt sich beim ersten Start oder in den Einstellungen wählen.
+
+- **Thema wählen:** Du tippst an, was ihr gerade macht, zum Beispiel „simple past“ oder „Wetter“. Das kommt in deinen Sitzungen zuerst dran, danach geht es im Pfad weiter.
+- **Klassenarbeit:** „Für die Arbeit üben“ mischt Wörter und Sätze aus den fertigen Lektionen eines Themas.
+- **Rechtschreibung:** Ein fehlender Apostroph zählt als Fehler, wie in der Schule.
+
+| Klasse | Einheiten |
+|---|---|
+| 5 | Meine Schule; Familie und Haustiere; Zuhause und Tagesablauf; Unterwegs in der Stadt; Kleidung, Essen und Feiern; Mein Wochenende; Gesundheit und Freundschaft |
+| 6 | Reise nach Dublin; Auf dem Land; Sturm an der Küste; Ankunft in New York; Feste und meine Region; Essen und Kochen; Schule und Regeln; Medien, Arbeit und Umwelt |
+
+Alle Texte sind selbst geschrieben. Der Schulpfad gehört zu keinem Schulbuch und keinem Verlag.
 
 **[MonLingo](https://mgrundkoetter.github.io/MioLingo/fr/)** ist für Französisch und beginnt ganz von vorn. Die Bilder führen durch Frankreich, Belgien, die Schweiz und Kanada. Akzente zählen hier mit: Fehlt einer, kommt die Aufgabe noch einmal.
 

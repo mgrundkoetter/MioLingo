@@ -54,16 +54,18 @@ export const finishSession = (progress: Progress, finished: string[], today: Day
 
 export const PASS_RATE = 0.8
 
-/** Nur Geprüftes wird zur Karte. Eine ganze Einheit auf einmal würde neue Lektionen wochenlang verdrängen. */
-export function skipUnit(progress: Progress, unit: Unit, results: Record<string, boolean>, today: Day): Progress {
+/**
+ * Nur Geprüftes aus den übersprungenen Einheiten wird zur Karte. Alles auf einmal würde neue Lektionen wochenlang
+ * verdrängen, und was danach kommt, führen die Lektionen selbst ein.
+ */
+export function skipUnits(progress: Progress, units: Unit[], results: Record<string, boolean>, today: Day): Progress {
   const cards = { ...progress.cards }
-  Object.entries(results).forEach(([id, correct], i) => {
-    if (!correct) cards[id] = review(cards[id], false, today)
-    else cards[id] ??= { level: 3, due: addDays(today, 3 + i) }
-  })
-  return finishSession(
-    { ...progress, cards },
-    unit.lessons.map((l) => l.id),
-    today,
-  )
+  Object.entries(results)
+    .filter(([id]) => units.some((u) => id.startsWith(`${u.id}.`)))
+    .forEach(([id, correct], i) => {
+      if (!correct) cards[id] = review(cards[id], false, today)
+      else cards[id] ??= { level: 3, due: addDays(today, 3 + i) }
+    })
+  const lessons = Object.fromEntries(units.flatMap((u) => u.lessons).map((l) => [l.id, today]))
+  return { ...progress, cards, lessons: { ...lessons, ...progress.lessons } }
 }

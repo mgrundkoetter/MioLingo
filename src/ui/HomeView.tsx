@@ -1,8 +1,9 @@
 import { useState } from 'react'
-import { exams, figures, units, type Unit } from '../content'
+import { exams, figures, paths, units, type Part, type Unit } from '../content'
 import { addDays, dayNumber, type Day } from '../core/dates'
 import { CELLS, laidCells } from '../core/picture'
 import { isExamOpen } from '../core/exam'
+import { courseOf, pathOf, topicOf } from '../core/path'
 import type { Progress } from '../core/progress'
 import { dueItems, heardScenes, nextLesson, nextUp, type SessionMode } from '../core/session'
 import { MIN_WORDS, SPRINT_SECONDS, sprintWords, tierOf } from '../core/sprint'
@@ -23,6 +24,8 @@ type Props = {
   progress: Progress
   today: Day
   onStart: (mode: SessionMode) => void
+  onPlacement: () => void
+  onSchool: () => void
   onSprint: () => void
 }
 
@@ -78,8 +81,6 @@ function dueText(due: number) {
   return due === 1 ? '1 Wiederholung fällig' : `${due} Wiederholungen fällig`
 }
 
-const stageName = (stage: number) => `Stufe ${stage}, ${language.stages[stage - 1]}`
-
 const Wall = ({ units, progress }: { units: Unit[]; progress: Progress }) => (
   <ul className="wall">
     {units.map((unit) => {
@@ -131,23 +132,29 @@ function ExamNote({ stage, progress, onStart }: StageProps) {
 /** Ein offener Test steht weiter oben auf der Seite, damit man ihn findet. */
 const isExamDue = (stage: number, progress: Progress) => exams.some((e) => e.stage === stage) && isExamOpen(units, stage, progress) && !progress.exams?.[stage]
 
-const Stage = ({ stage, progress, onStart }: StageProps) => (
+type SectionProps = Omit<StageProps, 'stage'> & { part: Part }
+
+const PartWall = ({ part: { units, stage }, progress, onStart }: SectionProps) => (
   <div className="stage">
-    <Wall units={units.filter((u) => u.stage === stage)} progress={progress} />
-    {!isExamDue(stage, progress) && <ExamNote stage={stage} progress={progress} onStart={onStart} />}
+    <Wall units={units} progress={progress} />
+    {stage && !isExamDue(stage, progress) && <ExamNote stage={stage} progress={progress} onStart={onStart} />}
   </div>
 )
 
-export function HomeView({ progress, today, onStart, onSprint }: Props) {
+export function HomeView({ progress, today, onStart, onPlacement, onSchool, onSprint }: Props) {
   const due = dueItems(units, progress, today).length
-  const { lesson, scene } = nextUp(units, progress, today)
+  const path = pathOf(paths, progress)
+  const course = courseOf(path, progress)
+  const topic = topicOf(path, progress)
+  const { lesson, scene } = nextUp(course.units, progress, today, course.topic)
   const reading = scene?.kind === 'reading' ? scene : undefined
   const next = lesson ?? reading
   const nextUnit = units.find((u) => u.id === next?.unitId)
-  const stage = units.find((u) => u.id === nextLesson(units, progress)?.unitId)?.stage ?? units.at(-1)!.stage
-  const otherStages = [...new Set(units.map((u) => u.stage))].filter((s) => s !== stage)
-  const examDue = [...new Set(units.map((u) => u.stage))].find((s) => isExamDue(s, progress))
+  const nextId = nextLesson(course.units, progress, course.topic)?.unitId
+  const part = path.parts.find((p) => p.units.some((u) => u.id === nextId)) ?? path.parts.at(-1)!
+  const examDue = path.parts.find((p) => p.stage && isExamDue(p.stage, progress))?.stage
   const started = Object.keys(progress.cards).length > 0
+  const isNew = !started && !Object.keys(progress.lessons).length
 
   return (
     <main className="page">
@@ -208,6 +215,44 @@ export function HomeView({ progress, today, onStart, onSprint }: Props) {
             </section>
           )}
 
+          {path.id === 'school' && (
+            <section className="note">
+              <h2>Im Unterricht</h2>
+              <p>
+                {topic ? (
+                  <>
+                    Ihr macht gerade <span className="strong">{topic.title}</span>. Das kommt in deinen Sitzungen zuerst dran.
+                  </>
+                ) : (
+                  'Was macht ihr gerade in Englisch? Wähl das Thema, dann kommt es in deinen Sitzungen zuerst dran.'
+                )}
+              </p>
+              <a className="btn" href="#/themen">
+                {topic ? 'Thema wechseln' : 'Thema wählen'}
+              </a>
+            </section>
+          )}
+
+          {isNew && path.id === 'travel' && paths.some((p) => p.id === 'school') && (
+            <section className="note">
+              <h2>Lernst du für die Schule?</h2>
+              <p>Der Schulpfad folgt dem Lehrplan für Klasse 5 und 6. Du wählst, was ihr gerade macht, und übst genau das.</p>
+              <button className="btn" onClick={onSchool}>
+                Für die Schule lernen
+              </button>
+            </section>
+          )}
+
+          {isNew && path.id === 'travel' && (
+            <section className="note">
+              <h2>Hast du schon {language.language} gelernt?</h2>
+              <p>Ein Test von etwa fünf Minuten sucht die passende Einheit für dich. Wenn nicht, starte oben einfach deine erste Sitzung.</p>
+              <button className="btn" onClick={onPlacement}>
+                Ja, einstufen
+              </button>
+            </section>
+          )}
+
           <Week progress={progress} today={today} />
 
           {examDue && <ExamNote stage={examDue} progress={progress} onStart={onStart} />}
@@ -219,16 +264,16 @@ export function HomeView({ progress, today, onStart, onSprint }: Props) {
                 {progress.sprintBest && <span className="strong">Rekord {progress.sprintBest}</span>}
               </div>
               {progress.sprintBest ? (
-            <div className="rank">
-              <Medal tier={tierOf(progress.sprintBest)} />
-              <p>
-                {tierOf(progress.sprintBest) && <span className="strong">{tierOf(progress.sprintBest)!.name}</span>}
-                <span>{toNextTier(progress.sprintBest)}</span>
-              </p>
-            </div>
-          ) : (
-            <p>Wie viele Wortpaare findest du in {SPRINT_SECONDS} Sekunden?</p>
-          )}
+                <div className="rank">
+                  <Medal tier={tierOf(progress.sprintBest)} />
+                  <p>
+                    {tierOf(progress.sprintBest) && <span className="strong">{tierOf(progress.sprintBest)!.name}</span>}
+                    <span>{toNextTier(progress.sprintBest)}</span>
+                  </p>
+                </div>
+              ) : (
+                <p>Wie viele Wortpaare findest du in {SPRINT_SECONDS} Sekunden?</p>
+              )}
               <button className="btn" onClick={onSprint}>
                 Los geht’s
               </button>
@@ -250,14 +295,16 @@ export function HomeView({ progress, today, onStart, onSprint }: Props) {
         <div>
           <section>
             <h2>Deine Bilder</h2>
-            <p className="small">{stageName(stage)}</p>
-            <Stage stage={stage} progress={progress} onStart={onStart} />
-            {otherStages.map((s) => (
-              <details key={s}>
-                <summary>{stageName(s)}</summary>
-                <Stage stage={s} progress={progress} onStart={onStart} />
-              </details>
-            ))}
+            <p className="small">{part.title}</p>
+            <PartWall part={part} progress={progress} onStart={onStart} />
+            {path.parts
+              .filter((p) => p !== part)
+              .map((p) => (
+                <details key={p.title}>
+                  <summary>{p.title}</summary>
+                  <PartWall part={p} progress={progress} onStart={onStart} />
+                </details>
+              ))}
           </section>
         </div>
       </div>
