@@ -1,0 +1,374 @@
+id: el-intercambio
+title: "Schüleraustausch und Sport"
+subtitle: "Bei einer Gastfamilie wohnen, vom Training erzählen und weitergeben, was jemand sagt"
+stage: 3
+schoolOnly: true
+picture:
+  es: "El Museo Guggenheim de Bilbao"
+  de: "Das Guggenheim-Museum in Bilbao"
+  about: "Das Museum wurde 1997 am Fluss Nervión eröffnet, entworfen hat es Frank Gehry. Seine Hülle aus dünnen Titanplatten schimmert je nach Wetter anders. Vor dem Eingang sitzt Puppy, ein riesiger Hund aus lebenden Blumen."
+lessons:
+  - rule:
+      id: seguir-gerundio
+      title: "Immer noch, schon lange: sigo, llevo, voy"
+      text:
+        - "*Seguir* mit der Form auf -ndo heißt „immer noch“ oder „weiterhin“: *Sigue lloviendo*, „es regnet immer noch“."
+        - "*Llevar* mit einer Zeit sagt, wie lange etwas schon läuft: *Llevo dos años aprendiendo español*, „ich lerne seit zwei Jahren Spanisch“."
+        - "*Ir* zeigt, dass etwas nach und nach passiert: *Voy aprendiendo*, „ich lerne nach und nach dazu“."
+      examples:
+        - { es: "Sigo viviendo aquí.", de: "Ich wohne immer noch hier." }
+        - { es: "Llevamos una hora esperando.", de: "Wir warten schon seit einer Stunde." }
+        - { es: "Va mejorando.", de: "Es wird nach und nach besser." }
+      note: "*Llevo dos años aprendiendo* und *aprendo desde hace dos años* bedeuten das Gleiche."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Auf „llevo“ und „sigues“ folgt ein zweites Verb. In welcher Form?"
+      options:
+        - "In der Form auf -ndo"
+        - "In der Grundform"
+        - "In der Vergangenheit"
+    words:
+      - { id: el-intercambio, es: "el intercambio", de: "der Austausch" }
+      - { id: el-balonmano, es: "el balonmano", de: "Handball" }
+      - { id: entrenar, es: "entrenar", de: "trainieren" }
+      - { id: el-equipo, es: "el equipo", de: "die Mannschaft" }
+      - { id: entender, es: "entender", de: "verstehen" }
+    sentences:
+      - { id: s01, es: "Llevo tres años jugando al balonmano.", de: "Ich spiele seit drei Jahren Handball.", alt: [ "Juego al balonmano desde hace tres años.", "Llevo jugando al balonmano tres años." ], gap: [ "jugando", "jugar", "jugado" ], why: "Nach *llevar* und der Zeit steht die Form auf -ndo.", rule: seguir-gerundio }
+      - { id: s02, es: "¿Sigues entrenando con el equipo?", de: "Trainierst du immer noch mit der Mannschaft?", alt: [ "¿Todavía entrenas con el equipo?" ], gap: [ "entrenando", "entrenar", "entrenado" ], why: "Nach *seguir* steht die Form auf -ndo.", rule: seguir-gerundio }
+      - { id: s03, es: "Poco a poco voy entendiendo más.", de: "Nach und nach verstehe ich mehr.", alt: [ "Voy entendiendo más poco a poco." ], gap: [ "entendiendo", "entender", "entendido" ], why: "Was nach und nach passiert, sagst du mit *ir* und -ndo.", rule: seguir-gerundio }
+      - { id: s04, es: "Sigue lloviendo en Bilbao.", de: "In Bilbao regnet es immer noch.", alt: [ "En Bilbao sigue lloviendo.", "Todavía llueve en Bilbao." ], gap: [ "Sigue", "Lleva", "Sigo" ], why: "„Immer noch“ heißt *seguir*, beim Regen in der Form *sigue*.", rule: seguir-gerundio }
+      - { id: s05, es: "El intercambio dura dos semanas.", de: "Der Austausch dauert zwei Wochen." }
+      - { id: s06, es: "Nuestro equipo entrena los jueves.", de: "Unsere Mannschaft trainiert donnerstags.", alt: [ "Nuestro equipo entrena todos los jueves.", "Los jueves entrena nuestro equipo." ] }
+  - rule:
+      id: al-infinitiv
+      title: "Beim Ankommen, ohne zu fragen: al llegar, sin preguntar"
+      text:
+        - "*Al* mit der Grundform heißt „beim“ oder „als“: *Al llegar, saludé a todos*, „als ich ankam, begrüßte ich alle“. So sparst du einen Nebensatz."
+        - "*Sin* mit der Grundform heißt „ohne zu“: *Salió sin hablar*, „er ging hinaus, ohne zu sprechen“."
+      examples:
+        - { es: "Al salir, cierra la puerta.", de: "Mach beim Hinausgehen die Tür zu." }
+        - { es: "Al ver el mar, se alegró.", de: "Als sie das Meer sah, freute sie sich." }
+        - { es: "Trabaja sin descansar.", de: "Er arbeitet, ohne sich auszuruhen." }
+      note: "*Me*, *te*, *lo* und die anderen kleinen Wörter hängen hinten dran: *al verte*, *sin decirlo*."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "In welcher Form steht das Verb nach „al“ und „sin“?"
+      options:
+        - "In der Grundform"
+        - "In der Vergangenheit"
+        - "In der Form auf -ndo"
+    words:
+      - { id: la-familia-de-acogida, es: "la familia de acogida", de: "die Gastfamilie" }
+      - { id: el-beso, es: "el beso", de: "der Kuss" }
+      - { id: nervioso, es: "nervioso", de: "aufgeregt, nervös" }
+      - { id: la-bienvenida, es: "la bienvenida", de: "der Empfang, das Willkommen" }
+      - { id: abrazar, es: "abrazar", de: "umarmen" }
+    sentences:
+      - { id: s07, es: "Al llegar a Bilbao, estaba nervioso.", de: "Als ich in Bilbao ankam, war ich aufgeregt.", alt: [ "Al llegar a Bilbao, estaba nerviosa.", "Cuando llegué a Bilbao, estaba nervioso.", "Cuando llegué a Bilbao, estaba nerviosa." ], gap: [ "llegar", "llegué", "llegando" ], why: "Nach *al* steht die Grundform.", rule: al-infinitiv }
+      - { id: s08, es: "Entró sin saludar.", de: "Er kam herein, ohne zu grüßen.", gap: [ "saludar", "saludando", "saludó" ], why: "Nach *sin* steht die Grundform.", rule: al-infinitiv }
+      - { id: s09, es: "No puedes salir sin desayunar.", de: "Du darfst nicht aus dem Haus gehen, ohne zu frühstücken.", alt: [ "No puedes salir de casa sin desayunar." ], gap: [ "sin", "al", "del" ], why: "„Ohne zu“ heißt *sin*.", rule: al-infinitiv }
+      - { id: s10, es: "Al despedirme, abracé a toda la familia.", de: "Als ich mich verabschiedete, umarmte ich die ganze Familie.", alt: [ "Cuando me despedí, abracé a toda la familia." ], gap: [ "Al", "Del", "En" ], why: "„Als ich“ kürzt du mit *al* und der Grundform ab.", rule: al-infinitiv }
+      - { id: s11, es: "Mi familia de acogida vive cerca del mar.", de: "Meine Gastfamilie wohnt in der Nähe des Meeres." }
+      - { id: s12, es: "En España muchos se saludan con dos besos.", de: "In Spanien begrüßen sich viele mit zwei Küssen.", alt: [ "Muchos se saludan con dos besos en España." ] }
+  - rule:
+      id: dice-que
+      title: "Er sagt, dass: dice que, pregunta si"
+      text:
+        - "Was jemand sagt, gibst du mit *dice que* weiter. Das *que* darf nie fehlen: *Dice que tiene hambre.*"
+        - "Fragen gibst du mit *pregunta si* weiter, „er fragt, ob“. Fragewörter bleiben stehen und behalten ihren Akzent: *Pregunta dónde vives.*"
+        - "Achte auf die Person: „Ich habe Hunger“ wird zu „er sagt, dass er Hunger hat“, also *tengo* zu *tiene*."
+      examples:
+        - { es: "Dice que no puede venir.", de: "Sie sagt, dass sie nicht kommen kann." }
+        - { es: "Pregunta si tienes tiempo.", de: "Er fragt, ob du Zeit hast." }
+        - { es: "Quiere saber cuándo llegas.", de: "Sie will wissen, wann du ankommst." }
+    discover:
+      sentences: [ s13, s14 ]
+      q: "„Dass“ heißt „que“. Wie heißt „ob“?"
+      options:
+        - "„si“"
+        - "„que“"
+        - "„su“"
+    words:
+      - { id: contestar, es: "contestar", de: "antworten" }
+      - { id: significar, es: "significar", de: "bedeuten" }
+      - { id: traducir, es: "traducir", de: "übersetzen" }
+      - { id: el-acento, es: "el acento", de: "der Akzent" }
+      - { id: la-frase, es: "la frase", de: "der Satz" }
+    sentences:
+      - { id: s13, es: "Iker dice que tiene hambre.", de: "Iker sagt, dass er Hunger hat.", gap: [ "que", "si", "de" ], why: "„Dass“ heißt *que*.", rule: dice-que }
+      - { id: s14, es: "Su madre pregunta si quieres pescado.", de: "Seine Mutter fragt, ob du Fisch möchtest.", gap: [ "si", "que", "de" ], why: "„Ob“ heißt *si*.", rule: dice-que }
+      - { id: s15, es: "El profesor pregunta dónde está Lena.", de: "Der Lehrer fragt, wo Lena ist.", gap: [ "dónde", "que", "quién" ], why: "„Wo“ heißt auch mitten im Satz *dónde*.", rule: dice-que }
+      - { id: s16, es: "Dice que no entiende mi acento.", de: "Er sagt, dass er meinen Akzent nicht versteht.", gap: [ "entiende", "entiendo", "entender" ], why: "Er versteht nicht, also *entiende*.", rule: dice-que }
+      - { id: s17, es: "¿Qué significa esa palabra?", de: "Was bedeutet dieses Wort?", alt: [ "¿Qué significa esta palabra?", "¿Qué quiere decir esa palabra?" ] }
+      - { id: s18, es: "¿Me puedes traducir la frase?", de: "Kannst du mir den Satz übersetzen?", alt: [ "¿Puedes traducirme la frase?" ] }
+  - rule:
+      id: relativ-praeposition
+      title: "Die Familie, bei der: con la que, en el que"
+      text:
+        - "Gehört ein kleines Wort wie *con*, *en* oder *de* dazu, steht es vor *el que* oder *la que*: *la familia con la que vivo*, „die Familie, bei der ich wohne“."
+        - "*El*, *la*, *los* oder *las* richtet sich nach dem Wort davor: *el equipo en el que*, *las chicas con las que*. Das kleine Wort rückt nie ans Ende."
+      examples:
+        - { es: "el libro del que hablamos", de: "das Buch, von dem wir sprechen" }
+        - { es: "la mesa en la que como", de: "der Tisch, an dem ich esse" }
+        - { es: "los amigos con los que juego", de: "die Freunde, mit denen ich spiele" }
+      note: "Bei Menschen geht auch *quien*: *la chica con quien hablo*. Bei Orten reicht oft *donde*."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Einmal steht „la que“, einmal „el que“. Wonach richtet sich das?"
+      options:
+        - "Nach „familia“ oder „equipo“ davor"
+        - "Nach dem Verb am Ende"
+        - "Nach der Person, die spricht"
+    words:
+      - { id: el-partido, es: "el partido", de: "das Spiel" }
+      - { id: el-gol, es: "el gol", de: "das Tor" }
+      - { id: el-estadio, es: "el estadio", de: "das Stadion" }
+      - { id: la-camiseta, es: "la camiseta", de: "das Trikot, das T-Shirt" }
+      - { id: el-jugador, es: "el jugador", de: "der Spieler" }
+    sentences:
+      - { id: s19, es: "La familia con la que vivo es muy simpática.", de: "Die Familie, bei der ich wohne, ist sehr nett.", alt: [ "La familia con quien vivo es muy simpática." ], gap: [ "la", "el", "las" ], why: "*Familia* ist weiblich, also *la que*.", rule: relativ-praeposition }
+      - { id: s20, es: "El equipo en el que juega Iker ha ganado.", de: "Die Mannschaft, in der Iker spielt, hat gewonnen.", alt: [ "El equipo donde juega Iker ha ganado.", "El equipo en el que juega Iker ganó." ], gap: [ "el", "la", "los" ], why: "*Equipo* ist männlich, also *el que*.", rule: relativ-praeposition }
+      - { id: s21, es: "Los amigos con los que entreno son de Bilbao.", de: "Die Freunde, mit denen ich trainiere, kommen aus Bilbao.", alt: [ "Los amigos con quienes entreno son de Bilbao." ], gap: [ "los", "las", "el" ], why: "*Amigos* ist männlich und Mehrzahl, also *los que*.", rule: relativ-praeposition }
+      - { id: s22, es: "Ese es el partido del que te hablé.", de: "Das ist das Spiel, von dem ich dir erzählt habe.", alt: [ "Este es el partido del que te hablé." ], gap: [ "del", "al", "en" ], why: "„Erzählen von“ heißt *hablar de*, und aus *de* und *el* wird *del*.", rule: relativ-praeposition }
+      - { id: s23, es: "Hemos ganado por dos goles.", de: "Wir haben mit zwei Toren Unterschied gewonnen.", alt: [ "Ganamos por dos goles." ] }
+      - { id: s24, es: "El jugador lleva una camiseta roja.", de: "Der Spieler trägt ein rotes Trikot." }
+  - rule:
+      id: partizip-zustand
+      title: "Offen, kaputt, verletzt: está abierto"
+      text:
+        - "Ein Partizip wie *abierto* kann einen Zustand beschreiben. Dann steht es mit *estar* und passt sich an: *El bar está abierto*, *Las tiendas están abiertas*."
+        - "Nach *haber* bleibt es dagegen immer gleich: *He abierto las ventanas.*"
+      examples:
+        - { es: "La mesa está reservada.", de: "Der Tisch ist reserviert." }
+        - { es: "Los vasos están rotos.", de: "Die Gläser sind kaputt." }
+        - { es: "una carta escrita en español", de: "ein auf Spanisch geschriebener Brief" }
+      note: "Mit *ser* und *estar* sagst du Verschiedenes: *está cerrado* heißt, dass etwas jetzt zu ist."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Einmal steht „abierta“, einmal „abierto“. Nach welchem Verb passt sich das Wort an „ventana“ an?"
+      options:
+        - "Nach „está“"
+        - "Nach „he“"
+        - "Nach beiden"
+    words:
+      - { id: herido, es: "herido", de: "verletzt" }
+      - { id: la-pierna, es: "la pierna", de: "das Bein" }
+      - { id: el-entrenador, es: "el entrenador", de: "der Trainer" }
+      - { id: el-resultado, es: "el resultado", de: "das Ergebnis" }
+      - { id: prohibido, es: "prohibido", de: "verboten" }
+    sentences:
+      - { id: s25, es: "La ventana está abierta.", de: "Das Fenster ist offen.", gap: [ "abierta", "abierto", "abrir" ], why: "Nach *estar* passt sich das Partizip an, *ventana* ist weiblich.", rule: partizip-zustand }
+      - { id: s26, es: "He abierto la ventana.", de: "Ich habe das Fenster aufgemacht.", alt: [ "Abrí la ventana." ], gap: [ "abierto", "abierta", "abriendo" ], why: "Nach *haber* bleibt das Partizip immer gleich.", rule: partizip-zustand }
+      - { id: s27, es: "Dos jugadores están heridos.", de: "Zwei Spieler sind verletzt.", gap: [ "heridos", "herido", "heridas" ], why: "*Jugadores* ist männlich und Mehrzahl, also *heridos*.", rule: partizip-zustand }
+      - { id: s28, es: "Los deberes ya están hechos.", de: "Die Hausaufgaben sind schon gemacht.", alt: [ "Ya están hechos los deberes." ], gap: [ "hechos", "hecho", "hechas" ], why: "*Deberes* ist männlich und Mehrzahl, also *hechos*.", rule: partizip-zustand }
+      - { id: s29, es: "El entrenador está contento con el resultado.", de: "Der Trainer ist mit dem Ergebnis zufrieden." }
+      - { id: s30, es: "Está prohibido comer aquí.", de: "Hier ist Essen verboten.", alt: [ "Aquí está prohibido comer." ] }
+
+dialog:
+  title: "Der erste Abend in Bilbao"
+  setting: "Du machst einen Austausch und wohnst bei einer Familie in Bilbao. Javier, ein Onkel, ist zu Besuch und fragt dich aus."
+  partner: javier
+  turns:
+    - es: "¿Qué tal en Bilbao? ¿Sigues teniendo hambre?"
+      de: "Wie gefällt dir Bilbao? Hast du immer noch Hunger?"
+    - options:
+        - "No, gracias. Al llegar comí dos bocadillos."
+        - "No, gracias. Al llegué comí dos bocadillos."
+        - "No, gracias. Al llegando comí dos bocadillos."
+      de: "Nein, danke. Als ich ankam, habe ich zwei belegte Brötchen gegessen."
+      why: "Nach *al* steht die Grundform."
+    - es: "¿Cuánto tiempo llevas aprendiendo español?"
+      de: "Wie lange lernst du schon Spanisch?"
+    - options:
+        - "Llevo tres años aprendiendo."
+        - "Llevo tres años aprender."
+        - "Llevo tres años aprendido."
+      de: "Ich lerne seit drei Jahren."
+      why: "Nach *llevar* und der Zeit steht die Form auf -ndo."
+    - es: "¡Muy bien! Mi sobrino pregunta si juegas al balonmano."
+      de: "Sehr gut! Mein Neffe fragt, ob du Handball spielst."
+    - options:
+        - "Sí, el equipo en el que juego es muy bueno."
+        - "Sí, el equipo en la que juego es muy bueno."
+        - "Sí, el equipo que juego en es muy bueno."
+      de: "Ja, die Mannschaft, in der ich spiele, ist sehr gut."
+      why: "*Equipo* ist männlich, und *en* steht davor."
+    - es: "Mañana tenemos partido. Dos chicos están heridos."
+      de: "Morgen haben wir ein Spiel. Zwei Jungen sind verletzt."
+    - options:
+        - "Vale, pero mis zapatos están rotos."
+        - "Vale, pero mis zapatos están roto."
+        - "Vale, pero mis zapatos han rotos."
+      de: "Gut, aber meine Schuhe sind kaputt."
+      why: "Nach *estar* passt sich das Partizip an."
+    - es: "No pasa nada. Te presto los míos."
+      de: "Das macht nichts. Ich leihe dir meine."
+    - options:
+        - "¡Gracias! ¿Puedo probarlos antes de jugar?"
+        - "¡Gracias! ¿Puedo probarlos antes de juego?"
+        - "¡Gracias! ¿Puedo probarlos antes jugar?"
+      de: "Danke! Kann ich sie vor dem Spielen anprobieren?"
+      why: "Nach *antes de* steht die Grundform."
+    - es: "Claro. Son del cuarenta y siete, ¡como dos barcos!"
+      de: "Klar. Sie sind Größe siebenundvierzig, wie zwei Schiffe!"
+
+story:
+  title: "Dos besos"
+  lines:
+    - { es: "Lena, una alumna alemana, lleva una hora esperando en la estación.", de: "Lena, eine deutsche Schülerin, wartet seit einer Stunde am Bahnhof." }
+    - { es: "Su madre le ha dicho que en España se dan dos besos.", de: "Ihre Mutter hat ihr gesagt, dass man sich in Spanien zwei Küsse gibt." }
+    - { es: "Al ver a una señora con un cartel, corre y la besa.", de: "Als sie eine Frau mit einem Schild sieht, rennt sie los und küsst sie." }
+    - { es: "¡Qué simpática! Pero yo no te conozco.", de: "Wie nett! Aber ich kenne dich nicht.", voice: carmen }
+    - { es: "Perdón. ¿No es usted la madre de Iker?", de: "Entschuldigung. Sind Sie nicht Ikers Mutter?", voice: lucia }
+    - { es: "No, cariño. En mi cartel pone: Se vende piso.", de: "Nein, mein Schatz. Auf meinem Schild steht: Wohnung zu verkaufen.", voice: carmen }
+    - { es: "Detrás de ella, un chico sigue buscando a Lena.", de: "Hinter ihr sucht ein Junge immer noch nach Lena." }
+    - { es: "Hola, soy Iker. ¿Para mí no hay besos?", de: "Hallo, ich bin Iker. Gibt es für mich keine Küsse?", voice: mateo }
+  questions:
+    - q: "Wie lange wartet Lena schon?"
+      options:
+        - "Eine Stunde"
+        - "Zehn Minuten"
+        - "Den ganzen Tag"
+    - q: "Wen küsst Lena?"
+      options:
+        - "Eine fremde Frau"
+        - "Ikers Mutter"
+        - "Iker"
+    - q: "Was steht auf dem Schild der Frau?"
+      options:
+        - "Dass eine Wohnung zu verkaufen ist"
+        - "Lenas Name"
+        - "Der Name der Schule"
+
+listening:
+  title: "Die letzten Minuten"
+  setting: "Im Radio läuft die Übertragung vom Handballspiel."
+  lines:
+    - { es: "¡Buenas tardes desde el polideportivo de Bilbao!", de: "Guten Tag aus der Sporthalle von Bilbao!", voice: javier }
+    - { es: "Faltan cinco minutos y el partido sigue empatado.", de: "Noch fünf Minuten, und es steht immer noch unentschieden.", voice: javier }
+    - { es: "La número siete entra en la pista y tira.", de: "Die Nummer sieben kommt aufs Feld und wirft.", voice: javier }
+    - { es: "¡Gol! ¡Gol de Lena, la alumna alemana!", de: "Tor! Tor von Lena, der deutschen Schülerin!", voice: javier }
+    - { es: "El público está encantado y sigue cantando.", de: "Das Publikum ist begeistert und singt weiter.", voice: javier }
+    - { es: "El entrenador dice que lleva años soñando con este día.", de: "Der Trainer sagt, dass er seit Jahren von diesem Tag träumt.", voice: javier }
+    - { es: "El partido ha terminado: veintitrés a veintidós para Bilbao.", de: "Das Spiel ist aus: dreiundzwanzig zu zweiundzwanzig für Bilbao.", voice: javier }
+  gist:
+    q: "Was hörst du?"
+    options:
+      - "Das Ende eines Handballspiels"
+      - "Eine Durchsage am Bahnhof"
+      - "Ein Gespräch über einen Umzug"
+  details:
+    - q: "Wie steht es fünf Minuten vor Schluss?"
+      options:
+        - "Unentschieden"
+        - "Bilbao führt hoch."
+        - "Bilbao liegt zurück."
+    - q: "Wer wirft ein Tor?"
+      options:
+        - "Lena, die Nummer sieben"
+        - "Der Trainer"
+        - "Iker"
+    - q: "Wovon träumt der Trainer seit Jahren?"
+      options:
+        - "Von diesem Tag"
+        - "Von einer neuen Halle"
+        - "Von einer Reise"
+  points:
+    - "Fünf Minuten vor Schluss steht es unentschieden."
+    - "Lena, die deutsche Schülerin, kommt aufs Feld und wirft ein Tor."
+    - "Das Publikum ist begeistert und singt."
+    - "Der Trainer träumt seit Jahren von diesem Tag."
+    - "Bilbao gewinnt 23 zu 22."
+
+reading:
+  title: "Un saludo muy corto"
+  words:
+    - { id: el-cartel, es: "el cartel", de: "das Schild, das Plakat" }
+    - { id: bilingue, es: "bilingüe", de: "zweisprachig" }
+    - { id: la-lengua, es: "la lengua", de: "die Sprache, die Zunge" }
+    - { id: oficial, es: "oficial", de: "offiziell" }
+    - { id: el-euskera, es: "el euskera", de: "das Baskische" }
+    - { id: el-catalan, es: "el catalán", de: "das Katalanische" }
+    - { id: el-gallego, es: "el gallego", de: "das Galicische" }
+    - { id: el-origen, es: "el origen", de: "der Ursprung" }
+    - { id: el-saludo, es: "el saludo", de: "der Gruß" }
+    - { id: confundirse, es: "confundirse", de: "sich irren" }
+  lines:
+    - { es: "Lena ve que casi todos los carteles de Bilbao son bilingües.", de: "Lena sieht, dass fast alle Schilder in Bilbao zweisprachig sind." }
+    - { es: "Aquí hay dos lenguas oficiales: el español y el euskera.", de: "Hier gibt es zwei Amtssprachen: Spanisch und Baskisch." }
+    - { es: "En Cataluña se habla también catalán, y en Galicia, gallego.", de: "In Katalonien spricht man auch Katalanisch und in Galicien Galicisch." }
+    - { es: "Nadie conoce el origen del euskera.", de: "Niemand kennt den Ursprung des Baskischen." }
+    - { es: "Iker le enseña un saludo muy corto: agur.", de: "Iker bringt ihr einen sehr kurzen Gruß bei: agur." }
+    - { es: "Al entrar en las tiendas, Lena dice siempre agur.", de: "Wenn Lena in ein Geschäft kommt, sagt sie immer agur." }
+    - { es: "La gente la mira con sorpresa, y ella no entiende por qué.", de: "Die Leute sehen sie überrascht an, und sie versteht nicht, warum." }
+    - { es: "Se ha confundido, porque agur significa adiós.", de: "Sie hat sich geirrt, denn agur bedeutet auf Wiedersehen." }
+  questions:
+    - q: "Welche Sprachen stehen auf den Schildern in Bilbao?"
+      options:
+        - "Spanisch und Baskisch"
+        - "Spanisch und Katalanisch"
+        - "Galicisch und Baskisch"
+    - q: "Was weiß man über das Baskische?"
+      options:
+        - "Niemand kennt seinen Ursprung."
+        - "Es kommt aus dem Arabischen."
+        - "Es ist mit dem Deutschen verwandt."
+    - q: "Warum sind die Leute im Geschäft überrascht?"
+      options:
+        - "Lena sagt beim Hereinkommen auf Wiedersehen."
+        - "Lena spricht zu leise."
+        - "Lena küsst alle."
+
+tell:
+  title: "Mein Sport oder Hobby"
+  task: "Erzähl von deinem Sport oder Hobby: seit wann, mit wem und was andere dazu sagen."
+  voice: mateo
+  cues:
+    - { de: "Seit wann machst du das?", es: "Llevo … años …" }
+    - { de: "Mit wem machst du das?", es: "Los amigos con los que …" }
+    - { de: "Was sagt jemand dazu?", es: "Mi madre dice que …" }
+  lines:
+    - { es: "Llevo cuatro años jugando al baloncesto.", de: "Ich spiele seit vier Jahren Basketball." }
+    - { es: "Los amigos con los que entreno viven en mi calle.", de: "Die Freunde, mit denen ich trainiere, wohnen in meiner Straße." }
+    - { es: "Mi entrenador dice que juego bien, pero que corro poco.", de: "Mein Trainer sagt, dass ich gut spiele, aber wenig laufe." }
+
+literal:
+  dialog:
+    - "Was so in Bilbao? Du-folgst habend Hunger?"
+    - "Nein, danke. Beim ankommen ich-aß zwei Brötchen."
+    - "Wie-viel Zeit du-trägst lernend Spanisch?"
+    - "Ich-trage drei Jahre lernend."
+    - "Sehr gut! Mein Neffe fragt ob du-spielst an-dem Handball."
+    - "Ja, die Mannschaft in der die ich-spiele ist sehr gut."
+    - "Morgen wir-haben Spiel. Zwei Jungen sind verletzt."
+    - "Gut, aber meine Schuhe sind kaputt."
+    - "Nicht passiert nichts. Dir ich-leihe die meinen."
+    - "Danke! Ich-kann probieren-sie vorher von spielen?"
+    - "Klar. Sie-sind von-der vierzig und sieben, wie zwei Schiffe!"
+  story:
+    - "Lena, eine Schülerin deutsche, trägt eine Stunde wartend an dem Bahnhof."
+    - "Ihre Mutter ihr hat gesagt dass in Spanien sich geben zwei Küsse."
+    - "Beim sehen zu einer Frau mit einem Schild, sie-rennt und sie küsst."
+    - "Wie nett! Aber ich nicht dich kenne."
+    - "Verzeihung. Nicht sind Sie die Mutter von Iker?"
+    - "Nein, Schatz. Auf meinem Schild stellt: Sich verkauft Wohnung."
+    - "Hinter von ihr, ein Junge folgt suchend zu Lena."
+    - "Hallo, ich-bin Iker. Für mich nicht es-gibt Küsse?"
+  listening:
+    - "Gute Nachmittage von der Sporthalle von Bilbao!"
+    - "Fehlen fünf Minuten und das Spiel folgt unentschieden."
+    - "Die Nummer sieben geht-hinein in das Feld und wirft."
+    - "Tor! Tor von Lena, die Schülerin deutsche!"
+    - "Das Publikum ist begeistert und folgt singend."
+    - "Der Trainer sagt dass er-trägt Jahre träumend mit diesem Tag."
+    - "Das Spiel hat beendet: dreiundzwanzig zu zweiundzwanzig für Bilbao."
+  reading:
+    - "Lena sieht dass fast alle die Schilder von Bilbao sind zweisprachig."
+    - "Hier es-gibt zwei Sprachen offizielle: das Spanische und das Baskische."
+    - "In Katalonien sich spricht auch Katalanisch, und in Galicien, Galicisch."
+    - "Niemand kennt den Ursprung von-dem Baskischen."
+    - "Iker ihr bringt-bei einen Gruß sehr kurz: agur."
+    - "Beim hineingehen in die Geschäfte, Lena sagt immer agur."
+    - "Die Leute sie anschauen mit Überraschung, und sie nicht versteht durch was."
+    - "Sich sie-hat geirrt, weil agur bedeutet auf-Wiedersehen."
