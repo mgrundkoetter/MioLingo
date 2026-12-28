@@ -1,0 +1,291 @@
+id: la-fiesta
+title: "Einladungen und Feste"
+subtitle: "Höflich bitten, vorschlagen und Rat geben"
+stage: 4
+picture: { es: "Los viñedos de Mendoza", de: "Die Weinberge von Mendoza vor den Anden" }
+lessons:
+  - rule:
+      id: hoeflich
+      title: "Höflich: podría, me gustaría"
+      text:
+        - "Mit *¿Podrías …?* (könntest du) und *¿Podría …?* (könnten Sie) klingt eine Bitte viel netter als mit *puedes*."
+        - "„Ich würde gern“ heißt *me gustaría*. Danach steht die Grundform: *Me gustaría pagar.*"
+      examples:
+        - { es: "¿Podrías ayudarme?", de: "Könntest du mir helfen?" }
+        - { es: "¿Podría repetir, por favor?", de: "Könnten Sie das bitte wiederholen?" }
+        - { es: "Me gustaría ir.", de: "Ich würde gern hingehen." }
+        - { es: "¿Te gustaría venir?", de: "Würdest du gern kommen?" }
+      note: "Zu Fremden sagst du *usted*. Das Verb steht dann in der Form von „er“: *¿Podría …?*"
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Beide Sätze sind sehr höflich. Welche Endung haben „podrías“ und „gustaría“ gemeinsam?"
+      options: [ "-ía", "-aba", "-é" ]
+    words:
+      - { id: invitar, es: "invitar", de: "einladen" }
+      - { id: traer, es: "traer", de: "mitbringen, bringen" }
+      - { id: el-vino, es: "el vino", de: "der Wein" }
+      - { id: la-uva, es: "la uva", de: "die Traube" }
+      - { id: repetir, es: "repetir", de: "wiederholen" }
+    sentences:
+      - { id: s01, es: "¿Podrías traer el vino?", de: "Könntest du den Wein mitbringen?", alt: [ "¿Tú podrías traer el vino?", "¿Podrías traer el vino, por favor?" ], gap: [ "traer", "traes", "trae" ], why: "Nach *podrías* steht die Grundform.", rule: hoeflich }
+      - { id: s02, es: "Me gustaría invitarte a mi fiesta.", de: "Ich würde dich gern zu meinem Fest einladen.", alt: [ "Quisiera invitarte a mi fiesta.", "Te quisiera invitar a mi fiesta.", "Me gustaría invitarte a la fiesta." ], gap: [ "gustaría", "gustarían", "gustaba" ], why: "Es geht um eine Sache, und es ist höflich: *gustaría*.", rule: hoeflich }
+      - { id: s03, es: "¿Podría repetir su nombre?", de: "Könnten Sie Ihren Namen wiederholen?", alt: [ "¿Podría repetir su nombre, por favor?", "¿Podría usted repetir su nombre?", "¿Puede repetir su nombre?" ], gap: [ "Podría", "Podrías", "Podré" ], why: "Zu Fremden steht die Form von „er“, also *podría*.", rule: hoeflich }
+      - { id: s04, es: "Estas uvas son para el vino tinto.", de: "Diese Trauben sind für den Rotwein.", gap: [ "Estas", "Estos", "Esta" ], why: "*Uvas* sind weiblich und Mehrzahl, also *estas*.", rule: este-ese }
+      - { id: s05, es: "¿Te gustaría bailar conmigo?", de: "Würdest du gern mit mir tanzen?", alt: [ "¿Quieres bailar conmigo?", "¿Te apetece bailar conmigo?" ], gap: [ "bailar", "bailas", "bailando" ], why: "Nach *te gustaría* steht die Grundform.", rule: hoeflich }
+      - { id: s06, es: "Carmen ha traído un postre.", de: "Carmen hat einen Nachtisch mitgebracht.", alt: [ "Carmen trajo un postre." ], gap: [ "traído", "traer", "traía" ], why: "Nach *ha* steht das Partizip: *traído*.", rule: perfekt }
+  - rule:
+      id: konditional
+      title: "Ich würde: hablaría"
+      text:
+        - "„Ich würde sprechen“ ist ein Wort: *hablaría*. Du nimmst die ganze Grundform und hängst *-ía* an, bei allen Verben gleich."
+        - "Wer in der Zukunft einen kurzen Stamm hat, behält ihn hier: *tendré* wird *tendría*, *haré* wird *haría*."
+      examples:
+        - { es: "hablaría", de: "ich würde sprechen, er würde sprechen" }
+        - { es: "hablarías", de: "du würdest sprechen" }
+        - { es: "hablaríamos", de: "wir würden sprechen" }
+        - { es: "hablaríais", de: "ihr würdet sprechen" }
+        - { es: "hablarían", de: "sie würden sprechen" }
+      note: "Verwechsle nicht: *comía* (ich aß) und *comería* (ich würde essen). Das -er- in der Mitte macht den Unterschied."
+    discover:
+      sentences: [ s07, s09 ]
+      q: "„Viviría“ und „harías“: Was verrät, dass es nur gedacht ist?"
+      options: [ "Grundform oder kurzer Stamm mit -ía", "Das Wort „nunca“", "Die Endung -aba" ]
+    words:
+      - { id: imaginar, es: "imaginar", de: "sich vorstellen" }
+      - { id: encantar, es: "encantar", de: "sehr gefallen" }
+      - { id: celebrar, es: "celebrar", de: "feiern" }
+      - { id: la-orquesta, es: "la orquesta", de: "das Orchester, die Band" }
+      - { id: el-mundo, es: "el mundo", de: "die Welt" }
+    sentences:
+      - { id: s07, es: "Yo viviría en el campo.", de: "Ich würde auf dem Land leben.", alt: [ "Viviría en el campo.", "A mí me gustaría vivir en el campo." ], gap: [ "viviría", "vivía", "viviré" ], why: "„Ich würde“ heißt Grundform und *-ía*: *viviría*.", rule: konditional }
+      - { id: s08, es: "Nos encantaría celebrar aquí.", de: "Wir würden sehr gern hier feiern.", alt: [ "A nosotros nos encantaría celebrar aquí.", "Nos gustaría mucho celebrar aquí.", "Aquí nos encantaría celebrar.", "Nos encantaría celebrarlo aquí." ], gap: [ "Nos", "Nosotros", "Os" ], why: "*Encantar* geht wie *gustar*, „uns“ heißt *nos*.", rule: gustar }
+      - { id: s09, es: "¿Qué harías tú?", de: "Was würdest du machen?", alt: [ "¿Tú qué harías?", "¿Qué harías?" ], gap: [ "harías", "hacerías", "hacías" ], why: "*Hacer* hat hier den Stamm *har-*, wie in der Zukunft.", rule: konditional }
+      - { id: s10, es: "Mateo cocinaría para todo el mundo.", de: "Mateo würde für alle kochen.", alt: [ "Mateo cocinaría para todos." ], gap: [ "cocinaría", "cocinaba", "cocinarían" ], why: "Mateo ist ein „er“, und es ist nur gedacht: *cocinaría*.", rule: konditional }
+      - { id: s11, es: "La orquesta tocó hasta las tres.", de: "Die Band spielte bis drei Uhr.", alt: [ "La orquesta ha tocado hasta las tres.", "Hasta las tres tocó la orquesta." ], gap: [ "tocó", "tocaría", "tocar" ], why: "Das ist wirklich passiert und vorbei, also *tocó*.", rule: vergangenheit-ar }
+      - { id: s12, es: "Con más tiempo viajaríamos por todo el mundo.", de: "Mit mehr Zeit würden wir durch die ganze Welt reisen.", alt: [ "Viajaríamos por todo el mundo con más tiempo.", "Con más tiempo nosotros viajaríamos por todo el mundo.", "Con más tiempo nosotras viajaríamos por todo el mundo." ], gap: [ "viajaríamos", "viajábamos", "viajaremos" ], why: "„Wir würden“ endet auf *-íamos*, hinter der ganzen Grundform.", rule: konditional }
+  - rule:
+      id: rat
+      title: "Rat geben: deberías"
+      text:
+        - "„Du solltest“ heißt *deberías*, danach steht die Grundform: *Deberías descansar.*"
+        - "„Ich an deiner Stelle“ heißt *yo en tu lugar*. Dann folgt, was du tun würdest."
+      examples:
+        - { es: "Deberías llamarla.", de: "Du solltest sie anrufen." }
+        - { es: "Deberíamos irnos.", de: "Wir sollten gehen." }
+        - { es: "Yo en tu lugar no iría.", de: "Ich an deiner Stelle würde nicht hingehen." }
+      note: "*Tienes que* klingt streng, *deberías* freundlich."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Beide Sätze geben einen Rat. Klingen sie wie ein Befehl?"
+      options: [ "Nein, eher freundlich: „du solltest“, „ich würde“", "Ja, wie „du musst“", "Ja, wie „mach das!“" ]
+    words:
+      - { id: disculparse, es: "disculparse", de: "sich entschuldigen" }
+      - { id: enfadado, es: "enfadado", de: "böse, wütend" }
+      - { id: discutir, es: "discutir", de: "streiten, diskutieren" }
+      - { id: la-verdad, es: "la verdad", de: "die Wahrheit" }
+      - { id: el-lugar, es: "el lugar", de: "der Ort, die Stelle" }
+    sentences:
+      - { id: s13, es: "Deberías decir la verdad.", de: "Du solltest die Wahrheit sagen.", alt: [ "Tú deberías decir la verdad.", "Tendrías que decir la verdad." ], gap: [ "Deberías", "Debías", "Deberás" ], why: "„Du solltest“ heißt *deberías*.", rule: rat }
+      - { id: s14, es: "Yo en tu lugar me disculparía.", de: "Ich an deiner Stelle würde mich entschuldigen.", alt: [ "En tu lugar yo me disculparía.", "En tu lugar me disculparía.", "Yo que tú me disculparía.", "Yo, en tu lugar, pediría perdón." ], gap: [ "disculparía", "disculparé", "disculpaba" ], why: "„Ich würde“ heißt Grundform und *-ía*.", rule: konditional }
+      - { id: s15, es: "Lucía está enfadada con Javier.", de: "Lucía ist böse auf Javier.", gap: [ "enfadada", "enfadado", "enfadadas" ], why: "Lucía ist weiblich, also *enfadada*.", rule: adjektive }
+      - { id: s16, es: "Ayer discutieron por una canción.", de: "Gestern haben sie sich wegen eines Liedes gestritten.", alt: [ "Discutieron ayer por una canción.", "Discutieron por una canción ayer.", "Ayer se pelearon por una canción." ], gap: [ "por", "para", "de" ], why: "Das Lied ist der Grund, also *por*.", rule: por-para }
+      - { id: s17, es: "No deberíamos llegar tarde.", de: "Wir sollten nicht zu spät kommen.", alt: [ "Nosotros no deberíamos llegar tarde.", "Nosotras no deberíamos llegar tarde." ], gap: [ "llegar", "llegamos", "llegaríamos" ], why: "Nach *deberíamos* steht die Grundform.", rule: rat }
+      - { id: s18, es: "Este es el mejor lugar para la fiesta.", de: "Das ist der beste Ort für das Fest.", alt: [ "Es el mejor lugar para la fiesta.", "Este es el mejor sitio para la fiesta." ], gap: [ "mejor", "más", "buen" ], why: "„Der beste“ heißt *el mejor*.", rule: superlativ }
+  - rule:
+      id: vorschlagen
+      title: "Vorschlagen: ¿y si vamos?"
+      text:
+        - "„Wie wäre es, wenn wir …?“ heißt *¿Y si …?* oder *¿Qué tal si …?* Danach steht die Gegenwart: *¿Y si vamos al cine?*"
+        - "„Warum nicht …?“ geht genauso: *¿Por qué no bailamos?*"
+      examples:
+        - { es: "¿Y si comemos fuera?", de: "Wie wäre es, wenn wir draußen essen?" }
+        - { es: "¿Qué tal si quedamos hoy?", de: "Wie wäre es, wenn wir uns heute treffen?" }
+        - { es: "¿Por qué no te quedas?", de: "Warum bleibst du nicht?" }
+      note: "Ja sagst du mit *¡Buena idea!* oder *¡Vale!*, nein mit *Lo siento, no puedo*."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Beide Sätze machen einen Vorschlag. Welche Zeit benutzen sie?"
+      options: [ "Die Gegenwart", "Die Zukunft", "Die Form mit -ía" ]
+    words:
+      - { id: el-globo, es: "el globo", de: "der Luftballon" }
+      - { id: la-vela, es: "la vela", de: "die Kerze" }
+      - { id: el-asado, es: "el asado", de: "das Grillfest, der Braten" }
+      - { id: preparar, es: "preparar", de: "vorbereiten" }
+      - { id: fuera, es: "fuera", de: "draußen" }
+    sentences:
+      - { id: s19, es: "¿Y si comemos fuera?", de: "Wie wäre es, wenn wir draußen essen?", alt: [ "¿Qué tal si comemos fuera?", "¿Y si nosotros comemos fuera?" ], gap: [ "si", "sí", "que" ], why: "„Wenn“ heißt *si*, ohne Akzent.", rule: vorschlagen }
+      - { id: s20, es: "¿Por qué no hacemos un asado?", de: "Warum machen wir kein Grillfest?", alt: [ "¿Y si hacemos un asado?", "¿Qué tal si hacemos un asado?" ], gap: [ "hacemos", "haremos", "hacer" ], why: "Beim Vorschlagen steht die Gegenwart.", rule: vorschlagen }
+      - { id: s21, es: "Ya hemos preparado los globos.", de: "Wir haben die Luftballons schon vorbereitet.", alt: [ "Hemos preparado ya los globos.", "Los globos ya los hemos preparado.", "Nosotros ya hemos preparado los globos." ], gap: [ "Ya", "Todavía", "Nunca" ], why: "„Schon“ heißt *ya*.", rule: ya-todavia }
+      - { id: s22, es: "Las velas están encima de la tarta.", de: "Die Kerzen sind auf der Torte.", alt: [ "Las velas están en la tarta.", "Las velas están sobre la tarta." ], gap: [ "están", "son", "hay" ], why: "Wo etwas ist, steht mit *estar*.", rule: ser-estar }
+      - { id: s23, es: "¿Qué tal si se lo preguntamos a Carmen?", de: "Wie wäre es, wenn wir es Carmen fragen?", alt: [ "¿Y si se lo preguntamos a Carmen?", "¿Por qué no se lo preguntamos a Carmen?", "¿Qué tal si le preguntamos a Carmen?" ], gap: [ "se", "le", "la" ], why: "Vor *lo* wird aus *le* ein *se*.", rule: me-lo }
+      - { id: s24, es: "Lo siento, no puedo quedarme.", de: "Tut mir leid, ich kann nicht bleiben.", alt: [ "Lo siento, no me puedo quedar.", "Lo siento, yo no puedo quedarme.", "Lo siento, pero no puedo quedarme." ], gap: [ "quedarme", "quedarse", "quedo" ], why: "Du sprichst von dir, also *-me* an der Grundform.", rule: reflexiv }
+  - rule:
+      id: cual-que
+      title: "Welcher? qué und cuál"
+      text:
+        - "Vor einem Ding heißt „welcher“ *qué*: *¿Qué vino quieres?*"
+        - "Steht das Ding nicht direkt dahinter, heißt es *cuál*, in der Mehrzahl *cuáles*: *¿Cuál quieres?*, *¿Cuál es tu color favorito?*"
+      examples:
+        - { es: "¿Qué día es hoy?", de: "Welcher Tag ist heute?" }
+        - { es: "¿Cuál es el tuyo?", de: "Welches ist deins?" }
+        - { es: "¿Cuáles te gustan?", de: "Welche gefallen dir?" }
+        - { es: "¿Qué es esto?", de: "Was ist das?" }
+      note: "*¿Qué es …?* fragt, was etwas überhaupt ist. *¿Cuál es …?* sucht eines aus vielen aus."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Einmal steht „qué“, einmal „cuál“. Was folgt direkt auf „qué“?"
+      options: [ "Das Ding, um das es geht", "Das Verb „es“", "Der Name einer Person" ]
+    words:
+      - { id: elegir, es: "elegir", de: "aussuchen, wählen" }
+      - { id: el-zapato, es: "el zapato", de: "der Schuh" }
+      - { id: el-color, es: "el color", de: "die Farbe" }
+      - { id: favorito, es: "favorito", de: "Lieblings-" }
+      - { id: la-musica, es: "la música", de: "die Musik" }
+    sentences:
+      - { id: s25, es: "¿Qué música te gusta?", de: "Welche Musik magst du?", alt: [ "¿A ti qué música te gusta?", "¿Qué tipo de música te gusta?" ], gap: [ "Qué", "Cuál", "Cuáles" ], why: "Direkt vor *música* steht *qué*.", rule: cual-que }
+      - { id: s26, es: "¿Cuál es tu color favorito?", de: "Was ist deine Lieblingsfarbe?", gap: [ "Cuál", "Qué", "Cuáles" ], why: "Du suchst eine Farbe aus vielen aus, und dahinter steht *es*: *cuál*.", rule: cual-que }
+      - { id: s27, es: "He elegido los zapatos rojos.", de: "Ich habe die roten Schuhe ausgesucht.", alt: [ "Elegí los zapatos rojos.", "He escogido los zapatos rojos.", "Yo he elegido los zapatos rojos.", "Yo elegí los zapatos rojos.", "Yo he escogido los zapatos rojos." ], gap: [ "rojos", "rojas", "rojo" ], why: "*Zapatos* sind männlich und Mehrzahl, also *rojos*.", rule: adjektive }
+      - { id: s28, es: "De estas canciones, ¿cuáles conoces?", de: "Welche von diesen Liedern kennst du?", alt: [ "¿Cuáles de estas canciones conoces?", "¿Qué canciones de estas conoces?" ], gap: [ "cuáles", "cuál", "qué" ], why: "Es sind mehrere Lieder, also *cuáles*.", rule: cual-que }
+      - { id: s29, es: "Mi vestido favorito ya no me queda bien.", de: "Mein Lieblingskleid passt mir nicht mehr gut.", alt: [ "Mi vestido favorito ya no me está bien.", "Ya no me queda bien mi vestido favorito." ], gap: [ "queda", "quedan", "quedo" ], why: "Es ist ein Kleid, also Einzahl: *queda*.", rule: quedar }
+      - { id: s30, es: "¿Qué regalo le has comprado a tu madre?", de: "Welches Geschenk hast du deiner Mutter gekauft?", alt: [ "¿Qué regalo has comprado a tu madre?", "¿Qué regalo le compraste a tu madre?", "¿Qué regalo has comprado para tu madre?" ], gap: [ "Qué", "Cuál", "Quién" ], why: "Direkt vor *regalo* steht *qué*.", rule: cual-que }
+
+dialog:
+  title: "Die Überraschungsfeier"
+  setting: "Carmen wird siebzig. Javier plant mit dir eine Überraschungsfeier auf einem Weingut in Mendoza."
+  partner: javier
+  turns:
+    - { es: "Carmen no sabe nada. ¿Podrías ayudarme con la fiesta?", de: "Carmen weiß nichts. Könntest du mir bei der Feier helfen?" }
+    - options: [ "¡Claro! ¿Y si la celebramos fuera?", "¡Claro! ¿Y si la celebraremos fuera?", "¡Claro! ¿Y si la celebrar fuera?" ]
+      de: "Klar! Wie wäre es, wenn wir draußen feiern?"
+      why: "Nach *¿Y si …?* steht die Gegenwart."
+    - { es: "Buena idea. Me gustaría cantar una canción para ella.", de: "Gute Idee. Ich würde gern ein Lied für sie singen." }
+    - options: [ "Mmm. Yo en tu lugar llamaría a una orquesta.", "Mmm. Yo en tu lugar llamaba una orquesta.", "Mmm. Yo en mi lugar llamarías a una orquesta." ]
+      de: "Hm. Ich an deiner Stelle würde eine Band anrufen."
+      why: "„Ich würde“ heißt Grundform und *-ía*."
+    - { es: "¿Tan mal canto? Bueno. ¿Qué comida preparamos?", de: "Singe ich so schlecht? Na gut. Welches Essen bereiten wir vor?" }
+    - options: [ "Deberíamos hacer un asado.", "Deberíamos hacemos un asado.", "Debíamos hecho un asado." ]
+      de: "Wir sollten ein Grillfest machen."
+      why: "Nach *deberíamos* steht die Grundform."
+    - { es: "Perfecto. ¿Y cuál es su color favorito? Compraré globos.", de: "Perfekt. Und was ist ihre Lieblingsfarbe? Ich werde Luftballons kaufen." }
+    - options: [ "El azul. ¿Cuántas velas necesitamos?", "El azul. ¿Cuántos velas necesitamos?", "El azul. ¿Cuál velas necesitamos?" ]
+      de: "Blau. Wie viele Kerzen brauchen wir?"
+      why: "*Velas* sind weiblich, also *cuántas*."
+    - { es: "¡Setenta! Deberíamos llamar también a los bomberos.", de: "Siebzig! Wir sollten auch die Feuerwehr anrufen." }
+
+story:
+  title: "La fiesta de Carmen"
+  lines:
+    - { es: "Hoy Carmen cumple setenta años, y nadie la ha felicitado.", de: "Heute wird Carmen siebzig, und niemand hat ihr gratuliert." }
+    - { es: "Lucía, ¿qué día es hoy?", de: "Lucía, welcher Tag ist heute?", voice: carmen }
+    - { es: "Jueves, creo. Abuela, ¿podrías traer una botella de vino?", de: "Donnerstag, glaube ich. Oma, könntest du eine Flasche Wein holen?", voice: lucia }
+    - { es: "Carmen está un poco enfadada y camina entre las uvas.", de: "Carmen ist ein bisschen böse und geht zwischen den Trauben entlang." }
+    - { es: "Deberían recordarlo. ¡Yo nunca olvido un cumpleaños!", de: "Sie sollten daran denken. Ich vergesse nie einen Geburtstag!", voice: carmen }
+    - { es: "De repente empieza la música, y suben cien globos azules.", de: "Plötzlich fängt die Musik an, und hundert blaue Luftballons steigen auf." }
+    - { es: "¡Felicidades, Carmen! ¿Te gustaría bailar conmigo?", de: "Alles Gute, Carmen! Würdest du gern mit mir tanzen?", voice: javier }
+    - { es: "Me encantaría. Pero, Javier… ¡mi cumpleaños es mañana!", de: "Sehr gern. Aber Javier … mein Geburtstag ist morgen!", voice: carmen }
+  questions:
+    - { q: "Warum ist Carmen böse?", options: [ "Niemand hat ihr gratuliert.", "Der Wein ist schlecht.", "Es regnet." ] }
+    - { q: "Was soll sie holen?", options: [ "Eine Flasche Wein", "Luftballons", "Eine Torte" ] }
+    - { q: "Was ist am Ende die Überraschung?", options: [ "Der Geburtstag ist erst morgen.", "Javier hat das Geschenk vergessen.", "Carmen will nicht tanzen." ] }
+
+listening:
+  title: "Eine Einladung"
+  setting: "Lucía hat dir eine Sprachnachricht geschickt. Es geht um ein Fest."
+  figure: lucia
+  lines:
+    - { es: "¡Hola! Me gustaría invitarte a la boda de mi prima.", de: "Hallo! Ich würde dich gern zur Hochzeit meiner Cousine einladen.", voice: lucia }
+    - { es: "Es dentro de dos semanas, el sábado a las doce.", de: "Sie ist in zwei Wochen, am Samstag um zwölf.", voice: lucia }
+    - { es: "Será en el campo, así que deberías llevar zapatos cómodos.", de: "Sie wird auf dem Land sein, also solltest du bequeme Schuhe tragen.", voice: lucia }
+    - { es: "¿Podrías hacer las fotos? Las tuyas siempre son bonitas.", de: "Könntest du die Fotos machen? Deine sind immer schön.", voice: lucia }
+    - { es: "¿Y si vamos juntos en el coche de Javier?", de: "Wie wäre es, wenn wir zusammen in Javiers Auto fahren?", voice: lucia }
+    - { es: "Todavía no sé qué regalo comprar. ¿Tienes alguna idea?", de: "Ich weiß noch nicht, welches Geschenk ich kaufen soll. Hast du eine Idee?", voice: lucia }
+    - { es: "Yo les compraría una planta, pero mi prima tiene tres gatos.", de: "Ich würde ihnen eine Pflanze kaufen, aber meine Cousine hat drei Katzen.", voice: lucia }
+  gist: { q: "Worum geht es in der Nachricht?", options: [ "Um eine Einladung zur Hochzeit", "Um Lucías Geburtstag", "Um einen Autokauf" ] }
+  details:
+    - { q: "Welche Schuhe solltest du tragen?", options: [ "Bequeme", "Elegante", "Rote" ] }
+    - { q: "Worum bittet dich Lucía?", options: [ "Die Fotos zu machen", "Das Essen vorzubereiten", "Das Auto zu fahren" ] }
+    - { q: "Warum kauft sie wohl keine Pflanze?", options: [ "Wegen der Katzen", "Weil sie zu teuer ist", "Weil schon jemand eine schenkt" ] }
+  points:
+    - "Lucía lädt dich zur Hochzeit ihrer Cousine ein."
+    - "Sie ist in zwei Wochen, am Samstag um zwölf, auf dem Land."
+    - "Du solltest bequeme Schuhe tragen und die Fotos machen."
+    - "Sie schlägt vor, zusammen in Javiers Auto zu fahren."
+    - "Sie weiß noch nicht, was sie schenken soll."
+
+tell:
+  title: "Mein perfektes Fest"
+  task: "Beschreib, wie dein perfektes Fest aussehen würde."
+  voice: javier
+  cues:
+    - { de: "Wo würdest du feiern?", es: "Me gustaría celebrar en …" }
+    - { de: "Wen würdest du einladen, was gäbe es zu essen?", es: "Invitaría a …, comeríamos …" }
+    - { de: "Was würdet ihr machen?", es: "Bailaríamos …, habría …" }
+  lines:
+    - { es: "Me gustaría celebrar mi cumpleaños en la playa.", de: "Ich würde meinen Geburtstag gern am Strand feiern." }
+    - { es: "Invitaría a todos mis amigos y haríamos un asado.", de: "Ich würde alle meine Freunde einladen, und wir würden grillen." }
+    - { es: "Habría música toda la noche, y yo cantaría tres canciones.", de: "Es gäbe die ganze Nacht Musik, und ich würde drei Lieder singen." }
+
+reading:
+  title: "La botella vacía"
+  words:
+    - { id: la-bodega, es: "la bodega", de: "der Weinkeller" }
+    - { id: vacio, es: "vacío", de: "leer" }
+    - { id: el-corcho, es: "el corcho", de: "der Korken" }
+    - { id: la-etiqueta, es: "la etiqueta", de: "das Etikett" }
+    - { id: el-barril, es: "el barril", de: "das Fass" }
+    - { id: el-nieto, es: "el nieto", de: "der Enkel" }
+    - { id: la-cosecha, es: "la cosecha", de: "die Ernte" }
+    - { id: el-invitado, es: "el invitado", de: "der Gast" }
+    - { id: el-polvo, es: "el polvo", de: "der Staub" }
+    - { id: brindar, es: "brindar", de: "anstoßen" }
+  lines:
+    - { es: "En la bodega de don Luis hay barriles de cien años.", de: "Im Weinkeller von Don Luis liegen hundertjährige Fässer." }
+    - { es: "Los invitados quieren probar la mejor cosecha.", de: "Die Gäste möchten die beste Ernte probieren." }
+    - { es: "Don Luis trae una botella con mucho polvo y sin etiqueta.", de: "Don Luis bringt eine Flasche mit viel Staub und ohne Etikett." }
+    - { es: "¡Qué maravilla! ¿Podría abrirla yo?", de: "Wie wunderbar! Dürfte ich sie öffnen?", voice: javier }
+    - { es: "Javier saca el corcho, pero la botella está vacía.", de: "Javier zieht den Korken heraus, aber die Flasche ist leer." }
+    - { es: "Dentro solo hay un papel: Lo siento, abuelo. Estaba riquísimo.", de: "Darin ist nur ein Zettel: Tut mir leid, Opa. Er war superlecker." }
+    - { es: "Don Luis mira a su nieto, que ya tiene cuarenta años.", de: "Don Luis sieht seinen Enkel an, der schon vierzig ist." }
+    - { es: "¿Y si brindamos con agua?", de: "Wie wäre es, wenn wir mit Wasser anstoßen?", voice: mateo }
+  questions:
+    - { q: "Wie sieht die Flasche aus?", options: [ "Staubig und ohne Etikett", "Neu und bunt", "Klein und rot" ] }
+    - { q: "Was ist in der Flasche?", options: [ "Ein Zettel", "Wein", "Staub" ] }
+    - { q: "Wer hat den Wein getrunken?", options: [ "Der Enkel", "Javier", "Die Gäste" ] }
+
+literal:
+  dialog:
+    - "Carmen nicht weiß nichts. Könntest helfen-mir mit der Feier?"
+    - "Klar! Und wenn sie wir-feiern draußen?"
+    - "Gute Idee. Mir würde-gefallen singen ein Lied für sie."
+    - "Hm. Ich in deinem Platz würde-rufen zu einer Band."
+    - "So schlecht ich-singe? Gut. Welches Essen wir-bereiten-vor?"
+    - "Wir-sollten machen ein Grillfest."
+    - "Perfekt. Und welche ist ihre Farbe Lieblings-? Ich-werde-kaufen Ballons."
+    - "Das Blau. Wie-viele Kerzen wir-brauchen?"
+    - "Siebzig! Wir-sollten rufen auch zu den Feuerwehrleuten."
+  story:
+    - "Heute Carmen erfüllt siebzig Jahre, und niemand sie hat beglückwünscht."
+    - "Lucía, welcher Tag ist heute?"
+    - "Donnerstag, ich-glaube. Oma, könntest bringen eine Flasche von Wein?"
+    - "Carmen ist ein bisschen böse und geht zwischen den Trauben."
+    - "Sie-sollten erinnern-es. Ich nie vergesse einen Geburtstag!"
+    - "Von plötzlich beginnt die Musik, und steigen hundert Ballons blau."
+    - "Glückwünsche, Carmen! Dir würde-gefallen tanzen mit-mir?"
+    - "Mir würde-sehr-gefallen. Aber, Javier… mein Geburtstag ist morgen!"
+  listening:
+    - "Hallo! Mir würde-gefallen einladen-dich zu der Hochzeit von meiner Cousine."
+    - "Sie-ist innerhalb von zwei Wochen, den Samstag um die zwölf."
+    - "Sie-wird-sein auf dem Land, so dass du-solltest tragen Schuhe bequem."
+    - "Könntest machen die Fotos? Die deinen immer sind schön."
+    - "Und wenn wir-fahren zusammen in dem Auto von Javier?"
+    - "Noch nicht ich-weiß welches Geschenk kaufen. Hast irgendeine Idee?"
+    - "Ich ihnen würde-kaufen eine Pflanze, aber meine Cousine hat drei Katzen."
+  reading:
+    - "In dem Weinkeller von Don Luis es-gibt Fässer von hundert Jahren."
+    - "Die Gäste wollen probieren die beste Ernte."
+    - "Don Luis bringt eine Flasche mit viel Staub und ohne Etikett."
+    - "Welches Wunder! Könnte öffnen-sie ich?"
+    - "Javier zieht-heraus den Korken, aber die Flasche ist leer."
+    - "Drinnen nur es-gibt ein Papier: Es ich-bedaure, Opa. Er-war superlecker."
+    - "Don Luis schaut zu seinem Enkel, der schon hat vierzig Jahre."
+    - "Und wenn wir-anstoßen mit Wasser?"

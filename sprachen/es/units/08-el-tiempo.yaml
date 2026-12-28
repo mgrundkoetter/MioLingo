@@ -29,7 +29,7 @@ lessons:
     sentences:
       - { id: s01, es: "Hoy hace mucho calor.", de: "Heute ist es sehr warm.", alt: [ "Hace mucho calor hoy.", "Hoy hace muchísimo calor." ], gap: [ "hace", "es", "está" ], why: "Beim Wetter sagt man *hace*.", rule: wetter }
       - { id: s02, es: "Tengo frío.", de: "Mir ist kalt.", alt: [ "Yo tengo frío." ], gap: [ "Tengo", "Hago", "Estoy" ], why: "Menschen „haben“ Kälte, also *tengo*.", rule: wetter }
-      - { id: s03, es: "En Lima hay mucha niebla.", de: "In Lima ist es oft sehr neblig.", alt: [ "Hay mucha niebla en Lima." ], gap: [ "hay", "hace", "es" ], why: "Nebel steht mit *hay*.", rule: wetter }
+      - { id: s03, es: "En Lima hay mucha niebla.", de: "In Lima ist es sehr neblig.", alt: [ "Hay mucha niebla en Lima." ], gap: [ "hay", "hace", "es" ], why: "Nebel steht mit *hay*.", rule: wetter }
       - { id: s04, es: "¿Qué tiempo hace en Sevilla?", de: "Wie ist das Wetter in Sevilla?", alt: [ "¿En Sevilla qué tiempo hace?", "¿Cómo está el tiempo en Sevilla?" ], gap: [ "hace", "está", "hay" ], why: "Nach dem Wetter fragst du mit *¿Qué tiempo hace?*", rule: wetter }
       - { id: s05, es: "Hoy ha llovido mucho.", de: "Heute hat es viel geregnet.", alt: [ "Ha llovido mucho hoy.", "Hoy llovió mucho." ], gap: [ "llovido", "llover", "llueve" ], why: "Nach *ha* steht das Partizip: *llovido*.", rule: perfekt }
       - { id: s06, es: "El viento es más fuerte que ayer.", de: "Der Wind ist stärker als gestern.", alt: [ "Hoy el viento es más fuerte que ayer.", "Hace más viento que ayer." ], gap: [ "que", "como", "de" ], why: "Nach *más* heißt „als“ *que*.", rule: vergleich }
@@ -66,7 +66,7 @@ lessons:
       id: datum
       title: "Tage, Monate, Jahreszeiten"
       text:
-        - "Das Datum hat einfache Zahlen und zweimal Platz für *de*: *el tres de mayo de 2020*. Nur für „der Erste“ sagt man auch *el primero*."
+        - "Beim Datum nimmst du einfache Zahlen, dazwischen steht *de*: *el tres de mayo de 2020*. Nur für „der Erste“ sagt man auch *el primero*."
         - "Monate und Jahreszeiten stehen mit *en*: *en enero*, *en verano*. Tage stehen mit *el*: *el tres de mayo*, „am dritten Mai“."
       examples:
         - { es: "enero, febrero, marzo", de: "Januar, Februar, März" }
@@ -117,10 +117,10 @@ lessons:
     sentences:
       - { id: s19, es: "La tienda está abierta hasta las ocho.", de: "Das Geschäft ist bis acht Uhr geöffnet.", alt: [ "La tienda abre hasta las ocho.", "Hasta las ocho está abierta la tienda." ], gap: [ "hasta", "desde", "para" ], why: "„Bis“ heißt *hasta*.", rule: desde-hasta }
       - { id: s20, es: "El museo está cerrado los lunes.", de: "Das Museum ist montags geschlossen.", alt: [ "Los lunes el museo está cerrado.", "Los lunes está cerrado el museo.", "El museo cierra los lunes." ], gap: [ "los", "el", "en" ], why: "„Montags“ heißt *los lunes*, denn es ist jeden Montag so.", rule: desde-hasta }
-      - { id: s21, es: "Trabajo desde las nueve hasta las dos.", de: "Ich arbeite von neun bis zwei Uhr.", alt: [ "Trabajo de nueve a dos.", "Yo trabajo desde las nueve hasta las dos.", "Yo trabajo de nueve a dos." ], gap: [ "desde", "hasta", "a" ], why: "„Von … an“ heißt *desde*.", rule: desde-hasta }
+      - { id: s21, es: "Trabajo desde las nueve hasta las dos.", de: "Ich arbeite von neun bis zwei Uhr.", alt: [ "Trabajo de nueve a dos.", "Trabajo de las nueve a las dos.", "Yo trabajo desde las nueve hasta las dos.", "Yo trabajo de nueve a dos." ], gap: [ "desde", "hasta", "a" ], why: "„Von … an“ heißt *desde*.", rule: desde-hasta }
       - { id: s22, es: "Nos quedamos hasta el viernes.", de: "Wir bleiben bis Freitag.", alt: [ "Nosotros nos quedamos hasta el viernes.", "Nosotras nos quedamos hasta el viernes." ], gap: [ "hasta", "desde", "por" ], why: "„Bis“ heißt *hasta*.", rule: desde-hasta }
       - { id: s23, es: "Ha llovido toda la mañana.", de: "Es hat den ganzen Vormittag geregnet.", alt: [ "Toda la mañana ha llovido.", "Llovió toda la mañana.", "Ha estado lloviendo toda la mañana." ], gap: [ "Ha", "Es", "Está" ], why: "Bei „hat geregnet“ steht *haber*.", rule: perfekt }
-      - { id: s24, es: "El hotel está abierto desde marzo.", de: "Das Hotel ist ab März geöffnet.", alt: [ "El hotel abre desde marzo.", "Desde marzo está abierto el hotel.", "Desde marzo el hotel está abierto.", "El hotel está abierto a partir de marzo." ], gap: [ "desde", "hasta", "el" ], why: "„Ab“ heißt *desde*.", rule: desde-hasta }
+      - { id: s24, es: "El hotel está abierto desde marzo hasta octubre.", de: "Das Hotel ist von März bis Oktober geöffnet.", alt: [ "El hotel está abierto de marzo a octubre.", "El hotel abre desde marzo hasta octubre.", "El hotel abre de marzo a octubre.", "Desde marzo hasta octubre está abierto el hotel.", "Desde marzo hasta octubre el hotel está abierto.", "De marzo a octubre está abierto el hotel.", "De marzo a octubre el hotel está abierto." ], gap: [ "desde", "en", "el" ], why: "„Von … bis“ heißt *desde … hasta*.", rule: desde-hasta }
   - rule:
       id: acabar-de
       title: "Gerade eben: acabo de llegar"
@@ -174,7 +174,7 @@ dialog:
     - { es: "Está corriendo por el hotel. ¡Dice que tiene frío!", de: "Er rennt durchs Hotel. Er sagt, dass ihm kalt ist!" }
     - options: [ "¿Hasta cuándo os quedáis allí?", "¿Desde cuándo os quedáis allí?", "¿Hasta cuándo se queda aquí?" ]
       de: "Bis wann bleibt ihr dort?"
-      why: "„Bis“ heißt *hasta*, und „ihr“ bleibt *os*."
+      why: "„Bis“ heißt *hasta*, und zu „ihr“ gehört *os*."
     - { es: "Hasta el viernes. ¡Pero Mateo quiere su chaqueta hoy!", de: "Bis Freitag. Aber Mateo will seine Jacke heute zurück!" }
 
 story:
@@ -261,7 +261,7 @@ reading:
 literal:
   dialog:
     - "Hallo! Was bist machend?"
-    - "Ich-komme von frühstücken."
+    - "Ich-ende von frühstücken."
     - "Wie gut! Ich bin in der Wüste. Welches Wetter macht in Sevilla?"
     - "Es-macht viel Wärme, es-ist Sommer."
     - "Klar. Hier es-ist Winter! Durch die Nacht es-macht viel Kälte."

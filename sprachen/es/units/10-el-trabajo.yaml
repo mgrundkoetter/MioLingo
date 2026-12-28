@@ -28,7 +28,7 @@ lessons:
       - { id: el-companero, es: "el compañero", de: "der Kollege" }
     sentences:
       - { id: s01, es: "No sé dónde está la oficina.", de: "Ich weiß nicht, wo das Büro ist.", alt: [ "No sé dónde queda la oficina.", "Yo no sé dónde está la oficina.", "Yo no sé dónde queda la oficina." ], gap: [ "sé", "conozco", "sabe" ], why: "Du weißt etwas nicht, also *saber*.", rule: saber-conocer }
-      - { id: s02, es: "¿Conoces al jefe de Lucía?", de: "Kennst du Lucías Chef?", alt: [ "¿Conoces tú al jefe de Lucía?", "¿Tú conoces al jefe de Lucía?", "¿Tú conoces tú al jefe de Lucía?" ], gap: [ "Conoces", "Sabes", "Conoce" ], why: "Menschen kennt man, also *conocer*.", rule: saber-conocer }
+      - { id: s02, es: "¿Conoces al jefe de Lucía?", de: "Kennst du Lucías Chef?", alt: [ "¿Conoces tú al jefe de Lucía?", "¿Tú conoces al jefe de Lucía?" ], gap: [ "Conoces", "Sabes", "Conoce" ], why: "Menschen kennt man, also *conocer*.", rule: saber-conocer }
       - { id: s03, es: "Mis compañeros saben inglés.", de: "Meine Kollegen können Englisch.", alt: [ "Mis compañeros hablan inglés." ], gap: [ "saben", "conocen", "sabes" ], why: "Eine Sprache hat man gelernt, also *saber*.", rule: saber-conocer }
       - { id: s04, es: "Conozco bien esta empresa.", de: "Ich kenne diese Firma gut.", alt: [ "Yo conozco bien esta empresa.", "Conozco esta empresa bien." ], gap: [ "Conozco", "Sé", "Conoce" ], why: "Eine Firma kennt man, also *conozco*.", rule: saber-conocer }
       - { id: s05, es: "Mateo no sabe nadar.", de: "Mateo kann nicht schwimmen.", gap: [ "sabe", "conoce", "puedo" ], why: "Schwimmen hat man gelernt oder nicht, also *saber*.", rule: saber-conocer }
@@ -225,7 +225,7 @@ tell:
   lines:
     - { es: "Trabajo en un museo que está en el centro.", de: "Ich arbeite in einem Museum, das im Zentrum liegt." }
     - { es: "Me gusta mi trabajo, porque conozco a mucha gente.", de: "Ich mag meine Arbeit, weil ich viele Leute kennenlerne." }
-    - { es: "Aunque a veces tengo demasiadas reuniones, mis compañeros son muy buenos.", de: "Obwohl ich manchmal zu viele Besprechungen habe, sind meine Kollegen sehr nett." }
+    - { es: "Aunque a veces tengo demasiadas reuniones, mis compañeros son muy simpáticos.", de: "Obwohl ich manchmal zu viele Besprechungen habe, sind meine Kollegen sehr nett." }
 
 reading:
   title: "El primer día de Javier"
@@ -244,7 +244,7 @@ reading:
     - { es: "Javier ha encontrado un trabajo en Cusco.", de: "Javier hat in Cusco eine Arbeit gefunden." }
     - { es: "Es guía para turistas, aunque no conoce la ciudad.", de: "Er ist Reiseführer für Touristen, obwohl er die Stadt nicht kennt." }
     - { es: "El sueldo es bajo, pero le dan un traje y una corbata.", de: "Das Gehalt ist niedrig, aber er bekommt einen Anzug und eine Krawatte." }
-    - { es: "Hoy lleva un grupo de diez personas y un folleto.", de: "Heute führt er eine Gruppe von zehn Personen und hat einen Prospekt dabei." }
+    - { es: "Hoy va con un grupo de diez personas y lleva un folleto.", de: "Heute ist er mit einer Gruppe von zehn Personen unterwegs und hat einen Prospekt dabei." }
     - { es: "En una calle hay una llama que no quiere moverse.", de: "In einer Straße steht ein Lama, das sich nicht bewegen will." }
     - { es: "No es peligrosa. Solo quiere mi folleto.", de: "Es ist nicht gefährlich. Es will nur meinen Prospekt.", voice: javier }
     - { es: "La llama se come el folleto y después un pasaporte.", de: "Das Lama frisst den Prospekt und danach einen Pass." }
@@ -290,7 +290,7 @@ literal:
     - "Javier hat gefunden eine Arbeit in Cusco."
     - "Er-ist Führer für Touristen, obwohl nicht er-kennt die Stadt."
     - "Das Gehalt ist niedrig, aber ihm sie-geben einen Anzug und eine Krawatte."
-    - "Heute er-führt eine Gruppe von zehn Personen und einen Prospekt."
+    - "Heute er-geht mit einer Gruppe von zehn Personen und trägt einen Prospekt."
     - "In einer Straße es-gibt ein Lama das nicht will bewegen-sich."
     - "Nicht sie-ist gefährlich. Nur sie-will meinen Prospekt."
     - "Das Lama sich frisst den Prospekt und danach einen Pass."

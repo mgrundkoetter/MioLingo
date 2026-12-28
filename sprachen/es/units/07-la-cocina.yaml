@@ -29,7 +29,7 @@ lessons:
       - { id: el-curso, es: "el curso", de: "der Kurs" }
       - { id: el-restaurante, es: "el restaurante", de: "das Restaurant" }
     sentences:
-      - { id: s01, es: "Hoy he comprado arroz.", de: "Heute habe ich Reis gekauft.", alt: [ "He comprado arroz hoy.", "Hoy yo he comprado arroz.", "Hoy compré arroz.", "Yo hoy he comprado arroz.", "Yo he comprado arroz hoy.", "Yo hoy yo he comprado arroz.", "Yo hoy compré arroz." ], gap: [ "comprado", "comprar", "compro" ], why: "Nach *he* steht das Partizip. Bei -ar endet es auf *-ado*.", rule: perfekt }
+      - { id: s01, es: "Hoy he comprado arroz.", de: "Heute habe ich Reis gekauft.", alt: [ "He comprado arroz hoy.", "Hoy yo he comprado arroz.", "Hoy compré arroz.", "Yo hoy he comprado arroz.", "Yo he comprado arroz hoy.", "Yo hoy compré arroz." ], gap: [ "comprado", "comprar", "compro" ], why: "Nach *he* steht das Partizip. Bei -ar endet es auf *-ado*.", rule: perfekt }
       - { id: s02, es: "¿Has probado el pescado?", de: "Hast du den Fisch probiert?", alt: [ "¿Probaste el pescado?", "¿Tú has probado el pescado?", "¿Tú probaste el pescado?" ], gap: [ "Has", "Ha", "He" ], why: "„Du hast“ heißt hier *has*.", rule: perfekt }
       - { id: s03, es: "Mateo ha salido del restaurante.", de: "Mateo ist aus dem Restaurant gegangen.", alt: [ "Mateo salió del restaurante.", "Mateo se ha ido del restaurante." ], gap: [ "ha", "es", "está" ], why: "Auch bei „ist gegangen“ steht im Spanischen *haber*.", rule: perfekt }
       - { id: s04, es: "Hemos comido demasiado.", de: "Wir haben zu viel gegessen.", alt: [ "Comimos demasiado.", "Nosotros hemos comido demasiado.", "Nosotras hemos comido demasiado.", "Nosotros comimos demasiado.", "Nosotras comimos demasiado." ], gap: [ "comido", "comida", "comidos" ], why: "Das Partizip bleibt immer gleich, hier *comido*.", rule: perfekt }
@@ -71,7 +71,7 @@ lessons:
       title: "Schon und noch nicht: ya, todavía no"
       text:
         - "*Ya* heißt „schon“: *Ya he comido.* In einer Frage klingt es wie „schon einmal“ oder „schon fertig“."
-        - "„Noch nicht“ heißt *todavía no*. Beide Wörter stehen vor *haber* oder ganz am Ende, aber nie zwischen den beiden Verben."
+        - "„Noch nicht“ heißt *todavía no*. Beide Wörter stehen vor *haber* oder hinter dem Partizip, aber nie zwischen den beiden Verben."
       examples:
         - { es: "Ya he comido.", de: "Ich habe schon gegessen." }
         - { es: "Todavía no he comido.", de: "Ich habe noch nicht gegessen." }
@@ -119,7 +119,7 @@ lessons:
     sentences:
       - { id: s19, es: "Le doy el cuchillo a Carmen.", de: "Ich gebe Carmen das Messer.", alt: [ "Le doy a Carmen el cuchillo.", "A Carmen le doy el cuchillo.", "Yo le doy el cuchillo a Carmen.", "Yo le doy a Carmen el cuchillo.", "Yo a Carmen le doy el cuchillo." ], gap: [ "Le", "La", "Les" ], why: "Carmen ist eine Person, und du gibst ihr etwas, also *le*.", rule: le-les }
       - { id: s20, es: "¿Le has preguntado al camarero?", de: "Hast du den Kellner gefragt?", alt: [ "¿Has preguntado al camarero?", "¿Le preguntaste al camarero?" ], gap: [ "Le", "Les", "Lo" ], why: "*Preguntar* steht mit „ihm“, also *le*.", rule: le-les }
-      - { id: s21, es: "Mateo les explica la receta a sus amigos.", de: "Mateo erklärt seinen Freunden das Rezept.", alt: [ "Mateo les explica a sus amigos la receta.", "Mateo explica la receta a sus amigos.", "A sus amigos Mateo les explica la receta.", "Mateo le explica la receta a sus amigos." ], gap: [ "les", "los", "se" ], why: "Es sind mehrere Freunde, und er erklärt „ihnen“ etwas, also *les*.", rule: le-les }
+      - { id: s21, es: "Mateo les explica la receta a sus amigos.", de: "Mateo erklärt seinen Freunden das Rezept.", alt: [ "Mateo les explica a sus amigos la receta.", "Mateo explica la receta a sus amigos.", "A sus amigos Mateo les explica la receta." ], gap: [ "les", "los", "se" ], why: "Es sind mehrere Freunde, und er erklärt „ihnen“ etwas, also *les*.", rule: le-les }
       - { id: s22, es: "Le he dado un consejo.", de: "Ich habe ihm einen Rat gegeben.", alt: [ "Le di un consejo.", "Le he dado un consejo a él.", "Yo le he dado un consejo.", "Yo le di un consejo.", "Yo le he dado un consejo a él." ], gap: [ "dado", "da", "doy" ], why: "Nach *he* steht das Partizip: *dado*.", rule: perfekt }
       - { id: s23, es: "Mi abuela me ha dado su receta.", de: "Meine Großmutter hat mir ihr Rezept gegeben.", alt: [ "Mi abuela me dio su receta.", "Me ha dado su receta mi abuela." ], gap: [ "ha", "he", "has" ], why: "Die Großmutter ist eine „sie“, also *ha*.", rule: perfekt }
       - { id: s24, es: "¿Este cuchillo? Lo necesito.", de: "Dieses Messer? Ich brauche es.", alt: [ "¿Este cuchillo? Yo lo necesito." ], gap: [ "Lo", "Le", "La" ], why: "Du brauchst das Messer selbst, nicht „ihm“ etwas. *Cuchillo* ist männlich, also *lo*.", rule: lo-la }
@@ -147,7 +147,7 @@ lessons:
       - { id: asi, es: "así", de: "so" }
     sentences:
       - { id: s25, es: "En Lima se come mucho pescado.", de: "In Lima isst man viel Fisch.", alt: [ "Se come mucho pescado en Lima.", "En Lima comen mucho pescado." ], gap: [ "se", "le", "me" ], why: "„Man“ heißt *se*.", rule: se-man }
-      - { id: s26, es: "Se necesitan tres limones.", de: "Man braucht drei Zitronen.", alt: [ "Hacen falta tres limones.", "Se necesita tres limones." ], gap: [ "necesitan", "necesito", "necesitas" ], why: "Es sind drei Zitronen, also Mehrzahl: *necesitan*.", rule: se-man }
+      - { id: s26, es: "Se necesitan tres limones.", de: "Man braucht drei Zitronen.", alt: [ "Hacen falta tres limones." ], gap: [ "necesitan", "necesito", "necesitas" ], why: "Es sind drei Zitronen, also Mehrzahl: *necesitan*.", rule: se-man }
       - { id: s27, es: "¿Cómo se dice esto en español?", de: "Wie sagt man das auf Spanisch?", alt: [ "¿Esto cómo se dice en español?", "¿Cómo se dice eso en español?" ], gap: [ "dice", "dicho", "decir" ], why: "„Man sagt“ heißt *se dice*.", rule: se-man }
       - { id: s28, es: "Normalmente se come con tenedor.", de: "Normalerweise isst man es mit der Gabel.", alt: [ "Se come normalmente con tenedor.", "Normalmente se come con un tenedor.", "Normalmente se come con el tenedor.", "Normalmente lo comemos con tenedor." ], gap: [ "se", "te", "le" ], why: "„Man“ heißt *se*.", rule: se-man }
       - { id: s29, es: "El pescado no está crudo.", de: "Der Fisch ist nicht roh.", gap: [ "está", "es", "hay" ], why: "Roh oder gar ist ein Zustand, also *estar*.", rule: ser-estar }
@@ -174,7 +174,7 @@ dialog:
     - options: [ "No, todavía no lo he probado.", "No, ya lo he probado.", "No, nunca lo he puesto." ]
       de: "Nein, ich habe ihn noch nicht probiert."
       why: "„Noch nicht“ heißt *todavía no*."
-    - { es: "Pues hoy es el día. ¿Le has dado una cuchara a Javier?", de: "Dann ist heute der Tag. Hast du Javier einen Löffel gegeben?" }
+    - { es: "Pues hoy es el día. ¿Le has dado una cuchara a Javier?", de: "Dann ist es heute so weit. Hast du Javier einen Löffel gegeben?" }
     - options: [ "Sí, y ya ha comido la mitad.", "Sí, y ya ha roto la mitad del horno.", "Sí, y todavía ha comido la mitad." ]
       de: "Ja, und er hat schon die Hälfte gegessen."
       why: "„Schon“ heißt *ya*."

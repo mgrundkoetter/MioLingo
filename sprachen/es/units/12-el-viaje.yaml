@@ -30,7 +30,7 @@ lessons:
       - { id: de-repente, es: "de repente", de: "plötzlich" }
     sentences:
       - { id: s01, es: "Ayer tuve mucha suerte.", de: "Gestern hatte ich viel Glück.", alt: [ "Tuve mucha suerte ayer.", "Ayer yo tuve mucha suerte." ], gap: [ "tuve", "tuvo", "tengo" ], why: "„Ich hatte“ heißt *tuve*.", rule: unregelmaessig-2 }
-      - { id: s02, es: "Mateo no pudo dormir.", de: "Mateo konnte nicht schlafen.", gap: [ "pudo", "pude", "podió" ], why: "„Er konnte“ heißt *pudo*, ohne Akzent.", rule: unregelmaessig-2 }
+      - { id: s02, es: "Mateo no pudo dormir.", de: "Mateo konnte nicht schlafen.", alt: [ "Mateo no ha podido dormir." ], gap: [ "pudo", "pude", "podió" ], why: "„Er konnte“ heißt *pudo*, ohne Akzent.", rule: unregelmaessig-2 }
       - { id: s03, es: "¿Qué dijo el guía?", de: "Was hat der Reiseführer gesagt?", alt: [ "¿Qué ha dicho el guía?", "¿El guía qué dijo?" ], gap: [ "dijo", "dije", "dició" ], why: "„Er hat gesagt“ heißt *dijo*.", rule: unregelmaessig-2 }
       - { id: s04, es: "De repente vino un perro.", de: "Plötzlich kam ein Hund.", alt: [ "Un perro vino de repente.", "Vino un perro de repente.", "De repente llegó un perro." ], gap: [ "vino", "vine", "viene" ], why: "„Er kam“ heißt *vino*.", rule: unregelmaessig-2 }
       - { id: s05, es: "Nos perdimos en la montaña.", de: "Wir haben uns in den Bergen verlaufen.", alt: [ "En la montaña nos perdimos.", "Nos hemos perdido en la montaña.", "Nos perdimos en las montañas." ], gap: [ "Nos", "Os", "Se" ], why: "„Uns“ heißt *nos*.", rule: reflexiv }
@@ -90,7 +90,7 @@ lessons:
       - { id: s13, es: "Es la montaña más alta de Perú.", de: "Das ist der höchste Berg von Peru.", alt: [ "Es la montaña más alta del Perú.", "Esta es la montaña más alta de Perú." ], gap: [ "más", "muy", "tan" ], why: "„Am höchsten“ heißt mit Artikel *más alta*.", rule: superlativ }
       - { id: s14, es: "Esta es la mejor vista del viaje.", de: "Das ist die beste Aussicht der Reise.", alt: [ "Es la mejor vista del viaje." ], gap: [ "mejor", "más", "bien" ], why: "„Die beste“ heißt *la mejor*, ohne *más*.", rule: superlativ }
       - { id: s15, es: "Tomamos el camino más corto.", de: "Wir haben den kürzesten Weg genommen.", alt: [ "Hemos tomado el camino más corto.", "Cogimos el camino más corto.", "Hemos cogido el camino más corto.", "Nosotros tomamos el camino más corto.", "Nosotras tomamos el camino más corto.", "Nosotros hemos tomado el camino más corto.", "Nosotras hemos tomado el camino más corto.", "Nosotros cogimos el camino más corto.", "Nosotras cogimos el camino más corto.", "Nosotros hemos cogido el camino más corto.", "Nosotras hemos cogido el camino más corto." ], gap: [ "corto", "corta", "cortos" ], why: "*Camino* ist männlich, also *corto*.", rule: adjektive }
-      - { id: s16, es: "El pueblo más bonito está cerca del lago.", de: "Das schönste Dorf liegt in der Nähe des Sees.", alt: [ "El pueblo más bonito está al lado del lago." ], gap: [ "del", "\"de la\"", "al" ], why: "*Lago* ist männlich. Aus *de* und *el* wird *del*.", rule: ortsangaben }
+      - { id: s16, es: "El pueblo más bonito está cerca del lago.", de: "Das schönste Dorf liegt in der Nähe des Sees.", gap: [ "del", "de la", "al" ], why: "*Lago* ist männlich. Aus *de* und *el* wird *del*.", rule: ortsangaben }
       - { id: s17, es: "Fue el peor día de mi vida.", de: "Das war der schlimmste Tag meines Lebens.", alt: [ "Ha sido el peor día de mi vida." ], gap: [ "peor", "malo", "mal" ], why: "„Der schlimmste“ heißt *el peor*.", rule: superlativ }
       - { id: s18, es: "La cocina peruana me gusta mucho.", de: "Die peruanische Küche mag ich sehr.", alt: [ "Me gusta mucho la cocina peruana." ], gap: [ "gusta", "gustan", "gusto" ], why: "*Cocina* ist Einzahl, also *gusta*.", rule: gustar }
   - rule:
@@ -116,7 +116,7 @@ lessons:
       - { id: la-bici, es: "la bici", de: "das Rad" }
       - { id: el-aeropuerto, es: "el aeropuerto", de: "der Flughafen" }
     sentences:
-      - { id: s19, es: "Carmen está cansadísima.", de: "Carmen ist todmüde.", alt: [ "Carmen está muy cansada.", "Carmen está cansada cansada.", "Carmen está agotada." ], gap: [ "está", "es", "ha" ], why: "Müde ist sie gerade, also *estar*.", rule: ser-estar }
+      - { id: s19, es: "Carmen está cansadísima.", de: "Carmen ist todmüde.", alt: [ "Carmen está muy cansada.", "Carmen está agotada." ], gap: [ "está", "es", "ha" ], why: "Müde ist sie gerade, also *estar*.", rule: ser-estar }
       - { id: s20, es: "Este postre está riquísimo.", de: "Dieser Nachtisch ist superlecker.", alt: [ "Este postre está muy rico.", "Este postre está buenísimo." ], gap: [ "riquísimo", "riquísima", "riquísimos" ], why: "*Postre* ist männlich, also *-ísimo*.", rule: isimo }
       - { id: s21, es: "El paisaje es bonitísimo.", de: "Die Landschaft ist wunderschön.", alt: [ "El paisaje es precioso.", "El paisaje es muy bonito." ], gap: [ "bonitísimo", "bonitísima", "bonitísimos" ], why: "*Paisaje* ist im Spanischen männlich, also *-ísimo*.", rule: isimo }
       - { id: s22, es: "Hemos alquilado dos bicis.", de: "Wir haben zwei Räder gemietet.", alt: [ "Alquilamos dos bicis.", "Hemos alquilado dos bicicletas.", "Nosotros hemos alquilado dos bicis.", "Nosotras hemos alquilado dos bicis.", "Nosotros alquilamos dos bicis.", "Nosotras alquilamos dos bicis.", "Nosotros hemos alquilado dos bicicletas.", "Nosotras hemos alquilado dos bicicletas." ], gap: [ "alquilado", "alquilando", "alquilar" ], why: "Nach *hemos* steht das Partizip.", rule: perfekt }
@@ -145,10 +145,10 @@ lessons:
       - { id: el-recuerdo, es: "el recuerdo", de: "das Andenken, die Erinnerung" }
       - { id: la-frontera, es: "la frontera", de: "die Grenze" }
     sentences:
-      - { id: s25, es: "¿Tienes alguna idea?", de: "Hast du irgendeine Idee?", alt: [ "¿Se te ocurre algo?", "¿Tienes una idea?", "¿Tú tienes alguna idea?", "¿Tú se te ocurre algo?", "¿Tú tienes una idea?" ], gap: [ "alguna", "algún", "algunos" ], why: "*Idea* ist weiblich, also *alguna*.", rule: alguno-ninguno }
+      - { id: s25, es: "¿Tienes alguna idea?", de: "Hast du irgendeine Idee?", alt: [ "¿Se te ocurre algo?", "¿Tienes una idea?", "¿Tú tienes alguna idea?", "¿A ti se te ocurre algo?", "¿Tú tienes una idea?" ], gap: [ "alguna", "algún", "algunos" ], why: "*Idea* ist weiblich, also *alguna*.", rule: alguno-ninguno }
       - { id: s26, es: "No tenemos ningún problema.", de: "Wir haben kein einziges Problem.", alt: [ "Nosotros no tenemos ningún problema.", "Nosotras no tenemos ningún problema." ], gap: [ "ningún", "ninguna", "ninguno" ], why: "Vor einem männlichen Wort heißt es *ningún*.", rule: alguno-ninguno }
-      - { id: s27, es: "Alguien ha llamado a la puerta.", de: "Jemand hat an die Tür geklopft.", alt: [ "Alguien llamó a la puerta.", "Han llamado a la puerta." ], gap: [ "Alguien", "Algo", "Alguna" ], why: "Es war ein Mensch, also *alguien*.", rule: alguno-ninguno }
-      - { id: s28, es: "Quiero comprar algo para mi madre.", de: "Ich will etwas für meine Mutter kaufen.", alt: [ "Quiero comprarle algo a mi madre.", "Yo quiero comprar algo para mi madre." ], gap: [ "algo", "alguien", "alguna" ], why: "Es ist ein Ding, also *algo*.", rule: alguno-ninguno }
+      - { id: s27, es: "Alguien ha llamado a la puerta.", de: "Jemand hat an die Tür geklopft.", alt: [ "Alguien llamó a la puerta.", "Han llamado a la puerta." ], gap: [ "Alguien", "Algo", "Algún" ], why: "Es war ein Mensch, also *alguien*.", rule: alguno-ninguno }
+      - { id: s28, es: "Quiero comprar algo para mi madre.", de: "Ich will etwas für meine Mutter kaufen.", alt: [ "Quiero comprarle algo a mi madre.", "Yo quiero comprar algo para mi madre." ], gap: [ "algo", "alguien", "algún" ], why: "Es ist ein Ding, also *algo*.", rule: alguno-ninguno }
       - { id: s29, es: "Estos recuerdos son de algunos amigos.", de: "Diese Andenken sind von einigen Freunden.", gap: [ "algunos", "alguno", "alguna" ], why: "Es sind mehrere Freunde, also *algunos*.", rule: alguno-ninguno }
       - { id: s30, es: "Cruzamos la frontera a pie.", de: "Wir haben die Grenze zu Fuß überquert.", alt: [ "Hemos cruzado la frontera a pie.", "A pie cruzamos la frontera.", "Nosotros cruzamos la frontera a pie.", "Nosotras cruzamos la frontera a pie.", "Nosotros hemos cruzado la frontera a pie.", "Nosotras hemos cruzado la frontera a pie.", "Nosotros a pie cruzamos la frontera.", "Nosotras a pie cruzamos la frontera." ], gap: [ "Cruzamos", "Cruzaron", "Cruzasteis" ], why: "„Wir“ hat bei -ar die Endung *-amos*.", rule: vergangenheit-ar }
 
@@ -161,7 +161,7 @@ dialog:
     - options: [ "Sí, ha sido el mejor día del viaje.", "Sí, ha sido el más bueno día del viaje.", "Sí, ha estado el mejor día del viaje." ]
       de: "Ja, das war der beste Tag der Reise."
       why: "„Der beste“ heißt *el mejor*, ohne *más*."
-    - { es: "¿A que la vista es increíble? ¿Subiste a la montaña?", de: "Die Aussicht ist unglaublich, oder? Bist du auf den Berg gestiegen?" }
+    - { es: "¿A que la vista es increíble? ¿Has subido a la montaña?", de: "Die Aussicht ist unglaublich, oder? Bist du auf den Berg gestiegen?" }
     - options: [ "No, hoy no hemos tenido tiempo.", "No, hoy no somos tenido tiempo.", "No, ayer no hemos tener tiempo." ]
       de: "Nein, heute hatten wir keine Zeit."
       why: "„Heute“ läuft noch, also *hemos tenido*."
@@ -189,7 +189,7 @@ story:
     - { es: "El tren salió, y Carmen se quedó en la estación.", de: "Der Zug fuhr ab, und Carmen blieb am Bahnhof." }
     - { es: "De repente alguien la llamó por teléfono.", de: "Plötzlich rief sie jemand an." }
     - { es: "Carmen, ¿dónde estás? ¡Yo estoy en el tren!", de: "Carmen, wo bist du? Ich bin im Zug!", voice: javier }
-    - { es: "¡Me has dicho siempre que tú llegas tarde!", de: "Du hast mir immer gesagt, dass du zu spät kommst!", voice: carmen }
+    - { es: "¡Pero tú siempre llegas tarde!", de: "Aber du kommst immer zu spät!", voice: carmen }
     - { es: "Sí, pero hoy he tenido una idea buenísima: dormir en el tren.", de: "Ja, aber heute hatte ich eine supergute Idee: im Zug schlafen.", voice: javier }
   questions:
     - { q: "Wann fährt der Zug?", options: [ "Um sechs", "Um halb sechs", "Um sieben" ] }
@@ -264,7 +264,7 @@ literal:
   dialog:
     - "Was so in Machu Picchu? Dir hat gefallen?"
     - "Ja, er-ist gewesen der beste Tag von-der Reise."
-    - "Zu dass die Aussicht ist unglaublich? Bestiegst zu dem Berg?"
+    - "Zu dass die Aussicht ist unglaublich? Bist gestiegen zu dem Berg?"
     - "Nein, heute nicht wir-haben gehabt Zeit."
     - "Ich ja bestieg gestern. Und mich ich-verlor."
     - "Und was machtest?"
@@ -280,8 +280,8 @@ literal:
     - "Carmen kam-an um die fünf und halb, aber Javier nicht kam."
     - "Der Zug fuhr-ab, und Carmen sich blieb an dem Bahnhof."
     - "Von plötzlich jemand sie rief durch Telefon."
-    - "Carmen, wo bist? Ich ich-bin in dem Zug!"
-    - "Mir hast gesagt immer dass du ankommst spät!"
+    - "Carmen, wo bist? Ich bin in dem Zug!"
+    - "Aber du immer ankommst spät!"
     - "Ja, aber heute ich-habe gehabt eine Idee supergut: schlafen in dem Zug."
   listening:
     - "Hallo, Schatz! Wir-kamen-an zu Sevilla es-macht zwei Tage."

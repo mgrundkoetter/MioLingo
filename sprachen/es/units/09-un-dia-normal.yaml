@@ -60,7 +60,7 @@ lessons:
       - { id: s08, es: "Después de comer leemos el periódico.", de: "Nach dem Essen lesen wir die Zeitung.", alt: [ "Leemos el periódico después de comer.", "Después de la comida leemos el periódico.", "Después de comer nosotros leemos el periódico.", "Leemos el periódico después de la comida." ], gap: [ "Después", "Antes", "Desde" ], why: "„Nach“ heißt *después de*.", rule: antes-despues }
       - { id: s09, es: "Me ducho antes de la cena.", de: "Ich dusche vor dem Abendessen.", alt: [ "Antes de la cena me ducho.", "Me ducho antes de cenar.", "Antes de cenar me ducho.", "Yo me ducho antes de la cena.", "Yo antes de la cena me ducho.", "Yo me ducho antes de cenar.", "Yo antes de cenar me ducho." ], gap: [ "antes", "después", "hasta" ], why: "„Vor“ heißt *antes de*.", rule: antes-despues }
       - { id: s10, es: "Me acuesto a las once.", de: "Ich gehe um elf Uhr ins Bett.", alt: [ "A las once me acuesto.", "Me voy a la cama a las once.", "Voy a la cama a las once.", "Yo me acuesto a las once.", "Yo a las once me acuesto.", "Yo me voy a la cama a las once.", "Yo voy a la cama a las once." ], gap: [ "acuesto", "acosto", "acuesta" ], why: "Aus o wird bei „ich“ ue: *me acuesto*.", rule: stammwechsel }
-      - { id: s11, es: "¿Qué haces después del trabajo?", de: "Was machst du nach der Arbeit?", alt: [ "¿Después del trabajo qué haces?", "¿Qué haces tú después del trabajo?", "¿Qué haces después de trabajar?" ], gap: [ "del", "\"de el\"", "\"de la\"" ], why: "Aus *de* und *el* wird *del*.", rule: ortsangaben }
+      - { id: s11, es: "¿Qué haces después del trabajo?", de: "Was machst du nach der Arbeit?", alt: [ "¿Después del trabajo qué haces?", "¿Qué haces tú después del trabajo?", "¿Qué haces después de trabajar?" ], gap: [ "del", "de el", "de la" ], why: "Aus *de* und *el* wird *del*.", rule: ortsangaben }
       - { id: s12, es: "Lucía se viste en el baño.", de: "Lucía zieht sich im Bad an.", alt: [ "Lucía se está vistiendo en el baño." ], gap: [ "se", "me", "le" ], why: "Lucía zieht „sich“ an, also *se*.", rule: reflexiv }
   - rule:
       id: todo-cada
@@ -106,7 +106,7 @@ lessons:
     discover:
       sentences: [ s20, s21 ]
       q: "„El mío“ und „la mía“: Was entscheidet über -o oder -a?"
-      options: [ "Das Ding, das man besitzt", "Der Mann oder die Frau, der es gehört", "Die Größe" ]
+      options: [ "Das Ding, das man besitzt", "Ob es einem Mann oder einer Frau gehört", "Die Größe" ]
     words:
       - { id: el-sofa, es: "el sofá", de: "das Sofa" }
       - { id: el-armario, es: "el armario", de: "der Schrank" }
@@ -154,7 +154,7 @@ dialog:
   setting: "Javier hat in Arequipa eine Wohnung gemietet. Du ziehst für eine Woche bei ihm ein."
   partner: javier
   turns:
-    - { es: "¡Bienvenido a casa! Esta habitación es la tuya.", de: "Willkommen zu Hause! Dieses Zimmer ist deins." }
+    - { es: "¡Hola, pasa! Esta habitación es la tuya.", de: "Hallo, komm rein! Dieses Zimmer ist deins." }
     - options: [ "¡Qué bien! ¿Y cuál es la tuya?", "¡Qué bien! ¿Y cuál es el tuyo?", "¡Qué bien! ¿Y cuál es la mía?" ]
       de: "Wie schön! Und welches ist deins?"
       why: "*Habitación* ist weiblich, also *la tuya*."
@@ -186,7 +186,7 @@ story:
     - { es: "Los vecinos salen a la escalera con sus móviles.", de: "Die Nachbarn kommen mit ihren Handys ins Treppenhaus." }
     - { es: "Una señora trae pan y un señor empieza a cantar.", de: "Eine Dame bringt Brot mit, und ein Herr fängt an zu singen." }
     - { es: "A las once vuelve la luz, pero nadie vuelve a casa.", de: "Um elf kommt das Licht zurück, aber niemand geht nach Hause." }
-    - { es: "¡Por favor, apagad la luz otra vez!", de: "Bitte macht das Licht wieder aus!", voice: carmen }
+    - { es: "Por favor, ¿podéis apagar la luz otra vez?", de: "Könnt ihr das Licht bitte wieder ausmachen?", voice: carmen }
   questions:
     - { q: "Was macht Carmen jeden Abend?", options: [ "Sie liest.", "Sie singt.", "Sie telefoniert." ] }
     - { q: "Wo treffen sich die Nachbarn?", options: [ "Im Treppenhaus", "Im Garten", "In der Bar" ] }
@@ -260,7 +260,7 @@ reading:
 
 literal:
   dialog:
-    - "Willkommen zu Haus! Dieses Zimmer ist das deine."
+    - "Hallo, komm-herein! Dieses Zimmer ist das deine."
     - "Wie gut! Und welches ist das deine?"
     - "Das kleine, an-der Seite von der Küche. Um welche Stunde dich erhebst?"
     - "Alle die Tage um die sieben."
@@ -279,7 +279,7 @@ literal:
     - "Die Nachbarn kommen-heraus zu der Treppe mit ihren Handys."
     - "Eine Dame bringt Brot und ein Herr beginnt zu singen."
     - "Um die elf kommt-zurück das Licht, aber niemand kommt-zurück zu Haus."
-    - "Für Gefallen, schaltet-aus das Licht anderes Mal!"
+    - "Für Gefallen, ihr-könnt ausschalten das Licht anderes Mal?"
   listening:
     - "Hallo! Ich-wohne in einer Wohnung klein mit einem Freund mein."
     - "Mich ich-erhebe jeden Tag um die sechs und mich ich-dusche."

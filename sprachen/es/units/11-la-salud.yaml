@@ -166,7 +166,7 @@ dialog:
     - options: [ "Es la altura. Siéntate y bebe agua.", "Es la altura. Te sientas y bebes agua.", "Es la altura. Siéntame y bebe agua." ]
       de: "Das ist die Höhe. Setz dich und trink Wasser."
       why: "Bei einer Aufforderung hängt *te* hinten am Verb."
-    - { es: "Hija, llevo una hora sentada.", de: "Kindchen, ich sitze schon seit einer Stunde." }
+    - { es: "Cariño, llevo una hora sentada.", de: "Schatz, ich sitze schon seit einer Stunde." }
     - options: [ "Entonces toma este té. Es bueno para el dolor.", "Entonces toma este té. Es bien para el dolor.", "Entonces tomas este té. Es buen para el dolor." ]
       de: "Dann trink diesen Tee. Er ist gut gegen die Schmerzen."
       why: "Der Tee ist ein Ding, also *bueno*."
@@ -202,7 +202,7 @@ listening:
     - { es: "También me duele la garganta, sobre todo por la noche.", de: "Mir tut auch der Hals weh, vor allem nachts.", voice: lucia }
     - { es: "He tomado una pastilla, pero no estoy mejor.", de: "Ich habe eine Tablette genommen, aber mir geht es nicht besser.", voice: lucia }
     - { es: "Hoy no puedo ir, porque estoy muy cansada.", de: "Heute kann ich nicht kommen, weil ich sehr müde bin.", voice: lucia }
-    - { es: "¿Tiene una cita mañana antes de las doce?", de: "Haben Sie morgen vor zwölf einen Termin?", voice: lucia }
+    - { es: "¿Tiene una cita libre mañana antes de las doce?", de: "Haben Sie morgen vor zwölf einen Termin frei?", voice: lucia }
     - { es: "Mi número es el seis, uno, dos, cuatro, cero, tres.", de: "Meine Nummer ist sechs, eins, zwei, vier, null, drei.", voice: lucia }
   gist: { q: "Was möchte Lucía?", options: [ "Einen Termin beim Arzt", "Neue Tabletten bestellen", "Einen Termin absagen" ] }
   details:
@@ -265,7 +265,7 @@ literal:
     - "Seit wann?"
     - "Seit diesem Morgen. Aber nicht ich-brauche einen Arzt."
     - "Es-ist die Höhe. Setz-dich und trink Wasser."
-    - "Tochter, ich-trage eine Stunde gesetzt."
+    - "Schatz, ich-trage eine Stunde gesetzt."
     - "Dann nimm diesen Tee. Er-ist gut für den Schmerz."
     - "Mmm. Schon ich-bin ein bisschen besser."
     - "Wie gut! Bleib-dich hier mit Javier."
@@ -285,7 +285,7 @@ literal:
     - "Auch mir schmerzt der Hals, über alles durch die Nacht."
     - "Ich-habe genommen eine Tablette, aber nicht ich-bin besser."
     - "Heute nicht ich-kann gehen, weil ich-bin sehr müde."
-    - "Sie-haben einen Termin morgen vor von den zwölf?"
+    - "Sie-haben einen Termin frei morgen vor von den zwölf?"
     - "Meine Nummer ist die sechs, eins, zwei, vier, null, drei."
   reading:
     - "In dem See Titicaca es-gibt Inseln aus Schilf die schwimmen."

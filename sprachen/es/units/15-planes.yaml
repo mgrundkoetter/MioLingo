@@ -1,0 +1,302 @@
+id: planes
+title: "Pläne"
+subtitle: "Über morgen, nächstes Jahr und Bedingungen sprechen"
+stage: 4
+picture: { es: "El glaciar Perito Moreno", de: "Der Gletscher Perito Moreno" }
+lessons:
+  - rule:
+      id: futur
+      title: "Die Zukunft: hablaré"
+      text:
+        - "„Ich werde sprechen“ ist im Spanischen ein Wort: *hablaré*. Du nimmst die ganze Grundform und hängst die Endung an."
+        - "Die Endungen sind für alle Verben gleich, auch bei -er und -ir: *comeré*, *viviré*."
+      examples:
+        - { es: "hablaré", de: "ich werde sprechen" }
+        - { es: "hablarás", de: "du wirst sprechen" }
+        - { es: "hablará", de: "er wird sprechen, sie wird sprechen" }
+        - { es: "hablaremos", de: "wir werden sprechen" }
+        - { es: "hablaréis", de: "ihr werdet sprechen" }
+        - { es: "hablarán", de: "sie werden sprechen" }
+      note: "Für feste Pläne nimmst du weiter *voy a hablar*. *Hablaré* klingt nach Vorhersage oder Versprechen."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Welcher Teil des Verbs bleibt in der Zukunft unverändert stehen?"
+      options: [ "Die ganze Grundform", "Nur die ersten drei Buchstaben", "Das Partizip" ]
+    words:
+      - { id: el-futuro, es: "el futuro", de: "die Zukunft" }
+      - { id: mudarse, es: "mudarse", de: "umziehen" }
+      - { id: viajar, es: "viajar", de: "reisen" }
+      - { id: aprender, es: "aprender", de: "lernen" }
+      - { id: el-idioma, es: "el idioma", de: "die Sprache" }
+    sentences:
+      - { id: s01, es: "Aprenderé otro idioma.", de: "Ich werde noch eine Sprache lernen.", alt: [ "Voy a aprender otro idioma.", "Aprenderé un idioma más.", "Aprenderé un nuevo idioma.", "Yo aprenderé otro idioma.", "Yo voy a aprender otro idioma.", "Yo aprenderé un idioma más.", "Yo aprenderé un nuevo idioma." ], gap: [ "Aprenderé", "Aprenderá", "Aprendió" ], why: "„Ich“ endet in der Zukunft auf *-é*.", rule: futur }
+      - { id: s02, es: "Lucía se mudará a Madrid.", de: "Lucía wird nach Madrid ziehen.", alt: [ "Lucía se va a mudar a Madrid.", "Lucía va a mudarse a Madrid." ], gap: [ "mudará", "mudaré", "mudaba" ], why: "Lucía ist eine „sie“, also *-á*.", rule: futur }
+      - { id: s03, es: "¿Viajaréis en avión o en tren?", de: "Werdet ihr mit dem Flugzeug oder mit dem Zug reisen?", alt: [ "¿Vais a viajar en avión o en tren?", "¿Iréis en avión o en tren?", "¿Vosotros viajaréis en avión o en tren?", "¿Vosotras viajaréis en avión o en tren?", "¿Vosotros vais a viajar en avión o en tren?", "¿Vosotras vais a viajar en avión o en tren?", "¿Vosotros iréis en avión o en tren?", "¿Vosotras iréis en avión o en tren?" ], gap: [ "Viajaréis", "Viajarán", "Viajabais" ], why: "„Ihr“ endet in der Zukunft auf *-éis*.", rule: futur }
+      - { id: s04, es: "En el futuro viviremos más tranquilos.", de: "In Zukunft werden wir ruhiger leben.", alt: [ "Viviremos más tranquilos en el futuro.", "En el futuro viviremos más tranquilas.", "En el futuro vamos a vivir más tranquilos.", "En el futuro nosotros viviremos más tranquilos." ], gap: [ "viviremos", "vivirán", "viviré" ], why: "„Wir“ endet in der Zukunft auf *-emos*.", rule: futur }
+      - { id: s05, es: "No olvidaré nunca este viaje.", de: "Ich werde diese Reise nie vergessen.", alt: [ "Nunca olvidaré este viaje.", "No voy a olvidar nunca este viaje.", "Nunca voy a olvidar este viaje.", "Yo nunca olvidaré este viaje.", "Yo no olvidaré nunca este viaje." ], gap: [ "nunca", "nada", "nadie" ], why: "„Nie“ heißt *no … nunca*.", rule: nada-nunca }
+      - { id: s06, es: "Antes viajaba mucho por trabajo.", de: "Früher bin ich viel beruflich gereist.", alt: [ "Antes yo viajaba mucho por trabajo.", "Yo antes viajaba mucho por trabajo.", "Antes viajaba mucho por el trabajo." ], gap: [ "viajaba", "viajaré", "viaja" ], why: "„Früher“ und immer wieder, also *viajaba*.", rule: imperfekt-ar }
+  - rule:
+      id: futur-unregelmaessig
+      title: "Kurze Stämme: tendré, haré, podré"
+      text:
+        - "Einige Verben haben in der Zukunft einen eigenen Stamm. Die Endungen bleiben wie immer: *tener* wird zu *tendré*, *hacer* zu *haré*."
+        - "„Es wird geben“ heißt *habrá*."
+      examples:
+        - { es: "tendré", de: "ich werde haben" }
+        - { es: "podré", de: "ich werde können" }
+        - { es: "haré", de: "ich werde machen" }
+        - { es: "diré", de: "ich werde sagen" }
+        - { es: "vendré, saldré, pondré", de: "ich werde kommen, hinausgehen, stellen" }
+        - { es: "querré, sabré", de: "ich werde wollen, wissen" }
+      note: "*Ser*, *estar* und *ir* sind hier ganz brav: *seré*, *estaré*, *iré*."
+    discover:
+      sentences: [ s07, s09 ]
+      q: "„Tendremos“ kommt von „tener“, „hará“ von „hacer“. Was ist anders als bei „hablaré“?"
+      options: [ "Der Stamm ist nicht die ganze Grundform.", "Die Endungen sind andere.", "Es fehlt der Akzent." ]
+    words:
+      - { id: la-nieve, es: "la nieve", de: "der Schnee" }
+      - { id: el-hielo, es: "el hielo", de: "das Eis" }
+      - { id: el-glaciar, es: "el glaciar", de: "der Gletscher" }
+      - { id: seguramente, es: "seguramente", de: "bestimmt, wahrscheinlich" }
+      - { id: el-ano-que-viene, es: "el año que viene", de: "nächstes Jahr" }
+    sentences:
+      - { id: s07, es: "Mañana tendremos más tiempo.", de: "Morgen werden wir mehr Zeit haben.", alt: [ "Tendremos más tiempo mañana.", "Mañana vamos a tener más tiempo.", "Mañana nosotros tendremos más tiempo.", "Mañana nosotras tendremos más tiempo." ], gap: [ "tendremos", "teneremos", "tenemos" ], why: "*Tener* hat in der Zukunft den Stamm *tendr-*.", rule: futur-unregelmaessig }
+      - { id: s08, es: "El año que viene haré un viaje largo.", de: "Nächstes Jahr werde ich eine lange Reise machen.", alt: [ "Haré un viaje largo el año que viene.", "El año que viene voy a hacer un viaje largo.", "El próximo año haré un viaje largo.", "El año que viene haré un largo viaje." ], gap: [ "haré", "haceré", "hará" ], why: "*Hacer* hat in der Zukunft den Stamm *har-*, und „ich“ endet auf *-é*.", rule: futur-unregelmaessig }
+      - { id: s09, es: "Seguramente hará frío en el glaciar.", de: "Auf dem Gletscher wird es bestimmt kalt sein.", alt: [ "En el glaciar seguramente hará frío.", "Seguramente en el glaciar hará frío.", "En el glaciar hará frío seguramente." ], gap: [ "hará", "será", "tendrá" ], why: "Beim Wetter sagt man *hacer*, in der Zukunft *hará*.", rule: wetter }
+      - { id: s10, es: "¿Podrás venir a la fiesta?", de: "Wirst du zum Fest kommen können?", alt: [ "¿Vas a poder venir a la fiesta?", "¿Tú podrás venir a la fiesta?", "¿Tú vas a poder venir a la fiesta?" ], gap: [ "Podrás", "Poderás", "Podrá" ], why: "*Poder* hat in der Zukunft den Stamm *podr-*.", rule: futur-unregelmaessig }
+      - { id: s11, es: "Habrá mucha nieve en la montaña.", de: "In den Bergen wird viel Schnee liegen.", alt: [ "En la montaña habrá mucha nieve.", "Va a haber mucha nieve en la montaña.", "Habrá mucha nieve en las montañas." ], gap: [ "Habrá", "Será", "Había" ], why: "„Es wird geben“ heißt *habrá*.", rule: futur-unregelmaessig }
+      - { id: s12, es: "El hielo es azul como el cielo.", de: "Das Eis ist blau wie der Himmel.", gap: [ "azul", "azules", "azula" ], why: "*Azul* bleibt für männlich und weiblich gleich.", rule: adjektive }
+  - rule:
+      id: dentro-de
+      title: "In zwei Tagen: dentro de"
+      text:
+        - "„In zwei Tagen“ heißt *dentro de dos días*, wenn du von jetzt an rechnest."
+        - "*En dos días* sagt, wie lange etwas dauert: *He leído el libro en dos días.*"
+      examples:
+        - { es: "dentro de una semana", de: "in einer Woche" }
+        - { es: "dentro de poco", de: "bald, in Kürze" }
+        - { es: "hace una semana", de: "vor einer Woche" }
+        - { es: "desde hace una semana", de: "seit einer Woche" }
+      note: "Bei Orten heißt *dentro de* „in … drin“: *dentro de la caja*, in der Schachtel."
+    discover:
+      sentences: [ s13, s15 ]
+      q: "„Dentro de“ steht vor einer Zeit. Wohin schaut man damit?"
+      options: [ "Nach vorn, in die Zukunft", "Zurück, in die Vergangenheit", "Auf etwas, das gerade passiert" ]
+    words:
+      - { id: pronto, es: "pronto", de: "bald" }
+      - { id: la-boda, es: "la boda", de: "die Hochzeit" }
+      - { id: casarse, es: "casarse", de: "heiraten" }
+      - { id: la-noticia, es: "la noticia", de: "die Nachricht, die Neuigkeit" }
+      - { id: el-mes-que-viene, es: "el mes que viene", de: "nächsten Monat" }
+    sentences:
+      - { id: s13, es: "La boda será dentro de dos meses.", de: "Die Hochzeit wird in zwei Monaten sein.", alt: [ "La boda es dentro de dos meses.", "Dentro de dos meses será la boda.", "La boda va a ser dentro de dos meses." ], gap: [ "dentro", "hace", "desde" ], why: "„In zwei Monaten“ heißt *dentro de dos meses*.", rule: dentro-de }
+      - { id: s14, es: "Tengo una buena noticia.", de: "Ich habe eine gute Nachricht.", alt: [ "Yo tengo una buena noticia.", "Tengo buenas noticias." ], gap: [ "buena", "buen", "bien" ], why: "*Noticia* ist weiblich, also *buena*.", rule: bueno-bien }
+      - { id: s15, es: "Mi hermano se casará dentro de poco.", de: "Mein Bruder wird in Kürze heiraten.", alt: [ "Mi hermano se casará pronto.", "Mi hermano se va a casar dentro de poco.", "Mi hermano se va a casar pronto.", "Dentro de poco se casará mi hermano." ], gap: [ "se", "le", "me" ], why: "Er heiratet, im Spanischen mit *se*: *casarse*.", rule: reflexiv }
+      - { id: s16, es: "Hace dos meses me mudé a Sevilla.", de: "Vor zwei Monaten bin ich nach Sevilla gezogen.", alt: [ "Me mudé a Sevilla hace dos meses.", "Hace dos meses yo me mudé a Sevilla." ], gap: [ "Hace", "Dentro", "Desde" ], why: "Es ist schon passiert: „vor“ heißt *hace*.", rule: zeitangaben }
+      - { id: s17, es: "Volveremos pronto.", de: "Wir werden bald zurückkommen.", alt: [ "Pronto volveremos.", "Vamos a volver pronto.", "Volvemos pronto.", "Nosotros volveremos pronto.", "Nosotras volveremos pronto.", "Nosotros pronto volveremos.", "Nosotras pronto volveremos.", "Nosotros vamos a volver pronto.", "Nosotras vamos a volver pronto.", "Nosotros volvemos pronto.", "Nosotras volvemos pronto." ], gap: [ "Volveremos", "Vuelveremos", "Volvíamos" ], why: "In der Zukunft bleibt die Grundform ganz: *volver*, *volveremos*.", rule: futur }
+      - { id: s18, es: "He leído el libro en dos días.", de: "Ich habe das Buch in zwei Tagen gelesen.", alt: [ "Leí el libro en dos días.", "En dos días he leído el libro.", "Me he leído el libro en dos días." ], gap: [ "en", "dentro", "hace" ], why: "Es geht um die Dauer, also *en dos días*.", rule: dentro-de }
+  - rule:
+      id: si-praesens
+      title: "Wenn ich Zeit habe: si tengo tiempo"
+      text:
+        - "„Wenn“ heißt *si*, sobald es eine Bedingung ist. Danach steht die Gegenwart, nie die Zukunft: *Si tengo tiempo, iré.*"
+        - "Im anderen Teil kann die Zukunft stehen, die Gegenwart oder eine Aufforderung."
+      examples:
+        - { es: "Si llueve, me quedo aquí.", de: "Wenn es regnet, bleibe ich hier." }
+        - { es: "Si puedo, te ayudaré.", de: "Wenn ich kann, werde ich dir helfen." }
+        - { es: "Si tienes hambre, come algo.", de: "Wenn du Hunger hast, iss etwas." }
+      note: "*Sí* mit Akzent heißt „ja“, *si* ohne Akzent „wenn“ oder „ob“: *No sé si viene.*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Ein Teil steht in der Zukunft. Welcher nicht?"
+      options: [ "Der Teil mit „si“", "Der Teil ohne „si“", "Beide stehen in der Zukunft." ]
+    words:
+      - { id: si, es: "si", de: "wenn, falls, ob" }
+      - { id: el-examen, es: "el examen", de: "die Prüfung" }
+      - { id: aprobar, es: "aprobar", de: "bestehen" }
+      - { id: ahorrar, es: "ahorrar", de: "sparen" }
+      - { id: la-suerte, es: "la suerte", de: "das Glück" }
+    sentences:
+      - { id: s19, es: "Si tengo tiempo, te llamaré.", de: "Wenn ich Zeit habe, werde ich dich anrufen.", alt: [ "Te llamaré si tengo tiempo.", "Si tengo tiempo, te llamo.", "Te llamo si tengo tiempo.", "Si tengo tiempo, voy a llamarte.", "Si tengo tiempo, te voy a llamar." ], gap: [ "tengo", "tendré", "tenía" ], why: "Nach *si* steht die Gegenwart.", rule: si-praesens }
+      - { id: s20, es: "Si ahorramos, podremos viajar.", de: "Wenn wir sparen, werden wir reisen können.", alt: [ "Podremos viajar si ahorramos.", "Si ahorramos podremos viajar.", "Si ahorramos, vamos a poder viajar." ], gap: [ "podremos", "poderemos", "pudimos" ], why: "*Poder* hat in der Zukunft den Stamm *podr-*.", rule: futur-unregelmaessig }
+      - { id: s21, es: "Si llueve, iremos al museo.", de: "Wenn es regnet, werden wir ins Museum gehen.", alt: [ "Iremos al museo si llueve.", "Si llueve, vamos al museo.", "Si llueve, vamos a ir al museo.", "Vamos al museo si llueve." ], gap: [ "llueve", "lloverá", "llovía" ], why: "Nach *si* steht die Gegenwart, nie die Zukunft.", rule: si-praesens }
+      - { id: s22, es: "Mateo ha aprobado el examen.", de: "Mateo hat die Prüfung bestanden.", alt: [ "Mateo aprobó el examen." ], gap: [ "aprobado", "aprobando", "aprueba" ], why: "Nach *ha* steht das Partizip.", rule: perfekt }
+      - { id: s23, es: "No sé si Javier vendrá.", de: "Ich weiß nicht, ob Javier kommen wird.", alt: [ "No sé si vendrá Javier.", "No sé si Javier va a venir.", "No sé si Javier viene.", "Yo no sé si Javier vendrá." ], gap: [ "si", "sí", "que" ], why: "„Ob“ heißt *si*, ohne Akzent.", rule: si-praesens }
+      - { id: s24, es: "Con un poco de suerte veremos pingüinos.", de: "Mit ein bisschen Glück werden wir Pinguine sehen.", alt: [ "Veremos pingüinos con un poco de suerte.", "Con un poco de suerte vamos a ver pingüinos." ], gap: [ "veremos", "vimos", "veíamos" ], why: "Das kommt erst noch: *veremos*.", rule: futur }
+  - rule:
+      id: vorhaben
+      title: "Ich habe vor: pienso ir"
+      text:
+        - "„Vorhaben“ heißt *pensar* und direkt die Grundform: *Pienso quedarme*, „ich habe vor zu bleiben“."
+        - "„Lust haben“ heißt *tener ganas de*: *Tengo ganas de bailar.*"
+      examples:
+        - { es: "¿Qué piensas hacer?", de: "Was hast du vor?" }
+        - { es: "Pensamos volver.", de: "Wir haben vor zurückzukommen." }
+        - { es: "No tengo ganas.", de: "Ich habe keine Lust." }
+        - { es: "Tengo muchas ganas de verte.", de: "Ich freue mich sehr darauf, dich zu sehen." }
+      note: "*Pensar* wechselt den Vokal: *pienso*, *piensas*, *piensa*, aber *pensamos*, *pensáis*."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Nach „pienso“ und nach „ganas de“ kommt ein Verb. In welcher Form?"
+      options: [ "In der Grundform", "In der Zukunft", "In der Vergangenheit" ]
+    words:
+      - { id: pensar, es: "pensar", de: "denken, vorhaben" }
+      - { id: las-ganas, es: "las ganas", de: "die Lust" }
+      - { id: el-plan, es: "el plan", de: "der Plan" }
+      - { id: reservar, es: "reservar", de: "reservieren" }
+      - { id: el-sueno, es: "el sueño", de: "der Traum" }
+    sentences:
+      - { id: s25, es: "Pienso reservar una mesa.", de: "Ich habe vor, einen Tisch zu reservieren.", alt: [ "Tengo pensado reservar una mesa.", "Yo pienso reservar una mesa.", "Yo tengo pensado reservar una mesa." ], gap: [ "reservar", "reservaré", "reservo" ], why: "Nach *pienso* steht direkt die Grundform.", rule: vorhaben }
+      - { id: s26, es: "No tengo ganas de cocinar.", de: "Ich habe keine Lust zu kochen.", alt: [ "Yo no tengo ganas de cocinar.", "No me apetece cocinar." ], gap: [ "de", "a", "para" ], why: "„Lust haben zu“ heißt *tener ganas de*.", rule: vorhaben }
+      - { id: s27, es: "¿Qué piensas hacer en verano?", de: "Was hast du im Sommer vor?", alt: [ "¿Qué vas a hacer en verano?", "¿En verano qué piensas hacer?", "¿Qué piensas hacer este verano?" ], gap: [ "piensas", "pensas", "piensa" ], why: "Aus e wird ie, und „du“ endet auf -as: *piensas*.", rule: stammwechsel }
+      - { id: s28, es: "Es el sueño de mi vida.", de: "Das ist der Traum meines Lebens.", alt: [ "Este es el sueño de mi vida." ], gap: [ "Es", "Está", "Hay" ], why: "Du sagst, was es ist, also *ser*.", rule: ser }
+      - { id: s29, es: "Nuestro plan ha cambiado otra vez.", de: "Unser Plan hat sich schon wieder geändert.", alt: [ "Nuestro plan ha vuelto a cambiar.", "Otra vez ha cambiado nuestro plan.", "Ha cambiado otra vez nuestro plan." ], gap: [ "Nuestro", "Nuestra", "Nuestros" ], why: "*Plan* ist männlich, also *nuestro*.", rule: mi-tu-su }
+      - { id: s30, es: "Carmen tiene ganas de volver a casa.", de: "Carmen hat Lust, nach Hause zurückzukehren.", alt: [ "Carmen quiere volver a casa.", "A Carmen le apetece volver a casa." ], gap: [ "volver", "vuelve", "volverá" ], why: "Nach *ganas de* steht die Grundform.", rule: vorhaben }
+
+dialog:
+  title: "Mateos große Neuigkeit"
+  setting: "Ihr steht vor dem Gletscher Perito Moreno. Mateo ist heute ungewöhnlich still."
+  partner: mateo
+  turns:
+    - { es: "Tengo una noticia. Dentro de dos meses abriré un restaurante.", de: "Ich habe eine Neuigkeit. In zwei Monaten werde ich ein Restaurant eröffnen." }
+    - options: [ "¿De verdad? ¿Dónde estará?", "¿De verdad? ¿Dónde será estado?", "¿De verdad? ¿Dónde estaré?" ]
+      de: "Wirklich? Wo wird es sein?"
+      why: "Du fragst nach dem Restaurant, also *estará*."
+    - { es: "En Sevilla, al lado del río. Será pequeño, con diez mesas.", de: "In Sevilla, am Fluss. Es wird klein sein, mit zehn Tischen." }
+    - options: [ "¿Y qué platos harás?", "¿Y qué platos hacerás?", "¿Y qué platos hiciste?" ]
+      de: "Und welche Gerichte wirst du machen?"
+      why: "*Hacer* hat in der Zukunft den Stamm *har-*."
+    - { es: "Tapas, ceviche y tacos. ¡Todo lo que he aprendido!", de: "Tapas, Ceviche und Tacos. Alles, was ich gelernt habe!" }
+    - options: [ "Si me invitas, iré el primer día.", "Si me invitarás, iré el primer día.", "Si me invitas, fui el primer día." ]
+      de: "Wenn du mich einlädst, werde ich am ersten Tag kommen."
+      why: "Nach *si* steht die Gegenwart."
+    - { es: "Claro, tendrás la mejor mesa. Pero tengo un poco de miedo.", de: "Klar, du wirst den besten Tisch haben. Aber ich habe ein bisschen Angst." }
+    - options: [ "¡Todo saldrá bien! ¿Quién trabajará contigo?", "¡Todo salirá bien! ¿Quién trabajará contigo?", "¡Todo saldrá bien! ¿Quién trabajarán contigo?" ]
+      de: "Alles wird gut gehen! Wer wird mit dir arbeiten?"
+      why: "*Salir* hat in der Zukunft den Stamm *saldr-*."
+    - { es: "Javier quiere ser el camarero.", de: "Javier will der Kellner sein." }
+    - options: [ "Entonces necesitarás muchos platos.", "Entonces necesitaste muchos platos.", "Entonces necesitarás muchos platas." ]
+      de: "Dann wirst du viele Teller brauchen."
+      why: "Es geht um die Zukunft: *necesitarás*."
+    - { es: "Ya he comprado cien. De plástico.", de: "Ich habe schon hundert gekauft. Aus Plastik." }
+
+story:
+  title: "El futuro de Javier"
+  lines:
+    - { es: "En la calle, una mujer lee el futuro por cinco pesos.", de: "Auf der Straße liest eine Frau für fünf Pesos die Zukunft." }
+    - { es: "Lucía, ¡será divertido! ¡Siéntate!", de: "Lucía, das wird lustig! Setz dich!", voice: javier }
+    - { es: "Harás un viaje muy largo, y perderás algo.", de: "Du wirst eine sehr lange Reise machen, und du wirst etwas verlieren.", voice: carmen }
+    - { es: "¿Seré rico? ¿Tendré una casa con jardín?", de: "Werde ich reich sein? Werde ich ein Haus mit Garten haben?", voice: javier }
+    - { es: "Si trabajas mucho, tendrás una casa. Si no, tendrás un perro.", de: "Wenn du viel arbeitest, wirst du ein Haus haben. Wenn nicht, einen Hund.", voice: carmen }
+    - { es: "Javier está contento y busca su dinero.", de: "Javier ist froh und sucht sein Geld." }
+    - { es: "¡Oh, no! He perdido mis cinco pesos.", de: "Oh nein! Ich habe meine fünf Pesos verloren.", voice: javier }
+    - { es: "¡Qué buena es! Ya ha acertado la mitad.", de: "Ist die gut! Die Hälfte hat sie schon richtig geraten.", voice: lucia }
+  questions:
+    - { q: "Was sagt die Frau voraus?", options: [ "Eine lange Reise und einen Verlust", "Eine Hochzeit", "Eine neue Arbeit" ] }
+    - { q: "Was braucht Javier für das Haus?", options: [ "Er muss viel arbeiten.", "Er muss heiraten.", "Er muss nach Sevilla ziehen." ] }
+    - { q: "Was hat er verloren?", options: [ "Fünf Pesos", "Seinen Hund", "Seinen Hut" ] }
+
+listening:
+  title: "Ausflug zum Gletscher"
+  setting: "Du hast eine Tour zum Gletscher gebucht. Der Führer erklärt im Bus den Tag."
+  lines:
+    - { es: "Buenos días. Dentro de una hora estaremos en el glaciar.", de: "Guten Morgen. In einer Stunde werden wir am Gletscher sein.", voice: mateo }
+    - { es: "Primero caminaremos por un puente de madera.", de: "Zuerst werden wir über eine Holzbrücke gehen.", voice: mateo }
+    - { es: "Si hace buen tiempo, subiremos también al barco.", de: "Wenn das Wetter gut ist, werden wir auch aufs Schiff gehen.", voice: mateo }
+    - { es: "Con un poco de suerte veréis caer el hielo.", de: "Mit ein bisschen Glück werdet ihr das Eis herabstürzen sehen.", voice: mateo }
+    - { es: "Oiréis un ruido muy fuerte, como una tormenta.", de: "Ihr werdet ein sehr lautes Geräusch hören, wie ein Gewitter.", voice: mateo }
+    - { es: "A la una comeremos, y habrá sopa caliente para todos.", de: "Um eins werden wir essen, und es wird heiße Suppe für alle geben.", voice: mateo }
+    - { es: "Volveremos a la ciudad a las cinco y media.", de: "Wir werden um halb sechs in die Stadt zurückkommen.", voice: mateo }
+  gist: { q: "Was erklärt der Führer?", options: [ "Den Ablauf eines Ausflugs", "Wie Gletscher entstehen", "Warum der Ausflug ausfällt" ] }
+  details:
+    - { q: "Wann fahren sie mit dem Schiff?", options: [ "Wenn das Wetter gut ist", "Auf jeden Fall um eins", "Erst morgen" ] }
+    - { q: "Was wird wie ein Gewitter klingen?", options: [ "Das stürzende Eis", "Der Bus", "Das Schiff" ] }
+    - { q: "Wann sind sie zurück in der Stadt?", options: [ "Um halb sechs", "Um halb fünf", "Um eins" ] }
+  points:
+    - "In einer Stunde sind sie am Gletscher."
+    - "Zuerst gehen sie über eine Holzbrücke."
+    - "Bei gutem Wetter fahren sie mit dem Schiff."
+    - "Mit Glück sehen und hören sie Eis herabstürzen."
+    - "Um eins gibt es Suppe, um halb sechs sind sie zurück."
+
+tell:
+  title: "In fünf Jahren"
+  task: "Erzähl, wie dein Leben in fünf Jahren aussehen wird."
+  voice: mateo
+  cues:
+    - { de: "Wo wirst du wohnen?", es: "Dentro de cinco años viviré en …" }
+    - { de: "Was wirst du machen?", es: "Trabajaré …, tendré …, haré …" }
+    - { de: "Was ist die Bedingung?", es: "Si tengo suerte, …" }
+  lines:
+    - { es: "Dentro de cinco años viviré en una casa cerca del mar.", de: "In fünf Jahren werde ich in einem Haus in der Nähe des Meeres wohnen." }
+    - { es: "Tendré dos restaurantes y trabajaré menos que ahora.", de: "Ich werde zwei Restaurants haben und weniger arbeiten als jetzt." }
+    - { es: "Si ahorro mucho, haré un viaje largo cada año.", de: "Wenn ich viel spare, werde ich jedes Jahr eine lange Reise machen." }
+
+reading:
+  title: "El hielo y el tiempo"
+  words:
+    - { id: la-madera, es: "la madera", de: "das Holz" }
+    - { id: el-guante, es: "el guante", de: "der Handschuh" }
+    - { id: la-bufanda, es: "la bufanda", de: "der Schal" }
+    - { id: el-cientifico, es: "el científico", de: "der Wissenschaftler" }
+    - { id: medir, es: "medir", de: "messen" }
+    - { id: el-metro, es: "el metro", de: "der Meter" }
+    - { id: crecer, es: "crecer", de: "wachsen" }
+    - { id: la-grieta, es: "la grieta", de: "der Riss, die Spalte" }
+    - { id: derretirse, es: "derretirse", de: "schmelzen" }
+    - { id: el-siglo, es: "el siglo", de: "das Jahrhundert" }
+  lines:
+    - { es: "Rosa es científica y mide el hielo del glaciar.", de: "Rosa ist Wissenschaftlerin und misst das Eis des Gletschers." }
+    - { es: "Lleva guantes, una bufanda y una caja de madera.", de: "Sie trägt Handschuhe, einen Schal und eine Holzkiste." }
+    - { es: "Cada día el glaciar crece casi dos metros.", de: "Jeden Tag wächst der Gletscher um fast zwei Meter." }
+    - { es: "¿Estará aquí todavía dentro de un siglo?", de: "Wird er in hundert Jahren noch hier sein?", voice: lucia }
+    - { es: "No lo sé. Si hace más calor, se derretirá.", de: "Ich weiß es nicht. Wenn es wärmer wird, wird er schmelzen.", voice: carmen }
+    - { es: "Rosa abre la caja y pone una carta en una grieta.", de: "Rosa öffnet die Kiste und legt einen Brief in eine Spalte." }
+    - { es: "Alguien la encontrará dentro de cien años.", de: "In hundert Jahren wird jemand ihn finden.", voice: carmen }
+    - { es: "¿Y qué has escrito?", de: "Und was hast du geschrieben?", voice: lucia }
+    - { es: "Una pregunta: ¿Todavía hace frío?", de: "Eine Frage: Ist es immer noch kalt?", voice: carmen }
+  questions:
+    - { q: "Was misst Rosa?", options: [ "Das Eis", "Den Schnee", "Die Temperatur im Meer" ] }
+    - { q: "Wann wird der Gletscher schmelzen?", options: [ "Wenn es wärmer wird", "In zwei Jahren", "Nie" ] }
+    - { q: "Was legt Rosa in die Spalte?", options: [ "Einen Brief", "Einen Handschuh", "Eine Kamera" ] }
+
+literal:
+  dialog:
+    - "Ich-habe eine Nachricht. Innerhalb von zwei Monaten ich-werde-öffnen ein Restaurant."
+    - "Von Wahrheit? Wo es-wird-sein?"
+    - "In Sevilla, an-der Seite vom Fluss. Es-wird-sein klein, mit zehn Tischen."
+    - "Und welche Gerichte wirst-machen?"
+    - "Tapas, Ceviche und Tacos. Alles das was ich-habe gelernt!"
+    - "Wenn mich du-einlädst, ich-werde-gehen den ersten Tag."
+    - "Klar, du-wirst-haben den besten Tisch. Aber ich-habe ein bisschen von Angst."
+    - "Alles wird-hinausgehen gut! Wer wird-arbeiten mit-dir?"
+    - "Javier will sein der Kellner."
+    - "Dann du-wirst-brauchen viele Teller."
+    - "Schon ich-habe gekauft hundert. Von Plastik."
+  story:
+    - "Auf der Straße, eine Frau liest die Zukunft für fünf Pesos."
+    - "Lucía, es-wird-sein lustig! Setz-dich!"
+    - "Du-wirst-machen eine Reise sehr lang, und du-wirst-verlieren etwas."
+    - "Ich-werde-sein reich? Ich-werde-haben ein Haus mit Garten?"
+    - "Wenn du-arbeitest viel, du-wirst-haben ein Haus. Wenn nicht, du-wirst-haben einen Hund."
+    - "Javier ist froh und sucht sein Geld."
+    - "Oh, nein! Ich-habe verloren meine fünf Pesos."
+    - "Wie gut sie-ist! Schon sie-hat getroffen die Hälfte."
+  listening:
+    - "Gute Tage. Innerhalb von einer Stunde wir-werden-sein an dem Gletscher."
+    - "Zuerst wir-werden-gehen durch eine Brücke von Holz."
+    - "Wenn es-macht gutes Wetter, wir-werden-steigen auch zum Schiff."
+    - "Mit ein bisschen von Glück ihr-werdet-sehen fallen das Eis."
+    - "Ihr-werdet-hören ein Geräusch sehr stark, wie ein Gewitter."
+    - "Um die eins wir-werden-essen, und es-wird-geben Suppe heiß für alle."
+    - "Wir-werden-zurückkommen zu der Stadt um die fünf und halb."
+  reading:
+    - "Rosa ist Wissenschaftlerin und misst das Eis von-dem Gletscher."
+    - "Sie-trägt Handschuhe, einen Schal und eine Kiste aus Holz."
+    - "Jeden Tag der Gletscher wächst fast zwei Meter."
+    - "Er-wird-sein hier noch innerhalb von einem Jahrhundert?"
+    - "Nicht es ich-weiß. Wenn es-macht mehr Wärme, sich er-wird-schmelzen."
+    - "Rosa öffnet die Kiste und legt einen Brief in eine Spalte."
+    - "Jemand sie wird-finden innerhalb von hundert Jahren."
+    - "Und was hast geschrieben?"
+    - "Eine Frage: Noch es-macht Kälte?"
