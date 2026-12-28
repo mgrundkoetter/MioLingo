@@ -1,0 +1,87 @@
+# Ein Test je Stufe. Der Hörtext kommt vorher nirgends vor und nutzt nur Grammatik bis zu dieser Stufe.
+
+- stage: 1
+  listening:
+    title: Une fête chez Papi
+    setting: Léa hat dir eine Sprachnachricht geschickt.
+    figure: lea
+    voice: lea
+    lines:
+      - { fr: "Salut, c'est Léa ! Samedi, je vais faire une fête.", de: "Hallo, hier ist Léa! Am Samstag mache ich eine Party." }
+      - { fr: "Nous allons dans le jardin de mon grand-père.", de: "Wir gehen in den Garten meines Großvaters." }
+      - { fr: "La fête commence à trois heures et demie.", de: "Die Party fängt um halb vier an." }
+      - { fr: "Papi prépare des crêpes et Malik fait de la musique.", de: "Papi macht Crêpes, und Malik macht Musik." }
+      - { fr: "Est-ce que tu peux acheter du fromage ?", de: "Kannst du Käse kaufen?" }
+      - { fr: "Il va pleuvoir ? Ce n'est pas grave, nous pouvons aller dans la maison.", de: "Es regnet vielleicht? Das macht nichts, wir können ins Haus gehen." }
+      - { fr: "Ah, notre chien est très grand, mais il est gentil !", de: "Ach ja, unser Hund ist sehr groß, aber er ist lieb!" }
+    questions:
+      - { q: "Wo ist die Party?", options: [ "Im Garten von Léas Großvater", "In der Schule", "Im Park" ] }
+      - { q: "Wann fängt sie an?", options: [ "Um halb vier", "Um halb drei", "Um drei" ] }
+      - { q: "Was sollst du mitbringen?", options: [ "Käse", "Crêpes", "Musik" ] }
+      - { q: "Was ist, wenn es regnet?", options: [ "Alle gehen ins Haus.", "Die Party fällt aus.", "Alle gehen ins Kino." ] }
+  writing:
+    task: Stell dich und deine Familie vor. Vier oder fünf Sätze genügen.
+    voice: malik
+    points:
+      - "Ich habe geschrieben, wie ich heiße, wie alt ich bin und wo ich wohne."
+      - "Ich habe mindestens zwei Personen oder Tiere aus meiner Familie genannt."
+      - "Ich habe geschrieben, was ich gern mache."
+    lines:
+      - { fr: "Je m'appelle Malik, j'ai treize ans et j'habite à Paris.", de: "Ich heiße Malik, bin dreizehn und wohne in Paris." }
+      - { fr: "J'ai une sœur et un chat.", de: "Ich habe eine Schwester und eine Katze." }
+      - { fr: "Ma sœur est petite et elle aime la danse.", de: "Meine Schwester ist klein und tanzt gern." }
+      - { fr: "Le mercredi, je fais du foot avec mes copains.", de: "Mittwochs spiele ich mit meinen Freunden Fußball." }
+  speaking:
+    task: "Verabrede dich: Frag jemanden, was er am Nachmittag macht, schlag etwas vor und nenn eine Uhrzeit."
+    voice: lea
+    points:
+      - "Ich habe gefragt, was der andere am Nachmittag macht."
+      - "Ich habe etwas vorgeschlagen."
+      - "Ich habe eine Uhrzeit genannt."
+    lines:
+      - { fr: "Salut ! Qu'est-ce que tu fais cet après-midi ?", de: "Hallo! Was machst du heute Nachmittag?" }
+      - { fr: "Tu veux aller à la piscine avec moi ?", de: "Willst du mit mir ins Schwimmbad gehen?" }
+      - { fr: "Je peux venir à trois heures.", de: "Ich kann um drei Uhr kommen." }
+
+- stage: 2
+  listening:
+    title: Un message de Malik
+    setting: Malik ist noch in Brüssel und kommt später. Er schickt dir eine Sprachnachricht.
+    figure: malik
+    voice: malik
+    lines:
+      - { fr: "Salut, c'est Malik ! Je suis encore à Bruxelles.", de: "Hallo, hier ist Malik! Ich bin noch in Brüssel." }
+      - { fr: "J'ai pris le métro et j'ai perdu mon billet de train.", de: "Ich habe die U-Bahn genommen und meine Zugfahrkarte verloren." }
+      - { fr: "Maintenant, je suis dans un café, en face de la gare.", de: "Jetzt bin ich in einem Café gegenüber vom Bahnhof." }
+      - { fr: "Je dois attendre, mon train arrive à six heures moins le quart.", de: "Ich muss warten, mein Zug kommt um Viertel vor sechs." }
+      - { fr: "J'ai acheté des chocolats pour toi. Ils sont meilleurs que les gaufres !", de: "Ich habe Pralinen für dich gekauft. Sie sind besser als die Waffeln!" }
+      - { fr: "Mais il y a une heure, j'ai eu très faim.", de: "Aber vor einer Stunde hatte ich großen Hunger." }
+      - { fr: "Alors, tu vas avoir une très jolie boîte.", de: "Also bekommst du eine sehr hübsche Schachtel." }
+    questions:
+      - { q: "Was hat Malik verloren?", options: [ "Seine Fahrkarte", "Sein Handy", "Die Pralinen" ] }
+      - { q: "Wo wartet er?", options: [ "In einem Café", "Im Zug", "In der U-Bahn" ] }
+      - { q: "Wann kommt sein Zug?", options: [ "Um Viertel vor sechs", "Um Viertel nach sechs", "Um halb sechs" ] }
+      - { q: "Was ist mit den Pralinen passiert?", options: [ "Er hat sie gegessen.", "Er hat sie verloren.", "Er hat sie verschenkt." ] }
+  writing:
+    task: Erzähl von einem Ausflug. Vier oder fünf Sätze genügen.
+    voice: lea
+    points:
+      - "Ich habe geschrieben, wann und wo der Ausflug war."
+      - "Ich habe mindestens zwei Dinge erzählt, die ich gemacht habe."
+      - "Ich habe die Vergangenheit einmal mit *être* gebildet, zum Beispiel mit *aller*."
+    lines:
+      - { fr: "Samedi dernier, je suis allée à Bruges avec ma classe.", de: "Letzten Samstag bin ich mit meiner Klasse nach Brügge gefahren." }
+      - { fr: "D'abord, nous avons visité un musée.", de: "Zuerst haben wir ein Museum besichtigt." }
+      - { fr: "Puis, j'ai mangé une gaufre avec beaucoup de sucre.", de: "Dann habe ich eine Waffel mit viel Zucker gegessen." }
+      - { fr: "Nous sommes partis très tard, et je n'ai rien oublié.", de: "Wir sind sehr spät weggefahren, und ich habe nichts vergessen." }
+  speaking:
+    task: "Du suchst in einem Geschäft ein Geschenk. Frag nach einem Preis, vergleich zwei Dinge und entscheide dich."
+    voice: malik
+    points:
+      - "Ich habe gegrüßt und nach einem Preis gefragt."
+      - "Ich habe zwei Dinge mit *plus* oder *moins* verglichen."
+      - "Ich habe gesagt, was ich nehme."
+    lines:
+      - { fr: "Bonjour ! Cette tasse coûte combien ?", de: "Guten Tag! Wie viel kostet diese Tasse?" }
+      - { fr: "Le livre est moins cher que la tasse.", de: "Das Buch ist billiger als die Tasse." }
+      - { fr: "D'accord, je le prends. Merci et au revoir !", de: "Okay, ich nehme es. Danke und auf Wiedersehen!" }

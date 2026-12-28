@@ -1,0 +1,310 @@
+id: les-cadeaux
+title: Geschenke und Geschäfte
+subtitle: Einkaufen, vergleichen und auswählen
+stage: 2
+picture: { fr: Dinant et la Meuse, de: Dinant an der Maas }
+lessons:
+  - rule:
+      id: mengen
+      title: "Mengen mit de"
+      text:
+        - "Nach einer Menge steht nur *de*, auch in der Mehrzahl: *un kilo de pommes*, *beaucoup de livres*."
+        - "Vor einem Vokal wird es zu *d'*: *une bouteille d'eau*."
+      examples:
+        - { fr: "un paquet de café", de: "eine Packung Kaffee" }
+        - { fr: "beaucoup de copains", de: "viele Freunde" }
+        - { fr: "trop de sucre", de: "zu viel Zucker" }
+        - { fr: "un peu d'eau", de: "ein bisschen Wasser" }
+      note: "Ohne Menge bleibt es bei *des*: *J'achète des pommes*, aber *un kilo de pommes*."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Welches Wort steht in beiden Sätzen zwischen der Menge und dem Ding?"
+      options:
+        - "„De“, auch in der Mehrzahl"
+        - "„Des“, weil es mehrere sind"
+        - "Gar keins, wie im Deutschen"
+    words:
+      - { id: beaucoup, fr: "beaucoup", de: "viel" }
+      - { id: trop, fr: "trop", de: "zu, zu viel" }
+      - { id: combien, fr: "combien", de: "wie viel" }
+      - { id: la-bouteille, fr: "la bouteille", de: "die Flasche" }
+      - { id: le-magasin, fr: "le magasin", de: "das Geschäft" }
+    sentences:
+      - { id: s01, fr: "Un kilo de pommes, s'il vous plaît.", de: "Ein Kilo Äpfel, bitte.", alt: [ "Un kilo de pommes, s'il te plaît.", "S'il vous plaît, un kilo de pommes.", "S'il te plaît, un kilo de pommes." ], gap: [ de, des, les ], why: "Nach einer Menge steht nur *de*.", rule: mengen }
+      - { id: s02, fr: "Il y a beaucoup de magasins ici.", de: "Hier gibt es viele Geschäfte.", alt: [ "Ici, il y a beaucoup de magasins." ], gap: [ de, des, les ], why: "Nach *beaucoup* steht nur *de*.", rule: mengen }
+      - { id: s03, fr: "J'ai acheté une bouteille d'eau.", de: "Ich habe eine Flasche Wasser gekauft.", gap: [ "d'eau", "de l'eau", "des eaux" ], why: "Nach einer Menge steht nur *de*, vor einem Vokal *d'*.", rule: mengen }
+      - { id: s04, fr: "Tu veux combien de pommes ?", de: "Wie viele Äpfel willst du?", alt: [ "Combien de pommes est-ce que tu veux ?", "Combien de pommes veux-tu ?", "Combien de pommes tu veux ?" ], gap: [ de, des, les ], why: "Auch nach *combien* steht nur *de*.", rule: mengen }
+      - { id: s05, fr: "Ça coûte combien ?", de: "Wie viel kostet das?", alt: [ "Combien ça coûte ?", "C'est combien ?", "Combien est-ce que ça coûte ?" ] }
+      - { id: s06, fr: "C'est trop cher.", de: "Das ist zu teuer." }
+  - rule:
+      id: ce-cette
+      title: "Dieser, diese: ce, cette, ces"
+      text:
+        - "Vor männlichen Wörtern steht *ce*, vor weiblichen *cette*, in der Mehrzahl immer *ces*. Es zählt das französische Wort: „Dieser Schuh“ heißt *cette chaussure*."
+        - "Beginnt ein männliches Wort mit einem Vokal oder stummen h, wird aus *ce* ein *cet*: *cet hôtel*."
+      examples:
+        - { fr: "ce livre", de: "dieses Buch" }
+        - { fr: "cette ville", de: "diese Stadt" }
+        - { fr: "cet élève", de: "dieser Schüler" }
+        - { fr: "ces photos", de: "diese Fotos" }
+      note: "*Ce soir* kennst du schon als „heute Abend“. Wörtlich heißt es „dieser Abend“."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Einmal steht „ce“, einmal „cette“. Woran liegt das?"
+      options:
+        - "Geschenk ist männlich, Jacke ist weiblich."
+        - "Die Jacke ist teurer als das Geschenk."
+        - "„Ce“ steht immer am Satzanfang."
+    words:
+      - { id: le-cadeau, fr: "le cadeau", de: "das Geschenk" }
+      - { id: la-veste, fr: "la veste", de: "die Jacke" }
+      - { id: la-chaussure, fr: "la chaussure", de: "der Schuh" }
+      - { id: rouge, fr: "rouge", de: "rot" }
+      - { id: un-euro, fr: "un euro", de: "ein Euro" }
+    sentences:
+      - { id: s07, fr: "Ce cadeau est pour ma mère.", de: "Dieses Geschenk ist für meine Mutter.", gap: [ Ce, Cette, Cet ], why: "*Cadeau* ist männlich, also *ce*.", rule: ce-cette }
+      - { id: s08, fr: "J'aime cette veste.", de: "Ich mag diese Jacke.", alt: [ "J'aime bien cette veste." ], gap: [ cette, ce, ces ], why: "*Veste* ist weiblich, also *cette*.", rule: ce-cette }
+      - { id: s09, fr: "Ces chaussures sont trop petites.", de: "Diese Schuhe sind zu klein.", gap: [ Ces, Cette, Ses ], why: "*Chaussures* steht in der Mehrzahl, also *ces*. *Ses* klingt gleich, heißt aber „seine“ oder „ihre“.", rule: ce-cette }
+      - { id: s10, fr: "Cet hôtel est magnifique.", de: "Dieses Hotel ist herrlich.", gap: [ Cet, Ce, Cette ], why: "*Hôtel* ist männlich und beginnt mit einem stummen h, also *cet*.", rule: ce-cette }
+      - { id: s11, fr: "Tu veux ce pull rouge ?", de: "Willst du diesen roten Pullover?", alt: [ "Est-ce que tu veux ce pull rouge ?", "Veux-tu ce pull rouge ?" ] }
+      - { id: s12, fr: "Ces livres coûtent dix euros.", de: "Diese Bücher kosten zehn Euro.", gap: [ Ces, Cet, Ce ], why: "*Livres* steht in der Mehrzahl, also *ces*.", rule: ce-cette }
+  - rule:
+      id: verben-ir
+      title: "Verben auf -ir: choisir"
+      text:
+        - "*Choisir* (auswählen) und *finir* (beenden) enden in der Einzahl auf -is, -is und -it."
+        - "In der Mehrzahl schiebt sich -iss- dazwischen: *nous choisissons*."
+      examples:
+        - { fr: "je choisis, tu choisis", de: "ich wähle aus, du wählst aus" }
+        - { fr: "il choisit", de: "er wählt aus" }
+        - { fr: "nous choisissons", de: "wir wählen aus" }
+        - { fr: "vous choisissez", de: "ihr wählt aus, Sie wählen aus" }
+        - { fr: "ils choisissent", de: "sie wählen aus" }
+        - { fr: "j'ai choisi", de: "ich habe ausgewählt" }
+      note: "*Dormir*, *partir* und *venir* enden auch auf -ir, gehen aber anders."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Vergleiche „choisis“ und „choisissons“. Was kommt bei „wir“ dazu?"
+      options:
+        - "Ein -iss- vor der Endung -ons"
+        - "Nur ein -s am Ende"
+        - "Ein -er wie bei „parler“"
+    words:
+      - { id: choisir, fr: "choisir", de: "auswählen" }
+      - { id: finir, fr: "finir", de: "beenden" }
+      - { id: la-couleur, fr: "la couleur", de: "die Farbe" }
+      - { id: le-film, fr: "le film", de: "der Film" }
+      - { id: le-prix, fr: "le prix", de: "der Preis" }
+    sentences:
+      - { id: s13, fr: "Je choisis la couleur.", de: "Ich wähle die Farbe aus.", gap: [ choisis, choisit, choisir ], why: "Bei *je* endet das Verb auf -is.", rule: verben-ir }
+      - { id: s14, fr: "Nous choisissons un cadeau.", de: "Wir wählen ein Geschenk aus.", alt: [ "On choisit un cadeau." ], gap: [ choisissons, choisons, choisissez ], why: "Bei *nous* steht -iss- vor der Endung -ons.", rule: verben-ir }
+      - { id: s15, fr: "Le film finit à dix heures.", de: "Der Film ist um zehn Uhr zu Ende.", alt: [ "Le film se termine à dix heures." ], gap: [ finit, finis, finissent ], why: "*Le film* ist ein *il*, also -it.", rule: verben-ir }
+      - { id: s16, fr: "Tu as choisi ?", de: "Hast du ausgewählt?", alt: [ "Est-ce que tu as choisi ?", "As-tu choisi ?" ], gap: [ choisi, choisir, choisis ], why: "Nach *as* steht das Partizip. Bei diesen Verben endet es auf -i.", rule: verben-ir }
+      - { id: s17, fr: "Ils finissent leurs devoirs.", de: "Sie machen ihre Hausaufgaben fertig.", alt: [ "Elles finissent leurs devoirs.", "Ils terminent leurs devoirs.", "Elles terminent leurs devoirs." ], gap: [ finissent, finit, finissons ], why: "Bei *ils* steht -iss- vor der Endung -ent.", rule: verben-ir }
+      - { id: s18, fr: "Regarde le prix !", de: "Schau dir den Preis an!" }
+  - rule:
+      id: vergleich
+      title: "Vergleichen: plus, moins, aussi"
+      text:
+        - "*Plus* heißt „mehr“, *moins* „weniger“, *aussi* hier „genauso“. Dahinter steht die Eigenschaft. Womit du vergleichst, kommt nach *que*: *plus grand que Malik*."
+        - "Die Eigenschaft richtet sich weiter nach ihrem Wort: *Léa est plus petite que Malik.*"
+      examples:
+        - { fr: "plus petit que", de: "kleiner als" }
+        - { fr: "moins cher que", de: "billiger als" }
+        - { fr: "aussi grand que", de: "genauso groß wie" }
+        - { fr: "meilleur que", de: "besser als" }
+      note: "„Besser“ ist eine Ausnahme: Aus *bon* wird *meilleur*, nicht *plus bon*."
+    discover:
+      sentences: [ s19, s21 ]
+      q: "Im Deutschen sagt man einmal „als“ und einmal „wie“. Und im Französischen?"
+      options:
+        - "Beide Male „que“"
+        - "Einmal „plus“, einmal „aussi“"
+        - "Beide Male „est“"
+    words:
+      - { id: meilleur, fr: "meilleur", de: "besser" }
+      - { id: rapide, fr: "rapide", de: "schnell (Eigenschaft)" }
+      - { id: leger, fr: "léger", de: "leicht" }
+      - { id: vieux, fr: "vieux", de: "alt" }
+      - { id: jeune, fr: "jeune", de: "jung" }
+    sentences:
+      - { id: s19, fr: "Le train est plus rapide que le bus.", de: "Der Zug ist schneller als der Bus.", gap: [ que, comme, de ], why: "„Als“ heißt beim Vergleich *que*.", rule: vergleich }
+      - { id: s20, fr: "Ce livre est moins cher.", de: "Dieses Buch ist billiger.", gap: [ moins, plus, aussi ], why: "„Billiger“ heißt wörtlich „weniger teuer“, also *moins cher*.", rule: vergleich }
+      - { id: s21, fr: "Léa est aussi grande que Malik.", de: "Léa ist genauso groß wie Malik.", gap: [ grande, grand, grands ], why: "Léa ist eine *elle*, also mit -e.", rule: vergleich }
+      - { id: s22, fr: "Cette glace est meilleure que le gâteau.", de: "Dieses Eis ist besser als der Kuchen.", gap: [ meilleure, meilleur, "plus bonne" ], why: "Aus *bon* wird *meilleur*. *Glace* ist weiblich, also mit -e.", rule: vergleich }
+      - { id: s23, fr: "Papi est plus vieux que mon père.", de: "Papi ist älter als mein Vater.", alt: [ "Papi est plus âgé que mon père." ], gap: [ vieux, vieille, vieilles ], why: "Papi ist ein *il*, also *vieux*. *Vieille* ist die weibliche Form.", rule: vergleich }
+      - { id: s24, fr: "Mon sac est plus léger que ton sac.", de: "Meine Tasche ist leichter als deine Tasche.", alt: [ "Mon sac est moins lourd que ton sac." ], gap: [ plus, moins, aussi ], why: "„Leichter“ heißt „mehr leicht“, also *plus léger*.", rule: vergleich }
+  - rule:
+      id: objektpronomen
+      title: "Ihn, sie, es: le, la, les"
+      text:
+        - "Damit du ein Wort nicht wiederholen musst, nimmst du *le*, *la* oder *les*. Vor einem Vokal steht *l'*."
+        - "Das Pronomen steht vor dem Verb: *Je le prends.* Folgt ein Verb in der Grundform, steht es direkt vor diesem: *Je vais le prendre.*"
+      examples:
+        - { fr: "Je la vois.", de: "Ich sehe sie." }
+        - { fr: "Je l'aime.", de: "Ich liebe ihn. Ich liebe sie." }
+        - { fr: "Je ne les trouve pas.", de: "Ich finde sie nicht." }
+        - { fr: "Tu peux le fermer.", de: "Du kannst es zumachen." }
+      note: "Es zählt das französische Wort: Das Buch ist *le livre*, also *je le prends*. Das Haus ist *la maison*, also *je la vois*."
+    discover:
+      sentences: [ s25 ]
+      q: "Wofür steht hier „la“ vor „prends“?"
+      options:
+        - "Für die Jacke"
+        - "Für die Person, die spricht"
+        - "Für das Geschäft"
+    words:
+      - { id: essayer, fr: "essayer", de: "anprobieren" }
+      - { id: chercher, fr: "chercher", de: "suchen" }
+      - { id: la-caisse, fr: "la caisse", de: "die Kasse" }
+      - { id: une-idee, fr: "une idée", de: "eine Idee" }
+      - { id: la-montre, fr: "la montre", de: "die Armbanduhr" }
+    sentences:
+      - { id: s25, fr: "Cette veste est jolie, je la prends.", de: "Diese Jacke ist hübsch, ich nehme sie.", gap: [ la, le, les ], why: "*Veste* ist weiblich, also *la*.", rule: objektpronomen }
+      - { id: s26, fr: "Où est Malik ? Je le cherche.", de: "Wo ist Malik? Ich suche ihn.", alt: [ "Malik est où ? Je le cherche." ], gap: [ le, la, les ], why: "„Ihn“ heißt *le*.", rule: objektpronomen }
+      - { id: s27, fr: "Ces chaussures ? Tu peux les essayer.", de: "Diese Schuhe? Du kannst sie anprobieren.", gap: [ les, la, "l'" ], why: "*Chaussures* steht in der Mehrzahl, also *les*.", rule: objektpronomen }
+      - { id: s28, fr: "Ma montre ! Je ne la trouve pas !", de: "Meine Uhr! Ich finde sie nicht!", alt: [ "Ma montre ! Je la trouve pas !" ], gap: [ la, le, les ], why: "*Montre* ist weiblich, also *la*.", rule: objektpronomen }
+      - { id: s29, fr: "Ce pull est cher, mais je vais le prendre.", de: "Dieser Pullover ist teuer, aber ich werde ihn nehmen.", gap: [ le, la, les ], why: "*Pull* ist männlich, also *le*. Es steht vor der Grundform *prendre*.", rule: objektpronomen }
+      - { id: s30, fr: "C'est une bonne idée.", de: "Das ist eine gute Idee." }
+
+dialog:
+  title: Ein Geschenk für Madame Laurent
+  setting: In Dinant sucht ihr ein Geschenk für Madame Laurent. Léa bleibt vor einem Geschäft stehen.
+  partner: lea
+  turns:
+    - { fr: "Regarde ce magasin ! On cherche ici ?", de: "Schau mal, dieses Geschäft! Suchen wir hier?" }
+    - options: [ "Oui, madame Laurent adore le chocolat.", "Oui, madame Laurent est en chocolat.", "Oui, madame Laurent coûte dix euros." ]
+      de: "Ja, Frau Laurent liebt Schokolade."
+      why: "Nach *adorer* steht *le*, weil sie jede Schokolade mag."
+    - { fr: "Ces chocolats sont magnifiques, mais ils coûtent trente euros.", de: "Diese Pralinen sind herrlich, aber sie kosten dreißig Euro." }
+    - options: [ "C'est trop cher !", "C'est trop froid !", "C'est trop tard !" ]
+      de: "Das ist zu teuer!"
+      why: "Dreißig Euro sind viel Geld, also *cher*."
+    - { fr: "Et cette tasse ? Elle est moins chère.", de: "Und diese Tasse? Sie ist billiger." }
+    - options: [ "Oui, et elle est plus jolie.", "Oui, et elle est plus rapide.", "Oui, et elle a plus faim." ]
+      de: "Ja, und sie ist hübscher."
+      why: "Eine Tasse kann hübsch sein, aber nicht schnell oder hungrig."
+    - { fr: "Il y a deux couleurs. On prend la rouge ?", de: "Es gibt zwei Farben. Nehmen wir die rote?" }
+    - options: [ "Oui, on la prend !", "Oui, on le prend !", "Oui, on les prend !" ]
+      de: "Ja, wir nehmen sie!"
+      why: "*La tasse* ist weiblich, also *la*."
+    - { fr: "Parfait. Tu as combien ?", de: "Perfekt. Wie viel hast du?" }
+    - options: [ "J'ai dix euros.", "J'ai dix ans.", "Il est dix heures." ]
+      de: "Ich habe zehn Euro."
+      why: "Léa will wissen, wie viel Geld du dabeihast."
+    - { fr: "Moi aussi. Attention, madame Laurent arrive, cache la tasse !", de: "Ich auch. Achtung, Frau Laurent kommt, versteck die Tasse!" }
+
+story:
+  title: "Papi et le saxophone"
+  lines:
+    - { fr: "À Dinant, Papi cherche un cadeau pour Léa.", de: "In Dinant sucht Papi ein Geschenk für Léa." }
+    - { fr: "Dans un vieux magasin, il voit un saxophone.", de: "In einem alten Geschäft sieht er ein Saxofon." }
+    - { fr: "Quel bel instrument ! Je peux l'essayer ?", de: "Was für ein schönes Instrument! Darf ich es ausprobieren?", voice: henri }
+    - { fr: "Papi joue pendant cinq minutes, et c'est terrible.", de: "Papi spielt fünf Minuten lang, und es ist schrecklich." }
+    - { fr: "Dans la rue, un chien commence à chanter.", de: "Auf der Straße fängt ein Hund an zu singen." }
+    - { fr: "Une dame ferme sa fenêtre très vite.", de: "Eine Dame macht ganz schnell ihr Fenster zu." }
+    - { fr: "D'accord, d'accord ! Je prends un livre !", de: "Schon gut, schon gut! Ich nehme ein Buch!", voice: henri }
+  questions:
+    - q: "Was probiert Papi aus?"
+      options: [ "Ein Saxofon", "Eine Gitarre", "Ein Fahrrad" ]
+    - q: "Was macht der Hund?"
+      options: [ "Er singt mit.", "Er läuft weg.", "Er schläft ein." ]
+    - q: "Was kauft Papi am Ende?"
+      options: [ "Ein Buch", "Ein Saxofon", "Gar nichts" ]
+
+listening:
+  title: "Durchsage im Kaufhaus"
+  setting: "Du suchst in Belgien nach Geschenken. Im Kaufhaus kommt eine Durchsage."
+  lines:
+    - { fr: "Bonjour et bienvenue dans notre magasin !", de: "Guten Tag und willkommen in unserem Geschäft!", voice: laurent }
+    - { fr: "Cette semaine, beaucoup de vêtements sont moins chers.", de: "Diese Woche ist viel Kleidung billiger.", voice: laurent }
+    - { fr: "Vous cherchez une veste ? Nos vestes coûtent trente euros.", de: "Suchen Sie eine Jacke? Unsere Jacken kosten dreißig Euro.", voice: laurent }
+    - { fr: "Vous pouvez les essayer à côté de la caisse.", de: "Sie können sie neben der Kasse anprobieren.", voice: laurent }
+    - { fr: "Vous avez acheté deux livres ? Choisissez un petit cadeau !", de: "Haben Sie zwei Bücher gekauft? Suchen Sie sich ein kleines Geschenk aus!", voice: laurent }
+    - { fr: "Notre café est derrière les chaussures.", de: "Unser Café ist hinter den Schuhen.", voice: laurent }
+    - { fr: "Le magasin ferme à sept heures et demie. Merci !", de: "Das Geschäft schließt um halb acht. Danke!", voice: laurent }
+  gist:
+    q: "Was erfährst du vor allem?"
+    options: [ "Was diese Woche billiger ist", "Dass das Geschäft umzieht", "Wer im Geschäft arbeitet" ]
+  details:
+    - q: "Was kostet dreißig Euro?"
+      options: [ "Eine Jacke", "Ein Paar Schuhe", "Zwei Bücher" ]
+    - q: "Wer bekommt ein Geschenk?"
+      options: [ "Wer zwei Bücher kauft", "Wer eine Jacke anprobiert", "Wer im Café etwas trinkt" ]
+    - q: "Wann schließt das Geschäft?"
+      options: [ "Um halb acht", "Um halb sieben", "Um acht" ]
+  points:
+    - "Diese Woche ist viel Kleidung billiger."
+    - "Jacken kosten dreißig Euro."
+    - "Anprobieren kann man neben der Kasse."
+    - "Wer zwei Bücher kauft, bekommt ein Geschenk."
+    - "Das Geschäft schließt um halb acht."
+
+reading:
+  title: "La boîte"
+  words:
+    - { id: la-dame, fr: "la dame", de: "die Dame" }
+    - { id: vendre, fr: "vendre", de: "verkaufen" }
+    - { id: la-lampe, fr: "la lampe", de: "die Lampe" }
+    - { id: jaune, fr: "jaune", de: "gelb" }
+    - { id: la-boite, fr: "la boîte", de: "die Schachtel" }
+    - { id: ouvrir, fr: "ouvrir", de: "öffnen" }
+    - { id: la-lettre, fr: "la lettre", de: "der Brief" }
+    - { id: la-grand-mere, fr: "la grand-mère", de: "die Großmutter" }
+    - { id: lire, fr: "lire", de: "lesen" }
+    - { id: content, fr: "content", de: "froh" }
+  lines:
+    - { fr: "Au marché de Dinant, une dame vend une lampe jaune.", de: "Auf dem Markt von Dinant verkauft eine Dame eine gelbe Lampe." }
+    - { fr: "Léa la regarde, mais elle est trop chère.", de: "Léa schaut sie an, aber sie ist zu teuer." }
+    - { fr: "À côté de la lampe, il y a une vieille boîte.", de: "Neben der Lampe steht eine alte Schachtel." }
+    - { fr: "Elle coûte deux euros, et Léa la prend.", de: "Sie kostet zwei Euro, und Léa nimmt sie." }
+    - { fr: "Le soir, elle ouvre la boîte et trouve une lettre.", de: "Am Abend öffnet sie die Schachtel und findet einen Brief." }
+    - { fr: "C'est une lettre pour une Marie, à Bruges.", de: "Es ist ein Brief an eine Marie in Brügge." }
+    - { fr: "Marie ? C'est ma grand-mère !", de: "Marie? Das ist meine Großmutter!", voice: lea }
+    - { fr: "Papi lit la lettre et il est très content. C'est sa lettre !", de: "Papi liest den Brief und ist ganz froh. Es ist sein Brief!" }
+  questions:
+    - q: "Warum kauft Léa die Lampe nicht?"
+      options: [ "Sie ist zu teuer.", "Sie ist kaputt.", "Sie ist zu schwer." ]
+    - q: "Was findet sie in der Schachtel?"
+      options: [ "Einen Brief", "Eine Uhr", "Ein altes Foto" ]
+    - q: "Wer hat den Brief geschrieben?"
+      options: [ "Papi Henri", "Malik", "Die Dame vom Markt" ]
+
+literal:
+  dialog:
+    - "Schau-an dieses Geschäft! Man sucht hier?"
+    - "Ja, Frau Laurent liebt die Schokolade."
+    - "Diese Pralinen sind herrlich, aber sie kosten dreißig Euros."
+    - "Das-ist zu teuer!"
+    - "Und diese Tasse? Sie ist weniger teuer."
+    - "Ja, und sie ist mehr hübsch."
+    - "Es dort hat zwei Farben. Man nimmt die rote?"
+    - "Ja, man sie nimmt!"
+    - "Perfekt. Du hast wie-viel?"
+    - "Ich-habe zehn Euros."
+    - "Ich auch. Achtung, Frau Laurent kommt-an, versteck die Tasse!"
+  story:
+    - "In Dinant, Papi sucht ein Geschenk für Léa."
+    - "In einem alten Geschäft, er sieht ein Saxofon."
+    - "Welch schönes Instrument! Ich kann es-ausprobieren?"
+    - "Papi spielt während fünf Minuten, und das-ist schrecklich."
+    - "In der Straße, ein Hund beginnt zu singen."
+    - "Eine Dame schließt ihr Fenster sehr schnell."
+    - "Einverstanden, einverstanden! Ich nehme ein Buch!"
+  listening:
+    - "Guten-Tag und willkommen in unserem Geschäft!"
+    - "Diese Woche, viel von Kleidungsstücken sind weniger teuer."
+    - "Sie suchen eine Jacke? Unsere Jacken kosten dreißig Euros."
+    - "Sie können sie anprobieren an Seite von der Kasse."
+    - "Sie haben gekauft zwei Bücher? Wählen-Sie-aus ein kleines Geschenk!"
+    - "Unser Café ist hinter den Schuhen."
+    - "Das Geschäft schließt um sieben Stunden und halbe. Danke!"
+  reading:
+    - "Auf-dem Markt von Dinant, eine Dame verkauft eine Lampe gelb."
+    - "Léa sie anschaut, aber sie ist zu teuer."
+    - "An Seite von der Lampe, es dort hat eine alte Schachtel."
+    - "Sie kostet zwei Euros, und Léa sie nimmt."
+    - "Den Abend, sie öffnet die Schachtel und findet einen Brief."
+    - "Das-ist ein Brief für eine Marie, in Brügge."
+    - "Marie? Das-ist meine Großmutter!"
+    - "Papi liest den Brief und er ist sehr froh. Das-ist sein Brief!"

@@ -1,0 +1,311 @@
+id: a-bruges
+title: Ein Tag in Brügge
+subtitle: Erzählen, was du gemacht hast
+stage: 2
+picture: { fr: Les canaux de Bruges, de: Die Kanäle von Brügge }
+lessons:
+  - rule:
+      id: passe-compose
+      title: "Vergangenheit mit avoir"
+      text:
+        - "Was passiert ist, erzählst du mit *avoir* und einem Partizip: *J'ai mangé* ist gebaut wie „ich habe gegessen“."
+        - "Bei Verben auf -er wird aus -er ein -é. Beides klingt gleich."
+      examples:
+        - { fr: "j'ai visité", de: "ich habe besichtigt" }
+        - { fr: "tu as joué", de: "du hast gespielt" }
+        - { fr: "elle a parlé", de: "sie hat gesprochen" }
+        - { fr: "nous avons cherché", de: "wir haben gesucht" }
+      note: "Beide Teile stehen zusammen, anders als im Deutschen: *J'ai mangé une glace.*"
+    discover:
+      sentences: [ s02, s04 ]
+      q: "Beide Sätze erzählen von früher. Woraus besteht diese Vergangenheit?"
+      options:
+        - "Aus „avoir“ und einem Wort auf -é"
+        - "Aus „aller“ und der Grundform"
+        - "Nur aus einem Wort auf -é"
+    words:
+      - { id: hier, fr: "hier", de: "gestern" }
+      - { id: acheter, fr: "acheter", de: "kaufen" }
+      - { id: regarder, fr: "regarder", de: "anschauen" }
+      - { id: trouver, fr: "trouver", de: "finden" }
+      - { id: le-canal, fr: "le canal", de: "der Kanal" }
+    sentences:
+      - { id: s01, fr: "Hier, j'ai visité Bruges.", de: "Gestern habe ich Brügge besichtigt.", alt: [ "J'ai visité Bruges hier." ], gap: [ visité, visiter, visite ], why: "Nach *j'ai* steht das Partizip auf -é.", rule: passe-compose }
+      - { id: s02, fr: "Nous avons mangé une glace.", de: "Wir haben ein Eis gegessen.", alt: [ "On a mangé une glace." ], gap: [ avons, sommes, avez ], why: "*Manger* steht mit *avoir*. Zu *nous* gehört *avons*.", rule: passe-compose }
+      - { id: s03, fr: "Tu as acheté une carte ?", de: "Hast du eine Karte gekauft?", alt: [ "Est-ce que tu as acheté une carte ?", "As-tu acheté une carte ?" ], gap: [ as, a, es ], why: "Zu *tu* gehört *as*. *Es* kommt von *être*.", rule: passe-compose }
+      - { id: s04, fr: "Elle a regardé les bateaux.", de: "Sie hat die Boote angeschaut.", gap: [ regardé, regarder, regardez ], why: "Alle drei klingen gleich, aber nach *a* schreibt man das Partizip auf -é.", rule: passe-compose }
+      - { id: s05, fr: "Malik a trouvé un café près du canal.", de: "Malik hat in der Nähe vom Kanal ein Café gefunden.", gap: [ a, est, as ], why: "*Trouver* steht mit *avoir*. Malik ist ein *il*, also *a*.", rule: passe-compose }
+      - { id: s06, fr: "Ils ont joué dans le train.", de: "Sie haben im Zug gespielt.", alt: [ "Elles ont joué dans le train.", "Dans le train, ils ont joué." ], gap: [ ont, sont, avons ], why: "Zu *ils* gehört *ont*.", rule: passe-compose }
+  - rule:
+      id: partizipien
+      title: "Unregelmäßig: fait, vu, pris"
+      text:
+        - "Viele häufige Verben haben ein eigenes Partizip. Lerne es am besten gleich mit dem Verb zusammen."
+        - "Oft endet es auf -u: *vu* (gesehen), *bu* (getrunken), *perdu* (verloren)."
+      examples:
+        - { fr: "faire: j'ai fait", de: "ich habe gemacht" }
+        - { fr: "prendre: j'ai pris", de: "ich habe genommen" }
+        - { fr: "voir: j'ai vu", de: "ich habe gesehen" }
+        - { fr: "avoir: j'ai eu", de: "ich habe gehabt" }
+        - { fr: "être: j'ai été", de: "ich bin gewesen" }
+      note: "*Eu* spricht man wie ein einfaches ü. *Comprendre* geht wie *prendre*: *j'ai compris*."
+    discover:
+      sentences: [ s08 ]
+      q: "Zu welchem Verb gehört „vu“ wohl?"
+      options:
+        - "„Voir“, sehen"
+        - "„Vouloir“, wollen"
+        - "„Venir“, kommen"
+    words:
+      - { id: voir, fr: "voir", de: "sehen" }
+      - { id: boire, fr: "boire", de: "trinken" }
+      - { id: perdre, fr: "perdre", de: "verlieren" }
+      - { id: la-photo, fr: "la photo", de: "das Foto" }
+      - { id: le-chocolat, fr: "le chocolat", de: "die Schokolade" }
+    sentences:
+      - { id: s07, fr: "J'ai pris une photo.", de: "Ich habe ein Foto gemacht.", alt: [ "J'ai fait une photo." ], gap: [ pris, prendre, prends ], why: "*Pris* ist das Partizip von *prendre*. Fotos „nimmt“ man im Französischen oft.", rule: partizipien }
+      - { id: s08, fr: "Tu as vu le bateau ?", de: "Hast du das Boot gesehen?", alt: [ "Est-ce que tu as vu le bateau ?", "As-tu vu le bateau ?" ], gap: [ vu, voir, vois ], why: "*Vu* ist das Partizip von *voir*.", rule: partizipien }
+      - { id: s09, fr: "Nous avons bu un chocolat chaud.", de: "Wir haben eine heiße Schokolade getrunken.", alt: [ "On a bu un chocolat chaud." ], gap: [ bu, boire, buvons ], why: "*Bu* ist das Partizip von *boire*.", rule: partizipien }
+      - { id: s10, fr: "Elle a perdu son billet.", de: "Sie hat ihre Fahrkarte verloren.", gap: [ perdu, perdre, perd ], why: "*Perdu* ist das Partizip von *perdre*.", rule: partizipien }
+      - { id: s11, fr: "Qu'est-ce que vous avez fait hier ?", de: "Was habt ihr gestern gemacht?", alt: [ "Vous avez fait quoi hier ?", "Qu'avez-vous fait hier ?", "Hier, vous avez fait quoi ?", "Hier, qu'est-ce que vous avez fait ?" ], gap: [ fait, faire, faites ], why: "*Fait* ist das Partizip von *faire*.", rule: partizipien }
+      - { id: s12, fr: "J'ai compris la question.", de: "Ich habe die Frage verstanden." }
+  - rule:
+      id: passe-compose-etre
+      title: "Vergangenheit mit être"
+      text:
+        - "Einige Verben der Bewegung stehen mit *être*, ähnlich wie „ich bin gegangen“: *aller*, *venir*, *arriver*, *partir*, *tomber* und auch *rester*."
+        - "Dann passt sich das Partizip an: weiblich mit -e, Mehrzahl mit -s."
+      examples:
+        - { fr: "Il est allé.", de: "Er ist gegangen." }
+        - { fr: "Elle est allée.", de: "Sie ist gegangen." }
+        - { fr: "Ils sont venus.", de: "Sie sind gekommen." }
+        - { fr: "Elles sont venues.", de: "Sie sind gekommen, nur Frauen oder Mädchen." }
+      note: "Nicht jede Bewegung zählt dazu: „Ich bin geschwommen“ heißt *j'ai nagé*."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "„Allée“ endet auf -ée, „tombé“ nur auf -é. Woran liegt das?"
+      options:
+        - "Léa ist ein Mädchen, Malik ein Junge."
+        - "Ein Museum ist größer als ein Kanal."
+        - "„Allée“ ist schon länger her."
+    words:
+      - { id: partir, fr: "partir", de: "wegfahren" }
+      - { id: rester, fr: "rester", de: "bleiben" }
+      - { id: tomber, fr: "tomber", de: "fallen" }
+      - { id: tard, fr: "tard", de: "spät" }
+      - { id: le-matin, fr: "le matin", de: "der Morgen" }
+    sentences:
+      - { id: s13, fr: "Léa est allée au musée.", de: "Léa ist ins Museum gegangen.", gap: [ allée, allé, allées ], why: "Léa ist eine *elle*, also mit -e.", rule: passe-compose-etre }
+      - { id: s14, fr: "Malik est tombé dans le canal.", de: "Malik ist in den Kanal gefallen.", gap: [ est, a, es ], why: "*Tomber* steht mit *être*.", rule: passe-compose-etre }
+      - { id: s15, fr: "Nous sommes partis très tard.", de: "Wir sind sehr spät weggefahren.", alt: [ "Nous sommes parties très tard.", "On est partis très tard.", "On est parties très tard." ], gap: [ sommes, avons, êtes ], why: "*Partir* steht mit *être*. Zu *nous* gehört *sommes*.", rule: passe-compose-etre }
+      - { id: s16, fr: "Les filles sont restées au café.", de: "Die Mädchen sind im Café geblieben.", alt: [ "Les filles sont restées dans le café." ], gap: [ restées, restés, restée ], why: "*Les filles* ist weiblich und Mehrzahl, also -es.", rule: passe-compose-etre }
+      - { id: s17, fr: "Tu es arrivé quand ?", de: "Wann bist du angekommen?", alt: [ "Tu es arrivée quand ?", "Quand est-ce que tu es arrivé ?", "Quand est-ce que tu es arrivée ?", "Quand es-tu arrivé ?", "Quand es-tu arrivée ?" ] }
+      - { id: s18, fr: "Le bus est parti ce matin.", de: "Der Bus ist heute Morgen abgefahren.", alt: [ "Ce matin, le bus est parti." ], gap: [ parti, partie, partir ], why: "*Bus* ist männlich, also ohne -e.", rule: passe-compose-etre }
+  - rule:
+      id: verneinung-vergangenheit
+      title: "Nicht, nichts, nie"
+      text:
+        - "In der Vergangenheit nehmen *ne* und *pas* nur *avoir* oder *être* in die Mitte: *Je n'ai pas mangé.*"
+        - "Genauso gehen *ne … rien* (nichts) und *ne … jamais* (nie)."
+      examples:
+        - { fr: "Il n'a pas payé.", de: "Er hat nicht bezahlt." }
+        - { fr: "Je n'ai rien vu.", de: "Ich habe nichts gesehen." }
+        - { fr: "Elle n'est jamais venue.", de: "Sie ist nie gekommen." }
+      note: "Nach *pas* und *jamais* bleibt vor Dingen nur *de*: *Je n'ai pas acheté de chocolat.*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Welches Wort steht zwischen „ne“ und „pas“?"
+      options:
+        - "Eine Form von „avoir“ oder „être“"
+        - "Das Partizip, also „oublié“ oder „venue“"
+        - "Immer die Person"
+    words:
+      - { id: rien, fr: "rien", de: "nichts" }
+      - { id: jamais, fr: "jamais", de: "nie" }
+      - { id: encore, fr: "encore", de: "noch" }
+      - { id: oublier, fr: "oublier", de: "vergessen" }
+      - { id: le-message, fr: "le message", de: "die Nachricht" }
+    sentences:
+      - { id: s19, fr: "Je n'ai pas oublié mon sac.", de: "Ich habe meine Tasche nicht vergessen.", alt: [ "J'ai pas oublié mon sac." ] }
+      - { id: s20, fr: "Elle n'est pas venue.", de: "Sie ist nicht gekommen.", alt: [ "Elle est pas venue." ], gap: [ venue, venu, venir ], why: "Mit *être* passt sich das Partizip an. *Elle* ist weiblich, also mit -e.", rule: passe-compose-etre }
+      - { id: s21, fr: "Nous n'avons rien acheté.", de: "Wir haben nichts gekauft.", alt: [ "On n'a rien acheté.", "On a rien acheté." ], gap: [ rien, pas, jamais ], why: "„Nichts“ heißt *ne … rien*.", rule: verneinung-vergangenheit }
+      - { id: s22, fr: "Je n'ai jamais vu la mer.", de: "Ich habe noch nie das Meer gesehen.", alt: [ "J'ai jamais vu la mer.", "Je n'ai encore jamais vu la mer." ], gap: [ jamais, rien, pas ], why: "„Nie“ heißt *ne … jamais*.", rule: verneinung-vergangenheit }
+      - { id: s23, fr: "Tu n'as pas vu mon message ?", de: "Hast du meine Nachricht nicht gesehen?", alt: [ "Tu as pas vu mon message ?", "Est-ce que tu n'as pas vu mon message ?", "N'as-tu pas vu mon message ?" ], gap: [ "n'as", "n'es", "ne as" ], why: "*Voir* steht mit *avoir*. Vor dem Vokal wird *ne* zu *n'*.", rule: verneinung-vergangenheit }
+      - { id: s24, fr: "Le train n'est pas encore arrivé.", de: "Der Zug ist noch nicht angekommen.", alt: [ "Le train est pas encore arrivé." ], gap: [ pas, rien, non ], why: "„Noch nicht“ heißt *pas encore*.", rule: verneinung-vergangenheit }
+  - rule:
+      id: zeitangaben
+      title: "Vor zwei Tagen, letzte Woche"
+      text:
+        - "*Il y a* kennst du als „es gibt“. Vor einer Zeitangabe heißt es „vor“: *il y a deux jours*, vor zwei Tagen."
+        - "Wie lange etwas gedauert hat, sagst du mit *pendant*: *pendant une heure*, eine Stunde lang."
+      examples:
+        - { fr: "il y a une semaine", de: "vor einer Woche" }
+        - { fr: "pendant trois jours", de: "drei Tage lang" }
+        - { fr: "samedi dernier", de: "letzten Samstag" }
+        - { fr: "la semaine dernière", de: "letzte Woche" }
+      note: "Mit *d'abord* (zuerst), *puis* (dann) und *enfin* (endlich, schließlich) bringst du deine Geschichte in eine Reihenfolge."
+    discover:
+      sentences: [ s25 ]
+      q: "„Il y a“ kennst du als „es gibt“. Was heißt es wohl hier?"
+      options:
+        - "Vor"
+        - "In"
+        - "Seit"
+    words:
+      - { id: la-semaine, fr: "la semaine", de: "die Woche" }
+      - { id: le-mois, fr: "le mois", de: "der Monat" }
+      - { id: le-jour, fr: "le jour", de: "der Tag" }
+      - { id: dabord, fr: "d'abord", de: "zuerst" }
+      - { id: puis, fr: "puis", de: "dann" }
+    sentences:
+      - { id: s25, fr: "Il y a deux jours, j'ai perdu ma clé.", de: "Vor zwei Tagen habe ich meinen Schlüssel verloren.", alt: [ "J'ai perdu ma clé il y a deux jours." ] }
+      - { id: s26, fr: "Nous avons joué pendant une heure.", de: "Wir haben eine Stunde lang gespielt.", alt: [ "On a joué pendant une heure.", "Nous avons joué une heure.", "On a joué une heure." ], gap: [ pendant, dans, sur ], why: "Eine Dauer steht mit *pendant*.", rule: zeitangaben }
+      - { id: s27, fr: "D'abord, nous avons pris le bus.", de: "Zuerst haben wir den Bus genommen.", alt: [ "D'abord, on a pris le bus.", "Nous avons d'abord pris le bus.", "On a d'abord pris le bus." ], gap: [ pris, prendre, prenons ], why: "Nach *avons* steht das Partizip, hier *pris*.", rule: partizipien }
+      - { id: s28, fr: "Puis, nous avons visité la ville.", de: "Dann haben wir die Stadt besichtigt.", alt: [ "Puis, on a visité la ville.", "Ensuite, nous avons visité la ville.", "Ensuite, on a visité la ville.", "Après, nous avons visité la ville.", "Après, on a visité la ville." ] }
+      - { id: s29, fr: "La semaine dernière, il est resté à la maison.", de: "Letzte Woche ist er zu Hause geblieben.", alt: [ "Il est resté à la maison la semaine dernière.", "La semaine dernière, il est resté chez lui.", "Il est resté chez lui la semaine dernière." ], gap: [ dernière, dernier, derniers ], why: "*Semaine* ist weiblich, also *dernière*.", rule: zeitangaben }
+      - { id: s30, fr: "Le mois dernier, elle est allée en Suisse.", de: "Letzten Monat ist sie in die Schweiz gefahren.", alt: [ "Elle est allée en Suisse le mois dernier." ], gap: [ dernier, dernière, dernières ], why: "*Mois* ist männlich, also *dernier*.", rule: zeitangaben }
+
+dialog:
+  title: Papi ruft an
+  setting: Am Abend nach dem Ausflug ruft Papi Henri an. Er will alles ganz genau wissen.
+  partner: henri
+  turns:
+    - { fr: "Alors, vous avez fait quoi aujourd'hui ?", de: "Na, was habt ihr heute gemacht?" }
+    - options: [ "Nous avons visité Bruges.", "Nous avons mangé Bruges.", "Nous allons dormir demain." ]
+      de: "Wir haben Brügge besichtigt."
+      why: "Er fragt nach heute, also antwortest du in der Vergangenheit."
+    - { fr: "Oh, Bruges ! Vous avez pris le bateau ?", de: "Oh, Brügge! Seid ihr mit dem Boot gefahren?" }
+    - options: [ "Oui, pendant une heure.", "Oui, il y a une heure de pain.", "Oui, à côté du beurre." ]
+      de: "Ja, eine Stunde lang."
+      why: "Wie lange etwas dauert, sagst du mit *pendant*."
+    - { fr: "Et qu'est-ce que vous avez mangé ?", de: "Und was habt ihr gegessen?" }
+    - options: [ "D'abord des frites, puis des gaufres.", "D'abord des photos, puis des livres.", "D'abord le train, puis le bus." ]
+      de: "Zuerst Pommes, dann Waffeln."
+      why: "*D'abord* heißt „zuerst“, *puis* heißt „dann“."
+    - { fr: "Miam ! Et Malik ? Il est encore tombé dans l'eau ?", de: "Lecker! Und Malik? Ist er wieder ins Wasser gefallen?" }
+    - options: [ "Non, mais il a perdu son téléphone.", "Non, mais il est perdu son téléphone.", "Non, mais il a bu son téléphone." ]
+      de: "Nein, aber er hat sein Handy verloren."
+      why: "*Perdre* steht mit *avoir*: *il a perdu*."
+    - { fr: "Oh non ! Il n'a pas trouvé son téléphone ?", de: "Oh nein! Hat er sein Handy nicht gefunden?" }
+    - options: [ "Si, il est tombé dans les frites.", "Si, il est allé à l'école.", "Si, il a pris le métro." ]
+      de: "Doch, es ist in die Pommes gefallen."
+      why: "*Si* heißt „doch“. *Tomber* steht mit *être*."
+    - { fr: "Ah, Malik ! Et qui a mangé les frites ?", de: "Ach, Malik! Und wer hat die Pommes gegessen?" }
+
+story:
+  title: "Le cygne de Bruges"
+  lines:
+    - { fr: "Samedi dernier, Léa et Malik ont pris un bateau à Bruges.", de: "Letzten Samstag sind Léa und Malik in Brügge Boot gefahren." }
+    - { fr: "Regarde ce cygne ! Il est magnifique !", de: "Schau mal, dieser Schwan! Er ist herrlich!", voice: lea }
+    - { fr: "Léa a pris une photo.", de: "Léa hat ein Foto gemacht." }
+    - { fr: "Malik a posé sa gaufre à côté de son sac.", de: "Malik hat seine Waffel neben seine Tasche gelegt." }
+    - { fr: "Le cygne est arrivé, très vite.", de: "Der Schwan ist gekommen, ganz schnell." }
+    - { fr: "Hé ! Ma gaufre !", de: "He! Meine Waffel!", voice: malik }
+    - { fr: "Le cygne est parti avec la gaufre.", de: "Der Schwan ist mit der Waffel verschwunden." }
+    - { fr: "Super ! J'ai une photo du voleur !", de: "Super! Ich habe ein Foto vom Dieb!", voice: lea }
+  questions:
+    - q: "Wo sind Léa und Malik?"
+      options: [ "Auf einem Boot", "In einem Café", "Auf einer Brücke" ]
+    - q: "Was holt sich der Schwan?"
+      options: [ "Maliks Waffel", "Léas Handy", "Maliks Tasche" ]
+    - q: "Worüber freut sich Léa am Ende?"
+      options: [ "Sie hat ein Foto vom Dieb.", "Sie hat noch eine Waffel.", "Der Schwan kommt zurück." ]
+
+listening:
+  title: "Papis große Reise"
+  setting: "Papi Henri erzählt Léa von einer Reise, die lange her ist."
+  figure: henri
+  lines:
+    - { fr: "Il y a cinquante ans, j'ai fait un grand voyage.", de: "Vor fünfzig Jahren habe ich eine große Reise gemacht.", voice: henri }
+    - { fr: "Je suis allé en Belgique à vélo, avec mon frère.", de: "Ich bin mit dem Rad nach Belgien gefahren, mit meinem Bruder.", voice: henri }
+    - { fr: "Nous sommes restés une semaine à Bruges.", de: "Wir sind eine Woche in Brügge geblieben.", voice: henri }
+    - { fr: "Le premier jour, j'ai perdu notre carte.", de: "Am ersten Tag habe ich unsere Landkarte verloren.", voice: henri }
+    - { fr: "Une jeune fille a vu le problème.", de: "Ein junges Mädchen hat das Problem gesehen.", voice: henri }
+    - { fr: "Elle a pris son vélo et elle est venue avec nous.", de: "Sie hat ihr Rad genommen und ist mitgekommen.", voice: henri }
+    - { fr: "Et cette jeune fille, Léa, c'est ta grand-mère !", de: "Und dieses junge Mädchen, Léa, ist deine Großmutter!", voice: henri }
+  gist:
+    q: "Was erzählt Papi Henri?"
+    options: [ "Wie er seine Frau kennengelernt hat", "Wie er Rad fahren gelernt hat", "Warum er nicht gern verreist" ]
+  details:
+    - q: "Wie ist er nach Belgien gekommen?"
+      options: [ "Mit dem Fahrrad", "Mit dem Zug", "Mit dem Boot" ]
+    - q: "Wie lange war er in Brügge?"
+      options: [ "Eine Woche", "Einen Tag", "Einen Monat" ]
+    - q: "Was hat er verloren?"
+      options: [ "Die Landkarte", "Das Fahrrad", "Den Schlüssel" ]
+  points:
+    - "Die Reise war vor fünfzig Jahren."
+    - "Er ist mit seinem Bruder nach Belgien geradelt."
+    - "Sie waren eine Woche in Brügge."
+    - "Er hat die Landkarte verloren."
+    - "Das Mädchen, das geholfen hat, ist heute Léas Großmutter."
+
+reading:
+  title: "Un lapin en chocolat"
+  words:
+    - { id: la-machine, fr: "la machine", de: "die Maschine" }
+    - { id: la-tasse, fr: "la tasse", de: "die Tasse" }
+    - { id: sucre, fr: "sucré", de: "süß" }
+    - { id: casser, fr: "casser", de: "kaputt machen" }
+    - { id: le-lapin, fr: "le lapin", de: "das Kaninchen, der Hase" }
+    - { id: cacher, fr: "cacher", de: "verstecken" }
+    - { id: le-morceau, fr: "le morceau", de: "das Stück" }
+    - { id: la-poche, fr: "la poche", de: "die Hosentasche" }
+    - { id: le-pantalon, fr: "le pantalon", de: "die Hose" }
+    - { id: le-vendeur, fr: "le vendeur", de: "der Verkäufer" }
+  lines:
+    - { fr: "À Bruges, Léa et Malik ont visité le musée du chocolat.", de: "In Brügge haben Léa und Malik das Schokoladenmuseum besichtigt." }
+    - { fr: "Ils ont vu une grande machine.", de: "Sie haben eine große Maschine gesehen." }
+    - { fr: "Puis, ils ont bu une tasse de chocolat très sucré.", de: "Dann haben sie eine Tasse sehr süße Schokolade getrunken." }
+    - { fr: "Malik a cassé un lapin en chocolat.", de: "Malik hat einen Schokoladenhasen kaputt gemacht." }
+    - { fr: "Il a caché les morceaux dans sa poche.", de: "Er hat die Stücke in seiner Hosentasche versteckt." }
+    - { fr: "Mais il a fait très chaud.", de: "Aber es war sehr warm." }
+    - { fr: "Le vendeur a regardé le pantalon de Malik.", de: "Der Verkäufer hat Maliks Hose angeschaut." }
+    - { fr: "Malik a payé le lapin, et Léa a mangé les morceaux.", de: "Malik hat den Hasen bezahlt, und Léa hat die Stücke gegessen." }
+  questions:
+    - q: "Was macht Malik kaputt?"
+      options: [ "Einen Schokoladenhasen", "Eine Tasse", "Eine Maschine" ]
+    - q: "Wo versteckt er die Stücke?"
+      options: [ "In der Hosentasche", "In Léas Tasche", "Unter dem Tisch" ]
+    - q: "Warum verrät ihn seine Hose?"
+      options: [ "Die Schokolade ist geschmolzen.", "Die Hose ist zu klein.", "Das Handy klingelt." ]
+
+literal:
+  dialog:
+    - "Also, ihr habt gemacht was heute?"
+    - "Wir haben besichtigt Brügge."
+    - "Oh, Brügge! Ihr habt genommen das Boot?"
+    - "Ja, während einer Stunde."
+    - "Und was-ist-es dass ihr habt gegessen?"
+    - "Zuerst welche Pommes, dann welche Waffeln."
+    - "Lecker! Und Malik? Er ist noch gefallen in das-Wasser?"
+    - "Nein, aber er hat verloren sein Telefon."
+    - "Oh nein! Er nicht-hat (nicht) gefunden sein Telefon?"
+    - "Doch, es ist gefallen in die Pommes."
+    - "Ach, Malik! Und wer hat gegessen die Pommes?"
+  story:
+    - "Samstag letzten, Léa und Malik haben genommen ein Boot in Brügge."
+    - "Schau-an diesen Schwan! Er ist herrlich!"
+    - "Léa hat genommen ein Foto."
+    - "Malik hat gelegt seine Waffel an Seite von seiner Tasche."
+    - "Der Schwan ist angekommen, sehr schnell."
+    - "He! Meine Waffel!"
+    - "Der Schwan ist weggegangen mit der Waffel."
+    - "Super! Ich-habe ein Foto vom Dieb!"
+  listening:
+    - "Es dort hat fünfzig Jahre, ich-habe gemacht eine große Reise."
+    - "Ich bin gegangen nach Belgien mit Fahrrad, mit meinem Bruder."
+    - "Wir sind geblieben eine Woche in Brügge."
+    - "Den ersten Tag, ich-habe verloren unsere Karte."
+    - "Ein junges Mädchen hat gesehen das Problem."
+    - "Sie hat genommen ihr Fahrrad und sie ist gekommen mit uns."
+    - "Und dieses junge Mädchen, Léa, das-ist deine Großmutter!"
+  reading:
+    - "In Brügge, Léa und Malik haben besichtigt das Museum von-der Schokolade."
+    - "Sie haben gesehen eine große Maschine."
+    - "Dann, sie haben getrunken eine Tasse von Schokolade sehr süß."
+    - "Malik hat kaputt-gemacht einen Hasen aus Schokolade."
+    - "Er hat versteckt die Stücke in seiner Hosentasche."
+    - "Aber es hat gemacht sehr heiß."
+    - "Der Verkäufer hat angeschaut die Hose von Malik."
+    - "Malik hat bezahlt den Hasen, und Léa hat gegessen die Stücke."

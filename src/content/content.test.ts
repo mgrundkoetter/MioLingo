@@ -2,7 +2,6 @@ import { existsSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import audio from '#sprache/audio.json'
 import { packDir } from '../../tools/pack.mjs'
-import { language } from '../language'
 import { tokens } from '../core/tokens'
 import { examAudio, exams, figures, sceneLines, sources, unitAudio, unitItems, units, unitScenes, unitWords } from './index'
 
@@ -63,8 +62,7 @@ describe('Inhalte', () => {
     expect(units.flatMap((u) => u.reading.words).filter((w) => known.has(w.text)).map((w) => w.id)).toEqual([])
   })
 
-  // Englisch und Französisch sind noch Proben mit zwei Einheiten.
-  it.skipIf(['en', 'fr'].includes(language.code))('haben je Stufe einen Test', () => {
+  it('haben je Stufe einen Test', () => {
     expect(exams.map((e) => e.stage)).toEqual([...new Set(units.map((u) => u.stage))])
   })
 

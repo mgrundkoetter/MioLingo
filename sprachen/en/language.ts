@@ -11,6 +11,7 @@ const LONG_FORMS: [RegExp, string][] = [
   [/'re\b/g, ' are'],
   [/'ve\b/g, ' have'],
   [/'ll\b/g, ' will'],
+  [/'d\b/g, ' would'],
   [/'s got\b/g, ' has got'],
   [/\b(he|she|it|that|there|here|what|where|who|how|when|why|name)'s\b/g, '$1 is'],
 ]
@@ -29,6 +30,6 @@ export const language: Language = {
   wordTolerance: 0,
   hasArticle: () => false,
   pronouns: ['i', 'you', 'he', 'she', 'it', 'we', 'they'],
-  capitals: ['I', "I'm", "I've", "I'll"],
+  capitals: ['I', "I'm", "I've", "I'll", "I'd"],
   unify: (text) => LONG_FORMS.reduce((result, [short, long]) => result.replace(short, long), text),
 }

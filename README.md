@@ -1,8 +1,10 @@
 # MioLingo
 
-MioLingo hilft dir, jeden Tag ein bisschen Italienisch zu üben. Die App ist für das iPhone gemacht und legt den Schwerpunkt auf Hören und Sprechen. Sie ist kostenlos, ohne Anmeldung und ohne Werbung.
+| [🇮🇹 Italienisch](https://mgrundkoetter.github.io/MioLingo/) | [🇬🇧 Englisch](https://mgrundkoetter.github.io/MioLingo/en/) | [🇫🇷 Französisch](https://mgrundkoetter.github.io/MioLingo/fr/) |
+|---|---|---|
+| **MioLingo** | **MyLingo** | **MonLingo** |
 
-**[MioLingo öffnen](https://mgrundkoetter.github.io/MioLingo/)**
+MioLingo hilft dir, jeden Tag ein bisschen Italienisch zu üben. Dieselbe App gibt es auch für Englisch und Französisch. Sie ist für das iPhone gemacht und legt den Schwerpunkt auf Hören und Sprechen. Sie ist kostenlos, ohne Anmeldung und ohne Werbung.
 
 <p>
   <img src="docs/start.png" width="24%" alt="Startseite mit der nächsten Lektion und dem Knopf „Sitzung starten“">
@@ -33,7 +35,7 @@ Tippe auf „Sitzung starten“, den Rest stellt die App zusammen. Zuerst kommen
 - **Eine Rätselfrage:** Du siehst ein oder zwei Sätze und versuchst, das Muster selbst zu erkennen.
 - **Eine Regel:** Eine kurze Erklärung auf Deutsch zeigt, wie etwas funktioniert. Die Regeln bauen aufeinander auf.
 - **Abwechslung:** Du ordnest Paare zu, baust Sätze, füllst Lücken, schreibst nach Gehör und sprichst nach.
-- **Deine Aussprache:** Du kannst dich aufnehmen und mit dem Original vergleichen. Auf Wunsch zeigt dir die App, welche Wörter gut zu verstehen waren. Das schaltest du in den Einstellungen ein. Die Aufnahme bleibt auf deinem Gerät.
+- **Deine Aussprache:** Du kannst dich aufnehmen und mit dem Original vergleichen. Auf Wunsch zeigt dir die App, welche Wörter gut zu verstehen waren, bei Sätzen und bei einzelnen Wörtern. Das schaltest du in den Einstellungen ein. Die Aufnahme bleibt auf deinem Gerät.
 - **Dialoge und Geschichten:** In jeder Einheit führst du ein kleines Gespräch und hörst eine Geschichte.
 - **Hörverstehen:** Du hörst eine Durchsage, eine Sprachnachricht oder ein Gespräch am Nebentisch und gibst wieder, was gesagt wurde. Ab Stufe 3 erzählst du es auf Italienisch nach.
 - **Lesetexte:** Zu jeder Einheit gibt es einen kurzen Text mit zehn weiteren Wörtern. Auf Wunsch steht unter jedem Wort die Übersetzung.
@@ -68,9 +70,14 @@ Du kannst schon etwas Italienisch? Öffne eine Einheit und tippe auf „Kann ich
 
 ## Englisch und Französisch
 
-MioLingo hat zwei Schwestern. Sie funktionieren genauso, haben aber eigene Figuren, eigene Bilder und einen eigenen Lernstand. Bisher sind es je zwei Einheiten zum Ausprobieren.
+MioLingo hat zwei Schwestern. Sie funktionieren genauso, haben aber eigene Figuren, eigene Bilder und einen eigenen Lernstand. Bisher sind es je sechs Einheiten in zwei Stufen, jede Stufe mit Test.
 
-**[MyLingo](https://mgrundkoetter.github.io/MioLingo/en/)** ist für Englisch, mit den Einheiten Meine Schule und Mein Wochenende.
+| Stufe | Englisch | Französisch |
+|---|---|---|
+| 1 | Meine Schule; Mein Wochenende; Unterwegs in der Stadt | Erste Begegnung; Ferien bei Papi; Eine Woche in der Schule |
+| 2 | Reise nach Dublin; Auf dem Land; Sturm an der Küste | Ausflug nach Brüssel; Ein Tag in Brügge; Geschenke und Geschäfte |
+
+**[MyLingo](https://mgrundkoetter.github.io/MioLingo/en/)** ist für Englisch. Die Bilder führen durch Großbritannien und Irland.
 
 <p>
   <img src="docs/englisch-start.png" width="24%" alt="Startseite von MyLingo in Grün mit der nächsten Lektion">
@@ -78,7 +85,7 @@ MioLingo hat zwei Schwestern. Sie funktionieren genauso, haben aber eigene Figur
   <img src="docs/englisch-bild.png" width="24%" alt="Einheit „Meine Schule“ mit dem halb aufgedeckten Bild der Tower Bridge">
 </p>
 
-**[MonLingo](https://mgrundkoetter.github.io/MioLingo/fr/)** ist für Französisch und beginnt ganz von vorn, mit den Einheiten Erste Begegnung und Ferien bei Papi. Akzente zählen hier mit: Fehlt einer, kommt die Aufgabe noch einmal.
+**[MonLingo](https://mgrundkoetter.github.io/MioLingo/fr/)** ist für Französisch und beginnt ganz von vorn. Die Bilder führen durch Frankreich und Belgien. Akzente zählen hier mit: Fehlt einer, kommt die Aufgabe noch einmal.
 
 <p>
   <img src="docs/franzoesisch-start.png" width="24%" alt="Startseite von MonLingo in Weinrot mit der nächsten Lektion">

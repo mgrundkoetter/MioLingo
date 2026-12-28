@@ -1,0 +1,312 @@
+id: a-bruxelles
+title: Ausflug nach Brüssel
+subtitle: Nach dem Weg fragen und unterwegs sein
+stage: 2
+picture: { fr: La Grand-Place de Bruxelles, de: Die Grand-Place in Brüssel }
+lessons:
+  - rule:
+      id: prendre
+      title: "Nehmen: prendre"
+      text:
+        - "*Prendre* heißt „nehmen“. Mit Bus und Bahn „fährt“ man nicht, man nimmt sie: *Je prends le bus.*"
+        - "*Comprendre* (verstehen) und *apprendre* (lernen) gehen genauso."
+      examples:
+        - { fr: "je prends", de: "ich nehme" }
+        - { fr: "tu prends", de: "du nimmst" }
+        - { fr: "il prend, elle prend", de: "er nimmt, sie nimmt" }
+        - { fr: "nous prenons", de: "wir nehmen" }
+        - { fr: "vous prenez", de: "ihr nehmt, Sie nehmen" }
+        - { fr: "ils prennent, elles prennent", de: "sie nehmen" }
+      note: "Das d hört man in keiner dieser Formen. Bei *ils prennent* klingt dafür das n deutlich mit."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Vergleiche „prenons“ und „prend“. Welcher Buchstabe fehlt bei „wir“?"
+      options:
+        - "Das d"
+        - "Das p"
+        - "Das r"
+    words:
+      - { id: le-train, fr: "le train", de: "der Zug" }
+      - { id: le-metro, fr: "le métro", de: "die U-Bahn" }
+      - { id: le-billet, fr: "le billet", de: "die Fahrkarte" }
+      - { id: apprendre, fr: "apprendre", de: "lernen" }
+      - { id: le-voyage, fr: "le voyage", de: "die Reise" }
+    sentences:
+      - { id: s01, fr: "Nous prenons le train.", de: "Wir nehmen den Zug.", alt: [ "On prend le train." ], gap: [ prenons, prenez, prennent ], why: "Zu *nous* gehört *prenons*, ohne d.", rule: prendre }
+      - { id: s02, fr: "Tu prends le métro ?", de: "Nimmst du die U-Bahn?", alt: [ "Est-ce que tu prends le métro ?", "Prends-tu le métro ?" ], gap: [ prends, prend, prennent ], why: "Zu *tu* gehört *prends* mit -s.", rule: prendre }
+      - { id: s03, fr: "Malik prend les billets.", de: "Malik nimmt die Fahrkarten.", gap: [ prend, prends, prennent ], why: "Malik ist ein *il*, also *prend*.", rule: prendre }
+      - { id: s04, fr: "J'apprends le français.", de: "Ich lerne Französisch." }
+      - { id: s05, fr: "Ils ne comprennent pas la question.", de: "Sie verstehen die Frage nicht.", alt: [ "Elles ne comprennent pas la question.", "Ils comprennent pas la question.", "Elles comprennent pas la question." ], gap: [ comprennent, comprend, comprenons ], why: "*Comprendre* geht wie *prendre*. Zu *ils* gehört *comprennent*.", rule: prendre }
+      - { id: s06, fr: "Le voyage est long.", de: "Die Reise ist lang." }
+  - rule:
+      id: imperativ
+      title: "Sagen, was zu tun ist"
+      text:
+        - "Für eine Aufforderung lässt du *tu* oder *vous* einfach weg: *Prends le bus !*, *Prenez le bus !*"
+        - "Bei Verben auf -er fällt in der Form für „du“ auch das s weg: *Regarde !* Aus *tu vas* wird *va*."
+      examples:
+        - { fr: "Écoute !", de: "Hör zu!" }
+        - { fr: "Écoutez !", de: "Hört zu! Hören Sie zu!" }
+        - { fr: "Va à la gare !", de: "Geh zum Bahnhof!" }
+        - { fr: "Allons-y !", de: "Los geht's!" }
+      note: "Mit „nicht“ stehen *ne* und *pas* wie immer um das Verb: *Ne parle pas !*"
+    discover:
+      sentences: [ s07 ]
+      q: "„Du biegst ab“ heißt „tu tournes“. Was fehlt hier?"
+      options:
+        - "„Tu“ und das s am Verb"
+        - "Nur das Wort für „links“"
+        - "Das Wort „est-ce que“"
+    words:
+      - { id: tourner, fr: "tourner", de: "abbiegen" }
+      - { id: a-gauche, fr: "à gauche", de: "links" }
+      - { id: a-droite, fr: "à droite", de: "rechts" }
+      - { id: tout-droit, fr: "tout droit", de: "geradeaus" }
+      - { id: traverser, fr: "traverser", de: "überqueren" }
+    sentences:
+      - { id: s07, fr: "Tourne à gauche !", de: "Bieg links ab!", alt: [ "Prends à gauche !" ], gap: [ Tourne, Tournes, Tourner ], why: "Bei der Aufforderung an eine Person fällt das s weg.", rule: imperativ }
+      - { id: s08, fr: "Allez tout droit !", de: "Geht geradeaus!", alt: [ "Continuez tout droit !" ], gap: [ Allez, Aller, Allons ], why: "„Geht!“ richtet sich an *vous*, also *allez*.", rule: imperativ }
+      - { id: s09, fr: "Traversez la place !", de: "Überquert den Platz!", gap: [ Traversez, Traverse, Traverser ], why: "„Überquert!“ richtet sich an *vous*, also mit -ez.", rule: imperativ }
+      - { id: s10, fr: "Prends la première rue à droite !", de: "Nimm die erste Straße rechts!", gap: [ Prends, Prend, Prenez ], why: "„Nimm!“ richtet sich an *tu*. Nur Verben auf -er verlieren das s.", rule: imperativ }
+      - { id: s11, fr: "Ne traverse pas la rue !", de: "Geh nicht über die Straße!", alt: [ "Traverse pas la rue !" ], gap: [ traverse, traverses, traversez ], why: "Eine Person ist gemeint, also ohne -s.", rule: imperativ }
+      - { id: s12, fr: "Regardez, c'est la Grand-Place !", de: "Schaut, das ist die Grand-Place!", alt: [ "Regardez, voilà la Grand-Place !" ] }
+  - rule:
+      id: laender
+      title: "In Belgien, in Brüssel"
+      text:
+        - "Vor Städten steht *à*. Vor weiblichen Ländern steht *en*, vor männlichen *au*. Länder auf -e sind fast immer weiblich."
+        - "Ob du dort bist oder hinfährst, ist egal: *en France* heißt „in Frankreich“ und „nach Frankreich“."
+      examples:
+        - { fr: "à Paris", de: "in Paris, nach Paris" }
+        - { fr: "en Italie", de: "in Italien, nach Italien" }
+        - { fr: "au Portugal", de: "in Portugal, nach Portugal" }
+        - { fr: "aux États-Unis", de: "in den USA, in die USA" }
+      note: "Ausnahme: *Le Mexique* endet auf -e und ist trotzdem männlich, also *au Mexique*."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Einmal steht „en“, einmal „à“. Woran liegt das?"
+      options:
+        - "Belgien ist ein Land, Brüssel eine Stadt."
+        - "„À“ steht nur bei Verwandten."
+        - "„En“ steht nur bei „wir“."
+    words:
+      - { id: la-belgique, fr: "la Belgique", de: "Belgien" }
+      - { id: la-suisse, fr: "la Suisse", de: "die Schweiz" }
+      - { id: le-canada, fr: "le Canada", de: "Kanada" }
+      - { id: le-pays, fr: "le pays", de: "das Land" }
+      - { id: la-langue, fr: "la langue", de: "die Sprache" }
+    sentences:
+      - { id: s13, fr: "Nous sommes en Belgique.", de: "Wir sind in Belgien.", alt: [ "On est en Belgique." ], gap: [ en, à, au ], why: "Belgien ist ein weibliches Land, also *en*.", rule: laender }
+      - { id: s14, fr: "Ma tante habite à Bruxelles.", de: "Meine Tante wohnt in Brüssel.", alt: [ "Ma tante vit à Bruxelles." ], gap: [ à, en, au ], why: "Brüssel ist eine Stadt, also *à*.", rule: laender }
+      - { id: s15, fr: "Tu vas au Canada ?", de: "Fährst du nach Kanada?", alt: [ "Est-ce que tu vas au Canada ?", "Vas-tu au Canada ?" ], gap: [ au, en, à ], why: "*Le Canada* ist männlich, also *au*.", rule: laender }
+      - { id: s16, fr: "La Belgique a trois langues.", de: "Belgien hat drei Sprachen." }
+      - { id: s17, fr: "En Suisse, on parle aussi français.", de: "In der Schweiz spricht man auch Französisch.", alt: [ "En Suisse, on parle aussi le français.", "On parle aussi français en Suisse.", "En Suisse, on parle français aussi.", "On parle français aussi en Suisse." ], gap: [ En, À, Au ], why: "*La Suisse* ist weiblich, also *en*.", rule: laender }
+      - { id: s18, fr: "C'est un petit pays.", de: "Das ist ein kleines Land." }
+  - rule:
+      id: ortsangaben
+      title: "Neben, gegenüber, in der Nähe"
+      text:
+        - "Viele Ortsangaben enden auf *de*: *à côté de* (neben), *en face de* (gegenüber von), *près de* (in der Nähe von)."
+        - "Aus *de* und *le* wird *du*, aus *de* und *les* wird *des*: *à côté du musée*."
+      examples:
+        - { fr: "à côté du cinéma", de: "neben dem Kino" }
+        - { fr: "en face de la gare", de: "gegenüber vom Bahnhof" }
+        - { fr: "près de l'école", de: "in der Nähe der Schule" }
+        - { fr: "à côté des magasins", de: "neben den Geschäften" }
+      note: "Einfache Wörter stehen ohne *de*: *dans*, *sur*, *sous*, *devant* (vor) und *derrière* (hinter)."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Einmal steht „du“, einmal „de la“. Woran liegt das?"
+      options:
+        - "Park ist männlich, Bahnhof ist weiblich."
+        - "Der Park ist näher als der Bahnhof."
+        - "„Du“ meint hier „dich“."
+    words:
+      - { id: le-musee, fr: "le musée", de: "das Museum" }
+      - { id: un-hotel, fr: "un hôtel", de: "ein Hotel" }
+      - { id: le-pont, fr: "le pont", de: "die Brücke" }
+      - { id: un-arret, fr: "un arrêt", de: "eine Haltestelle" }
+      - { id: devant, fr: "devant", de: "vor" }
+    sentences:
+      - { id: s19, fr: "Le musée est à côté du parc.", de: "Das Museum ist neben dem Park.", gap: [ du, "de le", "de la" ], why: "*Parc* ist männlich. Aus *de* und *le* wird *du*.", rule: ortsangaben }
+      - { id: s20, fr: "L'hôtel est en face de la gare.", de: "Das Hotel ist gegenüber vom Bahnhof.", gap: [ la, le, les ], why: "*Gare* ist weiblich, also *de la*.", rule: ortsangaben }
+      - { id: s21, fr: "Il y a un café près du pont.", de: "In der Nähe der Brücke gibt es ein Café.", alt: [ "Près du pont, il y a un café." ], gap: [ du, le, "de la" ], why: "Nach *près* steht *de*. *Pont* ist männlich, also *du*.", rule: ortsangaben }
+      - { id: s22, fr: "Je suis devant le musée.", de: "Ich bin vor dem Museum.", gap: [ le, du, des ], why: "*Devant* steht ohne *de*.", rule: ortsangaben }
+      - { id: s23, fr: "Le parc est derrière l'hôtel.", de: "Der Park ist hinter dem Hotel." }
+      - { id: s24, fr: "Où est l'arrêt de bus ?", de: "Wo ist die Bushaltestelle?", alt: [ "Où se trouve l'arrêt de bus ?", "L'arrêt de bus est où ?", "Il est où, l'arrêt de bus ?", "Où est l'arrêt du bus ?" ] }
+  - rule:
+      id: devoir
+      title: "Müssen: devoir und il faut"
+      text:
+        - "*Devoir* heißt „müssen“ und „sollen“. Danach steht ein Verb in der Grundform."
+        - "Gilt etwas für alle, sagst du *il faut*, „man muss“. Diese Form bleibt immer gleich."
+      examples:
+        - { fr: "je dois, tu dois", de: "ich muss, du musst" }
+        - { fr: "il doit, elle doit", de: "er muss, sie muss" }
+        - { fr: "nous devons", de: "wir müssen" }
+        - { fr: "vous devez", de: "ihr müsst, Sie müssen" }
+        - { fr: "ils doivent", de: "sie müssen" }
+        - { fr: "il faut", de: "man muss" }
+      note: "*Il ne faut pas* heißt „man darf nicht“: *Il ne faut pas courir.* „Man darf nicht rennen.“"
+    discover:
+      sentences: [ s26 ]
+      q: "Hier wird niemand angesprochen. Für wen gilt „il faut“?"
+      options:
+        - "Für alle, es ist eine allgemeine Regel."
+        - "Nur für einen bestimmten Jungen."
+        - "Nur für den, der spricht."
+    words:
+      - { id: attendre, fr: "attendre", de: "warten" }
+      - { id: payer, fr: "payer", de: "bezahlen" }
+      - { id: changer, fr: "changer", de: "umsteigen, wechseln" }
+      - { id: la-place, fr: "la place", de: "der Platz" }
+      - { id: vite, fr: "vite", de: "schnell (wie man etwas tut)" }
+    sentences:
+      - { id: s25, fr: "Nous devons changer à Lille.", de: "Wir müssen in Lille umsteigen.", alt: [ "On doit changer à Lille.", "Il faut changer à Lille." ], gap: [ devons, devez, doivent ], why: "Zu *nous* gehört *devons*.", rule: devoir }
+      - { id: s26, fr: "Il faut payer le billet.", de: "Man muss die Fahrkarte bezahlen.", alt: [ "On doit payer le billet." ], gap: [ payer, paie, payez ], why: "Nach *il faut* steht die Grundform.", rule: devoir }
+      - { id: s27, fr: "Tu dois attendre le bus.", de: "Du musst auf den Bus warten.", alt: [ "Il faut attendre le bus." ], gap: [ dois, doit, devez ], why: "Zu *tu* gehört *dois*.", rule: devoir }
+      - { id: s28, fr: "Vous devez manger vite.", de: "Ihr müsst schnell essen.", gap: [ devez, devons, doivent ], why: "Zu *vous* gehört *devez*.", rule: devoir }
+      - { id: s29, fr: "Il ne faut pas parler ici.", de: "Man darf hier nicht sprechen.", alt: [ "Ici, on ne doit pas parler.", "Ici, on ne peut pas parler.", "Il faut pas parler ici.", "Ici, il ne faut pas parler.", "On ne doit pas parler ici.", "On ne peut pas parler ici." ] }
+      - { id: s30, fr: "Les enfants doivent rester sur la place.", de: "Die Kinder müssen auf dem Platz bleiben.", gap: [ doivent, doit, devons ], why: "*Les enfants* sind mehrere, also *doivent*.", rule: devoir }
+
+dialog:
+  title: Verlaufen in Brüssel
+  setting: Du hast in Brüssel deine Gruppe verloren und rufst Madame Laurent an.
+  partner: laurent
+  turns:
+    - { fr: "Allô ? Où est-ce que tu es ?", de: "Hallo? Wo bist du?" }
+    - options: [ "Je suis devant un grand hôtel.", "Je suis un grand hôtel.", "Je prends un grand hôtel." ]
+      de: "Ich bin vor einem großen Hotel."
+      why: "Sie fragt, wo du bist. *Devant* heißt „vor“."
+    - { fr: "D'accord. La gare est en face ?", de: "Okay. Ist der Bahnhof gegenüber?" }
+    - options: [ "Oui, elle est en face de l'hôtel.", "Oui, elle est dans le sac.", "Oui, elle va en Suisse." ]
+      de: "Ja, er ist gegenüber vom Hotel."
+      why: "*La gare* ist weiblich, deshalb steht *elle*."
+    - { fr: "Très bien. Va tout droit et prends la deuxième rue à gauche.", de: "Sehr gut. Geh geradeaus und nimm die zweite Straße links." }
+    - options: [ "Est-ce que je dois prendre le bus ?", "Est-ce que je dois manger le bus ?", "Est-ce que je dois apprendre la rue ?" ]
+      de: "Muss ich den Bus nehmen?"
+      why: "Den Bus „nimmt“ man, also *prendre*."
+    - { fr: "Non, tu peux venir à pied. C'est à cinq minutes.", de: "Nein, du kannst zu Fuß kommen. Es sind fünf Minuten." }
+    - options: [ "Et après la deuxième rue ?", "Et après les vacances ?", "Et après le petit-déjeuner ?" ]
+      de: "Und nach der zweiten Straße?"
+      why: "Bis zur zweiten Straße kennst du den Weg schon. Du willst wissen, wie es dann weitergeht."
+    - { fr: "Traverse la place. Nous sommes à côté du musée.", de: "Geh über den Platz. Wir sind neben dem Museum." }
+    - options: [ "Merci, j'arrive !", "Merci, je dors !", "Merci, au Canada !" ]
+      de: "Danke, ich komme!"
+      why: "Wer gleich da ist, sagt *j'arrive*."
+    - { fr: "Et achète une gaufre pour moi, s'il te plaît !", de: "Und kauf bitte eine Waffel für mich!" }
+
+story:
+  title: "Une photo de la classe"
+  lines:
+    - { fr: "La classe est sur une petite place à Bruxelles.", de: "Die Klasse ist auf einem kleinen Platz in Brüssel." }
+    - { fr: "Regardez-moi, les enfants ! Je veux faire une photo !", de: "Schaut mich an, Kinder! Ich will ein Foto machen!", voice: laurent }
+    - { fr: "Malik est grand, il doit aller derrière.", de: "Malik ist groß, er muss nach hinten gehen." }
+    - { fr: "Attention, Malik ! Il y a une fontaine derrière toi !", de: "Achtung, Malik! Hinter dir ist ein Brunnen!", voice: lea }
+    - { fr: "Quoi ? Je ne comprends pas !", de: "Was? Ich verstehe nicht!", voice: malik }
+    - { fr: "Plouf ! Maintenant, Malik est dans l'eau.", de: "Platsch! Jetzt sitzt Malik im Wasser." }
+    - { fr: "Parfait ! La photo est magnifique !", de: "Perfekt! Das Foto ist herrlich!", voice: laurent }
+  questions:
+    - q: "Was will Madame Laurent machen?"
+      options: [ "Ein Foto", "Eine Pause", "Einen Spaziergang" ]
+    - q: "Warum muss Malik nach hinten?"
+      options: [ "Er ist groß.", "Er ist zu laut.", "Er ist zu spät gekommen." ]
+    - q: "Wo landet Malik?"
+      options: [ "Im Brunnen", "Im Bus", "Im Museum" ]
+
+listening:
+  title: "Durchsage im Zug"
+  setting: "Du sitzt im Zug nach Brüssel und hörst eine Durchsage."
+  lines:
+    - { fr: "Bonjour et bienvenue dans le train pour Bruxelles.", de: "Guten Tag und willkommen im Zug nach Brüssel.", voice: laurent }
+    - { fr: "Nous arrivons à Lille à dix heures vingt.", de: "Um zwanzig nach zehn kommen wir in Lille an.", voice: laurent }
+    - { fr: "Vous allez à Bruges ? Vous devez changer à Lille.", de: "Fahren Sie nach Brügge? Dann müssen Sie in Lille umsteigen.", voice: laurent }
+    - { fr: "Votre train est en face, à droite.", de: "Ihr Zug steht gegenüber, auf der rechten Seite.", voice: laurent }
+    - { fr: "Vous avez faim ? Le café est dans la voiture cinq.", de: "Haben Sie Hunger? Das Café ist in Wagen fünf.", voice: laurent }
+    - { fr: "Préparez vos billets, s'il vous plaît.", de: "Halten Sie bitte Ihre Fahrkarten bereit.", voice: laurent }
+    - { fr: "Merci et bon voyage !", de: "Danke und gute Reise!", voice: laurent }
+  gist:
+    q: "Für wen ist die Durchsage wichtig?"
+    options: [ "Für Reisende nach Brüssel und Brügge", "Für Besucher eines Museums", "Für Schüler, die auf den Bus warten" ]
+  details:
+    - q: "Wann kommt der Zug in Lille an?"
+      options: [ "Um 10:20 Uhr", "Um 10:05 Uhr", "Um 10:30 Uhr" ]
+    - q: "Wer muss in Lille umsteigen?"
+      options: [ "Wer nach Brügge will", "Wer nach Brüssel will", "Wer nach Paris will" ]
+    - q: "Was findet man in Wagen fünf?"
+      options: [ "Das Café", "Die Toilette", "Freie Plätze" ]
+  points:
+    - "Der Zug fährt nach Brüssel."
+    - "Um zwanzig nach zehn ist er in Lille."
+    - "Nach Brügge muss man umsteigen."
+    - "Das Café ist in Wagen fünf."
+    - "Die Fahrkarten werden kontrolliert."
+
+reading:
+  title: "Malik a faim"
+  words:
+    - { id: gouter, fr: "goûter", de: "probieren" }
+    - { id: les-frites, fr: "les frites", de: "die Pommes" }
+    - { id: la-gaufre, fr: "la gaufre", de: "die Waffel" }
+    - { id: la-sauce, fr: "la sauce", de: "die Soße" }
+    - { id: preferer, fr: "préférer", de: "lieber mögen" }
+    - { id: le-sucre, fr: "le sucre", de: "der Zucker" }
+    - { id: la-pluie, fr: "la pluie", de: "der Regen" }
+    - { id: le-parapluie, fr: "le parapluie", de: "der Regenschirm" }
+    - { id: le-pigeon, fr: "le pigeon", de: "die Taube" }
+    - { id: gros, fr: "gros", de: "dick" }
+  lines:
+    - { fr: "À Bruxelles, Malik veut goûter les frites.", de: "In Brüssel will Malik die Pommes probieren." }
+    - { fr: "Il prend un grand cornet avec trois sauces.", de: "Er nimmt eine große Tüte mit drei Soßen." }
+    - { fr: "Léa préfère une gaufre avec du sucre.", de: "Léa mag lieber eine Waffel mit Zucker." }
+    - { fr: "Mais la pluie arrive et Malik cherche son parapluie.", de: "Aber dann kommt der Regen, und Malik sucht seinen Regenschirm." }
+    - { fr: "Il pose ses frites sur un banc.", de: "Er stellt seine Pommes auf eine Bank." }
+    - { fr: "Un gros pigeon regarde les frites.", de: "Eine dicke Taube schaut die Pommes an." }
+    - { fr: "Il appelle ses copains, et dix pigeons arrivent.", de: "Sie ruft ihre Freunde, und zehn Tauben kommen." }
+    - { fr: "Maintenant, Malik a un parapluie, mais il a encore faim !", de: "Jetzt hat Malik einen Regenschirm, aber er hat immer noch Hunger!" }
+  questions:
+    - q: "Was isst Léa lieber?"
+      options: [ "Eine Waffel", "Pommes", "Ein Eis" ]
+    - q: "Warum stellt Malik die Pommes ab?"
+      options: [ "Er sucht seinen Regenschirm.", "Er ist schon satt.", "Sie sind zu heiß." ]
+    - q: "Wer frisst die Pommes?"
+      options: [ "Tauben", "Ein Hund", "Léa" ]
+
+literal:
+  dialog:
+    - "Hallo? Wo ist-es dass du bist?"
+    - "Ich bin vor einem großen Hotel."
+    - "Einverstanden. Der Bahnhof ist in Gesicht?"
+    - "Ja, er ist in Gesicht von dem-Hotel."
+    - "Sehr gut. Geh ganz gerade und nimm die zweite Straße zu links."
+    - "Ist-es dass ich muss nehmen den Bus?"
+    - "Nein, du kannst kommen zu Fuß. Das-ist bei fünf Minuten."
+    - "Und nach der zweiten Straße?"
+    - "Überquere den Platz. Wir sind an Seite vom Museum."
+    - "Danke, ich-komme-an!"
+    - "Und kauf eine Waffel für mich, wenn-es dir gefällt!"
+  story:
+    - "Die Klasse ist auf einem kleinen Platz in Brüssel."
+    - "Schaut-mich-an, die Kinder! Ich will machen ein Foto!"
+    - "Malik ist groß, er muss gehen hinten."
+    - "Achtung, Malik! Es dort hat einen Brunnen hinter dir!"
+    - "Was? Ich nicht verstehe (nicht)!"
+    - "Platsch! Jetzt, Malik ist in dem-Wasser."
+    - "Perfekt! Das Foto ist herrlich!"
+  listening:
+    - "Guten-Tag und willkommen in dem Zug für Brüssel."
+    - "Wir ankommen in Lille um zehn Stunden zwanzig."
+    - "Sie fahren nach Brügge? Sie müssen umsteigen in Lille."
+    - "Ihr Zug ist in Gesicht, zu rechts."
+    - "Sie haben Hunger? Das Café ist in dem Wagen fünf."
+    - "Bereiten-vor Ihre Fahrkarten, wenn-es Ihnen gefällt."
+    - "Danke und gute Reise!"
+  reading:
+    - "In Brüssel, Malik will probieren die Pommes."
+    - "Er nimmt eine große Tüte mit drei Soßen."
+    - "Léa lieber-mag eine Waffel mit vom Zucker."
+    - "Aber der Regen kommt-an und Malik sucht seinen Regenschirm."
+    - "Er stellt seine Pommes auf eine Bank."
+    - "Eine dicke Taube anschaut die Pommes."
+    - "Sie ruft ihre Freunde, und zehn Tauben kommen-an."
+    - "Jetzt, Malik hat einen Regenschirm, aber er hat noch Hunger!"

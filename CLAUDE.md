@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-MioLingo is a personal PWA for practising Italian on an iPhone, focused on listening and speaking. The same code builds MyLingo for English and MonLingo for French, both trials with two units. UI text, commit messages and issues are in German. There is no backend; GitHub Pages serves the builds under `/MioLingo/`, `/MioLingo/en/` and `/MioLingo/fr/`.
+MioLingo is a personal PWA for practising Italian on an iPhone, focused on listening and speaking. The same code builds MyLingo for English and MonLingo for French, both with two stages of three units so far. UI text, commit messages and issues are in German. There is no backend; GitHub Pages serves the builds under `/MioLingo/`, `/MioLingo/en/` and `/MioLingo/fr/`.
 
 ## Commands
 

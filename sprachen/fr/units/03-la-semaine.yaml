@@ -1,0 +1,312 @@
+id: la-semaine
+title: Eine Woche in der Schule
+subtitle: Über Fächer, Hobbys und Uhrzeiten sprechen
+stage: 1
+picture: { fr: La lavande en Provence, de: Lavendelfelder in der Provence }
+lessons:
+  - rule:
+      id: faire
+      title: "Machen: faire"
+      text:
+        - "*Faire* heißt „machen“ und ist unregelmäßig. Achte auf *vous faites*, da steht kein -ez."
+        - "Bei Sport und Hobbys folgt *du*, *de la* oder *de l'*: *Je fais du vélo.*"
+      examples:
+        - { fr: "je fais", de: "ich mache" }
+        - { fr: "tu fais", de: "du machst" }
+        - { fr: "il fait, elle fait", de: "er macht, sie macht" }
+        - { fr: "nous faisons", de: "wir machen" }
+        - { fr: "vous faites", de: "ihr macht, Sie machen" }
+        - { fr: "ils font, elles font", de: "sie machen" }
+      note: "Auch beim Wetter steht *faire*: *Il fait beau* heißt „Es ist schön draußen“. Und für „wir“ sagt man im Alltag meist *on*: *On fait du sport.*"
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Warum steht einmal „du“ und einmal „de la“?"
+      options:
+        - "Fahrrad ist männlich, Musik ist weiblich."
+        - "„Du“ steht nur bei Sport."
+        - "„De la“ steht nur in Fragen."
+    words:
+      - { id: le-velo, fr: "le vélo", de: "das Fahrrad" }
+      - { id: la-musique, fr: "la musique", de: "die Musik" }
+      - { id: la-danse, fr: "la danse", de: "der Tanz" }
+      - { id: les-devoirs, fr: "les devoirs", de: "die Hausaufgaben" }
+      - { id: beau, fr: "beau", de: "schön" }
+    sentences:
+      - { id: s01, fr: "Je fais du vélo.", de: "Ich fahre Rad.", gap: [ du, "de la", des ], why: "*Vélo* ist männlich, also *du*.", rule: faire }
+      - { id: s02, fr: "Tu fais de la musique ?", de: "Machst du Musik?", alt: [ "Est-ce que tu fais de la musique ?", "Fais-tu de la musique ?" ], gap: [ fais, fait, faites ], why: "Zu *tu* gehört *fais*.", rule: faire }
+      - { id: s03, fr: "Il fait beau.", de: "Es ist schönes Wetter.", alt: [ "Il fait beau temps.", "Le temps est beau." ], gap: [ fait, est, a ], why: "Das Wetter steht mit *faire*. *Il est beau* heißt „Er ist schön“.", rule: faire }
+      - { id: s04, fr: "Nous faisons du sport.", de: "Wir machen Sport.", alt: [ "On fait du sport." ], gap: [ faisons, faites, font ], why: "Zu *nous* gehört *faisons*.", rule: faire }
+      - { id: s05, fr: "Vous faites quoi le mercredi ?", de: "Was macht ihr mittwochs?", alt: [ "Qu'est-ce que vous faites le mercredi ?", "Que faites-vous le mercredi ?", "Le mercredi, vous faites quoi ?", "Le mercredi, qu'est-ce que vous faites ?" ], gap: [ faites, faisez, font ], why: "Zu *vous* gehört *faites*, ohne -ez. *Le mercredi* heißt „mittwochs“.", rule: faire }
+      - { id: s06, fr: "Mes sœurs font de la danse.", de: "Meine Schwestern tanzen.", alt: [ "Mes sœurs dansent." ], gap: [ font, fait, faisons ], why: "*Mes sœurs* sind mehrere, also *font*.", rule: faire }
+  - rule:
+      id: est-ce-que
+      title: "Fragen mit est-ce que"
+      text:
+        - "Fragen geht auf zwei Arten: Du hebst am Ende die Stimme, oder du setzt *est-ce que* vor den Satz. Der Rest bleibt, wie er ist."
+        - "„Was“ heißt dann *qu'est-ce que*. Andere Fragewörter stehen davor: *Où est-ce que tu habites ?*"
+      examples:
+        - { fr: "Est-ce que tu as faim ?", de: "Hast du Hunger?" }
+        - { fr: "Qu'est-ce que tu cherches ?", de: "Was suchst du?" }
+        - { fr: "Quand est-ce que tu arrives ?", de: "Wann kommst du an?" }
+      note: "Vor einem Vokal wird *que* zu *qu'*: *Est-ce qu'il pleut ?*"
+    discover:
+      sentences: [ s07 ]
+      q: "Woran erkennst du schon am Anfang, dass eine Frage kommt?"
+      options:
+        - "An „est-ce que“"
+        - "An „tu“"
+        - "An „le“"
+    words:
+      - { id: quand, fr: "quand", de: "wann" }
+      - { id: pourquoi, fr: "pourquoi", de: "warum" }
+      - { id: la-matiere, fr: "la matière", de: "das Schulfach" }
+      - { id: le-cours, fr: "le cours", de: "der Unterricht" }
+      - { id: commencer, fr: "commencer", de: "anfangen" }
+    sentences:
+      - { id: s07, fr: "Est-ce que tu aimes le sport ?", de: "Magst du Sport?", alt: [ "Tu aimes le sport ?", "Aimes-tu le sport ?" ] }
+      - { id: s08, fr: "Qu'est-ce que tu fais ?", de: "Was machst du?", alt: [ "Tu fais quoi ?", "Que fais-tu ?" ], gap: [ "Qu'est-ce", "Est-ce", "C'est" ], why: "„Was“ heißt *qu'est-ce que*. *Est-ce que* allein fragt nach Ja oder Nein.", rule: est-ce-que }
+      - { id: s09, fr: "Quand est-ce que le cours commence ?", de: "Wann fängt der Unterricht an?", alt: [ "À quelle heure commence le cours ?", "À quelle heure est-ce que le cours commence ?", "Quand commencent les cours ?", "Le cours commence quand ?", "Quand commence le cours ?", "Quand est-ce que les cours commencent ?", "Quand est-ce que commence le cours ?" ], gap: [ Quand, Où, Pourquoi ], why: "„Wann“ heißt *quand*.", rule: est-ce-que }
+      - { id: s10, fr: "Pourquoi est-ce qu'elle est fatiguée ?", de: "Warum ist sie müde?", alt: [ "Pourquoi est-elle fatiguée ?", "Pourquoi elle est fatiguée ?" ], gap: [ "qu'elle", "que elle", "elle" ], why: "Vor einem Vokal wird *que* zu *qu'*.", rule: est-ce-que }
+      - { id: s11, fr: "Le français est ma matière préférée.", de: "Französisch ist mein Lieblingsfach.", alt: [ "Ma matière préférée est le français.", "Ma matière préférée, c'est le français.", "Le français, c'est ma matière préférée." ], gap: [ préférée, préféré, préférés ], why: "*Matière* ist weiblich, also mit -e.", rule: adjektive }
+      - { id: s12, fr: "Où est-ce que vous mangez ?", de: "Wo esst ihr?", alt: [ "Vous mangez où ?", "Où mangez-vous ?", "Où vous mangez ?" ], gap: [ Où, Quand, Pourquoi ], why: "„Wo“ heißt *où*.", rule: est-ce-que }
+  - rule:
+      id: uhrzeit
+      title: "Wie spät ist es?"
+      text:
+        - "Die Uhrzeit beginnt mit *il est*: *Il est trois heures.* „Um drei Uhr“ heißt *à trois heures*."
+        - "Minuten hängst du an: *huit heures dix*. „Viertel nach“ heißt *et quart*, „Viertel vor“ heißt *moins le quart*."
+      examples:
+        - { fr: "Il est une heure.", de: "Es ist ein Uhr." }
+        - { fr: "Il est deux heures et quart.", de: "Es ist Viertel nach zwei." }
+        - { fr: "Il est sept heures et demie.", de: "Es ist halb acht." }
+        - { fr: "à neuf heures moins le quart", de: "um Viertel vor neun" }
+      note: "Vorsicht bei „halb“: Im Französischen zählt man die halbe Stunde dazu. *Sept heures et demie* ist 7:30 Uhr, also halb acht."
+    discover:
+      sentences: [ s14 ]
+      q: "Die Uhr zeigt 8:30. Was ist anders als im Deutschen?"
+      options:
+        - "Zu acht Uhr kommt eine halbe Stunde dazu."
+        - "Zuerst kommen die Minuten, dann die Stunde."
+        - "Die Stunde wird gar nicht genannt."
+    words:
+      - { id: onze, fr: "onze", de: "elf" }
+      - { id: quinze, fr: "quinze", de: "fünfzehn" }
+      - { id: vingt, fr: "vingt", de: "zwanzig" }
+      - { id: trente, fr: "trente", de: "dreißig" }
+      - { id: midi, fr: "midi", de: "Mittag, zwölf Uhr" }
+    sentences:
+      - { id: s13, fr: "Il est quelle heure ?", de: "Wie spät ist es?", alt: [ "Quelle heure est-il ?", "Quelle heure il est ?" ] }
+      - { id: s14, fr: "Il est huit heures et demie.", de: "Es ist halb neun.", alt: [ "Il est huit heures trente." ], gap: [ demie, quart, moins ], why: "8:30 Uhr ist „acht Uhr und eine halbe“, also *et demie*.", rule: uhrzeit }
+      - { id: s15, fr: "Le cours commence à neuf heures.", de: "Der Unterricht fängt um neun Uhr an.", alt: [ "Les cours commencent à neuf heures." ], gap: [ à, en, de ], why: "„Um“ heißt bei Uhrzeiten *à*.", rule: uhrzeit }
+      - { id: s16, fr: "Il est midi et quart.", de: "Es ist Viertel nach zwölf.", alt: [ "Il est midi quinze.", "Il est douze heures quinze.", "Il est minuit et quart." ], gap: [ quart, demie, onze ], why: "„Viertel nach“ heißt *et quart*.", rule: uhrzeit }
+      - { id: s17, fr: "Le bus arrive à onze heures vingt.", de: "Der Bus kommt um zwanzig nach elf.", gap: [ vingt, trente, quinze ], why: "Zwanzig heißt *vingt*. Die Minuten stehen einfach hinter der Stunde.", rule: uhrzeit }
+      - { id: s18, fr: "Il est sept heures moins le quart.", de: "Es ist Viertel vor sieben.", alt: [ "Il est six heures quarante-cinq." ], gap: [ moins, et, à ], why: "„Viertel vor“ heißt *moins le quart*.", rule: uhrzeit }
+  - rule:
+      id: notre-votre
+      title: "Unser, euer, ihr"
+      text:
+        - "„Unser“ heißt *notre*, „euer“ heißt *votre*. „Ihr“ heißt *leur*, wenn etwas mehreren gehört, über die du sprichst. Männlich oder weiblich ist hier egal."
+        - "In der Mehrzahl steht *nos*, *vos* und *leurs*."
+      examples:
+        - { fr: "notre prof", de: "unser Lehrer, unsere Lehrerin" }
+        - { fr: "nos copains", de: "unsere Freunde" }
+        - { fr: "votre maison", de: "euer Haus, Ihr Haus" }
+        - { fr: "leurs parents", de: "ihre Eltern" }
+      note: "Gehört der Hund nur Léa, heißt „ihr Hund“ *son chien*. Gehört er Léa und Malik, heißt es *leur chien*."
+    discover:
+      sentences: [ s19, s23 ]
+      q: "Einmal steht „notre“, einmal „nos“. Woran liegt das?"
+      options:
+        - "Klasse ist Einzahl, Freunde sind Mehrzahl."
+        - "Klasse ist weiblich, Freunde sind männlich."
+        - "„Nos“ steht nur bei Personen."
+    words:
+      - { id: la-classe, fr: "la classe", de: "die Klasse" }
+      - { id: le-livre, fr: "le livre", de: "das Buch" }
+      - { id: un-eleve, fr: "un élève", de: "ein Schüler" }
+      - { id: la-cantine, fr: "la cantine", de: "die Mensa" }
+      - { id: la-recre, fr: "la récré", de: "die Pause" }
+    sentences:
+      - { id: s19, fr: "Notre classe est sympa.", de: "Unsere Klasse ist nett.", gap: [ Notre, Nos, Leurs ], why: "*Classe* ist Einzahl, also *notre*.", rule: notre-votre }
+      - { id: s20, fr: "Où sont vos livres ?", de: "Wo sind eure Bücher?", alt: [ "Vos livres sont où ?", "Où est-ce que vos livres sont ?" ], gap: [ vos, votre, nos ], why: "Mehrere Bücher, also *vos*. *Nos* heißt „unsere“.", rule: notre-votre }
+      - { id: s21, fr: "Léa et Malik cherchent leur prof.", de: "Léa und Malik suchen ihren Lehrer.", alt: [ "Léa et Malik cherchent leur professeur." ], gap: [ leur, leurs, son ], why: "Der Lehrer gehört zu beiden, und es ist nur einer, also *leur*.", rule: notre-votre }
+      - { id: s22, fr: "Les élèves font leurs devoirs.", de: "Die Schüler machen ihre Hausaufgaben.", gap: [ leurs, leur, votre ], why: "*Devoirs* steht in der Mehrzahl, also *leurs*.", rule: notre-votre }
+      - { id: s23, fr: "Nos copains sont à la cantine.", de: "Unsere Freunde sind in der Mensa.", alt: [ "Nos amis sont à la cantine." ], gap: [ Nos, Notre, Votre ], why: "*Copains* steht in der Mehrzahl, also *nos*.", rule: notre-votre }
+      - { id: s24, fr: "Votre école est très grande.", de: "Eure Schule ist sehr groß." }
+  - rule:
+      id: pouvoir-vouloir
+      title: "Können und wollen: pouvoir, vouloir"
+      text:
+        - "*Pouvoir* heißt „können“ und „dürfen“, *vouloir* heißt „wollen“. Die Endungen sind bei beiden gleich."
+        - "Das zweite Verb steht in der Grundform direkt dahinter: *Je peux jouer.*"
+      examples:
+        - { fr: "je peux, je veux", de: "ich kann, ich will" }
+        - { fr: "tu peux, tu veux", de: "du kannst, du willst" }
+        - { fr: "il peut, il veut", de: "er kann, er will" }
+        - { fr: "nous pouvons, nous voulons", de: "wir können, wir wollen" }
+        - { fr: "vous pouvez, vous voulez", de: "ihr könnt, ihr wollt" }
+        - { fr: "ils peuvent, ils veulent", de: "sie können, sie wollen" }
+      note: "Hast du etwas gelernt, steht *savoir* statt *pouvoir*: *Je sais nager* heißt „Ich kann schwimmen“."
+    discover:
+      sentences: [ s25, s27 ]
+      q: "In beiden Sätzen stehen zwei Verben. Wie sieht das zweite aus?"
+      options:
+        - "Es steht in der Grundform."
+        - "Es hat dieselbe Endung wie das erste."
+        - "Es verliert seine Endung."
+    words:
+      - { id: jouer, fr: "jouer", de: "spielen" }
+      - { id: nager, fr: "nager", de: "schwimmen" }
+      - { id: venir, fr: "venir", de: "kommen" }
+      - { id: fermer, fr: "fermer", de: "zumachen" }
+      - { id: la-fenetre, fr: "la fenêtre", de: "das Fenster" }
+    sentences:
+      - { id: s25, fr: "Tu veux jouer avec nous ?", de: "Willst du mit uns spielen?", alt: [ "Est-ce que tu veux jouer avec nous ?", "Veux-tu jouer avec nous ?" ], gap: [ veux, veut, voulez ], why: "Zu *tu* gehört *veux*.", rule: pouvoir-vouloir }
+      - { id: s26, fr: "Je ne peux pas venir.", de: "Ich kann nicht kommen.", alt: [ "Je peux pas venir." ], gap: [ peux, peut, pouvons ], why: "Zu *je* gehört *peux*.", rule: pouvoir-vouloir }
+      - { id: s27, fr: "Est-ce que je peux fermer la fenêtre ?", de: "Darf ich das Fenster zumachen?", alt: [ "Je peux fermer la fenêtre ?", "Puis-je fermer la fenêtre ?" ], gap: [ fermer, ferme, fermez ], why: "Nach *peux* steht die Grundform.", rule: pouvoir-vouloir }
+      - { id: s28, fr: "Nous voulons faire une pause.", de: "Wir wollen eine Pause machen.", alt: [ "On veut faire une pause." ], gap: [ voulons, voulez, veulent ], why: "Zu *nous* gehört *voulons*.", rule: pouvoir-vouloir }
+      - { id: s29, fr: "Ils ne veulent pas nager.", de: "Sie wollen nicht schwimmen.", alt: [ "Elles ne veulent pas nager.", "Ils veulent pas nager.", "Elles veulent pas nager." ] }
+      - { id: s30, fr: "Elle peut venir à midi.", de: "Sie kann um zwölf Uhr kommen.", alt: [ "Elle peut venir à douze heures." ], gap: [ peut, peux, peuvent ], why: "Zu *elle* gehört *peut*.", rule: pouvoir-vouloir }
+
+dialog:
+  title: In der Pause
+  setting: Du bist für eine Woche an der Schule von Léa und Malik. In der Pause kommt Malik zu dir.
+  partner: malik
+  turns:
+    - { fr: "Salut ! Alors, tu aimes notre école ?", de: "Hallo! Na, gefällt dir unsere Schule?" }
+    - options: [ "Oui, votre école est très sympa.", "Oui, votre école a douze ans.", "Oui, notre école est un chien." ]
+      de: "Ja, eure Schule ist sehr nett."
+      why: "Malik sagt *notre école*, unsere Schule. Du antwortest mit *votre*, eure."
+    - { fr: "Qu'est-ce que tu fais cet après-midi ?", de: "Was machst du heute Nachmittag?" }
+    - options: [ "Je fais mes devoirs.", "Je suis mes devoirs.", "Il fait beau." ]
+      de: "Ich mache meine Hausaufgaben."
+      why: "Hausaufgaben „macht“ man, also *faire*."
+    - { fr: "Et après, tu veux venir au foot avec moi ?", de: "Und danach, willst du mit mir zum Fußball kommen?" }
+    - options: [ "Oui, super ! À quelle heure ?", "Oui, super ! À quelle école ?", "Oui, super ! Quel âge ?" ]
+      de: "Ja, super! Um wie viel Uhr?"
+      why: "Nach der Uhrzeit fragst du mit *à quelle heure*."
+    - { fr: "Le match commence à quatre heures et demie.", de: "Das Spiel fängt um halb fünf an." }
+    - options: [ "D'accord. Et où est-ce qu'on joue ?", "D'accord. Et quand est-ce qu'on joue ?", "D'accord. Et pourquoi est-ce qu'il pleut ?" ]
+      de: "Okay. Und wo spielen wir?"
+      why: "Die Uhrzeit kennst du schon, jetzt fehlt der Ort. „Wo“ heißt *où*."
+    - { fr: "Dans le parc, à côté de l'école.", de: "Im Park neben der Schule." }
+    - options: [ "Parfait, je peux venir à vélo.", "Parfait, je peux venir en Italie.", "Parfait, je ne veux pas jouer." ]
+      de: "Perfekt, ich kann mit dem Rad kommen."
+      why: "Der Park ist gleich um die Ecke, da passt das Fahrrad."
+    - { fr: "Génial ! Mais où est mon sac de sport ?", de: "Toll! Aber wo ist meine Sporttasche?" }
+
+story:
+  title: "Malik est en retard"
+  lines:
+    - { fr: "Il est huit heures moins le quart et Malik dort encore.", de: "Es ist Viertel vor acht und Malik schläft noch." }
+    - { fr: "Oh non ! Le cours commence à huit heures !", de: "Oh nein! Der Unterricht fängt um acht an!", voice: malik }
+    - { fr: "Il ne mange pas et il cherche ses chaussures.", de: "Er isst nichts und sucht seine Schuhe." }
+    - { fr: "Il va à l'école à vélo, très vite.", de: "Er fährt mit dem Rad zur Schule, ganz schnell." }
+    - { fr: "Mais devant l'école, il n'y a pas d'élèves.", de: "Aber vor der Schule sind keine Schüler." }
+    - { fr: "Allô, Léa ? Pourquoi est-ce que l'école est fermée ?", de: "Hallo, Léa? Warum ist die Schule zu?", voice: malik }
+    - { fr: "Malik, c'est samedi ! Je veux dormir !", de: "Malik, es ist Samstag! Ich will schlafen!", voice: lea }
+  questions:
+    - q: "Wie spät ist es am Anfang?"
+      options: [ "Viertel vor acht", "Viertel nach acht", "Halb acht" ]
+    - q: "Wie kommt Malik zur Schule?"
+      options: [ "Mit dem Rad", "Mit dem Bus", "Zu Fuß" ]
+    - q: "Warum ist die Schule zu?"
+      options: [ "Es ist Samstag.", "Es sind Ferien.", "Es ist noch zu früh." ]
+
+listening:
+  title: "Eine Nachricht von Malik"
+  setting: "Malik plant den Mittwoch und schickt dir eine Sprachnachricht."
+  figure: malik
+  lines:
+    - { fr: "Salut, c'est Malik ! Tu as le temps mercredi ?", de: "Hallo, hier ist Malik! Hast du am Mittwoch Zeit?", voice: malik }
+    - { fr: "Le mercredi après-midi, nous n'avons pas cours.", de: "Mittwochnachmittags haben wir keinen Unterricht.", voice: malik }
+    - { fr: "À deux heures, je fais de la musique avec mes copains.", de: "Um zwei mache ich Musik mit meinen Freunden.", voice: malik }
+    - { fr: "Après, nous voulons aller à la piscine.", de: "Danach wollen wir ins Schwimmbad gehen.", voice: malik }
+    - { fr: "Léa ne peut pas venir, elle a un cours de danse.", de: "Léa kann nicht kommen, sie hat Tanzunterricht.", voice: malik }
+    - { fr: "La piscine ferme à six heures et demie.", de: "Das Schwimmbad schließt um halb sieben.", voice: malik }
+    - { fr: "Alors, est-ce que tu veux venir avec nous ?", de: "Also, willst du mitkommen?", voice: malik }
+  gist:
+    q: "Was möchte Malik?"
+    options: [ "Er lädt dich für Mittwoch ein.", "Er sagt ein Treffen ab.", "Er braucht Hilfe bei den Hausaufgaben." ]
+  details:
+    - q: "Was macht Malik um zwei Uhr?"
+      options: [ "Musik", "Sport", "Hausaufgaben" ]
+    - q: "Warum kann Léa nicht kommen?"
+      options: [ "Sie hat Tanzunterricht.", "Sie ist krank.", "Sie muss lernen." ]
+    - q: "Wann schließt das Schwimmbad?"
+      options: [ "Um halb sieben", "Um halb sechs", "Um sechs" ]
+  points:
+    - "Am Mittwochnachmittag ist kein Unterricht."
+    - "Um zwei macht Malik Musik mit Freunden."
+    - "Danach geht es ins Schwimmbad."
+    - "Léa kann nicht, sie hat Tanzunterricht."
+    - "Das Schwimmbad schließt um halb sieben."
+
+reading:
+  title: "Tom est nouveau"
+  words:
+    - { id: nouveau, fr: "nouveau", de: "neu" }
+    - { id: timide, fr: "timide", de: "schüchtern" }
+    - { id: le-banc, fr: "le banc", de: "die Bank" }
+    - { id: la-cour, fr: "la cour", de: "der Schulhof" }
+    - { id: partager, fr: "partager", de: "teilen" }
+    - { id: le-gateau, fr: "le gâteau", de: "der Kuchen" }
+    - { id: le-dessin, fr: "le dessin", de: "die Zeichnung" }
+    - { id: la-guitare, fr: "la guitare", de: "die Gitarre" }
+    - { id: ensemble, fr: "ensemble", de: "zusammen" }
+    - { id: derriere, fr: "derrière", de: "hinter" }
+  lines:
+    - { fr: "Tom est nouveau dans la classe de Léa.", de: "Tom ist neu in Léas Klasse." }
+    - { fr: "Il est timide et il ne parle pas beaucoup.", de: "Er ist schüchtern und spricht nicht viel." }
+    - { fr: "À la récré, il est seul sur un banc dans la cour.", de: "In der Pause sitzt er allein auf einer Bank im Schulhof." }
+    - { fr: "Léa veut partager son gâteau avec Tom.", de: "Léa will ihren Kuchen mit Tom teilen." }
+    - { fr: "Tom a un joli dessin dans son livre.", de: "Tom hat eine hübsche Zeichnung in seinem Buch." }
+    - { fr: "C'est madame Laurent avec une grande guitare !", de: "Das ist Frau Laurent mit einer großen Gitarre!" }
+    - { fr: "Tom et Léa regardent le dessin ensemble.", de: "Tom und Léa schauen sich die Zeichnung zusammen an." }
+    - { fr: "Mais qui est derrière le banc ? Madame Laurent !", de: "Aber wer steht hinter der Bank? Frau Laurent!" }
+  questions:
+    - q: "Wo sitzt Tom in der Pause?"
+      options: [ "Auf einer Bank", "In der Mensa", "Am Fenster" ]
+    - q: "Was will Léa mit ihm teilen?"
+      options: [ "Ihren Kuchen", "Ihr Buch", "Ihre Gitarre" ]
+    - q: "Wen hat Tom gezeichnet?"
+      options: [ "Madame Laurent", "Léa", "Malik" ]
+
+literal:
+  dialog:
+    - "Hallo! Also, du magst unsere Schule?"
+    - "Ja, eure Schule ist sehr nett."
+    - "Was-ist-es dass du machst diesen Nachmittag?"
+    - "Ich mache meine Hausaufgaben."
+    - "Und danach, du willst kommen zum Fußball mit mir?"
+    - "Ja, super! Um welche Stunde?"
+    - "Das Spiel beginnt um vier Stunden und halbe."
+    - "Einverstanden. Und wo ist-es dass-man spielt?"
+    - "In dem Park, an Seite von der-Schule."
+    - "Perfekt, ich kann kommen mit Fahrrad."
+    - "Genial! Aber wo ist meine Tasche von Sport?"
+  story:
+    - "Es ist acht Stunden weniger das Viertel und Malik schläft noch."
+    - "Oh nein! Der Unterricht beginnt um acht Stunden!"
+    - "Er nicht isst (nicht) und er sucht seine Schuhe."
+    - "Er geht zu der-Schule mit Fahrrad, sehr schnell."
+    - "Aber vor der-Schule, es nicht-dort hat (nicht) von-Schülern."
+    - "Hallo, Léa? Warum ist-es dass die-Schule ist geschlossen?"
+    - "Malik, das-ist Samstag! Ich will schlafen!"
+  listening:
+    - "Hallo, das-ist Malik! Du hast die Zeit Mittwoch?"
+    - "Den Mittwoch Nachmittag, wir nicht-haben (nicht) Unterricht."
+    - "Um zwei Stunden, ich mache von der Musik mit meinen Freunden."
+    - "Danach, wir wollen gehen in das Schwimmbad."
+    - "Léa nicht kann (nicht) kommen, sie hat einen Unterricht von Tanz."
+    - "Das Schwimmbad schließt um sechs Stunden und halbe."
+    - "Also, ist-es dass du willst kommen mit uns?"
+  reading:
+    - "Tom ist neu in der Klasse von Léa."
+    - "Er ist schüchtern und er nicht spricht (nicht) viel."
+    - "In der Pause, er ist allein auf einer Bank in dem Schulhof."
+    - "Léa will teilen ihren Kuchen mit Tom."
+    - "Tom hat eine hübsche Zeichnung in seinem Buch."
+    - "Das-ist Frau Laurent mit einer großen Gitarre!"
+    - "Tom und Léa anschauen die Zeichnung zusammen."
+    - "Aber wer ist hinter der Bank? Frau Laurent!"
