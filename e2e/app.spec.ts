@@ -651,11 +651,37 @@ test('Paare-Sprint mit Nachschub, Abzug, Ende und Rekord', async ({ page }) => {
   await page.clock.runFor(95_000)
   await expect(page.getByRole('heading', { name: 'Nuovo record!' })).toBeVisible()
   await expect(page.locator('.score')).toHaveText('4')
+  await expect(page.getByText('Noch 26 Paare bis Bronze.')).toBeVisible()
   await expect(page.getByRole('button', { name: wrong })).toBeVisible()
   await button(page, 'Fertig').click()
   await expect(page.getByText('Rekord 4')).toBeVisible()
   await page.reload()
   await expect(page.getByText('Rekord 4')).toBeVisible()
+})
+
+test('Paare-Sprint erreicht eine Stufe', async ({ page }) => {
+  await page.clock.install({ time: new Date('2026-01-15T10:00:00') })
+  await seedWith(page, { ...finishedUnit('al-bar'), sprintBest: 57 })
+  await page.goto('')
+  await expect(page.locator('.rank')).toHaveText('SilberNoch 13 Paare bis Gold.')
+  await button(page, 'Los geht’s').click()
+
+  const status = page.getByRole('status')
+  for (let i = 1; i <= 30; i++) {
+    await expect(status).toBeEmpty()
+    const it = (await page.locator('.column[lang=it] button:enabled').first().textContent())!
+    const shown = await page.locator('.column[lang=de] button:enabled').allTextContents()
+    await button(page, it).click()
+    await button(page, words.find((w) => w.text === it && shown.includes(w.de))!.de).click()
+    await expect(page.locator('.tally span')).toHaveText(`${i}`)
+    await page.clock.runFor(400)
+  }
+  await expect(status).toHaveText('Bronze erreicht!')
+
+  await page.clock.runFor(95_000)
+  await expect(page.getByText('Bronze. Noch 20 Paare bis Silber.')).toBeVisible()
+  await button(page, 'Fertig').click()
+  await expect(page.locator('.rank')).toHaveText('SilberNoch 13 Paare bis Gold.')
 })
 
 test('Mikrofon bleibt auf Wunsch bis zum Ende der Sitzung an', async ({ page }) => {

@@ -2,9 +2,10 @@ import { useEffect, useState } from 'react'
 import { units, type Item } from '../content'
 import type { Progress } from '../core/progress'
 import { seeded } from '../core/random'
-import { needsRefill, PENALTY_SECONDS, refill, solve, SPRINT_SECONDS, sprintDeck, sprintWords, startBoard, type Slot } from '../core/sprint'
+import { needsRefill, PENALTY_SECONDS, refill, solve, SPRINT_SECONDS, sprintDeck, sprintWords, startBoard, tierOf, type Slot } from '../core/sprint'
 import { playAudio, preloadAudio, stopAudio } from '../platform/audio'
 import { CloseButton, Lines } from './controls'
+import { Medal, toNextTier } from './Medal'
 import { language } from '../language'
 
 type Side = 'text' | 'de'
@@ -33,6 +34,7 @@ function Round({ progress, onFinish, onClose, onRestart }: Props & { onRestart: 
   const [clash, setClash] = useState<Choice[]>([])
   const [missed, setMissed] = useState<Item[]>([])
   const over = left <= 0
+  const tier = tierOf(board.solved)
 
   useEffect(() => preloadAudio(game.deck.slice(0, 30).map((w) => w.id)), [game])
 
@@ -80,11 +82,16 @@ function Round({ progress, onFinish, onClose, onRestart }: Props & { onRestart: 
     return (
       <main className="page finish">
         <section className="hero">
+          <Medal tier={tier} className="fresh big" />
           <h1 className="display" lang={language.code}>
             {record ? language.sprint.record : language.sprint.over}
           </h1>
           <p className="score">{board.solved}</p>
           <p>{board.solved === 1 ? 'Paar gefunden' : 'Paare gefunden'}</p>
+          <p>
+            {tier && <span className="strong">{tier.name}. </span>}
+            {toNextTier(board.solved)}
+          </p>
           {game.best > 0 && <p>{record ? `Dein alter Rekord war ${game.best}.` : `Dein Rekord ist ${game.best}.`}</p>}
         </section>
         {missed.length > 0 && (
@@ -136,6 +143,7 @@ function Round({ progress, onFinish, onClose, onRestart }: Props & { onRestart: 
         <div className="caption">
           <h1>Paare-Sprint</h1>
           <p className="tally">
+            {tier && <Medal key={tier.id} tier={tier} className="fresh" />}
             <span key={board.solved}>{board.solved}</span> {board.solved === 1 ? 'Paar' : 'Paare'}
           </p>
         </div>
@@ -143,7 +151,9 @@ function Round({ progress, onFinish, onClose, onRestart }: Props & { onRestart: 
           {column('text', board.text)}
           {column('de', board.de)}
         </div>
-        <p role="status">{clash.length > 0 && `Das passt nicht zusammen, ${PENALTY_SECONDS} Sekunden Abzug.`}</p>
+        <p role="status">
+          {clash.length > 0 ? `Das passt nicht zusammen, ${PENALTY_SECONDS} Sekunden Abzug.` : tier?.pairs === board.solved && <span className="strong">{tier.name} erreicht!</span>}
+        </p>
       </div>
     </main>
   )
