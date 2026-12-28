@@ -1,0 +1,362 @@
+id: family-and-pets
+title: "Familie und Haustiere"
+subtitle: "Deine Familie vorstellen, Fragen stellen und über Tiere reden"
+stage: 1
+schoolOnly: true
+picture:
+  en: "Big Ben"
+  de: "Big Ben in London"
+  about: "Big Ben heißt eigentlich nur die große Glocke im Turm. Sie wiegt fast 14 Tonnen und schlägt seit 1859 die Stunden. Der Turm selbst ist 96 Meter hoch und trägt den Namen Elizabeth Tower."
+lessons:
+  - rule:
+      id: possessives
+      title: "Mein, dein, sein: my, your, his"
+      text:
+        - "Wem etwas gehört, sagst du mit *my*, *your*, *his*, *her*, *its*, *our* und *their*. Sie ändern sich nie, auch nicht in der Mehrzahl."
+        - "Bei Jungen steht *his*, bei Mädchen *her*, bei Tieren und Dingen *its*."
+      examples:
+        - { en: "my brother, my brothers", de: "mein Bruder, meine Brüder" }
+        - { en: "Ben and his dog", de: "Ben und sein Hund" }
+        - { en: "Ruby and her dog", de: "Ruby und ihr Hund" }
+      note: "*Its* ohne Apostroph heißt „sein“ oder „ihr“, *it's* heißt „es ist“."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Einmal steht „his“, einmal „her“. Wovon hängt das ab?"
+      options:
+        - "Davon, wem etwas gehört"
+        - "Davon, was jemand hat"
+        - "Davon, wie viele es sind"
+    words:
+      - { id: parents, en: "parents", de: "Eltern" }
+      - { id: sister, en: "sister", de: "Schwester" }
+      - { id: brother, en: "brother", de: "Bruder" }
+      - { id: name, en: "name", de: "Name" }
+      - { id: rabbit, en: "rabbit", de: "Kaninchen" }
+    sentences:
+      - { id: s01, en: "Ben loves his rabbit.", de: "Ben liebt sein Kaninchen.", gap: [ "his", "her", "its" ], why: "Ben ist ein Junge, also *his*.", rule: possessives }
+      - { id: s02, en: "Ruby loves her sister.", de: "Ruby liebt ihre Schwester.", gap: [ "her", "his", "their" ], why: "Ruby ist ein Mädchen, also *her*.", rule: possessives }
+      - { id: s03, en: "What's your name?", de: "Wie heißt du?", alt: [ "What is your name?" ] }
+      - { id: s04, en: "Our parents are at work.", de: "Unsere Eltern sind bei der Arbeit.", gap: [ "Our", "We", "Us" ], why: "Vor *parents* steht das Wort für „unsere“, also *our*.", rule: possessives }
+      - { id: s05, en: "My brother is six.", de: "Mein Bruder ist sechs.", alt: [ "My brother is six years old." ] }
+      - { id: s06, en: "They love their dogs.", de: "Sie lieben ihre Hunde.", gap: [ "their", "they", "her" ], why: "Die Hunde gehören mehreren, also *their*.", rule: possessives }
+  - rule:
+      id: question-words
+      title: "Fragewörter: who, what, where"
+      text:
+        - "Fragewörter stehen ganz vorn. Danach geht die Frage weiter wie immer."
+        - "*Who* heißt „wer“ und *where* heißt „wo“. Die beiden verwechselt man leicht."
+      examples:
+        - { en: "Who is that?", de: "Wer ist das?" }
+        - { en: "Where do you live?", de: "Wo wohnst du?" }
+        - { en: "How old are you?", de: "Wie alt bist du?" }
+      note: "*What's he like?* fragt, wie jemand ist, und nicht, was er mag."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Beide Fragen beginnen mit „wh“. Wonach fragt „who“?"
+      options:
+        - "Nach einer Person"
+        - "Nach einem Ort"
+        - "Nach einer Uhrzeit"
+    words:
+      - { id: who, en: "who", de: "wer" }
+      - { id: what, en: "what", de: "was" }
+      - { id: where, en: "where", de: "wo" }
+      - { id: how, en: "how", de: "wie" }
+      - { id: old, en: "old", de: "alt" }
+    sentences:
+      - { id: s07, en: "Who is your best friend?", de: "Wer ist dein bester Freund?", alt: [ "Who's your best friend?" ], gap: [ "Who", "Where", "What" ], why: "Du fragst nach einer Person, also *who*.", rule: question-words }
+      - { id: s08, en: "Where does your uncle live?", de: "Wo wohnt dein Onkel?", gap: [ "Where", "Who", "What" ], why: "Du fragst nach einem Ort, also *where*.", rule: question-words }
+      - { id: s09, en: "How old is your sister?", de: "Wie alt ist deine Schwester?", gap: [ "How", "What", "Who" ], why: "„Wie alt“ heißt *how old*.", rule: question-words }
+      - { id: s10, en: "What do you do at the weekend?", de: "Was machst du am Wochenende?" }
+      - { id: s11, en: "Who are they?", de: "Wer sind sie?" }
+      - { id: s12, en: "Where are my shoes?", de: "Wo sind meine Schuhe?", gap: [ "Where", "Who", "How" ], why: "Du suchst einen Ort, also *where*.", rule: question-words }
+  - rule:
+      id: short-answers
+      title: "Kurz antworten: Yes, I do."
+      text:
+        - "Nur *yes* oder *no* klingt im Englischen unhöflich. Nimm das erste Wort der Frage noch einmal mit."
+        - "Auf *Do you …?* sagst du *Yes, I do.* oder *No, I don't.* Auf *Is she …?* sagst du *Yes, she is.* oder *No, she isn't.*"
+      examples:
+        - { en: "Are you tired? Yes, I am.", de: "Bist du müde? Ja." }
+        - { en: "Does he like tea? No, he doesn't.", de: "Mag er Tee? Nein." }
+        - { en: "Have you got a pet? Yes, I have.", de: "Hast du ein Haustier? Ja." }
+      note: "Bei *Yes, I am.* gibt es keine Kurzform. *Yes, I'm.* ist falsch."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Woher kommt das letzte Wort der Antwort?"
+      options:
+        - "Es ist das erste Wort der Frage."
+        - "Es ist immer gleich."
+        - "Es ist das letzte Wort der Frage."
+    words:
+      - { id: pet, en: "pet", de: "Haustier" }
+      - { id: cat, en: "cat", de: "Katze" }
+      - { id: funny, en: "funny", de: "lustig" }
+      - { id: to-like, en: "to like", de: "mögen" }
+      - { id: to-bark, en: "to bark", de: "bellen" }
+    sentences:
+      - { id: s13, en: "Do you like cats? Yes, I do.", de: "Magst du Katzen? Ja.", gap: [ "do", "am", "like" ], why: "Die Frage beginnt mit *do*, also endet die Antwort damit.", rule: short-answers }
+      - { id: s14, en: "Is your cat old? No, she isn't.", de: "Ist deine Katze alt? Nein.", alt: [ "Is your cat old? No, it isn't.", "Is your cat old? No, he isn't." ], gap: [ "isn't", "doesn't", "hasn't" ], why: "Die Frage beginnt mit *is*, also *isn't*.", rule: short-answers }
+      - { id: s15, en: "Does your dog bark? Yes, he does.", de: "Bellt dein Hund? Ja.", alt: [ "Does your dog bark? Yes, she does.", "Does your dog bark? Yes, it does." ], gap: [ "does", "do", "is" ], why: "Die Frage beginnt mit *does*, also kommt es wieder.", rule: short-answers }
+      - { id: s16, en: "Have you got a pet? No, I haven't.", de: "Hast du ein Haustier? Nein.", alt: [ "Do you have a pet? No, I don't." ] }
+      - { id: s17, en: "My rabbit is very funny.", de: "Mein Kaninchen ist sehr lustig." }
+      - { id: s18, en: "Are they your cats? Yes, they are.", de: "Sind das deine Katzen? Ja.", alt: [ "Are those your cats? Yes, they are." ] }
+  - rule:
+      id: this-these
+      title: "Dies und das: this, that, these, those"
+      text:
+        - "*This* und *these* zeigen auf etwas in deiner Nähe, *that* und *those* auf etwas weiter weg."
+        - "*This* und *that* stehen bei einem Ding, *these* und *those* bei mehreren."
+      examples:
+        - { en: "this photo here", de: "dieses Foto hier" }
+        - { en: "those people over there", de: "die Leute da drüben" }
+        - { en: "These are my friends.", de: "Das sind meine Freunde." }
+      note: "Stellst du jemanden vor, sagst du *This is Ben.*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Einmal geht es um eine Person, einmal um mehrere. Was ändert sich?"
+      options:
+        - "Aus „this“ wird „these“."
+        - "Aus „this“ wird „that“."
+        - "Nichts"
+    words:
+      - { id: photo, en: "photo", de: "Foto" }
+      - { id: uncle, en: "uncle", de: "Onkel" }
+      - { id: tall, en: "tall", de: "groß (Menschen)" }
+      - { id: glasses, en: "glasses", de: "Brille" }
+      - { id: hair, en: "hair", de: "Haare" }
+    sentences:
+      - { id: s19, en: "This is my uncle in the photo.", de: "Das ist mein Onkel auf dem Foto.", gap: [ "This", "These", "Those" ], why: "Es ist ein Onkel, also *this*.", rule: this-these }
+      - { id: s20, en: "These are my parents.", de: "Das sind meine Eltern.", alt: [ "Those are my parents." ], gap: [ "These", "This", "That" ], why: "Es sind zwei, also *these*.", rule: this-these }
+      - { id: s21, en: "Who is that tall man over there?", de: "Wer ist der große Mann da drüben?", alt: [ "Who's that tall man over there?" ], gap: [ "that", "those", "these" ], why: "Er ist weiter weg und allein, also *that*.", rule: this-these }
+      - { id: s22, en: "My sister has got long hair.", de: "Meine Schwester hat lange Haare.", alt: [ "My sister has long hair." ] }
+      - { id: s23, en: "Those glasses are funny.", de: "Die Brille da ist lustig.", gap: [ "Those", "That", "This" ], why: "*Glasses* ist im Englischen Mehrzahl, also *those*.", rule: this-these }
+      - { id: s24, en: "Are these your glasses?", de: "Ist das deine Brille?", alt: [ "Are those your glasses?" ] }
+  - rule:
+      id: ordinals
+      title: "Erster, zweiter: Datum"
+      text:
+        - "Die ersten drei Ordnungszahlen sind eigene Wörter: *first*, *second*, *third*. Danach hängst du -th an: *fourth*, *sixth*, *tenth*."
+        - "Beim Datum sagst du *on the third of May*. Du schreibst nur *3rd May* oder *3 May*."
+      examples:
+        - { en: "the first of June", de: "der erste Juni" }
+        - { en: "on the fifth of March", de: "am fünften März" }
+        - { en: "on the twentieth of July", de: "am zwanzigsten Juli" }
+      note: "Monate und Wochentage schreibt man groß. *Fifth*, *eighth*, *ninth* und *twelfth* sehen etwas anders aus als die Zahl."
+    discover:
+      sentences: [ s25, s27 ]
+      q: "Was steht bei einem Datum zwischen Tag und Monat?"
+      options:
+        - "„of“"
+        - "„in“"
+        - "Nichts"
+    words:
+      - { id: month, en: "month", de: "Monat" }
+      - { id: first, en: "first", de: "erste, erster" }
+      - { id: second, en: "second", de: "zweite, zweiter" }
+      - { id: third, en: "third", de: "dritte, dritter" }
+      - { id: date, en: "date", de: "Datum" }
+    sentences:
+      - { id: s25, en: "My birthday is on the third of May.", de: "Mein Geburtstag ist am dritten Mai.", alt: [ "My birthday is on the 3rd of May." ], gap: [ "third", "three", "thirty" ], why: "Beim Datum steht die Ordnungszahl, also *third*.", rule: ordinals }
+      - { id: s26, en: "January is the first month.", de: "Januar ist der erste Monat.", gap: [ "first", "one", "once" ], why: "„Der erste“ heißt *the first*.", rule: ordinals }
+      - { id: s27, en: "Her birthday is on the tenth of June.", de: "Ihr Geburtstag ist am zehnten Juni.", alt: [ "Her birthday is on the 10th of June." ], gap: [ "on", "in", "at" ], why: "Vor einem Datum steht *on*.", rule: ordinals }
+      - { id: s28, en: "What's the date today?", de: "Welches Datum ist heute?", alt: [ "What is the date today?", "What date is it today?" ] }
+      - { id: s29, en: "This is my second cat.", de: "Das ist meine zweite Katze.", gap: [ "second", "two", "twice" ], why: "„Die zweite“ heißt *the second*.", rule: ordinals }
+      - { id: s30, en: "He lives on the third floor.", de: "Er wohnt im dritten Stock." }
+
+dialog:
+  title: "Zu Besuch bei Ruby"
+  setting: "Du bist zum ersten Mal bei Ruby zu Hause. An der Wand hängen viele Fotos."
+  partner: ruby
+  turns:
+    - en: "Come in! Look, these are our family photos."
+      de: "Komm rein! Schau, das sind unsere Familienfotos."
+    - options:
+        - "Who is that tall man?"
+        - "Where is that tall man?"
+        - "How is that tall man?"
+      de: "Wer ist der große Mann da?"
+      why: "Du fragst nach einer Person, also *who*."
+    - en: "That's my uncle Joe. He's got three rabbits."
+      de: "Das ist mein Onkel Joe. Er hat drei Kaninchen."
+    - options:
+        - "What are their names?"
+        - "What are his names?"
+        - "What are its name?"
+      de: "Wie heißen sie?"
+      why: "Es sind drei Kaninchen, also *their*."
+    - en: "Salt, Pepper and Ketchup! Have you got a pet?"
+      de: "Salz, Pfeffer und Ketchup! Hast du ein Haustier?"
+    - options:
+        - "No, I haven't. But I like cats."
+        - "No, I don't. But I am cats."
+        - "No, I'm not. But I like maths."
+      de: "Nein. Aber ich mag Katzen."
+      why: "Die Frage beginnt mit *have*, also *No, I haven't.*"
+    - en: "Me too! This is our cat. Her name is Queen."
+      de: "Ich auch! Das ist unsere Katze. Sie heißt Queen."
+    - options:
+        - "She's cute! How old is she?"
+        - "She's cute! Who is she?"
+        - "She's cute! What date is she?"
+      de: "Ist die süß! Wie alt ist sie?"
+      why: "Nach dem Alter fragst du mit *how old*."
+    - en: "She's two. Her birthday is on the first of April."
+      de: "Sie ist zwei. Ihr Geburtstag ist am ersten April."
+    - options:
+        - "Really? Is that a joke?"
+        - "Really? Is that a month?"
+        - "Really? Is that your uncle?"
+      de: "Wirklich? Ist das ein Witz?"
+      why: "Am ersten April macht man Scherze."
+    - en: "No, it isn't! But every year she gets a toy mouse."
+      de: "Nein! Aber jedes Jahr bekommt sie eine Spielzeugmaus."
+
+story:
+  title: "Ben's new pet"
+  lines:
+    - { en: "Ben has got two dogs, but he wants a rabbit too.", de: "Ben hat zwei Hunde, aber er möchte auch ein Kaninchen." }
+    - { en: "On his birthday there is a box on the table.", de: "An seinem Geburtstag steht eine Schachtel auf dem Tisch." }
+    - { en: "Is this my rabbit?", de: "Ist das mein Kaninchen?", voice: ben }
+    - { en: "His parents smile.", de: "Seine Eltern lächeln." }
+    - { en: "Ben opens the box, but there isn't a rabbit.", de: "Ben öffnet die Schachtel, aber da ist kein Kaninchen." }
+    - { en: "Who is that?", de: "Wer ist das?", voice: ben }
+    - { en: "It's a small robot with big ears.", de: "Es ist ein kleiner Roboter mit großen Ohren." }
+    - { en: "The two dogs look at it and bark.", de: "Die zwei Hunde schauen ihn an und bellen." }
+    - { en: "Then the robot barks too!", de: "Dann bellt auch der Roboter!" }
+  questions:
+    - q: "Was wünscht sich Ben?"
+      options:
+        - "Ein Kaninchen"
+        - "Einen Hund"
+        - "Einen Roboter"
+    - q: "Was ist in der Schachtel?"
+      options:
+        - "Ein kleiner Roboter"
+        - "Ein kleines Kaninchen"
+        - "Nichts"
+    - q: "Was macht der Roboter am Ende?"
+      options:
+        - "Er bellt."
+        - "Er läuft weg."
+        - "Er geht kaputt."
+
+listening:
+  title: "Eine Nachricht von Ruby"
+  setting: "Ruby hat dir eine Sprachnachricht geschickt. Es geht um ihre Familie."
+  figure: ruby
+  lines:
+    - { en: "Hi, it's Ruby! My family is really big.", de: "Hallo, hier ist Ruby! Meine Familie ist wirklich groß.", voice: ruby }
+    - { en: "I've got two brothers and a little sister.", de: "Ich habe zwei Brüder und eine kleine Schwester.", voice: ruby }
+    - { en: "Her name is Lily and she's four.", de: "Sie heißt Lily und ist vier.", voice: ruby }
+    - { en: "My brothers are thirteen. They're twins!", de: "Meine Brüder sind dreizehn. Sie sind Zwillinge!", voice: ruby }
+    - { en: "On Sundays our grandparents come for lunch.", de: "Sonntags kommen unsere Großeltern zum Mittagessen.", voice: ruby }
+    - { en: "Their dog comes too, and our cat hates him.", de: "Ihr Hund kommt auch mit, und unsere Katze hasst ihn.", voice: ruby }
+    - { en: "Have you got brothers or sisters? Tell me!", de: "Hast du Geschwister? Erzähl mal!", voice: ruby }
+  gist:
+    q: "Worum geht es?"
+    options:
+      - "Ruby stellt ihre Familie vor."
+      - "Ruby lädt dich zum Geburtstag ein."
+      - "Ruby sucht ihre Katze."
+  details:
+    - q: "Wie alt ist Lily?"
+      options:
+        - "Vier"
+        - "Vierzehn"
+        - "Dreizehn"
+    - q: "Was ist an Rubys Brüdern besonders?"
+      options:
+        - "Sie sind Zwillinge."
+        - "Sie wohnen bei den Großeltern."
+        - "Sie haben am gleichen Tag wie Ruby Geburtstag."
+    - q: "Wer kommt sonntags mit den Großeltern?"
+      options:
+        - "Ihr Hund"
+        - "Ihre Katze"
+        - "Lily"
+  points:
+    - "Ruby hat zwei Brüder und eine kleine Schwester."
+    - "Lily ist vier, die Brüder sind dreizehn und Zwillinge."
+    - "Sonntags kommen die Großeltern zum Mittagessen."
+    - "Die Katze mag den Hund der Großeltern nicht."
+
+reading:
+  title: "Where is Houdini?"
+  words:
+    - { id: guinea-pig, en: "guinea pig", de: "Meerschweinchen" }
+    - { id: carrot, en: "carrot", de: "Karotte" }
+    - { id: kitchen, en: "kitchen", de: "Küche" }
+    - { id: sofa, en: "sofa", de: "Sofa" }
+    - { id: to-open, en: "to open", de: "öffnen" }
+    - { id: door, en: "door", de: "Tür" }
+    - { id: bathroom, en: "bathroom", de: "Badezimmer" }
+    - { id: bed, en: "bed", de: "Bett" }
+    - { id: to-eat, en: "to eat", de: "essen, fressen" }
+    - { id: ear, en: "ear", de: "Ohr" }
+  lines:
+    - { en: "Ruby's sister Lily has got a guinea pig.", de: "Rubys Schwester Lily hat ein Meerschweinchen." }
+    - { en: "Its name is Houdini, and it loves carrots.", de: "Es heißt Houdini und liebt Karotten." }
+    - { en: "Today the little door is open. Where is Houdini?", de: "Heute steht die kleine Tür offen. Wo ist Houdini?" }
+    - { en: "Is he in the kitchen? No, he isn't.", de: "Ist er in der Küche? Nein." }
+    - { en: "Is he behind the sofa? No, but there is an old sandwich.", de: "Ist er hinter dem Sofa? Nein, aber da ist ein altes Sandwich." }
+    - { en: "Ruby looks in the bathroom, and Lily looks in her bed.", de: "Ruby schaut ins Badezimmer und Lily in ihr Bett." }
+    - { en: "Then their dad opens his bag. Two small ears!", de: "Dann öffnet ihr Vater seine Tasche. Zwei kleine Ohren!" }
+    - { en: "Houdini is eating Dad's lunch.", de: "Houdini frisst gerade Papas Mittagessen." }
+  questions:
+    - q: "Was mag Houdini besonders?"
+      options:
+        - "Karotten"
+        - "Sandwiches"
+        - "Betten"
+    - q: "Was liegt hinter dem Sofa?"
+      options:
+        - "Ein altes Sandwich"
+        - "Houdini"
+        - "Eine Karotte"
+    - q: "Wo ist Houdini?"
+      options:
+        - "In der Tasche des Vaters"
+        - "In Lilys Bett"
+        - "Im Badezimmer"
+
+literal:
+  dialog:
+    - "Komm herein! Schau, diese sind unsere Familie Fotos."
+    - "Wer ist jener große Mann?"
+    - "Das-ist mein Onkel Joe. Er-hat bekommen drei Kaninchen."
+    - "Was sind ihre Namen?"
+    - "Salz, Pfeffer und Ketchup! Hast du bekommen ein Haustier?"
+    - "Nein, ich habe-nicht. Aber ich mag Katzen."
+    - "Mir auch! Dies ist unsere Katze. Ihr Name ist Königin."
+    - "Sie-ist süß! Wie alt ist sie?"
+    - "Sie-ist zwei. Ihr Geburtstag ist auf dem ersten von April."
+    - "Wirklich? Ist das ein Witz?"
+    - "Nein, es ist-nicht! Aber jedes Jahr sie bekommt eine Spielzeug Maus."
+  story:
+    - "Ben hat bekommen zwei Hunde, aber er will ein Kaninchen auch."
+    - "An seinem Geburtstag dort ist eine Schachtel auf dem Tisch."
+    - "Ist dies mein Kaninchen?"
+    - "Seine Eltern lächeln."
+    - "Ben öffnet die Schachtel, aber dort ist-nicht ein Kaninchen."
+    - "Wer ist das?"
+    - "Es-ist ein kleiner Roboter mit großen Ohren."
+    - "Die zwei Hunde schauen auf es und bellen."
+    - "Dann der Roboter bellt auch!"
+  listening:
+    - "Hallo, es-ist Ruby! Meine Familie ist wirklich groß."
+    - "Ich-habe bekommen zwei Brüder und eine kleine Schwester."
+    - "Ihr Name ist Lily und sie-ist vier."
+    - "Meine Brüder sind dreizehn. Sie-sind Zwillinge!"
+    - "An Sonntagen unsere Großeltern kommen für Mittagessen."
+    - "Ihr Hund kommt auch, und unsere Katze hasst ihn."
+    - "Hast du bekommen Brüder oder Schwestern? Erzähle mir!"
+  reading:
+    - "Rubys Schwester Lily hat bekommen ein Meer- Schweinchen."
+    - "Sein Name ist Houdini, und es liebt Karotten."
+    - "Heute die kleine Tür ist offen. Wo ist Houdini?"
+    - "Ist er in der Küche? Nein, er ist-nicht."
+    - "Ist er hinter dem Sofa? Nein, aber dort ist ein altes Sandwich."
+    - "Ruby schaut in das Badezimmer, und Lily schaut in ihr Bett."
+    - "Dann ihr Papa öffnet seine Tasche. Zwei kleine Ohren!"
+    - "Houdini ist essend Papas Mittagessen."

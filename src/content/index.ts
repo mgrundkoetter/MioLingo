@@ -1,5 +1,5 @@
 import { language } from '../language'
-import { examSchema, figureSchema, unitSchema, type DialogSource, type ExamSource, type ListeningSource, type LiteralSource, type Question, type ReadingSource, type Rule, type SentenceSource, type StorySource, type TellSource, type UnitSource, type Voice, type WordSource } from './schema'
+import { examSchema, figureSchema, schoolSchema, unitSchema, type DialogSource, type ExamSource, type ListeningSource, type LiteralSource, type Question, type ReadingSource, type Rule, type SentenceSource, type StorySource, type TellSource, type UnitSource, type Voice, type WordSource } from './schema'
 
 export type { Question, Voice }
 
@@ -44,6 +44,9 @@ export type Unit = {
   title: string
   subtitle: string
   stage: number
+
+  /** Gehört nur zum Schulpfad */
+  schoolOnly?: boolean
   picture: UnitSource['picture']
   lessons: Lesson[]
   dialog: Dialog
@@ -186,6 +189,57 @@ const synonyms = new Map<string, string[]>()
 for (const { text, de } of sources.flatMap((u) => [...u.lessons, u.reading]).flatMap((l) => l.words)) synonyms.set(de, [...(synonyms.get(de) ?? []), text])
 
 export const units: Unit[] = sources.map((source) => buildUnit(source, rules, synonyms))
+
+const schoolFiles = import.meta.glob<unknown>('#sprache/school.yaml', { eager: true, import: 'default' })
+
+const [school] = Object.values(schoolFiles).map((source) => schoolSchema.parse(source))
+
+export type Topic = { id: string; title: string; lessons: Lesson[] }
+
+/** Ein Abschnitt trägt eine Nummer, wenn er eine Stufe mit eigenem Test ist. */
+export type Part = { title: string; stage?: number; units: Unit[] }
+
+/** Ein Lernpfad bestimmt, welche Einheiten in welcher Reihenfolge drankommen. */
+export type Path = { id: 'travel' | 'school'; title: string; parts: Part[]; units: Unit[]; topics: { grammar: Topic[]; themes: Topic[] }; source?: { title: string; url: string } }
+
+const unitById = (id: string) => {
+  const unit = units.find((u) => u.id === id)
+  if (!unit) throw new Error(`Unbekannte Einheit ${id}`)
+  return unit
+}
+
+const buildTopic = ({ id, title, lessons }: { id: string; title: string; lessons: string[] }): Topic => ({
+  id,
+  title,
+  lessons: lessons.flatMap((name) => {
+    const [unitId, number] = name.split('/')
+    return unitById(unitId!).lessons.filter((l) => !number || l.number === Number(number))
+  }),
+})
+
+const buildPath = (path: Omit<Path, 'units'>): Path => ({ ...path, units: path.parts.flatMap((p) => p.units) })
+
+const travelUnits = units.filter((u) => !u.schoolOnly)
+
+export const paths: Path[] = [
+  buildPath({
+    id: 'travel',
+    title: 'Reise und Alltag',
+    parts: [...new Set(travelUnits.map((u) => u.stage))].map((stage) => ({ title: `Stufe ${stage}, ${language.stages[stage - 1]}`, stage, units: travelUnits.filter((u) => u.stage === stage) })),
+    topics: { grammar: [], themes: [] },
+  }),
+  ...(school
+    ? [
+        buildPath({
+          id: 'school',
+          title: school.title,
+          parts: school.grades.map((g) => ({ title: g.title, units: g.units.map(unitById) })),
+          topics: { grammar: school.grammar.map(buildTopic), themes: school.themes.map(buildTopic) },
+          source: school.source,
+        }),
+      ]
+    : []),
+]
 
 const examFiles = import.meta.glob<ExamSource[]>('#sprache/exams.yaml', { eager: true, import: 'default' })
 

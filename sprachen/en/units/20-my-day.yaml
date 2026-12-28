@@ -1,0 +1,362 @@
+id: my-day
+title: "Zuhause und Tagesablauf"
+subtitle: "Dein Zimmer beschreiben, die Uhrzeit sagen und von deinem Tag erzählen"
+stage: 1
+schoolOnly: true
+picture:
+  en: "Stonehenge"
+  de: "Stonehenge"
+  about: "Die Steine stehen seit mehr als 4000 Jahren im Süden von England. Die größten wiegen über 20 Tonnen, einige der kleineren kommen aus dem rund 200 Kilometer entfernten Wales. Wozu der Kreis diente, weiß bis heute niemand genau."
+lessons:
+  - rule:
+      id: prepositions-place
+      title: "Wo ist es? on, under, next to"
+      text:
+        - "Wo etwas ist, sagst du mit *on* (auf), *under* (unter), *behind* (hinter), *between* (zwischen), *next to* (neben) und *in front of* (vor)."
+        - "Anders als im Deutschen ändert sich danach nichts: *the bed*, *under the bed*."
+      examples:
+        - { en: "The cat is under the table.", de: "Die Katze ist unter dem Tisch." }
+        - { en: "The lamp is next to the bed.", de: "Die Lampe steht neben dem Bett." }
+        - { en: "He's in front of the house.", de: "Er ist vor dem Haus." }
+      note: "Bilder und Poster hängen *on the wall*, nicht *at the wall*."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "„Under the chair“, „next to the window“: Was passiert mit „the“?"
+      options:
+        - "Es bleibt immer gleich."
+        - "Es wird zu „them“."
+        - "Es fällt weg."
+    words:
+      - { id: wall, en: "wall", de: "Wand" }
+      - { id: chair, en: "chair", de: "Stuhl" }
+      - { id: window, en: "window", de: "Fenster" }
+      - { id: shelf, en: "shelf", de: "Regal" }
+      - { id: lamp, en: "lamp", de: "Lampe" }
+    sentences:
+      - { id: s01, en: "My bag is under the chair.", de: "Meine Tasche ist unter dem Stuhl.", gap: [ "under", "between", "at" ], why: "„Unter“ heißt *under*.", rule: prepositions-place }
+      - { id: s02, en: "There's a poster on the wall.", de: "An der Wand hängt ein Poster.", alt: [ "There is a poster on the wall." ], gap: [ "on", "at", "to" ], why: "An der Wand heißt *on the wall*.", rule: prepositions-place }
+      - { id: s03, en: "The lamp is next to the window.", de: "Die Lampe steht neben dem Fenster.", gap: [ "next", "beside", "under" ], why: "„Neben“ heißt *next to*, das *to* steht schon da.", rule: prepositions-place }
+      - { id: s04, en: "My books are on the shelf.", de: "Meine Bücher sind im Regal." }
+      - { id: s05, en: "The dog is sleeping behind the door.", de: "Der Hund schläft hinter der Tür." }
+      - { id: s06, en: "The chair is between the bed and the shelf.", de: "Der Stuhl steht zwischen dem Bett und dem Regal.", gap: [ "between", "behind", "under" ], why: "Er steht zwischen zwei Dingen, also *between*.", rule: prepositions-place }
+  - rule:
+      id: the-time
+      title: "Wie spät ist es?"
+      text:
+        - "Bis zur halben Stunde sagst du *past*, danach *to*: *ten past six*, *ten to seven*."
+        - "*Half past six* ist halb sieben. Im Englischen zählt die Stunde, die schon vorbei ist."
+      examples:
+        - { en: "It's quarter past eight.", de: "Es ist Viertel nach acht." }
+        - { en: "It's half past eight.", de: "Es ist halb neun." }
+        - { en: "It's quarter to nine.", de: "Es ist Viertel vor neun." }
+      note: "*Am* steht für die Zeit bis mittags, *pm* für die Zeit danach: *7 pm* ist 19 Uhr."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "„Half past seven“ ist halb acht. Welche Stunde nennt das Englische?"
+      options:
+        - "Die, die schon vorbei ist"
+        - "Die, die als Nächstes kommt"
+        - "Immer sieben"
+    words:
+      - { id: midday, en: "midday", de: "Mittag" }
+      - { id: quarter, en: "quarter", de: "Viertel" }
+      - { id: to-get-up, en: "to get up", de: "aufstehen" }
+      - { id: to-brush, en: "to brush", de: "putzen, bürsten" }
+      - { id: tooth, en: "tooth", de: "Zahn" }
+    sentences:
+      - { id: s07, en: "I get up at half past six.", de: "Ich stehe um halb sieben auf.", alt: [ "At half past six I get up." ], gap: [ "past", "to", "at" ], why: "Halb sieben ist eine halbe Stunde nach sechs, also *past*.", rule: the-time }
+      - { id: s08, en: "It's quarter to eight.", de: "Es ist Viertel vor acht.", alt: [ "It is quarter to eight.", "It's a quarter to eight." ], gap: [ "to", "past", "at" ], why: "„Vor“ heißt bei der Uhrzeit *to*.", rule: the-time }
+      - { id: s09, en: "What time is it?", de: "Wie spät ist es?", alt: [ "What's the time?", "What is the time?" ] }
+      - { id: s10, en: "School starts at ten past eight.", de: "Die Schule beginnt um zehn nach acht.", gap: [ "past", "to", "after" ], why: "„Nach“ heißt bei der Uhrzeit *past*.", rule: the-time }
+      - { id: s11, en: "I brush my teeth at eight o'clock.", de: "Ich putze mir um acht Uhr die Zähne.", alt: [ "At eight o'clock I brush my teeth." ] }
+      - { id: s12, en: "We have lunch at half past twelve.", de: "Wir essen um halb eins zu Mittag.", alt: [ "At half past twelve we have lunch." ] }
+  - rule:
+      id: frequency
+      title: "Immer, oft, nie"
+      text:
+        - "Wörter wie *always*, *often*, *sometimes* und *never* stehen vor dem Verb."
+        - "Nur bei *am*, *are* und *is* stehen sie dahinter."
+      examples:
+        - { en: "I always have breakfast.", de: "Ich frühstücke immer." }
+        - { en: "She never drinks milk.", de: "Sie trinkt nie Milch." }
+        - { en: "He is often late.", de: "Er ist oft zu spät." }
+      note: "*Sometimes* darf auch am Satzanfang stehen."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Wo steht das Wort für „oft“ oder „nie“ in diesen Sätzen?"
+      options:
+        - "Vor dem Verb"
+        - "Nach dem Verb"
+        - "Am Ende"
+    words:
+      - { id: always, en: "always", de: "immer" }
+      - { id: sometimes, en: "sometimes", de: "manchmal" }
+      - { id: dinner, en: "dinner", de: "Abendessen" }
+      - { id: to-watch, en: "to watch", de: "ansehen, schauen" }
+      - { id: shower, en: "shower", de: "Dusche" }
+    sentences:
+      - { id: s13, en: "I often read in bed.", de: "Ich lese oft im Bett." }
+      - { id: s14, en: "He never cleans his room.", de: "Er putzt nie sein Zimmer.", alt: [ "He never tidies his room." ] }
+      - { id: s15, en: "We always have dinner at seven.", de: "Wir essen immer um sieben zu Abend.", alt: [ "We always have dinner at seven o'clock." ] }
+      - { id: s16, en: "She sometimes watches films.", de: "Sie schaut manchmal Filme.", alt: [ "Sometimes she watches films.", "She watches films sometimes." ], gap: [ "watches", "watch", "watching" ], why: "Bei *she* bekommt das Verb ein -es.", rule: frequency }
+      - { id: s17, en: "My brother is always hungry.", de: "Mein Bruder ist immer hungrig.", gap: [ "is", "does", "has" ], why: "„Hungrig sein“ heißt *be hungry*. *Always* steht dahinter.", rule: frequency }
+      - { id: s18, en: "I never have a shower in the morning.", de: "Ich dusche nie am Morgen.", alt: [ "In the morning I never have a shower." ], gap: [ "never", "ever", "no" ], why: "„Nie“ heißt *never*.", rule: frequency }
+  - rule:
+      id: now-or-always
+      title: "Immer oder gerade jetzt?"
+      text:
+        - "Was regelmäßig passiert, steht in der einfachen Form: *I play*. Was gerade passiert, steht mit -ing: *I'm playing*."
+        - "Achte auf Signalwörter: *every day*, *always* und *often* gehören zur einfachen Form, *now* und *look* zur Form mit -ing."
+      examples:
+        - { en: "He plays football every day.", de: "Er spielt jeden Tag Fußball." }
+        - { en: "Look! He's playing football.", de: "Schau! Er spielt gerade Fußball." }
+      note: "Verben wie *know*, *like* und *want* stehen fast nie mit -ing."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Was verrät dir, dass der zweite Satz gerade passiert?"
+      options:
+        - "„now“ und „-ing“"
+        - "Das Wort „she“"
+        - "Nichts, man muss raten."
+    words:
+      - { id: every-day, en: "every day", de: "jeden Tag" }
+      - { id: now, en: "now", de: "jetzt" }
+      - { id: piano, en: "piano", de: "Klavier" }
+      - { id: to-clean, en: "to clean", de: "putzen" }
+      - { id: song, en: "song", de: "Lied" }
+    sentences:
+      - { id: s19, en: "She plays the piano every day.", de: "Sie spielt jeden Tag Klavier.", alt: [ "Every day she plays the piano." ], gap: [ "plays", "is playing", "play" ], why: "*Every day* heißt regelmäßig, also die einfache Form.", rule: now-or-always }
+      - { id: s20, en: "She is playing the piano now.", de: "Sie spielt jetzt Klavier.", alt: [ "She's playing the piano now.", "Now she is playing the piano." ], gap: [ "playing", "plays", "play" ], why: "*Now* heißt jetzt gerade, also mit -ing.", rule: now-or-always }
+      - { id: s21, en: "Look, Dad is cleaning the car!", de: "Schau, Papa putzt das Auto!", gap: [ "cleaning", "cleans", "clean" ], why: "Es passiert gerade, und vor der Lücke steht *is*.", rule: now-or-always }
+      - { id: s22, en: "I'm doing my homework at the moment.", de: "Ich mache gerade Hausaufgaben.", alt: [ "I am doing my homework at the moment.", "I'm doing my homework right now." ] }
+      - { id: s23, en: "We don't watch TV every day.", de: "Wir sehen nicht jeden Tag fern.", gap: [ "don't", "aren't", "isn't" ], why: "Einfache Form mit *we*, also *don't*.", rule: now-or-always }
+      - { id: s24, en: "Shh, the baby is sleeping!", de: "Pst, das Baby schläft!" }
+  - rule:
+      id: place-before-time
+      title: "Erst der Ort, dann die Zeit"
+      text:
+        - "Im Englischen steht der Ort vor der Zeit: *to school at eight*. Im Deutschen ist es umgekehrt."
+        - "Die Zeit darf auch ganz vorn stehen. In die Mitte gehört sie nicht."
+      examples:
+        - { en: "I go to school at eight.", de: "Ich gehe um acht zur Schule." }
+        - { en: "We were in London last year.", de: "Wir waren letztes Jahr in London." }
+        - { en: "At eight I go to school.", de: "Um acht gehe ich zur Schule." }
+      note: "Merkhilfe: O kommt im Alphabet vor Z, also Ort vor Zeit."
+    discover:
+      sentences: [ s25, s27 ]
+      q: "Was steht in diesen Sätzen zuerst, der Ort oder die Zeit?"
+      options:
+        - "Der Ort"
+        - "Die Zeit"
+        - "Das ist egal."
+    words:
+      - { id: to-go, en: "to go", de: "gehen" }
+      - { id: bus-stop, en: "bus stop", de: "Bushaltestelle" }
+      - { id: afternoon, en: "afternoon", de: "Nachmittag" }
+      - { id: upstairs, en: "upstairs", de: "oben (im Haus)" }
+      - { id: work, en: "work", de: "Arbeit" }
+    sentences:
+      - { id: s25, en: "I go to the bus stop at seven.", de: "Ich gehe um sieben zur Bushaltestelle.", alt: [ "At seven I go to the bus stop." ] }
+      - { id: s26, en: "Mum goes to work at half past seven.", de: "Mama geht um halb acht zur Arbeit.", alt: [ "At half past seven Mum goes to work." ], gap: [ "goes", "go", "going" ], why: "Bei *Mum* steht *goes*.", rule: place-before-time }
+      - { id: s27, en: "We play in the park in the afternoon.", de: "Wir spielen am Nachmittag im Park.", alt: [ "In the afternoon we play in the park." ] }
+      - { id: s28, en: "He is upstairs at the moment.", de: "Er ist im Moment oben.", alt: [ "At the moment he is upstairs.", "He's upstairs at the moment." ] }
+      - { id: s29, en: "I don't work at the weekend.", de: "Ich arbeite am Wochenende nicht." }
+      - { id: s30, en: "They meet at the bus stop every day.", de: "Sie treffen sich jeden Tag an der Bushaltestelle.", alt: [ "Every day they meet at the bus stop." ], gap: [ "at", "on", "to" ], why: "„An der Bushaltestelle“ heißt *at the bus stop*.", rule: place-before-time }
+
+dialog:
+  title: "Wo ist mein Handy?"
+  setting: "Es ist Viertel vor acht. Du holst Ben für die Schule ab, aber er ist noch nicht fertig."
+  partner: ben
+  turns:
+    - en: "Oh no, what time is it?"
+      de: "Oh nein, wie spät ist es?"
+    - options:
+        - "It's quarter to eight."
+        - "It's quarter to the bed."
+        - "It's always at eight."
+      de: "Es ist Viertel vor acht."
+      why: "*Quarter to eight* heißt „Viertel vor acht“."
+    - en: "I can't find my phone. It's always on my shelf!"
+      de: "Ich finde mein Handy nicht. Es liegt immer in meinem Regal!"
+    - options:
+        - "Is it under your bed?"
+        - "Is it under your birthday?"
+        - "Is it at eight o'clock?"
+      de: "Ist es unter deinem Bett?"
+      why: "Du fragst nach einem Ort."
+    - en: "No, there's only an old pizza. What are you doing?"
+      de: "Nein, da ist nur eine alte Pizza. Was machst du da?"
+    - options:
+        - "I'm calling your phone. Listen!"
+        - "I call your phone every day. Listen!"
+        - "I'm cleaning your phone. Listen!"
+      de: "Ich rufe dein Handy an. Hör mal!"
+      why: "Du machst es gerade jetzt, also *I'm calling*."
+    - en: "It's ringing! But where?"
+      de: "Es klingelt! Aber wo?"
+    - options:
+        - "Your dog is sleeping on it!"
+        - "Your dog never sleeps at home!"
+        - "Your dog is brushing its teeth!"
+      de: "Dein Hund schläft darauf!"
+      why: "Das Klingeln kommt vom Hund, der gerade darauf schläft."
+    - en: "Bad dog! The bus comes in five minutes."
+      de: "Böser Hund! Der Bus kommt in fünf Minuten."
+    - options:
+        - "I'm running to the bus stop now!"
+        - "I'm running now the bus stop!"
+        - "I'm sleeping at the bus stop!"
+      de: "Ich renne jetzt zur Bushaltestelle!"
+      why: "Erst der Ort, dann die Zeit: *to the bus stop now*."
+    - en: "OK. Wait! Where are my shoes?"
+      de: "In Ordnung. Warte! Wo sind meine Schuhe?"
+
+story:
+  title: "A very normal Monday"
+  lines:
+    - { en: "Mr Khan always gets up at six o'clock.", de: "Herr Khan steht immer um sechs Uhr auf." }
+    - { en: "He has a shower and makes a cup of tea.", de: "Er duscht und macht sich eine Tasse Tee." }
+    - { en: "Then he plays the guitar for ten minutes.", de: "Dann spielt er zehn Minuten Gitarre." }
+    - { en: "At half past seven he goes to the bus stop.", de: "Um halb acht geht er zur Bushaltestelle." }
+    - { en: "But today there is nobody at the bus stop.", de: "Aber heute ist niemand an der Bushaltestelle." }
+    - { en: "Where are the pupils? It's Monday!", de: "Wo sind die Schüler? Es ist Montag!", voice: khan }
+    - { en: "An old woman is walking her dog.", de: "Eine alte Frau führt ihren Hund aus." }
+    - { en: "Good morning, dear! It's Sunday today.", de: "Guten Morgen, mein Lieber! Heute ist Sonntag.", voice: rose }
+    - { en: "Mr Khan goes home and sleeps in his tie.", de: "Herr Khan geht nach Hause und schläft mit Krawatte." }
+  questions:
+    - q: "Was macht Herr Khan jeden Morgen?"
+      options:
+        - "Er spielt Gitarre."
+        - "Er führt den Hund aus."
+        - "Er liest Zeitung."
+    - q: "Warum ist niemand an der Haltestelle?"
+      options:
+        - "Es ist Sonntag."
+        - "Der Bus ist schon weg."
+        - "Es ist noch Nacht."
+    - q: "Was macht Herr Khan danach?"
+      options:
+        - "Er geht heim und schläft."
+        - "Er läuft zur Schule."
+        - "Er wartet auf den nächsten Bus."
+
+listening:
+  title: "Mein neues Zimmer"
+  setting: "Ben hat ein neues Zimmer und beschreibt es dir am Telefon."
+  figure: ben
+  lines:
+    - { en: "Hey! I'm sitting in my new room.", de: "Hey! Ich sitze in meinem neuen Zimmer.", voice: ben }
+    - { en: "It's upstairs, next to the bathroom.", de: "Es ist oben, neben dem Badezimmer.", voice: ben }
+    - { en: "My bed is under the window, so I always see the stars.", de: "Mein Bett steht unter dem Fenster, deshalb sehe ich immer die Sterne.", voice: ben }
+    - { en: "There's a big shelf between the door and the desk.", de: "Zwischen der Tür und dem Schreibtisch ist ein großes Regal.", voice: ben }
+    - { en: "My dogs often sleep in front of my bed.", de: "Meine Hunde schlafen oft vor meinem Bett.", voice: ben }
+    - { en: "Grandma Rose is singing in the kitchen at the moment.", de: "Oma Rose singt gerade in der Küche.", voice: ben }
+    - { en: "Come to my house on Saturday at three!", de: "Komm am Samstag um drei zu mir!", voice: ben }
+  gist:
+    q: "Was macht Ben?"
+    options:
+      - "Er beschreibt sein neues Zimmer."
+      - "Er sucht seine Hunde."
+      - "Er erzählt von seinem Schultag."
+  details:
+    - q: "Wo steht das Bett?"
+      options:
+        - "Unter dem Fenster"
+        - "Neben der Tür"
+        - "Zwischen Regal und Schreibtisch"
+    - q: "Wer singt gerade?"
+      options:
+        - "Oma Rose"
+        - "Ben"
+        - "Der Nachbar"
+    - q: "Wann sollst du kommen?"
+      options:
+        - "Am Samstag um drei"
+        - "Am Sonntag um drei"
+        - "Am Samstag um zwei"
+  points:
+    - "Das Zimmer ist oben, neben dem Bad."
+    - "Das Bett steht unter dem Fenster, man sieht die Sterne."
+    - "Die Hunde schlafen vor dem Bett."
+    - "Oma Rose singt in der Küche."
+    - "Du sollst am Samstag um drei kommen."
+
+reading:
+  title: "The night cleaner"
+  words:
+    - { id: night, en: "night", de: "Nacht" }
+    - { id: mouse, en: "mouse", de: "Maus" }
+    - { id: broom, en: "broom", de: "Besen" }
+    - { id: floor, en: "floor", de: "Fußboden" }
+    - { id: cupboard, en: "cupboard", de: "Schrank" }
+    - { id: living-room, en: "living room", de: "Wohnzimmer" }
+    - { id: to-wake-up, en: "to wake up", de: "aufwachen" }
+    - { id: clean, en: "clean", de: "sauber" }
+    - { id: carpet, en: "carpet", de: "Teppich" }
+    - { id: plate, en: "plate", de: "Teller" }
+  lines:
+    - { en: "Every night Rose goes to bed at ten.", de: "Jeden Abend geht Rose um zehn ins Bett." }
+    - { en: "There are always dirty plates on the table.", de: "Auf dem Tisch stehen immer schmutzige Teller." }
+    - { en: "But in the morning the kitchen is clean!", de: "Aber am Morgen ist die Küche sauber!" }
+    - { en: "Tonight she wakes up at half past two.", de: "Heute Nacht wacht sie um halb drei auf." }
+    - { en: "Something is moving in the living room.", de: "Im Wohnzimmer bewegt sich etwas." }
+    - { en: "Rose looks under the carpet and behind the cupboard.", de: "Rose schaut unter den Teppich und hinter den Schrank." }
+    - { en: "A small mouse is sitting on the floor with a little broom.", de: "Eine kleine Maus sitzt mit einem kleinen Besen auf dem Fußboden." }
+    - { en: "Now there is always cheese on Rose's plates.", de: "Jetzt liegt auf Roses Tellern immer Käse." }
+  questions:
+    - q: "Was wundert Rose am Morgen?"
+      options:
+        - "Die Küche ist sauber."
+        - "Der Käse ist weg."
+        - "Das Fenster ist offen."
+    - q: "Wann wacht Rose auf?"
+      options:
+        - "Um halb drei"
+        - "Um zehn"
+        - "Um halb zwei"
+    - q: "Wer putzt nachts?"
+      options:
+        - "Eine Maus"
+        - "Ben"
+        - "Die Nachbarin"
+
+literal:
+  dialog:
+    - "Oh nein, welche Zeit ist es?"
+    - "Es-ist Viertel zu acht."
+    - "Ich kann-nicht finden mein Handy. Es-ist immer auf meinem Regal!"
+    - "Ist es unter deinem Bett?"
+    - "Nein, dort-ist nur eine alte Pizza. Was bist du tuend?"
+    - "Ich-bin anrufend dein Handy. Hör-zu!"
+    - "Es-ist klingelnd! Aber wo?"
+    - "Dein Hund ist schlafend auf ihm!"
+    - "Schlechter Hund! Der Bus kommt in fünf Minuten."
+    - "Ich-bin rennend zu der Bus Haltestelle jetzt!"
+    - "OK. Warte! Wo sind meine Schuhe?"
+  story:
+    - "Herr Khan immer bekommt auf um sechs Uhr."
+    - "Er hat eine Dusche und macht eine Tasse von Tee."
+    - "Dann er spielt die Gitarre für zehn Minuten."
+    - "Um halb nach sieben er geht zu der Bus Haltestelle."
+    - "Aber heute dort ist niemand an der Bus Haltestelle."
+    - "Wo sind die Schüler? Es-ist Montag!"
+    - "Eine alte Frau ist ausführend ihren Hund."
+    - "Guten Morgen, Lieber! Es-ist Sonntag heute."
+    - "Herr Khan geht heim und schläft in seiner Krawatte."
+  listening:
+    - "Hey! Ich-bin sitzend in meinem neuen Zimmer."
+    - "Es-ist oben, nächst zu dem Badezimmer."
+    - "Mein Bett ist unter dem Fenster, also ich immer sehe die Sterne."
+    - "Dort-ist ein großes Regal zwischen der Tür und dem Schreibtisch."
+    - "Meine Hunde oft schlafen in Vorderseite von meinem Bett."
+    - "Oma Rose ist singend in der Küche in dem Moment."
+    - "Komm zu meinem Haus an Samstag um drei!"
+  reading:
+    - "Jede Nacht Rose geht zu Bett um zehn."
+    - "Dort sind immer schmutzige Teller auf dem Tisch."
+    - "Aber in dem Morgen die Küche ist sauber!"
+    - "Heute-Nacht sie wacht auf um halb nach zwei."
+    - "Etwas ist bewegend in dem Wohn- Zimmer."
+    - "Rose schaut unter den Teppich und hinter den Schrank."
+    - "Eine kleine Maus ist sitzend auf dem Fußboden mit einem kleinen Besen."
+    - "Jetzt dort ist immer Käse auf Roses Tellern."

@@ -1,0 +1,358 @@
+id: festivals-and-region
+title: "Feste und meine Region"
+subtitle: "Den Weg beschreiben, von Festen erzählen und deine Heimat vorstellen"
+stage: 2
+schoolOnly: true
+picture:
+  en: "Loch Ness"
+  de: "Loch Ness mit Urquhart Castle"
+  about: "Loch Ness liegt in Schottland, ist rund 37 Kilometer lang und an der tiefsten Stelle etwa 230 Meter tief. Am Ufer steht die Ruine von Urquhart Castle. Berühmt ist der See wegen Nessie, die trotz vieler Suchaktionen nie jemand gefunden hat."
+lessons:
+  - rule:
+      id: directions
+      title: "Nach dem Weg fragen"
+      text:
+        - "Den Weg beschreibst du mit der Grundform: *Go straight on. Turn left. Take the second street on the right.*"
+        - "Höflich fragst du mit *Excuse me, how do I get to the station?*"
+      examples:
+        - { en: "Go straight on.", de: "Geh geradeaus." }
+        - { en: "Turn left at the church.", de: "Bieg an der Kirche links ab." }
+        - { en: "It's on your right.", de: "Es ist auf der rechten Seite." }
+      note: "*Straight on* heißt „geradeaus“, *right* heißt „rechts“ und „richtig“."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Welche Form hat das Verb, wenn du einen Weg erklärst?"
+      options:
+        - "Die Grundform, wie bei einem Befehl"
+        - "Die Form mit „-ing“"
+        - "Die Vergangenheit"
+    words:
+      - { id: left, en: "left", de: "links" }
+      - { id: right, en: "right", de: "rechts" }
+      - { id: straight-on, en: "straight on", de: "geradeaus" }
+      - { id: station, en: "station", de: "Bahnhof" }
+      - { id: church, en: "church", de: "Kirche" }
+    sentences:
+      - { id: s01, en: "Turn left at the church.", de: "Bieg an der Kirche links ab.", alt: [ "At the church turn left." ], gap: [ "Turn", "Turns", "Turning" ], why: "Den Weg erklärst du mit der Grundform.", rule: directions }
+      - { id: s02, en: "Go straight on to the bridge.", de: "Geh geradeaus bis zur Brücke.", gap: [ "Go", "Goes", "Going" ], why: "Den Weg erklärst du mit der Grundform.", rule: directions }
+      - { id: s03, en: "Excuse me, how do I get to the station?", de: "Entschuldigung, wie komme ich zum Bahnhof?", gap: [ "get", "go to", "come" ], why: "Nach dem Weg fragst du mit *How do I get to …?*", rule: directions }
+      - { id: s04, en: "Take the second street on the right.", de: "Nimm die zweite Straße rechts.", alt: [ "Take the second road on the right." ], gap: [ "on", "at", "in" ], why: "„Rechts“ heißt hier *on the right*.", rule: directions }
+      - { id: s05, en: "The museum is on your left.", de: "Das Museum ist auf der linken Seite.", alt: [ "The museum is on the left." ] }
+      - { id: s06, en: "Is it far from here?", de: "Ist es weit von hier?" }
+  - rule:
+      id: manner-place-time
+      title: "Wie, wo, wann"
+      text:
+        - "Stehen mehrere Angaben am Satzende, kommt zuerst das Wie, dann das Wo, dann das Wann."
+        - "*We danced happily in the street last night.* Das Wann darf auch ganz vorn stehen."
+      examples:
+        - { en: "She sang loudly in the kitchen this morning.", de: "Sie hat heute Morgen in der Küche laut gesungen." }
+        - { en: "They waited quietly at the door.", de: "Sie warteten leise an der Tür." }
+      note: "Nach *go*, *come* und *arrive* steht das Wo meist direkt beim Verb: *He went home quickly.*"
+    discover:
+      sentences: [ s07, s09 ]
+      q: "In welcher Reihenfolge stehen die Angaben am Ende?"
+      options:
+        - "Wie, wo, wann"
+        - "Wann, wo, wie"
+        - "Wo, wann, wie"
+    words:
+      - { id: festival, en: "festival", de: "Fest, Festival" }
+      - { id: parade, en: "parade", de: "Umzug" }
+      - { id: firework, en: "firework", de: "Feuerwerk" }
+      - { id: loudly, en: "loudly", de: "laut (wie?)" }
+      - { id: happily, en: "happily", de: "fröhlich (wie?)" }
+    sentences:
+      - { id: s07, en: "We danced happily in the street last night.", de: "Wir haben gestern Abend fröhlich auf der Straße getanzt.", alt: [ "Last night we danced happily in the street." ], gap: [ "happily", "happy", "happier" ], why: "Es beschreibt, wie ihr getanzt habt, also mit -ly.", rule: manner-place-time }
+      - { id: s08, en: "I saw a parade in London last summer.", de: "Ich habe letzten Sommer in London einen Umzug gesehen.", alt: [ "Last summer I saw a parade in London." ] }
+      - { id: s09, en: "The band played loudly in the park yesterday.", de: "Die Band hat gestern laut im Park gespielt.", alt: [ "Yesterday the band played loudly in the park." ], gap: [ "loudly", "loud", "louder" ], why: "Es beschreibt, wie die Band gespielt hat, also mit -ly.", rule: manner-place-time }
+      - { id: s10, en: "The fireworks start at midnight.", de: "Das Feuerwerk beginnt um Mitternacht.", gap: [ "start", "starts", "starting" ], why: "*Fireworks* ist hier Mehrzahl, also ohne -s.", rule: manner-place-time }
+      - { id: s11, en: "We always go to the festival by train.", de: "Wir fahren immer mit dem Zug zum Fest.", alt: [ "We always take the train to the festival." ], gap: [ "by", "with", "in" ], why: "„Mit dem Zug“ heißt *by train*.", rule: manner-place-time }
+      - { id: s12, en: "The children sang quietly in the church.", de: "Die Kinder haben leise in der Kirche gesungen.", alt: [ "The children sang softly in the church." ] }
+  - rule:
+      id: as-as
+      title: "So groß wie: as big as"
+      text:
+        - "Ist etwas gleich, sagst du *as … as*: *as big as London*. Das Adjektiv ändert sich nicht."
+        - "Mit *not as … as* sagst du, dass etwas weniger ist: *Leeds isn't as big as London.*"
+      examples:
+        - { en: "He's as tall as his dad.", de: "Er ist so groß wie sein Vater." }
+        - { en: "My town isn't as old as Rome.", de: "Meine Stadt ist nicht so alt wie Rom." }
+      note: "Bei Unterschieden bleibt es bei *than*: *London is bigger than Leeds.*"
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Wie sagt das Englische „so … wie“?"
+      options:
+        - "Mit zweimal „as“"
+        - "Mit „so“ und „how“"
+        - "Mit „than“"
+    words:
+      - { id: region, en: "region", de: "Region" }
+      - { id: hill, en: "hill", de: "Hügel" }
+      - { id: popular, en: "popular", de: "beliebt" }
+      - { id: modern, en: "modern", de: "modern" }
+      - { id: factory, en: "factory", de: "Fabrik" }
+    sentences:
+      - { id: s13, en: "My town is as old as Edinburgh.", de: "Meine Stadt ist so alt wie Edinburgh.", gap: [ "old", "older", "oldest" ], why: "Zwischen *as* und *as* bleibt das Adjektiv, wie es ist.", rule: as-as }
+      - { id: s14, en: "Our river isn't as long as the Thames.", de: "Unser Fluss ist nicht so lang wie die Themse.", alt: [ "Our river is not as long as the Thames." ], gap: [ "long", "longer", "longest" ], why: "Zwischen *as* und *as* bleibt das Adjektiv, wie es ist.", rule: as-as }
+      - { id: s15, en: "The hills here are higher than in England.", de: "Die Hügel hier sind höher als in England.", gap: [ "than", "as", "that" ], why: "Es ist ein Unterschied, also *than*.", rule: as-as }
+      - { id: s16, en: "Our region is popular with tourists.", de: "Unsere Region ist bei Touristen beliebt." }
+      - { id: s17, en: "The old factory is now a modern museum.", de: "Die alte Fabrik ist jetzt ein modernes Museum.", alt: [ "Now the old factory is a modern museum." ] }
+      - { id: s18, en: "Football is as popular as music.", de: "Fußball ist so beliebt wie Musik.", alt: [ "Football is just as popular as music." ] }
+  - rule:
+      id: during-from-to
+      title: "Während, von, bis: during, from, to"
+      text:
+        - "*During* heißt „während“ und steht vor einem Nomen: *during the holidays*."
+        - "Von Anfang bis Ende sagst du *from … to*: *from Monday to Friday*."
+      examples:
+        - { en: "during the film", de: "während des Films" }
+        - { en: "from two to four o'clock", de: "von zwei bis vier Uhr" }
+        - { en: "while I was eating", de: "während ich gegessen habe" }
+      note: "Vor einem ganzen Satz steht *while*, vor einem Nomen *during*."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Was steht nach „during“?"
+      options:
+        - "Ein Nomen"
+        - "Ein ganzer Satz"
+        - "Eine Uhrzeit"
+    words:
+      - { id: during, en: "during", de: "während" }
+      - { id: christmas, en: "Christmas", de: "Weihnachten" }
+      - { id: easter, en: "Easter", de: "Ostern" }
+      - { id: holidays, en: "holidays", de: "Ferien" }
+      - { id: to-decorate, en: "to decorate", de: "schmücken" }
+    sentences:
+      - { id: s19, en: "We visit my aunt during the holidays.", de: "Wir besuchen in den Ferien meine Tante.", alt: [ "During the holidays we visit my aunt." ], gap: [ "during", "while", "when" ], why: "Danach kommt ein Nomen, also *during*.", rule: during-from-to }
+      - { id: s20, en: "The shop is open from nine to five.", de: "Der Laden hat von neun bis fünf geöffnet.", alt: [ "The shop is open from nine until five." ], gap: [ "to", "at", "past" ], why: "„Von … bis“ heißt *from … to*.", rule: during-from-to }
+      - { id: s21, en: "We decorate the tree at Christmas.", de: "Zu Weihnachten schmücken wir den Baum.", alt: [ "At Christmas we decorate the tree." ], gap: [ "at", "on", "by" ], why: "„Zu Weihnachten“ heißt *at Christmas*.", rule: during-from-to }
+      - { id: s22, en: "At Easter we look for eggs in the garden.", de: "Zu Ostern suchen wir im Garten Eier.", alt: [ "We look for eggs in the garden at Easter." ] }
+      - { id: s23, en: "I fell asleep during the film.", de: "Ich bin während des Films eingeschlafen.", alt: [ "During the film I fell asleep." ], gap: [ "during", "while", "for" ], why: "Danach kommt ein Nomen, also *during*.", rule: during-from-to }
+      - { id: s24, en: "The holidays start on Friday.", de: "Die Ferien beginnen am Freitag.", alt: [ "The holidays begin on Friday." ] }
+  - rule:
+      id: there-was
+      title: "Es gab, es wird geben"
+      text:
+        - "Aus *there is* und *there are* wird in der Vergangenheit *there was* und *there were*."
+        - "Für die Zukunft sagst du *there will be*, egal ob eins oder viele."
+      examples:
+        - { en: "There was a castle here.", de: "Hier stand eine Burg." }
+        - { en: "There were a lot of people.", de: "Es waren viele Leute da." }
+        - { en: "There will be music.", de: "Es wird Musik geben." }
+      note: "Fragen drehen die ersten Wörter um: *Was there a parade?*"
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Wonach richtet sich, ob „was“ oder „were“ steht?"
+      options:
+        - "Ob danach eins oder mehrere kommen"
+        - "Ob es lange her ist"
+        - "Ob man fragt"
+    words:
+      - { id: people, en: "people", de: "Leute" }
+      - { id: costume, en: "costume", de: "Kostüm" }
+      - { id: tradition, en: "tradition", de: "Tradition, Brauch" }
+      - { id: king, en: "king", de: "König" }
+      - { id: queen, en: "queen", de: "Königin" }
+    sentences:
+      - { id: s25, en: "There was a big party in the castle.", de: "In der Burg gab es eine große Feier.", alt: [ "In the castle there was a big party." ], gap: [ "was", "were", "is" ], why: "Es war eine Feier und sie ist vorbei, also *was*.", rule: there-was }
+      - { id: s26, en: "There were hundreds of people.", de: "Es waren Hunderte von Leuten da.", gap: [ "were", "was", "are" ], why: "*People* ist Mehrzahl, also *were*.", rule: there-was }
+      - { id: s27, en: "There will be a parade tomorrow.", de: "Morgen wird es einen Umzug geben.", alt: [ "Tomorrow there will be a parade." ], gap: [ "will", "was", "were" ], why: "*Tomorrow* liegt in der Zukunft, also *will be*.", rule: there-was }
+      - { id: s28, en: "The king lived here with his queen.", de: "Der König wohnte hier mit seiner Königin." }
+      - { id: s29, en: "It's an old tradition in our town.", de: "Das ist ein alter Brauch in unserer Stadt.", alt: [ "It is an old tradition in our town." ] }
+      - { id: s30, en: "Were there any costumes?", de: "Gab es Kostüme?", gap: [ "Were", "Was", "Did" ], why: "*Costumes* ist Mehrzahl, also *were*.", rule: there-was }
+
+dialog:
+  title: "Verlaufen in Edinburgh"
+  setting: "Du bist mit deiner Familie in Edinburgh und suchst die Burg. Du sprichst eine ältere Dame an."
+  partner: rose
+  turns:
+    - en: "Hello, dear! Can I help you?"
+      de: "Hallo, mein Schatz! Kann ich dir helfen?"
+    - options:
+        - "Yes, please. How do I get to the castle?"
+        - "Yes, please. How much do I get the castle?"
+        - "Yes, please. How old is my castle?"
+      de: "Ja, bitte. Wie komme ich zur Burg?"
+      why: "Nach dem Weg fragst du mit *How do I get to …?*"
+    - en: "Go straight on and turn left at the church."
+      de: "Geh geradeaus und bieg an der Kirche links ab."
+    - options:
+        - "Thank you. Is it far from here?"
+        - "Thank you. Is it as far as my dad?"
+        - "Thank you. Is it at Christmas?"
+      de: "Danke. Ist es weit von hier?"
+      why: "Du willst wissen, wie lange du noch läufst."
+    - en: "Only ten minutes. But there will be a lot of people today."
+      de: "Nur zehn Minuten. Aber heute werden viele Leute da sein."
+    - options:
+        - "Why? Is there a festival?"
+        - "Why? Is there a factory?"
+        - "Why? Were there a festival?"
+      de: "Warum? Gibt es ein Fest?"
+      why: "Viele Leute deuten auf ein Fest hin."
+    - en: "Yes! There's a parade from two to four."
+      de: "Ja! Von zwei bis vier gibt es einen Umzug."
+    - options:
+        - "Great! We have festivals in my town too."
+        - "Great! We have my town in festivals too."
+        - "Great! We have two parades in the kitchen."
+      de: "Toll! In meiner Stadt gibt es auch Feste."
+      why: "Du erzählst von deiner Heimat."
+    - en: "How lovely! Are they as loud as ours?"
+      de: "Wie schön! Sind sie so laut wie unsere?"
+    - options:
+        - "No, they aren't as loud as yours."
+        - "No, they aren't loud than yours."
+        - "No, they aren't louder as yours."
+      de: "Nein, sie sind nicht so laut wie eure."
+      why: "„Nicht so … wie“ heißt *not as … as*."
+    - en: "Here, take these. They're for your ears, dear!"
+      de: "Hier, nimm die. Die sind für deine Ohren, mein Schatz!"
+
+story:
+  title: "A night at Loch Ness"
+  lines:
+    - { en: "During the holidays Ben and Rose camped at Loch Ness.", de: "In den Ferien zelteten Ben und Rose am Loch Ness." }
+    - { en: "There was a big moon, and the water was as black as the night.", de: "Es war ein großer Mond zu sehen und das Wasser war so schwarz wie die Nacht." }
+    - { en: "Grandma, there's something in the water!", de: "Oma, da ist etwas im Wasser!", voice: ben }
+    - { en: "Something long and dark was moving slowly to the beach.", de: "Etwas Langes und Dunkles bewegte sich langsam zum Strand." }
+    - { en: "It's as big as a bus! It's Nessie!", de: "Es ist so groß wie ein Bus! Es ist Nessie!", voice: ben }
+    - { en: "Rose took her torch and walked quietly to the water.", de: "Rose nahm ihre Taschenlampe und ging leise zum Wasser." }
+    - { en: "There were twelve people in a long boat.", de: "In einem langen Boot saßen zwölf Leute." }
+    - { en: "Excuse me, how do we get to the hotel?", de: "Entschuldigung, wie kommen wir zum Hotel?", voice: khan }
+  questions:
+    - q: "Wo waren Ben und Rose?"
+      options:
+        - "Am Loch Ness"
+        - "An der Themse"
+        - "Am Meer"
+    - q: "Was glaubt Ben zu sehen?"
+      options:
+        - "Nessie"
+        - "Einen Bus"
+        - "Ein Boot"
+    - q: "Was war es wirklich?"
+      options:
+        - "Ein Boot mit zwölf Leuten"
+        - "Ein Baum"
+        - "Ein großer Fisch"
+
+listening:
+  title: "Stadtrundfahrt"
+  setting: "Du sitzt in einem Bus und fährst durch eine schottische Stadt. Der Reiseleiter spricht."
+  lines:
+    - { en: "Welcome to our town, ladies and gentlemen!", de: "Willkommen in unserer Stadt, meine Damen und Herren!", voice: khan }
+    - { en: "On your left you can see the old church.", de: "Links sehen Sie die alte Kirche.", voice: khan }
+    - { en: "There was a big fire here in 1870.", de: "Hier gab es 1870 ein großes Feuer.", voice: khan }
+    - { en: "The tower is as high as ten houses.", de: "Der Turm ist so hoch wie zehn Häuser.", voice: khan }
+    - { en: "Now we turn right and go to the harbour.", de: "Jetzt biegen wir rechts ab und fahren zum Hafen.", voice: khan }
+    - { en: "Tonight there will be fireworks over the water.", de: "Heute Abend wird es ein Feuerwerk über dem Wasser geben.", voice: khan }
+    - { en: "The bus stops here from three to half past three.", de: "Der Bus hält hier von drei bis halb vier.", voice: khan }
+  gist:
+    q: "Was hörst du?"
+    options:
+      - "Eine Stadtführung im Bus"
+      - "Eine Durchsage am Bahnhof"
+      - "Den Wetterbericht"
+  details:
+    - q: "Was passierte 1870?"
+      options:
+        - "Es gab ein großes Feuer."
+        - "Die Kirche wurde gebaut."
+        - "Der König kam zu Besuch."
+    - q: "Was gibt es heute Abend?"
+      options:
+        - "Ein Feuerwerk"
+        - "Einen Umzug"
+        - "Ein Konzert"
+    - q: "Wie lange hält der Bus?"
+      options:
+        - "Eine halbe Stunde"
+        - "Drei Stunden"
+        - "Zehn Minuten"
+  points:
+    - "Links steht die alte Kirche."
+    - "1870 gab es ein großes Feuer."
+    - "Der Turm ist so hoch wie zehn Häuser."
+    - "Heute Abend gibt es am Hafen ein Feuerwerk."
+    - "Der Bus hält von drei bis halb vier."
+
+reading:
+  title: "Bonfire Night"
+  words:
+    - { id: bonfire, en: "bonfire", de: "großes Feuer im Freien" }
+    - { id: parliament, en: "parliament", de: "Parlament" }
+    - { id: to-blow-up, en: "to blow up", de: "in die Luft sprengen" }
+    - { id: soldier, en: "soldier", de: "Soldat, Soldatin" }
+    - { id: plan, en: "plan", de: "Plan" }
+    - { id: november, en: "November", de: "November" }
+    - { id: to-light, en: "to light", de: "anzünden" }
+    - { id: toffee-apple, en: "toffee apple", de: "kandierter Apfel" }
+    - { id: sky, en: "sky", de: "Himmel" }
+    - { id: still, en: "still", de: "noch, immer noch" }
+  lines:
+    - { en: "In 1605 a group of men had a dangerous plan.", de: "Im Jahr 1605 hatte eine Gruppe von Männern einen gefährlichen Plan." }
+    - { en: "They wanted to blow up the parliament in London.", de: "Sie wollten das Parlament in London in die Luft sprengen." }
+    - { en: "One of them was Guy Fawkes.", de: "Einer von ihnen war Guy Fawkes." }
+    - { en: "But soldiers found him during the night.", de: "Aber Soldaten fanden ihn in der Nacht." }
+    - { en: "The king was safe, and the people lit bonfires.", de: "Der König war in Sicherheit und die Leute zündeten große Feuer an." }
+    - { en: "Today there are still bonfires on the fifth of November.", de: "Noch heute gibt es am fünften November große Feuer." }
+    - { en: "Families watch the fireworks in the sky and eat toffee apples.", de: "Familien schauen sich das Feuerwerk am Himmel an und essen kandierte Äpfel." }
+    - { en: "Ben says it's as good as Christmas.", de: "Ben sagt, es ist so gut wie Weihnachten." }
+  questions:
+    - q: "Was hatten die Männer 1605 vor?"
+      options:
+        - "Sie wollten das Parlament sprengen."
+        - "Sie wollten den König besuchen."
+        - "Sie wollten ein Fest feiern."
+    - q: "Wer fand Guy Fawkes?"
+      options:
+        - "Soldaten"
+        - "Der König"
+        - "Kinder"
+    - q: "Wann feiert man heute?"
+      options:
+        - "Am fünften November"
+        - "Am ersten November"
+        - "An Weihnachten"
+
+literal:
+  dialog:
+    - "Hallo, Schatz! Kann ich helfen dir?"
+    - "Ja, bitte. Wie tue ich bekommen zu der Burg?"
+    - "Geh gerade weiter und biege links an der Kirche."
+    - "Danke dir. Ist es weit von hier?"
+    - "Nur zehn Minuten. Aber dort werden sein eine Menge von Leuten heute."
+    - "Warum? Ist dort ein Fest?"
+    - "Ja! Dort-ist eine Parade von zwei zu vier."
+    - "Toll! Wir haben Feste in meiner Stadt auch."
+    - "Wie schön! Sind sie so laut wie unsere?"
+    - "Nein, sie sind-nicht so laut wie eure."
+    - "Hier, nimm diese. Sie-sind für deine Ohren, Schatz!"
+  story:
+    - "Während der Ferien Ben und Rose zelteten an Loch Ness."
+    - "Dort war ein großer Mond, und das Wasser war so schwarz wie die Nacht."
+    - "Oma, dort-ist etwas in dem Wasser!"
+    - "Etwas Langes und Dunkles war bewegend langsam zu dem Strand."
+    - "Es-ist so groß wie ein Bus! Es-ist Nessie!"
+    - "Rose nahm ihre Lampe und ging leise zu dem Wasser."
+    - "Dort waren zwölf Leute in einem langen Boot."
+    - "Entschuldige mich, wie tun wir bekommen zu dem Hotel?"
+  listening:
+    - "Willkommen zu unserer Stadt, Damen und Herren!"
+    - "Auf Ihrer Linken Sie können sehen die alte Kirche."
+    - "Dort war ein großes Feuer hier in 1870."
+    - "Der Turm ist so hoch wie zehn Häuser."
+    - "Jetzt wir biegen rechts und gehen zu dem Hafen."
+    - "Heute-Abend dort wird sein Feuerwerk über dem Wasser."
+    - "Der Bus hält hier von drei zu halb nach drei."
+  reading:
+    - "In 1605 eine Gruppe von Männern hatte einen gefährlichen Plan."
+    - "Sie wollten zu sprengen auf das Parlament in London."
+    - "Einer von ihnen war Guy Fawkes."
+    - "Aber Soldaten fanden ihn während der Nacht."
+    - "Der König war sicher, und die Leute zündeten Feuer."
+    - "Heute dort sind noch Feuer auf dem fünften von November."
+    - "Familien schauen die Feuerwerke in dem Himmel und essen Karamell Äpfel."
+    - "Ben sagt es-ist so gut wie Weihnachten."

@@ -1,0 +1,61 @@
+# Der Schulpfad folgt den Themen und der Grammatik des Lehrplans. Er nutzt vorhandene Einheiten
+# und ergänzt eigene für das, was dort fehlt. Diese stehen nicht im Reisepfad.
+title: Schule, Klasse 5 und 6
+source:
+  title: Lehrplan Gymnasium Sachsen, Englisch
+  url: https://www.schulportal.sachsen.de/lplandb/
+grades:
+  - title: Klasse 5
+    units: [ my-school, family-and-pets, my-day, my-town, clothes-and-party, my-weekend, body-and-friends ]
+  - title: Klasse 6
+    units: [ trip-to-dublin, countryside, stormy-coast, new-york, festivals-and-region, cooking, rules, media-and-environment ]
+
+# Unter diesen Namen kennt man die Themen aus dem Unterricht. `lessons` nennt Lektionen oder ganze Einheiten.
+grammar:
+  - { id: be-have-got, title: "be und have got", lessons: [ my-school/1, my-school/2 ] }
+  - { id: simple-present, title: "simple present", lessons: [ my-school/3, my-school/4 ] }
+  - { id: present-progressive, title: "present progressive", lessons: [ my-school/5, my-day/4 ] }
+  - { id: possessives, title: "possessive adjectives: my, your, his", lessons: [ family-and-pets/1 ] }
+  - { id: possessive-pronouns, title: "possessive pronouns: mine, yours", lessons: [ rules/5 ] }
+  - { id: genitive, title: "s-genitive: Ben's dog", lessons: [ trip-to-dublin/2 ] }
+  - { id: questions, title: "question words", lessons: [ family-and-pets/2, body-and-friends/4 ] }
+  - { id: short-answers, title: "short answers", lessons: [ family-and-pets/3 ] }
+  - { id: this-these, title: "this, that, these, those", lessons: [ family-and-pets/4 ] }
+  - { id: plurals, title: "plurals, there is und there are", lessons: [ my-town/1, my-town/2, clothes-and-party/2, festivals-and-region/5 ] }
+  - { id: numbers, title: "ordinal numbers, date und time", lessons: [ family-and-pets/5, my-day/2 ] }
+  - { id: object-pronouns, title: "object pronouns: me, him, us", lessons: [ my-town/5 ] }
+  - { id: prepositions, title: "prepositions: on, under, at, in", lessons: [ my-day/1, trip-to-dublin/4, festivals-and-region/4 ] }
+  - { id: word-order, title: "word order und adverbs of frequency", lessons: [ my-day/3, my-day/5, festivals-and-region/2 ] }
+  - { id: some-any, title: "some, any und quantifiers", lessons: [ my-town/3, trip-to-dublin/3, cooking/1, cooking/2, cooking/5 ] }
+  - { id: modals, title: "modals: can, must, may, should", lessons: [ my-town/4, body-and-friends/2, body-and-friends/3, stormy-coast/4, rules/1, rules/2, rules/3 ] }
+  - { id: simple-past, title: "simple past", lessons: [ my-weekend ] }
+  - { id: past-progressive, title: "past progressive", lessons: [ stormy-coast/2, stormy-coast/3 ] }
+  - { id: present-perfect, title: "present perfect", lessons: [ new-york ] }
+  - { id: going-to, title: "going to-future", lessons: [ trip-to-dublin/1 ] }
+  - { id: will-future, title: "will-future", lessons: [ stormy-coast/1 ] }
+  - { id: comparison, title: "comparison of adjectives", lessons: [ countryside/1, countryside/2, countryside/3, countryside/5, festivals-and-region/3 ] }
+  - { id: adverbs, title: "adverbs of manner", lessons: [ countryside/4 ] }
+  - { id: imperatives, title: "imperatives, let's, would like", lessons: [ cooking/4, clothes-and-party/4, trip-to-dublin/5 ] }
+  - { id: linking-words, title: "linking words: and, but, because", lessons: [ clothes-and-party/5, media-and-environment/5 ] }
+  - { id: relative-clauses, title: "who, which, that", lessons: [ rules/4 ] }
+  - { id: conditional-1, title: "conditional clauses I", lessons: [ stormy-coast/5 ] }
+  - { id: conditional-2, title: "conditional clauses II", lessons: [ dreams/1, dreams/2 ] }
+
+themes:
+  - { id: family, title: "Familie und Haustiere", lessons: [ family-and-pets ] }
+  - { id: home, title: "Zuhause und Tagesablauf", lessons: [ my-day ] }
+  - { id: school, title: "Schule", lessons: [ my-school, rules ] }
+  - { id: clothes, title: "Kleidung und Einkaufen", lessons: [ clothes-and-party/1, clothes-and-party/2, my-town/3 ] }
+  - { id: free-time, title: "Freizeit und Wochenende", lessons: [ clothes-and-party/3, clothes-and-party/4, my-weekend ] }
+  - { id: food, title: "Essen und Trinken", lessons: [ clothes-and-party/5, trip-to-dublin/5, cooking ] }
+  - { id: health, title: "Körper und Gesundheit", lessons: [ body-and-friends/1, body-and-friends/2, feeling-ill/1 ] }
+  - { id: friends, title: "Freundschaft und Streit", lessons: [ body-and-friends/3, body-and-friends/4, body-and-friends/5 ] }
+  - { id: farm, title: "Tiere und Bauernhof", lessons: [ countryside ] }
+  - { id: weather, title: "Wetter", lessons: [ stormy-coast ] }
+  - { id: town, title: "Stadt und Wegbeschreibung", lessons: [ my-town, festivals-and-region/1 ] }
+  - { id: region, title: "Meine Region", lessons: [ festivals-and-region/3 ] }
+  - { id: festivals, title: "Feste und Bräuche", lessons: [ festivals-and-region/2, festivals-and-region/4, festivals-and-region/5 ] }
+  - { id: travel, title: "Reisen und Ferien", lessons: [ trip-to-dublin, new-york ] }
+  - { id: phone, title: "Telefonieren", lessons: [ media-and-environment/1 ] }
+  - { id: jobs, title: "Berufe und Hausarbeit", lessons: [ media-and-environment/2, media-and-environment/3 ] }
+  - { id: environment, title: "Umwelt, Computer, Anleitungen", lessons: [ media-and-environment/4, media-and-environment/5 ] }

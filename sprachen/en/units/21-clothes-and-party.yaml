@@ -1,0 +1,360 @@
+id: clothes-and-party
+title: "Kleidung, Essen und Feiern"
+subtitle: "Einkaufen, über Hobbys reden und eine Party planen"
+stage: 1
+schoolOnly: true
+picture:
+  en: "Brighton Palace Pier"
+  de: "Der Pier von Brighton"
+  about: "Der Pier ragt gut 500 Meter weit ins Meer und wurde 1899 eröffnet. Auf ihm stehen Karussells, Buden und Spielautomaten. Brighton liegt südlich von London und ist mit dem Zug in etwa einer Stunde zu erreichen."
+lessons:
+  - rule:
+      id: how-much
+      title: "Was kostet das? How much is …?"
+      text:
+        - "Nach dem Preis fragst du mit *How much is …?* Bei mehreren Dingen heißt es *How much are …?*"
+        - "In Großbritannien zahlst du mit *pounds* und *pence*, in Irland mit *euros* und in den USA mit *dollars* und *cents*."
+      examples:
+        - { en: "How much is this T-shirt?", de: "Was kostet dieses T-Shirt?" }
+        - { en: "How much are these socks?", de: "Was kosten diese Socken?" }
+        - { en: "It's £4.50.", de: "Es kostet 4,50 Pfund." }
+      note: "Das Zeichen steht vor der Zahl, gesprochen kommt es danach: *£3* ist *three pounds*."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Einmal steht „is“, einmal „are“. Woran liegt das?"
+      options:
+        - "Daran, ob man ein Ding kauft oder mehrere"
+        - "Daran, wie teuer es ist"
+        - "Daran, wer verkauft"
+    words:
+      - { id: t-shirt, en: "T-shirt", de: "T-Shirt" }
+      - { id: sock, en: "sock", de: "Socke" }
+      - { id: pound, en: "pound", de: "Pfund" }
+      - { id: shop-assistant, en: "shop assistant", de: "Verkäufer, Verkäuferin" }
+      - { id: skirt, en: "skirt", de: "Rock" }
+    sentences:
+      - { id: s01, en: "How much is this skirt?", de: "Was kostet dieser Rock?", alt: [ "How much does this skirt cost?" ], gap: [ "is", "are", "do" ], why: "Es ist ein Rock, also *is*.", rule: how-much }
+      - { id: s02, en: "How much are these socks?", de: "Was kosten diese Socken?", alt: [ "How much do these socks cost?" ], gap: [ "are", "is", "does" ], why: "*Socks* ist Mehrzahl, also *are*.", rule: how-much }
+      - { id: s03, en: "The T-shirt is ten pounds.", de: "Das T-Shirt kostet zehn Pfund.", alt: [ "The T-shirt costs ten pounds." ] }
+      - { id: s04, en: "Can I pay in euros?", de: "Kann ich in Euro bezahlen?", alt: [ "Can I pay with euros?" ] }
+      - { id: s05, en: "The shop assistant is very friendly.", de: "Die Verkäuferin ist sehr freundlich." }
+      - { id: s06, en: "They are five dollars.", de: "Sie kosten fünf Dollar.", alt: [ "They're five dollars.", "They cost five dollars." ], gap: [ "are", "is", "have" ], why: "*They* steht für mehrere Dinge, also *are*.", rule: how-much }
+  - rule:
+      id: pair-of
+      title: "Hosen sind Mehrzahl: trousers"
+      text:
+        - "*Trousers*, *jeans*, *shorts* und *glasses* sind im Englischen immer Mehrzahl, weil sie zwei gleiche Teile haben."
+        - "Willst du eine Hose zählen, sagst du *a pair of trousers*."
+      examples:
+        - { en: "My jeans are new.", de: "Meine Jeans ist neu." }
+        - { en: "These trousers are too long.", de: "Diese Hose ist zu lang." }
+        - { en: "I need a pair of shorts.", de: "Ich brauche eine kurze Hose." }
+      note: "Auch die Schere gehört dazu: *The scissors are on the table.*"
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Im Deutschen ist es eine Hose. Was ist im Englischen anders?"
+      options:
+        - "„Trousers“ steht in der Mehrzahl."
+        - "„Trousers“ hat keinen Plural."
+        - "Es gibt kein Wort dafür."
+    words:
+      - { id: trousers, en: "trousers", de: "Hose" }
+      - { id: jeans, en: "jeans", de: "Jeans" }
+      - { id: jacket, en: "jacket", de: "Jacke" }
+      - { id: blue, en: "blue", de: "blau" }
+      - { id: dress, en: "dress", de: "Kleid" }
+    sentences:
+      - { id: s07, en: "These trousers are too long.", de: "Diese Hose ist zu lang.", gap: [ "are", "is", "has" ], why: "*Trousers* ist immer Mehrzahl, also *are*.", rule: pair-of }
+      - { id: s08, en: "Where are my blue jeans?", de: "Wo ist meine blaue Jeans?", gap: [ "are", "is", "do" ], why: "*Jeans* ist immer Mehrzahl, also *are*.", rule: pair-of }
+      - { id: s09, en: "I need a new pair of trousers.", de: "Ich brauche eine neue Hose.", alt: [ "I need new trousers." ], gap: [ "pair", "piece", "part" ], why: "Hosen zählst du mit *a pair of*.", rule: pair-of }
+      - { id: s10, en: "Your jacket is on the chair.", de: "Deine Jacke liegt auf dem Stuhl." }
+      - { id: s11, en: "She's wearing a blue dress.", de: "Sie trägt ein blaues Kleid.", alt: [ "She is wearing a blue dress." ] }
+      - { id: s12, en: "These jeans don't fit me.", de: "Diese Jeans passt mir nicht.", gap: [ "don't", "doesn't", "isn't" ], why: "*Jeans* ist Mehrzahl, also *don't*.", rule: pair-of }
+  - rule:
+      id: like-ing
+      title: "Hobbys: I like swimming"
+      text:
+        - "Was du gern oder nicht gern tust, sagst du mit *like*, *love* oder *hate*. Das zweite Verb bekommt -ing."
+        - "Fragen und Nein gehen wie immer: *Do you like cooking? I don't like cooking.*"
+      examples:
+        - { en: "I like reading.", de: "Ich lese gern." }
+        - { en: "She loves dancing.", de: "Sie tanzt sehr gern." }
+        - { en: "He hates getting up.", de: "Er hasst es aufzustehen." }
+      note: "Ein stummes -e fällt weg: *ride, riding*. Kurze Verben verdoppeln: *swim, swimming*."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Was passiert mit dem Verb nach „like“ und „love“?"
+      options:
+        - "Es bekommt „-ing“."
+        - "Es bekommt „-s“."
+        - "Es fällt weg."
+    words:
+      - { id: to-swim, en: "to swim", de: "schwimmen" }
+      - { id: to-draw, en: "to draw", de: "zeichnen" }
+      - { id: to-ride, en: "to ride", de: "reiten, fahren (Rad)" }
+      - { id: hobby, en: "hobby", de: "Hobby" }
+      - { id: free-time, en: "free time", de: "Freizeit" }
+    sentences:
+      - { id: s13, en: "I like drawing animals.", de: "Ich zeichne gern Tiere.", alt: [ "I like to draw animals." ], gap: [ "drawing", "draws", "drew" ], why: "Nach *like* steht das Verb mit -ing.", rule: like-ing }
+      - { id: s14, en: "She loves riding her bike.", de: "Sie fährt sehr gern Fahrrad.", alt: [ "She loves to ride her bike." ], gap: [ "riding", "rides", "rode" ], why: "Nach *love* steht das Verb mit -ing.", rule: like-ing }
+      - { id: s15, en: "Do you like swimming?", de: "Schwimmst du gern?", alt: [ "Do you like to swim?" ] }
+      - { id: s16, en: "What do you do in your free time?", de: "Was machst du in deiner Freizeit?" }
+      - { id: s17, en: "He doesn't like dancing.", de: "Er tanzt nicht gern.", alt: [ "He doesn't like to dance." ], gap: [ "doesn't", "don't", "isn't" ], why: "Bei *he* heißt „nicht“ hier *doesn't*.", rule: like-ing }
+      - { id: s18, en: "My hobby is cooking.", de: "Mein Hobby ist Kochen." }
+  - rule:
+      id: lets
+      title: "Vorschläge: Let's …!"
+      text:
+        - "Mit *let's* schlägst du etwas vor, das ihr zusammen macht. Danach steht das Verb in der Grundform."
+        - "Fragst du lieber vorsichtig, nimm *Shall we …?*"
+      examples:
+        - { en: "Let's play cards!", de: "Lass uns Karten spielen!" }
+        - { en: "Shall we dance?", de: "Wollen wir tanzen?" }
+        - { en: "Let's not go by bus.", de: "Lass uns nicht mit dem Bus fahren." }
+      note: "Zustimmen kannst du mit *Good idea!* oder *Yes, let's!*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Welche Form hat das Verb nach „let's“?"
+      options:
+        - "Die Grundform"
+        - "Die Form mit „-ing“"
+        - "Die Form mit „to“"
+    words:
+      - { id: party, en: "party", de: "Party, Feier" }
+      - { id: invitation, en: "invitation", de: "Einladung" }
+      - { id: cake, en: "cake", de: "Kuchen" }
+      - { id: idea, en: "idea", de: "Idee" }
+      - { id: balloon, en: "balloon", de: "Luftballon" }
+    sentences:
+      - { id: s19, en: "Let's have a party!", de: "Lass uns eine Party feiern!", gap: [ "have", "having", "has" ], why: "Nach *let's* steht die Grundform.", rule: lets }
+      - { id: s20, en: "Let's bake a cake.", de: "Lass uns einen Kuchen backen.", gap: [ "bake", "baking", "bakes" ], why: "Nach *let's* steht die Grundform.", rule: lets }
+      - { id: s21, en: "Shall we buy some balloons?", de: "Wollen wir ein paar Luftballons kaufen?", gap: [ "Shall", "Are", "Have" ], why: "Einen Vorschlag als Frage beginnst du mit *shall we*.", rule: lets }
+      - { id: s22, en: "That's a good idea!", de: "Das ist eine gute Idee!", alt: [ "That is a good idea!" ] }
+      - { id: s23, en: "Thank you for the invitation.", de: "Danke für die Einladung.", alt: [ "Thanks for the invitation." ] }
+      - { id: s24, en: "Let's meet at three o'clock.", de: "Lass uns um drei Uhr treffen.", alt: [ "Let's meet at three." ] }
+  - rule:
+      id: linking-words
+      title: "Sätze verbinden: and, but, so, because"
+      text:
+        - "*And* verbindet, *but* zeigt einen Gegensatz, *or* nennt eine Wahl."
+        - "*Because* nennt den Grund, *so* die Folge. Das Verb bleibt an seinem Platz und wandert nicht ans Ende."
+      examples:
+        - { en: "I like tea, but I don't like milk.", de: "Ich mag Tee, aber keine Milch." }
+        - { en: "I'm tired because it's late.", de: "Ich bin müde, weil es spät ist." }
+        - { en: "It's late, so I'm tired.", de: "Es ist spät, also bin ich müde." }
+      note: "Vor *because* steht im Englischen meist kein Komma."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Welches Wort nennt den Grund?"
+      options:
+        - "„because“"
+        - "„so“"
+        - "Beide"
+    words:
+      - { id: or, en: "or", de: "oder" }
+      - { id: so, en: "so", de: "also, deshalb" }
+      - { id: vegetable, en: "vegetable", de: "Gemüse" }
+      - { id: rice, en: "rice", de: "Reis" }
+      - { id: chicken, en: "chicken", de: "Hähnchen" }
+    sentences:
+      - { id: s25, en: "I'm happy because it's my birthday.", de: "Ich freue mich, weil ich Geburtstag habe.", alt: [ "I am happy because it is my birthday." ], gap: [ "because", "so", "but" ], why: "Der Geburtstag ist der Grund, also *because*.", rule: linking-words }
+      - { id: s26, en: "It's cold, so I'm wearing a jacket.", de: "Es ist kalt, deshalb trage ich eine Jacke.", alt: [ "It is cold, so I am wearing a jacket." ], gap: [ "so", "because", "or" ], why: "Die Jacke ist die Folge, also *so*.", rule: linking-words }
+      - { id: s27, en: "He likes rice, but he doesn't like vegetables.", de: "Er mag Reis, aber er mag kein Gemüse.", alt: [ "He likes rice, but not vegetables." ], gap: [ "but", "because", "so" ], why: "Es ist ein Gegensatz, also *but*.", rule: linking-words }
+      - { id: s28, en: "Do you want chicken or fish?", de: "Möchtest du Hähnchen oder Fisch?", alt: [ "Would you like chicken or fish?" ], gap: [ "or", "and", "but" ], why: "Du lässt die Wahl, also *or*.", rule: linking-words }
+      - { id: s29, en: "I like cakes and sweets.", de: "Ich mag Kuchen und Süßigkeiten." }
+      - { id: s30, en: "We can't play because it's raining.", de: "Wir können nicht spielen, weil es regnet.", alt: [ "We can't play because it is raining." ] }
+
+dialog:
+  title: "Die Überraschungsparty"
+  setting: "Ruby hat bald Geburtstag. Ben ruft dich an, denn er hat einen Plan."
+  partner: ben
+  turns:
+    - en: "It's Ruby's birthday on Friday. Let's have a party!"
+      de: "Am Freitag hat Ruby Geburtstag. Lass uns eine Party feiern!"
+    - options:
+        - "Good idea! Shall we bake a cake?"
+        - "Good idea! Shall we baking a cake?"
+        - "Good idea! Shall we wear a cake?"
+      de: "Gute Idee! Wollen wir einen Kuchen backen?"
+      why: "Nach *shall we* steht die Grundform."
+    - en: "Yes! I love baking. What does she like?"
+      de: "Ja! Ich backe total gern. Was mag sie?"
+    - options:
+        - "She likes chocolate, but she doesn't like nuts."
+        - "She likes chocolate because she doesn't like nuts."
+        - "She likes chocolate, or she is a nut."
+      de: "Sie mag Schokolade, aber keine Nüsse."
+      why: "Es ist ein Gegensatz, also *but*."
+    - en: "OK. And what can we give her?"
+      de: "In Ordnung. Und was können wir ihr schenken?"
+    - options:
+        - "There are nice T-shirts in the new shop."
+        - "There are nice teachers in the new shop."
+        - "There is a nice jeans in the new shop."
+      de: "In dem neuen Laden gibt es schöne T-Shirts."
+      why: "Du schlägst ein Geschenk vor."
+    - en: "How much are they? I've only got six pounds."
+      de: "Was kosten sie? Ich habe nur sechs Pfund."
+    - options:
+        - "They're twelve pounds, so we can buy one together."
+        - "They're twelve pounds, but we can sing them."
+        - "They're twelve o'clock, so we can sleep."
+      de: "Sie kosten zwölf Pfund, also können wir zusammen eins kaufen."
+      why: "Sechs und sechs sind zwölf, daraus folgt: zusammen reicht es."
+    - en: "Perfect! But don't tell Ruby!"
+      de: "Perfekt! Aber verrate Ruby nichts!"
+    - options:
+        - "Oh no. She's standing next to me."
+        - "Oh no. She stands on the cake."
+        - "Oh no. She's twelve pounds."
+      de: "Oh nein. Sie steht neben mir."
+      why: "Es passiert gerade, also *she's standing*."
+    - en: "Hi, Ruby! We're talking about maths!"
+      de: "Hallo, Ruby! Wir reden über Mathe!"
+
+story:
+  title: "The wrong trousers"
+  lines:
+    - { en: "Ben needs a new pair of trousers for the school concert.", de: "Ben braucht für das Schulkonzert eine neue Hose." }
+    - { en: "He doesn't like shopping, so his grandma goes to the shop.", de: "Er kauft nicht gern ein, also geht seine Oma in den Laden." }
+    - { en: "She comes home with a big bag.", de: "Sie kommt mit einer großen Tüte nach Hause." }
+    - { en: "Grandma, these trousers are pink!", de: "Oma, diese Hose ist rosa!", voice: ben }
+    - { en: "Yes, dear, because pink is my favourite colour!", de: "Ja, mein Schatz, weil Rosa meine Lieblingsfarbe ist!" }
+    - { en: "There is no time, so Ben wears them.", de: "Es ist keine Zeit mehr, also zieht Ben sie an." }
+    - { en: "At the concert everybody looks at his legs.", de: "Beim Konzert schauen alle auf seine Beine." }
+    - { en: "The next day four boys come to school in pink trousers.", de: "Am nächsten Tag kommen vier Jungen in rosa Hosen zur Schule." }
+  questions:
+    - q: "Warum geht die Oma in den Laden?"
+      options:
+        - "Ben kauft nicht gern ein."
+        - "Ben ist krank."
+        - "Sie braucht selbst eine Hose."
+    - q: "Warum ist die Hose rosa?"
+      options:
+        - "Es ist Omas Lieblingsfarbe."
+        - "Sie war billig."
+        - "Ben wollte es so."
+    - q: "Was passiert am nächsten Tag?"
+      options:
+        - "Vier Jungen tragen auch rosa Hosen."
+        - "Ben bringt die Hose zurück."
+        - "Alle lachen über Ben."
+
+listening:
+  title: "Durchsage im Kaufhaus"
+  setting: "Du bist in einem Kaufhaus in Brighton und hörst eine Durchsage."
+  lines:
+    - { en: "Good afternoon and welcome to our summer sale!", de: "Guten Tag und willkommen zu unserem Sommerschlussverkauf!", voice: khan }
+    - { en: "Today all T-shirts are only five pounds.", de: "Heute kosten alle T-Shirts nur fünf Pfund.", voice: khan }
+    - { en: "Do you need a pair of jeans? They're on the second floor.", de: "Brauchst du eine Jeans? Die gibt es im zweiten Stock.", voice: khan }
+    - { en: "Buy two pairs of socks and get one free.", de: "Kauf zwei Paar Socken und bekomm eins gratis.", voice: khan }
+    - { en: "Our café is next to the main door.", de: "Unser Café ist neben dem Haupteingang.", voice: khan }
+    - { en: "Try our chocolate cake because it's really good!", de: "Probier unseren Schokoladenkuchen, denn er ist richtig gut!", voice: khan }
+    - { en: "We close at half past six. Enjoy your day!", de: "Wir schließen um halb sieben. Einen schönen Tag noch!", voice: khan }
+  gist:
+    q: "Worum geht es in der Durchsage?"
+    options:
+      - "Um Angebote im Kaufhaus"
+      - "Um ein verlorenes Kind"
+      - "Um einen Stromausfall"
+  details:
+    - q: "Was kostet fünf Pfund?"
+      options:
+        - "Ein T-Shirt"
+        - "Eine Jeans"
+        - "Ein Stück Kuchen"
+    - q: "Wo gibt es Jeans?"
+      options:
+        - "Im zweiten Stock"
+        - "Neben dem Café"
+        - "Im ersten Stock"
+    - q: "Wann schließt das Kaufhaus?"
+      options:
+        - "Um halb sieben"
+        - "Um halb sechs"
+        - "Um sechs"
+  points:
+    - "Alle T-Shirts kosten heute fünf Pfund."
+    - "Jeans gibt es im zweiten Stock."
+    - "Beim Kauf von zwei Paar Socken ist eins gratis."
+    - "Das Café ist neben dem Haupteingang."
+    - "Das Kaufhaus schließt um halb sieben."
+
+reading:
+  title: "The longest scarf in Brighton"
+  words:
+    - { id: scarf, en: "scarf", de: "Schal" }
+    - { id: wool, en: "wool", de: "Wolle" }
+    - { id: to-knit, en: "to knit", de: "stricken" }
+    - { id: green, en: "green", de: "grün" }
+    - { id: yellow, en: "yellow", de: "gelb" }
+    - { id: coat, en: "coat", de: "Mantel" }
+    - { id: market-stall, en: "market stall", de: "Marktstand" }
+    - { id: to-sell, en: "to sell", de: "verkaufen" }
+    - { id: glove, en: "glove", de: "Handschuh" }
+    - { id: friendly, en: "friendly", de: "freundlich" }
+  lines:
+    - { en: "Rose likes knitting because she can watch TV at the same time.", de: "Rose strickt gern, weil sie dabei fernsehen kann." }
+    - { en: "She is knitting a scarf with green and yellow wool.", de: "Sie strickt gerade einen Schal mit grüner und gelber Wolle." }
+    - { en: "But the film is very long, and so is the scarf.", de: "Aber der Film ist sehr lang, und der Schal ist es auch." }
+    - { en: "After the film it is seven metres long!", de: "Nach dem Film ist er sieben Meter lang!" }
+    - { en: "On Saturday she goes to a market stall in Brighton.", de: "Am Samstag geht sie zu einem Marktstand in Brighton." }
+    - { en: "They sell coats and gloves there, but nobody wants a long scarf.", de: "Dort verkaufen sie Mäntel und Handschuhe, aber niemand will einen langen Schal." }
+    - { en: "Then a friendly man from the zoo stops.", de: "Dann bleibt ein freundlicher Mann vom Zoo stehen." }
+    - { en: "Now the giraffe is never cold in winter.", de: "Jetzt friert die Giraffe im Winter nie." }
+  questions:
+    - q: "Warum wird der Schal so lang?"
+      options:
+        - "Weil der Film so lang ist"
+        - "Weil Rose viel Wolle hat"
+        - "Weil Ben ihn sich wünscht"
+    - q: "Was verkauft man am Marktstand?"
+      options:
+        - "Mäntel und Handschuhe"
+        - "Socken und Hosen"
+        - "Wolle"
+    - q: "Wer bekommt den Schal?"
+      options:
+        - "Eine Giraffe"
+        - "Der Mann vom Zoo"
+        - "Ben"
+
+literal:
+  dialog:
+    - "Es-ist Rubys Geburtstag an Freitag. Lass-uns haben eine Party!"
+    - "Gute Idee! Sollen wir backen einen Kuchen?"
+    - "Ja! Ich liebe Backen. Was tut sie mögen?"
+    - "Sie mag Schokolade, aber sie tut-nicht mögen Nüsse."
+    - "OK. Und was können wir geben ihr?"
+    - "Dort sind schöne T-Shirts in dem neuen Laden."
+    - "Wie viel sind sie? Ich-habe nur bekommen sechs Pfund."
+    - "Sie-sind zwölf Pfund, also wir können kaufen eins zusammen."
+    - "Perfekt! Aber tu-nicht erzählen Ruby!"
+    - "Oh nein. Sie-ist stehend nächst zu mir."
+    - "Hallo, Ruby! Wir-sind redend über Mathe!"
+  story:
+    - "Ben braucht ein neues Paar von Hosen für das Schul Konzert."
+    - "Er tut-nicht mögen Einkaufen, also seine Oma geht zu dem Laden."
+    - "Sie kommt heim mit einer großen Tüte."
+    - "Oma, diese Hosen sind rosa!"
+    - "Ja, Schatz, weil Rosa ist meine Lieblings Farbe!"
+    - "Dort ist keine Zeit, also Ben trägt sie."
+    - "An dem Konzert jeder schaut auf seine Beine."
+    - "Der nächste Tag vier Jungen kommen zu Schule in rosa Hosen."
+  listening:
+    - "Guten Nachmittag und willkommen zu unserem Sommer Ausverkauf!"
+    - "Heute alle T-Shirts sind nur fünf Pfund."
+    - "Tust du brauchen ein Paar von Jeans? Sie-sind auf dem zweiten Stock."
+    - "Kaufe zwei Paare von Socken und bekomme eins gratis."
+    - "Unser Café ist nächst zu der Haupt Tür."
+    - "Probiere unseren Schokoladen Kuchen weil er-ist wirklich gut!"
+    - "Wir schließen um halb nach sechs. Genieße deinen Tag!"
+  reading:
+    - "Rose mag Stricken weil sie kann schauen Fernsehen zu der gleichen Zeit."
+    - "Sie ist strickend einen Schal mit grüner und gelber Wolle."
+    - "Aber der Film ist sehr lang, und so ist der Schal."
+    - "Nach dem Film es ist sieben Meter lang!"
+    - "An Samstag sie geht zu einem Markt Stand in Brighton."
+    - "Sie verkaufen Mäntel und Handschuhe dort, aber niemand will einen langen Schal."
+    - "Dann ein freundlicher Mann von dem Zoo hält."
+    - "Jetzt die Giraffe ist nie kalt in Winter."
