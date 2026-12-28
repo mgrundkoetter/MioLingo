@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { expect, test, type Locator, type Page } from '@playwright/test'
+import { parse } from 'yaml'
 import { button, solver } from './solve'
 import { readContent } from '../tools/pack.mjs'
 import { tokens } from '../src/core/tokens'
@@ -874,3 +875,17 @@ for (const width of [320, 375, 393]) {
     expect(await page.locator('h1').evaluate((h) => h.scrollWidth <= h.clientWidth && h.clientHeight < 60)).toBe(true)
   })
 }
+
+test('Fehler melden öffnet das Formular mit der eigenen Version', async ({ page }) => {
+  for (const address of ['./', '#/einstellungen']) {
+    await page.goto(address)
+    const link = page.getByRole('link', { name: 'Fehler melden' })
+    const url = new URL((await link.getAttribute('href'))!)
+    const version = url.searchParams.get('version')!
+    expect(version).toMatch(/^MioLingo \d{4}\.\d\d\.\d\d-[0-9a-f]{7}$/)
+    await expect(page.getByText(version)).toBeVisible()
+
+    const form = parse(readFileSync(`.github/ISSUE_TEMPLATE/${url.searchParams.get('template')}`, 'utf8')) as { body: { id?: string }[] }
+    expect(form.body.map((field) => field.id)).toContain('version')
+  }
+})

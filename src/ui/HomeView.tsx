@@ -16,6 +16,7 @@ import { Picture } from './Picture'
 import { SCENE_NAMES } from './sceneNames'
 import { Week, WordProgress } from './Stats'
 import { language } from '../language'
+import { appVersion, reportUrl } from './report'
 
 type Props = {
   progress: Progress
@@ -244,6 +245,13 @@ export function HomeView({ progress, today, onStart, onSprint }: Props) {
           </details>
         ))}
       </section>
+
+      <footer className="about small">
+        <span>{appVersion}</span>
+        <a className="link" href={reportUrl} target="_blank" rel="noreferrer">
+          Fehler melden
+        </a>
+      </footer>
     </main>
   )
 }

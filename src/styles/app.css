@@ -36,6 +36,8 @@
 .hero h1:not(.display) { font-size: var(--text-2xl); }
 .next { display: grid; grid-template-columns: 132px minmax(0, 1fr); align-items: center; gap: var(--space-md); }
 .review { display: flex; align-items: center; justify-content: space-between; gap: var(--space-sm); margin-block: calc(-1 * var(--space-xs)); }
+.about { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: var(--space-sm); color: var(--color-muted); }
+.about .link { display: flex; align-items: center; }
 
 .frieze { height: 40px; margin: calc(-1 * var(--space-xl)) calc(-1 * var(--space-md)) 0; display: flex; overflow: hidden; }
 .frieze svg { flex: 0 0 40px; }

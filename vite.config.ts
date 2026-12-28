@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { readdirSync, readFileSync } from 'node:fs'
 import react from '@vitejs/plugin-react'
@@ -10,6 +11,9 @@ const pack = packDir()
 
 /** Andere Sprachen unterhalb der eigenen Adresse haben ihren eigenen Service Worker. */
 const nested = languages.map((language) => appOf(language).path).filter((path) => path !== app.path && path.startsWith(app.path))
+
+/** Zählt von selbst weiter, zum Beispiel 2026.12.28-38e040e. */
+const version = execFileSync('git', ['log', '-1', '--format=%cd-%h', '--date=format:%Y.%m.%d', '--abbrev=7'], { encoding: 'utf8' }).trim()
 
 const yaml = {
   name: 'yaml',
@@ -39,6 +43,7 @@ const page = {
 
 export default defineConfig({
   base: app.path,
+  define: { __VERSION__: JSON.stringify(version) },
   publicDir: `${pack}public`,
   resolve: { alias: { '#sprache': pack.slice(0, -1) } },
   build: { outDir: code === 'it' ? 'dist' : `dist/${code}` },
