@@ -160,7 +160,7 @@ describe('Aussprache', () => {
     const words = (...scores: number[]) => ['Prendi', 'un', 'caffè?'].map((word, i) => ({ word, score: scores[i]! }))
     expect(hint(words(0, 0, 0))).toBe('Gut verstanden!')
     expect(hint(words(0, 0, -4))).toBe('Achte noch auf: caffè')
-    expect(hint(words(-9, -9, 0))).toMatch('klang anders')
+    expect(hint(words(-9, -9, 0))).toMatch('klang noch anders')
     expect(hint([])).toMatch('nichts gehört')
   })
   it('unterscheidet Stille von einer kurzen Äußerung', () => {

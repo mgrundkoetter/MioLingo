@@ -26,6 +26,7 @@ export const language: Language = {
   retell: 'I heard that …',
   nearly: 'Richtig, achte auf den Apostroph',
   strictSpelling: false,
+  wordTolerance: 0,
   hasArticle: () => false,
   pronouns: ['i', 'you', 'he', 'she', 'it', 'we', 'they'],
   capitals: ['I', "I'm", "I've", "I'll"],

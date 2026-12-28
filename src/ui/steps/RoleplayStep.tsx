@@ -57,7 +57,7 @@ export function RoleplayStep({ scene: { title, setting, partner, turns }, onDone
 }
 
 function MyTurn({ turn, focus, guarded, onNext }: { turn: Turn; focus: boolean; guarded: boolean; onNext: () => void }) {
-  const { recorder, recording, revealed, reveal, assessment, compare } = useSpeaking({ text: turn.text, audioId: turn.audioId, rated: true, open: false })
+  const { recorder, recording, revealed, reveal, assessment, compare } = useSpeaking({ text: turn.text, audioId: turn.audioId, open: false })
 
   // Nach dem Auflösen wächst der Bereich, „Weiter“ soll sichtbar bleiben.
   useEffect(() => {

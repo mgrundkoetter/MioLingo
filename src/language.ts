@@ -21,6 +21,9 @@ export type Language = typeof app & {
   /** Akzente zählen als Rechtschreibung. Fehlt einer, kommt die Aufgabe wieder. */
   strictSpelling: boolean
 
+  /** Einzelne Wörter erkennt das Modell schlechter als Sätze, im Französischen vor allem gleich klingende. So viel Nachsicht bekommen sie. */
+  wordTolerance: number
+
   /** Wörter mit Artikel werden auch mit Artikel abgefragt. */
   hasArticle: (word: string) => boolean
 

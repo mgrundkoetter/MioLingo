@@ -28,7 +28,7 @@ export function PronunciationSettings() {
       <h2>Aussprache bewerten</h2>
       <p>
         {on
-          ? 'Ist eingeschaltet. Nach jeder Aufnahme beim Nachsprechen siehst du, welche Wörter gut zu verstehen waren.'
+          ? 'Ist eingeschaltet. Nach jeder Aufnahme siehst du, welche Wörter gut zu verstehen waren. Nur freies Erzählen wird nicht bewertet, weil es dort keinen festen Text gibt.'
           : 'Dein iPhone hört sich deine Aufnahmen beim Nachsprechen an und zeigt, welche Wörter gut zu verstehen waren. Dafür lädt es einmalig rund 90 MB von Hugging Face, am besten im WLAN. Deine Aufnahmen bleiben auf dem Gerät.'}
       </p>
       {progress !== undefined ? (

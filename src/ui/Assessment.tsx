@@ -5,8 +5,11 @@ import { language } from '../language'
 
 export type Assessment = { state: 'none' | 'busy' | 'failed' } | { state: 'done'; words: SpokenWord[] }
 
-/** Bewertet Aufnahmen eines Satzes, wenn das in den Einstellungen eingeschaltet ist. Es zählt nur die neueste. */
-export function useAssessment(text: string) {
+/**
+ * Bewertet Aufnahmen, wenn das in den Einstellungen eingeschaltet ist. Es zählt nur die neueste.
+ * `tolerance` hebt die Werte an, wo das Modell strenger urteilt als bei ganzen Sätzen.
+ */
+export function useAssessment(text: string, tolerance: number) {
   const [assessment, setAssessment] = useState<Assessment>({ state: 'none' })
   const latest = useRef(0)
   useEffect(() => () => void latest.current++, [])
@@ -16,7 +19,7 @@ export function useAssessment(text: string) {
     const own = ++latest.current
     setAssessment({ state: 'busy' })
     const result = await scorePronunciation(url, text).then(
-      (words): Assessment => ({ state: 'done', words }),
+      (words): Assessment => ({ state: 'done', words: words.map((w) => ({ ...w, score: w.score + tolerance })) }),
       (): Assessment => ({ state: 'failed' }),
     )
     if (own === latest.current) setAssessment(result)
@@ -30,7 +33,7 @@ export function useAssessment(text: string) {
 
 const RATINGS: Record<Rating, string> = { clear: '', unclear: ' (undeutlich)', missed: ' (nicht erkannt)' }
 
-/** Der Satz, nach einer Bewertung Wort für Wort eingefärbt. */
+/** Der Text, nach einer Bewertung Wort für Wort eingefärbt. */
 export const RatedPhrase = ({ text, assessment }: { text: string; assessment: Assessment }) => (
   <p className="phrase foreign" lang={language.code}>
     {assessment.state === 'done' && assessment.words.length

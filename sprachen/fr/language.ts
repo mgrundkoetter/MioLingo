@@ -12,6 +12,7 @@ export const language: Language = {
   retell: 'J’ai entendu que …',
   nearly: 'Fast, achte auf Akzente, Apostroph und Bindestrich',
   strictSpelling: true,
+  wordTolerance: 3,
   hasArticle: (word) => /^((le|la|les|un|une) |l')/.test(word) && word !== 'un peu',
   pronouns: ['je', 'tu', 'il', 'elle', 'on', 'nous', 'vous', 'ils', 'elles'],
   capitals: [],
