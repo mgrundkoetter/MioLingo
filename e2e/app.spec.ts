@@ -162,11 +162,14 @@ test('Backup sichern, löschen und laden', async ({ page }) => {
   const file = await (await download).path()
 
   await button(page, 'Lernstand löschen').click()
+  await expect(button(page, 'Abbrechen')).toBeInViewport()
   await button(page, 'Endgültig löschen').click()
-  await expect(page.getByText('Erledigt.')).toBeVisible()
+  await expect(page.getByText('Erledigt.')).toBeInViewport()
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('miolingo.progress')!).days)).toEqual([])
 
   await page.getByLabel('Backup laden').setInputFiles({ name: 'b.json', mimeType: 'application/json', buffer: readFileSync(file) })
+  await expect(button(page, 'Abbrechen')).toBeInViewport()
+  await expect(page.getByRole('heading', { level: 1 }).or(button(page, 'Backup übernehmen')).or(button(page, 'Backup sichern'))).toHaveText(['Einstellungen', 'Backup übernehmen', 'Backup sichern'])
   await button(page, 'Backup übernehmen').click()
   await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('miolingo.progress')!).days)).toEqual(stored.days)
 })
