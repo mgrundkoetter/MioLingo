@@ -131,20 +131,24 @@ export function SettingsView({ progress, today, onReplace }: Props) {
             </a>
           </section>
 
-          {otherApps.map((app) => (
-            <section key={app.code} className="note">
-              <h2>{app.name}</h2>
-              <p>Die gleiche App für {app.language}, mit eigenem Lernstand. Öffne in Safari diese Adresse und leg sie auf den Home-Bildschirm:</p>
-              <a className="link address" href={browserUrl(app.path)}>
-                {location.host + app.path}
-              </a>
-              {!isInstalled() && (
-                <a className="btn" href={app.path}>
-                  {app.name} öffnen
-                </a>
-              )}
-            </section>
-          ))}
+          <section className="note">
+            <h2>Andere Sprachen</h2>
+            <p>Die App gibt es auch für {otherApps.map((app) => app.language).join(', ').replace(/, (?!.*, )/, ' und ')}. Jede Sprache ist eine eigene App mit eigenem Lernstand.</p>
+            <ul className="flags">
+              {otherApps.map((app) => (
+                <li key={app.code}>
+                  <a href={browserUrl(app.path)}>
+                    <span className="flag" aria-hidden="true">
+                      {app.flag}
+                    </span>
+                    <span className="strong">{app.language}</span>
+                    <span className="small">{app.name}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <p className="small">{isInstalled() ? 'Die Links öffnen sich in Safari. Leg die App dort' : 'Tippe auf eine Flagge und leg die App'} über „Teilen“ und „Zum Home-Bildschirm“ ab.</p>
+          </section>
 
           <section className="note">
             <h2>Neu beginnen</h2>
