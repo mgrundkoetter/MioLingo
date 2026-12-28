@@ -32,13 +32,15 @@ export function useHash() {
 /**
  * Sucht bei jedem Öffnen nach einer neuen Version und lädt sie, sobald `idle` gilt.
  * iOS hält die App im Hintergrund offen, von allein prüft sie dann nicht.
+ * Die neue Version kann auch erst nach dem Start einer Übung oder aus einem anderen Tab übernehmen, auch dann wartet das Neuladen.
  */
 export function useUpdates(idle: boolean) {
+  const [replaced, setReplaced] = useState(false)
   const [registration, setRegistration] = useState<ServiceWorkerRegistration>()
   const {
     needRefresh: [ready],
     updateServiceWorker,
-  } = useRegisterSW({ onRegisteredSW: (_, r) => setRegistration(r) })
+  } = useRegisterSW({ onRegisteredSW: (_, r) => setRegistration(r), onNeedReload: () => setReplaced(true) })
 
   useEffect(() => {
     const check = () => {
@@ -51,6 +53,10 @@ export function useUpdates(idle: boolean) {
   useEffect(() => {
     if (ready && idle) void updateServiceWorker(true)
   }, [ready, idle, updateServiceWorker])
+
+  useEffect(() => {
+    if (replaced && idle) window.location.reload()
+  }, [replaced, idle])
 }
 
 /** Gilt, solange dieser Clip zu hören ist. */
