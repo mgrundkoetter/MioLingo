@@ -86,3 +86,48 @@
       - { en: "Hello! I'd like some soup and an apple juice, please.", de: "Hallo! Ich hätte gern eine Suppe und einen Apfelsaft, bitte." }
       - { en: "Have you got any chocolate cake?", de: "Haben Sie Schokoladenkuchen?" }
       - { en: "Can I have the bill, please? How much is it?", de: "Kann ich bitte die Rechnung haben? Was kostet das?" }
+
+- stage: 3
+  listening:
+    title: The lost bus
+    setting: Ben schickt dir eine Sprachnachricht von der Klassenfahrt.
+    figure: ben
+    voice: ben
+    lines:
+      - { en: "Hey, it's Ben! We've been in the desert since this morning.", de: "Hey, hier ist Ben! Wir sind seit heute Morgen in der Wüste." }
+      - { en: "Our bus has broken down, and it's so hot that nobody can sleep.", de: "Unser Bus hat eine Panne, und es ist so heiß, dass niemand schlafen kann." }
+      - { en: "Mr Khan has tried to repair the engine himself.", de: "Herr Khan hat versucht, den Motor selbst zu reparieren." }
+      - { en: "Now he's got a headache, and his shirt isn't white any more.", de: "Jetzt hat er Kopfschmerzen, und sein Hemd ist nicht mehr weiß." }
+      - { en: "A woman who lives near here has just brought us a few melons.", de: "Eine Frau, die hier in der Nähe wohnt, hat uns gerade ein paar Melonen gebracht." }
+      - { en: "She used to be a mechanic, so she's looking at the bus now.", de: "Sie war früher Mechanikerin, also schaut sie sich jetzt den Bus an." }
+      - { en: "You should see Ruby. She enjoys throwing melon at me!", de: "Du solltest Ruby sehen. Es macht ihr Spaß, mich mit Melone zu bewerfen!" }
+    questions:
+      - { q: "Seit wann ist die Klasse in der Wüste?", options: [ Seit heute Morgen, Seit gestern, Seit zwei Stunden ] }
+      - { q: "Was hat Mr Khan versucht?", options: [ Den Motor zu reparieren, Hilfe zu holen, Melonen zu kaufen ] }
+      - { q: "Was hat die Frau mitgebracht?", options: [ Ein paar Melonen, Ein weißes Hemd, Kopfschmerztabletten ] }
+      - { q: "Was hat die Frau früher gemacht?", options: [ Sie war Mechanikerin., Sie war Lehrerin., Sie war Busfahrerin. ] }
+  writing:
+    task: Schreib über etwas, das du schon einmal erlebt hast, zum Beispiel eine Reise. Fünf oder sechs Sätze genügen.
+    voice: rose
+    points:
+      - "Ich habe mit *I have* und der dritten Form gesagt, was ich erlebt habe."
+      - "Ich habe gesagt, wann es war, und dafür die einfache Vergangenheit benutzt."
+      - "Ich habe etwas mit *because*, *although*, *who* oder *which* verbunden."
+    lines:
+      - { en: "I have been to America twice.", de: "Ich war schon zweimal in Amerika." }
+      - { en: "Three years ago we rented a car and drove through the desert.", de: "Vor drei Jahren haben wir ein Auto gemietet und sind durch die Wüste gefahren." }
+      - { en: "I enjoyed the trip, although it was too hot.", de: "Die Reise war schön, obwohl es zu heiß war." }
+      - { en: "We met a man who used to be a cowboy.", de: "Wir haben einen Mann getroffen, der früher Cowboy war." }
+      - { en: "I want to go back because I haven't seen San Francisco yet.", de: "Ich will noch einmal hin, weil ich San Francisco noch nicht gesehen habe." }
+  speaking:
+    task: Ein Freund fühlt sich krank. Frag, was los ist, und gib ihm drei Ratschläge.
+    voice: ruby
+    points:
+      - "Ich habe gefragt, wie es ihm geht oder was passiert ist."
+      - "Ich habe mit *should* oder *shouldn't* Rat gegeben."
+      - "Ich habe einen Rat begründet, zum Beispiel mit *because*."
+    lines:
+      - { en: "You look pale. How long have you felt ill?", de: "Du siehst blass aus. Wie lange fühlst du dich schon krank?" }
+      - { en: "You should lie down and drink a cup of tea.", de: "Du solltest dich hinlegen und eine Tasse Tee trinken." }
+      - { en: "You shouldn't go to school because you've got a cough.", de: "Du solltest nicht zur Schule gehen, weil du Husten hast." }
+      - { en: "If you don't feel better tomorrow, you should make an appointment.", de: "Wenn es dir morgen nicht besser geht, solltest du einen Termin machen." }

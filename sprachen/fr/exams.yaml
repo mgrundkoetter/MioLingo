@@ -85,3 +85,47 @@
       - { fr: "Bonjour ! Cette tasse coûte combien ?", de: "Guten Tag! Wie viel kostet diese Tasse?" }
       - { fr: "Le livre est moins cher que la tasse.", de: "Das Buch ist billiger als die Tasse." }
       - { fr: "D'accord, je le prends. Merci et au revoir !", de: "Okay, ich nehme es. Danke und auf Wiedersehen!" }
+
+- stage: 3
+  listening:
+    title: Le grand retour
+    setting: Papi Henri ist gerade von einer Bergtour zurückgekommen. Er schickt dir eine Sprachnachricht.
+    figure: henri
+    voice: henri
+    lines:
+      - { fr: "Bonjour, c'est Henri ! Je viens de rentrer de la montagne.", de: "Guten Tag, hier ist Henri! Ich bin gerade aus den Bergen zurückgekommen." }
+      - { fr: "Je me suis levé à cinq heures, et je suis monté au plus haut glacier du pays.", de: "Ich bin um fünf Uhr aufgestanden und zum höchsten Gletscher des Landes hinaufgestiegen." }
+      - { fr: "En haut, il y a une cabane. J'y ai mangé une soupe trop salée.", de: "Oben ist eine Hütte. Dort habe ich eine zu salzige Suppe gegessen." }
+      - { fr: "J'ai rencontré une dame qui travaille à la pharmacie de mon village.", de: "Ich habe eine Dame getroffen, die in der Apotheke in meinem Dorf arbeitet." }
+      - { fr: "Mon sac à dos ? Je l'ai oublié là-haut, avec mes clés !", de: "Mein Rucksack? Ich habe ihn dort oben vergessen, mit meinen Schlüsseln!" }
+      - { fr: "Maintenant, j'ai mal aux jambes et je suis devant ma porte.", de: "Jetzt tun mir die Beine weh, und ich stehe vor meiner Tür." }
+      - { fr: "Il pleut, et j'ai besoin d'un thé. Tu es chez toi ?", de: "Es regnet, und ich brauche einen Tee. Bist du zu Hause?" }
+    questions:
+      - { q: "Wo war Papi?", options: [ "Auf dem höchsten Gletscher", "Im Museum", "Am See" ] }
+      - { q: "Wen hat er getroffen?", options: [ "Eine Dame aus der Apotheke", "Seinen Briefträger", "Einen Arzt" ] }
+      - { q: "Was hat er vergessen?", options: [ "Den Rucksack mit den Schlüsseln", "Die Landkarte", "Seinen Mantel" ] }
+      - { q: "Warum ruft er dich an?", options: [ "Er kommt nicht in sein Haus.", "Er braucht ein Rezept.", "Er sucht die Hütte." ] }
+  writing:
+    task: Erzähl von einer Reise oder einem besonderen Tag. Fünf oder sechs Sätze genügen.
+    voice: lea
+    points:
+      - "Ich habe mindestens vier Dinge in der Vergangenheit erzählt."
+      - "Ich habe die Vergangenheit einmal mit *avoir* und einmal mit *être* gebildet."
+      - "Ich habe zwei Sätze mit *qui*, *que* oder *parce que* verbunden."
+    lines:
+      - { fr: "En juillet, je suis allée en Suisse avec mes parents.", de: "Im Juli bin ich mit meinen Eltern in die Schweiz gefahren." }
+      - { fr: "Nous avons dormi dans une cabane qui n'a pas de douche.", de: "Wir haben in einer Hütte geschlafen, die keine Dusche hat." }
+      - { fr: "Je me suis levée très tôt et j'ai vu les plus belles montagnes du pays.", de: "Ich bin sehr früh aufgestanden und habe die schönsten Berge des Landes gesehen." }
+      - { fr: "Mon père n'est pas venu, parce qu'il a eu mal au dos.", de: "Mein Vater ist nicht mitgekommen, weil er Rückenschmerzen hatte." }
+      - { fr: "Il est resté au village et il a mangé trois fondues.", de: "Er ist im Dorf geblieben und hat drei Fondues gegessen." }
+  speaking:
+    task: "Du bist krank. Ruf in der Schule oder bei der Arbeit an. Sag, was dir fehlt, seit wann, und was du jetzt machst."
+    voice: malik
+    points:
+      - "Ich habe gegrüßt und gesagt, was mir wehtut."
+      - "Ich habe mit *depuis* gesagt, seit wann."
+      - "Ich habe gesagt, was ich brauche oder heute mache."
+    lines:
+      - { fr: "Bonjour, c'est Malik. Je ne peux pas venir aujourd'hui.", de: "Guten Tag, hier ist Malik. Ich kann heute nicht kommen." }
+      - { fr: "J'ai mal à la gorge et je tousse depuis hier soir.", de: "Ich habe Halsschmerzen und huste seit gestern Abend." }
+      - { fr: "J'ai besoin de dormir, donc je reste au lit.", de: "Ich muss schlafen, also bleibe ich im Bett." }

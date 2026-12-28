@@ -1,0 +1,301 @@
+id: el-tiempo
+title: "Wetter und Jahreszeiten"
+subtitle: "Über Wetter, Monate und Pläne sprechen"
+stage: 3
+picture: { es: "El oasis de Huacachina", de: "Die Oase Huacachina" }
+lessons:
+  - rule:
+      id: wetter
+      title: "Das Wetter: hace calor, llueve"
+      text:
+        - "Beim Wetter sagt man meist *hace*: *hace calor* (es ist warm), *hace frío* (es ist kalt), *hace sol* (die Sonne scheint)."
+        - "Was am Himmel oder in der Luft liegt, steht mit *hay*: *hay niebla*. Für Regen gibt es ein eigenes Verb: *llueve*."
+      examples:
+        - { es: "¿Qué tiempo hace?", de: "Wie ist das Wetter?" }
+        - { es: "Hace mucho calor.", de: "Es ist sehr warm." }
+        - { es: "Hay niebla.", de: "Es ist neblig." }
+        - { es: "Hoy no llueve.", de: "Heute regnet es nicht." }
+      note: "Dinge sind mit *estar* warm oder kalt: *El agua está fría.* Menschen „haben“ Kälte: *Tengo frío*, mir ist kalt."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Im Deutschen steht beide Male „ist“. Was nimmt das Spanische hier?"
+      options: [ "Einmal „machen“, einmal „haben“", "Beide Male „ser“", "Gar kein Verb" ]
+    words:
+      - { id: el-calor, es: "el calor", de: "die Hitze, die Wärme" }
+      - { id: el-frio, es: "el frío", de: "die Kälte" }
+      - { id: la-niebla, es: "la niebla", de: "der Nebel" }
+      - { id: el-viento, es: "el viento", de: "der Wind" }
+      - { id: llover, es: "llover", de: "regnen" }
+    sentences:
+      - { id: s01, es: "Hoy hace mucho calor.", de: "Heute ist es sehr warm.", alt: [ "Hace mucho calor hoy.", "Hoy hace muchísimo calor." ], gap: [ "hace", "es", "está" ], why: "Beim Wetter sagt man *hace*.", rule: wetter }
+      - { id: s02, es: "Tengo frío.", de: "Mir ist kalt.", alt: [ "Yo tengo frío." ], gap: [ "Tengo", "Hago", "Estoy" ], why: "Menschen „haben“ Kälte, also *tengo*.", rule: wetter }
+      - { id: s03, es: "En Lima hay mucha niebla.", de: "In Lima ist es oft sehr neblig.", alt: [ "Hay mucha niebla en Lima." ], gap: [ "hay", "hace", "es" ], why: "Nebel steht mit *hay*.", rule: wetter }
+      - { id: s04, es: "¿Qué tiempo hace en Sevilla?", de: "Wie ist das Wetter in Sevilla?", alt: [ "¿En Sevilla qué tiempo hace?", "¿Cómo está el tiempo en Sevilla?" ], gap: [ "hace", "está", "hay" ], why: "Nach dem Wetter fragst du mit *¿Qué tiempo hace?*", rule: wetter }
+      - { id: s05, es: "Hoy ha llovido mucho.", de: "Heute hat es viel geregnet.", alt: [ "Ha llovido mucho hoy.", "Hoy llovió mucho." ], gap: [ "llovido", "llover", "llueve" ], why: "Nach *ha* steht das Partizip: *llovido*.", rule: perfekt }
+      - { id: s06, es: "El viento es más fuerte que ayer.", de: "Der Wind ist stärker als gestern.", alt: [ "Hoy el viento es más fuerte que ayer.", "Hace más viento que ayer." ], gap: [ "que", "como", "de" ], why: "Nach *más* heißt „als“ *que*.", rule: vergleich }
+  - rule:
+      id: estar-gerundio
+      title: "Gerade jetzt: estoy comiendo"
+      text:
+        - "Was genau jetzt passiert, sagst du mit *estar* und einer festen Form: *Estoy comiendo*, „ich esse gerade“."
+        - "Die Form endet bei -ar auf *-ando*, bei -er und -ir auf *-iendo*. Sie bleibt immer gleich."
+      examples:
+        - { es: "Estoy trabajando.", de: "Ich arbeite gerade." }
+        - { es: "¿Qué estás haciendo?", de: "Was machst du gerade?" }
+        - { es: "Está escribiendo.", de: "Er schreibt gerade." }
+        - { es: "Están leyendo.", de: "Sie lesen gerade." }
+      note: "*Estar* bleibt hier immer *estar*, nie *ser*. Bei *leer* wird aus dem i ein y: *leyendo*."
+    discover:
+      sentences: [ s08, s09 ]
+      q: "Woran erkennst du, dass es gerade jetzt passiert?"
+      options: [ "An „está“ oder „están“ und der Endung -ndo", "Am Wort „ahora“", "An der Endung -ado" ]
+    words:
+      - { id: el-desierto, es: "el desierto", de: "die Wüste" }
+      - { id: mirar, es: "mirar", de: "anschauen" }
+      - { id: el-cielo, es: "el cielo", de: "der Himmel" }
+      - { id: descansar, es: "descansar", de: "sich ausruhen" }
+      - { id: la-chaqueta, es: "la chaqueta", de: "die Jacke" }
+    sentences:
+      - { id: s07, es: "¿Qué estás haciendo?", de: "Was machst du gerade?", alt: [ "¿Qué estás haciendo ahora?", "¿Tú qué estás haciendo?", "¿Qué haces?", "¿Qué haces ahora?" ], gap: [ "estás", "eres", "tienes" ], why: "„Gerade jetzt“ steht mit *estar*.", rule: estar-gerundio }
+      - { id: s08, es: "Lucía está mirando el cielo.", de: "Lucía schaut gerade den Himmel an.", alt: [ "Lucía mira el cielo.", "Lucía está mirando al cielo." ], gap: [ "mirando", "mirado", "mirar" ], why: "Bei -ar endet die Form auf *-ando*.", rule: estar-gerundio }
+      - { id: s09, es: "Mis padres están comiendo.", de: "Meine Eltern essen gerade.", alt: [ "Mis padres están comiendo ahora.", "Ahora mis padres están comiendo." ], gap: [ "comiendo", "comido", "comando" ], why: "Bei -er endet die Form auf *-iendo*.", rule: estar-gerundio }
+      - { id: s10, es: "Estamos descansando en el hotel.", de: "Wir ruhen uns gerade im Hotel aus.", alt: [ "En el hotel estamos descansando.", "Nosotros estamos descansando en el hotel.", "Nosotras estamos descansando en el hotel.", "Nosotros en el hotel estamos descansando.", "Nosotras en el hotel estamos descansando." ], gap: [ "Estamos", "Somos", "Hemos" ], why: "„Gerade jetzt“ steht mit *estar*, also *estamos*.", rule: estar-gerundio }
+      - { id: s11, es: "Por la noche hace frío en el desierto.", de: "Nachts ist es in der Wüste kalt.", alt: [ "En el desierto hace frío por la noche.", "En el desierto por la noche hace frío.", "Hace frío por la noche en el desierto.", "Hace frío en el desierto por la noche." ], gap: [ "hace", "está", "tiene" ], why: "Beim Wetter sagt man *hace*.", rule: wetter }
+      - { id: s12, es: "¿Le has dado tu chaqueta a Carmen?", de: "Hast du Carmen deine Jacke gegeben?", alt: [ "¿Le has dado a Carmen tu chaqueta?", "¿Le diste tu chaqueta a Carmen?", "¿Has dado tu chaqueta a Carmen?" ], gap: [ "Le", "Les", "La" ], why: "Carmen ist eine Person, und du gibst ihr etwas, also *le*.", rule: le-les }
+  - rule:
+      id: datum
+      title: "Tage, Monate, Jahreszeiten"
+      text:
+        - "Das Datum hat einfache Zahlen und zweimal Platz für *de*: *el tres de mayo de 2020*. Nur für „der Erste“ sagt man auch *el primero*."
+        - "Monate und Jahreszeiten stehen mit *en*: *en enero*, *en verano*. Tage stehen mit *el*: *el tres de mayo*, „am dritten Mai“."
+      examples:
+        - { es: "enero, febrero, marzo", de: "Januar, Februar, März" }
+        - { es: "abril, mayo, junio", de: "April, Mai, Juni" }
+        - { es: "julio, agosto, septiembre", de: "Juli, August, September" }
+        - { es: "octubre, noviembre, diciembre", de: "Oktober, November, Dezember" }
+        - { es: "el uno de junio", de: "am ersten Juni" }
+      note: "Monate schreibt man klein. In Peru sind die Jahreszeiten umgekehrt: Im Juli ist dort Winter."
+    discover:
+      sentences: [ s13, s15 ]
+      q: "Einmal steht „en“, einmal „el“. Wann steht „el“?"
+      options: [ "Bei einem genauen Tag", "Bei einem Monat", "Bei einem Geburtstag" ]
+    words:
+      - { id: la-primavera, es: "la primavera", de: "der Frühling" }
+      - { id: el-verano, es: "el verano", de: "der Sommer" }
+      - { id: el-otono, es: "el otoño", de: "der Herbst" }
+      - { id: el-invierno, es: "el invierno", de: "der Winter" }
+      - { id: la-fiesta, es: "la fiesta", de: "das Fest" }
+    sentences:
+      - { id: s13, es: "En invierno hace frío.", de: "Im Winter ist es kalt.", alt: [ "Hace frío en invierno.", "En el invierno hace frío." ], gap: [ "En", "El", "A" ], why: "„Im Winter“ heißt *en invierno*.", rule: datum }
+      - { id: s14, es: "En julio es invierno en Perú.", de: "Im Juli ist in Peru Winter.", alt: [ "En Perú es invierno en julio.", "En Perú en julio es invierno.", "En julio en Perú es invierno." ], gap: [ "es", "está", "hace" ], why: "Du sagst, welche Jahreszeit ist, also *ser*.", rule: ser }
+      - { id: s15, es: "La fiesta es el tres de mayo.", de: "Das Fest ist am dritten Mai.", alt: [ "El tres de mayo es la fiesta." ], gap: [ "el", "en", "a" ], why: "Ein genauer Tag steht mit *el*.", rule: datum }
+      - { id: s16, es: "Mi cumpleaños es en otoño.", de: "Mein Geburtstag ist im Herbst.", alt: [ "Mi cumpleaños es en el otoño.", "En otoño es mi cumpleaños." ], gap: [ "en", "el", "por" ], why: "Jahreszeiten stehen mit *en*.", rule: datum }
+      - { id: s17, es: "La primavera en Sevilla es muy bonita.", de: "Der Frühling in Sevilla ist sehr schön.", alt: [ "En Sevilla la primavera es muy bonita." ], gap: [ "bonita", "bonito", "bonitas" ], why: "*Primavera* ist weiblich, also *bonita*.", rule: adjektive }
+      - { id: s18, es: "En verano nos levantamos más tarde.", de: "Im Sommer stehen wir später auf.", alt: [ "Nos levantamos más tarde en verano.", "En verano nosotros nos levantamos más tarde.", "En verano nosotras nos levantamos más tarde.", "En el verano nos levantamos más tarde." ], gap: [ "nos", "se", "os" ], why: "„Wir“ stehen auf, also *nos*.", rule: reflexiv }
+  - rule:
+      id: desde-hasta
+      title: "Von, ab, bis: desde, hasta"
+      text:
+        - "*Desde* heißt „ab“ oder „von … an“, *hasta* heißt „bis“: *desde mayo hasta julio*."
+        - "Bei Uhrzeiten geht es auch kürzer mit *de* und *a*, dann ohne Artikel: *de nueve a dos*."
+      examples:
+        - { es: "desde el lunes", de: "ab Montag" }
+        - { es: "hasta las ocho", de: "bis acht Uhr" }
+        - { es: "desde las nueve hasta las dos", de: "von neun bis zwei Uhr" }
+        - { es: "hasta mañana", de: "bis morgen" }
+      note: "Wochentage stehen mit *el* oder *los*: *el lunes* (am Montag), *los lunes* (montags)."
+    discover:
+      sentences: [ s19, s21 ]
+      q: "Welches Wort zeigt auf das Ende der Zeit?"
+      options: [ "„Hasta“", "„Desde“", "„Los“" ]
+    words:
+      - { id: la-tienda, es: "la tienda", de: "das Geschäft, der Laden" }
+      - { id: el-lunes, es: "el lunes", de: "am Montag, der Montag" }
+      - { id: el-viernes, es: "el viernes", de: "am Freitag, der Freitag" }
+      - { id: la-manana, es: "la mañana", de: "der Vormittag, der Morgen" }
+      - { id: cerrado, es: "cerrado", de: "geschlossen" }
+    sentences:
+      - { id: s19, es: "La tienda está abierta hasta las ocho.", de: "Das Geschäft ist bis acht Uhr geöffnet.", alt: [ "La tienda abre hasta las ocho.", "Hasta las ocho está abierta la tienda." ], gap: [ "hasta", "desde", "para" ], why: "„Bis“ heißt *hasta*.", rule: desde-hasta }
+      - { id: s20, es: "El museo está cerrado los lunes.", de: "Das Museum ist montags geschlossen.", alt: [ "Los lunes el museo está cerrado.", "Los lunes está cerrado el museo.", "El museo cierra los lunes." ], gap: [ "los", "el", "en" ], why: "„Montags“ heißt *los lunes*, denn es ist jeden Montag so.", rule: desde-hasta }
+      - { id: s21, es: "Trabajo desde las nueve hasta las dos.", de: "Ich arbeite von neun bis zwei Uhr.", alt: [ "Trabajo de nueve a dos.", "Yo trabajo desde las nueve hasta las dos.", "Yo trabajo de nueve a dos." ], gap: [ "desde", "hasta", "a" ], why: "„Von … an“ heißt *desde*.", rule: desde-hasta }
+      - { id: s22, es: "Nos quedamos hasta el viernes.", de: "Wir bleiben bis Freitag.", alt: [ "Nosotros nos quedamos hasta el viernes.", "Nosotras nos quedamos hasta el viernes." ], gap: [ "hasta", "desde", "por" ], why: "„Bis“ heißt *hasta*.", rule: desde-hasta }
+      - { id: s23, es: "Ha llovido toda la mañana.", de: "Es hat den ganzen Vormittag geregnet.", alt: [ "Toda la mañana ha llovido.", "Llovió toda la mañana.", "Ha estado lloviendo toda la mañana." ], gap: [ "Ha", "Es", "Está" ], why: "Bei „hat geregnet“ steht *haber*.", rule: perfekt }
+      - { id: s24, es: "El hotel está abierto desde marzo.", de: "Das Hotel ist ab März geöffnet.", alt: [ "El hotel abre desde marzo.", "Desde marzo está abierto el hotel.", "Desde marzo el hotel está abierto.", "El hotel está abierto a partir de marzo." ], gap: [ "desde", "hasta", "el" ], why: "„Ab“ heißt *desde*.", rule: desde-hasta }
+  - rule:
+      id: acabar-de
+      title: "Gerade eben: acabo de llegar"
+      text:
+        - "Was vor ganz kurzer Zeit passiert ist, sagst du mit *acabar de* und der Grundform: *Acabo de comer*, „ich habe gerade gegessen“."
+        - "*Acabar* geht wie jedes Verb auf -ar. Das *de* bleibt immer stehen."
+      examples:
+        - { es: "Acabo de llegar.", de: "Ich bin gerade angekommen." }
+        - { es: "Acaba de salir.", de: "Er ist gerade hinausgegangen." }
+        - { es: "Acaban de llamar.", de: "Sie haben gerade angerufen." }
+      note: "„Gerade“ hat im Spanischen zwei Seiten: *Estoy comiendo* passiert jetzt, *Acabo de comer* ist gerade vorbei."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "„Acabo“ und „acaba“ stehen in der Gegenwart. Wann ist die Handlung passiert?"
+      options: [ "Gerade eben", "Gestern", "Sie passiert erst noch." ]
+    words:
+      - { id: llegar, es: "llegar", de: "ankommen" }
+      - { id: llamar, es: "llamar", de: "anrufen, rufen" }
+      - { id: terminar, es: "terminar", de: "beenden, aufhören" }
+      - { id: el-paraguas, es: "el paraguas", de: "der Regenschirm" }
+      - { id: mojado, es: "mojado", de: "nass" }
+    sentences:
+      - { id: s25, es: "Acabo de llegar.", de: "Ich bin gerade angekommen.", alt: [ "Yo acabo de llegar.", "Acabo de llegar ahora." ], gap: [ "llegar", "llegado", "llego" ], why: "Nach *acabar de* steht die Grundform.", rule: acabar-de }
+      - { id: s26, es: "Javier acaba de llamar.", de: "Javier hat gerade angerufen.", alt: [ "Acaba de llamar Javier.", "Javier ha llamado ahora mismo." ], gap: [ "de", "a", "que" ], why: "„Gerade eben“ heißt *acabar de*.", rule: acabar-de }
+      - { id: s27, es: "Acabamos de terminar el trabajo.", de: "Wir haben die Arbeit gerade beendet.", alt: [ "Acabamos de acabar el trabajo.", "Nosotros acabamos de terminar el trabajo.", "Nosotras acabamos de terminar el trabajo.", "Nosotros acabamos de acabar el trabajo.", "Nosotras acabamos de acabar el trabajo." ], gap: [ "Acabamos", "Acaban", "Acaba" ], why: "„Wir“ heißt hier *acabamos*.", rule: acabar-de }
+      - { id: s28, es: "Mi chaqueta está mojada.", de: "Meine Jacke ist nass.", gap: [ "mojada", "mojado", "mojando" ], why: "*Chaqueta* ist weiblich, also *mojada*.", rule: adjektive }
+      - { id: s29, es: "¿Has visto mi paraguas?", de: "Hast du meinen Regenschirm gesehen?", alt: [ "¿Viste mi paraguas?", "¿Tú has visto mi paraguas?", "¿Tú viste mi paraguas?" ], gap: [ "visto", "ver", "viendo" ], why: "Das Partizip von *ver* heißt *visto*.", rule: perfekt-unregelmaessig }
+      - { id: s30, es: "Está lloviendo otra vez.", de: "Es regnet gerade schon wieder.", alt: [ "Otra vez está lloviendo.", "Llueve otra vez.", "Está lloviendo de nuevo.", "Ya está lloviendo otra vez." ], gap: [ "lloviendo", "llovido", "llover" ], why: "Es regnet genau jetzt, also *-iendo*.", rule: estar-gerundio }
+
+dialog:
+  title: "Anruf aus Sevilla"
+  setting: "Du bist zu Hause in Sevilla. Lucía ruft dich aus der Oase Huacachina an."
+  partner: lucia
+  turns:
+    - { es: "¡Hola! ¿Qué estás haciendo?", de: "Hallo! Was machst du gerade?" }
+    - options: [ "Acabo de desayunar.", "Acabo de desayunado.", "Estoy de desayunar." ]
+      de: "Ich habe gerade gefrühstückt."
+      why: "„Gerade eben“ heißt *acabar de*, danach steht die Grundform."
+    - { es: "¡Qué bien! Yo estoy en el desierto. ¿Qué tiempo hace en Sevilla?", de: "Wie schön! Ich bin in der Wüste. Wie ist das Wetter in Sevilla?" }
+    - options: [ "Hace mucho calor, es verano.", "Es mucho calor, es verano.", "Hace mucho calor, es invierno." ]
+      de: "Es ist sehr warm, es ist Sommer."
+      why: "Beim Wetter sagt man *hace*."
+    - { es: "Claro. ¡Aquí es invierno! Por la noche hace mucho frío.", de: "Klar. Hier ist Winter! Nachts ist es sehr kalt." }
+    - options: [ "¿Tienes una chaqueta?", "¿Tienes un verano?", "¿Haces una chaqueta?" ]
+      de: "Hast du eine Jacke?"
+      why: "Gegen Kälte hilft *una chaqueta*."
+    - { es: "No, pero Mateo me ha dado su chaqueta roja.", de: "Nein, aber Mateo hat mir seine rote Jacke gegeben." }
+    - options: [ "¿Y qué está haciendo Mateo?", "¿Y qué ha haciendo Mateo?", "¿Y qué es haciendo Mateo?" ]
+      de: "Und was macht Mateo gerade?"
+      why: "Was gerade passiert, steht mit *estar*."
+    - { es: "Está corriendo por el hotel. ¡Dice que tiene frío!", de: "Er rennt durchs Hotel. Er sagt, dass ihm kalt ist!" }
+    - options: [ "¿Hasta cuándo os quedáis allí?", "¿Desde cuándo os quedáis allí?", "¿Hasta cuándo se queda aquí?" ]
+      de: "Bis wann bleibt ihr dort?"
+      why: "„Bis“ heißt *hasta*, und „ihr“ bleibt *os*."
+    - { es: "Hasta el viernes. ¡Pero Mateo quiere su chaqueta hoy!", de: "Bis Freitag. Aber Mateo will seine Jacke heute zurück!" }
+
+story:
+  title: "El paraguas de Javier"
+  lines:
+    - { es: "Es julio y Javier está en el desierto de Perú.", de: "Es ist Juli, und Javier ist in der Wüste von Peru." }
+    - { es: "He traído mi paraguas. ¡Nunca se sabe!", de: "Ich habe meinen Regenschirm mitgebracht. Man weiß ja nie!", voice: javier }
+    - { es: "Javier, aquí no llueve nunca.", de: "Javier, hier regnet es nie.", voice: lucia }
+    - { es: "El cielo está azul y hace mucho sol.", de: "Der Himmel ist blau, und die Sonne scheint kräftig." }
+    - { es: "No hay sombra y todos tienen calor.", de: "Es gibt keinen Schatten, und allen ist heiß." }
+    - { es: "Javier abre su paraguas y camina tranquilo.", de: "Javier spannt seinen Schirm auf und spaziert in aller Ruhe." }
+    - { es: "Javier, ¿hay sitio para dos?", de: "Javier, ist da Platz für zwei?", voice: carmen }
+    - { es: "Ahora hay cuatro personas y un gato a la sombra del paraguas.", de: "Jetzt sitzen vier Personen und eine Katze im Schatten des Schirms." }
+    - { es: "¿Quién se está riendo ahora?", de: "Wer lacht jetzt?", voice: javier }
+  questions:
+    - { q: "Warum hat Javier einen Schirm dabei?", options: [ "Man weiß ja nie.", "Es regnet dort oft.", "Er hat ihn geschenkt bekommen." ] }
+    - { q: "Wie ist das Wetter?", options: [ "Sonnig und heiß", "Kalt und neblig", "Nass und windig" ] }
+    - { q: "Wofür ist der Schirm am Ende gut?", options: [ "Er spendet Schatten.", "Er hält den Regen ab.", "Er dient als Tisch." ] }
+
+listening:
+  title: "Das Wetter im Radio"
+  setting: "Du sitzt in Peru im Bus und hörst den Wetterbericht im Radio."
+  lines:
+    - { es: "Buenos días. Hoy es lunes, cinco de julio.", de: "Guten Morgen. Heute ist Montag, der fünfte Juli.", voice: mateo }
+    - { es: "En Lima hay niebla y hace un poco de frío.", de: "In Lima ist es neblig und ein bisschen kalt.", voice: mateo }
+    - { es: "En el desierto hace sol, pero hay mucho viento.", de: "In der Wüste scheint die Sonne, aber es ist sehr windig.", voice: mateo }
+    - { es: "En la selva está lloviendo desde ayer.", de: "Im Regenwald regnet es seit gestern.", voice: mateo }
+    - { es: "La carretera está cerrada hasta el viernes.", de: "Die Landstraße ist bis Freitag gesperrt.", voice: mateo }
+    - { es: "¿Vais a la playa? El agua está muy fría.", de: "Fahrt ihr an den Strand? Das Wasser ist sehr kalt.", voice: mateo }
+    - { es: "Mañana va a hacer más calor. ¡Buen viaje!", de: "Morgen wird es wärmer. Gute Reise!", voice: mateo }
+  gist: { q: "Was hörst du?", options: [ "Einen Wetterbericht", "Eine Werbung für Reisen", "Eine Durchsage im Bus" ] }
+  details:
+    - { q: "Wie ist das Wetter in Lima?", options: [ "Neblig und etwas kalt", "Sonnig und windig", "Regnerisch" ] }
+    - { q: "Was gilt für die Straße?", options: [ "Sie ist bis Freitag gesperrt.", "Sie ist ab Freitag gesperrt.", "Sie ist wieder offen." ] }
+    - { q: "Wie wird es morgen?", options: [ "Wärmer", "Kälter", "Windiger" ] }
+  points:
+    - "Es ist Montag, der fünfte Juli."
+    - "In Lima ist es neblig und kühl."
+    - "In der Wüste ist es sonnig und sehr windig."
+    - "Im Regenwald regnet es, und eine Straße ist bis Freitag gesperrt."
+    - "Morgen wird es wärmer."
+
+tell:
+  title: "Das Wetter bei dir"
+  task: "Erzähl, wie das Wetter heute ist und was du gerade machst."
+  voice: lucia
+  cues:
+    - { de: "Wie ist das Wetter?", es: "Hoy hace …, hay …" }
+    - { de: "Was machst du gerade?", es: "Estoy … -ando, … -iendo" }
+    - { de: "Welche Jahreszeit magst du?", es: "Me gusta el verano, porque …" }
+  lines:
+    - { es: "Hoy hace frío y hay mucha niebla.", de: "Heute ist es kalt und sehr neblig." }
+    - { es: "Acabo de llegar a casa y estoy bebiendo un café caliente.", de: "Ich bin gerade nach Hause gekommen und trinke einen heißen Kaffee." }
+    - { es: "Me gusta la primavera, porque hay muchas flores.", de: "Ich mag den Frühling, weil es viele Blumen gibt." }
+
+reading:
+  title: "Una noche en el desierto"
+  words:
+    - { id: la-duna, es: "la duna", de: "die Düne" }
+    - { id: el-lago, es: "el lago", de: "der See" }
+    - { id: la-palmera, es: "la palmera", de: "die Palme" }
+    - { id: el-silencio, es: "el silencio", de: "die Stille" }
+    - { id: oscuro, es: "oscuro", de: "dunkel" }
+    - { id: la-luna, es: "la luna", de: "der Mond" }
+    - { id: la-manta, es: "la manta", de: "die Decke" }
+    - { id: el-fuego, es: "el fuego", de: "das Feuer" }
+    - { id: brillar, es: "brillar", de: "leuchten, glänzen" }
+    - { id: el-zorro, es: "el zorro", de: "der Fuchs" }
+  lines:
+    - { es: "En el desierto hay un lago pequeño con palmeras.", de: "In der Wüste gibt es einen kleinen See mit Palmen." }
+    - { es: "Lucía y Carmen han subido a una duna muy alta.", de: "Lucía und Carmen sind auf eine sehr hohe Düne gestiegen." }
+    - { es: "Ya son las ocho y está oscuro.", de: "Es ist schon acht und dunkel." }
+    - { es: "Mateo ha hecho un fuego y Javier está cantando.", de: "Mateo hat ein Feuer gemacht, und Javier singt gerade." }
+    - { es: "Javier, por favor. Quiero escuchar el silencio.", de: "Javier, bitte. Ich möchte die Stille hören.", voice: carmen }
+    - { es: "La luna brilla y se ven muchas estrellas.", de: "Der Mond leuchtet, und man sieht viele Sterne." }
+    - { es: "Hace frío, y Lucía busca su manta.", de: "Es ist kalt, und Lucía sucht ihre Decke." }
+    - { es: "Pero un zorro pequeño está durmiendo en la manta.", de: "Aber auf der Decke schläft ein kleiner Fuchs." }
+    - { es: "Bueno, él también tiene frío.", de: "Na gut, ihm ist auch kalt.", voice: lucia }
+  questions:
+    - { q: "Was macht Javier am Feuer?", options: [ "Er singt.", "Er schläft.", "Er kocht." ] }
+    - { q: "Was möchte Carmen?", options: [ "Die Stille hören", "Nach Hause gehen", "Ein Lied singen" ] }
+    - { q: "Wer liegt auf Lucías Decke?", options: [ "Ein Fuchs", "Eine Katze", "Mateo" ] }
+
+literal:
+  dialog:
+    - "Hallo! Was bist machend?"
+    - "Ich-komme von frühstücken."
+    - "Wie gut! Ich bin in der Wüste. Welches Wetter macht in Sevilla?"
+    - "Es-macht viel Wärme, es-ist Sommer."
+    - "Klar. Hier es-ist Winter! Durch die Nacht es-macht viel Kälte."
+    - "Hast eine Jacke?"
+    - "Nein, aber Mateo mir hat gegeben seine Jacke rot."
+    - "Und was ist machend Mateo?"
+    - "Er-ist rennend durch das Hotel. Er-sagt dass er-hat Kälte!"
+    - "Bis wann euch bleibt dort?"
+    - "Bis den Freitag. Aber Mateo will seine Jacke heute!"
+  story:
+    - "Es-ist Juli und Javier ist in der Wüste von Peru."
+    - "Ich-habe mitgebracht meinen Regenschirm. Nie man weiß!"
+    - "Javier, hier nicht regnet nie."
+    - "Der Himmel ist blau und es-macht viel Sonne."
+    - "Nicht es-gibt Schatten und alle haben Hitze."
+    - "Javier öffnet seinen Regenschirm und geht ruhig."
+    - "Javier, es-gibt Platz für zwei?"
+    - "Jetzt es-gibt vier Personen und eine Katze an dem Schatten vom Regenschirm."
+    - "Wer sich ist lachend jetzt?"
+  listening:
+    - "Gute Tage. Heute es-ist Montag, fünf von Juli."
+    - "In Lima es-gibt Nebel und es-macht ein bisschen von Kälte."
+    - "In der Wüste es-macht Sonne, aber es-gibt viel Wind."
+    - "In dem Urwald es-ist regnend seit gestern."
+    - "Die Landstraße ist geschlossen bis den Freitag."
+    - "Ihr-geht zu dem Strand? Das Wasser ist sehr kalt."
+    - "Morgen es-geht zu machen mehr Wärme. Gute Reise!"
+  reading:
+    - "In der Wüste es-gibt einen See klein mit Palmen."
+    - "Lucía und Carmen sind gestiegen auf eine Düne sehr hoch."
+    - "Schon es-sind die acht und es-ist dunkel."
+    - "Mateo hat gemacht ein Feuer und Javier ist singend."
+    - "Javier, für Gefallen. Ich-will hören die Stille."
+    - "Der Mond leuchtet und man sehen viele Sterne."
+    - "Es-macht Kälte, und Lucía sucht ihre Decke."
+    - "Aber ein Fuchs klein ist schlafend auf der Decke."
+    - "Gut, er auch hat Kälte."

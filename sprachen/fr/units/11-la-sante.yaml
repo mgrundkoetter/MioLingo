@@ -1,0 +1,318 @@
+id: la-sante
+title: Gesundheit
+subtitle: "Sagen, was wehtut, und gute Ratschläge geben"
+stage: 3
+picture: { fr: "Les vignes de Lavaux", de: "Die Weinberge von Lavaux am Genfersee" }
+lessons:
+  - rule:
+      id: avoir-mal
+      title: "Mir tut etwas weh"
+      text:
+        - "Schmerzen „hat“ man im Französischen: *J'ai mal à la tête*, mein Kopf tut weh."
+        - "*À* verbindet sich mit dem Artikel: aus *à le* wird *au*, aus *à les* wird *aux*."
+      examples:
+        - { fr: "J'ai mal au ventre.", de: "Ich habe Bauchschmerzen." }
+        - { fr: "Tu as mal à la gorge ?", de: "Hast du Halsschmerzen?" }
+        - { fr: "Elle a mal aux dents.", de: "Sie hat Zahnschmerzen." }
+        - { fr: "Où est-ce que vous avez mal ?", de: "Wo tut es Ihnen weh?" }
+      note: "Der Körperteil steht mit *le*, *la* oder *les*, nicht mit *mon* oder *ma*."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Einmal steht „à la“, einmal „au“. Woran liegt das?"
+      options:
+        - "„Tête“ ist weiblich, „ventre“ männlich."
+        - "Kopfweh ist schlimmer."
+        - "„Au“ steht nur bei Kindern."
+    words:
+      - { id: la-tete, fr: "la tête", de: "der Kopf" }
+      - { id: le-ventre, fr: "le ventre", de: "der Bauch" }
+      - { id: la-gorge, fr: "la gorge", de: "der Hals" }
+      - { id: le-dos, fr: "le dos", de: "der Rücken" }
+      - { id: la-jambe, fr: "la jambe", de: "das Bein" }
+    sentences:
+      - { id: s01, fr: "J'ai mal à la tête.", de: "Ich habe Kopfschmerzen.", gap: [ "J'ai", "Je suis", "Je fais" ], why: "Schmerzen „hat“ man: *avoir mal*.", rule: avoir-mal }
+      - { id: s02, fr: "Malik a mal au ventre.", de: "Malik hat Bauchschmerzen.", gap: [ "au", "à la", "aux" ], why: "*Ventre* ist männlich. Aus *à le* wird *au*.", rule: avoir-mal }
+      - { id: s03, fr: "Tu as mal où ?", de: "Wo tut es dir weh?", alt: [ "Où est-ce que tu as mal ?", "Où as-tu mal ?", "Où tu as mal ?" ] }
+      - { id: s04, fr: "Papi a mal aux jambes.", de: "Papi tun die Beine weh.", alt: [ "Les jambes de Papi lui font mal." ], gap: [ "aux", "au", "à la" ], why: "*Les jambes* ist Mehrzahl. Aus *à les* wird *aux*.", rule: avoir-mal }
+      - { id: s05, fr: "Je me suis cassé la jambe.", de: "Ich habe mir das Bein gebrochen.", gap: [ "suis", "ai", "es" ], why: "Verben mit *se* stehen mit *être*.", rule: reflexiv-vergangenheit }
+      - { id: s06, fr: "J'ai mal au dos depuis hier.", de: "Ich habe seit gestern Rückenschmerzen.", alt: [ "Depuis hier, j'ai mal au dos." ], gap: [ "depuis", "pendant", "avant" ], why: "„Seit“ heißt *depuis*.", rule: depuis }
+  - rule:
+      id: ne-plus-que
+      title: "Nicht mehr, nur"
+      text:
+        - "*Ne … plus* heißt „nicht mehr“: *Je ne tousse plus.* Vor einem Ding steht danach *de*: *plus de fièvre*, kein Fieber mehr."
+        - "*Ne … que* heißt „nur“: *Je ne bois que du thé*, ich trinke nur Tee. *Que* steht vor dem, was „nur“ ist."
+      examples:
+        - { fr: "Il n'est plus malade.", de: "Er ist nicht mehr krank." }
+        - { fr: "Nous n'avons plus de lait.", de: "Wir haben keine Milch mehr." }
+        - { fr: "Elle ne mange que du riz.", de: "Sie isst nur Reis." }
+      note: "In *plus* hörst du bei „nicht mehr“ das s nicht: *ne … plu*. Heißt *plus* „mehr“, hört man es oft."
+    discover:
+      sentences: [ s07, s09 ]
+      q: "Beide Sätze haben ein „ne“. Was entscheidet über die Bedeutung?"
+      options:
+        - "Das zweite Wort: „plus“ oder „que“"
+        - "Die Person"
+        - "Ob es um Essen geht"
+    words:
+      - { id: malade, fr: "malade", de: "krank" }
+      - { id: la-fievre, fr: "la fièvre", de: "das Fieber" }
+      - { id: le-medicament, fr: "le médicament", de: "das Medikament" }
+      - { id: tousser, fr: "tousser", de: "husten" }
+      - { id: le-the, fr: "le thé", de: "der Tee" }
+    sentences:
+      - { id: s07, fr: "Je ne suis plus malade.", de: "Ich bin nicht mehr krank.", alt: [ "Je suis plus malade." ], gap: [ "plus", "pas", "jamais" ], why: "„Nicht mehr“ heißt *ne … plus*.", rule: ne-plus-que }
+      - { id: s08, fr: "Elle n'a plus de fièvre.", de: "Sie hat kein Fieber mehr.", alt: [ "Elle a plus de fièvre." ], gap: [ "de", "la", "du" ], why: "Nach *plus* steht vor einem Ding *de*.", rule: ne-plus-que }
+      - { id: s09, fr: "Il ne boit que du thé.", de: "Er trinkt nur Tee.", alt: [ "Il boit seulement du thé.", "Il boit que du thé." ], gap: [ "que", "pas", "rien" ], why: "„Nur“ heißt *ne … que*.", rule: ne-plus-que }
+      - { id: s10, fr: "Tu tousses depuis quand ?", de: "Seit wann hustest du?", alt: [ "Depuis quand est-ce que tu tousses ?", "Depuis quand tousses-tu ?", "Depuis quand tu tousses ?" ], gap: [ "tousses", "tousse", "toussé" ], why: "Bei *tu* endet das Verb auf -es. Was andauert, steht in der Gegenwart.", rule: depuis }
+      - { id: s11, fr: "Ce médicament n'est pas bon !", de: "Dieses Medikament schmeckt nicht!", alt: [ "Ce médicament est pas bon !" ], gap: [ "Ce", "Cette", "Cet" ], why: "*Médicament* ist männlich, also *ce*.", rule: ce-cette }
+      - { id: s12, fr: "Nous n'avons que deux jours de vacances.", de: "Wir haben nur zwei Tage Ferien.", alt: [ "On n'a que deux jours de vacances.", "Nous avons seulement deux jours de vacances.", "On a seulement deux jours de vacances." ], gap: [ "que", "pas", "plus" ], why: "„Nur“ heißt *ne … que*.", rule: ne-plus-que }
+  - rule:
+      id: aufforderung-pronomen
+      title: "Nimm es! Ruh dich aus!"
+      text:
+        - "In der Aufforderung stehen *le*, *la*, *les*, *lui* und *leur* hinter dem Verb, mit Bindestrich: *Prends-le !*"
+        - "Aus *me* und *te* wird dann *moi* und *toi*: *Aide-moi !*, *Repose-toi !*"
+      examples:
+        - { fr: "Prenez-la !", de: "Nehmen Sie sie!" }
+        - { fr: "Montre-lui la carte !", de: "Zeig ihm die Karte!" }
+        - { fr: "Reposez-vous !", de: "Ruhen Sie sich aus!" }
+        - { fr: "Ne le bois pas !", de: "Trink es nicht!" }
+      note: "Mit *ne … pas* bleibt alles wie sonst, das Wörtchen steht vorn: *Ne te lève pas !*"
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Wo stehen „le“ und „toi“ in der Aufforderung?"
+      options:
+        - "Hinter dem Verb, mit Bindestrich"
+        - "Vor dem Verb"
+        - "Am Anfang des Satzes"
+    words:
+      - { id: se-depecher, fr: "se dépêcher", de: "sich beeilen" }
+      - { id: respirer, fr: "respirer", de: "atmen" }
+      - { id: le-medecin, fr: "le médecin", de: "der Arzt" }
+      - { id: un-rendez-vous, fr: "un rendez-vous", de: "ein Termin" }
+      - { id: la-pharmacie, fr: "la pharmacie", de: "die Apotheke" }
+    sentences:
+      - { id: s13, fr: "Ce médicament est bon pour toi. Prends-le !", de: "Dieses Medikament tut dir gut. Nimm es!", alt: [ "Ce médicament est bon pour toi, prends-le !" ], gap: [ "Prends-le", "Le prends", "Prends-la" ], why: "*Médicament* ist männlich, also *le*, und es steht hinter dem Verb.", rule: aufforderung-pronomen }
+      - { id: s14, fr: "Dépêche-toi !", de: "Beeil dich!", alt: [ "Allez, dépêche-toi !" ], gap: [ "Dépêche-toi", "Dépêche-te", "Te dépêche" ], why: "Hinter dem Verb wird *te* zu *toi*.", rule: aufforderung-pronomen }
+      - { id: s15, fr: "Respirez, s'il vous plaît.", de: "Atmen Sie bitte.", alt: [ "S'il vous plaît, respirez." ], gap: [ "Respirez", "Respirer", "Respirons" ], why: "Zur Aufforderung an *vous* gehört die Endung -ez.", rule: imperativ }
+      - { id: s16, fr: "Le médecin est là. Montre-lui ta jambe !", de: "Der Arzt ist da. Zeig ihm dein Bein!", alt: [ "Le médecin est là, montre-lui ta jambe !" ], gap: [ "Montre-lui", "Montre-le", "Montre-leur" ], why: "Man zeigt *à* jemandem etwas, also *lui*.", rule: aufforderung-pronomen }
+      - { id: s17, fr: "J'ai un rendez-vous à dix heures.", de: "Ich habe um zehn Uhr einen Termin.", alt: [ "À dix heures, j'ai un rendez-vous.", "J'ai rendez-vous à dix heures." ] }
+      - { id: s18, fr: "Tu es malade ? Ne te lève pas !", de: "Bist du krank? Steh nicht auf!", alt: [ "Tu es malade ? Te lève pas !" ], gap: [ "te", "toi", "se" ], why: "Mit *ne … pas* bleibt *te* vor dem Verb.", rule: aufforderung-pronomen }
+  - rule:
+      id: bon-bien
+      title: "Gut und gut: bon, bien"
+      text:
+        - "*Bon* beschreibt ein Ding oder einen Menschen: *un bon médecin*. *Bien* beschreibt, wie man etwas tut: *Il travaille bien.*"
+        - "Aus *bon* wird im Vergleich *meilleur*, aus *bien* wird *mieux*."
+      examples:
+        - { fr: "un bon livre", de: "ein gutes Buch" }
+        - { fr: "un meilleur livre", de: "ein besseres Buch" }
+        - { fr: "Elle nage bien.", de: "Sie schwimmt gut." }
+        - { fr: "Elle nage mieux que moi.", de: "Sie schwimmt besser als ich." }
+      note: "Das Gegenteil von *bien* ist *mal*: *J'ai mal dormi*, ich habe schlecht geschlafen."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Beide Wörter heißen „gut“. Wann steht „bien“?"
+      options:
+        - "Wenn es um ein Verb geht: Wie macht man etwas?"
+        - "Wenn etwas besonders gut ist"
+        - "Wenn eine Frau spricht"
+    words:
+      - { id: bien, fr: "bien", de: "gut (wie man etwas tut)" }
+      - { id: mieux, fr: "mieux", de: "besser (wie man etwas tut)" }
+      - { id: mal, fr: "mal", de: "schlecht" }
+      - { id: un-exercice, fr: "un exercice", de: "eine Übung" }
+      - { id: sain, fr: "sain", de: "gesund" }
+    sentences:
+      - { id: s19, fr: "J'ai bien dormi.", de: "Ich habe gut geschlafen.", gap: [ "bien", "bon", "bonne" ], why: "*Bien* gehört zum Verb: Wie habe ich geschlafen?", rule: bon-bien }
+      - { id: s20, fr: "C'est un bon exercice.", de: "Das ist eine gute Übung.", gap: [ "bon", "bien", "bonne" ], why: "*Bon* gehört zu einem Ding. *Exercice* ist männlich, also ohne -ne.", rule: bon-bien }
+      - { id: s21, fr: "Aujourd'hui, je vais mieux.", de: "Heute geht es mir besser.", alt: [ "Je vais mieux aujourd'hui.", "Ça va mieux aujourd'hui.", "Aujourd'hui, ça va mieux." ], gap: [ "mieux", "meilleur", "meilleure" ], why: "Bei *je vais bien* geht es um das Verb. Aus *bien* wird *mieux*.", rule: bon-bien }
+      - { id: s22, fr: "Malik chante mal, mais il aime chanter.", de: "Malik singt schlecht, aber er singt gern.", alt: [ "Malik chante mal, mais il adore chanter." ] }
+      - { id: s23, fr: "Les légumes sont plus sains que les frites.", de: "Gemüse ist gesünder als Pommes.", gap: [ "sains", "sain", "saines" ], why: "*Les légumes* ist männlich und Mehrzahl, also mit -s.", rule: adjektive }
+      - { id: s24, fr: "Cette soupe est meilleure que le médicament.", de: "Diese Suppe ist besser als das Medikament.", gap: [ "meilleure", "mieux", "meilleur" ], why: "Es geht um ein Ding, also *meilleur*. *Soupe* ist weiblich, deshalb mit -e.", rule: bon-bien }
+  - rule:
+      id: besoin-envie
+      title: "Brauchen und Lust haben"
+      text:
+        - "„Ich brauche“ heißt *j'ai besoin de*, „ich habe Lust auf“ *j'ai envie de*. Dahinter steht ein Ding oder ein Verb."
+        - "Beide gehen mit *avoir*, genau wie *avoir faim* (Hunger haben) und *avoir peur de* (Angst haben vor)."
+      examples:
+        - { fr: "J'ai besoin d'un médecin.", de: "Ich brauche einen Arzt." }
+        - { fr: "Tu as besoin de dormir.", de: "Du musst schlafen." }
+        - { fr: "Elle a envie d'une glace.", de: "Sie hat Lust auf ein Eis." }
+        - { fr: "Je n'ai pas envie de sortir.", de: "Ich habe keine Lust rauszugehen." }
+      note: "*De* und *le* werden auch hier zu *du*: *J'ai besoin du médicament.*"
+    discover:
+      sentences: [ s25, s26 ]
+      q: "„Brauchen“ und „Lust haben“: Welches Verb steckt in beiden?"
+      options:
+        - "„Avoir“"
+        - "„Être“"
+        - "„Faire“"
+    words:
+      - { id: le-besoin, fr: "le besoin", de: "das Bedürfnis" }
+      - { id: une-envie, fr: "une envie", de: "eine Lust, ein Wunsch" }
+      - { id: calme, fr: "calme", de: "ruhig" }
+      - { id: le-miel, fr: "le miel", de: "der Honig" }
+      - { id: la-peur, fr: "la peur", de: "die Angst" }
+    sentences:
+      - { id: s25, fr: "J'ai besoin d'une pause.", de: "Ich brauche eine Pause.", gap: [ "d'une", "une", "l'une" ], why: "*Avoir besoin* steht mit *de*. Vor einem Vokal wird es zu *d'*.", rule: besoin-envie }
+      - { id: s26, fr: "Tu as envie de sortir ?", de: "Hast du Lust rauszugehen?", alt: [ "Est-ce que tu as envie de sortir ?", "As-tu envie de sortir ?" ], gap: [ "envie", "besoin", "peur" ], why: "„Lust haben“ heißt *avoir envie de*.", rule: besoin-envie }
+      - { id: s27, fr: "Il a besoin de dormir.", de: "Er muss schlafen.", alt: [ "Il doit dormir." ], gap: [ "dormir", "dort", "dormi" ], why: "Nach *avoir besoin de* steht die Grundform.", rule: besoin-envie }
+      - { id: s28, fr: "Je n'ai pas envie de manger.", de: "Ich habe keine Lust zu essen.", alt: [ "J'ai pas envie de manger." ], gap: [ "n'ai", "ne suis", "ne vais" ], why: "*Envie* geht mit *avoir*.", rule: besoin-envie }
+      - { id: s29, fr: "Reste calme, le médecin arrive.", de: "Bleib ruhig, der Arzt kommt.", alt: [ "Reste calme, le médecin arrive !" ] }
+      - { id: s30, fr: "Mets du miel dans ton thé !", de: "Gib Honig in deinen Tee!", gap: [ "du", "de", "la" ], why: "*Miel* ist männlich. Ohne genaue Menge steht *du*.", rule: teilungsartikel }
+
+dialog:
+  title: "Krank bei Papi"
+  setting: "Du bist bei Papi Henri zu Besuch, und heute geht es dir nicht gut. Papi kommt an dein Bett."
+  partner: henri
+  turns:
+    - { fr: "Bonjour ! Il est déjà dix heures. Qu'est-ce que tu as ?", de: "Guten Morgen! Es ist schon zehn Uhr. Was hast du?" }
+    - options: [ "J'ai mal à la gorge.", "Je suis mal à la gorge.", "J'ai mal au gorge." ]
+      de: "Ich habe Halsschmerzen."
+      why: "Schmerzen „hat“ man, und *gorge* ist weiblich."
+    - { fr: "Depuis quand ?", de: "Seit wann?" }
+    - options: [ "Depuis trois jours, et je tousse aussi.", "Pendant trois jours, et je tousse aussi.", "Avant trois jours, et je tousse aussi." ]
+      de: "Seit drei Tagen, und ich huste auch."
+      why: "„Seit“ heißt *depuis*."
+    - { fr: "Tu as de la fièvre ?", de: "Hast du Fieber?" }
+    - options: [ "Non, je n'ai plus de fièvre.", "Non, je ne suis plus de fièvre.", "Non, je n'ai que de la fièvre." ]
+      de: "Nein, ich habe kein Fieber mehr."
+      why: "„Kein … mehr“ heißt *ne … plus de*."
+    - { fr: "Très bien. Prends ce médicament, mais ne le prends pas avec du chocolat !", de: "Sehr gut. Nimm dieses Medikament, aber nicht mit Schokolade!" }
+    - options: [ "Et avec du miel ?", "Et avec des jambes ?", "Et sur du dos ?" ]
+      de: "Und mit Honig?"
+      why: "Honig hilft bei Halsschmerzen: *du miel*."
+    - { fr: "Oui, le miel est très bon. Et maintenant, repose-toi !", de: "Ja, Honig ist sehr gut. Und jetzt ruh dich aus!" }
+
+story:
+  title: "Malik est très malade"
+  lines:
+    - { fr: "Lundi matin, Malik reste au lit.", de: "Am Montagmorgen bleibt Malik im Bett." }
+    - { fr: "J'ai mal à la tête, au ventre et aux dents !", de: "Ich habe Kopfweh, Bauchweh und Zahnweh!", voice: malik }
+    - { fr: "Et je ne peux plus marcher.", de: "Und ich kann nicht mehr laufen.", voice: malik }
+    - { fr: "Papi le regarde, et il reste très calme.", de: "Papi schaut ihn an und bleibt ganz ruhig." }
+    - { fr: "Repose-toi, mon petit. Alors, Léa va manger ta part de tarte.", de: "Ruh dich aus, mein Kleiner. Dann isst Léa dein Stück Torte.", voice: henri }
+    - { fr: "Deux secondes après, Malik est dans la cuisine.", de: "Zwei Sekunden später ist Malik in der Küche." }
+    - { fr: "Tu n'es plus malade ?", de: "Bist du nicht mehr krank?", voice: henri }
+    - { fr: "Non, je vais beaucoup mieux !", de: "Nein, mir geht es viel besser!", voice: malik }
+  questions:
+    - q: "Wann ist Malik krank?"
+      options: [ "Am Montagmorgen", "Am Samstagabend", "In den Ferien" ]
+    - q: "Was macht Papi?"
+      options: [ "Er bleibt ruhig und spricht von der Torte.", "Er ruft den Arzt.", "Er holt ein Medikament." ]
+    - q: "Warum wird Malik so schnell gesund?"
+      options: [ "Er will seine Torte selbst essen.", "Der Tee hat geholfen.", "Die Schule fällt aus." ]
+
+listening:
+  title: "Anruf in der Apotheke"
+  setting: "Madame Laurent ist erkältet und ruft in der Apotheke an."
+  figure: laurent
+  lines:
+    - { fr: "Bonjour, c'est madame Laurent. Je suis malade depuis samedi.", de: "Guten Tag, hier ist Madame Laurent. Ich bin seit Samstag krank.", voice: laurent }
+    - { fr: "Je tousse toute la nuit et j'ai mal au dos.", de: "Ich huste die ganze Nacht und habe Rückenschmerzen.", voice: laurent }
+    - { fr: "Je n'ai plus de médicament, et je ne bois que du thé.", de: "Ich habe keine Medikamente mehr und trinke nur Tee.", voice: laurent }
+    - { fr: "J'ai besoin de quelque chose pour la gorge.", de: "Ich brauche etwas für den Hals.", voice: laurent }
+    - { fr: "Demain, je dois parler pendant six heures !", de: "Morgen muss ich sechs Stunden lang reden!", voice: laurent }
+    - { fr: "Vous fermez à quelle heure ? À sept heures ? Parfait.", de: "Um wie viel Uhr schließen Sie? Um sieben? Perfekt.", voice: laurent }
+    - { fr: "Et vous avez aussi du chocolat ? C'est pour le moral.", de: "Und haben Sie auch Schokolade? Die ist für die gute Laune.", voice: laurent }
+  gist:
+    q: "Warum ruft Madame Laurent an?"
+    options: [ "Sie ist krank und braucht etwas für den Hals.", "Sie sucht einen Termin beim Arzt.", "Sie hat ihr Medikament vergessen." ]
+  details:
+    - q: "Seit wann ist sie krank?"
+      options: [ "Seit Samstag", "Seit gestern", "Seit einer Woche" ]
+    - q: "Warum braucht sie morgen ihre Stimme?"
+      options: [ "Sie muss sechs Stunden reden.", "Sie singt in einem Konzert.", "Sie telefoniert mit Papi." ]
+    - q: "Was möchte sie noch?"
+      options: [ "Schokolade", "Honig", "Tee" ]
+  points:
+    - "Sie ist seit Samstag krank."
+    - "Sie hustet nachts und hat Rückenschmerzen."
+    - "Sie hat keine Medikamente mehr und trinkt nur Tee."
+    - "Morgen muss sie sechs Stunden reden."
+    - "Die Apotheke schließt um sieben."
+
+tell:
+  title: "Ich bin krank"
+  task: "Erzähl dem Arzt, was dir wehtut und seit wann."
+  voice: lea
+  cues:
+    - { de: "Was tut weh?", fr: "J'ai mal à la …, au …, aux …" }
+    - { de: "Seit wann?", fr: "Depuis …" }
+    - { de: "Was brauchst du?", fr: "J'ai besoin de …" }
+  lines:
+    - { fr: "Bonjour, je suis malade depuis deux jours.", de: "Guten Tag, ich bin seit zwei Tagen krank." }
+    - { fr: "J'ai mal à la gorge et je tousse beaucoup.", de: "Ich habe Halsschmerzen und huste viel." }
+    - { fr: "Je ne mange que de la soupe.", de: "Ich esse nur Suppe." }
+    - { fr: "J'ai besoin d'un médicament, s'il vous plaît.", de: "Ich brauche bitte ein Medikament." }
+
+reading:
+  title: "Une abeille dans les vignes"
+  words:
+    - { id: la-vigne, fr: "la vigne", de: "der Weinberg, die Rebe" }
+    - { id: le-raisin, fr: "le raisin", de: "die Weintraube" }
+    - { id: une-abeille, fr: "une abeille", de: "eine Biene" }
+    - { id: piquer, fr: "piquer", de: "stechen" }
+    - { id: gonfler, fr: "gonfler", de: "anschwellen" }
+    - { id: le-doigt, fr: "le doigt", de: "der Finger" }
+    - { id: crier, fr: "crier", de: "schreien" }
+    - { id: le-vigneron, fr: "le vigneron", de: "der Winzer" }
+    - { id: le-pansement, fr: "le pansement", de: "das Pflaster" }
+    - { id: une-ombre, fr: "une ombre", de: "ein Schatten" }
+  lines:
+    - { fr: "En septembre, Papi et Léa se promènent dans les vignes de Lavaux.", de: "Im September gehen Papi und Léa in den Weinbergen von Lavaux spazieren." }
+    - { fr: "Il fait chaud, et ils cherchent un peu d'ombre.", de: "Es ist warm, und sie suchen ein bisschen Schatten." }
+    - { fr: "Papi veut goûter le raisin.", de: "Papi will die Trauben probieren." }
+    - { fr: "Une abeille l'a piqué ! Papi a crié très fort.", de: "Eine Biene hat ihn gestochen! Papi hat ganz laut geschrien." }
+    - { fr: "Son doigt a gonflé.", de: "Sein Finger ist angeschwollen." }
+    - { fr: "Le vigneron est arrivé avec de l'eau froide et un pansement.", de: "Der Winzer ist mit kaltem Wasser und einem Pflaster gekommen." }
+    - { fr: "Vous avez goûté mon raisin ? Alors, vous devez m'aider !", de: "Sie haben meine Trauben probiert? Dann müssen Sie mir helfen!", voice: malik }
+    - { fr: "Papi a travaillé dans les vignes jusqu'au soir.", de: "Papi hat bis zum Abend im Weinberg gearbeitet." }
+  questions:
+    - q: "Was passiert mit Papis Finger?"
+      options: [ "Er schwillt an.", "Er ist gebrochen.", "Er wird schwarz." ]
+    - q: "Wer hilft ihm?"
+      options: [ "Der Winzer", "Der Arzt", "Madame Laurent" ]
+    - q: "Was muss Papi am Ende tun?"
+      options: [ "Im Weinberg helfen", "Die Trauben bezahlen", "Zum Arzt gehen" ]
+
+literal:
+  dialog:
+    - "Guten-Tag! Es ist schon zehn Uhr. Was-ist-es das du hast?"
+    - "Ich-habe Schmerz an dem Hals."
+    - "Seit wann?"
+    - "Seit drei Tagen, und ich huste auch."
+    - "Du hast von dem Fieber?"
+    - "Nein, ich nicht-habe mehr von Fieber."
+    - "Sehr gut. Nimm dieses Medikament, aber nicht es nimm (nicht) mit von-der Schokolade!"
+    - "Und mit von-dem Honig?"
+    - "Ja, der Honig ist sehr gut. Und jetzt, ruh-dich-aus!"
+  story:
+    - "Montag Morgen, Malik bleibt im Bett."
+    - "Ich-habe Schmerz an dem Kopf, am Bauch und an-den Zähnen!"
+    - "Und ich nicht kann mehr laufen."
+    - "Papi ihn anschaut, und er bleibt sehr ruhig."
+    - "Ruh-dich-aus, mein Kleiner. Also, Léa wird essen deinen Teil von Torte."
+    - "Zwei Sekunden danach, Malik ist in der Küche."
+    - "Du nicht-bist mehr krank?"
+    - "Nein, ich gehe viel besser!"
+  listening:
+    - "Guten-Tag, das-ist Frau Laurent. Ich bin krank seit Samstag."
+    - "Ich huste ganze die Nacht und ich-habe Schmerz am Rücken."
+    - "Ich nicht-habe mehr von Medikament, und ich nicht trinke als von-dem Tee."
+    - "Ich-habe Bedarf von irgendein Ding für den Hals."
+    - "Morgen, ich muss sprechen während sechs Stunden!"
+    - "Sie schließen um welche Uhr? Um sieben Uhr? Perfekt."
+    - "Und Sie haben auch von-der Schokolade? Das-ist für die Stimmung."
+  reading:
+    - "In September, Papi und Léa sich spazieren-führen in den Weinbergen von Lavaux."
+    - "Es macht warm, und sie suchen ein bisschen von-Schatten."
+    - "Papi will probieren die Weintraube."
+    - "Eine Biene ihn-hat gestochen! Papi hat geschrien sehr stark."
+    - "Sein Finger hat angeschwollen."
+    - "Der Winzer ist angekommen mit von dem-Wasser kaltem und einem Pflaster."
+    - "Sie haben probiert meine Weintraube? Also, Sie müssen mir-helfen!"
+    - "Papi hat gearbeitet in den Weinbergen bis-zum Abend."

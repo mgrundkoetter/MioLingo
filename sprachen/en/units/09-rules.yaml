@@ -1,0 +1,298 @@
+id: rules
+title: "Schule und Regeln"
+subtitle: "Sagen, was erlaubt ist, Rat geben und Dinge genau beschreiben"
+stage: 3
+picture: { en: "Chicago and Lake Michigan", de: "Die Skyline von Chicago am Michigansee" }
+lessons:
+  - rule:
+      id: must-not-need-not
+      title: "Nicht dürfen, nicht müssen"
+      text:
+        - "Hier lauert eine Falle: *You mustn't go* heißt „du darfst nicht gehen“, es ist verboten."
+        - "„Du musst nicht gehen“ heißt *You needn't go*. Genauso gut geht *You don't have to go*."
+      examples:
+        - { en: "You mustn't eat here.", de: "Du darfst hier nicht essen." }
+        - { en: "You needn't wait.", de: "Du brauchst nicht zu warten." }
+        - { en: "He needn't come.", de: "Er muss nicht kommen." }
+      note: "Merkhilfe: *Needn't* kommt von *need* (brauchen). *You needn't* heißt also „du brauchst nicht“."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Beide Sätze enthalten „nicht“. Welcher verbietet etwas?"
+      options: [ "Der mit „mustn't“", "Der mit „needn't“", "Beide" ]
+    words:
+      - { id: to-cheat, en: "to cheat", de: "schummeln" }
+      - { id: rule, en: "rule", de: "Regel" }
+      - { id: locker, en: "locker", de: "Schließfach" }
+      - { id: exam, en: "exam", de: "Prüfung" }
+      - { id: to-touch, en: "to touch", de: "anfassen" }
+    sentences:
+      - { id: s01, en: "You mustn't cheat in the exam.", de: "Du darfst in der Prüfung nicht schummeln.", alt: [ "In the exam you mustn't cheat.", "You can't cheat in the exam.", "You must not cheat in the test." ], gap: [ "mustn't", "needn't", "don't" ], why: "Es ist verboten, also *mustn't*.", rule: must-not-need-not }
+      - { id: s02, en: "You needn't write down the rules.", de: "Du brauchst die Regeln nicht aufzuschreiben.", alt: [ "You don't have to write down the rules.", "You don't need to write down the rules.", "You needn't write the rules down.", "You don't have to write the rules down.", "You don't need to write the rules down." ], gap: [ "needn't", "mustn't", "aren't" ], why: "„Nicht brauchen“ heißt *needn't*.", rule: must-not-need-not }
+      - { id: s03, en: "Don't touch my locker!", de: "Fass mein Schließfach nicht an!", alt: [ "Do not touch my locker!" ], gap: [ "Don't", "Needn't", "Not" ], why: "„Nicht“ heißt bei Anweisungen *don't*.", rule: imperative }
+      - { id: s04, en: "We mustn't use our phones here.", de: "Wir dürfen hier unsere Handys nicht benutzen.", alt: [ "Here we mustn't use our phones.", "We can't use our phones here." ], gap: [ "mustn't", "needn't", "haven't" ], why: "Es ist verboten, also *mustn't*.", rule: must-not-need-not }
+      - { id: s05, en: "She needn't get up early tomorrow.", de: "Sie muss morgen nicht früh aufstehen.", alt: [ "Tomorrow she needn't get up early.", "She doesn't have to get up early tomorrow.", "She doesn't need to get up early tomorrow.", "Tomorrow she doesn't have to get up early." ], gap: [ "needn't", "mustn't", "isn't" ], why: "Es ist nicht nötig, aber auch nicht verboten: *needn't*.", rule: must-not-need-not }
+      - { id: s06, en: "There are too many rules here.", de: "Hier gibt es zu viele Regeln.", alt: [ "There are too many rules." ], gap: [ "many", "much", "enough" ], why: "Regeln kann man zählen, also *too many*.", rule: too-enough }
+  - rule:
+      id: allowed-to
+      title: "Erlaubt sein: be allowed to"
+      text:
+        - "„Dürfen“ heißt *be allowed to*. Vorn steht die passende Form von *be*: *I'm allowed to, she's allowed to*."
+        - "Der Vorteil gegenüber *can*: Damit kannst du auch von früher erzählen, mit *was* und *were*."
+      examples:
+        - { en: "I'm allowed to go out.", de: "Ich darf ausgehen." }
+        - { en: "We aren't allowed to run.", de: "Wir dürfen nicht rennen." }
+        - { en: "Are you allowed to have a dog?", de: "Darfst du einen Hund haben?" }
+        - { en: "He wasn't allowed to come.", de: "Er durfte nicht kommen." }
+      note: "*May I …?* heißt auch „darf ich …?“ und klingt besonders höflich: *May I open the window?*"
+    discover:
+      sentences: [ s07, s09 ]
+      q: "Beide Sätze sprechen über Erlaubtes und Verbotenes. Was steht immer vor „allowed“?"
+      options: [ "Eine Form von „be“", "„do“ oder „does“", "„have“ oder „has“" ]
+    words:
+      - { id: allowed, en: "allowed", de: "erlaubt" }
+      - { id: chewing-gum, en: "chewing gum", de: "Kaugummi" }
+      - { id: to-use, en: "to use", de: "benutzen" }
+      - { id: corridor, en: "corridor", de: "Flur" }
+      - { id: trainers, en: "trainers", de: "Turnschuhe" }
+    sentences:
+      - { id: s07, en: "We aren't allowed to eat chewing gum.", de: "Wir dürfen keinen Kaugummi kauen.", alt: [ "We aren't allowed to chew gum.", "We mustn't eat chewing gum.", "We can't eat chewing gum.", "We aren't allowed to chew chewing gum.", "We aren't allowed chewing gum." ], gap: [ "allowed", "must", "can" ], why: "„Wir dürfen nicht“ heißt *we aren't allowed to*.", rule: allowed-to }
+      - { id: s08, en: "Are you allowed to wear trainers at school?", de: "Darfst du in der Schule Turnschuhe tragen?", alt: [ "Can you wear trainers at school?", "Are you allowed to wear trainers in school?" ], gap: [ "Are", "Do", "Have" ], why: "Vor *allowed* steht eine Form von *be*.", rule: allowed-to }
+      - { id: s09, en: "Ruby is allowed to stay up late.", de: "Ruby darf lange aufbleiben.", alt: [ "Ruby can stay up late.", "Ruby's allowed to stay up late." ], gap: [ "is", "has", "does" ], why: "Ruby ist eine *she*, also *is allowed to*.", rule: allowed-to }
+      - { id: s10, en: "I wasn't allowed to go to the party.", de: "Ich durfte nicht zur Party gehen.", alt: [ "I couldn't go to the party." ], gap: [ "wasn't", "didn't", "weren't" ], why: "Es ist vorbei, also *was* mit „nicht“: *wasn't*.", rule: allowed-to }
+      - { id: s11, en: "May I use your pen?", de: "Darf ich deinen Stift benutzen?", alt: [ "Can I use your pen?", "Am I allowed to use your pen?", "May I use your pencil?", "Could I use your pen?" ], gap: [ "use", "uses", "using" ], why: "Nach *may* steht die Grundform.", rule: allowed-to }
+      - { id: s12, en: "Nobody is allowed to run in the corridor.", de: "Niemand darf auf dem Flur rennen.", alt: [ "Nobody is allowed to run in the corridors.", "No one is allowed to run in the corridor.", "Nobody may run in the corridor." ], gap: [ "Nobody", "Anybody", "Nothing" ], why: "„Niemand“ heißt *nobody*.", rule: something-anything }
+  - rule:
+      id: should
+      title: "Rat geben: should"
+      text:
+        - "Mit *should* sagst du, was gut wäre: „du solltest“. Es ist ein Rat und kein Befehl."
+        - "Wie bei *can* und *must* folgt die Grundform und *he* bekommt kein -s. „Nicht“ heißt *shouldn't*."
+      examples:
+        - { en: "You should sleep more.", de: "Du solltest mehr schlafen." }
+        - { en: "He shouldn't shout.", de: "Er sollte nicht schreien." }
+        - { en: "Should I call her?", de: "Soll ich sie anrufen?" }
+      note: "*You must go* klingt streng, *you should go* freundlich. So klingst du im Gespräch netter."
+    discover:
+      sentences: [ s13, s15 ]
+      q: "Beide Sätze geben einen Rat. Was fällt dir am Verb nach „should“ und „shouldn't“ auf?"
+      options: [ "Es steht in der Grundform.", "Es bekommt ein „-s“.", "Es steht in der Vergangenheit." ]
+    words:
+      - { id: to-practise, en: "to practise", de: "üben" }
+      - { id: mistake, en: "mistake", de: "Fehler" }
+      - { id: advice, en: "advice", de: "Rat" }
+      - { id: to-worry, en: "to worry", de: "sich Sorgen machen" }
+      - { id: head-teacher, en: "head teacher", de: "Schulleiter, Schulleiterin" }
+    sentences:
+      - { id: s13, en: "You should practise every day.", de: "Du solltest jeden Tag üben.", alt: [ "You ought to practise every day.", "Every day you should practise." ], gap: [ "should", "are", "have" ], why: "„Du solltest“ heißt *you should*.", rule: should }
+      - { id: s14, en: "What should I do?", de: "Was soll ich tun?", alt: [ "What shall I do?", "What am I supposed to do?" ], gap: [ "should", "am", "have" ], why: "Nach einem Rat fragst du mit *should I*.", rule: should }
+      - { id: s15, en: "She shouldn't worry about her mistakes.", de: "Sie sollte sich keine Sorgen um ihre Fehler machen.", alt: [ "She shouldn't worry about her errors." ], gap: [ "worry", "worries", "worrying" ], why: "Nach *shouldn't* steht die Grundform.", rule: should }
+      - { id: s16, en: "He should talk to the head teacher.", de: "Er sollte mit dem Schulleiter sprechen.", alt: [ "He should speak to the head teacher.", "He should talk to the headteacher.", "He should speak to the headteacher.", "He should talk with the head teacher.", "He ought to talk to the head teacher." ], gap: [ "talk", "talks", "talked" ], why: "Nach *should* steht die Grundform, auch bei *he*.", rule: should }
+      - { id: s17, en: "Can you give me some advice?", de: "Kannst du mir einen Rat geben?", alt: [ "Could you give me some advice?", "Can you give me a piece of advice?" ], gap: [ "some", "many", "few" ], why: "*Advice* kann man im Englischen nicht zählen. „Ein Rat“ heißt *some advice*.", rule: some-any }
+      - { id: s18, en: "I've made a big mistake.", de: "Ich habe einen großen Fehler gemacht.", alt: [ "I made a big mistake." ], gap: [ "made", "make", "making" ], why: "Nach *have* steht die dritte Form: *make, made, made*.", rule: participles }
+  - rule:
+      id: who-which
+      title: "Der, die, das: who, which"
+      text:
+        - "Mit *who* erzählst du mehr über einen Menschen, mit *which* mehr über eine Sache: *the boy who sings, the book which I bought*."
+        - "Statt *who* und *which* kannst du hier auch *that* sagen."
+      examples:
+        - { en: "a girl who can sing", de: "ein Mädchen, das singen kann" }
+        - { en: "a dog which can swim", de: "ein Hund, der schwimmen kann" }
+        - { en: "the man that lives here", de: "der Mann, der hier wohnt" }
+      note: "Vor *who*, *which* und *that* steht hier kein Komma. Und das Verb bleibt an seinem Platz: *the man who lives here*."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Einmal steht „who“, einmal „which“. Woran liegt das?"
+      options: [ "Ein Lehrer ist ein Mensch, eine Maschine eine Sache.", "Der Lehrer ist wichtiger als die Maschine.", "„Which“ steht nur in Fragen." ]
+    words:
+      - { id: to-carry, en: "to carry", de: "tragen" }
+      - { id: machine, en: "machine", de: "Maschine" }
+      - { id: caretaker, en: "caretaker", de: "Hausmeister, Hausmeisterin" }
+      - { id: to-explain, en: "to explain", de: "erklären" }
+      - { id: to-build, en: "to build", de: "bauen" }
+    sentences:
+      - { id: s19, en: "He is a teacher who explains everything well.", de: "Er ist ein Lehrer, der alles gut erklärt.", alt: [ "He's a teacher that explains everything well." ], gap: [ "who", "which", "where" ], why: "Ein Lehrer ist ein Mensch, also *who*.", rule: who-which }
+      - { id: s20, en: "We've built a machine which can sing.", de: "Wir haben eine Maschine gebaut, die singen kann.", alt: [ "We've built a machine that can sing.", "We built a machine which can sing.", "We built a machine that can sing." ], gap: [ "which", "who", "what" ], why: "Eine Maschine ist eine Sache, also *which*.", rule: who-which }
+      - { id: s21, en: "The girl who is carrying the books is my cousin.", de: "Das Mädchen, das die Bücher trägt, ist meine Cousine.", alt: [ "The girl that is carrying the books is my cousin.", "The girl carrying the books is my cousin.", "The girl who carries the books is my cousin." ], gap: [ "who", "which", "she" ], why: "Ein Mädchen ist ein Mensch, also *who*.", rule: who-which }
+      - { id: s22, en: "Do you know the caretaker who works here?", de: "Kennst du den Hausmeister, der hier arbeitet?", alt: [ "Do you know the caretaker that works here?" ], gap: [ "who", "which", "he" ], why: "Ein Hausmeister ist ein Mensch, also *who*.", rule: who-which }
+      - { id: s23, en: "Where is the key which opens this locker?", de: "Wo ist der Schlüssel, der dieses Schließfach öffnet?", alt: [ "Where is the key that opens this locker?", "Where's the key to this locker?", "Where is the key for this locker?" ], gap: [ "which", "who", "whose" ], why: "Ein Schlüssel ist eine Sache, also *which*.", rule: who-which }
+      - { id: s24, en: "Can you explain that again, please?", de: "Kannst du das bitte noch einmal erklären?", alt: [ "Can you please explain that again?", "Please can you explain that again?", "Could you explain that again, please?", "Can you explain it again, please?" ], gap: [ "explain", "explains", "explaining" ], why: "Nach *can* steht die Grundform.", rule: can-must }
+  - rule:
+      id: mine-yours
+      title: "Meins, deins, unseres"
+      text:
+        - "Steht die Sache nicht dabei, brauchst du eine eigene Form: *It's my book. It's mine.*"
+        - "Außer bei *mine* hängst du meist nur ein -s an: *your, yours* und *our, ours*. *His* bleibt gleich."
+      examples:
+        - { en: "This is mine.", de: "Das ist meins." }
+        - { en: "Is this yours?", de: "Ist das deins?" }
+        - { en: "It's his, not hers.", de: "Es gehört ihm, nicht ihr." }
+        - { en: "That's ours, not theirs.", de: "Das ist unseres, nicht ihres." }
+      note: "Kein Apostroph: *yours*, *hers*, *ours* und *theirs* schreibt man ohne."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Im ersten Satz steht „your“, im zweiten „mine“. Wann nimmst du „mine“?"
+      options: [ "Wenn die Sache nicht noch einmal genannt wird", "Wenn die Sache neu ist", "Wenn man eine Frage stellt" ]
+    words:
+      - { id: mine, en: "mine", de: "meiner, meine, meins" }
+      - { id: yours, en: "yours", de: "deiner, deine, deins" }
+      - { id: to-belong-to, en: "to belong to", de: "gehören" }
+      - { id: desk, en: "desk", de: "Schreibtisch" }
+      - { id: scissors, en: "scissors", de: "Schere" }
+    sentences:
+      - { id: s25, en: "Is this your desk?", de: "Ist das dein Schreibtisch?", alt: [ "Is that your desk?" ], gap: [ "your", "yours", "you" ], why: "*Desk* steht dabei, also *your*.", rule: mine-yours }
+      - { id: s26, en: "No, it's not mine.", de: "Nein, es ist nicht meiner.", alt: [ "No, that's not mine.", "No, it isn't mine." ], gap: [ "mine", "my", "me" ], why: "Die Sache steht nicht dabei, also *mine*.", rule: mine-yours }
+      - { id: s27, en: "These scissors belong to Ruby.", de: "Diese Schere gehört Ruby.", alt: [ "These scissors are Ruby's.", "This pair of scissors belongs to Ruby.", "The scissors belong to Ruby." ], gap: [ "belong", "belongs", "belonging" ], why: "*Scissors* ist im Englischen immer Mehrzahl.", rule: mine-yours }
+      - { id: s28, en: "My phone is older than yours.", de: "Mein Handy ist älter als deins.", alt: [ "My phone's older than yours.", "My mobile is older than yours." ], gap: [ "yours", "your", "you" ], why: "„Deins“ ohne die Sache dahinter heißt *yours*.", rule: mine-yours }
+      - { id: s29, en: "That isn't our bus, it's theirs.", de: "Das ist nicht unser Bus, es ist ihrer.", alt: [ "That's not our bus, it's theirs.", "That isn't our bus. It's theirs." ], gap: [ "theirs", "their", "them" ], why: "*Bus* steht am Ende nicht noch einmal da, also *theirs*.", rule: mine-yours }
+      - { id: s30, en: "Ben lost his key, but Ruby found hers.", de: "Ben hat seinen Schlüssel verloren, aber Ruby hat ihren gefunden.", alt: [ "Ben has lost his key, but Ruby has found hers." ], gap: [ "hers", "her", "she" ], why: "„Ihren“ ohne *key* dahinter heißt *hers*.", rule: mine-yours }
+
+dialog:
+  title: "Erster Tag in Chicago"
+  setting: "Deine Klasse besucht eine Schule in Chicago. Ruby war schon gestern hier und zeigt dir alles."
+  partner: ruby
+  turns:
+    - { en: "Welcome to our American school! This locker is yours.", de: "Willkommen in unserer amerikanischen Schule! Dieses Schließfach ist deins." }
+    - options: [ "Thanks! And which one is yours?", "Thanks! And which one is your?", "Thanks! And who one is you?" ]
+      de: "Danke! Und welches ist deins?"
+      why: "Die Sache steht nicht dahinter, also *yours*."
+    - { en: "Mine is over there. Be careful, there are a lot of rules.", de: "Meins ist dort drüben. Sei vorsichtig, es gibt viele Regeln." }
+    - options: [ "Are we allowed to use our phones?", "Do we allowed use our phones?", "Have we allowed to our phones?" ]
+      de: "Dürfen wir unsere Handys benutzen?"
+      why: "Vor *allowed* steht eine Form von *be*."
+    - { en: "Only in the break. And you mustn't run in the corridors.", de: "Nur in der Pause. Und du darfst auf den Fluren nicht rennen." }
+    - options: [ "Do we have to wear a uniform?", "Do we have to eat a uniform?", "Must we to wear a uniform?" ]
+      de: "Müssen wir eine Uniform tragen?"
+      why: "„Müssen“ heißt *have to*, die Frage beginnt mit *do*."
+    - { en: "No, you needn't. You can wear trainers and a T-shirt!", de: "Nein, musst du nicht. Du kannst Turnschuhe und ein T-Shirt tragen!" }
+    - options: [ "Great! Who is the man who is carrying the boxes?", "Great! Who is the man which is carrying the boxes?", "Great! Who is the man what carrying the boxes?" ]
+      de: "Super! Wer ist der Mann, der die Kisten trägt?"
+      why: "Ein Mann ist ein Mensch, also *who*."
+    - { en: "I think he's the caretaker. Oh no, my key! I've lost it!", de: "Ich glaube, er ist der Hausmeister. Oh nein, mein Schlüssel! Ich habe ihn verloren!" }
+    - options: [ "You should ask him for help.", "You should to ask his for help.", "You shouldn't ask help for he." ]
+      de: "Du solltest ihn um Hilfe bitten."
+      why: "Nach *should* steht die Grundform ohne *to*."
+    - { en: "I did. And he isn't the caretaker. He's the head teacher!", de: "Habe ich. Und er ist nicht der Hausmeister. Er ist der Schulleiter!" }
+
+story:
+  title: "The singing locker"
+  lines:
+    - { en: "It was the quietest hour of the day. Everybody was writing an exam.", de: "Es war die ruhigste Stunde des Tages. Alle schrieben gerade eine Prüfung." }
+    - { en: "Suddenly there was music in the corridor.", de: "Plötzlich war Musik auf dem Flur." }
+    - { en: "You aren't allowed to use your phones!", de: "Ihr dürft eure Handys nicht benutzen!", voice: khan }
+    - { en: "But all the phones were on his desk.", de: "Aber alle Handys lagen auf seinem Schreibtisch." }
+    - { en: "Mr Khan followed the music to a row of lockers.", de: "Herr Khan folgte der Musik zu einer Reihe von Schließfächern." }
+    - { en: "The locker which was singing had the number eighty-one.", de: "Das Schließfach, das sang, hatte die Nummer einundachtzig." }
+    - { en: "Who does this belong to?", de: "Wem gehört das?", voice: khan }
+    - { en: "The caretaker opened it and found Mr Khan's lunch and his radio.", de: "Der Hausmeister öffnete es und fand Herrn Khans Mittagessen und sein Radio." }
+    - { en: "The class got ten more minutes for the exam.", de: "Die Klasse bekam zehn Minuten mehr für die Prüfung." }
+  questions:
+    - { q: "Was störte die Prüfung?", options: [ "Musik auf dem Flur", "Ein Handy", "Lachen im Klassenzimmer" ] }
+    - { q: "Wem gehörte das Schließfach?", options: [ "Mr Khan", "Dem Hausmeister", "Ruby" ] }
+    - { q: "Was bekam die Klasse am Ende?", options: [ "Mehr Zeit", "Mehr Hausaufgaben", "Ein Radio" ] }
+
+listening:
+  title: "Sprechstunde"
+  setting: "Mr Khan hat dir vor der Prüfung eine Sprachnachricht geschickt."
+  figure: khan
+  lines:
+    - { en: "Hello, it's Mr Khan. Don't worry about the exam tomorrow.", de: "Hallo, hier ist Herr Khan. Mach dir keine Sorgen wegen der Prüfung morgen.", voice: khan }
+    - { en: "You should go to bed early tonight.", de: "Du solltest heute früh ins Bett gehen.", voice: khan }
+    - { en: "Learn the rules which are on page thirty.", de: "Lern die Regeln, die auf Seite dreißig stehen.", voice: khan }
+    - { en: "You needn't learn the whole book.", de: "Du brauchst nicht das ganze Buch zu lernen.", voice: khan }
+    - { en: "You're allowed to use a ruler, but you mustn't bring a phone.", de: "Du darfst ein Lineal benutzen, aber kein Handy mitbringen.", voice: khan }
+    - { en: "And I found some blue scissors yesterday. Are they yours?", de: "Und ich habe gestern eine blaue Schere gefunden. Ist das deine?", voice: khan }
+    - { en: "Good luck, and don't be late!", de: "Viel Glück, und komm nicht zu spät!", voice: khan }
+  gist: { q: "Warum meldet sich Mr Khan?", options: [ "Er gibt Tipps für die Prüfung morgen.", "Er sagt die Prüfung ab.", "Er lädt zu einem Ausflug ein." ] }
+  details:
+    - { q: "Was sollst du lernen?", options: [ "Die Regeln auf Seite dreißig", "Das ganze Buch", "Dreißig Wörter" ] }
+    - { q: "Was darfst du mitbringen?", options: [ "Ein Lineal", "Ein Handy", "Ein Buch" ] }
+    - { q: "Was hat Mr Khan gefunden?", options: [ "Eine blaue Schere", "Einen blauen Stift", "Ein Lineal" ] }
+  points:
+    - "Man soll sich keine Sorgen machen und früh ins Bett gehen."
+    - "Zu lernen sind die Regeln auf Seite dreißig."
+    - "Ein Lineal ist erlaubt, ein Handy nicht."
+    - "Mr Khan hat eine blaue Schere gefunden."
+
+tell:
+  title: "Regeln bei uns"
+  task: "Erzähl, welche Regeln es an deiner Schule oder bei dir zu Hause gibt."
+  voice: ben
+  cues:
+    - { de: "Was darfst du?", en: "I'm allowed to …" }
+    - { de: "Was darfst du nicht?", en: "We mustn't … / We aren't allowed to …" }
+    - { de: "Was findest du daran gut oder schlecht?", en: "I think they should …" }
+  lines:
+    - { en: "At my school we aren't allowed to use our phones.", de: "An meiner Schule dürfen wir unsere Handys nicht benutzen." }
+    - { en: "We mustn't eat in the library, but we're allowed to drink water in the lessons.", de: "In der Bücherei dürfen wir nicht essen, aber im Unterricht dürfen wir Wasser trinken." }
+    - { en: "We needn't wear a tie. I think school should start later!", de: "Wir müssen keine Krawatte tragen. Ich finde, die Schule sollte später anfangen!" }
+
+reading:
+  title: "The best excuse"
+  words:
+    - { id: to-whisper, en: "to whisper", de: "flüstern" }
+    - { id: detention, en: "detention", de: "Nachsitzen" }
+    - { id: excuse, en: "excuse", de: "Ausrede" }
+    - { id: to-believe, en: "to believe", de: "glauben" }
+    - { id: "true", en: "true", de: "wahr" }
+    - { id: to-sign, en: "to sign", de: "unterschreiben" }
+    - { id: parrot, en: "parrot", de: "Papagei" }
+    - { id: cage, en: "cage", de: "Käfig" }
+    - { id: to-repeat, en: "to repeat", de: "wiederholen" }
+    - { id: to-promise, en: "to promise", de: "versprechen" }
+  lines:
+    - { en: "Ben has never done his homework so badly. There was only one word on the page.", de: "Ben hat seine Hausaufgaben noch nie so schlecht gemacht. Auf der Seite stand nur ein Wort." }
+    - { en: "What's your excuse today?", de: "Was ist heute deine Ausrede?", voice: khan }
+    - { en: "Ben whispered something about a parrot which eats paper.", de: "Ben flüsterte etwas von einem Papagei, der Papier frisst." }
+    - { en: "Mr Khan didn't believe him. Ben got detention.", de: "Herr Khan glaubte ihm nicht. Ben musste nachsitzen." }
+    - { en: "You should tell the truth! And your parents have to sign this letter.", de: "Du solltest die Wahrheit sagen! Und deine Eltern müssen diesen Brief unterschreiben.", voice: khan }
+    - { en: "The next morning there was a big cage on Mr Khan's desk.", de: "Am nächsten Morgen stand ein großer Käfig auf dem Schreibtisch von Herrn Khan." }
+    - { en: "The parrot looked at the exams which were next to it.", de: "Der Papagei sah die Prüfungen an, die neben ihm lagen." }
+    - { en: "It repeated two words again and again: homework and delicious.", de: "Er wiederholte immer wieder zwei Wörter: Hausaufgaben und köstlich." }
+    - { en: "So it's true! I promise I'll never ask again.", de: "Es stimmt also! Ich verspreche, dass ich nie wieder frage.", voice: khan }
+  questions:
+    - { q: "Was ist Bens Ausrede?", options: [ "Ein Papagei hat die Hausaufgaben gefressen.", "Er hatte keine Zeit.", "Er hat sein Heft verloren." ] }
+    - { q: "Was muss Ben tun?", options: [ "Nachsitzen", "Ein Buch kaufen", "Den Käfig putzen" ] }
+    - { q: "Warum glaubt Mr Khan ihm am Ende?", options: [ "Der Papagei steht auf seinem Schreibtisch und spricht.", "Bens Eltern rufen an.", "Ruby hat es gesehen." ] }
+
+literal:
+  dialog:
+    - "Willkommen zu unserer amerikanischen Schule! Dieses Schließfach ist deins."
+    - "Danke! Und welches eine ist deins?"
+    - "Meins ist über dort. Sei vorsichtig, dort sind eine Menge von Regeln."
+    - "Sind wir erlaubt zu benutzen unsere Handys?"
+    - "Nur in der Pause. Und du darfst-nicht rennen in den Fluren."
+    - "Tun wir haben zu tragen eine Uniform?"
+    - "Nein, du brauchst-nicht. Du kannst tragen Turnschuhe und ein T-Shirt!"
+    - "Großartig! Wer ist der Mann der ist tragend die Kisten?"
+    - "Ich denke er-ist der Hausmeister. Oh nein, mein Schlüssel! Ich-habe verloren ihn!"
+    - "Du solltest fragen ihn für Hilfe."
+    - "Ich tat. Und er ist-nicht der Hausmeister. Er-ist der Haupt Lehrer!"
+  story:
+    - "Es war die ruhigste Stunde von dem Tag. Jeder war schreibend eine Prüfung."
+    - "Plötzlich dort war Musik in dem Flur."
+    - "Ihr seid-nicht erlaubt zu benutzen eure Handys!"
+    - "Aber alle die Handys waren auf seinem Schreibtisch."
+    - "Herr Khan folgte der Musik zu einer Reihe von Schließfächern."
+    - "Das Schließfach das war singend hatte die Nummer achtzig-eins."
+    - "Wem tut dies gehören zu?"
+    - "Der Hausmeister öffnete es und fand Herrn Khans Mittagessen und sein Radio."
+    - "Die Klasse bekam zehn mehr Minuten für die Prüfung."
+  listening:
+    - "Hallo, es-ist Herr Khan. Tu-nicht sorgen über die Prüfung morgen."
+    - "Du solltest gehen zu Bett früh heute-Abend."
+    - "Lern die Regeln die sind auf Seite dreißig."
+    - "Du brauchst-nicht lernen das ganze Buch."
+    - "Du-bist erlaubt zu benutzen ein Lineal, aber du darfst-nicht bringen ein Handy."
+    - "Und ich fand eine blaue Schere gestern. Sind sie deine?"
+    - "Gut Glück, und tu-nicht sein spät!"
+  reading:
+    - "Ben hat nie getan seine Hausaufgaben so schlecht. Dort war nur ein Wort auf der Seite."
+    - "Was-ist deine Ausrede heute?"
+    - "Ben flüsterte etwas über einen Papagei der frisst Papier."
+    - "Herr Khan tat-nicht glauben ihm. Ben bekam Nachsitzen."
+    - "Du solltest erzählen die Wahrheit! Und deine Eltern haben zu unterschreiben diesen Brief."
+    - "Den nächsten Morgen dort war ein großer Käfig auf Herrn Khans Schreibtisch."
+    - "Der Papagei schaute auf die Prüfungen die waren nächst zu ihm."
+    - "Er wiederholte zwei Wörter wieder und wieder: Hausaufgaben und köstlich."
+    - "So es-ist wahr! Ich verspreche ich-werde nie fragen wieder."

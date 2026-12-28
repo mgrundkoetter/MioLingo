@@ -1,0 +1,298 @@
+id: feeling-ill
+title: "Gesund und krank"
+subtitle: "Sagen, wie es dir geht, und beim Arzt zurechtkommen"
+stage: 3
+picture: { en: "The Golden Gate Bridge in San Francisco", de: "Die Golden Gate Bridge in San Francisco" }
+lessons:
+  - rule:
+      id: feel-look
+      title: "Sich schlecht fühlen: feel ill"
+      text:
+        - "Nach *feel*, *look*, *smell*, *taste* und *sound* steht das einfache Wort ohne -ly: *You look tired.*"
+        - "Diese Verben beschreiben einen Zustand, keine Tätigkeit. Vergleiche: *She sings beautifully*, aber *She looks beautiful*."
+      examples:
+        - { en: "I feel ill.", de: "Ich fühle mich krank." }
+        - { en: "You look happy.", de: "Du siehst glücklich aus." }
+        - { en: "This smells good.", de: "Das riecht gut." }
+        - { en: "That sounds great.", de: "Das klingt toll." }
+      note: "Ein „sich“ gibt es hier nicht. Man sagt *I feel ill*."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "„Krank“ und „blass“ beschreiben hier, wie es jemandem geht. Bekommt das Wort die Endung „-ly“?"
+      options: [ "Nein, es bleibt, wie es ist.", "Ja, immer.", "Nur bei „you“" ]
+    words:
+      - { id: ill, en: "ill", de: "krank" }
+      - { id: to-feel, en: "to feel", de: "sich fühlen" }
+      - { id: pale, en: "pale", de: "blass" }
+      - { id: headache, en: "headache", de: "Kopfschmerzen" }
+      - { id: to-look, en: "to look", de: "aussehen, schauen" }
+    sentences:
+      - { id: s01, en: "I feel very ill today.", de: "Ich fühle mich heute sehr krank.", alt: [ "Today I feel very ill.", "I'm feeling very ill today.", "I feel very sick today." ], gap: [ "ill", "illness", "badly" ], why: "Nach *feel* steht das einfache Wort: *ill*.", rule: feel-look }
+      - { id: s02, en: "I've got a terrible headache.", de: "Ich habe schreckliche Kopfschmerzen.", alt: [ "I have a terrible headache.", "I've got an awful headache.", "I have an awful headache." ], gap: [ "got", "get", "go" ], why: "„Ich habe“ heißt *I've got*.", rule: have-got }
+      - { id: s03, en: "You look pale.", de: "Du siehst blass aus.", alt: [ "You're looking pale." ], gap: [ "look", "looks", "looking" ], why: "Zu *you* gehört die Form ohne -s.", rule: feel-look }
+      - { id: s04, en: "The soup smells good.", de: "Die Suppe riecht gut.", alt: [ "That soup smells good.", "The soup smells nice." ], gap: [ "good", "well", "better" ], why: "Nach *smell* steht *good*, ohne -ly und ohne *well*.", rule: feel-look }
+      - { id: s05, en: "She has felt tired since Sunday.", de: "Sie fühlt sich seit Sonntag müde.", alt: [ "She has been feeling tired since Sunday.", "Since Sunday she has felt tired.", "She has been tired since Sunday." ], gap: [ "since", "for", "ago" ], why: "Sonntag ist der Anfang, also *since*.", rule: for-since }
+      - { id: s06, en: "Your idea sounds dangerous.", de: "Deine Idee klingt gefährlich.", alt: [ "That idea of yours sounds dangerous." ], gap: [ "dangerous", "dangerously", "danger" ], why: "Nach *sound* steht das einfache Wort ohne -ly.", rule: feel-look }
+  - rule:
+      id: myself
+      title: "Mich selbst: myself, yourself"
+      text:
+        - "Tut jemand etwas mit sich selbst, brauchst du *myself, yourself, himself, herself*. In der Mehrzahl endet es auf -selves: *ourselves, yourselves, themselves*."
+        - "„Selbst gemacht“ sagst du genauso: *I did it myself.*"
+      examples:
+        - { en: "I hurt myself.", de: "Ich habe mir wehgetan." }
+        - { en: "He hurt himself.", de: "Er hat sich wehgetan." }
+        - { en: "Did you do it yourself?", de: "Hast du es selbst gemacht?" }
+        - { en: "They introduced themselves.", de: "Sie haben sich vorgestellt." }
+      note: "Bei *wash*, *feel*, *meet* und *remember* lässt man es weg, obwohl im Deutschen „sich“ steht: *We met in London.*"
+    discover:
+      sentences: [ s07, s08 ]
+      q: "„Mir“ und „sich“ heißen hier anders als sonst. Woran hängt die Form?"
+      options: [ "An der Person, die es tut", "Am Verb", "An der Zeit" ]
+    words:
+      - { id: to-hurt, en: "to hurt", de: "wehtun, verletzen" }
+      - { id: myself, en: "myself", de: "mich, mir (selbst)" }
+      - { id: mirror, en: "mirror", de: "Spiegel" }
+      - { id: to-introduce, en: "to introduce", de: "vorstellen" }
+      - { id: knee, en: "knee", de: "Knie" }
+    sentences:
+      - { id: s07, en: "I've hurt myself.", de: "Ich habe mir wehgetan.", alt: [ "I hurt myself." ], gap: [ "myself", "me", "himself" ], why: "Ich habe es mir selbst getan, also *myself*.", rule: myself }
+      - { id: s08, en: "Ruby is looking at herself in the mirror.", de: "Ruby schaut sich im Spiegel an.", alt: [ "Ruby looks at herself in the mirror." ], gap: [ "herself", "her", "himself" ], why: "Ruby ist eine *she* und schaut sich selbst an, also *herself*.", rule: myself }
+      - { id: s09, en: "My knee hurts.", de: "Mein Knie tut weh.", alt: [ "My knee is hurting.", "My knee's hurting." ], gap: [ "hurts", "hurt", "hurting" ], why: "*My knee* ist ein *it*, also mit -s.", rule: simple-present }
+      - { id: s10, en: "May I introduce myself?", de: "Darf ich mich vorstellen?", alt: [ "Can I introduce myself?", "Allow me to introduce myself." ], gap: [ "myself", "me", "yourself" ], why: "Ich stelle mich selbst vor, also *myself*.", rule: myself }
+      - { id: s11, en: "Did he repair the bike himself?", de: "Hat er das Fahrrad selbst repariert?", alt: [ "Did he fix the bike himself?", "Has he repaired the bike himself?", "Did he repair the bicycle himself?" ], gap: [ "himself", "him", "herself" ], why: "„Selbst“ heißt bei *he* *himself*.", rule: myself }
+      - { id: s12, en: "Be careful, you'll hurt yourself!", de: "Sei vorsichtig, du wirst dir wehtun!", alt: [ "Watch out, you'll hurt yourself!", "Be careful, you're going to hurt yourself!" ], gap: [ "yourself", "you", "myself" ], why: "Du tust dir selbst weh, also *yourself*.", rule: myself }
+  - rule:
+      id: could
+      title: "Konnte: could, was able to"
+      text:
+        - "Die Vergangenheit von *can* ist *could*: „ich konnte“. Mit „nicht“ heißt es *couldn't*."
+        - "Hat jemand etwas in einer bestimmten Lage geschafft, sagt man lieber *was able to*: *He was able to escape.*"
+      examples:
+        - { en: "She could swim at four.", de: "Mit vier konnte sie schwimmen." }
+        - { en: "I couldn't sleep.", de: "Ich konnte nicht schlafen." }
+        - { en: "We were able to help him.", de: "Wir konnten ihm helfen." }
+      note: "*Could you help me?* ist keine Frage nach früher. Es ist die höfliche Form von *Can you help me?*"
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Beide Sätze erzählen von früher. Was ist aus „can“ geworden?"
+      options: [ "„could“", "„canned“", "„can did“" ]
+    words:
+      - { id: could, en: "could", de: "konnte" }
+      - { id: to-breathe, en: "to breathe", de: "atmen" }
+      - { id: crutches, en: "crutches", de: "Krücken" }
+      - { id: to-move, en: "to move", de: "sich bewegen" }
+      - { id: leg, en: "leg", de: "Bein" }
+    sentences:
+      - { id: s13, en: "I couldn't move my leg.", de: "Ich konnte mein Bein nicht bewegen.", alt: [ "I wasn't able to move my leg." ], gap: [ "couldn't", "can't", "didn't" ], why: "Es ist vorbei, also *couldn't*.", rule: could }
+      - { id: s14, en: "He could walk with crutches after a week.", de: "Nach einer Woche konnte er mit Krücken laufen.", alt: [ "After a week he could walk with crutches.", "After a week he was able to walk with crutches.", "He was able to walk with crutches after a week.", "After a week he could walk on crutches." ], gap: [ "walk", "walked", "walking" ], why: "Nach *could* steht die Grundform.", rule: could }
+      - { id: s15, en: "Could you call a doctor, please?", de: "Könnten Sie bitte einen Arzt rufen?", alt: [ "Could you please call a doctor?", "Please could you call a doctor?", "Can you call a doctor, please?" ], gap: [ "Could", "Are", "Have" ], why: "Eine höfliche Bitte beginnt mit *could you*.", rule: could }
+      - { id: s16, en: "Breathe in slowly.", de: "Atme langsam ein.", alt: [ "Slowly breathe in." ], gap: [ "slowly", "slow", "slower" ], why: "*Wie* du atmest, sagst du mit -ly.", rule: adverbs }
+      - { id: s17, en: "We were able to help the boy.", de: "Wir konnten dem Jungen helfen.", alt: [ "We could help the boy.", "We managed to help the boy." ], gap: [ "able", "could", "can" ], why: "„Wir konnten“ heißt *we were able to*.", rule: could }
+      - { id: s18, en: "My legs still hurt.", de: "Meine Beine tun immer noch weh.", alt: [ "My legs are still hurting." ], gap: [ "hurt", "hurts", "hurting" ], why: "*My legs* sind mehrere, also ohne -s.", rule: simple-present }
+  - rule:
+      id: because-although
+      title: "Weil und obwohl"
+      text:
+        - "*Because* heißt „weil“, *although* „obwohl“. Das Verb bleibt dabei immer gleich hinter der Person: *because I am ill*."
+        - "Vor einem einzelnen Ding sagst du *because of*: *because of the rain*, wegen des Regens."
+      examples:
+        - { en: "I'm at home because I'm ill.", de: "Ich bin zu Hause, weil ich krank bin." }
+        - { en: "He came although he was ill.", de: "Er kam, obwohl er krank war." }
+        - { en: "because of my cough", de: "wegen meines Hustens" }
+      note: "Im Deutschen rutscht das Verb ans Ende: „weil ich krank bin“. Im Englischen darfst du es nicht verschieben."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Wo steht „is“ oder „was“ nach „because“ und „although“?"
+      options: [ "Direkt hinter der Person", "Ganz am Ende, wie im Deutschen", "Direkt nach „because“ und „although“" ]
+    words:
+      - { id: because, en: "because", de: "weil" }
+      - { id: although, en: "although", de: "obwohl" }
+      - { id: medicine, en: "medicine", de: "Medizin" }
+      - { id: cough, en: "cough", de: "Husten" }
+      - { id: appointment, en: "appointment", de: "Termin" }
+    sentences:
+      - { id: s19, en: "Ben is in bed because he is ill.", de: "Ben ist im Bett, weil er krank ist.", alt: [ "Because he is ill, Ben is in bed.", "Ben is in bed because he's sick." ], gap: [ "because", "although", "but" ], why: "Das Kranksein ist der Grund, also *because*.", rule: because-although }
+      - { id: s20, en: "Although she was tired, she couldn't sleep.", de: "Obwohl sie müde war, konnte sie nicht schlafen.", alt: [ "She couldn't sleep although she was tired.", "Although she was tired she wasn't able to sleep.", "Even though she was tired, she couldn't sleep." ], gap: [ "Although", "Because", "If" ], why: "„Obwohl“ heißt *although*.", rule: because-although }
+      - { id: s21, en: "This medicine tastes awful.", de: "Diese Medizin schmeckt furchtbar.", alt: [ "This medicine tastes terrible." ], gap: [ "awful", "awfully", "badly" ], why: "Nach *taste* steht das einfache Wort ohne -ly.", rule: feel-look }
+      - { id: s22, en: "I've had this cough for a week.", de: "Ich habe diesen Husten seit einer Woche.", alt: [ "I've had a cough for a week.", "For a week I've had this cough." ], gap: [ "for", "since", "ago" ], why: "„Eine Woche“ ist eine Dauer, also *for*.", rule: for-since }
+      - { id: s23, en: "I'm late because of the rain.", de: "Ich bin wegen des Regens zu spät.", alt: [ "Because of the rain I'm late.", "I'm late because of rain." ], gap: [ "of", "the", "from" ], why: "Vor einem Ding heißt „wegen“ *because of*.", rule: because-although }
+      - { id: s24, en: "You should make an appointment.", de: "Du solltest einen Termin machen.", alt: [ "You ought to make an appointment.", "You should arrange an appointment.", "You should get an appointment." ], gap: [ "should", "are", "have" ], why: "„Du solltest“ heißt *you should*.", rule: should }
+  - rule:
+      id: phrasal-verbs
+      title: "Verben mit Anhang: lie down"
+      text:
+        - "Viele englische Verben bestehen aus zwei Teilen: *lie down* (sich hinlegen), *turn off* (ausschalten). Das kleine Wort ändert den Sinn."
+        - "Eine Sache darf in die Mitte oder ans Ende: *turn the light off* oder *turn off the light*. Wörter wie *it* und *them* müssen in die Mitte: *turn it off*."
+      examples:
+        - { en: "Put on your coat.", de: "Zieh deinen Mantel an." }
+        - { en: "Put your coat on.", de: "Zieh deinen Mantel an." }
+        - { en: "Put it on.", de: "Zieh ihn an." }
+        - { en: "Take it off.", de: "Zieh ihn aus." }
+      note: "Im Deutschen ist es ähnlich: „anziehen“ wird zu „zieh ihn an“."
+    discover:
+      sentences: [ s28, s29 ]
+      q: "Einmal steht „it“ im Satz, einmal eine genannte Sache. Wo steht „it“?"
+      options: [ "Zwischen den beiden Teilen", "Immer am Ende", "Am Satzanfang" ]
+    words:
+      - { id: to-lie-down, en: "to lie down", de: "sich hinlegen" }
+      - { id: to-turn-off, en: "to turn off", de: "ausschalten" }
+      - { id: to-put-on, en: "to put on", de: "anziehen" }
+      - { id: to-take-off, en: "to take off", de: "ausziehen" }
+      - { id: to-throw-away, en: "to throw away", de: "wegwerfen" }
+    sentences:
+      - { id: s25, en: "You should lie down.", de: "Du solltest dich hinlegen.", alt: [ "You should have a lie-down.", "You ought to lie down." ], gap: [ "down", "off", "on" ], why: "„Sich hinlegen“ heißt *lie down*.", rule: phrasal-verbs }
+      - { id: s26, en: "Put on a warm jumper.", de: "Zieh einen warmen Pullover an.", alt: [ "Put a warm jumper on.", "Put on a warm sweater.", "Put a warm sweater on.", "Put on a warm pullover." ], gap: [ "on", "off", "down" ], why: "„Anziehen“ heißt *put on*.", rule: phrasal-verbs }
+      - { id: s27, en: "Please take off your shoes.", de: "Zieh bitte deine Schuhe aus.", alt: [ "Take off your shoes, please.", "Please take your shoes off.", "Take your shoes off, please." ], gap: [ "off", "on", "away" ], why: "„Ausziehen“ heißt *take off*.", rule: phrasal-verbs }
+      - { id: s28, en: "The TV is too loud. Turn it off!", de: "Der Fernseher ist zu laut. Mach ihn aus!", alt: [ "The TV is too loud. Switch it off!", "The television is too loud. Turn it off!" ], gap: [ "off", "on", "up" ], why: "„Ausschalten“ heißt *turn off*.", rule: phrasal-verbs }
+      - { id: s29, en: "Have you thrown away the empty bottle?", de: "Hast du die leere Flasche weggeworfen?", alt: [ "Have you thrown the empty bottle away?", "Did you throw away the empty bottle?", "Did you throw the empty bottle away?" ], gap: [ "thrown", "threw", "throw" ], why: "Nach *have* steht die dritte Form: *throw, threw, thrown*.", rule: participles }
+      - { id: s30, en: "I couldn't get up this morning.", de: "Ich konnte heute Morgen nicht aufstehen.", alt: [ "This morning I couldn't get up.", "I wasn't able to get up this morning." ], gap: [ "get", "got", "getting" ], why: "Nach *couldn't* steht die Grundform.", rule: could }
+
+dialog:
+  title: "Bens Knie"
+  setting: "In San Francisco ist Ben mit einem geliehenen Skateboard gestürzt. Er sitzt auf einer Treppe, du findest ihn."
+  partner: ben
+  turns:
+    - { en: "Ouch! I've hurt myself.", de: "Aua! Ich habe mir wehgetan." }
+    - options: [ "You look pale. What happened?", "You look palely. What happened?", "You see pale out. What happened?" ]
+      de: "Du siehst blass aus. Was ist passiert?"
+      why: "Nach *look* steht das einfache Wort ohne -ly."
+    - { en: "I tried to skate down this hill. I couldn't stop!", de: "Ich habe versucht, diesen Hügel hinunterzufahren. Ich konnte nicht anhalten!" }
+    - options: [ "Can you move your leg?", "Can you move yourself leg?", "Can you moving your leg?" ]
+      de: "Kannst du dein Bein bewegen?"
+      why: "Nach *can* steht die Grundform."
+    - { en: "Yes, but my knee really hurts. I feel stupid.", de: "Ja, aber mein Knie tut echt weh. Ich komme mir dumm vor." }
+    - options: [ "You should see a doctor, although it isn't bleeding.", "You should see a doctor, because it isn't bleeding.", "You should see a doctor, although isn't it bleeding." ]
+      de: "Du solltest zum Arzt gehen, obwohl es nicht blutet."
+      why: "„Obwohl“ heißt *although*. Das Verb bleibt hinter *it*."
+    - { en: "No, no doctors! Can you tell me a joke?", de: "Nein, keine Ärzte! Kannst du mir einen Witz erzählen?" }
+    - options: [ "Have you seen yourself in the mirror?", "Have you seen you in the mirror?", "Have you seen himself in the mirror?" ]
+      de: "Hast du dich im Spiegel gesehen?"
+      why: "Er schaut sich selbst an, also *yourself*."
+    - { en: "No. Why are you laughing?", de: "Nein. Warum lachst du?" }
+    - options: [ "Because you've got a cactus on your head!", "Because you a cactus on your head have got!", "Although you've got a cactus on your head!" ]
+      de: "Weil du einen Kaktus auf dem Kopf hast!"
+      why: "Nach *because* bleibt das Verb direkt hinter *you*."
+    - { en: "What? Take it off! And don't tell Ruby!", de: "Was? Nimm ihn runter! Und sag Ruby nichts davon!" }
+
+story:
+  title: "The best medicine"
+  lines:
+    - { en: "When Ben was seven, he had a terrible cough.", de: "Als Ben sieben war, hatte er einen schrecklichen Husten." }
+    - { en: "He couldn't sleep, so I made him my special medicine.", de: "Er konnte nicht schlafen, also machte ich ihm meine besondere Medizin." }
+    - { en: "It was tea with onions, honey and a lot of garlic.", de: "Es war Tee mit Zwiebeln, Honig und viel Knoblauch." }
+    - { en: "It smells like old socks, Grandma!", de: "Das riecht wie alte Socken, Oma!", voice: ben }
+    - { en: "Although it tasted awful, he drank the whole cup.", de: "Obwohl er furchtbar schmeckte, trank er die ganze Tasse." }
+    - { en: "The next morning he jumped out of bed and ran to school.", de: "Am nächsten Morgen sprang er aus dem Bett und rannte zur Schule." }
+    - { en: "I feel great! I don't need any more medicine!", de: "Mir geht es super! Ich brauche keine Medizin mehr!", voice: ben }
+    - { en: "That evening I looked behind his bed and found the tea in a vase.", de: "An dem Abend schaute ich hinter sein Bett und fand den Tee in einer Vase." }
+    - { en: "Ben was well again. But my poor flowers were dead.", de: "Ben war wieder gesund. Aber meine armen Blumen waren tot." }
+  questions:
+    - { q: "Warum machte Rose den Tee?", options: [ "Ben konnte wegen seines Hustens nicht schlafen.", "Ben hatte Bauchschmerzen.", "Rose hatte Durst." ] }
+    - { q: "Wie war der Tee?", options: [ "Furchtbar", "Süß und lecker", "Zu heiß" ] }
+    - { q: "Was ist wirklich mit dem Tee passiert?", options: [ "Ben hat ihn in eine Vase gegossen.", "Ben hat ihn getrunken.", "Rose hat ihn selbst getrunken." ] }
+
+listening:
+  title: "Anrufbeantworter"
+  setting: "Du rufst in San Francisco in einer Arztpraxis an und hörst den Anrufbeantworter."
+  lines:
+    - { en: "Hello! This is Doctor Miller's practice.", de: "Hallo! Hier ist die Praxis von Doktor Miller.", voice: rose }
+    - { en: "We can't answer the phone at the moment because we're closed.", de: "Wir können gerade nicht ans Telefon gehen, weil wir geschlossen haben.", voice: rose }
+    - { en: "If you feel very ill, go to the hospital in Green Street.", de: "Wenn Sie sich sehr krank fühlen, gehen Sie ins Krankenhaus in der Green Street.", voice: rose }
+    - { en: "If you need an appointment, call again after nine o'clock.", de: "Wenn Sie einen Termin brauchen, rufen Sie nach neun Uhr noch einmal an.", voice: rose }
+    - { en: "If you've only got a cold, you should stay in bed.", de: "Wenn Sie nur eine Erkältung haben, sollten Sie im Bett bleiben.", voice: rose }
+    - { en: "Drink a lot of tea and turn off your phone.", de: "Trinken Sie viel Tee und schalten Sie Ihr Handy aus.", voice: rose }
+    - { en: "Get well soon!", de: "Gute Besserung!", voice: rose }
+  gist: { q: "Was hörst du?", options: [ "Die Ansage einer Arztpraxis", "Eine Werbung für Tee", "Eine Nachricht von einem Freund" ] }
+  details:
+    - { q: "Warum geht niemand ans Telefon?", options: [ "Die Praxis ist geschlossen.", "Der Arzt ist krank.", "Das Telefon ist kaputt." ] }
+    - { q: "Wann soll man für einen Termin anrufen?", options: [ "Nach neun Uhr", "Vor neun Uhr", "Am Montag" ] }
+    - { q: "Was soll man bei einer Erkältung tun?", options: [ "Im Bett bleiben", "Ins Krankenhaus gehen", "Spazieren gehen" ] }
+  points:
+    - "Die Praxis ist gerade geschlossen."
+    - "Wer sehr krank ist, soll ins Krankenhaus gehen."
+    - "Einen Termin bekommt man nach neun Uhr."
+    - "Bei einer Erkältung soll man im Bett bleiben und viel Tee trinken."
+
+tell:
+  title: "Als ich krank war"
+  task: "Erzähl, wie du einmal krank warst oder dir wehgetan hast."
+  voice: ruby
+  cues:
+    - { de: "Was war los?", en: "I hurt … / I had a …" }
+    - { de: "Was konntest du nicht tun?", en: "I couldn't … because …" }
+    - { de: "Was hat geholfen?", en: "I felt better after …" }
+  lines:
+    - { en: "Last winter I fell off my bike and hurt my arm.", de: "Letzten Winter bin ich vom Fahrrad gefallen und habe mir am Arm wehgetan." }
+    - { en: "I couldn't write for two weeks because my hand hurt too much.", de: "Ich konnte zwei Wochen nicht schreiben, weil meine Hand zu sehr wehtat." }
+    - { en: "Although I didn't have to do any homework, I was happy when I felt better.", de: "Obwohl ich keine Hausaufgaben machen musste, war ich froh, als es mir besser ging." }
+
+reading:
+  title: "Mr Khan is very brave"
+  words:
+    - { id: nurse, en: "nurse", de: "Krankenschwester, Krankenpfleger" }
+    - { id: plaster, en: "plaster", de: "Pflaster" }
+    - { id: ambulance, en: "ambulance", de: "Krankenwagen" }
+    - { id: to-bleed, en: "to bleed", de: "bluten" }
+    - { id: ankle, en: "ankle", de: "Knöchel" }
+    - { id: waiting-room, en: "waiting room", de: "Wartezimmer" }
+    - { id: pain, en: "pain", de: "Schmerz" }
+    - { id: bandage, en: "bandage", de: "Verband" }
+    - { id: brave, en: "brave", de: "tapfer" }
+    - { id: to-faint, en: "to faint", de: "ohnmächtig werden" }
+  lines:
+    - { en: "Ruby fell down the stairs because she was looking at her phone.", de: "Ruby fiel die Treppe hinunter, weil sie auf ihr Handy schaute." }
+    - { en: "Her ankle was blue, and her hand was bleeding.", de: "Ihr Knöchel war blau, und ihre Hand blutete." }
+    - { en: "We don't need an ambulance. I'm able to drive you to the hospital.", de: "Wir brauchen keinen Krankenwagen. Ich kann dich ins Krankenhaus fahren.", voice: khan }
+    - { en: "They sat in the waiting room for an hour, and Mr Khan told bad jokes.", de: "Sie saßen eine Stunde im Wartezimmer, und Herr Khan erzählte schlechte Witze." }
+    - { en: "Although Ruby was in pain, she had to laugh.", de: "Obwohl Ruby Schmerzen hatte, musste sie lachen." }
+    - { en: "A nurse put a plaster on her hand and a bandage on her ankle.", de: "Eine Krankenschwester klebte ihr ein Pflaster auf die Hand und machte einen Verband um den Knöchel." }
+    - { en: "Then Mr Khan saw the blood.", de: "Dann sah Herr Khan das Blut." }
+    - { en: "He turned pale, sat down and fainted.", de: "Er wurde blass, setzte sich und wurde ohnmächtig." }
+    - { en: "Now the nurse is giving him a glass of water. Ruby is braver than him!", de: "Jetzt gibt ihm die Krankenschwester ein Glas Wasser. Ruby ist tapferer als er!" }
+  questions:
+    - { q: "Warum ist Ruby gefallen?", options: [ "Sie hat auf ihr Handy geschaut.", "Die Treppe war nass.", "Ben hat sie gestoßen." ] }
+    - { q: "Wie sind sie ins Krankenhaus gekommen?", options: [ "Mr Khan ist gefahren.", "Mit dem Krankenwagen", "Zu Fuß" ] }
+    - { q: "Wer wurde ohnmächtig?", options: [ "Mr Khan", "Ruby", "Die Krankenschwester" ] }
+
+literal:
+  dialog:
+    - "Aua! Ich-habe verletzt mich-selbst."
+    - "Du siehst blass. Was passierte?"
+    - "Ich versuchte zu skaten hinunter diesen Hügel. Ich konnte-nicht anhalten!"
+    - "Kannst du bewegen dein Bein?"
+    - "Ja, aber mein Knie wirklich schmerzt. Ich fühle dumm."
+    - "Du solltest sehen einen Arzt, obwohl es ist-nicht blutend."
+    - "Nein, keine Ärzte! Kannst du erzählen mir einen Witz?"
+    - "Hast du gesehen dich-selbst in dem Spiegel?"
+    - "Nein. Warum bist du lachend?"
+    - "Weil du-hast bekommen einen Kaktus auf deinem Kopf!"
+    - "Was? Nimm ihn ab! Und tu-nicht erzählen Ruby!"
+  story:
+    - "Als Ben war sieben, er hatte einen schrecklichen Husten."
+    - "Er konnte-nicht schlafen, also ich machte ihm meine besondere Medizin."
+    - "Es war Tee mit Zwiebeln, Honig und einer Menge von Knoblauch."
+    - "Es riecht wie alte Socken, Oma!"
+    - "Obwohl er schmeckte schrecklich, er trank die ganze Tasse."
+    - "Den nächsten Morgen er sprang aus von Bett und rannte zu Schule."
+    - "Ich fühle großartig! Ich tue-nicht brauchen irgendwelche mehr Medizin!"
+    - "Jenen Abend ich schaute hinter sein Bett und fand den Tee in einer Vase."
+    - "Ben war gesund wieder. Aber meine armen Blumen waren tot."
+  listening:
+    - "Hallo! Dies ist Doktor Millers Praxis."
+    - "Wir können-nicht beantworten das Telefon an dem Moment weil wir-sind geschlossen."
+    - "Wenn du fühlst sehr krank, geh zu dem Krankenhaus in Grüner Straße."
+    - "Wenn du brauchst einen Termin, rufe wieder nach neun Uhr."
+    - "Wenn du-hast nur bekommen eine Erkältung, du solltest bleiben in Bett."
+    - "Trinke eine Menge von Tee und schalte ab dein Handy."
+    - "Werde gesund bald!"
+  reading:
+    - "Ruby fiel hinunter die Treppe weil sie war schauend auf ihr Handy."
+    - "Ihr Knöchel war blau, und ihre Hand war blutend."
+    - "Wir tun-nicht brauchen einen Krankenwagen. Ich-bin fähig zu fahren dich zu dem Krankenhaus."
+    - "Sie saßen in dem Warte Zimmer für eine Stunde, und Herr Khan erzählte schlechte Witze."
+    - "Obwohl Ruby war in Schmerz, sie hatte zu lachen."
+    - "Eine Krankenschwester legte ein Pflaster auf ihre Hand und einen Verband auf ihren Knöchel."
+    - "Dann Herr Khan sah das Blut."
+    - "Er wurde blass, setzte nieder und wurde-ohnmächtig."
+    - "Jetzt die Krankenschwester ist gebend ihm ein Glas von Wasser. Ruby ist tapferer als ihn!"

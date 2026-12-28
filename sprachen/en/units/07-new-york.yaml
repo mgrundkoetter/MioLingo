@@ -1,0 +1,301 @@
+id: new-york
+title: "Ankunft in New York"
+subtitle: "Erzählen, was du schon erlebt hast"
+stage: 3
+picture: { en: "The Statue of Liberty", de: "Die Freiheitsstatue in New York" }
+lessons:
+  - rule:
+      id: present-perfect
+      title: "Schon erlebt: have seen"
+      text:
+        - "Mit *have* oder *has* und der dritten Form des Verbs sagst du, was bis jetzt passiert ist. Wann genau, ist dabei egal."
+        - "Bei regelmäßigen Verben sieht die dritte Form aus wie die Vergangenheit: *visit, visited, visited*."
+      examples:
+        - { en: "I have visited London.", de: "Ich habe London besucht." }
+        - { en: "She has cooked for us.", de: "Sie hat für uns gekocht." }
+        - { en: "Have you finished?", de: "Bist du fertig?" }
+        - { en: "We haven't started.", de: "Wir haben nicht angefangen." }
+      note: "Beim Sprechen zieht man zusammen: *I've visited*, *she's cooked*. Folgt die dritte Form, steht *'s* für *has*."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Beide Sätze erzählen, was bis jetzt passiert ist. Woraus besteht das Verb?"
+      options: [ "Aus „have“ oder „has“ und einer Verbform auf „-ed“", "Aus „did“ und der Grundform", "Aus „was“ und einem Verb mit „-ing“" ]
+    words:
+      - { id: skyscraper, en: "skyscraper", de: "Wolkenkratzer" }
+      - { id: island, en: "island", de: "Insel" }
+      - { id: to-lose, en: "to lose", de: "verlieren" }
+      - { id: crowd, en: "crowd", de: "Menschenmenge" }
+      - { id: view, en: "view", de: "Aussicht" }
+    sentences:
+      - { id: s01, en: "We have visited the island.", de: "Wir haben die Insel besucht.", gap: [ "visited", "visit", "visiting" ], why: "Nach *have* steht die dritte Form, hier mit -ed.", rule: present-perfect }
+      - { id: s02, en: "I have lost my hat in the crowd.", de: "Ich habe meinen Hut in der Menge verloren.", alt: [ "I lost my hat in the crowd.", "I've lost my hat in the crowd." ], gap: [ "lost", "lose", "losing" ], why: "*Lose* ist unregelmäßig: *lose, lost, lost*.", rule: present-perfect }
+      - { id: s03, en: "Ben has climbed a lot of stairs.", de: "Ben ist viele Treppen hochgestiegen.", alt: [ "Ben's climbed a lot of stairs.", "Ben has climbed many stairs." ], gap: [ "has", "have", "is" ], why: "Ben ist ein *he*, also *has*.", rule: present-perfect }
+      - { id: s04, en: "Have you opened your suitcase?", de: "Hast du deinen Koffer geöffnet?", alt: [ "Did you open your suitcase?" ], gap: [ "Have", "Did", "Are" ], why: "Vor *you* und der dritten Form steht *have*.", rule: present-perfect }
+      - { id: s05, en: "The view is beautiful.", de: "Die Aussicht ist wunderschön.", alt: [ "The view is wonderful.", "The view is lovely." ] }
+      - { id: s06, en: "This is the highest skyscraper in the city.", de: "Das ist der höchste Wolkenkratzer der Stadt.", alt: [ "This is the tallest skyscraper in the city.", "That's the highest skyscraper in the city.", "That's the tallest skyscraper in the city.", "It's the tallest skyscraper in the city.", "It's the highest skyscraper in the city." ], gap: [ "highest", "higher", "high" ], why: "Mit *the* und -est sagst du, was an der Spitze steht.", rule: superlative }
+  - rule:
+      id: participles
+      title: "Dritte Formen: gone, seen, eaten"
+      text:
+        - "Unregelmäßige Verben haben eine eigene dritte Form. Am besten lernst du alle drei zusammen: *see, saw, seen*."
+        - "Manchmal sind zwei Formen gleich: *buy, bought, bought*."
+      examples:
+        - { en: "go, went, gone", de: "gehen, ging, gegangen" }
+        - { en: "eat, ate, eaten", de: "essen, aß, gegessen" }
+        - { en: "take, took, taken", de: "nehmen, nahm, genommen" }
+        - { en: "drink, drank, drunk", de: "trinken, trank, getrunken" }
+        - { en: "leave, left, left", de: "verlassen, verließ, verlassen" }
+        - { en: "be, was, been", de: "sein, war, gewesen" }
+      note: "*He has gone to London* heißt: Er ist noch dort. *He has been to London* heißt: Er war dort und ist wieder zurück."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Hier endet die dritte Form nicht auf „-ed“. Welche Formen siehst du?"
+      options: [ "„seen“ und „eaten“", "„we“ und „our“", "„see“ und „eat“" ]
+    words:
+      - { id: airport, en: "airport", de: "Flughafen" }
+      - { id: plane, en: "plane", de: "Flugzeug" }
+      - { id: to-leave, en: "to leave", de: "abfahren, verlassen" }
+      - { id: breakfast, en: "breakfast", de: "Frühstück" }
+      - { id: to-drink, en: "to drink", de: "trinken" }
+    sentences:
+      - { id: s07, en: "I have seen the plane.", de: "Ich habe das Flugzeug gesehen.", alt: [ "I saw the plane.", "I've seen the plane." ], gap: [ "seen", "saw", "see" ], why: "Nach *have* steht die dritte Form: *see, saw, seen*.", rule: participles }
+      - { id: s08, en: "We have eaten our breakfast.", de: "Wir haben unser Frühstück gegessen.", alt: [ "We ate our breakfast.", "We've had our breakfast.", "We've eaten breakfast." ], gap: [ "eaten", "ate", "eating" ], why: "Die dritte Form von *eat* heißt *eaten*.", rule: participles }
+      - { id: s09, en: "Mr Khan has gone to the airport.", de: "Herr Khan ist zum Flughafen gefahren.", alt: [ "Mr Khan went to the airport.", "Mr Khan has driven to the airport." ], gap: [ "gone", "went", "go" ], why: "Die dritte Form von *go* heißt *gone*.", rule: participles }
+      - { id: s10, en: "Who has drunk my juice?", de: "Wer hat meinen Saft getrunken?", alt: [ "Who's drunk my juice?", "Who drank my juice?" ], gap: [ "drunk", "drank", "drink" ], why: "Die dritte Form von *drink* heißt *drunk*.", rule: participles }
+      - { id: s11, en: "The bus has left.", de: "Der Bus ist abgefahren.", alt: [ "The bus left.", "The bus has gone." ], gap: [ "has", "have", "is" ], why: "*The bus* ist ein *it*, also *has*.", rule: participles }
+      - { id: s12, en: "Have you taken my key?", de: "Hast du meinen Schlüssel genommen?", alt: [ "Did you take my key?" ], gap: [ "taken", "took", "take" ], why: "Die dritte Form von *take* heißt *taken*.", rule: participles }
+  - rule:
+      id: ever-never
+      title: "Jemals und nie: ever, never"
+      text:
+        - "Mit *Have you ever …?* fragst du, ob jemand etwas schon einmal erlebt hat. *Ever* steht vor der dritten Form."
+        - "„Noch nie“ heißt *never*. Ein *not* brauchst du dann nicht mehr."
+      examples:
+        - { en: "Have you ever been to America?", de: "Warst du schon einmal in Amerika?" }
+        - { en: "I've never been to America.", de: "Ich war noch nie in Amerika." }
+        - { en: "She has never seen snow.", de: "Sie hat noch nie Schnee gesehen." }
+      note: "Für „in einem Land gewesen“ sagt man *been to*: *I've been to Italy.*"
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Einmal fragt jemand nach einem Erlebnis, einmal hat es noch nie stattgefunden. Welche Wörter zeigen das?"
+      options: [ "„ever“ in der Frage, „never“ für „noch nie“", "„you“ in der Frage, „I“ in der Antwort", "„eaten“ in beiden Sätzen" ]
+    words:
+      - { id: ever, en: "ever", de: "jemals" }
+      - { id: never, en: "never", de: "nie" }
+      - { id: underground, en: "underground", de: "U-Bahn" }
+      - { id: abroad, en: "abroad", de: "im Ausland" }
+      - { id: famous, en: "famous", de: "berühmt" }
+    sentences:
+      - { id: s13, en: "Have you ever been abroad?", de: "Warst du schon einmal im Ausland?", alt: [ "Have you been abroad before?" ], gap: [ "ever", "never", "yesterday" ], why: "In der Frage heißt „schon einmal“ *ever*.", rule: ever-never }
+      - { id: s14, en: "I have never flown before.", de: "Ich bin noch nie geflogen.", alt: [ "I've never flown.", "I have never been on a plane." ], gap: [ "never", "ever", "not" ], why: "„Noch nie“ heißt *never*.", rule: ever-never }
+      - { id: s15, en: "Ruby has never met a famous person.", de: "Ruby hat noch nie eine berühmte Person getroffen.", alt: [ "Ruby's never met a famous person.", "Ruby has never met anyone famous.", "Ruby has never met anybody famous.", "Ruby has never met a celebrity." ], gap: [ "has", "have", "is" ], why: "Ruby ist eine *she*, also *has*.", rule: ever-never }
+      - { id: s16, en: "We've never taken the underground.", de: "Wir sind noch nie mit der U-Bahn gefahren.", alt: [ "We've never taken the subway.", "We've never gone by underground.", "We've never been on the underground.", "We've never travelled by underground." ], gap: [ "taken", "took", "take" ], why: "Nach *have* steht die dritte Form: *take, took, taken*.", rule: participles }
+      - { id: s17, en: "Has he ever won a match?", de: "Hat er jemals ein Spiel gewonnen?", alt: [ "Did he ever win a match?", "Has he ever won a game?" ], gap: [ "Has", "Have", "Did" ], why: "Zu *he* gehört *has*.", rule: ever-never }
+      - { id: s18, en: "New York is famous for its skyscrapers.", de: "New York ist für seine Wolkenkratzer berühmt." }
+  - rule:
+      id: just-already-yet
+      title: "Gerade, schon, noch nicht"
+      text:
+        - "*Just* (gerade eben) und *already* (schon) stehen zwischen *have* und der dritten Form."
+        - "*Yet* steht am Ende. In Fragen heißt es „schon“, mit *not* zusammen „noch nicht“."
+      examples:
+        - { en: "I've just eaten.", de: "Ich habe gerade gegessen." }
+        - { en: "She has already left.", de: "Sie ist schon gegangen." }
+        - { en: "Have you eaten yet?", de: "Hast du schon gegessen?" }
+        - { en: "I haven't eaten yet.", de: "Ich habe noch nicht gegessen." }
+      note: "Verwechsle *just* nicht mit „gerade dabei“. *I'm eating* läuft noch, *I've just eaten* ist eben fertig geworden."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "„Schon“ und „noch nicht“ stehen an verschiedenen Stellen. Wo steht „yet“?"
+      options: [ "Ganz am Ende", "Direkt hinter „haven't“", "Ganz am Anfang" ]
+    words:
+      - { id: already, en: "already", de: "schon" }
+      - { id: just, en: "just", de: "gerade eben" }
+      - { id: yet, en: "yet", de: "schon (in Fragen), noch (nicht)" }
+      - { id: to-book, en: "to book", de: "buchen" }
+      - { id: entrance, en: "entrance", de: "Eingang" }
+    sentences:
+      - { id: s19, en: "I have already booked the tickets.", de: "Ich habe die Karten schon gebucht.", alt: [ "I already booked the tickets.", "I have booked the tickets already." ], gap: [ "already", "yet", "ago" ], why: "„Schon“ in einem normalen Satz heißt *already*.", rule: just-already-yet }
+      - { id: s20, en: "We haven't found the entrance yet.", de: "Wir haben den Eingang noch nicht gefunden.", alt: [ "We still haven't found the entrance.", "We haven't yet found the entrance." ], gap: [ "yet", "already", "just" ], why: "Am Ende eines Satzes mit „nicht“ steht *yet*.", rule: just-already-yet }
+      - { id: s21, en: "The train has just arrived.", de: "Der Zug ist gerade angekommen.", alt: [ "The train just arrived." ], gap: [ "just", "yet", "never" ], why: "„Gerade eben“ heißt *just*.", rule: just-already-yet }
+      - { id: s22, en: "Have you packed your suitcase yet?", de: "Hast du deinen Koffer schon gepackt?", alt: [ "Have you already packed your suitcase?", "Have you packed your suitcase already?", "Did you pack your suitcase yet?" ], gap: [ "yet", "never", "ago" ], why: "Am Ende einer Frage heißt „schon“ *yet*.", rule: just-already-yet }
+      - { id: s23, en: "Ben has already forgotten the way.", de: "Ben hat den Weg schon vergessen.", alt: [ "Ben already forgot the way.", "Ben's already forgotten the way.", "Ben has forgotten the way already." ], gap: [ "forgotten", "forgot", "forget" ], why: "Die dritte Form von *forget* heißt *forgotten*.", rule: participles }
+      - { id: s24, en: "I have just seen a famous player.", de: "Ich habe gerade einen berühmten Spieler gesehen.", alt: [ "I just saw a famous player.", "I've just seen a famous player." ], gap: [ "seen", "saw", "seeing" ], why: "Nach *have* steht die dritte Form: *see, saw, seen*.", rule: participles }
+  - rule:
+      id: perfect-or-past
+      title: "Have seen oder saw?"
+      text:
+        - "Sagst du, wann etwas war, nimmst du die einfache Vergangenheit: *I saw it yesterday.*"
+        - "Geht es nur darum, dass du es erlebt hast, nimmst du *have*: *I've seen it.*"
+      examples:
+        - { en: "I've been to Rome.", de: "Ich war schon in Rom." }
+        - { en: "I was in Rome in May.", de: "Ich war im Mai in Rom." }
+        - { en: "We went there two years ago.", de: "Wir waren vor zwei Jahren dort." }
+      note: "Wörter wie *yesterday*, *last week* und *ago* vertragen sich nicht mit *have*. Oft fragt man erst *Have you ever …?* und erzählt dann in der Vergangenheit weiter."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "In einem Satz steht „have“, im anderen nicht. Was ist im zweiten Satz anders?"
+      options: [ "Er sagt, wann es war.", "Es geht um mehrere Personen.", "Er ist eine Frage." ]
+    words:
+      - { id: ago, en: "ago", de: "vor (zeitlich)" }
+      - { id: trip, en: "trip", de: "Reise" }
+      - { id: to-pay, en: "to pay", de: "bezahlen" }
+      - { id: lift, en: "lift", de: "Aufzug" }
+      - { id: tired, en: "tired", de: "müde" }
+    sentences:
+      - { id: s25, en: "I have been to New York.", de: "Ich war schon einmal in New York.", alt: [ "I have been to New York before.", "I've been to New York once.", "I've already been to New York." ], gap: [ "been", "was", "be" ], why: "Nach *have* steht die dritte Form von *be*.", rule: perfect-or-past }
+      - { id: s26, en: "We arrived two days ago.", de: "Wir sind vor zwei Tagen angekommen.", alt: [ "We got here two days ago.", "Two days ago we arrived." ], gap: [ "arrived", "have", "arrive" ], why: "*Two days ago* sagt, wann es war. Also einfache Vergangenheit.", rule: perfect-or-past }
+      - { id: s27, en: "Mr Khan paid the bill yesterday.", de: "Herr Khan hat gestern die Rechnung bezahlt.", alt: [ "Yesterday Mr Khan paid the bill." ], gap: [ "paid", "pays", "paying" ], why: "Es war gestern, also Vergangenheit: *pay, paid*.", rule: perfect-or-past }
+      - { id: s28, en: "Did you take the lift?", de: "Hast du den Aufzug genommen?", alt: [ "Have you taken the lift?", "Did you take the elevator?", "Did you use the lift?" ], gap: [ "take", "took", "taken" ], why: "Nach *did* steht die Grundform.", rule: did-questions }
+      - { id: s29, en: "We're tired after the long trip.", de: "Wir sind müde nach der langen Reise.", alt: [ "After the long trip we're tired.", "We're tired after the long journey.", "After the long journey we're tired." ] }
+      - { id: s30, en: "When did you lose your ticket?", de: "Wann hast du deine Fahrkarte verloren?", gap: [ "did", "have", "are" ], why: "*When* fragt nach dem Zeitpunkt, also einfache Vergangenheit mit *did*.", rule: perfect-or-past }
+
+dialog:
+  title: "Hoch über der Stadt"
+  setting: "Du stehst mit Ruby oben auf einem Wolkenkratzer in New York. Mr Khan wartet unten."
+  partner: ruby
+  turns:
+    - { en: "Look at that view! Have you ever been so high up?", de: "Schau dir die Aussicht an! Warst du schon einmal so weit oben?" }
+    - options: [ "No, I haven't. Never.", "No, I didn't. Yesterday.", "No, I'm not. Tomorrow." ]
+      de: "Nein, noch nie."
+      why: "Auf *Have you ever …?* antwortest du mit *I have* oder *I haven't*."
+    - { en: "I love it. Where is Ben? Has he come up yet?", de: "Ich finde es toll. Wo ist Ben? Ist er schon hochgekommen?" }
+    - options: [ "Yes, he has just taken the lift.", "Yes, he has just eaten the lift.", "Yes, he is taking a lift tomorrow." ]
+      de: "Ja, er hat gerade den Aufzug genommen."
+      why: "Er ist eben erst hochgefahren: *has just taken*."
+    - { en: "Good. Have you seen the Statue of Liberty?", de: "Gut. Hast du die Freiheitsstatue gesehen?" }
+    - options: [ "Yes, we visited it yesterday.", "Yes, we have visit it yesterday.", "Yes, we visit it yesterday." ]
+      de: "Ja, wir haben sie gestern besucht."
+      why: "Bei *yesterday* steht die einfache Vergangenheit."
+    - { en: "Oh right, I was with you! I'm so tired.", de: "Ach stimmt, ich war ja dabei! Ich bin so müde." }
+    - options: [ "Have you had breakfast yet?", "Have you lost breakfast yet?", "Did you be breakfast yet?" ]
+      de: "Hast du schon gefrühstückt?"
+      why: "Am Ende der Frage heißt „schon“ *yet*."
+    - { en: "Not yet. I gave my sandwich to Ben.", de: "Noch nicht. Ich habe Ben mein Sandwich gegeben." }
+    - options: [ "Then let's go and eat pancakes!", "Then let's go and lose pancakes!", "Then we ate pancakes last week!" ]
+      de: "Dann gehen wir jetzt Pfannkuchen essen!"
+      why: "Du schlägst etwas vor, also *let's*."
+    - { en: "Great idea! But first, one photo of us and the city!", de: "Tolle Idee! Aber zuerst ein Foto von uns und der Stadt!" }
+
+story:
+  title: "The wrong Ben"
+  lines:
+    - { en: "The plane has just landed in New York.", de: "Das Flugzeug ist gerade in New York gelandet." }
+    - { en: "Ruby, Ben and Mr Khan are looking for the exit.", de: "Ruby, Ben und Herr Khan suchen den Ausgang." }
+    - { en: "A man in a black suit is holding a sign.", de: "Ein Mann im schwarzen Anzug hält ein Schild hoch." }
+    - { en: "Look, it says Ben! They've sent a car for me!", de: "Schaut, da steht Ben! Sie haben mir ein Auto geschickt!", voice: ben }
+    - { en: "Ben gets into the long car and waves.", de: "Ben steigt in das lange Auto und winkt." }
+    - { en: "Ten minutes later, he arrives at a stadium.", de: "Zehn Minuten später kommt er an einem Stadion an." }
+    - { en: "Hello, Ben! The team has already started. Here are your shoes!", de: "Hallo, Ben! Die Mannschaft hat schon angefangen. Hier sind deine Schuhe!", voice: khan }
+    - { en: "Ben has never played basketball, and the shoes are size fifty.", de: "Ben hat noch nie Basketball gespielt, und die Schuhe haben Größe fünfzig." }
+    - { en: "Two hours later, everybody in New York knows his name.", de: "Zwei Stunden später kennt in New York jeder seinen Namen." }
+  questions:
+    - { q: "Warum steigt Ben in das Auto?", options: [ "Auf dem Schild steht sein Name.", "Er hat seinen Koffer verloren.", "Mr Khan hat es gemietet." ] }
+    - { q: "Wohin bringt ihn das Auto?", options: [ "Zu einem Stadion", "Zum Hotel", "Zur Freiheitsstatue" ] }
+    - { q: "Was ist das Problem mit den Schuhen?", options: [ "Sie sind viel zu groß.", "Sie sind nass.", "Es ist nur einer da." ] }
+
+listening:
+  title: "Durchsage am Flughafen"
+  setting: "Du stehst am Flughafen in New York am Gepäckband und hörst eine Durchsage."
+  lines:
+    - { en: "Good afternoon and welcome to New York!", de: "Guten Tag und willkommen in New York!", voice: rose }
+    - { en: "The plane from London has just landed.", de: "Das Flugzeug aus London ist gerade gelandet.", voice: rose }
+    - { en: "Your suitcases haven't arrived yet. Please wait twenty minutes.", de: "Ihre Koffer sind noch nicht da. Bitte warten Sie zwanzig Minuten.", voice: rose }
+    - { en: "Somebody has lost a blue passport.", de: "Jemand hat einen blauen Reisepass verloren.", voice: rose }
+    - { en: "We found it on the stairs ten minutes ago.", de: "Wir haben ihn vor zehn Minuten auf der Treppe gefunden.", voice: rose }
+    - { en: "The lift is broken, so please take the stairs.", de: "Der Aufzug ist kaputt, also nehmen Sie bitte die Treppe.", voice: rose }
+    - { en: "The underground to the city leaves at half past four.", de: "Die U-Bahn in die Stadt fährt um halb fünf ab.", voice: rose }
+  gist: { q: "Worum geht es in der Durchsage?", options: [ "Was Reisende nach der Landung wissen müssen", "Um eine Führung durch New York", "Um einen Flug, der ausfällt" ] }
+  details:
+    - { q: "Was ist mit den Koffern?", options: [ "Sie sind noch nicht da.", "Sie sind im falschen Flugzeug.", "Sie stehen auf der Treppe." ] }
+    - { q: "Was wurde gefunden?", options: [ "Ein blauer Reisepass", "Ein blauer Koffer", "Eine Fahrkarte" ] }
+    - { q: "Warum soll man die Treppe nehmen?", options: [ "Der Aufzug ist kaputt.", "Der Aufzug ist zu voll.", "Die Treppe ist kürzer." ] }
+  points:
+    - "Das Flugzeug aus London ist gerade gelandet."
+    - "Auf die Koffer muss man noch zwanzig Minuten warten."
+    - "Jemand hat einen blauen Reisepass verloren."
+    - "Der Aufzug ist kaputt."
+    - "Die U-Bahn in die Stadt fährt um halb fünf."
+
+tell:
+  title: "Schon erlebt"
+  task: "Erzähl, was du schon alles erlebt hast und was noch nicht."
+  voice: ruby
+  cues:
+    - { de: "Wo warst du schon?", en: "I've been to …" }
+    - { de: "Wann war das?", en: "I went there …" }
+    - { de: "Was hast du noch nie gemacht?", en: "I've never …" }
+  lines:
+    - { en: "I've been to three countries: Ireland, France and Italy.", de: "Ich war schon in drei Ländern: Irland, Frankreich und Italien." }
+    - { en: "I went to Italy last summer, and I ate ice cream every day.", de: "In Italien war ich letzten Sommer und habe jeden Tag Eis gegessen." }
+    - { en: "I've never been to Australia, but I've seen a lot of films about it.", de: "Ich war noch nie in Australien, aber ich habe viele Filme darüber gesehen." }
+
+reading:
+  title: "Lunch with a view"
+  words:
+    - { id: to-queue, en: "to queue", de: "Schlange stehen" }
+    - { id: torch, en: "torch", de: "Fackel" }
+    - { id: crown, en: "crown", de: "Krone" }
+    - { id: step, en: "step", de: "Stufe" }
+    - { id: top, en: "top", de: "Spitze, oberer Teil" }
+    - { id: pigeon, en: "pigeon", de: "Taube" }
+    - { id: to-steal, en: "to steal", de: "stehlen" }
+    - { id: bench, en: "bench", de: "Bank" }
+    - { id: pocket, en: "pocket", de: "Hosentasche, Jackentasche" }
+    - { id: to-point, en: "to point", de: "zeigen (mit dem Finger)" }
+  lines:
+    - { en: "We have just visited the Statue of Liberty.", de: "Wir haben gerade die Freiheitsstatue besucht." }
+    - { en: "First we queued for an hour.", de: "Zuerst standen wir eine Stunde Schlange." }
+    - { en: "Then we climbed three hundred steps to the crown.", de: "Dann stiegen wir dreihundert Stufen zur Krone hinauf." }
+    - { en: "From the top you can see the whole city.", de: "Von oben kann man die ganze Stadt sehen." }
+    - { en: "You can't go up to the torch.", de: "Zur Fackel kann man nicht hinauf." }
+    - { en: "After that we ate our sandwiches on a bench.", de: "Danach aßen wir unsere Sandwiches auf einer Bank." }
+    - { en: "Suddenly Mr Khan pointed at Ben and laughed.", de: "Plötzlich zeigte Herr Khan auf Ben und lachte." }
+    - { en: "A pigeon was sitting on his arm and stealing chips from his pocket!", de: "Eine Taube saß auf seinem Arm und stahl Pommes aus seiner Tasche!" }
+    - { en: "I've seen a lot of thieves in films, but never a thief with wings!", de: "Ich habe in Filmen viele Diebe gesehen, aber noch nie einen Dieb mit Flügeln!" }
+  questions:
+    - { q: "Wie lange standen sie Schlange?", options: [ "Eine Stunde", "Zwanzig Minuten", "Drei Stunden" ] }
+    - { q: "Wohin führten die Stufen?", options: [ "Zur Krone", "Zur Fackel", "Zu einem Café" ] }
+    - { q: "Wer hat die Pommes gestohlen?", options: [ "Eine Taube", "Ruby", "Mr Khan" ] }
+
+literal:
+  dialog:
+    - "Schau auf jene Aussicht! Hast du jemals gewesen so hoch oben?"
+    - "Nein, ich habe-nicht. Nie."
+    - "Ich liebe es. Wo ist Ben? Hat er gekommen hoch schon?"
+    - "Ja, er hat gerade genommen den Aufzug."
+    - "Gut. Hast du gesehen die Statue von Freiheit?"
+    - "Ja, wir besuchten sie gestern."
+    - "Oh richtig, ich war mit euch! Ich-bin so müde."
+    - "Hast du gehabt Frühstück schon?"
+    - "Nicht schon. Ich gab mein Sandwich zu Ben."
+    - "Dann lass-uns gehen und essen Pfannkuchen!"
+    - "Großartige Idee! Aber zuerst, ein Foto von uns und der Stadt!"
+  story:
+    - "Das Flugzeug hat gerade gelandet in New York."
+    - "Ruby, Ben und Herr Khan sind suchend nach dem Ausgang."
+    - "Ein Mann in einem schwarzen Anzug ist haltend ein Schild."
+    - "Schaut, es sagt Ben! Sie-haben geschickt ein Auto für mich!"
+    - "Ben steigt in das lange Auto und winkt."
+    - "Zehn Minuten später, er ankommt an einem Stadion."
+    - "Hallo, Ben! Die Mannschaft hat schon angefangen. Hier sind deine Schuhe!"
+    - "Ben hat nie gespielt Basketball, und die Schuhe sind Größe fünfzig."
+    - "Zwei Stunden später, jeder in New York kennt seinen Namen."
+  listening:
+    - "Guten Nachmittag und willkommen zu New York!"
+    - "Das Flugzeug von London hat gerade gelandet."
+    - "Ihre Koffer haben-nicht angekommen noch. Bitte warten zwanzig Minuten."
+    - "Jemand hat verloren einen blauen Pass."
+    - "Wir fanden ihn auf der Treppe zehn Minuten vor."
+    - "Der Aufzug ist kaputt, also bitte nehmen die Treppe."
+    - "Die U-Bahn zu der Stadt fährt um halb nach vier."
+  reading:
+    - "Wir haben gerade besucht die Statue von Freiheit."
+    - "Zuerst wir standen-Schlange für eine Stunde."
+    - "Dann wir kletterten drei hundert Stufen zu der Krone."
+    - "Von der Spitze du kannst sehen die ganze Stadt."
+    - "Du kannst-nicht gehen hinauf zu der Fackel."
+    - "Nach dem wir aßen unsere Sandwiches auf einer Bank."
+    - "Plötzlich Herr Khan zeigte auf Ben und lachte."
+    - "Eine Taube war sitzend auf seinem Arm und stehlend Pommes von seiner Tasche!"
+    - "Ich-habe gesehen eine Menge von Dieben in Filmen, aber nie einen Dieb mit Flügeln!"

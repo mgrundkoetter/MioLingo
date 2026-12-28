@@ -1,0 +1,323 @@
+id: la-cuisine
+title: Essen und Kochen
+subtitle: "Zutaten, Mengen und Hilfe in der Küche"
+stage: 3
+picture: { fr: "Le jet d'eau de Genève", de: "Der Jet d'eau in Genf" }
+lessons:
+  - rule:
+      id: boire-mettre
+      title: "Trinken und stellen: boire, mettre"
+      text:
+        - "*Boire* (trinken) und *mettre* (stellen, legen, tun) sind unregelmäßig. In der Einzahl hörst du die Endung nicht."
+        - "Bei *nous* und *vous* wird aus *boi-* ein *buv-*. *Mettre* bekommt in der Mehrzahl zwei t."
+      examples:
+        - { fr: "je bois, tu bois, il boit", de: "ich trinke, du trinkst, er trinkt" }
+        - { fr: "nous buvons, vous buvez, ils boivent", de: "wir trinken, ihr trinkt, sie trinken" }
+        - { fr: "je mets, tu mets, il met", de: "ich stelle, du stellst, er stellt" }
+        - { fr: "nous mettons, vous mettez, ils mettent", de: "wir stellen, ihr stellt, sie stellen" }
+      note: "*Mettre* kann viel: *mettre la table* heißt „den Tisch decken“, *mettre une veste* „eine Jacke anziehen“. In der Vergangenheit sagst du *j'ai mis*."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "In beiden Sätzen steht das gleiche Verb. Was passiert bei „nous“?"
+      options:
+        - "Der Stamm ändert sich: aus „boi-“ wird „buv-“."
+        - "Nur die Endung ändert sich."
+        - "Das Verb bleibt gleich."
+    words:
+      - { id: mettre, fr: "mettre", de: "stellen, legen" }
+      - { id: le-verre, fr: "le verre", de: "das Glas" }
+      - { id: la-table, fr: "la table", de: "der Tisch" }
+      - { id: le-sel, fr: "le sel", de: "das Salz" }
+      - { id: la-casserole, fr: "la casserole", de: "der Topf" }
+    sentences:
+      - { id: s01, fr: "Je bois un verre de lait.", de: "Ich trinke ein Glas Milch.", gap: [ "bois", "boit", "boivent" ], why: "Zu *je* gehört *bois*.", rule: boire-mettre }
+      - { id: s02, fr: "Tu mets la table ?", de: "Deckst du den Tisch?", alt: [ "Est-ce que tu mets la table ?", "Mets-tu la table ?" ], gap: [ "mets", "met", "mettez" ], why: "Zu *tu* gehört *mets*, mit -s.", rule: boire-mettre }
+      - { id: s03, fr: "Nous buvons beaucoup d'eau.", de: "Wir trinken viel Wasser.", alt: [ "On boit beaucoup d'eau." ], gap: [ "buvons", "boivons", "boivent" ], why: "Bei *nous* beginnt das Verb mit *buv-*.", rule: boire-mettre }
+      - { id: s04, fr: "Papi met du sel dans la casserole.", de: "Papi gibt Salz in den Topf.", alt: [ "Papi met le sel dans la casserole." ], gap: [ "met", "mets", "mettent" ], why: "Papi ist ein *il*, also *met*.", rule: boire-mettre }
+      - { id: s05, fr: "Où est-ce que vous mettez les verres ?", de: "Wohin stellt ihr die Gläser?", alt: [ "Vous mettez les verres où ?", "Vous mettez où les verres ?", "Où mettez-vous les verres ?" ], gap: [ "mettez", "mettons", "met" ], why: "Zu *vous* gehört *mettez*.", rule: boire-mettre }
+      - { id: s06, fr: "Malik a mis ma veste !", de: "Malik hat meine Jacke angezogen!", gap: [ "mis", "mettre", "met" ], why: "*Mis* ist das Partizip von *mettre*.", rule: boire-mettre }
+  - rule:
+      id: en
+      title: "Davon: en"
+      text:
+        - "*En* ersetzt etwas mit *du*, *de la*, *des* oder *de*: *Tu veux du pain ? – Oui, j'en veux.* Auf Deutsch sagst du „welches“, „davon“ oder gar nichts."
+        - "Es steht direkt vor dem Verb. Eine Zahl oder Menge bleibt hinten stehen: *J'en prends deux.*"
+      examples:
+        - { fr: "J'en veux.", de: "Ich will welches." }
+        - { fr: "Nous en avons trois.", de: "Wir haben drei davon." }
+        - { fr: "Je n'en mange pas.", de: "Ich esse keins." }
+        - { fr: "Tu en veux combien ?", de: "Wie viel willst du davon?" }
+      note: "Vor *en* wird *je* zu *j'* und *ne* zu *n'*. Beim Sprechen bindest du: *nous‿en avons*."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Es geht um Suppe und um Karotten. Welches Wort steht dafür?"
+      options:
+        - "„En“"
+        - "„Ai“"
+        - "„Oui“"
+    words:
+      - { id: la-soupe, fr: "la soupe", de: "die Suppe" }
+      - { id: la-carotte, fr: "la carotte", de: "die Karotte" }
+      - { id: un-oignon, fr: "un oignon", de: "eine Zwiebel" }
+      - { id: la-farine, fr: "la farine", de: "das Mehl" }
+      - { id: le-riz, fr: "le riz", de: "der Reis" }
+    sentences:
+      - { id: s07, fr: "De la soupe ? Oui, j'en veux.", de: "Suppe? Ja, ich will welche.", alt: [ "De la soupe ? Oui, j'en veux bien." ], gap: [ "j'en", "je la", "j'ai" ], why: "*De la soupe* wird zu *en*. Davor steht *j'*.", rule: en }
+      - { id: s08, fr: "Des carottes ? Nous en avons trois.", de: "Karotten? Wir haben drei.", alt: [ "Des carottes ? On en a trois." ], gap: [ "en", "les", "de" ], why: "Die Zahl *trois* bleibt hinten, *en* steht vor dem Verb.", rule: en }
+      - { id: s09, fr: "Il n'y a pas de farine.", de: "Es ist kein Mehl da.", alt: [ "Il y a pas de farine." ] }
+      - { id: s10, fr: "Tu mets des oignons dans le riz ?", de: "Gibst du Zwiebeln in den Reis?", alt: [ "Est-ce que tu mets des oignons dans le riz ?", "Mets-tu des oignons dans le riz ?" ], gap: [ "mets", "met", "mettons" ], why: "Zu *tu* gehört *mets*.", rule: boire-mettre }
+      - { id: s11, fr: "Du sel ? Non, je n'en mets pas.", de: "Salz? Nein, ich nehme keins.", alt: [ "Du sel ? Non, j'en mets pas.", "Du sel ? Non, je n'en prends pas." ], gap: [ "n'en", "ne le", "n'ai" ], why: "*Du sel* wird zu *en*. Aus *ne* wird davor *n'*.", rule: en }
+      - { id: s12, fr: "J'en prends deux.", de: "Ich nehme zwei davon.", alt: [ "J'en prends deux, s'il vous plaît." ], gap: [ "J'en", "Je les", "J'ai" ], why: "Es geht um zwei von mehreren, also *en*.", rule: en }
+  - rule:
+      id: trop-assez
+      title: "Zu viel, genug, zu wenig"
+      text:
+        - "*Trop* (zu viel), *assez* (genug) und *peu* (wenig) sind Mengen. Vor einem Ding steht danach nur *de*: *assez de sel*."
+        - "Vor einer Eigenschaft fällt *de* weg: *trop salé* (zu salzig), *assez chaud* (warm genug)."
+      examples:
+        - { fr: "trop de poivre", de: "zu viel Pfeffer" }
+        - { fr: "assez de place", de: "genug Platz" }
+        - { fr: "pas assez de temps", de: "nicht genug Zeit" }
+        - { fr: "peu de gens", de: "wenige Leute" }
+      note: "Auf Deutsch steht „genug“ oft hinten, *assez* steht immer vorn: *assez chaud* heißt „warm genug“."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Nur in einem Satz steht „de“ nach der Menge. Wann?"
+      options:
+        - "Wenn ein Ding folgt, zum Beispiel Pfeffer"
+        - "Wenn etwas nicht schmeckt"
+        - "Nur bei „il y a“"
+    words:
+      - { id: assez, fr: "assez", de: "genug" }
+      - { id: le-poivre, fr: "le poivre", de: "der Pfeffer" }
+      - { id: sale, fr: "salé", de: "salzig" }
+      - { id: la-recette, fr: "la recette", de: "das Rezept" }
+      - { id: couper, fr: "couper", de: "schneiden" }
+    sentences:
+      - { id: s13, fr: "Il y a trop de poivre.", de: "Es ist zu viel Pfeffer drin.", gap: [ "de", "du", "le" ], why: "Nach einer Menge steht nur *de*.", rule: trop-assez }
+      - { id: s14, fr: "La soupe est trop salée.", de: "Die Suppe ist zu salzig.", gap: [ "salée", "salé", "salées" ], why: "*Soupe* ist weiblich, also mit -e.", rule: adjektive }
+      - { id: s15, fr: "Nous n'avons pas assez d'œufs.", de: "Wir haben nicht genug Eier.", alt: [ "On n'a pas assez d'œufs.", "On a pas assez d'œufs." ], gap: [ "d'œufs", "des œufs", "les œufs" ], why: "Nach *assez* steht *de*, vor einem Vokal *d'*.", rule: trop-assez }
+      - { id: s16, fr: "Coupe les oignons, s'il te plaît !", de: "Schneide bitte die Zwiebeln!", alt: [ "S'il te plaît, coupe les oignons !", "Coupe les oignons !" ], gap: [ "Coupe", "Coupes", "Couper" ], why: "Bei Verben auf -er fällt in der Aufforderung das -s weg.", rule: imperativ }
+      - { id: s17, fr: "La recette n'est pas difficile.", de: "Das Rezept ist nicht schwierig.", alt: [ "La recette est pas difficile." ] }
+      - { id: s18, fr: "L'eau est assez chaude ?", de: "Ist das Wasser warm genug?", alt: [ "Est-ce que l'eau est assez chaude ?", "L'eau est-elle assez chaude ?" ], gap: [ "assez", "trop", "peu" ], why: "„Genug“ heißt *assez* und steht vor der Eigenschaft.", rule: trop-assez }
+  - rule:
+      id: me-te-nous
+      title: "Mich, dir, uns: me, te, nous"
+      text:
+        - "*Me* heißt „mich“ und „mir“, *te* heißt „dich“ und „dir“, *nous* „uns“, *vous* „euch“ oder „Sie“. Alle stehen vor dem Verb."
+        - "Vor einem Vokal werden *me* und *te* zu *m'* und *t'*."
+      examples:
+        - { fr: "Tu m'aides ?", de: "Hilfst du mir?" }
+        - { fr: "Je t'invite.", de: "Ich lade dich ein." }
+        - { fr: "Il nous cherche.", de: "Er sucht uns." }
+        - { fr: "Elle ne vous voit pas.", de: "Sie sieht euch nicht." }
+      note: "Bei zwei Verben steht das Wörtchen vor der Grundform: *Je peux t'aider.*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "„Mir“ und „dir“ stehen im Deutschen hinter dem Verb. Und im Französischen?"
+      options:
+        - "Direkt vor dem Verb"
+        - "Ganz am Ende"
+        - "Vor „je“ und „tu“"
+    words:
+      - { id: aider, fr: "aider", de: "helfen" }
+      - { id: montrer, fr: "montrer", de: "zeigen" }
+      - { id: inviter, fr: "inviter", de: "einladen" }
+      - { id: ecouter, fr: "écouter", de: "zuhören" }
+      - { id: le-couteau, fr: "le couteau", de: "das Messer" }
+    sentences:
+      - { id: s19, fr: "Tu peux m'aider ?", de: "Kannst du mir helfen?", alt: [ "Est-ce que tu peux m'aider ?", "Peux-tu m'aider ?" ], gap: [ "m'aider", "me aider", "moi aider" ], why: "„Mir“ heißt *me*, vor einem Vokal *m'*.", rule: me-te-nous }
+      - { id: s20, fr: "Je te montre la recette.", de: "Ich zeige dir das Rezept.", gap: [ "te", "tu", "toi" ], why: "„Dir“ heißt *te* und steht vor dem Verb.", rule: me-te-nous }
+      - { id: s21, fr: "Léa nous invite samedi.", de: "Léa lädt uns am Samstag ein.", alt: [ "Samedi, Léa nous invite." ], gap: [ "invite", "invitons", "invites" ], why: "*Léa* lädt ein, also *invite*. *Nous* heißt hier „uns“.", rule: me-te-nous }
+      - { id: s22, fr: "Tu ne m'écoutes pas !", de: "Du hörst mir nicht zu!", alt: [ "Tu m'écoutes pas !" ], gap: [ "m'écoutes", "t'écoutes", "l'écoutes" ], why: "„Mir“ heißt vor einem Vokal *m'*.", rule: me-te-nous }
+      - { id: s23, fr: "Attention, ce couteau est dangereux !", de: "Vorsicht, dieses Messer ist gefährlich!", gap: [ "ce", "cette", "cet" ], why: "*Couteau* ist männlich, also *ce*.", rule: ce-cette }
+      - { id: s24, fr: "Je vous attends dans la cuisine.", de: "Ich warte in der Küche auf euch.", alt: [ "Je vous attends à la cuisine." ], gap: [ "vous", "votre", "te" ], why: "„Auf euch warten“ heißt einfach *vous attendre*, ohne „auf“.", rule: me-te-nous }
+  - rule:
+      id: lui-leur
+      title: "Ihm, ihr, ihnen: lui, leur"
+      text:
+        - "*Lui* heißt „ihm“ und auch „ihr“, *leur* heißt „ihnen“. Du brauchst sie, wenn das Verb mit *à* steht: *parler à Léa*, *Je lui parle*."
+        - "Ohne *à* bleibt es bei *le*, *la*, *les*: *voir Léa*, *Je la vois*."
+      examples:
+        - { fr: "Je lui donne un verre.", de: "Ich gebe ihm ein Glas. Ich gebe ihr ein Glas." }
+        - { fr: "Je leur explique tout.", de: "Ich erkläre ihnen alles." }
+        - { fr: "Nous lui téléphonons.", de: "Wir rufen ihn an. Wir rufen sie an." }
+      note: "*Leur* vor einem Verb bekommt nie ein -s. *Leurs* mit -s heißt „ihre“: *leurs livres*."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Einmal geht es um Papi, einmal um Léa. Was fällt dir auf?"
+      options:
+        - "„Lui“ passt für beide."
+        - "Bei Léa steht ein anderes Wort."
+        - "„Lui“ steht nur für Männer."
+    words:
+      - { id: donner, fr: "donner", de: "geben" }
+      - { id: demander, fr: "demander", de: "fragen, bitten" }
+      - { id: expliquer, fr: "expliquer", de: "erklären" }
+      - { id: repondre, fr: "répondre", de: "antworten" }
+      - { id: le-dessert, fr: "le dessert", de: "der Nachtisch" }
+    sentences:
+      - { id: s25, fr: "Papi a faim. Je lui donne du pain.", de: "Papi hat Hunger. Ich gebe ihm Brot.", gap: [ "lui", "le", "leur" ], why: "Man gibt *à Papi* etwas, also *lui*.", rule: lui-leur }
+      - { id: s26, fr: "Léa ne comprend pas. Je lui explique la recette.", de: "Léa versteht es nicht. Ich erkläre ihr das Rezept.", alt: [ "Léa comprend pas. Je lui explique la recette.", "Léa ne comprend pas, je lui explique la recette." ], gap: [ "lui", "la", "leur" ], why: "Man erklärt *à Léa* etwas. „Ihr“ heißt hier *lui*, genau wie „ihm“.", rule: lui-leur }
+      - { id: s27, fr: "Les enfants attendent. Je leur donne le dessert.", de: "Die Kinder warten. Ich gebe ihnen den Nachtisch.", alt: [ "Les enfants attendent, je leur donne le dessert." ], gap: [ "leur", "lui", "leurs" ], why: "„Ihnen“ heißt vor dem Verb *leur*, ohne -s.", rule: lui-leur }
+      - { id: s28, fr: "Malik ne répond pas.", de: "Malik antwortet nicht.", alt: [ "Malik répond pas." ], gap: [ "répond", "réponds", "répondre" ], why: "Malik ist ein *il*, da endet *répondre* auf -d.", rule: lui-leur }
+      - { id: s29, fr: "Tu lui demandes le prix ?", de: "Fragst du ihn nach dem Preis?", alt: [ "Est-ce que tu lui demandes le prix ?", "Lui demandes-tu le prix ?" ], gap: [ "lui", "le", "la" ], why: "Im Französischen fragt man *à* jemanden, also *lui*.", rule: lui-leur }
+      - { id: s30, fr: "On prend un dessert ?", de: "Nehmen wir einen Nachtisch?", alt: [ "Est-ce qu'on prend un dessert ?", "Nous prenons un dessert ?", "Prend-on un dessert ?" ] }
+
+dialog:
+  title: "Kochen mit Malik"
+  setting: "In einer Ferienwohnung in Genf will Malik für alle kochen. Du sollst ihm helfen."
+  partner: malik
+  turns:
+    - { fr: "Salut ! Je fais une soupe. Tu m'aides ?", de: "Hallo! Ich mache eine Suppe. Hilfst du mir?" }
+    - options: [ "Oui, je t'aide.", "Oui, je m'aide.", "Oui, je l'invite." ]
+      de: "Ja, ich helfe dir."
+      why: "„Dir“ heißt vor einem Vokal *t'*."
+    - { fr: "Super ! Nous avons des carottes ?", de: "Super! Haben wir Karotten?" }
+    - options: [ "Oui, nous en avons cinq.", "Oui, nous les avons cinq.", "Oui, nous avons en cinq." ]
+      de: "Ja, wir haben fünf."
+      why: "*Des carottes* wird zu *en* und steht vor dem Verb."
+    - { fr: "Parfait. Coupe les oignons, s'il te plaît.", de: "Perfekt. Schneide bitte die Zwiebeln." }
+    - options: [ "D'accord. Où est le couteau ?", "D'accord. Où est le dessert ?", "D'accord. Où est la farine ?" ]
+      de: "Okay. Wo ist das Messer?"
+      why: "Zum Schneiden brauchst du *le couteau*."
+    - { fr: "Sur la table. Moi, je mets le sel dans la casserole.", de: "Auf dem Tisch. Ich gebe das Salz in den Topf." }
+    - options: [ "Attention, il y a trop de sel !", "Attention, il y a trop du sel !", "Attention, il y a assez froid !" ]
+      de: "Vorsicht, das ist zu viel Salz!"
+      why: "Nach *trop* steht nur *de*."
+    - { fr: "Oh non ! Et Léa arrive. Qu'est-ce qu'on lui donne ?", de: "Oh nein! Und Léa kommt gleich. Was geben wir ihr?" }
+    - options: [ "On lui donne un grand verre d'eau !", "On la donne un grand verre d'eau !", "On leur donne un grand verre d'eau !" ]
+      de: "Wir geben ihr ein großes Glas Wasser!"
+      why: "Man gibt *à Léa* etwas, also *lui*."
+    - { fr: "Non, on lui donne le dessert d'abord. C'est une bonne idée !", de: "Nein, wir geben ihr zuerst den Nachtisch. Das ist eine gute Idee!" }
+
+story:
+  title: "La fondue de Papi"
+  lines:
+    - { fr: "À Genève, Papi veut faire une fondue.", de: "In Genf will Papi ein Fondue machen." }
+    - { fr: "Il a du fromage, mais il n'en a pas assez.", de: "Er hat Käse, aber er hat nicht genug davon." }
+    - { fr: "Léa, tu peux aller au magasin ?", de: "Léa, kannst du ins Geschäft gehen?", voice: henri }
+    - { fr: "Léa arrive avec un très grand sac.", de: "Léa kommt mit einer sehr großen Tasche." }
+    - { fr: "J'en ai trois kilos !", de: "Ich habe drei Kilo davon!", voice: lea }
+    - { fr: "Papi met tout le fromage dans la casserole.", de: "Papi gibt den ganzen Käse in den Topf." }
+    - { fr: "Une heure après, ils ne peuvent pas ouvrir la bouche.", de: "Eine Stunde später können sie den Mund nicht aufmachen." }
+    - { fr: "Le chien les regarde. Il attend le dessert.", de: "Der Hund schaut sie an. Er wartet auf den Nachtisch." }
+  questions:
+    - q: "Was fehlt Papi für das Fondue?"
+      options: [ "Genug Käse", "Ein Topf", "Das Brot" ]
+    - q: "Wie viel Käse bringt Léa mit?"
+      options: [ "Drei Kilo", "Drei Stücke", "Ein halbes Kilo" ]
+    - q: "Warum sagen Papi und Léa am Ende nichts?"
+      options: [ "Der Käse klebt ihnen im Mund.", "Sie sind böse aufeinander.", "Sie schlafen schon." ]
+
+listening:
+  title: "Ein Rezept im Radio"
+  setting: "Im Radio erklärt eine Köchin ein schnelles Rezept."
+  lines:
+    - { fr: "Bonjour à tous ! Aujourd'hui, nous faisons une soupe de carottes.", de: "Guten Tag zusammen! Heute machen wir eine Karottensuppe.", voice: laurent }
+    - { fr: "Vous avez des oignons ? Il en faut deux.", de: "Haben Sie Zwiebeln? Man braucht zwei davon.", voice: laurent }
+    - { fr: "Mettez six carottes et un litre d'eau dans la casserole.", de: "Geben Sie sechs Karotten und einen Liter Wasser in den Topf.", voice: laurent }
+    - { fr: "Attendez vingt minutes.", de: "Warten Sie zwanzig Minuten.", voice: laurent }
+    - { fr: "Goûtez la soupe ! Il y a assez de sel ?", de: "Probieren Sie die Suppe! Ist genug Salz drin?", voice: laurent }
+    - { fr: "Vos enfants n'aiment pas les carottes ?", de: "Ihre Kinder mögen keine Karotten?", voice: laurent }
+    - { fr: "Alors, vous pouvez leur montrer le dessert !", de: "Dann können Sie ihnen den Nachtisch zeigen!", voice: laurent }
+  gist:
+    q: "Worum geht es in der Sendung?"
+    options: [ "Um ein einfaches Rezept", "Um gesunde Pausenbrote", "Um ein Restaurant in Genf" ]
+  details:
+    - q: "Wie viele Zwiebeln braucht man?"
+      options: [ "Zwei", "Sechs", "Drei" ]
+    - q: "Wie lange kocht die Suppe?"
+      options: [ "Zwanzig Minuten", "Zehn Minuten", "Eine Stunde" ]
+    - q: "Was soll man Kindern zeigen, die keine Karotten mögen?"
+      options: [ "Den Nachtisch", "Das Rezept", "Den leeren Topf" ]
+  points:
+    - "Es gibt eine Karottensuppe."
+    - "Man braucht zwei Zwiebeln, sechs Karotten und einen Liter Wasser."
+    - "Die Suppe kocht zwanzig Minuten."
+    - "Man soll sie probieren und auf das Salz achten."
+    - "Wenn Kinder keine Karotten mögen, hilft der Nachtisch."
+
+tell:
+  title: "Mein Lieblingsessen"
+  task: "Erzähl, was du gern isst und wie man es macht."
+  voice: malik
+  cues:
+    - { de: "Was isst du gern?", fr: "J'adore …" }
+    - { de: "Was braucht man dafür?", fr: "Il faut du …, de la …, des …" }
+    - { de: "Wie geht es?", fr: "Je coupe …, je mets …" }
+  lines:
+    - { fr: "J'adore la soupe de carottes de ma mère.", de: "Ich liebe die Karottensuppe meiner Mutter." }
+    - { fr: "Il faut des carottes, un oignon et du sel.", de: "Man braucht Karotten, eine Zwiebel und Salz." }
+    - { fr: "Je coupe les carottes et je les mets dans la casserole.", de: "Ich schneide die Karotten und gebe sie in den Topf." }
+    - { fr: "Mon frère en mange toujours trop !", de: "Mein Bruder isst immer zu viel davon!" }
+
+reading:
+  title: "Le gâteau noir"
+  words:
+    - { id: le-four, fr: "le four", de: "der Backofen" }
+    - { id: la-cuillere, fr: "la cuillère", de: "der Löffel" }
+    - { id: la-fourchette, fr: "la fourchette", de: "die Gabel" }
+    - { id: le-citron, fr: "le citron", de: "die Zitrone" }
+    - { id: melanger, fr: "mélanger", de: "mischen" }
+    - { id: bruler, fr: "brûler", de: "brennen, verbrennen" }
+    - { id: la-fumee, fr: "la fumée", de: "der Rauch" }
+    - { id: noir, fr: "noir", de: "schwarz" }
+    - { id: dur, fr: "dur", de: "hart" }
+    - { id: la-poule, fr: "la poule", de: "das Huhn" }
+  lines:
+    - { fr: "Dimanche, Malik a fait un gâteau au citron.", de: "Am Sonntag hat Malik einen Zitronenkuchen gemacht." }
+    - { fr: "Il a mélangé la farine, le sucre et trois œufs avec une cuillère.", de: "Er hat Mehl, Zucker und drei Eier mit einem Löffel gemischt." }
+    - { fr: "Il a mis le gâteau dans le four.", de: "Er hat den Kuchen in den Ofen gestellt." }
+    - { fr: "Puis, il a regardé un film.", de: "Dann hat er einen Film angeschaut." }
+    - { fr: "Après une heure, il a vu de la fumée.", de: "Nach einer Stunde hat er Rauch gesehen." }
+    - { fr: "Oh non ! Il a brûlé !", de: "Oh nein! Er ist verbrannt!", voice: malik }
+    - { fr: "Le gâteau est noir et très dur. Malik a cassé une fourchette.", de: "Der Kuchen ist schwarz und sehr hart. Malik hat eine Gabel kaputt gemacht." }
+    - { fr: "Les poules de Papi goûtent le gâteau, mais elles préfèrent le pain.", de: "Papis Hühner probieren den Kuchen, aber sie mögen lieber Brot." }
+  questions:
+    - q: "Was hat Malik gebacken?"
+      options: [ "Einen Zitronenkuchen", "Ein Brot", "Einen Schokoladenkuchen" ]
+    - q: "Was machte er, während der Kuchen im Ofen war?"
+      options: [ "Er schaute einen Film an.", "Er schlief.", "Er kaufte Eier." ]
+    - q: "Wer hat den Kuchen am Ende probiert?"
+      options: [ "Papis Hühner", "Léa", "Madame Laurent" ]
+
+literal:
+  dialog:
+    - "Hallo! Ich mache eine Suppe. Du mir-hilfst?"
+    - "Ja, ich dir-helfe."
+    - "Super! Wir haben welche Karotten?"
+    - "Ja, wir davon haben fünf."
+    - "Perfekt. Schneide die Zwiebeln, wenn-es dir gefällt."
+    - "Einverstanden. Wo ist das Messer?"
+    - "Auf dem Tisch. Ich, ich tue das Salz in den Topf."
+    - "Achtung, es dort hat zu-viel von Salz!"
+    - "Oh nein! Und Léa kommt-an. Was-ist-es das-man ihr gibt?"
+    - "Man ihr gibt ein großes Glas von-Wasser!"
+    - "Nein, man ihr gibt den Nachtisch zuerst. Das-ist eine gute Idee!"
+  story:
+    - "In Genf, Papi will machen ein Fondue."
+    - "Er hat welchen Käse, aber er nicht-davon hat (nicht) genug."
+    - "Léa, du kannst gehen zum Geschäft?"
+    - "Léa kommt-an mit einer sehr großen Tasche."
+    - "Ich-davon habe drei Kilos!"
+    - "Papi tut all den Käse in den Topf."
+    - "Eine Stunde danach, sie nicht können (nicht) öffnen den Mund."
+    - "Der Hund sie anschaut. Er wartet-auf den Nachtisch."
+  listening:
+    - "Guten-Tag an alle! Heute, wir machen eine Suppe von Karotten."
+    - "Sie haben welche Zwiebeln? Es davon braucht zwei."
+    - "Tun-Sie sechs Karotten und einen Liter von-Wasser in den Topf."
+    - "Warten-Sie zwanzig Minuten."
+    - "Probieren-Sie die Suppe! Es dort hat genug von Salz?"
+    - "Ihre Kinder nicht-mögen (nicht) die Karotten?"
+    - "Also, Sie können ihnen zeigen den Nachtisch!"
+  reading:
+    - "Sonntag, Malik hat gemacht einen Kuchen mit-der Zitrone."
+    - "Er hat gemischt das Mehl, den Zucker und drei Eier mit einem Löffel."
+    - "Er hat gestellt den Kuchen in den Ofen."
+    - "Dann, er hat angeschaut einen Film."
+    - "Nach einer Stunde, er hat gesehen von dem Rauch."
+    - "Oh nein! Er hat gebrannt!"
+    - "Der Kuchen ist schwarz und sehr hart. Malik hat kaputt-gemacht eine Gabel."
+    - "Die Hühner von Papi probieren den Kuchen, aber sie bevorzugen das Brot."

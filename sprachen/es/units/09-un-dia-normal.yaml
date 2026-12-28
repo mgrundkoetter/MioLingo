@@ -1,0 +1,301 @@
+id: un-dia-normal
+title: "Wohnen und Tagesablauf"
+subtitle: "Von deinem Tag und deiner Wohnung erzählen"
+stage: 3
+picture: { es: "Arequipa y el volcán Misti", de: "Arequipa mit dem Vulkan Misti" }
+lessons:
+  - rule:
+      id: stammwechsel
+      title: "Aus o wird ue: duermo, vuelvo"
+      text:
+        - "Manche Verben ändern in der Mitte ihren Vokal, so wie *poder*: aus o wird ue, aus e wird ie. *Dormir*: *duermo*. *Empezar*: *empiezo*."
+        - "Bei „wir“ und „ihr“ bleibt alles wie in der Grundform: *dormimos*, *empezáis*."
+      examples:
+        - { es: "duermo, duermes, duerme", de: "ich schlafe, du schläfst, er schläft" }
+        - { es: "dormimos, dormís, duermen", de: "wir schlafen, ihr schlaft, sie schlafen" }
+        - { es: "empiezo, empiezas, empieza", de: "ich beginne, du beginnst, er beginnt" }
+        - { es: "empezamos, empezáis, empiezan", de: "wir beginnen, ihr beginnt, sie beginnen" }
+      note: "*Jugar* (spielen) macht aus u ein ue: *juego*. Ein Spiel steht mit *a*: *Juego al fútbol.*"
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Beide Verben haben in der Grundform ein o: „dormir“, „volver“. Wo ist es geblieben?"
+      options: [ "Nur bei „wir“ steht noch das o.", "Es ist in beiden Sätzen verschwunden.", "Es steht in beiden Sätzen noch da." ]
+    words:
+      - { id: dormir, es: "dormir", de: "schlafen" }
+      - { id: volver, es: "volver", de: "zurückkommen" }
+      - { id: empezar, es: "empezar", de: "beginnen" }
+      - { id: jugar, es: "jugar", de: "spielen" }
+      - { id: cerrar, es: "cerrar", de: "schließen" }
+    sentences:
+      - { id: s01, es: "Duermo ocho horas.", de: "Ich schlafe acht Stunden.", alt: [ "Yo duermo ocho horas." ], gap: [ "Duermo", "Dormo", "Duerme" ], why: "Aus o wird bei „ich“ ue: *duermo*.", rule: stammwechsel }
+      - { id: s02, es: "¿A qué hora empieza la película?", de: "Um wie viel Uhr beginnt der Film?", alt: [ "¿Cuándo empieza la película?", "¿A qué hora comienza la película?", "¿La película a qué hora empieza?" ], gap: [ "empieza", "empeza", "empiezo" ], why: "Der Film ist ein „er“, und aus e wird ie: *empieza*.", rule: stammwechsel }
+      - { id: s03, es: "Volvemos a casa a las seis.", de: "Wir kommen um sechs Uhr nach Hause zurück.", alt: [ "Volvemos a las seis a casa.", "A las seis volvemos a casa.", "Nosotros volvemos a casa a las seis.", "Nosotras volvemos a casa a las seis.", "Nosotros volvemos a las seis a casa.", "Nosotras volvemos a las seis a casa.", "Nosotros a las seis volvemos a casa.", "Nosotras a las seis volvemos a casa." ], gap: [ "Volvemos", "Vuelvemos", "Vuelven" ], why: "Bei „wir“ bleibt das o: *volvemos*.", rule: stammwechsel }
+      - { id: s04, es: "Los niños juegan en la calle.", de: "Die Kinder spielen auf der Straße.", alt: [ "Los niños están jugando en la calle.", "En la calle juegan los niños." ], gap: [ "juegan", "jugan", "juega" ], why: "Es sind mehrere Kinder, und aus u wird ue: *juegan*.", rule: stammwechsel }
+      - { id: s05, es: "La tienda cierra a las dos.", de: "Das Geschäft schließt um zwei Uhr.", alt: [ "A las dos cierra la tienda." ], gap: [ "cierra", "cerra", "cierras" ], why: "Aus e wird ie: *cierra*.", rule: stammwechsel }
+      - { id: s06, es: "Javier todavía está durmiendo.", de: "Javier schläft noch.", alt: [ "Javier está durmiendo todavía.", "Todavía está durmiendo Javier.", "Javier todavía duerme.", "Javier sigue durmiendo.", "Javier aún está durmiendo." ], gap: [ "está", "es", "ha" ], why: "„Gerade jetzt“ steht mit *estar*.", rule: estar-gerundio }
+  - rule:
+      id: antes-despues
+      title: "Bevor und nachdem: antes de, después de"
+      text:
+        - "*Antes de* heißt „vor“ oder „bevor“, *después de* heißt „nach“ oder „nachdem“."
+        - "Folgt ein Verb, steht es in der Grundform: *antes de comer*, „vor dem Essen“ oder „bevor ich esse“."
+      examples:
+        - { es: "antes de la cena", de: "vor dem Abendessen" }
+        - { es: "después del trabajo", de: "nach der Arbeit" }
+        - { es: "antes de salir", de: "bevor ich hinausgehe" }
+        - { es: "después de comer", de: "nach dem Essen" }
+      note: "*Me*, *te* und *se* hängen dann hinten am Verb: *antes de acostarme*, bevor ich ins Bett gehe."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Welche Form hat das Verb nach „de“?"
+      options: [ "Die Grundform", "Die Form für „ich“", "Die Vergangenheit" ]
+    words:
+      - { id: la-comida, es: "la comida", de: "das Mittagessen, das Essen" }
+      - { id: tomar, es: "tomar", de: "nehmen, trinken" }
+      - { id: vestirse, es: "vestirse", de: "sich anziehen" }
+      - { id: acostarse, es: "acostarse", de: "ins Bett gehen" }
+      - { id: el-periodico, es: "el periódico", de: "die Zeitung" }
+    sentences:
+      - { id: s07, es: "Antes de salir tomo un café.", de: "Bevor ich hinausgehe, trinke ich einen Kaffee.", alt: [ "Tomo un café antes de salir.", "Antes de salir bebo un café.", "Bebo un café antes de salir.", "Antes de salir me tomo un café." ], gap: [ "salir", "salgo", "salido" ], why: "Nach *antes de* steht die Grundform.", rule: antes-despues }
+      - { id: s08, es: "Después de comer leemos el periódico.", de: "Nach dem Essen lesen wir die Zeitung.", alt: [ "Leemos el periódico después de comer.", "Después de la comida leemos el periódico.", "Después de comer nosotros leemos el periódico.", "Leemos el periódico después de la comida." ], gap: [ "Después", "Antes", "Desde" ], why: "„Nach“ heißt *después de*.", rule: antes-despues }
+      - { id: s09, es: "Me ducho antes de la cena.", de: "Ich dusche vor dem Abendessen.", alt: [ "Antes de la cena me ducho.", "Me ducho antes de cenar.", "Antes de cenar me ducho.", "Yo me ducho antes de la cena.", "Yo antes de la cena me ducho.", "Yo me ducho antes de cenar.", "Yo antes de cenar me ducho." ], gap: [ "antes", "después", "hasta" ], why: "„Vor“ heißt *antes de*.", rule: antes-despues }
+      - { id: s10, es: "Me acuesto a las once.", de: "Ich gehe um elf Uhr ins Bett.", alt: [ "A las once me acuesto.", "Me voy a la cama a las once.", "Voy a la cama a las once.", "Yo me acuesto a las once.", "Yo a las once me acuesto.", "Yo me voy a la cama a las once.", "Yo voy a la cama a las once." ], gap: [ "acuesto", "acosto", "acuesta" ], why: "Aus o wird bei „ich“ ue: *me acuesto*.", rule: stammwechsel }
+      - { id: s11, es: "¿Qué haces después del trabajo?", de: "Was machst du nach der Arbeit?", alt: [ "¿Después del trabajo qué haces?", "¿Qué haces tú después del trabajo?", "¿Qué haces después de trabajar?" ], gap: [ "del", "\"de el\"", "\"de la\"" ], why: "Aus *de* und *el* wird *del*.", rule: ortsangaben }
+      - { id: s12, es: "Lucía se viste en el baño.", de: "Lucía zieht sich im Bad an.", alt: [ "Lucía se está vistiendo en el baño." ], gap: [ "se", "me", "le" ], why: "Lucía zieht „sich“ an, also *se*.", rule: reflexiv }
+  - rule:
+      id: todo-cada
+      title: "Jeden Tag: todos los días, cada día"
+      text:
+        - "„Jeden Tag“ sagst du auf zwei Arten: *cada día* oder *todos los días*, wörtlich „alle die Tage“."
+        - "*Todo* passt sich an, danach kommt der Artikel: *toda la casa*, *todas las noches*. *Cada* bleibt immer gleich."
+      examples:
+        - { es: "todo el día", de: "den ganzen Tag" }
+        - { es: "toda la semana", de: "die ganze Woche" }
+        - { es: "todos los sábados", de: "jeden Samstag" }
+        - { es: "cada mañana", de: "jeden Morgen" }
+      note: "Einzahl heißt „ganz“, Mehrzahl heißt „alle“ oder „jeder“: *todo el día* (den ganzen Tag), *todos los días* (jeden Tag)."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "„Todo el día“ und „todos los días“: Was macht die Mehrzahl daraus?"
+      options: [ "Aus „den ganzen Tag“ wird „jeden Tag“.", "Es bedeutet beides dasselbe.", "Aus „heute“ wird „gestern“." ]
+    words:
+      - { id: el-piso, es: "el piso", de: "die Wohnung" }
+      - { id: limpiar, es: "limpiar", de: "putzen" }
+      - { id: la-basura, es: "la basura", de: "der Müll" }
+      - { id: a-veces, es: "a veces", de: "manchmal" }
+      - { id: la-planta, es: "la planta", de: "die Pflanze" }
+    sentences:
+      - { id: s13, es: "Javier duerme todo el día.", de: "Javier schläft den ganzen Tag.", alt: [ "Todo el día duerme Javier.", "Javier está durmiendo todo el día." ], gap: [ "todo", "todos", "cada" ], why: "„Den ganzen Tag“ heißt *todo el día*.", rule: todo-cada }
+      - { id: s14, es: "Carmen limpia el piso todos los sábados.", de: "Carmen putzt jeden Samstag die Wohnung.", alt: [ "Carmen limpia el piso cada sábado.", "Todos los sábados Carmen limpia el piso.", "Cada sábado Carmen limpia el piso.", "Todos los sábados limpia Carmen el piso." ], gap: [ "todos", "todas", "todo" ], why: "*Sábado* ist männlich, und es sind viele, also *todos*.", rule: todo-cada }
+      - { id: s15, es: "Cada mañana tomo un café.", de: "Jeden Morgen trinke ich einen Kaffee.", alt: [ "Tomo un café cada mañana.", "Todas las mañanas tomo un café.", "Tomo un café todas las mañanas.", "Cada mañana bebo un café.", "Cada mañana me tomo un café." ], gap: [ "Cada", "Toda", "Todas" ], why: "Vor *mañana* ohne Artikel steht *cada*.", rule: todo-cada }
+      - { id: s16, es: "A veces cenamos en la terraza.", de: "Manchmal essen wir auf der Terrasse zu Abend.", alt: [ "Cenamos en la terraza a veces.", "Cenamos a veces en la terraza.", "A veces nosotros cenamos en la terraza." ], gap: [ "cenamos", "cenáis", "cenar" ], why: "„Wir“ hat bei -ar die Endung -amos.", rule: verben-ar }
+      - { id: s17, es: "He limpiado todas las habitaciones.", de: "Ich habe alle Zimmer geputzt.", alt: [ "Limpié todas las habitaciones.", "Yo he limpiado todas las habitaciones.", "Yo limpié todas las habitaciones." ], gap: [ "todas", "todos", "cada" ], why: "*Habitaciones* sind weiblich, also *todas*.", rule: todo-cada }
+      - { id: s18, es: "¿Quién ha sacado la basura?", de: "Wer hat den Müll hinausgebracht?", alt: [ "¿Quién ha bajado la basura?", "¿Quién sacó la basura?" ], gap: [ "ha", "han", "has" ], why: "*Quién* ist Einzahl, also *ha*.", rule: perfekt }
+  - rule:
+      id: mio-tuyo
+      title: "Meins und deins: el mío, la tuya"
+      text:
+        - "„Meins“ heißt *el mío* oder *la mía*, „deins“ *el tuyo* oder *la tuya*. Es richtet sich nach dem Ding, nicht nach dem Besitzer."
+        - "„Das gehört mir“ sagst du ohne Artikel: *Es mío.*"
+      examples:
+        - { es: "mi cama y la tuya", de: "mein Bett und deins" }
+        - { es: "Este piso es nuestro.", de: "Diese Wohnung gehört uns." }
+        - { es: "¿Es vuestro?", de: "Gehört das euch?" }
+        - { es: "el suyo, la suya", de: "seins, ihrs, Ihres" }
+      note: "Auch nach einem Wort mit *un* geht das: *un amigo mío*, „ein Freund von mir“."
+    discover:
+      sentences: [ s20, s21 ]
+      q: "„El mío“ und „la mía“: Was entscheidet über -o oder -a?"
+      options: [ "Das Ding, das man besitzt", "Der Mann oder die Frau, der es gehört", "Die Größe" ]
+    words:
+      - { id: el-sofa, es: "el sofá", de: "das Sofa" }
+      - { id: el-armario, es: "el armario", de: "der Schrank" }
+      - { id: la-almohada, es: "la almohada", de: "das Kopfkissen" }
+      - { id: el-espejo, es: "el espejo", de: "der Spiegel" }
+      - { id: comodo, es: "cómodo", de: "bequem" }
+    sentences:
+      - { id: s19, es: "¿De quién es esta almohada?", de: "Wem gehört dieses Kopfkissen?", alt: [ "¿Esta almohada de quién es?" ], gap: [ "esta", "este", "estas" ], why: "*Almohada* ist weiblich, also *esta*.", rule: este-ese }
+      - { id: s20, es: "Tu piso es más grande que el mío.", de: "Deine Wohnung ist größer als meine.", gap: [ "mío", "mía", "mi" ], why: "*Piso* ist männlich, also *el mío*.", rule: mio-tuyo }
+      - { id: s21, es: "Esta habitación es la mía.", de: "Dieses Zimmer ist meins.", alt: [ "Esta es mi habitación.", "Esta habitación es mía." ], gap: [ "mía", "mío", "mi" ], why: "*Habitación* ist weiblich, also *la mía*.", rule: mio-tuyo }
+      - { id: s22, es: "El sofá es más cómodo que la silla.", de: "Das Sofa ist bequemer als der Stuhl.", gap: [ "cómodo", "cómoda", "cómodos" ], why: "*Sofá* ist männlich, auch mit -á am Ende.", rule: adjektive }
+      - { id: s23, es: "¿Este armario es tuyo?", de: "Gehört dieser Schrank dir?", alt: [ "¿Es tuyo este armario?", "¿Este armario es el tuyo?", "¿Es este tu armario?" ], gap: [ "tuyo", "tuya", "tu" ], why: "„Deins“ heißt bei *armario* *tuyo*.", rule: mio-tuyo }
+      - { id: s24, es: "Un amigo mío vive en Arequipa.", de: "Ein Freund von mir wohnt in Arequipa.", alt: [ "En Arequipa vive un amigo mío.", "Uno de mis amigos vive en Arequipa." ], gap: [ "mío", "mi", "mía" ], why: "„Von mir“ heißt nach *un amigo* einfach *mío*.", rule: mio-tuyo }
+  - rule:
+      id: volver-a
+      title: "Schon wieder: volver a"
+      text:
+        - "„Etwas noch einmal tun“ heißt *volver a* und die Grundform: *Vuelvo a leer el libro*, „ich lese das Buch noch einmal“."
+        - "Das ist oft kürzer als *otra vez*. Beides ist richtig."
+      examples:
+        - { es: "Vuelvo a empezar.", de: "Ich fange noch einmal an." }
+        - { es: "¿Vuelves a salir?", de: "Gehst du noch einmal hinaus?" }
+        - { es: "Ha vuelto a llover.", de: "Es hat wieder geregnet." }
+      note: "Das Partizip von *volver* heißt *vuelto*, nicht „volvido“."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Was drückt „volver a“ hier aus?"
+      options: [ "Dass etwas noch einmal passiert", "Dass jemand nach Hause kommt", "Dass etwas gerade zu Ende ist" ]
+    words:
+      - { id: apagar, es: "apagar", de: "ausschalten" }
+      - { id: encender, es: "encender", de: "einschalten, anzünden" }
+      - { id: la-luz, es: "la luz", de: "das Licht" }
+      - { id: la-lavadora, es: "la lavadora", de: "die Waschmaschine" }
+      - { id: el-ascensor, es: "el ascensor", de: "der Aufzug" }
+    sentences:
+      - { id: s25, es: "Vuelvo a llamar mañana.", de: "Ich rufe morgen noch einmal an.", alt: [ "Mañana vuelvo a llamar.", "Llamo otra vez mañana.", "Mañana llamo otra vez.", "Yo vuelvo a llamar mañana.", "Yo mañana vuelvo a llamar.", "Yo llamo otra vez mañana.", "Yo mañana llamo otra vez." ], gap: [ "llamar", "llamo", "llamado" ], why: "Nach *volver a* steht die Grundform.", rule: volver-a }
+      - { id: s26, es: "El ascensor ha vuelto a parar.", de: "Der Aufzug ist schon wieder stehen geblieben.", alt: [ "El ascensor se ha vuelto a parar.", "El ascensor ha parado otra vez.", "El ascensor se ha parado otra vez.", "El ascensor ha vuelto a pararse." ], gap: [ "vuelto", "volvido", "volver" ], why: "Das Partizip von *volver* heißt *vuelto*.", rule: volver-a }
+      - { id: s27, es: "¿Puedes apagar la luz?", de: "Kannst du das Licht ausschalten?", alt: [ "¿Puedes apagar la luz, por favor?", "¿Tú puedes apagar la luz?", "¿Tú puedes apagar la luz, por favor?" ], gap: [ "apagar", "apagas", "apaga" ], why: "Nach *puedes* steht die Grundform.", rule: poder }
+      - { id: s28, es: "Enciendo la lavadora antes de salir.", de: "Ich schalte die Waschmaschine ein, bevor ich hinausgehe.", alt: [ "Antes de salir enciendo la lavadora.", "Pongo la lavadora antes de salir.", "Antes de salir pongo la lavadora.", "Yo enciendo la lavadora antes de salir.", "Yo antes de salir enciendo la lavadora.", "Yo pongo la lavadora antes de salir.", "Yo antes de salir pongo la lavadora." ], gap: [ "Enciendo", "Encendo", "Enciende" ], why: "Aus e wird bei „ich“ ie: *enciendo*.", rule: stammwechsel }
+      - { id: s29, es: "Los vecinos vuelven a cantar.", de: "Die Nachbarn singen schon wieder.", alt: [ "Los vecinos cantan otra vez.", "Los vecinos están cantando otra vez.", "Los vecinos ya vuelven a cantar." ], gap: [ "a", "de", "que" ], why: "„Noch einmal tun“ heißt *volver a*.", rule: volver-a }
+      - { id: s30, es: "La luz de la cocina está encendida.", de: "Das Licht in der Küche ist an.", alt: [ "La luz de la cocina está puesta.", "En la cocina está encendida la luz." ], gap: [ "está", "es", "ha" ], why: "An oder aus ist ein Zustand, also *estar*.", rule: ser-estar }
+
+dialog:
+  title: "Ein Zimmer in Arequipa"
+  setting: "Javier hat in Arequipa eine Wohnung gemietet. Du ziehst für eine Woche bei ihm ein."
+  partner: javier
+  turns:
+    - { es: "¡Bienvenido a casa! Esta habitación es la tuya.", de: "Willkommen zu Hause! Dieses Zimmer ist deins." }
+    - options: [ "¡Qué bien! ¿Y cuál es la tuya?", "¡Qué bien! ¿Y cuál es el tuyo?", "¡Qué bien! ¿Y cuál es la mía?" ]
+      de: "Wie schön! Und welches ist deins?"
+      why: "*Habitación* ist weiblich, also *la tuya*."
+    - { es: "La pequeña, al lado de la cocina. ¿A qué hora te levantas?", de: "Das kleine, neben der Küche. Um wie viel Uhr stehst du auf?" }
+    - options: [ "Todos los días a las siete.", "Todo el día a las siete.", "Cada los días a las siete." ]
+      de: "Jeden Tag um sieben."
+      why: "„Jeden Tag“ heißt *todos los días*."
+    - { es: "¿A las siete? Yo duermo hasta las diez.", de: "Um sieben? Ich schlafe bis zehn." }
+    - options: [ "¿Y a qué hora empiezas a trabajar?", "¿Y a qué hora empezas a trabajar?", "¿Y a qué hora empieza a llover?" ]
+      de: "Und um wie viel Uhr fängst du an zu arbeiten?"
+      why: "Aus e wird ie: *empiezas*."
+    - { es: "Después de comer. Y antes de comer tomo tres cafés.", de: "Nach dem Essen. Und vor dem Essen trinke ich drei Kaffee." }
+    - options: [ "¿Quién limpia el piso?", "¿Quién limpia el desierto?", "¿Quién limpio el piso?" ]
+      de: "Wer putzt die Wohnung?"
+      why: "*Quién* steht mit der Form von „er“: *limpia*."
+    - { es: "Buena pregunta. Hay un plan en la nevera.", de: "Gute Frage. Am Kühlschrank hängt ein Plan." }
+    - options: [ "Javier, aquí solo está mi nombre.", "Javier, aquí solo es mi nombre.", "Javier, aquí solo está tu nombre." ]
+      de: "Javier, hier steht nur mein Name."
+      why: "Du sprichst von dir, also *mi*, und wo etwas steht, sagt *estar*."
+    - { es: "¿De verdad? Entonces ya está todo perfecto.", de: "Wirklich? Dann ist ja alles perfekt." }
+
+story:
+  title: "Una noche sin luz"
+  lines:
+    - { es: "Todas las noches Carmen lee antes de dormir.", de: "Jeden Abend liest Carmen vor dem Schlafen." }
+    - { es: "Hoy la luz se ha apagado en todo el piso.", de: "Heute ist in der ganzen Wohnung das Licht ausgegangen." }
+    - { es: "¡Lucía! ¿Has apagado la luz?", de: "Lucía! Hast du das Licht ausgemacht?", voice: carmen }
+    - { es: "No, abuela. Toda la calle está oscura.", de: "Nein, Oma. Die ganze Straße ist dunkel.", voice: lucia }
+    - { es: "Los vecinos salen a la escalera con sus móviles.", de: "Die Nachbarn kommen mit ihren Handys ins Treppenhaus." }
+    - { es: "Una señora trae pan y un señor empieza a cantar.", de: "Eine Dame bringt Brot mit, und ein Herr fängt an zu singen." }
+    - { es: "A las once vuelve la luz, pero nadie vuelve a casa.", de: "Um elf kommt das Licht zurück, aber niemand geht nach Hause." }
+    - { es: "¡Por favor, apagad la luz otra vez!", de: "Bitte macht das Licht wieder aus!", voice: carmen }
+  questions:
+    - { q: "Was macht Carmen jeden Abend?", options: [ "Sie liest.", "Sie singt.", "Sie telefoniert." ] }
+    - { q: "Wo treffen sich die Nachbarn?", options: [ "Im Treppenhaus", "Im Garten", "In der Bar" ] }
+    - { q: "Was will Carmen am Ende?", options: [ "Dass das Licht wieder ausgeht", "Dass alle nach Hause gehen", "Dass Lucía Brot kauft" ] }
+
+listening:
+  title: "Mateos Tag"
+  setting: "Mateo arbeitet einen Monat in Arequipa und erzählt dir in einer Sprachnachricht von seinem Alltag."
+  figure: mateo
+  lines:
+    - { es: "¡Hola! Vivo en un piso pequeño con un amigo mío.", de: "Hallo! Ich wohne mit einem Freund von mir in einer kleinen Wohnung.", voice: mateo }
+    - { es: "Me levanto cada día a las seis y me ducho.", de: "Ich stehe jeden Tag um sechs auf und dusche.", voice: mateo }
+    - { es: "Antes de salir tomo un café y leo el periódico.", de: "Bevor ich gehe, trinke ich einen Kaffee und lese die Zeitung.", voice: mateo }
+    - { es: "Empiezo a trabajar a las ocho y vuelvo a las cinco.", de: "Ich fange um acht an zu arbeiten und komme um fünf zurück.", voice: mateo }
+    - { es: "El ascensor no funciona, y vivimos en el quinto piso.", de: "Der Aufzug funktioniert nicht, und wir wohnen im fünften Stock.", voice: mateo }
+    - { es: "A veces juego al fútbol con los vecinos.", de: "Manchmal spiele ich mit den Nachbarn Fußball.", voice: mateo }
+    - { es: "Me acuesto a las once y duermo muy bien.", de: "Um elf gehe ich ins Bett und schlafe sehr gut.", voice: mateo }
+  gist: { q: "Was beschreibt Mateo?", options: [ "Einen normalen Tag", "Seinen letzten Urlaub", "Eine neue Wohnung, die er sucht" ] }
+  details:
+    - { q: "Was macht er vor der Arbeit?", options: [ "Er liest die Zeitung.", "Er spielt Fußball.", "Er putzt." ] }
+    - { q: "Was funktioniert nicht?", options: [ "Der Aufzug", "Die Waschmaschine", "Das Licht" ] }
+    - { q: "Wann kommt er von der Arbeit zurück?", options: [ "Um fünf", "Um acht", "Um elf" ] }
+  points:
+    - "Mateo wohnt mit einem Freund in einer kleinen Wohnung."
+    - "Er steht um sechs auf, duscht und trinkt Kaffee."
+    - "Er arbeitet von acht bis fünf."
+    - "Der Aufzug ist kaputt, und er wohnt im fünften Stock."
+    - "Manchmal spielt er mit den Nachbarn Fußball."
+
+tell:
+  title: "Ein ganz normaler Tag"
+  task: "Erzähl, wie dein Tag abläuft, vom Aufstehen bis zum Schlafengehen."
+  voice: javier
+  cues:
+    - { de: "Wann stehst du auf?", es: "Me levanto a las …" }
+    - { de: "Was machst du vor und nach der Arbeit?", es: "Antes de …, después de …" }
+    - { de: "Was machst du jeden Tag oder manchmal?", es: "Todos los días …, a veces …" }
+  lines:
+    - { es: "Todos los días me levanto tarde y tomo dos cafés.", de: "Jeden Tag stehe ich spät auf und trinke zwei Kaffee." }
+    - { es: "Después de comer empiezo a trabajar y vuelvo a casa a las nueve.", de: "Nach dem Essen fange ich an zu arbeiten und komme um neun nach Hause." }
+    - { es: "Antes de dormir leo un poco o hablo con mi hermano.", de: "Vor dem Schlafen lese ich ein bisschen oder spreche mit meinem Bruder." }
+
+reading:
+  title: "La casa del volcán"
+  words:
+    - { id: el-volcan, es: "el volcán", de: "der Vulkan" }
+    - { id: el-convento, es: "el convento", de: "das Kloster" }
+    - { id: blanco, es: "blanco", de: "weiß" }
+    - { id: el-balcon, es: "el balcón", de: "der Balkon" }
+    - { id: la-alfombra, es: "la alfombra", de: "der Teppich" }
+    - { id: el-dibujo, es: "el dibujo", de: "die Zeichnung" }
+    - { id: tocar, es: "tocar", de: "berühren, spielen (Instrument)" }
+    - { id: el-humo, es: "el humo", de: "der Rauch" }
+    - { id: el-fantasma, es: "el fantasma", de: "das Gespenst" }
+    - { id: el-timbre, es: "el timbre", de: "die Klingel" }
+  lines:
+    - { es: "Lucía vive este mes en una casa vieja y blanca.", de: "Lucía wohnt diesen Monat in einem alten weißen Haus." }
+    - { es: "Desde el balcón se ven un convento y el volcán.", de: "Vom Balkon sieht man ein Kloster und den Vulkan." }
+    - { es: "En la pared hay un dibujo de un hombre triste.", de: "An der Wand hängt eine Zeichnung von einem traurigen Mann." }
+    - { es: "Todas las noches, a las doce, alguien toca el timbre.", de: "Jede Nacht um zwölf klingelt jemand." }
+    - { es: "Lucía abre la puerta, pero no hay nadie.", de: "Lucía öffnet die Tür, aber da ist niemand." }
+    - { es: "Mateo, ¡hay un fantasma! Es como humo blanco.", de: "Mateo, da ist ein Gespenst! Es ist wie weißer Rauch.", voice: lucia }
+    - { es: "Hoy Mateo se ha quedado con ella hasta las doce.", de: "Heute ist Mateo bis zwölf bei ihr geblieben." }
+    - { es: "El timbre vuelve a sonar. Mateo mira debajo de la alfombra.", de: "Es klingelt wieder. Mateo schaut unter den Teppich." }
+    - { es: "Allí está el cable, y el gato duerme encima.", de: "Dort liegt das Kabel, und die Katze schläft darauf." }
+    - { es: "Tu fantasma tiene cuatro patas. No es humo, ¡es pelo!", de: "Dein Gespenst hat vier Pfoten. Das ist kein Rauch, das ist Fell!", voice: mateo }
+  questions:
+    - { q: "Was sieht man vom Balkon?", options: [ "Ein Kloster und den Vulkan", "Das Meer", "Einen Markt" ] }
+    - { q: "Was passiert jede Nacht um zwölf?", options: [ "Es klingelt.", "Das Licht geht aus.", "Jemand singt." ] }
+    - { q: "Wer ist das Gespenst?", options: [ "Die Katze", "Mateo", "Ein Nachbar" ] }
+
+literal:
+  dialog:
+    - "Willkommen zu Haus! Dieses Zimmer ist das deine."
+    - "Wie gut! Und welches ist das deine?"
+    - "Das kleine, an-der Seite von der Küche. Um welche Stunde dich erhebst?"
+    - "Alle die Tage um die sieben."
+    - "Um die sieben? Ich schlafe bis die zehn."
+    - "Und um welche Stunde beginnst zu arbeiten?"
+    - "Nach zu essen. Und vor zu essen ich-trinke drei Kaffees."
+    - "Wer putzt die Wohnung?"
+    - "Gute Frage. Es-gibt einen Plan an dem Kühlschrank."
+    - "Javier, hier nur ist mein Name."
+    - "Von Wahrheit? Dann schon ist alles perfekt."
+  story:
+    - "Alle die Nächte Carmen liest vor zu schlafen."
+    - "Heute das Licht sich hat ausgeschaltet in ganzer der Wohnung."
+    - "Lucía! Hast ausgeschaltet das Licht?"
+    - "Nein, Oma. Ganze die Straße ist dunkel."
+    - "Die Nachbarn kommen-heraus zu der Treppe mit ihren Handys."
+    - "Eine Dame bringt Brot und ein Herr beginnt zu singen."
+    - "Um die elf kommt-zurück das Licht, aber niemand kommt-zurück zu Haus."
+    - "Für Gefallen, schaltet-aus das Licht anderes Mal!"
+  listening:
+    - "Hallo! Ich-wohne in einer Wohnung klein mit einem Freund mein."
+    - "Mich ich-erhebe jeden Tag um die sechs und mich ich-dusche."
+    - "Vor zu hinausgehen ich-trinke einen Kaffee und ich-lese die Zeitung."
+    - "Ich-beginne zu arbeiten um die acht und ich-komme-zurück um die fünf."
+    - "Der Aufzug nicht funktioniert, und wir-wohnen in dem fünften Stock."
+    - "An Malen ich-spiele zu-dem Fußball mit den Nachbarn."
+    - "Mich ich-lege-hin um die elf und ich-schlafe sehr gut."
+  reading:
+    - "Lucía wohnt diesen Monat in einem Haus alt und weiß."
+    - "Von dem Balkon man sehen ein Kloster und den Vulkan."
+    - "An der Wand es-gibt eine Zeichnung von einem Mann traurig."
+    - "Alle die Nächte, um die zwölf, jemand berührt die Klingel."
+    - "Lucía öffnet die Tür, aber nicht es-gibt niemanden."
+    - "Mateo, es-gibt ein Gespenst! Es-ist wie Rauch weiß."
+    - "Heute Mateo sich hat geblieben mit ihr bis die zwölf."
+    - "Die Klingel kehrt-zurück zu klingen. Mateo schaut unter von dem Teppich."
+    - "Dort ist das Kabel, und die Katze schläft darauf."
+    - "Dein Gespenst hat vier Pfoten. Nicht es-ist Rauch, es-ist Haar!"

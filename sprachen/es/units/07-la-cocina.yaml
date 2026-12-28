@@ -1,0 +1,305 @@
+id: la-cocina
+title: "Essen und Kochen"
+subtitle: "Vom Kochen erzählen, Rezepte verstehen und Tipps geben"
+stage: 3
+picture: { es: "La costa de Lima", de: "Die Steilküste von Lima" }
+lessons:
+  - rule:
+      id: perfekt
+      title: "Heute passiert: he comprado"
+      text:
+        - "Was heute oder gerade eben passiert ist, sagst du mit *haber* und dem Partizip: *he comprado*, „ich habe gekauft“."
+        - "Das Partizip endet bei -ar auf *-ado*, bei -er und -ir auf *-ido*. Es bleibt immer gleich, egal wer etwas getan hat."
+      examples:
+        - { es: "he comprado", de: "ich habe gekauft" }
+        - { es: "has comido", de: "du hast gegessen" }
+        - { es: "ha vivido", de: "er hat gelebt, sie hat gelebt" }
+        - { es: "hemos hablado", de: "wir haben gesprochen" }
+        - { es: "habéis bebido", de: "ihr habt getrunken" }
+        - { es: "han salido", de: "sie sind hinausgegangen" }
+      note: "Im Spanischen steht immer *haber*, auch wo wir „sein“ sagen. Die beiden Wörter bleiben zusammen: *No he comido.*"
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Im Deutschen steht einmal „habe“, einmal „ist“. Was macht das Spanische?"
+      options: [ "Es nimmt beide Male dasselbe Verb, „haber“.", "Es unterscheidet genauso wie wir.", "Es lässt das erste Verb weg." ]
+    words:
+      - { id: el-limon, es: "el limón", de: "die Zitrone" }
+      - { id: el-arroz, es: "el arroz", de: "der Reis" }
+      - { id: probar, es: "probar", de: "probieren" }
+      - { id: el-curso, es: "el curso", de: "der Kurs" }
+      - { id: el-restaurante, es: "el restaurante", de: "das Restaurant" }
+    sentences:
+      - { id: s01, es: "Hoy he comprado arroz.", de: "Heute habe ich Reis gekauft.", alt: [ "He comprado arroz hoy.", "Hoy yo he comprado arroz.", "Hoy compré arroz.", "Yo hoy he comprado arroz.", "Yo he comprado arroz hoy.", "Yo hoy yo he comprado arroz.", "Yo hoy compré arroz." ], gap: [ "comprado", "comprar", "compro" ], why: "Nach *he* steht das Partizip. Bei -ar endet es auf *-ado*.", rule: perfekt }
+      - { id: s02, es: "¿Has probado el pescado?", de: "Hast du den Fisch probiert?", alt: [ "¿Probaste el pescado?", "¿Tú has probado el pescado?", "¿Tú probaste el pescado?" ], gap: [ "Has", "Ha", "He" ], why: "„Du hast“ heißt hier *has*.", rule: perfekt }
+      - { id: s03, es: "Mateo ha salido del restaurante.", de: "Mateo ist aus dem Restaurant gegangen.", alt: [ "Mateo salió del restaurante.", "Mateo se ha ido del restaurante." ], gap: [ "ha", "es", "está" ], why: "Auch bei „ist gegangen“ steht im Spanischen *haber*.", rule: perfekt }
+      - { id: s04, es: "Hemos comido demasiado.", de: "Wir haben zu viel gegessen.", alt: [ "Comimos demasiado.", "Nosotros hemos comido demasiado.", "Nosotras hemos comido demasiado.", "Nosotros comimos demasiado.", "Nosotras comimos demasiado." ], gap: [ "comido", "comida", "comidos" ], why: "Das Partizip bleibt immer gleich, hier *comido*.", rule: perfekt }
+      - { id: s05, es: "El curso ha sido muy bonito.", de: "Der Kurs ist sehr schön gewesen.", alt: [ "El curso fue muy bonito.", "El curso ha estado muy bien." ], gap: [ "ha", "he", "han" ], why: "Der Kurs ist ein „er“, also *ha*.", rule: perfekt }
+      - { id: s06, es: "Necesito un limón para el arroz.", de: "Ich brauche eine Zitrone für den Reis.", alt: [ "Para el arroz necesito un limón.", "Yo necesito un limón para el arroz.", "Yo para el arroz necesito un limón." ], gap: [ "para", "por", "con" ], why: "Du sagst, wozu du die Zitrone brauchst, also *para*.", rule: por-para }
+  - rule:
+      id: perfekt-unregelmaessig
+      title: "Kurze Formen: hecho, visto, puesto"
+      text:
+        - "Einige häufige Verben haben ein eigenes Partizip, zum Beispiel *hacer*: *hecho*."
+        - "Die meisten davon enden auf *-to*: *visto*, *puesto*, *escrito*, *abierto*, *roto*."
+      examples:
+        - { es: "hacer: he hecho", de: "ich habe gemacht" }
+        - { es: "decir: he dicho", de: "ich habe gesagt" }
+        - { es: "ver: he visto", de: "ich habe gesehen" }
+        - { es: "poner: he puesto", de: "ich habe gestellt, gelegt" }
+        - { es: "abrir: he abierto", de: "ich habe geöffnet" }
+        - { es: "escribir: he escrito", de: "ich habe geschrieben" }
+      note: "*Roto* gehört zu *romper* und heißt auch „kaputt“: *El vaso está roto.*"
+    discover:
+      sentences: [ s07, s09 ]
+      q: "„Hecho“ kommt von „hacer“, „roto“ von „romper“. Was ist anders als bei „comprado“?"
+      options: [ "Die Formen enden nicht auf -ado oder -ido.", "Sie stehen ohne „he“ oder „ha“.", "Sie haben immer einen Akzent." ]
+    words:
+      - { id: poner, es: "poner", de: "stellen, legen" }
+      - { id: decir, es: "decir", de: "sagen" }
+      - { id: romper, es: "romper", de: "kaputt machen" }
+      - { id: la-sarten, es: "la sartén", de: "die Pfanne" }
+      - { id: el-horno, es: "el horno", de: "der Ofen" }
+    sentences:
+      - { id: s07, es: "¿Qué has hecho hoy?", de: "Was hast du heute gemacht?", alt: [ "¿Hoy qué has hecho?", "¿Qué hiciste hoy?", "¿Qué has hecho tú hoy?" ], gap: [ "hecho", "hacido", "haces" ], why: "Das Partizip von *hacer* ist unregelmäßig: *hecho*.", rule: perfekt-unregelmaessig }
+      - { id: s08, es: "He puesto la carne en el horno.", de: "Ich habe das Fleisch in den Ofen gestellt.", alt: [ "He metido la carne en el horno.", "Puse la carne en el horno.", "Yo he puesto la carne en el horno.", "Yo he metido la carne en el horno.", "Yo puse la carne en el horno." ], gap: [ "puesto", "ponido", "pongo" ], why: "Das Partizip von *poner* heißt *puesto*.", rule: perfekt-unregelmaessig }
+      - { id: s09, es: "Javier ha roto dos platos.", de: "Javier hat zwei Teller kaputt gemacht.", alt: [ "Javier rompió dos platos." ], gap: [ "roto", "rota", "rotos" ], why: "Nach *ha* bleibt das Partizip immer gleich, auch bei zwei Tellern.", rule: perfekt-unregelmaessig }
+      - { id: s10, es: "¿Habéis visto la sartén?", de: "Habt ihr die Pfanne gesehen?", alt: [ "¿Visteis la sartén?", "¿Vosotros habéis visto la sartén?", "¿Vosotras habéis visto la sartén?", "¿Vosotros visteis la sartén?", "¿Vosotras visteis la sartén?" ], gap: [ "visto", "vido", "vistos" ], why: "Das Partizip von *ver* heißt *visto*.", rule: perfekt-unregelmaessig }
+      - { id: s11, es: "Carmen no ha dicho nada.", de: "Carmen hat nichts gesagt.", alt: [ "Carmen no dijo nada." ], gap: [ "nada", "nadie", "nunca" ], why: "„Nichts“ heißt *no … nada*.", rule: nada-nunca }
+      - { id: s12, es: "Hemos abierto la ventana de la cocina.", de: "Wir haben das Küchenfenster geöffnet.", alt: [ "Abrimos la ventana de la cocina.", "Nosotros hemos abierto la ventana de la cocina.", "Nosotras hemos abierto la ventana de la cocina.", "Nosotros abrimos la ventana de la cocina.", "Nosotras abrimos la ventana de la cocina." ], gap: [ "abierto", "abrido", "abrir" ], why: "Das Partizip von *abrir* heißt *abierto*.", rule: perfekt-unregelmaessig }
+  - rule:
+      id: ya-todavia
+      title: "Schon und noch nicht: ya, todavía no"
+      text:
+        - "*Ya* heißt „schon“: *Ya he comido.* In einer Frage klingt es wie „schon einmal“ oder „schon fertig“."
+        - "„Noch nicht“ heißt *todavía no*. Beide Wörter stehen vor *haber* oder ganz am Ende, aber nie zwischen den beiden Verben."
+      examples:
+        - { es: "Ya he comido.", de: "Ich habe schon gegessen." }
+        - { es: "Todavía no he comido.", de: "Ich habe noch nicht gegessen." }
+        - { es: "¿Ya has pagado?", de: "Hast du schon bezahlt?" }
+      note: "*Ya no* heißt „nicht mehr“: *Ya no trabajo aquí.* Genau wie „noch nicht“ sagt man auch *aún no*."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Wo steht im Spanischen das „schon“ oder „noch nicht“?"
+      options: [ "Vor „ha“ und „he“", "Zwischen den beiden Verben", "Immer am Ende" ]
+    words:
+      - { id: listo, es: "listo", de: "fertig, bereit" }
+      - { id: el-ajo, es: "el ajo", de: "der Knoblauch" }
+      - { id: lavar, es: "lavar", de: "waschen" }
+      - { id: desayunar, es: "desayunar", de: "frühstücken" }
+      - { id: el-postre, es: "el postre", de: "der Nachtisch" }
+    sentences:
+      - { id: s13, es: "Ya he desayunado.", de: "Ich habe schon gefrühstückt.", alt: [ "He desayunado ya.", "Ya desayuné.", "Yo ya he desayunado.", "Yo he desayunado ya.", "Yo ya desayuné." ], gap: [ "Ya", "Todavía", "Nunca" ], why: "„Schon“ heißt *ya*.", rule: ya-todavia }
+      - { id: s14, es: "Lucía todavía no ha lavado los platos.", de: "Lucía hat die Teller noch nicht gewaschen.", alt: [ "Lucía aún no ha lavado los platos.", "Todavía no ha lavado los platos Lucía.", "Lucía no ha lavado los platos todavía.", "Lucía no ha lavado todavía los platos.", "Todavía Lucía no ha lavado los platos." ], gap: [ "todavía", "ya", "nada" ], why: "„Noch nicht“ heißt *todavía no*.", rule: ya-todavia }
+      - { id: s15, es: "¿Ya habéis comido el postre?", de: "Habt ihr den Nachtisch schon gegessen?", alt: [ "¿Habéis comido ya el postre?", "¿Habéis comido el postre ya?", "¿Os habéis comido ya el postre?" ], gap: [ "comido", "coméis", "comer" ], why: "Nach *habéis* steht das Partizip.", rule: perfekt }
+      - { id: s16, es: "La cena ya está lista.", de: "Das Abendessen ist schon fertig.", alt: [ "La cena está lista ya.", "Ya está lista la cena.", "La cena está ya lista." ], gap: [ "lista", "listo", "listas" ], why: "*Cena* ist weiblich, also *lista*.", rule: adjektive }
+      - { id: s17, es: "Todavía no hemos cortado el ajo.", de: "Wir haben den Knoblauch noch nicht geschnitten.", alt: [ "Aún no hemos cortado el ajo.", "No hemos cortado el ajo todavía.", "No hemos cortado todavía el ajo.", "Nosotros todavía no hemos cortado el ajo.", "Nosotras todavía no hemos cortado el ajo.", "Nosotros aún no hemos cortado el ajo.", "Nosotras aún no hemos cortado el ajo.", "Nosotros no hemos cortado el ajo todavía.", "Nosotras no hemos cortado el ajo todavía.", "Nosotros no hemos cortado todavía el ajo.", "Nosotras no hemos cortado todavía el ajo." ], gap: [ "hemos", "somos", "tenemos" ], why: "„Wir haben“ in der Vergangenheit heißt *hemos*, nicht *tenemos*.", rule: perfekt }
+      - { id: s18, es: "Mateo ya no trabaja en ese bar.", de: "Mateo arbeitet nicht mehr in der Bar da.", alt: [ "Mateo no trabaja ya en ese bar.", "Mateo ya no trabaja en aquel bar." ], gap: [ "ya", "todavía", "nunca" ], why: "„Nicht mehr“ heißt *ya no*.", rule: ya-todavia }
+  - rule:
+      id: le-les
+      title: "Ihm, ihr, ihnen: le, les"
+      text:
+        - "*Le* heißt „ihm“ und „ihr“, *les* heißt „ihnen“. Beide stehen vor dem Verb: *Le doy el libro.*"
+        - "Nennst du die Person mit Namen, bleibt *le* trotzdem stehen: *Le doy el libro a Lucía.*"
+      examples:
+        - { es: "Le escribo.", de: "Ich schreibe ihm. Ich schreibe ihr." }
+        - { es: "Les escribo.", de: "Ich schreibe ihnen." }
+        - { es: "Le doy pan al perro.", de: "Ich gebe dem Hund Brot." }
+        - { es: "Voy a escribirle.", de: "Ich werde ihm schreiben." }
+      note: "*Dar* (geben) geht so: *doy, das, da, damos, dais, dan*. *Le* und *la* sind verschieden: *La veo* (ich sehe sie), *Le doy algo* (ich gebe ihr etwas)."
+    discover:
+      sentences: [ s19, s21 ]
+      q: "Carmen und die Freunde werden genannt. Trotzdem steht noch ein kleines Wort vor dem Verb. Wonach richtet es sich?"
+      options: [ "Danach, ob es eine Person ist oder mehrere", "Danach, ob es ein Mann oder eine Frau ist", "Danach, was man gibt" ]
+    words:
+      - { id: dar, es: "dar", de: "geben" }
+      - { id: explicar, es: "explicar", de: "erklären" }
+      - { id: preguntar, es: "preguntar", de: "fragen" }
+      - { id: el-consejo, es: "el consejo", de: "der Rat, der Tipp" }
+      - { id: el-cuchillo, es: "el cuchillo", de: "das Messer" }
+    sentences:
+      - { id: s19, es: "Le doy el cuchillo a Carmen.", de: "Ich gebe Carmen das Messer.", alt: [ "Le doy a Carmen el cuchillo.", "A Carmen le doy el cuchillo.", "Yo le doy el cuchillo a Carmen.", "Yo le doy a Carmen el cuchillo.", "Yo a Carmen le doy el cuchillo." ], gap: [ "Le", "La", "Les" ], why: "Carmen ist eine Person, und du gibst ihr etwas, also *le*.", rule: le-les }
+      - { id: s20, es: "¿Le has preguntado al camarero?", de: "Hast du den Kellner gefragt?", alt: [ "¿Has preguntado al camarero?", "¿Le preguntaste al camarero?" ], gap: [ "Le", "Les", "Lo" ], why: "*Preguntar* steht mit „ihm“, also *le*.", rule: le-les }
+      - { id: s21, es: "Mateo les explica la receta a sus amigos.", de: "Mateo erklärt seinen Freunden das Rezept.", alt: [ "Mateo les explica a sus amigos la receta.", "Mateo explica la receta a sus amigos.", "A sus amigos Mateo les explica la receta.", "Mateo le explica la receta a sus amigos." ], gap: [ "les", "los", "se" ], why: "Es sind mehrere Freunde, und er erklärt „ihnen“ etwas, also *les*.", rule: le-les }
+      - { id: s22, es: "Le he dado un consejo.", de: "Ich habe ihm einen Rat gegeben.", alt: [ "Le di un consejo.", "Le he dado un consejo a él.", "Yo le he dado un consejo.", "Yo le di un consejo.", "Yo le he dado un consejo a él." ], gap: [ "dado", "da", "doy" ], why: "Nach *he* steht das Partizip: *dado*.", rule: perfekt }
+      - { id: s23, es: "Mi abuela me ha dado su receta.", de: "Meine Großmutter hat mir ihr Rezept gegeben.", alt: [ "Mi abuela me dio su receta.", "Me ha dado su receta mi abuela." ], gap: [ "ha", "he", "has" ], why: "Die Großmutter ist eine „sie“, also *ha*.", rule: perfekt }
+      - { id: s24, es: "¿Este cuchillo? Lo necesito.", de: "Dieses Messer? Ich brauche es.", alt: [ "¿Este cuchillo? Yo lo necesito." ], gap: [ "Lo", "Le", "La" ], why: "Du brauchst das Messer selbst, nicht „ihm“ etwas. *Cuchillo* ist männlich, also *lo*.", rule: lo-la }
+  - rule:
+      id: se-man
+      title: "Man isst, man spricht: se come"
+      text:
+        - "„Man“ heißt im Spanischen *se*: *Aquí se come bien*, „hier isst man gut“."
+        - "Folgt ein Ding in der Mehrzahl, steht auch das Verb in der Mehrzahl: *Se venden limones.*"
+      examples:
+        - { es: "Se habla español.", de: "Hier spricht man Spanisch." }
+        - { es: "¿Cómo se dice „Reis“?", de: "Wie sagt man „Reis“?" }
+        - { es: "Se necesita un limón.", de: "Man braucht eine Zitrone." }
+        - { es: "Se necesitan dos limones.", de: "Man braucht zwei Zitronen." }
+      note: "Mit *se* stehen viele Rezepte und Schilder: *se corta*, *se pone*, *se vende*."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Einmal steht „se come“, einmal „se necesitan“. Woher kommt das n?"
+      options: [ "Es geht um mehrere Zitronen.", "Zitronen sind weiblich.", "Es kochen mehrere Leute." ]
+    words:
+      - { id: normalmente, es: "normalmente", de: "normalerweise" }
+      - { id: crudo, es: "crudo", de: "roh" }
+      - { id: el-tenedor, es: "el tenedor", de: "die Gabel" }
+      - { id: la-cuchara, es: "la cuchara", de: "der Löffel" }
+      - { id: asi, es: "así", de: "so" }
+    sentences:
+      - { id: s25, es: "En Lima se come mucho pescado.", de: "In Lima isst man viel Fisch.", alt: [ "Se come mucho pescado en Lima.", "En Lima comen mucho pescado." ], gap: [ "se", "le", "me" ], why: "„Man“ heißt *se*.", rule: se-man }
+      - { id: s26, es: "Se necesitan tres limones.", de: "Man braucht drei Zitronen.", alt: [ "Hacen falta tres limones.", "Se necesita tres limones." ], gap: [ "necesitan", "necesito", "necesitas" ], why: "Es sind drei Zitronen, also Mehrzahl: *necesitan*.", rule: se-man }
+      - { id: s27, es: "¿Cómo se dice esto en español?", de: "Wie sagt man das auf Spanisch?", alt: [ "¿Esto cómo se dice en español?", "¿Cómo se dice eso en español?" ], gap: [ "dice", "dicho", "decir" ], why: "„Man sagt“ heißt *se dice*.", rule: se-man }
+      - { id: s28, es: "Normalmente se come con tenedor.", de: "Normalerweise isst man es mit der Gabel.", alt: [ "Se come normalmente con tenedor.", "Normalmente se come con un tenedor.", "Normalmente se come con el tenedor.", "Normalmente lo comemos con tenedor." ], gap: [ "se", "te", "le" ], why: "„Man“ heißt *se*.", rule: se-man }
+      - { id: s29, es: "El pescado no está crudo.", de: "Der Fisch ist nicht roh.", gap: [ "está", "es", "hay" ], why: "Roh oder gar ist ein Zustand, also *estar*.", rule: ser-estar }
+      - { id: s30, es: "La cebolla se corta así.", de: "Die Zwiebel schneidet man so.", alt: [ "Así se corta la cebolla.", "Se corta así la cebolla.", "Se corta la cebolla así." ], gap: [ "corta", "cortan", "corto" ], why: "Es ist eine Zwiebel, also Einzahl: *corta*.", rule: se-man }
+
+dialog:
+  title: "In der Küche von Lima"
+  setting: "Mateo macht in Lima einen Kochkurs. Heute hilfst du ihm in der Küche."
+  partner: mateo
+  turns:
+    - { es: "¡Hola! ¿Has comprado los limones?", de: "Hallo! Hast du die Zitronen gekauft?" }
+    - options: [ "Sí, ya los he comprado.", "Sí, ya las he comprado.", "Sí, ya los he comido." ]
+      de: "Ja, ich habe sie schon gekauft."
+      why: "*Limones* sind männlich, also *los*."
+    - { es: "Perfecto. ¿Y dónde has puesto el pescado?", de: "Perfekt. Und wo hast du den Fisch hingelegt?" }
+    - options: [ "Lo he puesto en la mesa.", "Lo he ponido en la mesa.", "Le he puesto en la mesa." ]
+      de: "Ich habe ihn auf den Tisch gelegt."
+      why: "Das Partizip von *poner* heißt *puesto*, und der Fisch ist *lo*."
+    - { es: "Muy bien. El ceviche se hace con pescado crudo.", de: "Sehr gut. Ceviche macht man mit rohem Fisch." }
+    - options: [ "¿Crudo? ¿No se pone en el horno?", "¿Crudo? ¿No se pone en el jardín?", "¿Crudo? ¿No se ponen en el horno?" ]
+      de: "Roh? Schiebt man ihn nicht in den Ofen?"
+      why: "Es ist ein Fisch, also Einzahl: *se pone*."
+    - { es: "No, solo necesita mucho limón. ¿Lo has probado ya?", de: "Nein, er braucht nur viel Zitrone. Hast du ihn schon probiert?" }
+    - options: [ "No, todavía no lo he probado.", "No, ya lo he probado.", "No, nunca lo he puesto." ]
+      de: "Nein, ich habe ihn noch nicht probiert."
+      why: "„Noch nicht“ heißt *todavía no*."
+    - { es: "Pues hoy es el día. ¿Le has dado una cuchara a Javier?", de: "Dann ist heute der Tag. Hast du Javier einen Löffel gegeben?" }
+    - options: [ "Sí, y ya ha comido la mitad.", "Sí, y ya ha roto la mitad del horno.", "Sí, y todavía ha comido la mitad." ]
+      de: "Ja, und er hat schon die Hälfte gegessen."
+      why: "„Schon“ heißt *ya*."
+    - { es: "¡Javier! ¡Ese plato es para el profesor!", de: "Javier! Dieser Teller ist für den Lehrer!" }
+
+story:
+  title: "El secreto del ceviche"
+  lines:
+    - { es: "Hoy Mateo ha cocinado para diez personas.", de: "Heute hat Mateo für zehn Personen gekocht." }
+    - { es: "Carmen ha puesto la mesa y Lucía ha comprado flores.", de: "Carmen hat den Tisch gedeckt, und Lucía hat Blumen gekauft." }
+    - { es: "He hecho ceviche. Es una receta de Lima.", de: "Ich habe Ceviche gemacht. Das ist ein Rezept aus Lima.", voice: mateo }
+    - { es: "Todos comen, pero nadie dice nada.", de: "Alle essen, aber niemand sagt etwas." }
+    - { es: "¿Qué pasa? ¿No os gusta?", de: "Was ist los? Schmeckt es euch nicht?", voice: mateo }
+    - { es: "Hijo, ¿qué le has puesto?", de: "Junge, was hast du da hineingetan?", voice: carmen }
+    - { es: "Mateo prueba el ceviche y abre los ojos.", de: "Mateo probiert das Ceviche und reißt die Augen auf." }
+    - { es: "¡Ay! No he puesto sal. ¡He puesto azúcar!", de: "Oje! Ich habe kein Salz genommen. Ich habe Zucker genommen!", voice: mateo }
+    - { es: "Pues a mí me gusta. ¿Hay más?", de: "Also mir schmeckt es. Gibt es noch mehr?", voice: javier }
+  questions:
+    - { q: "Für wie viele Personen hat Mateo gekocht?", options: [ "Für zehn", "Für zwei", "Für zwölf" ] }
+    - { q: "Was hat er falsch gemacht?", options: [ "Er hat Zucker statt Salz genommen.", "Er hat die Zitronen vergessen.", "Er hat zu wenig gekocht." ] }
+    - { q: "Wem schmeckt es trotzdem?", options: [ "Javier", "Carmen", "Lucía" ] }
+
+listening:
+  title: "Carmens Nachricht aus der Küche"
+  setting: "Carmen probiert in Lima ein neues Rezept aus und schickt dir eine Sprachnachricht."
+  figure: carmen
+  lines:
+    - { es: "¡Hola, cariño! Hoy he cocinado con una vecina de Lima.", de: "Hallo, mein Schatz! Heute habe ich mit einer Nachbarin aus Lima gekocht.", voice: carmen }
+    - { es: "Se llama Rosa y me ha dado una receta con patatas.", de: "Sie heißt Rosa und hat mir ein Rezept mit Kartoffeln gegeben.", voice: carmen }
+    - { es: "Aquí hay patatas rojas, amarillas y azules.", de: "Hier gibt es rote, gelbe und blaue Kartoffeln.", voice: carmen }
+    - { es: "Le he explicado a Rosa la tortilla española.", de: "Ich habe Rosa die spanische Tortilla erklärt.", voice: carmen }
+    - { es: "Todavía no la hemos probado, porque Javier ha roto la sartén.", de: "Wir haben sie noch nicht probiert, weil Javier die Pfanne kaputt gemacht hat.", voice: carmen }
+    - { es: "Mañana voy a comprar una sartén y diez huevos.", de: "Morgen werde ich eine Pfanne und zehn Eier kaufen.", voice: carmen }
+    - { es: "¿Quieres comer con nosotras?", de: "Willst du mit uns essen?", voice: carmen }
+  gist: { q: "Worum geht es in der Nachricht?", options: [ "Carmen hat mit einer Nachbarin gekocht.", "Carmen sucht ein Restaurant.", "Carmen beschwert sich über das Essen in Lima." ] }
+  details:
+    - { q: "Was hat Rosa Carmen gegeben?", options: [ "Ein Rezept", "Eine Pfanne", "Zehn Eier" ] }
+    - { q: "Warum haben sie die Tortilla noch nicht probiert?", options: [ "Die Pfanne ist kaputt.", "Es gibt keine Kartoffeln.", "Rosa ist krank." ] }
+    - { q: "Was will Carmen morgen kaufen?", options: [ "Eine Pfanne und Eier", "Blaue Kartoffeln", "Ein Kochbuch" ] }
+  points:
+    - "Carmen hat mit ihrer Nachbarin Rosa gekocht."
+    - "Rosa hat ihr ein Rezept mit Kartoffeln gegeben."
+    - "In Lima gibt es rote, gelbe und blaue Kartoffeln."
+    - "Javier hat die Pfanne kaputt gemacht."
+    - "Morgen kauft Carmen eine neue Pfanne und zehn Eier und lädt dich ein."
+
+tell:
+  title: "Was hast du heute gegessen?"
+  task: "Erzähl, was du heute gegessen, getrunken und gekocht hast."
+  voice: mateo
+  cues:
+    - { de: "Was hast du gefrühstückt?", es: "Hoy he desayunado …" }
+    - { de: "Was hast du gekocht oder gekauft?", es: "He hecho …, he comprado …" }
+    - { de: "Was hast du noch nicht gegessen?", es: "Todavía no he …" }
+  lines:
+    - { es: "Hoy he desayunado pan con aceite y un café.", de: "Heute habe ich Brot mit Öl und einen Kaffee gefrühstückt." }
+    - { es: "Después he hecho arroz con pescado para mis amigos.", de: "Danach habe ich Reis mit Fisch für meine Freunde gemacht." }
+    - { es: "Todavía no he probado el postre, pero ya está listo.", de: "Den Nachtisch habe ich noch nicht probiert, aber er ist schon fertig." }
+
+reading:
+  title: "El gato y el pescado"
+  words:
+    - { id: la-gaviota, es: "la gaviota", de: "die Möwe" }
+    - { id: el-tejado, es: "el tejado", de: "das Dach" }
+    - { id: el-platano, es: "el plátano", de: "die Banane" }
+    - { id: el-azucar, es: "el azúcar", de: "der Zucker" }
+    - { id: la-cola, es: "la cola", de: "der Schwanz" }
+    - { id: robar, es: "robar", de: "stehlen" }
+    - { id: la-escalera, es: "la escalera", de: "die Treppe" }
+    - { id: el-suelo, es: "el suelo", de: "der Boden" }
+    - { id: el-pastel, es: "el pastel", de: "der Kuchen" }
+    - { id: tranquilo, es: "tranquilo", de: "ruhig" }
+  lines:
+    - { es: "Hoy Lucía ha hecho un pastel con plátanos y azúcar.", de: "Heute hat Lucía einen Kuchen mit Bananen und Zucker gemacht." }
+    - { es: "Mateo ha puesto el pescado en la mesa y ha salido.", de: "Mateo hat den Fisch auf den Tisch gelegt und ist hinausgegangen." }
+    - { es: "Ahora el pescado no está.", de: "Jetzt ist der Fisch weg." }
+    - { es: "En el suelo hay agua, y también en la escalera.", de: "Auf dem Boden ist Wasser und auch auf der Treppe." }
+    - { es: "¡El gato ha robado mi pescado!", de: "Die Katze hat meinen Fisch gestohlen!", voice: mateo }
+    - { es: "Pero el gato está muy tranquilo en su silla.", de: "Aber die Katze sitzt ganz ruhig auf ihrem Stuhl." }
+    - { es: "Solo mira por la ventana y mueve la cola.", de: "Sie schaut nur aus dem Fenster und bewegt den Schwanz." }
+    - { es: "En el tejado, una gaviota muy grande come pescado.", de: "Auf dem Dach frisst eine sehr große Möwe Fisch." }
+    - { es: "No hay problema. ¡Hoy se come pastel!", de: "Kein Problem. Heute isst man Kuchen!", voice: lucia }
+  questions:
+    - { q: "Wen verdächtigt Mateo?", options: [ "Die Katze", "Javier", "Die Nachbarin" ] }
+    - { q: "Wer hat den Fisch wirklich?", options: [ "Eine Möwe", "Die Katze", "Lucía" ] }
+    - { q: "Was gibt es heute zu essen?", options: [ "Kuchen", "Fisch", "Reis" ] }
+
+literal:
+  dialog:
+    - "Hallo! Hast gekauft die Zitronen?"
+    - "Ja, schon sie ich-habe gekauft."
+    - "Perfekt. Und wo hast gelegt den Fisch?"
+    - "Ihn ich-habe gelegt auf den Tisch."
+    - "Sehr gut. Das Ceviche man macht mit Fisch roh."
+    - "Roh? Nicht man stellt in den Ofen?"
+    - "Nein, nur er-braucht viel Zitrone. Ihn hast probiert schon?"
+    - "Nein, noch nicht ihn ich-habe probiert."
+    - "Dann heute ist der Tag. Ihm hast gegeben einen Löffel zu Javier?"
+    - "Ja, und schon er-hat gegessen die Hälfte."
+    - "Javier! Dieser Teller ist für den Lehrer!"
+  story:
+    - "Heute Mateo hat gekocht für zehn Personen."
+    - "Carmen hat gestellt den Tisch und Lucía hat gekauft Blumen."
+    - "Ich-habe gemacht Ceviche. Es-ist ein Rezept von Lima."
+    - "Alle essen, aber niemand sagt nichts."
+    - "Was passiert? Nicht euch gefällt?"
+    - "Sohn, was ihm hast gestellt?"
+    - "Mateo probiert das Ceviche und öffnet die Augen."
+    - "Oje! Nicht ich-habe gestellt Salz. Ich-habe gestellt Zucker!"
+    - "Also zu mir mir gefällt. Es-gibt mehr?"
+  listening:
+    - "Hallo, Schatz! Heute ich-habe gekocht mit einer Nachbarin von Lima."
+    - "Sich nennt Rosa und mir hat gegeben ein Rezept mit Kartoffeln."
+    - "Hier es-gibt Kartoffeln rot, gelb und blau."
+    - "Ihr ich-habe erklärt zu Rosa die Tortilla spanisch."
+    - "Noch nicht sie wir-haben probiert, weil Javier hat kaputt-gemacht die Pfanne."
+    - "Morgen ich-gehe zu kaufen eine Pfanne und zehn Eier."
+    - "Du-willst essen mit uns?"
+  reading:
+    - "Heute Lucía hat gemacht einen Kuchen mit Bananen und Zucker."
+    - "Mateo hat gelegt den Fisch auf den Tisch und ist hinausgegangen."
+    - "Jetzt der Fisch nicht ist."
+    - "Auf dem Boden es-gibt Wasser, und auch auf der Treppe."
+    - "Die Katze hat gestohlen meinen Fisch!"
+    - "Aber die Katze ist sehr ruhig auf ihrem Stuhl."
+    - "Nur sie-schaut durch das Fenster und bewegt den Schwanz."
+    - "Auf dem Dach, eine Möwe sehr groß frisst Fisch."
+    - "Nicht es-gibt Problem. Heute man isst Kuchen!"
