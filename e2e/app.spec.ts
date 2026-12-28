@@ -162,11 +162,14 @@ test('Backup sichern, löschen und laden', async ({ page }) => {
   const file = await (await download).path()
 
   await button(page, 'Lernstand löschen').click()
+  await expect(button(page, 'Abbrechen')).toBeInViewport()
   await button(page, 'Endgültig löschen').click()
-  await expect(page.getByText('Erledigt.')).toBeVisible()
+  await expect(page.getByText('Erledigt.')).toBeInViewport()
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('miolingo.progress')!).days)).toEqual([])
 
   await page.getByLabel('Backup laden').setInputFiles({ name: 'b.json', mimeType: 'application/json', buffer: readFileSync(file) })
+  await expect(button(page, 'Abbrechen')).toBeInViewport()
+  await expect(page.getByRole('heading', { level: 1 }).or(button(page, 'Backup übernehmen')).or(button(page, 'Backup sichern'))).toHaveText(['Einstellungen', 'Backup übernehmen', 'Backup sichern'])
   await button(page, 'Backup übernehmen').click()
   await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('miolingo.progress')!).days)).toEqual(stored.days)
 })
@@ -890,4 +893,39 @@ test('Fehler melden öffnet das Formular mit der eigenen Version', async ({ page
     const form = parse(readFileSync(`.github/ISSUE_TEMPLATE/${url.searchParams.get('template')}`, 'utf8')) as { body: { id?: string }[] }
     expect(form.body.map((field) => field.id)).toContain('version')
   }
+})
+
+test.describe('iPad', () => {
+  const box = async (locator: Locator) => (await locator.boundingBox())!
+
+  test('im Querformat stehen Aufgabe und Antwort nebeneinander', async ({ page }) => {
+    await page.setViewportSize({ width: 1180, height: 760 })
+    await seed(page)
+    for (const hash of ['', '#/einheit/conoscersi', '#/einstellungen', '#/hoeren']) {
+      await page.goto(hash)
+      await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(1180)
+    }
+
+    await page.goto('#/einheit/conoscersi')
+    const picture = await box(page.locator('.picture'))
+    expect((await box(page.getByRole('heading', { name: 'Lektionen' }))).x).toBeGreaterThan(picture.x + picture.width)
+
+    await page.goto('')
+    await button(page, 'Nur wiederholen').click()
+    const prompt = await box(page.locator('.prompt'))
+    const check = await box(button(page, 'Prüfen'))
+    expect(check.x).toBeGreaterThanOrEqual(prompt.x + prompt.width)
+    while (await solveStep(page));
+    await expect(button(page, 'Fertig')).toBeInViewport()
+  })
+
+  test('im Hochformat bleibt eine breitere Spalte', async ({ page }) => {
+    await page.setViewportSize({ width: 820, height: 1100 })
+    await page.goto('#/einheit/conoscersi')
+    const picture = await box(page.locator('.picture'))
+    expect(picture.width).toBeGreaterThan(600)
+    expect((await box(page.getByRole('heading', { name: 'Lektionen' }))).y).toBeGreaterThan(picture.y + picture.height)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(820)
+  })
 })

@@ -60,7 +60,7 @@ export default defineConfig({
         description: app.description,
         lang: 'de',
         display: 'standalone',
-        orientation: 'portrait',
+        orientation: 'any',
         background_color: app.color,
         theme_color: app.color,
         icons: [

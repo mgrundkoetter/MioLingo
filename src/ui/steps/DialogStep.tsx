@@ -47,41 +47,44 @@ export function DialogStep({ scene, onDone }: { scene: Dialog; onDone: () => voi
   }
 
   return (
-    <>
+    <div className="sides">
       <div>
-        <h1>{scene.title}</h1>
-        <p>{scene.setting}</p>
-      </div>
-      <ol className="chat">
-        {turns.slice(0, solved ? at + 1 : at).map((turn) => (
-          <Bubble key={turn.audioId} turn={turn} partner={scene.partner} onPlay={() => play(turn)} />
-        ))}
-      </ol>
-
-      {failed && <SoundError />}
-
-      {current && !solved && (
-        <div key={at} ref={heard ? focusOnMount : undefined} tabIndex={-1} className="bottom column" lang={language.code} role="group" aria-label="Deine Antwort">
-          {orders[at]!.map((option) => (
-            <button key={option} className={`choice ${wrong.includes(option) ? 'clash' : ''}`} disabled={wrong.includes(option)} onClick={() => choose(option)}>
-              {option}
-            </button>
-          ))}
+        <div>
+          <h1>{scene.title}</h1>
+          <p>{scene.setting}</p>
         </div>
-      )}
-      <div aria-live="polite">
-        {wrong.length > 0 && !solved && <p>„{wrong.at(-1)}“ passt hier nicht. Versuch eine andere Antwort.</p>}
-        {solved && (
-          <p className="why">
-            <Mixed text={current!.why!} /> Sprich deine Antwort jetzt laut nach.
-          </p>
+        <ol className="chat">
+          {turns.slice(0, solved ? at + 1 : at).map((turn) => (
+            <Bubble key={turn.audioId} turn={turn} partner={scene.partner} onPlay={() => play(turn)} />
+          ))}
+        </ol>
+      </div>
+      <div>
+        {failed && <SoundError />}
+
+        {current && !solved && (
+          <div key={at} ref={heard ? focusOnMount : undefined} tabIndex={-1} className="bottom column" lang={language.code} role="group" aria-label="Deine Antwort">
+            {orders[at]!.map((option) => (
+              <button key={option} className={`choice ${wrong.includes(option) ? 'clash' : ''}`} disabled={wrong.includes(option)} onClick={() => choose(option)}>
+                {option}
+              </button>
+            ))}
+          </div>
+        )}
+        <div aria-live="polite">
+          {wrong.length > 0 && !solved && <p>„{wrong.at(-1)}“ passt hier nicht. Versuch eine andere Antwort.</p>}
+          {solved && (
+            <p className="why">
+              <Mixed text={current!.why!} /> Sprich deine Antwort jetzt laut nach.
+            </p>
+          )}
+        </div>
+        {(solved || !current) && (
+          <button key={at} ref={focusOnMount} disabled={!current && guarded} className={`btn primary ${solved ? '' : 'bottom'}`} onClick={current ? proceed : onDone}>
+            Weiter
+          </button>
         )}
       </div>
-      {(solved || !current) && (
-        <button key={at} ref={focusOnMount} disabled={!current && guarded} className={`btn primary ${solved ? '' : 'bottom'}`} onClick={current ? proceed : onDone}>
-          Weiter
-        </button>
-      )}
-    </>
+    </div>
   )
 }

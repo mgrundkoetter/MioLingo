@@ -104,67 +104,72 @@ export function ListenView({ progress }: { progress: Progress }) {
 
       {!scenes.length && <p>Hier sammelt sich alles, was du unter „Anwenden“ schon geschafft hast.</p>}
 
-      {scenes.length > 0 && (
-        <section className="listening-bar">
-          <p className="strong" lang={scene ? language.code : undefined}>
-            {scene?.title ?? (scenes.length === 1 ? 'Ein Stück' : `${scenes.length} Stücke`)}
-          </p>
-          <div className="player">
-            <button className="btn" disabled={!at} onClick={() => choose(at! - 1)}>
-              Zurück
-            </button>
-            <button className="btn primary" onClick={() => (playing ? pausePlayer() : at === undefined ? choose(0) : void resumePlayer().then((ok) => setFailed(!ok)))}>
-              {playing ? 'Pause' : 'Abspielen'}
-            </button>
-            <button className="btn" disabled={at === undefined || at === scenes.length - 1} onClick={() => choose(at! + 1)}>
-              Weiter
-            </button>
-          </div>
-          {scene && (
-            <div className="links">
-              <button className="link" onClick={() => setShowText(!showText)}>
-                {showText ? 'Text verbergen' : 'Text mitlesen'}
-              </button>
-              {showText && (
-                <button className="link" onClick={() => setLiterally(!literally)}>
-                  {literally ? 'Ganze Sätze' : 'Wort für Wort'}
+      <div className="sides">
+        <div>
+          {scenes.length > 0 && (
+            <section className="listening-bar">
+              <p className="strong" lang={scene ? language.code : undefined}>
+                {scene?.title ?? (scenes.length === 1 ? 'Ein Stück' : `${scenes.length} Stücke`)}
+              </p>
+              <div className="player">
+                <button className="btn" disabled={!at} onClick={() => choose(at! - 1)}>
+                  Zurück
                 </button>
+                <button className="btn primary" onClick={() => (playing ? pausePlayer() : at === undefined ? choose(0) : void resumePlayer().then((ok) => setFailed(!ok)))}>
+                  {playing ? 'Pause' : 'Abspielen'}
+                </button>
+                <button className="btn" disabled={at === undefined || at === scenes.length - 1} onClick={() => choose(at! + 1)}>
+                  Weiter
+                </button>
+              </div>
+              {scene && (
+                <div className="links">
+                  <button className="link" onClick={() => setShowText(!showText)}>
+                    {showText ? 'Text verbergen' : 'Text mitlesen'}
+                  </button>
+                  {showText && (
+                    <button className="link" onClick={() => setLiterally(!literally)}>
+                      {literally ? 'Ganze Sätze' : 'Wort für Wort'}
+                    </button>
+                  )}
+                </div>
               )}
-            </div>
+              {failed && <SoundError />}
+            </section>
           )}
-          {failed && <SoundError />}
-        </section>
-      )}
 
-      {scene && showText && (
-        <ol className="rows story">
-          {sceneLines(scene).map((l, i) => (
-            <li key={l.audioId} className={line === i ? 'current' : ''}>
-              <button onClick={() => seekPlayer(starts.current[i] ?? 0)}>
-                <LineText line={l} literally={literally} />
-              </button>
-            </li>
-          ))}
-        </ol>
-      )}
-
-      {scenes.length > 0 && (
-        <section>
-          <h2>Alle Stücke</h2>
-          <ul className="rows story">
-            {scenes.map((s, i) => (
-              <li key={s.id} className={at === i ? 'current' : ''}>
-                <button aria-current={at === i} onClick={() => choose(i)}>
-                  <span className="strong">{s.title}</span>
-                  <span className="small">
-                    {SCENE_NAMES[s.kind]}, {unitTitle(s)}
-                  </span>
-                </button>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
+          {scene && showText && (
+            <ol className="rows story">
+              {sceneLines(scene).map((l, i) => (
+                <li key={l.audioId} className={line === i ? 'current' : ''}>
+                  <button onClick={() => seekPlayer(starts.current[i] ?? 0)}>
+                    <LineText line={l} literally={literally} />
+                  </button>
+                </li>
+              ))}
+            </ol>
+          )}
+        </div>
+        <div>
+          {scenes.length > 0 && (
+            <section>
+              <h2>Alle Stücke</h2>
+              <ul className="rows story">
+                {scenes.map((s, i) => (
+                  <li key={s.id} className={at === i ? 'current' : ''}>
+                    <button aria-current={at === i} onClick={() => choose(i)}>
+                      <span className="strong">{s.title}</span>
+                      <span className="small">
+                        {SCENE_NAMES[s.kind]}, {unitTitle(s)}
+                      </span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+        </div>
+      </div>
     </main>
   )
 }

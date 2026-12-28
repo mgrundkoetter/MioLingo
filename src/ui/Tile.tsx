@@ -26,7 +26,7 @@ export const LessonTile = ({ unitId, number, ...rest }: LessonTileProps) => (
 
 export const Frieze = () => (
   <div className="frieze">
-    {Array.from({ length: 14 }, (_, i) => (
+    {Array.from({ length: 48 }, (_, i) => (
       <Tile key={i} motif={0} inverse={i % 2 === 1} />
     ))}
   </div>
