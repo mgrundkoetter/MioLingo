@@ -39,6 +39,6 @@ export type Language = typeof app & {
 
 const apps = import.meta.glob<typeof app>('/sprachen/*/app.json', { eager: true, import: 'default' })
 
-export const otherApps = Object.values(apps).filter(({ code }) => code !== language.code)
+export const otherApps = Object.values(apps).filter(({ code }) => code !== language.code).sort((a, b) => a.language.localeCompare(b.language))
 
 export { language }

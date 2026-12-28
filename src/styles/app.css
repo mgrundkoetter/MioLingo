@@ -44,7 +44,7 @@
 /* Leer nimmt der Hinweis keinen Platz im Raster ein. */
 .notice:empty { position: absolute; }
 .about { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: var(--space-sm); color: var(--color-muted); }
-.about .link, .address { display: flex; align-items: center; }
+.about .link { display: flex; align-items: center; }
 
 .frieze { height: 40px; margin: calc(-1 * var(--space-xl)) calc(-1 * var(--space-md)) 0; display: flex; overflow: hidden; }
 .frieze svg { flex: 0 0 40px; }
@@ -268,6 +268,11 @@ em { font-family: var(--font-foreign); font-size: 1.08em; font-style: normal; fo
 
 .note { display: grid; gap: var(--space-sm); padding: var(--space-lg); border-radius: var(--radius-card); background: var(--color-paper-2); }
 .confirm { display: grid; gap: var(--space-sm); background: var(--color-coral-pale); }
+
+.flags { display: grid; grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr)); gap: var(--space-xs); }
+.flags a { height: 100%; padding: var(--space-sm) var(--space-2xs); display: grid; justify-items: center; border: var(--rule-bar) solid var(--color-brand); border-radius: var(--radius-control); background: var(--color-paper); text-decoration: none; }
+.flags .strong { font-size: var(--text-sm); }
+.flag { font-size: 2.5rem; line-height: 1.2; }
 
 /* Übungen */
 
