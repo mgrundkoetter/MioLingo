@@ -81,6 +81,23 @@
   --ground: var(--color-paper-2); --main: var(--color-paper-3); --second: var(--color-paper-2); --accent: var(--color-paper);
   --leaf: var(--color-paper-3); --coral: var(--color-paper); 
 }
+
+/* Stufen im Paare-Sprint, ein Ton je Metall */
+.maiolica.bronze { --tone: var(--color-bronze); --tone-pale: var(--color-bronze-pale); }
+.maiolica.silver { --tone: var(--color-silver); --tone-pale: var(--color-silver-pale); }
+.maiolica.gold { --tone: var(--color-gold); --tone-pale: var(--color-gold-pale); }
+.maiolica.platinum { --tone: var(--color-platinum); --tone-pale: var(--color-platinum-pale); }
+.maiolica:is(.bronze, .silver, .gold, .platinum) {
+  --ground: var(--color-paper); --main: var(--tone); --second: var(--tone-pale); --accent: var(--tone-pale);
+  --leaf: color-mix(in oklch, var(--tone) 60%, var(--tone-pale)); --coral: color-mix(in oklch, var(--tone) 60%, var(--tone-pale)); --joint: var(--tone);
+}
+.medal { flex: none; width: 52px; border-radius: 10px; }
+.medal.big { width: 104px; margin-bottom: var(--space-xs); }
+.rank { display: flex; align-items: center; gap: var(--space-sm); }
+.rank span { display: block; }
+.tally { display: flex; align-items: center; justify-content: flex-end; gap: var(--space-xs); }
+.tally .medal { width: 32px; border-radius: 6px; }
+
 .maiolica .ground { fill: var(--ground); }
 .maiolica .main { fill: var(--main); }
 .maiolica .second { fill: var(--second); }

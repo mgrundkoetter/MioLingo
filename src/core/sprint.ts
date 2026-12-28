@@ -10,6 +10,20 @@ export const PENALTY_SECONDS = 2
 /** So viele bekannte Wörter braucht es, damit sich die Paare nicht ständig wiederholen. */
 export const MIN_WORDS = 10
 
+export type Tier = { id: 'bronze' | 'silver' | 'gold' | 'platinum'; name: string; pairs: number }
+
+/** Stufen nach Paaren in einer Runde, aufsteigend. Sie ergeben sich aus dem Rekord und werden nicht gespeichert. */
+export const TIERS: Tier[] = [
+  { id: 'bronze', name: 'Bronze', pairs: 30 },
+  { id: 'silver', name: 'Silber', pairs: 50 },
+  { id: 'gold', name: 'Gold', pairs: 70 },
+  { id: 'platinum', name: 'Platin', pairs: 90 },
+]
+
+export const tierOf = (pairs: number) => TIERS.findLast((t) => pairs >= t.pairs)
+
+export const nextTier = (pairs: number) => TIERS.find((t) => pairs < t.pairs)
+
 const ROWS = 5
 
 /** Mit nur einem neuen Paar wäre klar, was zusammengehört. */
