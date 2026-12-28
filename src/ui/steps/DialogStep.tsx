@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import type { Dialog, Turn } from '../../content'
 import { seeded, shuffle } from '../../core/random'
 import { playAudio, playSequence } from '../../platform/audio'
+import { isAnswerConfirmed } from '../../platform/answers'
 import { Bubble } from '../Bubble'
 import { focusOnMount, SoundError } from '../controls'
 import { useTapGuard } from '../hooks'
@@ -22,7 +23,10 @@ export function DialogStep({ scene, onDone }: { scene: Dialog; onDone: () => voi
   const [solved, setSolved] = useState(false)
   const [failed, setFailed] = useState(false)
   const current = turns[at]
-  const guarded = useTapGuard(at)
+  const [marked, setMarked] = useState<string>()
+  const [confirm] = useState(isAnswerConfirmed)
+  const guarded = useTapGuard(`${at} ${solved}`)
+  const settling = confirm && solved && guarded
   const play = (turn: Turn) => void playAudio(turn.audioId).then((ok) => setFailed(!ok))
   const [orders] = useState(() => turns.map((t, i) => shuffle(t.options ?? [], seeded(Date.now() + i))))
 
@@ -33,6 +37,7 @@ export function DialogStep({ scene, onDone }: { scene: Dialog; onDone: () => voi
   }, [turns, heard, at])
 
   const choose = (option: string) => {
+    setMarked(undefined)
     if (option !== current!.text) return setWrong([...wrong, option])
     setSolved(true)
     play(current!)
@@ -65,7 +70,7 @@ export function DialogStep({ scene, onDone }: { scene: Dialog; onDone: () => voi
         {current && !solved && (
           <div key={at} ref={heard ? focusOnMount : undefined} tabIndex={-1} className="bottom column" lang={language.code} role="group" aria-label="Deine Antwort">
             {orders[at]!.map((option) => (
-              <button key={option} className={`choice ${wrong.includes(option) ? 'clash' : ''}`} disabled={wrong.includes(option)} onClick={() => choose(option)}>
+              <button key={option} className={`choice ${wrong.includes(option) ? 'clash' : ''}`} disabled={wrong.includes(option)} aria-pressed={confirm ? marked === option : undefined} onClick={() => (confirm ? setMarked(option) : choose(option))}>
                 {option}
               </button>
             ))}
@@ -79,8 +84,13 @@ export function DialogStep({ scene, onDone }: { scene: Dialog; onDone: () => voi
             </p>
           )}
         </div>
+        {current && !solved && confirm && (
+          <button className="btn primary" disabled={!marked} onClick={() => choose(marked!)}>
+            Prüfen
+          </button>
+        )}
         {(solved || !current) && (
-          <button key={at} ref={focusOnMount} disabled={!current && guarded} className={`btn primary ${solved ? '' : 'bottom'}`} onClick={current ? proceed : onDone}>
+          <button key={at} ref={focusOnMount} disabled={!current && guarded} aria-disabled={settling} className={`btn primary ${solved ? '' : 'bottom'}`} onClick={() => settling || (current ? proceed() : onDone())}>
             Weiter
           </button>
         )}
