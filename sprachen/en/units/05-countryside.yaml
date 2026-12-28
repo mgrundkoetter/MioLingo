@@ -1,0 +1,359 @@
+id: countryside
+title: Auf dem Land
+subtitle: Tiere und Orte vergleichen, sagen, wie jemand etwas tut
+stage: 2
+picture: { en: The Cliffs of Moher, de: Die Klippen von Moher in Irland }
+lessons:
+  - rule:
+      id: comparative
+      title: "Vergleichen: faster than"
+      text:
+        - "Kurze Eigenschaften bekommen beim Vergleichen -er. „Als“ heißt *than*: *faster than a bus*."
+        - "Beim Schreiben ändert sich manchmal etwas: *big* wird zu *bigger*, *happy* zu *happier*."
+      examples:
+        - { en: "small, smaller", de: "klein, kleiner" }
+        - { en: "hot, hotter", de: "heiß, heißer" }
+        - { en: "funny, funnier", de: "lustig, lustiger" }
+      note: "*Than* und *then* klingen fast gleich. *Then* heißt aber „dann“."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Beide Sätze vergleichen etwas. Was ist dabei wie im Deutschen?"
+      options:
+        - "Die Endung „-er“"
+        - "Das Wort für „als“"
+        - "Gar nichts"
+    words:
+      - { id: horse, en: "horse", de: "Pferd" }
+      - { id: cow, en: "cow", de: "Kuh" }
+      - { id: cliff, en: "cliff", de: "Klippe" }
+      - { id: fast, en: "fast", de: "schnell" }
+      - { id: strong, en: "strong", de: "stark" }
+    sentences:
+      - { id: s01, en: "The horse is faster than the cow.", de: "Das Pferd ist schneller als die Kuh.", alt: [ "The horse is quicker than the cow." ], gap: [ faster, fast, fastest ], why: "Beim Vergleichen kommt -er dazu.", rule: comparative }
+      - { id: s02, en: "My brother is older than me.", de: "Mein Bruder ist älter als ich.", alt: [ "My brother is older than I am.", "My brother is older than I." ], gap: [ than, then, as ], why: "Nach *older* heißt „als“ *than*.", rule: comparative }
+      - { id: s03, en: "Cows are bigger than sheep.", de: "Kühe sind größer als Schafe.", alt: [ "Cows are larger than sheep." ], gap: [ bigger, biger, big ], why: "Bei *big* wird das g doppelt geschrieben.", rule: comparative }
+      - { id: s04, en: "It's colder today than yesterday.", de: "Heute ist es kälter als gestern.", alt: [ "It's colder today than it was yesterday.", "Today it's colder than yesterday.", "It's colder than yesterday today.", "Today is colder than yesterday." ] }
+      - { id: s05, en: "Who is stronger?", de: "Wer ist stärker?" }
+      - { id: s06, en: "The dog is happier now.", de: "Der Hund ist jetzt glücklicher.", alt: [ "Now the dog is happier.", "The dog is now happier." ], gap: [ happier, happyer, happy ], why: "Aus dem -y von *happy* wird -ier.", rule: comparative }
+  - rule:
+      id: more-as
+      title: "Lange Wörter: more beautiful"
+      text:
+        - "Lange Eigenschaften bekommen kein -er. Davor steht *more*: *more beautiful than*."
+        - "„So … wie“ heißt *as … as*, „nicht so … wie“ heißt *not as … as*."
+      examples:
+        - { en: "more important", de: "wichtiger" }
+        - { en: "as old as me", de: "so alt wie ich" }
+        - { en: "not as cold as yesterday", de: "nicht so kalt wie gestern" }
+      note: "Nimm nie beides zusammen. *More faster* ist falsch."
+    discover:
+      sentences: [ s07, s09 ]
+      q: "Hier hängt kein „-er“ am Wort. Womit wird stattdessen verglichen?"
+      options:
+        - "Mit „more“ davor"
+        - "Mit „very“ davor"
+        - "Mit „most“ dahinter"
+    words:
+      - { id: beautiful, en: "beautiful", de: "schön" }
+      - { id: dangerous, en: "dangerous", de: "gefährlich" }
+      - { id: difficult, en: "difficult", de: "schwierig" }
+      - { id: exciting, en: "exciting", de: "spannend" }
+      - { id: field, en: "field", de: "Feld" }
+    sentences:
+      - { id: s07, en: "The cliffs are more beautiful than the beach.", de: "Die Klippen sind schöner als der Strand.", alt: [ "The cliffs are nicer than the beach.", "The cliffs are prettier than the beach." ], gap: [ more, most, much ], why: "*Beautiful* ist lang, also mit *more*.", rule: more-as }
+      - { id: s08, en: "This question is more difficult.", de: "Diese Frage ist schwieriger.", alt: [ "This question is harder." ], gap: [ more, many, much ], why: "*Difficult* ist lang, also mit *more*.", rule: more-as }
+      - { id: s09, en: "The river is more dangerous than the sea.", de: "Der Fluss ist gefährlicher als das Meer.", gap: [ dangerous, dangerouser, danger ], why: "Nach *more* bleibt die Eigenschaft, wie sie ist.", rule: more-as }
+      - { id: s10, en: "Ben is as tall as his dad.", de: "Ben ist so groß wie sein Vater.", alt: [ "Ben is as tall as his father.", "Ben is just as tall as his dad.", "Ben is as big as his dad." ], gap: [ tall, taller, tallest ], why: "Zwischen *as* und *as* steht die Grundform.", rule: more-as }
+      - { id: s11, en: "The film isn't as exciting as the book.", de: "Der Film ist nicht so spannend wie das Buch.", alt: [ "The movie isn't as exciting as the book.", "The film isn't so exciting as the book." ] }
+      - { id: s12, en: "There's a horse in the field.", de: "Auf dem Feld ist ein Pferd.", alt: [ "A horse is in the field.", "In the field there is a horse." ] }
+  - rule:
+      id: superlative
+      title: "Am größten: the biggest"
+      text:
+        - "„Der schnellste“ heißt *the fastest*. Kurze Eigenschaften bekommen -est, davor steht *the*."
+        - "Bei langen steht *the most*: *the most beautiful lake*."
+      examples:
+        - { en: "small, the smallest", de: "klein, der kleinste" }
+        - { en: "hot, the hottest", de: "heiß, der heißeste" }
+        - { en: "exciting, the most exciting", de: "spannend, der spannendste" }
+      note: "„Der Welt“ und „der Klasse“ heißen hier *in the world* und *in the class*."
+    discover:
+      sentences: [ s13, s15 ]
+      q: "Welche Endung zeigt, dass niemand und nichts darüber hinauskommt?"
+      options:
+        - "-est"
+        - "-er"
+        - "-ing"
+    words:
+      - { id: animal, en: "animal", de: "Tier" }
+      - { id: mountain, en: "mountain", de: "Berg" }
+      - { id: lake, en: "lake", de: "der See" }
+      - { id: world, en: "world", de: "Welt" }
+      - { id: slow, en: "slow", de: "langsam" }
+    sentences:
+      - { id: s13, en: "This is the highest mountain in Ireland.", de: "Das ist der höchste Berg in Irland.", alt: [ "This is the tallest mountain in Ireland.", "That's the highest mountain in Ireland.", "It's the highest mountain in Ireland." ], gap: [ highest, higher, high ], why: "Nach *the* steht hier die Form mit -est, denn kein Berg ist höher.", rule: superlative }
+      - { id: s14, en: "It's the most beautiful lake in the world.", de: "Es ist der schönste See der Welt.", alt: [ "This is the most beautiful lake in the world.", "That's the most beautiful lake in the world." ], gap: [ most, more, much ], why: "*Beautiful* ist lang, also mit *the most*.", rule: superlative }
+      - { id: s15, en: "Ruby is the fastest girl in the class.", de: "Ruby ist das schnellste Mädchen der Klasse.", alt: [ "Ruby is the fastest girl in class.", "Ruby is the quickest girl in the class." ], gap: [ fastest, faster, most ], why: "*Fast* ist kurz, also mit -est.", rule: superlative }
+      - { id: s16, en: "What's your favourite animal?", de: "Was ist dein Lieblingstier?", alt: [ "What's your favorite animal?", "Which is your favourite animal?" ] }
+      - { id: s17, en: "The blue whale is the biggest animal in the world.", de: "Der Blauwal ist das größte Tier der Welt.", alt: [ "The blue whale is the largest animal in the world." ], gap: [ biggest, bigger, big ], why: "Kein Tier ist größer, also mit -est.", rule: superlative }
+      - { id: s18, en: "The bus is too slow.", de: "Der Bus ist zu langsam." }
+  - rule:
+      id: adverbs
+      title: "Wie tut man es? quietly"
+      text:
+        - "Beschreibst du, wie jemand etwas tut, hängst du -ly an: *She speaks quietly.*"
+        - "Beschreibst du, wie jemand ist, bleibt das Wort ohne -ly: *She is quiet.* Im Deutschen sieht man den Unterschied nicht."
+      examples:
+        - { en: "He is slow.", de: "Er ist langsam." }
+        - { en: "He walks slowly.", de: "Er geht langsam." }
+        - { en: "easy, easily", de: "leicht" }
+      note: "*Fast* bleibt immer gleich: *He runs fast.*"
+    discover:
+      sentences: [ s21, s22 ]
+      q: "Einmal steht „quietly“, einmal „quiet“. Was beschreibt „quietly“?"
+      options:
+        - "Wie man etwas tut"
+        - "Wie jemand ist"
+        - "Wann etwas passiert"
+    words:
+      - { id: gate, en: "gate", de: "Tor" }
+      - { id: to-drive, en: "to drive", de: "fahren" }
+      - { id: to-sing, en: "to sing", de: "singen" }
+      - { id: to-climb, en: "to climb", de: "klettern" }
+      - { id: to-shout, en: "to shout", de: "rufen, brüllen" }
+    sentences:
+      - { id: s19, en: "Please drive slowly.", de: "Bitte fahr langsam.", alt: [ "Drive slowly, please." ], gap: [ slowly, slow, slowest ], why: "Es geht darum, wie jemand fährt, also mit -ly.", rule: adverbs }
+      - { id: s20, en: "She sings beautifully.", de: "Sie singt wunderschön.", alt: [ "She sings wonderfully." ], gap: [ beautifully, beautiful, beauty ], why: "Es geht darum, wie sie singt, also mit -ly.", rule: adverbs }
+      - { id: s21, en: "Close the gate quietly.", de: "Mach das Tor leise zu.", alt: [ "Shut the gate quietly.", "Quietly close the gate." ], gap: [ quietly, quiet, quieter ], why: "Es geht darum, wie du das Tor zumachst, also mit -ly.", rule: adverbs }
+      - { id: s22, en: "The horse is very quiet.", de: "Das Pferd ist sehr ruhig.", alt: [ "The horse is very calm." ], gap: [ quiet, quietly, quieter ], why: "Nach *is* beschreibst du, wie das Pferd ist, also ohne -ly.", rule: adverbs }
+      - { id: s23, en: "He climbed carefully over the wall.", de: "Er ist vorsichtig über die Mauer geklettert.", alt: [ "He carefully climbed over the wall.", "He climbed over the wall carefully." ], gap: [ carefully, careful, care ], why: "Es geht darum, wie er geklettert ist, also mit -ly.", rule: adverbs }
+      - { id: s24, en: "Don't shout, the sheep are sleeping!", de: "Brüll nicht, die Schafe schlafen!", alt: [ "Don't scream, the sheep are sleeping!", "Don't yell, the sheep are sleeping!", "Don't shout, the sheep are asleep!" ] }
+  - rule:
+      id: good-better-best
+      title: "Gut, besser: good, better"
+      text:
+        - "*Good* und *bad* sind beim Vergleichen unregelmäßig: *good, better, the best* und *bad, worse, the worst*."
+        - "Wie jemand etwas tut, sagst du mit *well*: *She is a good player. She plays well.*"
+      examples:
+        - { en: "good, better, the best", de: "gut, besser, der beste" }
+        - { en: "bad, worse, the worst", de: "schlecht, schlechter, der schlechteste" }
+        - { en: "He cooks well.", de: "Er kocht gut." }
+      note: "Auf *How are you?* antwortest du *I'm fine* oder *I'm well*."
+    discover:
+      sentences: [ s26, s27 ]
+      q: "Im Deutschen steht beide Male eine Form von „gut“. Wo geht es darum, wie jemand etwas tut?"
+      options:
+        - "Bei „well“"
+        - "Bei „best“"
+        - "Bei „player“"
+    words:
+      - { id: team, en: "team", de: "Mannschaft" }
+      - { id: player, en: "player", de: "Spieler, Spielerin" }
+      - { id: match, en: "match", de: "Spiel (im Sport)" }
+      - { id: to-win, en: "to win", de: "gewinnen" }
+      - { id: bad, en: "bad", de: "schlecht" }
+    sentences:
+      - { id: s25, en: "Our team is better than yours.", de: "Unsere Mannschaft ist besser als eure.", alt: [ "Our team is better than your team." ], gap: [ better, gooder, best ], why: "*Good* ist unregelmäßig: *good, better*.", rule: good-better-best }
+      - { id: s26, en: "Ruby is the best player.", de: "Ruby ist die beste Spielerin.", gap: [ best, better, goodest ], why: "Niemand spielt besser, also *the best*.", rule: good-better-best }
+      - { id: s27, en: "You play very well.", de: "Du spielst sehr gut.", alt: [ "You play really well.", "You're playing very well." ], gap: [ well, good, best ], why: "Es geht darum, wie du spielst, also *well*.", rule: good-better-best }
+      - { id: s28, en: "The weather is worse today.", de: "Das Wetter ist heute schlechter.", alt: [ "Today the weather is worse.", "The weather today is worse." ], gap: [ worse, badder, worst ], why: "*Bad* ist unregelmäßig: *bad, worse*.", rule: good-better-best }
+      - { id: s29, en: "We're going to win the match.", de: "Wir werden das Spiel gewinnen.", alt: [ "We will win the match.", "We're going to win the game.", "We will win the game." ], gap: [ win, winning, won ], why: "Nach *going to* steht die Grundform.", rule: going-to }
+      - { id: s30, en: "It was a bad match.", de: "Es war ein schlechtes Spiel.", alt: [ "That was a bad game.", "It was a bad game.", "That was a bad match." ] }
+
+dialog:
+  title: Zum ersten Mal reiten
+  setting: Du bist mit Ruby auf einem Reiterhof im Westen von Irland. Vor euch stehen zwei Pferde.
+  partner: ruby
+  turns:
+    - en: Look, two horses! Which one do you like?
+      de: Schau, zwei Pferde! Welches gefällt dir?
+    - options:
+        - The brown one. It's smaller than the white one.
+        - The brown one. It's cheaper than the soup.
+        - The brown one. It's in the evening.
+      de: Das braune. Es ist kleiner als das weiße.
+      why: "Du vergleichst die beiden Pferde: *smaller than*."
+    - en: Good idea! Is it your first time on a horse?
+      de: Gute Idee! Sitzt du zum ersten Mal auf einem Pferd?
+    - options:
+        - Yes, and I'm a bit scared.
+        - Yes, and I'm a bit expensive.
+        - Yes, and I'm the biggest animal.
+      de: Ja, und ich habe ein bisschen Angst.
+      why: "*Scared* heißt „ängstlich“."
+    - en: Don't worry. Get on carefully and ride slowly.
+      de: Keine Sorge. Steig vorsichtig auf und reite langsam.
+    - options:
+        - OK. Is this right?
+        - OK. Is this your uncle?
+        - OK. Is this the bill?
+      de: In Ordnung. Ist das richtig so?
+      why: Du probierst es aus und fragst, ob es stimmt.
+    - en: Perfect! You ride better than Ben.
+      de: Perfekt! Du reitest besser als Ben.
+    - options:
+        - Really? What happened to Ben?
+        - Really? What's Ben's birthday?
+        - Really? Where does Ben live?
+      de: Wirklich? Was ist Ben passiert?
+      why: Du willst wissen, was bei Ben schiefging.
+    - en: He was in the river three times! But he had the most difficult horse.
+      de: Er lag dreimal im Fluss! Aber er hatte das schwierigste Pferd.
+    - options:
+        - Poor Ben! Is he OK?
+        - Poor Ben! Is he a cow?
+        - Poor Ben! Is he older than the river?
+      de: Der arme Ben! Geht es ihm gut?
+      why: Ben ist ins Wasser gefallen, also fragst du, wie es ihm geht.
+    - en: Yes, he is. But now he only wants to ride a sheep!
+      de: Ja. Aber jetzt will er nur noch auf einem Schaf reiten!
+
+story:
+  title: The slowest sheep in Ireland
+  lines:
+    - { en: "Ben's aunt has got a farm and a sheep called Molly.", de: "Bens Tante hat einen Bauernhof und ein Schaf, das Molly heißt." }
+    - { en: "Every summer there is a sheep race in the village.", de: "Jeden Sommer gibt es im Dorf ein Schafrennen." }
+    - { en: "Molly is the slowest sheep in the world!", de: "Molly ist das langsamste Schaf der Welt!", voice: ben }
+    - { en: "The other sheep are younger and stronger.", de: "Die anderen Schafe sind jünger und stärker." }
+    - { en: "But then Molly sees Ben's sandwich.", de: "Aber dann sieht Molly Bens Sandwich." }
+    - { en: "Suddenly she runs faster than a horse.", de: "Plötzlich rennt sie schneller als ein Pferd." }
+    - { en: "Help! She's behind me!", de: "Hilfe! Sie ist hinter mir!", voice: ben }
+    - { en: "Ben arrives first and Molly is second.", de: "Ben kommt als Erster an und Molly ist Zweite." }
+    - { en: "She gets the best prize: the sandwich!", de: "Sie bekommt den besten Preis: das Sandwich!" }
+  questions:
+    - q: Was sagt Ben über Molly?
+      options:
+        - Sie ist sehr langsam.
+        - Sie ist sehr jung.
+        - Sie ist gefährlich.
+    - q: Warum rennt Molly plötzlich so schnell?
+      options:
+        - Sie will Bens Sandwich.
+        - Sie hat Angst vor einem Hund.
+        - Ben ruft sie.
+    - q: Wer kommt zuerst an?
+      options:
+        - Ben
+        - Molly
+        - Ein Pferd
+
+listening:
+  title: "Eine Nachricht von Ben"
+  setting: "Ben ist in den Ferien auf dem Bauernhof seiner Tante und schickt dir eine Sprachnachricht."
+  figure: ben
+  lines:
+    - { en: "Hey, it's Ben! I'm on my aunt's farm in Ireland.", de: "Hey, hier ist Ben! Ich bin auf dem Bauernhof meiner Tante in Irland.", voice: ben }
+    - { en: "It's bigger than our school!", de: "Er ist größer als unsere Schule!", voice: ben }
+    - { en: "There are forty cows, and I must get up at six.", de: "Es gibt vierzig Kühe und ich muss um sechs aufstehen.", voice: ben }
+    - { en: "The cows are nice, but the goose is the worst animal in the world.", de: "Die Kühe sind nett, aber die Gans ist das schlimmste Tier der Welt.", voice: ben }
+    - { en: "She runs after me every morning.", de: "Sie rennt mir jeden Morgen hinterher.", voice: ben }
+    - { en: "Yesterday we climbed a mountain and saw the sea.", de: "Gestern sind wir auf einen Berg gestiegen und haben das Meer gesehen.", voice: ben }
+    - { en: "It was the best day of the holidays!", de: "Es war der beste Tag der Ferien!", voice: ben }
+  gist:
+    q: "Was erzählt Ben?"
+    options:
+      - "Wie es auf dem Bauernhof ist"
+      - "Warum er nach Hause will"
+      - "Was er zum Geburtstag bekommen hat"
+  details:
+    - q: "Wie viele Kühe gibt es?"
+      options:
+        - "Vierzig"
+        - "Vierzehn"
+        - "Sechs"
+    - q: "Welches Tier mag Ben nicht?"
+      options:
+        - "Die Gans"
+        - "Die Kuh"
+        - "Das Pferd"
+    - q: "Was hat Ben gestern gemacht?"
+      options:
+        - "Er war auf einem Berg."
+        - "Er war im Meer schwimmen."
+        - "Er war in der Schule."
+  points:
+    - "Ben ist auf dem Bauernhof seiner Tante."
+    - "Dort gibt es vierzig Kühe."
+    - "Er steht um sechs auf."
+    - "Die Gans rennt ihm jeden Morgen hinterher."
+    - "Gestern war er auf einem Berg und sah das Meer."
+
+reading:
+  title: "Mr Khan's new hat"
+  words:
+    - { id: path, en: "path", de: "Weg" }
+    - { id: fog, en: "fog", de: "Nebel" }
+    - { id: edge, en: "edge", de: "Rand" }
+    - { id: wind, en: "wind", de: "Wind" }
+    - { id: to-blow, en: "to blow", de: "wehen" }
+    - { id: bird, en: "bird", de: "Vogel" }
+    - { id: to-fly, en: "to fly", de: "fliegen" }
+    - { id: hat, en: "hat", de: "Hut" }
+    - { id: goat, en: "goat", de: "Ziege" }
+    - { id: to-follow, en: "to follow", de: "folgen" }
+  lines:
+    - { en: "On Sunday we visited the cliffs with Mr Khan.", de: "Am Sonntag besuchten wir mit Herrn Khan die Klippen." }
+    - { en: "The path was long and there was a lot of fog.", de: "Der Weg war lang und es war sehr neblig." }
+    - { en: "Mr Khan walked slowly and didn't go near the edge.", de: "Herr Khan ging langsam und hielt sich vom Rand fern." }
+    - { en: "Then the wind started to blow, and we saw the sea.", de: "Dann begann der Wind zu wehen und wir sahen das Meer." }
+    - { en: "There were hundreds of birds. Some can fly faster than a car!", de: "Da waren Hunderte von Vögeln. Manche können schneller fliegen als ein Auto!" }
+    - { en: "Suddenly the wind took Mr Khan's new hat.", de: "Plötzlich nahm der Wind den neuen Hut von Herrn Khan mit." }
+    - { en: "He followed it quickly, but a goat was faster.", de: "Er lief ihm schnell hinterher, aber eine Ziege war schneller." }
+    - { en: "For the goat it was the best lunch of the week!", de: "Für die Ziege war es das beste Mittagessen der Woche!" }
+  questions:
+    - q: "Wie war das Wetter am Anfang?"
+      options:
+        - "Neblig"
+        - "Sonnig"
+        - "Regnerisch"
+    - q: "Was ist mit dem Hut passiert?"
+      options:
+        - "Eine Ziege hat ihn gefressen."
+        - "Er fiel ins Meer."
+        - "Ein Vogel nahm ihn mit."
+    - q: "Was können manche Vögel dort?"
+      options:
+        - "Schneller fliegen als ein Auto"
+        - "Lauter singen als Mr Khan"
+        - "Tiefer tauchen als ein Fisch"
+
+literal:
+  dialog:
+    - "Schau, zwei Pferde! Welches eine tust du mögen?"
+    - "Das braune eine. Es-ist kleiner als das weiße eine."
+    - "Gute Idee! Ist es dein erstes Mal auf einem Pferd?"
+    - "Ja, und ich-bin ein bisschen ängstlich."
+    - "Nicht sorgen. Steig auf vorsichtig und reite langsam."
+    - "OK. Ist dies richtig?"
+    - "Perfekt! Du reitest besser als Ben."
+    - "Wirklich? Was passierte zu Ben?"
+    - "Er war in dem Fluss drei Male! Aber er hatte das meist schwierige Pferd."
+    - "Armer Ben! Ist er OK?"
+    - "Ja, er ist. Aber jetzt er nur will zu reiten ein Schaf!"
+  story:
+    - "Bens Tante hat bekommen einen Bauernhof und ein Schaf genannt Molly."
+    - "Jeden Sommer dort ist ein Schaf Rennen in dem Dorf."
+    - "Molly ist das langsamste Schaf in der Welt!"
+    - "Die anderen Schafe sind jünger und stärker."
+    - "Aber dann Molly sieht Bens Sandwich."
+    - "Plötzlich sie rennt schneller als ein Pferd."
+    - "Hilfe! Sie-ist hinter mir!"
+    - "Ben kommt-an erster und Molly ist zweite."
+    - "Sie bekommt den besten Preis: das Sandwich!"
+  listening:
+    - "Hey, es-ist Ben! Ich-bin auf meiner Tante Bauernhof in Irland."
+    - "Er-ist größer als unsere Schule!"
+    - "Dort sind vierzig Kühe, und ich muss bekommen auf um sechs."
+    - "Die Kühe sind nett, aber die Gans ist das schlimmste Tier in der Welt."
+    - "Sie rennt nach mir jeden Morgen."
+    - "Gestern wir kletterten einen Berg und sahen das Meer."
+    - "Es war der beste Tag von den Ferien!"
+  reading:
+    - "An Sonntag wir besuchten die Klippen mit Herr Khan."
+    - "Der Weg war lang und dort war eine Menge von Nebel."
+    - "Herr Khan ging langsam und tat-nicht gehen nahe dem Rand."
+    - "Dann der Wind begann zu wehen, und wir sahen das Meer."
+    - "Dort waren Hunderte von Vögeln. Manche können fliegen schneller als ein Auto!"
+    - "Plötzlich der Wind nahm Herr Khans neuen Hut."
+    - "Er folgte ihm schnell, aber eine Ziege war schneller."
+    - "Für die Ziege es war das beste Mittagessen von der Woche!"

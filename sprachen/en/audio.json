@@ -791,6 +791,1714 @@
   "text": "The sheep didn't sleep at all!",
   "voice": "rose"
  },
+ "my-town.town": {
+  "text": "town",
+  "voice": "khan"
+ },
+ "my-town.castle": {
+  "text": "castle",
+  "voice": "ruby"
+ },
+ "my-town.bridge": {
+  "text": "bridge",
+  "voice": "rose"
+ },
+ "my-town.shop": {
+  "text": "shop",
+  "voice": "khan"
+ },
+ "my-town.square": {
+  "text": "square",
+  "voice": "rose"
+ },
+ "my-town.s01": {
+  "text": "There is a castle in our town.",
+  "voice": "ruby"
+ },
+ "my-town.s02": {
+  "text": "There are two bridges.",
+  "voice": "rose"
+ },
+ "my-town.s03": {
+  "text": "Is there a library near here?",
+  "voice": "khan"
+ },
+ "my-town.s04": {
+  "text": "There isn't a cinema.",
+  "voice": "ben"
+ },
+ "my-town.s05": {
+  "text": "There were a lot of people in the square.",
+  "voice": "ruby"
+ },
+ "my-town.s06": {
+  "text": "The shop is next to the castle.",
+  "voice": "rose"
+ },
+ "my-town.market": {
+  "text": "market",
+  "voice": "ruby"
+ },
+ "my-town.strawberry": {
+  "text": "strawberry",
+  "voice": "ben"
+ },
+ "my-town.box": {
+  "text": "box",
+  "voice": "ben"
+ },
+ "my-town.child": {
+  "text": "child",
+  "voice": "ruby"
+ },
+ "my-town.foot": {
+  "text": "foot",
+  "voice": "khan"
+ },
+ "my-town.s07": {
+  "text": "The boxes are heavy.",
+  "voice": "khan"
+ },
+ "my-town.s08": {
+  "text": "We bought strawberries at the market.",
+  "voice": "ben"
+ },
+ "my-town.s09": {
+  "text": "The children are eating ice cream.",
+  "voice": "ruby"
+ },
+ "my-town.s10": {
+  "text": "My feet are cold.",
+  "voice": "khan"
+ },
+ "my-town.s11": {
+  "text": "Two women are waiting for the bus.",
+  "voice": "ben"
+ },
+ "my-town.s12": {
+  "text": "The market is open on Saturdays.",
+  "voice": "ruby"
+ },
+ "my-town.sweets": {
+  "text": "sweets",
+  "voice": "ben"
+ },
+ "my-town.stamp": {
+  "text": "stamp",
+  "voice": "ben"
+ },
+ "my-town.water": {
+  "text": "water",
+  "voice": "ben"
+ },
+ "my-town.hungry": {
+  "text": "hungry",
+  "voice": "rose"
+ },
+ "my-town.thirsty": {
+  "text": "thirsty",
+  "voice": "ben"
+ },
+ "my-town.s13": {
+  "text": "I've got some sweets.",
+  "voice": "rose"
+ },
+ "my-town.s14": {
+  "text": "We don't need any stamps.",
+  "voice": "khan"
+ },
+ "my-town.s15": {
+  "text": "Are there any shops here?",
+  "voice": "ben"
+ },
+ "my-town.s16": {
+  "text": "Can I have some water, please?",
+  "voice": "ruby"
+ },
+ "my-town.s17": {
+  "text": "There isn't any bread.",
+  "voice": "rose"
+ },
+ "my-town.s18": {
+  "text": "I'm hungry and thirsty.",
+  "voice": "khan"
+ },
+ "my-town.ticket": {
+  "text": "ticket",
+  "voice": "ruby"
+ },
+ "my-town.to-cross": {
+  "text": "to cross",
+  "voice": "khan"
+ },
+ "my-town.traffic-lights": {
+  "text": "traffic lights",
+  "voice": "rose"
+ },
+ "my-town.quiet": {
+  "text": "quiet",
+  "voice": "ruby"
+ },
+ "my-town.careful": {
+  "text": "careful",
+  "voice": "ruby"
+ },
+ "my-town.s19": {
+  "text": "You must be quiet.",
+  "voice": "ben"
+ },
+ "my-town.s20": {
+  "text": "Ben can ride a bike.",
+  "voice": "rose"
+ },
+ "my-town.s21": {
+  "text": "You mustn't cross the street here.",
+  "voice": "khan"
+ },
+ "my-town.s22": {
+  "text": "We must buy a ticket.",
+  "voice": "ben"
+ },
+ "my-town.s23": {
+  "text": "Be careful!",
+  "voice": "ruby"
+ },
+ "my-town.s24": {
+  "text": "Stop at the traffic lights!",
+  "voice": "rose"
+ },
+ "my-town.neighbour": {
+  "text": "neighbour",
+  "voice": "rose"
+ },
+ "my-town.present": {
+  "text": "present",
+  "voice": "ben"
+ },
+ "my-town.to-show": {
+  "text": "to show",
+  "voice": "ben"
+ },
+ "my-town.to-ask": {
+  "text": "to ask",
+  "voice": "ben"
+ },
+ "my-town.to-know": {
+  "text": "to know",
+  "voice": "rose"
+ },
+ "my-town.s25": {
+  "text": "Can you show me the castle?",
+  "voice": "khan"
+ },
+ "my-town.s26": {
+  "text": "I don't know him.",
+  "voice": "ben"
+ },
+ "my-town.s27": {
+  "text": "The children are here. I can see them.",
+  "voice": "ruby"
+ },
+ "my-town.s28": {
+  "text": "She bought us a present.",
+  "voice": "rose"
+ },
+ "my-town.s29": {
+  "text": "I saw Ruby and asked her.",
+  "voice": "khan"
+ },
+ "my-town.s30": {
+  "text": "Let's ask our neighbour.",
+  "voice": "ruby"
+ },
+ "my-town.ghost": {
+  "text": "ghost",
+  "voice": "ben"
+ },
+ "my-town.tour": {
+  "text": "tour",
+  "voice": "ruby"
+ },
+ "my-town.guide": {
+  "text": "guide",
+  "voice": "ruby"
+ },
+ "my-town.candle": {
+  "text": "candle",
+  "voice": "rose"
+ },
+ "my-town.dark": {
+  "text": "dark",
+  "voice": "khan"
+ },
+ "my-town.stairs": {
+  "text": "stairs",
+  "voice": "khan"
+ },
+ "my-town.scary": {
+  "text": "scary",
+  "voice": "ruby"
+ },
+ "my-town.suddenly": {
+  "text": "suddenly",
+  "voice": "ruby"
+ },
+ "my-town.to-scream": {
+  "text": "to scream",
+  "voice": "rose"
+ },
+ "my-town.shadow": {
+  "text": "shadow",
+  "voice": "ruby"
+ },
+ "my-town.dialog-1": {
+  "text": "Hello, Alex! Where are you two?",
+  "voice": "khan"
+ },
+ "my-town.dialog-2": {
+  "text": "We're in a big square near the castle.",
+  "voice": "ruby"
+ },
+ "my-town.dialog-3": {
+  "text": "There are three big squares here. What can you see?",
+  "voice": "khan"
+ },
+ "my-town.dialog-4": {
+  "text": "There's a church and a shop with a red door.",
+  "voice": "ruby"
+ },
+ "my-town.dialog-5": {
+  "text": "Ah, I know it! You must cross the bridge.",
+  "voice": "khan"
+ },
+ "my-town.dialog-6": {
+  "text": "Which bridge? There are two.",
+  "voice": "ruby"
+ },
+ "my-town.dialog-7": {
+  "text": "The old one. Is Ben still with you?",
+  "voice": "khan"
+ },
+ "my-town.dialog-8": {
+  "text": "Yes, I can see him. He's buying sweets.",
+  "voice": "ruby"
+ },
+ "my-town.dialog-9": {
+  "text": "Again? Please tell him the bus is waiting!",
+  "voice": "khan"
+ },
+ "my-town.dialog-10": {
+  "text": "OK, we're coming!",
+  "voice": "ruby"
+ },
+ "my-town.dialog-11": {
+  "text": "Good. And bring me some sweets, please!",
+  "voice": "khan"
+ },
+ "my-town.story-1": {
+  "text": "Ruby and Ben are in Edinburgh with their class.",
+  "voice": "rose"
+ },
+ "my-town.story-2": {
+  "text": "They want to see the castle, and Ben has got a map.",
+  "voice": "rose"
+ },
+ "my-town.story-3": {
+  "text": "We must go left here!",
+  "voice": "ben"
+ },
+ "my-town.story-4": {
+  "text": "They walk for an hour, but there isn't a castle.",
+  "voice": "rose"
+ },
+ "my-town.story-5": {
+  "text": "Ben, can you show me the map?",
+  "voice": "ruby"
+ },
+ "my-town.story-6": {
+  "text": "Ruby looks at it and laughs.",
+  "voice": "rose"
+ },
+ "my-town.story-7": {
+  "text": "This is a map of London!",
+  "voice": "ruby"
+ },
+ "my-town.story-8": {
+  "text": "Then they turn around and see the castle behind them.",
+  "voice": "rose"
+ },
+ "my-town.listening-1": {
+  "text": "Hello and welcome to our bus tour!",
+  "voice": "rose"
+ },
+ "my-town.listening-2": {
+  "text": "On the left there is a very old church.",
+  "voice": "rose"
+ },
+ "my-town.listening-3": {
+  "text": "And there on the hill you can see the castle.",
+  "voice": "rose"
+ },
+ "my-town.listening-4": {
+  "text": "Please sit down, you mustn't stand on the bus.",
+  "voice": "rose"
+ },
+ "my-town.listening-5": {
+  "text": "Now we're stopping at the market for an hour.",
+  "voice": "rose"
+ },
+ "my-town.listening-6": {
+  "text": "There are some nice cafés next to the bridge.",
+  "voice": "rose"
+ },
+ "my-town.listening-7": {
+  "text": "The bus leaves at three o'clock, so don't be late!",
+  "voice": "rose"
+ },
+ "my-town.reading-1": {
+  "text": "In the evening our class went on a ghost tour.",
+  "voice": "ruby"
+ },
+ "my-town.reading-2": {
+  "text": "Our guide had a long black coat and a candle.",
+  "voice": "ruby"
+ },
+ "my-town.reading-3": {
+  "text": "We walked down some old, dark stairs.",
+  "voice": "ruby"
+ },
+ "my-town.reading-4": {
+  "text": "It was cold and very scary.",
+  "voice": "ruby"
+ },
+ "my-town.reading-5": {
+  "text": "Suddenly there was a noise, and Ben screamed.",
+  "voice": "ruby"
+ },
+ "my-town.reading-6": {
+  "text": "On the wall we saw a big shadow with two ears!",
+  "voice": "ruby"
+ },
+ "my-town.reading-7": {
+  "text": "But it was only a little cat.",
+  "voice": "ruby"
+ },
+ "my-town.reading-8": {
+  "text": "There aren't any ghosts, but I didn't sleep that night.",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.tomorrow": {
+  "text": "tomorrow",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.suitcase": {
+  "text": "suitcase",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.to-pack": {
+  "text": "to pack",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.ferry": {
+  "text": "ferry",
+  "voice": "ben"
+ },
+ "trip-to-dublin.passport": {
+  "text": "passport",
+  "voice": "rose"
+ },
+ "trip-to-dublin.s01": {
+  "text": "We're going to visit Ireland.",
+  "voice": "rose"
+ },
+ "trip-to-dublin.s02": {
+  "text": "I'm going to pack my suitcase tomorrow.",
+  "voice": "khan"
+ },
+ "trip-to-dublin.s03": {
+  "text": "Are you going to take the ferry?",
+  "voice": "ben"
+ },
+ "trip-to-dublin.s04": {
+  "text": "It's going to rain.",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.s05": {
+  "text": "Ruby isn't going to come.",
+  "voice": "rose"
+ },
+ "trip-to-dublin.s06": {
+  "text": "I can't find my passport.",
+  "voice": "khan"
+ },
+ "trip-to-dublin.aunt": {
+  "text": "aunt",
+  "voice": "rose"
+ },
+ "trip-to-dublin.cousin": {
+  "text": "cousin",
+  "voice": "khan"
+ },
+ "trip-to-dublin.grandparents": {
+  "text": "grandparents",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.room": {
+  "text": "room",
+  "voice": "khan"
+ },
+ "trip-to-dublin.boat": {
+  "text": "boat",
+  "voice": "ben"
+ },
+ "trip-to-dublin.s07": {
+  "text": "This is my aunt's house.",
+  "voice": "ben"
+ },
+ "trip-to-dublin.s08": {
+  "text": "Where is Ben's suitcase?",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.s09": {
+  "text": "My grandparents' boat is very old.",
+  "voice": "rose"
+ },
+ "trip-to-dublin.s10": {
+  "text": "What's the name of the street?",
+  "voice": "ben"
+ },
+ "trip-to-dublin.s11": {
+  "text": "We slept in my cousin's room.",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.s12": {
+  "text": "My aunt lives in Dublin.",
+  "voice": "rose"
+ },
+ "trip-to-dublin.luggage": {
+  "text": "luggage",
+  "voice": "ben"
+ },
+ "trip-to-dublin.time": {
+  "text": "time",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.river": {
+  "text": "river",
+  "voice": "rose"
+ },
+ "trip-to-dublin.cheap": {
+  "text": "cheap",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.expensive": {
+  "text": "expensive",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.s13": {
+  "text": "How many suitcases have you got?",
+  "voice": "khan"
+ },
+ "trip-to-dublin.s14": {
+  "text": "How much luggage have we got?",
+  "voice": "ben"
+ },
+ "trip-to-dublin.s15": {
+  "text": "How much is the ticket?",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.s16": {
+  "text": "We haven't got much time.",
+  "voice": "rose"
+ },
+ "trip-to-dublin.s17": {
+  "text": "The hotel was too expensive.",
+  "voice": "khan"
+ },
+ "trip-to-dublin.s18": {
+  "text": "There are a lot of bridges over the river.",
+  "voice": "ben"
+ },
+ "trip-to-dublin.birthday": {
+  "text": "birthday",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.evening": {
+  "text": "evening",
+  "voice": "rose"
+ },
+ "trip-to-dublin.midnight": {
+  "text": "midnight",
+  "voice": "ben"
+ },
+ "trip-to-dublin.summer": {
+  "text": "summer",
+  "voice": "khan"
+ },
+ "trip-to-dublin.to-arrive": {
+  "text": "to arrive",
+  "voice": "khan"
+ },
+ "trip-to-dublin.s19": {
+  "text": "My birthday is in July.",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.s20": {
+  "text": "The ferry leaves at midnight.",
+  "voice": "khan"
+ },
+ "trip-to-dublin.s21": {
+  "text": "We arrived on Friday.",
+  "voice": "ben"
+ },
+ "trip-to-dublin.s22": {
+  "text": "It was cold in the evening.",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.s23": {
+  "text": "What do you do at the weekend?",
+  "voice": "rose"
+ },
+ "trip-to-dublin.s24": {
+  "text": "In summer we go to the beach.",
+  "voice": "khan"
+ },
+ "trip-to-dublin.menu": {
+  "text": "menu",
+  "voice": "khan"
+ },
+ "trip-to-dublin.soup": {
+  "text": "soup",
+  "voice": "khan"
+ },
+ "trip-to-dublin.juice": {
+  "text": "juice",
+  "voice": "rose"
+ },
+ "trip-to-dublin.bill": {
+  "text": "bill",
+  "voice": "khan"
+ },
+ "trip-to-dublin.to-order": {
+  "text": "to order",
+  "voice": "ben"
+ },
+ "trip-to-dublin.s25": {
+  "text": "I would like some soup, please.",
+  "voice": "ben"
+ },
+ "trip-to-dublin.s26": {
+  "text": "Would you like some juice?",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.s27": {
+  "text": "We would like to order.",
+  "voice": "rose"
+ },
+ "trip-to-dublin.s28": {
+  "text": "Can we have the bill, please?",
+  "voice": "khan"
+ },
+ "trip-to-dublin.s29": {
+  "text": "What would you like to drink?",
+  "voice": "ben"
+ },
+ "trip-to-dublin.s30": {
+  "text": "Mr Khan would like to see the menu.",
+  "voice": "rose"
+ },
+ "trip-to-dublin.postcard": {
+  "text": "postcard",
+  "voice": "ben"
+ },
+ "trip-to-dublin.to-send": {
+  "text": "to send",
+  "voice": "ben"
+ },
+ "trip-to-dublin.narrow": {
+  "text": "narrow",
+  "voice": "khan"
+ },
+ "trip-to-dublin.colourful": {
+  "text": "colourful",
+  "voice": "khan"
+ },
+ "trip-to-dublin.musician": {
+  "text": "musician",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.to-dance": {
+  "text": "to dance",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.harbour": {
+  "text": "harbour",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.seal": {
+  "text": "seal",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.to-smell": {
+  "text": "to smell",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.to-miss": {
+  "text": "to miss",
+  "voice": "ben"
+ },
+ "trip-to-dublin.dialog-1": {
+  "text": "So, dear, what would you like to eat?",
+  "voice": "rose"
+ },
+ "trip-to-dublin.dialog-2": {
+  "text": "I'd like a cheese sandwich, please.",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.dialog-3": {
+  "text": "And would you like some juice?",
+  "voice": "rose"
+ },
+ "trip-to-dublin.dialog-4": {
+  "text": "No, thank you. Just water, please.",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.dialog-5": {
+  "text": "Good. What are we going to do this afternoon?",
+  "voice": "rose"
+ },
+ "trip-to-dublin.dialog-6": {
+  "text": "Let's go on a boat trip!",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.dialog-7": {
+  "text": "Lovely! How much are the tickets?",
+  "voice": "rose"
+ },
+ "trip-to-dublin.dialog-8": {
+  "text": "They're eight euros.",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.dialog-9": {
+  "text": "That's cheap. But where is Ben?",
+  "voice": "rose"
+ },
+ "trip-to-dublin.dialog-10": {
+  "text": "He's outside with the seagulls.",
+  "voice": "ruby"
+ },
+ "trip-to-dublin.dialog-11": {
+  "text": "Oh no! They're eating his cousin's birthday cake!",
+  "voice": "rose"
+ },
+ "trip-to-dublin.story-1": {
+  "text": "The class arrives in Dublin in the evening.",
+  "voice": "rose"
+ },
+ "trip-to-dublin.story-2": {
+  "text": "In the hotel Mr Khan opens his suitcase.",
+  "voice": "rose"
+ },
+ "trip-to-dublin.story-3": {
+  "text": "Oh no! This isn't my suitcase!",
+  "voice": "khan"
+ },
+ "trip-to-dublin.story-4": {
+  "text": "There are ten dancing shoes and a red dress in it.",
+  "voice": "rose"
+ },
+ "trip-to-dublin.story-5": {
+  "text": "Then Mr Khan's phone rings.",
+  "voice": "rose"
+ },
+ "trip-to-dublin.story-6": {
+  "text": "A dancer has got his suitcase, and there are a lot of maths tests in it.",
+  "voice": "rose"
+ },
+ "trip-to-dublin.story-7": {
+  "text": "On Friday they meet in a café.",
+  "voice": "rose"
+ },
+ "trip-to-dublin.story-8": {
+  "text": "Mr Khan gets his tests back, and all the answers are right!",
+  "voice": "rose"
+ },
+ "trip-to-dublin.listening-1": {
+  "text": "Good morning and welcome on board!",
+  "voice": "khan"
+ },
+ "trip-to-dublin.listening-2": {
+  "text": "We're going to leave at eight o'clock.",
+  "voice": "khan"
+ },
+ "trip-to-dublin.listening-3": {
+  "text": "We arrive in Dublin at half past eleven.",
+  "voice": "khan"
+ },
+ "trip-to-dublin.listening-4": {
+  "text": "Would you like some breakfast? The café is next to the shop.",
+  "voice": "khan"
+ },
+ "trip-to-dublin.listening-5": {
+  "text": "It's going to be windy, so please be careful outside.",
+  "voice": "khan"
+ },
+ "trip-to-dublin.listening-6": {
+  "text": "You mustn't leave your luggage on the stairs.",
+  "voice": "khan"
+ },
+ "trip-to-dublin.listening-7": {
+  "text": "Have a good trip!",
+  "voice": "khan"
+ },
+ "trip-to-dublin.reading-1": {
+  "text": "Dear Grandpa, I'm sending you a postcard from Dublin.",
+  "voice": "rose"
+ },
+ "trip-to-dublin.reading-2": {
+  "text": "The streets are narrow and the doors are colourful.",
+  "voice": "rose"
+ },
+ "trip-to-dublin.reading-3": {
+  "text": "In the evening there are musicians in the square.",
+  "voice": "rose"
+ },
+ "trip-to-dublin.reading-4": {
+  "text": "Ben can't dance, but he danced with his grandma.",
+  "voice": "rose"
+ },
+ "trip-to-dublin.reading-5": {
+  "text": "Yesterday we took a boat from the harbour.",
+  "voice": "rose"
+ },
+ "trip-to-dublin.reading-6": {
+  "text": "We saw a lot of seals, and they didn't smell very good!",
+  "voice": "rose"
+ },
+ "trip-to-dublin.reading-7": {
+  "text": "Tomorrow we're going to buy some presents.",
+  "voice": "rose"
+ },
+ "trip-to-dublin.reading-8": {
+  "text": "I miss you and your pancakes! Love, Ruby",
+  "voice": "rose"
+ },
+ "countryside.horse": {
+  "text": "horse",
+  "voice": "ben"
+ },
+ "countryside.cow": {
+  "text": "cow",
+  "voice": "rose"
+ },
+ "countryside.cliff": {
+  "text": "cliff",
+  "voice": "khan"
+ },
+ "countryside.fast": {
+  "text": "fast",
+  "voice": "khan"
+ },
+ "countryside.strong": {
+  "text": "strong",
+  "voice": "rose"
+ },
+ "countryside.s01": {
+  "text": "The horse is faster than the cow.",
+  "voice": "khan"
+ },
+ "countryside.s02": {
+  "text": "My brother is older than me.",
+  "voice": "ben"
+ },
+ "countryside.s03": {
+  "text": "Cows are bigger than sheep.",
+  "voice": "ruby"
+ },
+ "countryside.s04": {
+  "text": "It's colder today than yesterday.",
+  "voice": "rose"
+ },
+ "countryside.s05": {
+  "text": "Who is stronger?",
+  "voice": "khan"
+ },
+ "countryside.s06": {
+  "text": "The dog is happier now.",
+  "voice": "ben"
+ },
+ "countryside.beautiful": {
+  "text": "beautiful",
+  "voice": "ben"
+ },
+ "countryside.dangerous": {
+  "text": "dangerous",
+  "voice": "ruby"
+ },
+ "countryside.difficult": {
+  "text": "difficult",
+  "voice": "ruby"
+ },
+ "countryside.exciting": {
+  "text": "exciting",
+  "voice": "rose"
+ },
+ "countryside.field": {
+  "text": "field",
+  "voice": "ruby"
+ },
+ "countryside.s07": {
+  "text": "The cliffs are more beautiful than the beach.",
+  "voice": "ruby"
+ },
+ "countryside.s08": {
+  "text": "This question is more difficult.",
+  "voice": "rose"
+ },
+ "countryside.s09": {
+  "text": "The river is more dangerous than the sea.",
+  "voice": "khan"
+ },
+ "countryside.s10": {
+  "text": "Ben is as tall as his dad.",
+  "voice": "ruby"
+ },
+ "countryside.s11": {
+  "text": "The film isn't as exciting as the book.",
+  "voice": "rose"
+ },
+ "countryside.s12": {
+  "text": "There's a horse in the field.",
+  "voice": "khan"
+ },
+ "countryside.animal": {
+  "text": "animal",
+  "voice": "khan"
+ },
+ "countryside.mountain": {
+  "text": "mountain",
+  "voice": "ben"
+ },
+ "countryside.lake": {
+  "text": "lake",
+  "voice": "rose"
+ },
+ "countryside.world": {
+  "text": "world",
+  "voice": "ruby"
+ },
+ "countryside.slow": {
+  "text": "slow",
+  "voice": "ben"
+ },
+ "countryside.s13": {
+  "text": "This is the highest mountain in Ireland.",
+  "voice": "ben"
+ },
+ "countryside.s14": {
+  "text": "It's the most beautiful lake in the world.",
+  "voice": "ruby"
+ },
+ "countryside.s15": {
+  "text": "Ruby is the fastest girl in the class.",
+  "voice": "rose"
+ },
+ "countryside.s16": {
+  "text": "What's your favourite animal?",
+  "voice": "khan"
+ },
+ "countryside.s17": {
+  "text": "The blue whale is the biggest animal in the world.",
+  "voice": "ben"
+ },
+ "countryside.s18": {
+  "text": "The bus is too slow.",
+  "voice": "ruby"
+ },
+ "countryside.gate": {
+  "text": "gate",
+  "voice": "rose"
+ },
+ "countryside.to-drive": {
+  "text": "to drive",
+  "voice": "khan"
+ },
+ "countryside.to-sing": {
+  "text": "to sing",
+  "voice": "ben"
+ },
+ "countryside.to-climb": {
+  "text": "to climb",
+  "voice": "rose"
+ },
+ "countryside.to-shout": {
+  "text": "to shout",
+  "voice": "rose"
+ },
+ "countryside.s19": {
+  "text": "Please drive slowly.",
+  "voice": "rose"
+ },
+ "countryside.s20": {
+  "text": "She sings beautifully.",
+  "voice": "ben"
+ },
+ "countryside.s21": {
+  "text": "Close the gate quietly.",
+  "voice": "ruby"
+ },
+ "countryside.s22": {
+  "text": "The horse is very quiet.",
+  "voice": "rose"
+ },
+ "countryside.s23": {
+  "text": "He climbed carefully over the wall.",
+  "voice": "khan"
+ },
+ "countryside.s24": {
+  "text": "Don't shout, the sheep are sleeping!",
+  "voice": "ben"
+ },
+ "countryside.team": {
+  "text": "team",
+  "voice": "ben"
+ },
+ "countryside.player": {
+  "text": "player",
+  "voice": "ben"
+ },
+ "countryside.match": {
+  "text": "match",
+  "voice": "ben"
+ },
+ "countryside.to-win": {
+  "text": "to win",
+  "voice": "ruby"
+ },
+ "countryside.bad": {
+  "text": "bad",
+  "voice": "ben"
+ },
+ "countryside.s25": {
+  "text": "Our team is better than yours.",
+  "voice": "ruby"
+ },
+ "countryside.s26": {
+  "text": "Ruby is the best player.",
+  "voice": "rose"
+ },
+ "countryside.s27": {
+  "text": "You play very well.",
+  "voice": "khan"
+ },
+ "countryside.s28": {
+  "text": "The weather is worse today.",
+  "voice": "ben"
+ },
+ "countryside.s29": {
+  "text": "We're going to win the match.",
+  "voice": "ruby"
+ },
+ "countryside.s30": {
+  "text": "It was a bad match.",
+  "voice": "khan"
+ },
+ "countryside.path": {
+  "text": "path",
+  "voice": "ben"
+ },
+ "countryside.fog": {
+  "text": "fog",
+  "voice": "ruby"
+ },
+ "countryside.edge": {
+  "text": "edge",
+  "voice": "ben"
+ },
+ "countryside.wind": {
+  "text": "wind",
+  "voice": "khan"
+ },
+ "countryside.to-blow": {
+  "text": "to blow",
+  "voice": "khan"
+ },
+ "countryside.bird": {
+  "text": "bird",
+  "voice": "ben"
+ },
+ "countryside.to-fly": {
+  "text": "to fly",
+  "voice": "ben"
+ },
+ "countryside.hat": {
+  "text": "hat",
+  "voice": "rose"
+ },
+ "countryside.goat": {
+  "text": "goat",
+  "voice": "rose"
+ },
+ "countryside.to-follow": {
+  "text": "to follow",
+  "voice": "rose"
+ },
+ "countryside.dialog-1": {
+  "text": "Look, two horses! Which one do you like?",
+  "voice": "ruby"
+ },
+ "countryside.dialog-2": {
+  "text": "The brown one. It's smaller than the white one.",
+  "voice": "ben"
+ },
+ "countryside.dialog-3": {
+  "text": "Good idea! Is it your first time on a horse?",
+  "voice": "ruby"
+ },
+ "countryside.dialog-4": {
+  "text": "Yes, and I'm a bit scared.",
+  "voice": "ben"
+ },
+ "countryside.dialog-5": {
+  "text": "Don't worry. Get on carefully and ride slowly.",
+  "voice": "ruby"
+ },
+ "countryside.dialog-6": {
+  "text": "OK. Is this right?",
+  "voice": "ben"
+ },
+ "countryside.dialog-7": {
+  "text": "Perfect! You ride better than Ben.",
+  "voice": "ruby"
+ },
+ "countryside.dialog-8": {
+  "text": "Really? What happened to Ben?",
+  "voice": "ben"
+ },
+ "countryside.dialog-9": {
+  "text": "He was in the river three times! But he had the most difficult horse.",
+  "voice": "ruby"
+ },
+ "countryside.dialog-10": {
+  "text": "Poor Ben! Is he OK?",
+  "voice": "ben"
+ },
+ "countryside.dialog-11": {
+  "text": "Yes, he is. But now he only wants to ride a sheep!",
+  "voice": "ruby"
+ },
+ "countryside.story-1": {
+  "text": "Ben's aunt has got a farm and a sheep called Molly.",
+  "voice": "rose"
+ },
+ "countryside.story-2": {
+  "text": "Every summer there is a sheep race in the village.",
+  "voice": "rose"
+ },
+ "countryside.story-3": {
+  "text": "Molly is the slowest sheep in the world!",
+  "voice": "ben"
+ },
+ "countryside.story-4": {
+  "text": "The other sheep are younger and stronger.",
+  "voice": "rose"
+ },
+ "countryside.story-5": {
+  "text": "But then Molly sees Ben's sandwich.",
+  "voice": "rose"
+ },
+ "countryside.story-6": {
+  "text": "Suddenly she runs faster than a horse.",
+  "voice": "rose"
+ },
+ "countryside.story-7": {
+  "text": "Help! She's behind me!",
+  "voice": "ben"
+ },
+ "countryside.story-8": {
+  "text": "Ben arrives first and Molly is second.",
+  "voice": "rose"
+ },
+ "countryside.story-9": {
+  "text": "She gets the best prize: the sandwich!",
+  "voice": "rose"
+ },
+ "countryside.listening-1": {
+  "text": "Hey, it's Ben! I'm on my aunt's farm in Ireland.",
+  "voice": "ben"
+ },
+ "countryside.listening-2": {
+  "text": "It's bigger than our school!",
+  "voice": "ben"
+ },
+ "countryside.listening-3": {
+  "text": "There are forty cows, and I must get up at six.",
+  "voice": "ben"
+ },
+ "countryside.listening-4": {
+  "text": "The cows are nice, but the goose is the worst animal in the world.",
+  "voice": "ben"
+ },
+ "countryside.listening-5": {
+  "text": "She runs after me every morning.",
+  "voice": "ben"
+ },
+ "countryside.listening-6": {
+  "text": "Yesterday we climbed a mountain and saw the sea.",
+  "voice": "ben"
+ },
+ "countryside.listening-7": {
+  "text": "It was the best day of the holidays!",
+  "voice": "ben"
+ },
+ "countryside.reading-1": {
+  "text": "On Sunday we visited the cliffs with Mr Khan.",
+  "voice": "khan"
+ },
+ "countryside.reading-2": {
+  "text": "The path was long and there was a lot of fog.",
+  "voice": "khan"
+ },
+ "countryside.reading-3": {
+  "text": "Mr Khan walked slowly and didn't go near the edge.",
+  "voice": "khan"
+ },
+ "countryside.reading-4": {
+  "text": "Then the wind started to blow, and we saw the sea.",
+  "voice": "khan"
+ },
+ "countryside.reading-5": {
+  "text": "There were hundreds of birds. Some can fly faster than a car!",
+  "voice": "khan"
+ },
+ "countryside.reading-6": {
+  "text": "Suddenly the wind took Mr Khan's new hat.",
+  "voice": "khan"
+ },
+ "countryside.reading-7": {
+  "text": "He followed it quickly, but a goat was faster.",
+  "voice": "khan"
+ },
+ "countryside.reading-8": {
+  "text": "For the goat it was the best lunch of the week!",
+  "voice": "khan"
+ },
+ "stormy-coast.storm": {
+  "text": "storm",
+  "voice": "rose"
+ },
+ "stormy-coast.coast": {
+  "text": "coast",
+  "voice": "khan"
+ },
+ "stormy-coast.umbrella": {
+  "text": "umbrella",
+  "voice": "ruby"
+ },
+ "stormy-coast.soon": {
+  "text": "soon",
+  "voice": "ben"
+ },
+ "stormy-coast.probably": {
+  "text": "probably",
+  "voice": "ben"
+ },
+ "stormy-coast.s01": {
+  "text": "There will be a storm.",
+  "voice": "ruby"
+ },
+ "stormy-coast.s02": {
+  "text": "Wait, I'll help you!",
+  "voice": "rose"
+ },
+ "stormy-coast.s03": {
+  "text": "It probably won't rain tomorrow.",
+  "voice": "khan"
+ },
+ "stormy-coast.s04": {
+  "text": "Will you call me tomorrow?",
+  "voice": "ben"
+ },
+ "stormy-coast.s05": {
+  "text": "The bus will be here soon.",
+  "voice": "ruby"
+ },
+ "stormy-coast.s06": {
+  "text": "Take an umbrella!",
+  "voice": "rose"
+ },
+ "stormy-coast.wave": {
+  "text": "wave",
+  "voice": "rose"
+ },
+ "stormy-coast.captain": {
+  "text": "captain",
+  "voice": "ruby"
+ },
+ "stormy-coast.to-sail": {
+  "text": "to sail",
+  "voice": "ben"
+ },
+ "stormy-coast.to-fish": {
+  "text": "to fish",
+  "voice": "khan"
+ },
+ "stormy-coast.hand": {
+  "text": "hand",
+  "voice": "ben"
+ },
+ "stormy-coast.s07": {
+  "text": "I was sleeping at ten o'clock.",
+  "voice": "khan"
+ },
+ "stormy-coast.s08": {
+  "text": "They were fishing in the lake.",
+  "voice": "ben"
+ },
+ "stormy-coast.s09": {
+  "text": "What were you doing at eight o'clock?",
+  "voice": "ruby"
+ },
+ "stormy-coast.s10": {
+  "text": "The captain wasn't listening.",
+  "voice": "khan"
+ },
+ "stormy-coast.s11": {
+  "text": "The waves were higher than our boat.",
+  "voice": "ben"
+ },
+ "stormy-coast.s12": {
+  "text": "Give me your hand!",
+  "voice": "ruby"
+ },
+ "stormy-coast.while": {
+  "text": "while",
+  "voice": "rose"
+ },
+ "stormy-coast.light": {
+  "text": "light",
+  "voice": "khan"
+ },
+ "stormy-coast.engine": {
+  "text": "engine",
+  "voice": "khan"
+ },
+ "stormy-coast.to-hear": {
+  "text": "to hear",
+  "voice": "ruby"
+ },
+ "stormy-coast.to-fall": {
+  "text": "to fall",
+  "voice": "rose"
+ },
+ "stormy-coast.s13": {
+  "text": "We were eating when the light went out.",
+  "voice": "rose"
+ },
+ "stormy-coast.s14": {
+  "text": "I was reading when Ben called.",
+  "voice": "khan"
+ },
+ "stormy-coast.s15": {
+  "text": "While we were sailing, the engine stopped.",
+  "voice": "ben"
+ },
+ "stormy-coast.s16": {
+  "text": "He fell when he was running.",
+  "voice": "ruby"
+ },
+ "stormy-coast.s17": {
+  "text": "Did you hear that?",
+  "voice": "rose"
+ },
+ "stormy-coast.s18": {
+  "text": "I heard a strange noise.",
+  "voice": "khan"
+ },
+ "stormy-coast.life-jacket": {
+  "text": "life jacket",
+  "voice": "ben"
+ },
+ "stormy-coast.rope": {
+  "text": "rope",
+  "voice": "khan"
+ },
+ "stormy-coast.safe": {
+  "text": "safe",
+  "voice": "rose"
+ },
+ "stormy-coast.to-repair": {
+  "text": "to repair",
+  "voice": "ben"
+ },
+ "stormy-coast.to-hurry": {
+  "text": "to hurry",
+  "voice": "khan"
+ },
+ "stormy-coast.s19": {
+  "text": "You have to wear a life jacket.",
+  "voice": "ben"
+ },
+ "stormy-coast.s20": {
+  "text": "She has to repair the boat.",
+  "voice": "rose"
+ },
+ "stormy-coast.s21": {
+  "text": "We had to wait for two hours.",
+  "voice": "khan"
+ },
+ "stormy-coast.s22": {
+  "text": "You don't have to come.",
+  "voice": "ben"
+ },
+ "stormy-coast.s23": {
+  "text": "Do I have to get up?",
+  "voice": "ruby"
+ },
+ "stormy-coast.s24": {
+  "text": "Hurry up, it isn't safe here!",
+  "voice": "rose"
+ },
+ "stormy-coast.fire": {
+  "text": "fire",
+  "voice": "khan"
+ },
+ "stormy-coast.blanket": {
+  "text": "blanket",
+  "voice": "ben"
+ },
+ "stormy-coast.dolphin": {
+  "text": "dolphin",
+  "voice": "khan"
+ },
+ "stormy-coast.clear": {
+  "text": "clear",
+  "voice": "rose"
+ },
+ "stormy-coast.to-look-for": {
+  "text": "to look for",
+  "voice": "rose"
+ },
+ "stormy-coast.s25": {
+  "text": "If it rains, we'll stay at home.",
+  "voice": "khan"
+ },
+ "stormy-coast.s26": {
+  "text": "If the sky is clear, you'll see dolphins.",
+  "voice": "ben"
+ },
+ "stormy-coast.s27": {
+  "text": "I'll be cold without a blanket.",
+  "voice": "ruby"
+ },
+ "stormy-coast.s28": {
+  "text": "If you hurry, you will get the bus.",
+  "voice": "rose"
+ },
+ "stormy-coast.s29": {
+  "text": "What will you do if it snows?",
+  "voice": "khan"
+ },
+ "stormy-coast.s30": {
+  "text": "We're looking for a dry place.",
+  "voice": "ruby"
+ },
+ "stormy-coast.bottle": {
+  "text": "bottle",
+  "voice": "khan"
+ },
+ "stormy-coast.letter": {
+  "text": "letter",
+  "voice": "khan"
+ },
+ "stormy-coast.shell": {
+  "text": "shell",
+  "voice": "ruby"
+ },
+ "stormy-coast.stone": {
+  "text": "stone",
+  "voice": "rose"
+ },
+ "stormy-coast.to-float": {
+  "text": "to float",
+  "voice": "khan"
+ },
+ "stormy-coast.address": {
+  "text": "address",
+  "voice": "ruby"
+ },
+ "stormy-coast.secret": {
+  "text": "secret",
+  "voice": "ruby"
+ },
+ "stormy-coast.cave": {
+  "text": "cave",
+  "voice": "rose"
+ },
+ "stormy-coast.to-write": {
+  "text": "to write",
+  "voice": "rose"
+ },
+ "stormy-coast.village": {
+  "text": "village",
+  "voice": "ruby"
+ },
+ "stormy-coast.dialog-1": {
+  "text": "Are you awake? Did you hear that noise?",
+  "voice": "ben"
+ },
+ "stormy-coast.dialog-2": {
+  "text": "No, I was sleeping.",
+  "voice": "ruby"
+ },
+ "stormy-coast.dialog-3": {
+  "text": "The storm is worse now. Will the lighthouse fall down?",
+  "voice": "ben"
+ },
+ "stormy-coast.dialog-4": {
+  "text": "No, it won't. It's very strong.",
+  "voice": "ruby"
+ },
+ "stormy-coast.dialog-5": {
+  "text": "Oh no, the light went out! What do we have to do?",
+  "voice": "ben"
+ },
+ "stormy-coast.dialog-6": {
+  "text": "We have to find a candle.",
+  "voice": "ruby"
+ },
+ "stormy-coast.dialog-7": {
+  "text": "Wait! There's somebody on the stairs!",
+  "voice": "ben"
+ },
+ "stormy-coast.dialog-8": {
+  "text": "If it's a ghost, I'll scream!",
+  "voice": "ruby"
+ },
+ "stormy-coast.dialog-9": {
+  "text": "It isn't a ghost. It's my grandma!",
+  "voice": "ben"
+ },
+ "stormy-coast.dialog-10": {
+  "text": "Rose! What are you doing here?",
+  "voice": "ruby"
+ },
+ "stormy-coast.dialog-11": {
+  "text": "She's got hot chocolate and three blankets. She's the best!",
+  "voice": "ben"
+ },
+ "stormy-coast.story-1": {
+  "text": "When I was young, my brother and I had a small boat.",
+  "voice": "rose"
+ },
+ "stormy-coast.story-2": {
+  "text": "One evening we were fishing when the fog came.",
+  "voice": "rose"
+ },
+ "stormy-coast.story-3": {
+  "text": "Then the engine stopped, and we had to wait.",
+  "voice": "rose"
+ },
+ "stormy-coast.story-4": {
+  "text": "It was cold, and we didn't know the way home.",
+  "voice": "rose"
+ },
+ "stormy-coast.story-5": {
+  "text": "Suddenly I saw a light. It was the lighthouse!",
+  "voice": "rose"
+ },
+ "stormy-coast.story-6": {
+  "text": "We followed the light and came home at midnight.",
+  "voice": "rose"
+ },
+ "stormy-coast.story-7": {
+  "text": "But my mother said that the lighthouse was broken that night!",
+  "voice": "rose"
+ },
+ "stormy-coast.story-8": {
+  "text": "My dad was standing on the cliff with a big lamp.",
+  "voice": "rose"
+ },
+ "stormy-coast.listening-1": {
+  "text": "Good evening! Here is the weather for the west coast.",
+  "voice": "rose"
+ },
+ "stormy-coast.listening-2": {
+  "text": "Tonight there will be a big storm with a lot of rain.",
+  "voice": "rose"
+ },
+ "stormy-coast.listening-3": {
+  "text": "If you've got a boat, you have to bring it into the harbour.",
+  "voice": "rose"
+ },
+ "stormy-coast.listening-4": {
+  "text": "There won't be a ferry to the islands tomorrow.",
+  "voice": "rose"
+ },
+ "stormy-coast.listening-5": {
+  "text": "The schools will be closed too.",
+  "voice": "rose"
+ },
+ "stormy-coast.listening-6": {
+  "text": "On Thursday it will be warmer and drier.",
+  "voice": "rose"
+ },
+ "stormy-coast.listening-7": {
+  "text": "Stay safe and stay at home!",
+  "voice": "rose"
+ },
+ "stormy-coast.reading-1": {
+  "text": "Ruby was looking for shells when she saw a bottle.",
+  "voice": "ruby"
+ },
+ "stormy-coast.reading-2": {
+  "text": "It was floating between two big stones.",
+  "voice": "ruby"
+ },
+ "stormy-coast.reading-3": {
+  "text": "There was a letter in it, but there wasn't an address.",
+  "voice": "ruby"
+ },
+ "stormy-coast.reading-4": {
+  "text": "My name is Sean, I'm ten and I know a secret.",
+  "voice": "ruby"
+ },
+ "stormy-coast.reading-5": {
+  "text": "There is a cave under the lighthouse.",
+  "voice": "ruby"
+ },
+ "stormy-coast.reading-6": {
+  "text": "If you find it, you have to write to me!",
+  "voice": "ruby"
+ },
+ "stormy-coast.reading-7": {
+  "text": "The letter was forty years old.",
+  "voice": "ruby"
+ },
+ "stormy-coast.reading-8": {
+  "text": "Ruby asked in the village, and everybody knew Sean.",
+  "voice": "ruby"
+ },
+ "stormy-coast.reading-9": {
+  "text": "Today he is the captain of the ferry!",
+  "voice": "ruby"
+ },
+ "exam-1.listening-1": {
+  "text": "Hi, it's Ruby! Are you at home on Saturday?",
+  "voice": "ruby"
+ },
+ "exam-1.listening-2": {
+  "text": "My mum and I want to see your town!",
+  "voice": "ruby"
+ },
+ "exam-1.listening-3": {
+  "text": "Our train arrives at half past ten.",
+  "voice": "ruby"
+ },
+ "exam-1.listening-4": {
+  "text": "Can you meet us in the square near the castle?",
+  "voice": "ruby"
+ },
+ "exam-1.listening-5": {
+  "text": "Last week I left my phone on the bus, so I've got a new phone.",
+  "voice": "ruby"
+ },
+ "exam-1.listening-6": {
+  "text": "I bought you a present. It's green and it makes a lot of noise!",
+  "voice": "ruby"
+ },
+ "exam-1.listening-7": {
+  "text": "Are there any good cafés near your school? We're always hungry!",
+  "voice": "ruby"
+ },
+ "exam-1.writing-1": {
+  "text": "Hi, I'm Ben and I live in London.",
+  "voice": "ben"
+ },
+ "exam-1.writing-2": {
+  "text": "My school starts at half past eight.",
+  "voice": "ben"
+ },
+ "exam-1.writing-3": {
+  "text": "There is a big library and there are two playgrounds.",
+  "voice": "ben"
+ },
+ "exam-1.writing-4": {
+  "text": "I like English, but I don't like maths.",
+  "voice": "ben"
+ },
+ "exam-1.speaking-1": {
+  "text": "On Saturday I went to the market with my mum.",
+  "voice": "ruby"
+ },
+ "exam-1.speaking-2": {
+  "text": "We bought some strawberries.",
+  "voice": "ruby"
+ },
+ "exam-1.speaking-3": {
+  "text": "On Sunday I played football, but it rained.",
+  "voice": "ruby"
+ },
+ "exam-1.speaking-4": {
+  "text": "It was a great weekend!",
+  "voice": "ruby"
+ },
+ "exam-2.listening-1": {
+  "text": "Listen, everybody! Tomorrow we're going to visit the island.",
+  "voice": "khan"
+ },
+ "exam-2.listening-2": {
+  "text": "The boat leaves at nine o'clock, so you have to get up early.",
+  "voice": "khan"
+ },
+ "exam-2.listening-3": {
+  "text": "It will be colder than today. Take a warm jacket!",
+  "voice": "khan"
+ },
+ "exam-2.listening-4": {
+  "text": "You don't have to bring any food. There's a café on the island.",
+  "voice": "khan"
+ },
+ "exam-2.listening-5": {
+  "text": "If we're lucky, we'll see some seals.",
+  "voice": "khan"
+ },
+ "exam-2.listening-6": {
+  "text": "If the wind is too strong, we'll go to the castle.",
+  "voice": "khan"
+ },
+ "exam-2.listening-7": {
+  "text": "And please walk carefully on the boat. Last year Ben fell into the water!",
+  "voice": "khan"
+ },
+ "exam-2.writing-1": {
+  "text": "This summer we're going to visit my aunt in Ireland.",
+  "voice": "ruby"
+ },
+ "exam-2.writing-2": {
+  "text": "We're going to take the ferry on Friday.",
+  "voice": "ruby"
+ },
+ "exam-2.writing-3": {
+  "text": "My aunt's house is bigger than our house.",
+  "voice": "ruby"
+ },
+ "exam-2.writing-4": {
+  "text": "If the weather is good, we'll go to the beach.",
+  "voice": "ruby"
+ },
+ "exam-2.speaking-1": {
+  "text": "Hello! I'd like some soup and an apple juice, please.",
+  "voice": "ben"
+ },
+ "exam-2.speaking-2": {
+  "text": "Have you got any chocolate cake?",
+  "voice": "ben"
+ },
+ "exam-2.speaking-3": {
+  "text": "Can I have the bill, please? How much is it?",
+  "voice": "ben"
+ },
  "figure.ruby": {
   "text": "Hi, I'm Ruby! I live in London and I love football.",
   "voice": "ruby"

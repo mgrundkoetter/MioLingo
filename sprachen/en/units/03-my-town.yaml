@@ -1,0 +1,361 @@
+id: my-town
+title: Unterwegs in der Stadt
+subtitle: Orte beschreiben, einkaufen und dich zurechtfinden
+stage: 1
+picture: { en: Edinburgh Castle, de: Die Burg von Edinburgh in Schottland }
+lessons:
+  - rule:
+      id: there-is
+      title: "Es gibt: there is, there are"
+      text:
+        - "„Es gibt“ heißt bei einer Sache *there is*, bei mehreren *there are*. Kurz sagt man *there's*."
+        - "Für die Frage tauschen beide den Platz: *Is there a park?* Für „war“ nimmst du *there was* und *there were*."
+      examples:
+        - { en: "There's a park.", de: "Es gibt einen Park." }
+        - { en: "There are three parks.", de: "Es gibt drei Parks." }
+        - { en: "Is there a park?", de: "Gibt es einen Park?" }
+        - { en: "There isn't a park.", de: "Es gibt keinen Park." }
+      note: "Sag nie *it gives*. Das heißt „es schenkt“ oder „es gibt her“."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Beide Sätze sagen „es gibt“. Warum steht einmal „is“ und einmal „are“?"
+      options:
+        - "Es ist eine Burg, aber es sind zwei Brücken."
+        - "Eine Burg ist größer als eine Brücke."
+        - "„Are“ steht nur bei alten Dingen."
+    words:
+      - { id: town, en: "town", de: "Stadt" }
+      - { id: castle, en: "castle", de: "Burg" }
+      - { id: bridge, en: "bridge", de: "Brücke" }
+      - { id: shop, en: "shop", de: "Laden" }
+      - { id: square, en: "square", de: "Platz" }
+    sentences:
+      - { id: s01, en: "There is a castle in our town.", de: "In unserer Stadt gibt es eine Burg.", alt: [ "In our town there is a castle.", "There is a castle in our city.", "In our city there is a castle." ], gap: [ is, are, am ], why: "Es ist eine einzelne Burg, also *there is*.", rule: there-is }
+      - { id: s02, en: "There are two bridges.", de: "Es gibt zwei Brücken.", gap: [ are, is, am ], why: "Es sind mehrere, also *there are*.", rule: there-is }
+      - { id: s03, en: "Is there a library near here?", de: "Gibt es hier in der Nähe eine Bücherei?", alt: [ "Is there a library around here?", "Is there a library nearby?" ] }
+      - { id: s04, en: "There isn't a cinema.", de: "Es gibt kein Kino.", alt: [ "There is no cinema.", "There isn't any cinema." ] }
+      - { id: s05, en: "There were a lot of people in the square.", de: "Auf dem Platz waren viele Leute.", alt: [ "There were lots of people in the square.", "There were many people in the square.", "In the square there were a lot of people.", "A lot of people were in the square." ], gap: [ were, was, is ], why: "Viele Leute sind Mehrzahl und es ist vorbei, also *were*.", rule: there-is }
+      - { id: s06, en: "The shop is next to the castle.", de: "Der Laden ist neben der Burg.", alt: [ "The shop is beside the castle.", "The store is next to the castle." ] }
+  - rule:
+      id: plural
+      title: "Mehrzahl"
+      text:
+        - "Meist hängst du ein -s an. Nach einem Zischlaut ist es -es: *box, boxes*. Steht vor dem -y ein Konsonant, wird daraus -ies: *city, cities*."
+        - "Einige häufige Wörter haben eine eigene Form, zum Beispiel *child, children*."
+      examples:
+        - { en: "one shop, two shops", de: "ein Laden, zwei Läden" }
+        - { en: "one city, two cities", de: "eine Stadt, zwei Städte" }
+        - { en: "one child, two children", de: "ein Kind, zwei Kinder" }
+        - { en: "one foot, two feet", de: "ein Fuß, zwei Füße" }
+        - { en: "one woman, two women", de: "eine Frau, zwei Frauen" }
+      note: "In der Mehrzahl steht kein Apostroph: *two dogs*. Und *sheep* bleibt gleich: *one sheep, two sheep*."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Eine Kiste heißt „box“, eine Erdbeere „strawberry“. Was passiert in der Mehrzahl?"
+      options:
+        - "Am Ende kommt „-es“ oder „-ies“ statt nur „-s“."
+        - "Das Wort bleibt gleich."
+        - "Vor dem Wort steht „more“."
+    words:
+      - { id: market, en: "market", de: "Markt" }
+      - { id: strawberry, en: "strawberry", de: "Erdbeere" }
+      - { id: box, en: "box", de: "Kiste" }
+      - { id: child, en: "child", de: "Kind" }
+      - { id: foot, en: "foot", de: "Fuß" }
+    sentences:
+      - { id: s07, en: "The boxes are heavy.", de: "Die Kisten sind schwer.", gap: [ boxes, boxs, box ], why: "Nach *x* steht -es.", rule: plural }
+      - { id: s08, en: "We bought strawberries at the market.", de: "Wir haben auf dem Markt Erdbeeren gekauft.", alt: [ "At the market we bought some strawberries.", "At the market we bought strawberries.", "We bought strawberries in the market.", "We bought some strawberries at the market." ], gap: [ strawberries, strawberrys, strawberry ], why: "Aus dem -y wird in der Mehrzahl -ies.", rule: plural }
+      - { id: s09, en: "The children are eating ice cream.", de: "Die Kinder essen gerade Eis.", alt: [ "The kids are eating ice cream." ], gap: [ children, childs, child ], why: "*Child* hat eine eigene Mehrzahl: *children*.", rule: plural }
+      - { id: s10, en: "My feet are cold.", de: "Meine Füße sind kalt.", gap: [ feet, foot, foots ], why: "*Foot* hat eine eigene Mehrzahl: *feet*.", rule: plural }
+      - { id: s11, en: "Two women are waiting for the bus.", de: "Zwei Frauen warten gerade auf den Bus.", gap: [ women, woman, womans ], why: "*Woman* hat eine eigene Mehrzahl: *women*.", rule: plural }
+      - { id: s12, en: "The market is open on Saturdays.", de: "Der Markt hat samstags geöffnet.", alt: [ "The market is open on Saturday.", "On Saturdays the market is open.", "The market is open every Saturday." ] }
+  - rule:
+      id: some-any
+      title: "Ein paar, etwas: some, any"
+      text:
+        - "„Ein paar“ und „etwas“ heißen in normalen Sätzen *some*."
+        - "In Fragen und nach „nicht“ steht meist *any*: *I haven't got any* heißt „ich habe keine“. Im Deutschen lässt man das Wort oft weg."
+      examples:
+        - { en: "I've got some apples.", de: "Ich habe ein paar Äpfel." }
+        - { en: "Have you got any apples?", de: "Hast du Äpfel?" }
+        - { en: "I haven't got any apples.", de: "Ich habe keine Äpfel." }
+      note: "Wenn du um etwas bittest oder etwas anbietest, steht auch in der Frage *some*: *Can I have some water?*"
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Einmal steht „some“, einmal „any“. Was ist im zweiten Satz anders?"
+      options:
+        - "Er sagt, dass man etwas nicht braucht."
+        - "Er ist eine Frage."
+        - "Er handelt von früher."
+    words:
+      - { id: sweets, en: "sweets", de: "Süßigkeiten" }
+      - { id: stamp, en: "stamp", de: "Briefmarke" }
+      - { id: water, en: "water", de: "Wasser" }
+      - { id: hungry, en: "hungry", de: "hungrig" }
+      - { id: thirsty, en: "thirsty", de: "durstig" }
+    sentences:
+      - { id: s13, en: "I've got some sweets.", de: "Ich habe ein paar Süßigkeiten.", alt: [ "I have some sweets.", "I've got a few sweets.", "I have a few sweets." ], gap: [ some, any, a ], why: "Ein normaler Satz ohne „nicht“, also *some*.", rule: some-any }
+      - { id: s14, en: "We don't need any stamps.", de: "Wir brauchen keine Briefmarken.", alt: [ "We need no stamps." ], gap: [ any, some, a ], why: "Nach *don't* steht *any*.", rule: some-any }
+      - { id: s15, en: "Are there any shops here?", de: "Gibt es hier Läden?", alt: [ "Are there shops here?", "Are there any stores here?" ], gap: [ any, a, much ], why: "In Fragen steht meist *any*. *Shops* ist Mehrzahl, deshalb passt *a* nicht.", rule: some-any }
+      - { id: s16, en: "Can I have some water, please?", de: "Kann ich bitte etwas Wasser haben?", alt: [ "Could I have some water, please?", "May I have some water, please?", "Can I please have some water?" ] }
+      - { id: s17, en: "There isn't any bread.", de: "Es gibt kein Brot.", alt: [ "There is no bread." ], gap: [ any, some, a ], why: "Nach „nicht“ steht *any*.", rule: some-any }
+      - { id: s18, en: "I'm hungry and thirsty.", de: "Ich habe Hunger und Durst.", alt: [ "I'm hungry and I'm thirsty.", "I'm thirsty and hungry." ] }
+  - rule:
+      id: can-must
+      title: "Können und müssen: can, must"
+      text:
+        - "*Can* heißt „können“ und „dürfen“, *must* heißt „müssen“. Beide sind bei allen Personen gleich, auch bei *he* und *she*."
+        - "Danach steht die Grundform ohne *to*: *I must go.*"
+      examples:
+        - { en: "She can swim.", de: "Sie kann schwimmen." }
+        - { en: "I can't come.", de: "Ich kann nicht kommen." }
+        - { en: "You must listen.", de: "Du musst zuhören." }
+      note: "Vorsicht, Falle: *You mustn't run* heißt „du darfst nicht rennen“."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Sieh dir das Verb nach „must“ und „can“ an. Was fällt dir auf?"
+      options:
+        - "Es steht in der Grundform."
+        - "Es bekommt ein „-s“."
+        - "Es bekommt ein „-ing“."
+    words:
+      - { id: ticket, en: "ticket", de: "Fahrkarte" }
+      - { id: to-cross, en: "to cross", de: "überqueren" }
+      - { id: traffic-lights, en: "traffic lights", de: "Ampel" }
+      - { id: quiet, en: "quiet", de: "leise, ruhig" }
+      - { id: careful, en: "careful", de: "vorsichtig" }
+    sentences:
+      - { id: s19, en: "You must be quiet.", de: "Du musst leise sein.", alt: [ "You have to be quiet.", "You must be silent.", "You need to be quiet." ], gap: [ be, are, is ], why: "Nach *must* steht die Grundform. Bei „sein“ ist das *be*.", rule: can-must }
+      - { id: s20, en: "Ben can ride a bike.", de: "Ben kann Fahrrad fahren.", alt: [ "Ben can ride a bicycle.", "Ben can cycle." ], gap: [ can, cans, is ], why: "*Can* ist bei allen Personen gleich.", rule: can-must }
+      - { id: s21, en: "You mustn't cross the street here.", de: "Du darfst die Straße hier nicht überqueren.", alt: [ "You can't cross the street here.", "You mustn't cross the road here.", "You can't cross the road here.", "You're not allowed to cross the street here." ], gap: [ "mustn't", "must", "aren't" ], why: "„Nicht dürfen“ heißt *mustn't*.", rule: can-must }
+      - { id: s22, en: "We must buy a ticket.", de: "Wir müssen eine Fahrkarte kaufen.", alt: [ "We have to buy a ticket.", "We need to buy a ticket." ] }
+      - { id: s23, en: "Be careful!", de: "Sei vorsichtig!" }
+      - { id: s24, en: "Stop at the traffic lights!", de: "Halte an der Ampel an!", alt: [ "Stop at the traffic light!" ] }
+  - rule:
+      id: object-pronouns
+      title: "Mich, dir, uns: me, you, us"
+      text:
+        - "„Mich“ und „mir“ sind im Englischen dasselbe Wort: *me*. Genauso heißt *him* „ihn“ und „ihm“."
+        - "*You* und *it* bleiben, wie sie sind."
+      examples:
+        - { en: "He helps me.", de: "Er hilft mir." }
+        - { en: "I like him.", de: "Ich mag ihn." }
+        - { en: "I like her.", de: "Ich mag sie." }
+        - { en: "She knows us.", de: "Sie kennt uns." }
+        - { en: "We see them.", de: "Wir sehen sie." }
+      note: "Auch nach *with*, *for* und *to* stehen diese Formen: *Come with us!* „Lass uns …“ heißt *Let's …*, kurz für *let us*."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "„Me“ und „him“ stehen für „mir“ und „ihn“. Wo stehen sie im Satz?"
+      options:
+        - "Hinter dem Verb"
+        - "Ganz am Anfang"
+        - "Vor dem Verb, wie „I“ und „he“"
+    words:
+      - { id: neighbour, en: "neighbour", de: "Nachbar, Nachbarin" }
+      - { id: present, en: "present", de: "Geschenk" }
+      - { id: to-show, en: "to show", de: "zeigen" }
+      - { id: to-ask, en: "to ask", de: "fragen" }
+      - { id: to-know, en: "to know", de: "kennen, wissen" }
+    sentences:
+      - { id: s25, en: "Can you show me the castle?", de: "Kannst du mir die Burg zeigen?", alt: [ "Could you show me the castle?", "Can you show the castle to me?" ], gap: [ me, my, I ], why: "„Mir“ heißt *me*.", rule: object-pronouns }
+      - { id: s26, en: "I don't know him.", de: "Ich kenne ihn nicht.", gap: [ him, he, her ], why: "„Ihn“ heißt *him*.", rule: object-pronouns }
+      - { id: s27, en: "The children are here. I can see them.", de: "Die Kinder sind hier. Ich kann sie sehen.", alt: [ "The kids are here. I can see them.", "The children are here. I see them." ], gap: [ them, they, her ], why: "*The children* sind mehrere, also *them*.", rule: object-pronouns }
+      - { id: s28, en: "She bought us a present.", de: "Sie hat uns ein Geschenk gekauft.", alt: [ "She bought a present for us.", "She bought us a gift.", "She bought a gift for us." ], gap: [ us, we, our ], why: "„Uns“ heißt hier *us*. *Our* bedeutet „unser“.", rule: object-pronouns }
+      - { id: s29, en: "I saw Ruby and asked her.", de: "Ich habe Ruby gesehen und sie gefragt.", alt: [ "I saw Ruby and I asked her." ], gap: [ her, she, him ], why: "Ruby ist ein Mädchen. „Sie“ hinter dem Verb heißt *her*.", rule: object-pronouns }
+      - { id: s30, en: "Let's ask our neighbour.", de: "Lass uns unsere Nachbarin fragen.", alt: [ "Let's ask our neighbor." ] }
+
+dialog:
+  title: Verlaufen in Edinburgh
+  setting: Ihr seid auf Klassenfahrt in Edinburgh. Du stehst mit Ben irgendwo in der Altstadt, da ruft Mr Khan an.
+  partner: khan
+  turns:
+    - en: Hello, Alex! Where are you two?
+      de: Hallo, Alex! Wo seid ihr zwei?
+    - options:
+        - We're in a big square near the castle.
+        - We're twelve years old.
+        - We're in the wrong uniform.
+      de: Wir sind auf einem großen Platz in der Nähe der Burg.
+      why: "*Where* heißt „wo“, er fragt nach dem Ort."
+    - en: There are three big squares here. What can you see?
+      de: Hier gibt es drei große Plätze. Was könnt ihr sehen?
+    - options:
+        - There's a church and a shop with a red door.
+        - There's a test on Monday morning.
+        - There isn't any homework today.
+      de: Da ist eine Kirche und ein Laden mit einer roten Tür.
+      why: "Mit *there's* beschreibst du, was dort ist."
+    - en: Ah, I know it! You must cross the bridge.
+      de: Ah, den kenne ich! Ihr müsst über die Brücke gehen.
+    - options:
+        - Which bridge? There are two.
+        - Which lesson? There are two.
+        - Which bridge? There is water.
+      de: Welche Brücke? Es gibt zwei.
+      why: Er spricht von einer Brücke, du siehst aber zwei.
+    - en: The old one. Is Ben still with you?
+      de: Die alte. Ist Ben noch bei dir?
+    - options:
+        - Yes, I can see him. He's buying sweets.
+        - Yes, I can see her. She's buying sweets.
+        - Yes, I can see them. They're buying sweets.
+      de: Ja, ich kann ihn sehen. Er kauft gerade Süßigkeiten.
+      why: "Ben ist ein *he*. „Ihn“ heißt *him*."
+    - en: Again? Please tell him the bus is waiting!
+      de: Schon wieder? Sag ihm bitte, der Bus wartet!
+    - options:
+        - OK, we're coming!
+        - OK, we were at home!
+        - OK, we don't like it!
+      de: In Ordnung, wir kommen!
+      why: "Der Bus wartet, ihr macht euch auf den Weg."
+    - en: Good. And bring me some sweets, please!
+      de: Gut. Und bringt mir bitte ein paar Süßigkeiten mit!
+
+story:
+  title: Ben has got a map
+  lines:
+    - { en: "Ruby and Ben are in Edinburgh with their class.", de: "Ruby und Ben sind mit ihrer Klasse in Edinburgh." }
+    - { en: "They want to see the castle, and Ben has got a map.", de: "Sie wollen die Burg sehen und Ben hat einen Stadtplan." }
+    - { en: "We must go left here!", de: "Wir müssen hier nach links!", voice: ben }
+    - { en: "They walk for an hour, but there isn't a castle.", de: "Sie laufen eine Stunde, aber da ist keine Burg." }
+    - { en: "Ben, can you show me the map?", de: "Ben, kannst du mir den Stadtplan zeigen?", voice: ruby }
+    - { en: "Ruby looks at it and laughs.", de: "Ruby schaut ihn an und lacht." }
+    - { en: "This is a map of London!", de: "Das ist ein Stadtplan von London!", voice: ruby }
+    - { en: "Then they turn around and see the castle behind them.", de: "Dann drehen sie sich um und sehen die Burg hinter sich." }
+  questions:
+    - q: Was suchen Ruby und Ben?
+      options:
+        - Die Burg
+        - Den Bahnhof
+        - Einen Laden
+    - q: Wie lange laufen sie?
+      options:
+        - Eine Stunde
+        - Zehn Minuten
+        - Den ganzen Tag
+    - q: Was stimmt mit dem Stadtplan nicht?
+      options:
+        - Er zeigt London.
+        - Er ist nass.
+        - Er ist sehr alt.
+
+listening:
+  title: "Stadtrundfahrt"
+  setting: "Du sitzt mit deiner Klasse in einem Bus und fährst durch Edinburgh. Eine Frau erklärt, was es zu sehen gibt."
+  lines:
+    - { en: "Hello and welcome to our bus tour!", de: "Hallo und willkommen bei unserer Busrundfahrt!", voice: rose }
+    - { en: "On the left there is a very old church.", de: "Links ist eine sehr alte Kirche.", voice: rose }
+    - { en: "And there on the hill you can see the castle.", de: "Und dort auf dem Hügel könnt ihr die Burg sehen.", voice: rose }
+    - { en: "Please sit down, you mustn't stand on the bus.", de: "Bitte setzt euch, ihr dürft im Bus nicht stehen.", voice: rose }
+    - { en: "Now we're stopping at the market for an hour.", de: "Jetzt halten wir für eine Stunde am Markt.", voice: rose }
+    - { en: "There are some nice cafés next to the bridge.", de: "Neben der Brücke gibt es ein paar nette Cafés.", voice: rose }
+    - { en: "The bus leaves at three o'clock, so don't be late!", de: "Der Bus fährt um drei Uhr ab, also kommt nicht zu spät!", voice: rose }
+  gist:
+    q: "Worum geht es?"
+    options:
+      - "Was es in der Stadt zu sehen gibt"
+      - "Warum der Bus nicht fährt"
+      - "Wie die Burg gebaut wurde"
+  details:
+    - q: "Was ist links zu sehen?"
+      options:
+        - "Eine alte Kirche"
+        - "Die Burg"
+        - "Der Markt"
+    - q: "Wie lange hält der Bus am Markt?"
+      options:
+        - "Eine Stunde"
+        - "Drei Stunden"
+        - "Eine halbe Stunde"
+    - q: "Was darf man im Bus nicht?"
+      options:
+        - "Stehen"
+        - "Essen"
+        - "Telefonieren"
+  points:
+    - "Links steht eine alte Kirche, auf dem Hügel die Burg."
+    - "Im Bus darf man nicht stehen."
+    - "Der Bus hält eine Stunde am Markt."
+    - "Neben der Brücke gibt es Cafés."
+    - "Um drei Uhr geht es weiter."
+
+reading:
+  title: "The ghost tour"
+  words:
+    - { id: ghost, en: "ghost", de: "Geist" }
+    - { id: tour, en: "tour", de: "Führung" }
+    - { id: guide, en: "guide", de: "Fremdenführer, Fremdenführerin" }
+    - { id: candle, en: "candle", de: "Kerze" }
+    - { id: dark, en: "dark", de: "dunkel" }
+    - { id: stairs, en: "stairs", de: "Treppe" }
+    - { id: scary, en: "scary", de: "gruselig" }
+    - { id: suddenly, en: "suddenly", de: "plötzlich" }
+    - { id: to-scream, en: "to scream", de: "schreien" }
+    - { id: shadow, en: "shadow", de: "Schatten" }
+  lines:
+    - { en: "In the evening our class went on a ghost tour.", de: "Am Abend machte unsere Klasse eine Geisterführung." }
+    - { en: "Our guide had a long black coat and a candle.", de: "Unsere Führerin hatte einen langen schwarzen Mantel und eine Kerze." }
+    - { en: "We walked down some old, dark stairs.", de: "Wir gingen eine alte, dunkle Treppe hinunter." }
+    - { en: "It was cold and very scary.", de: "Es war kalt und sehr gruselig." }
+    - { en: "Suddenly there was a noise, and Ben screamed.", de: "Plötzlich war da ein Geräusch und Ben schrie." }
+    - { en: "On the wall we saw a big shadow with two ears!", de: "An der Wand sahen wir einen großen Schatten mit zwei Ohren!" }
+    - { en: "But it was only a little cat.", de: "Aber es war nur eine kleine Katze." }
+    - { en: "There aren't any ghosts, but I didn't sleep that night.", de: "Es gibt keine Geister, aber in der Nacht habe ich nicht geschlafen." }
+  questions:
+    - q: "Was hatte die Führerin dabei?"
+      options:
+        - "Eine Kerze"
+        - "Eine Katze"
+        - "Einen Stadtplan"
+    - q: "Wohin ging die Klasse?"
+      options:
+        - "Eine dunkle Treppe hinunter"
+        - "Auf einen Berg"
+        - "In eine Kirche"
+    - q: "Wovon kam der Schatten?"
+      options:
+        - "Von einer Katze"
+        - "Von einem Geist"
+        - "Von Ben"
+
+literal:
+  dialog:
+    - "Hallo, Alex! Wo seid ihr zwei?"
+    - "Wir-sind in einem großen Platz nahe der Burg."
+    - "Dort sind drei große Plätze hier. Was kannst du sehen?"
+    - "Dort-ist eine Kirche und ein Laden mit einer roten Tür."
+    - "Ah, ich kenne ihn! Ihr müsst überqueren die Brücke."
+    - "Welche Brücke? Dort sind zwei."
+    - "Die alte eine. Ist Ben noch mit dir?"
+    - "Ja, ich kann sehen ihn. Er-ist kaufend Süßigkeiten."
+    - "Wieder? Bitte sage ihm der Bus ist wartend!"
+    - "OK, wir-sind kommend!"
+    - "Gut. Und bringt mir einige Süßigkeiten, bitte!"
+  story:
+    - "Ruby und Ben sind in Edinburgh mit ihrer Klasse."
+    - "Sie wollen zu sehen die Burg, und Ben hat bekommen einen Stadtplan."
+    - "Wir müssen gehen links hier!"
+    - "Sie laufen für eine Stunde, aber dort ist-nicht eine Burg."
+    - "Ben, kannst du zeigen mir den Stadtplan?"
+    - "Ruby schaut auf ihn und lacht."
+    - "Dies ist ein Stadtplan von London!"
+    - "Dann sie drehen herum und sehen die Burg hinter ihnen."
+  listening:
+    - "Hallo und willkommen zu unserer Bus Tour!"
+    - "Auf der linken dort ist eine sehr alte Kirche."
+    - "Und dort auf dem Hügel ihr könnt sehen die Burg."
+    - "Bitte sitzt nieder, ihr dürft-nicht stehen auf dem Bus."
+    - "Jetzt wir-sind haltend an dem Markt für eine Stunde."
+    - "Dort sind einige nette Cafés nächst zu der Brücke."
+    - "Der Bus fährt-ab um drei Uhr, also nicht sein spät!"
+  reading:
+    - "In dem Abend unsere Klasse ging auf eine Geister Führung."
+    - "Unsere Führerin hatte einen langen schwarzen Mantel und eine Kerze."
+    - "Wir gingen hinunter einige alte, dunkle Stufen."
+    - "Es war kalt und sehr gruselig."
+    - "Plötzlich dort war ein Geräusch, und Ben schrie."
+    - "An der Wand wir sahen einen großen Schatten mit zwei Ohren!"
+    - "Aber es war nur eine kleine Katze."
+    - "Dort sind-nicht irgendwelche Geister, aber ich tat-nicht schlafen jene Nacht."

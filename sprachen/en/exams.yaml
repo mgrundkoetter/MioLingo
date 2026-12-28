@@ -1,0 +1,88 @@
+# Ein Test je Stufe. Der Hörtext kommt vorher nirgends vor und nutzt nur Grammatik bis zu dieser Stufe.
+
+- stage: 1
+  listening:
+    title: A message from Ruby
+    setting: Ruby hat dir eine Sprachnachricht geschickt.
+    figure: ruby
+    voice: ruby
+    lines:
+      - { en: "Hi, it's Ruby! Are you at home on Saturday?", de: "Hallo, hier ist Ruby! Bist du am Samstag zu Hause?" }
+      - { en: "My mum and I want to see your town!", de: "Meine Mutter und ich wollen deine Stadt sehen!" }
+      - { en: "Our train arrives at half past ten.", de: "Unser Zug kommt um halb elf an." }
+      - { en: "Can you meet us in the square near the castle?", de: "Kannst du uns auf dem Platz bei der Burg treffen?" }
+      - { en: "Last week I left my phone on the bus, so I've got a new phone.", de: "Letzte Woche habe ich mein Handy im Bus vergessen, deshalb habe ich ein neues Handy." }
+      - { en: "I bought you a present. It's green and it makes a lot of noise!", de: "Ich habe dir ein Geschenk gekauft. Es ist grün und macht viel Lärm!" }
+      - { en: "Are there any good cafés near your school? We're always hungry!", de: "Gibt es in der Nähe deiner Schule gute Cafés? Wir haben immer Hunger!" }
+    questions:
+      - { q: "Wann kommt Rubys Zug an?", options: [ Um halb elf, Um halb zehn, Um zehn ] }
+      - { q: "Wo möchte Ruby dich treffen?", options: [ Auf dem Platz bei der Burg, Am Bahnhof, Vor der Schule ] }
+      - { q: "Was ist Ruby letzte Woche passiert?", options: [ Sie hat ihr Handy im Bus vergessen., Sie hat den Zug verpasst., Sie hat ihr Geld verloren. ] }
+      - { q: "Was weißt du über das Geschenk?", options: [ Es ist grün und laut., Es ist blau und klein., Es ist grün und süß. ] }
+  writing:
+    task: Stell dich und deine Schule vor. Vier oder fünf Sätze genügen.
+    voice: ben
+    points:
+      - "Ich habe geschrieben, wie ich heiße und wo ich wohne."
+      - "Ich habe geschrieben, was es an meiner Schule gibt, zum Beispiel mit *there is*."
+      - "Ich habe ein Fach genannt, das ich mag oder nicht mag."
+    lines:
+      - { en: "Hi, I'm Ben and I live in London.", de: "Hallo, ich bin Ben und wohne in London." }
+      - { en: "My school starts at half past eight.", de: "Meine Schule fängt um halb neun an." }
+      - { en: "There is a big library and there are two playgrounds.", de: "Es gibt eine große Bücherei und zwei Schulhöfe." }
+      - { en: "I like English, but I don't like maths.", de: "Ich mag Englisch, aber Mathe mag ich nicht." }
+  speaking:
+    task: Erzähl von deinem letzten Wochenende. Drei oder vier Sätze genügen.
+    voice: ruby
+    points:
+      - "Ich habe gesagt, wo ich war."
+      - "Ich habe mindestens zwei Verben in der Vergangenheit benutzt, zum Beispiel *went* oder *played*."
+      - "Ich habe gesagt, wie es war."
+    lines:
+      - { en: "On Saturday I went to the market with my mum.", de: "Am Samstag war ich mit meiner Mutter auf dem Markt." }
+      - { en: "We bought some strawberries.", de: "Wir haben ein paar Erdbeeren gekauft." }
+      - { en: "On Sunday I played football, but it rained.", de: "Am Sonntag habe ich Fußball gespielt, aber es hat geregnet." }
+      - { en: "It was a great weekend!", de: "Es war ein tolles Wochenende!" }
+
+- stage: 2
+  listening:
+    title: A trip to the island
+    setting: Mr Khan erklärt der Klasse den Ausflug für morgen.
+    figure: khan
+    voice: khan
+    lines:
+      - { en: "Listen, everybody! Tomorrow we're going to visit the island.", de: "Hört zu, alle zusammen! Morgen besuchen wir die Insel." }
+      - { en: "The boat leaves at nine o'clock, so you have to get up early.", de: "Das Boot fährt um neun Uhr ab, also müsst ihr früh aufstehen." }
+      - { en: "It will be colder than today. Take a warm jacket!", de: "Es wird kälter sein als heute. Nehmt eine warme Jacke mit!" }
+      - { en: "You don't have to bring any food. There's a café on the island.", de: "Ihr müsst nichts zu essen mitbringen. Auf der Insel gibt es ein Café." }
+      - { en: "If we're lucky, we'll see some seals.", de: "Wenn wir Glück haben, sehen wir ein paar Robben." }
+      - { en: "If the wind is too strong, we'll go to the castle.", de: "Wenn der Wind zu stark ist, gehen wir zur Burg." }
+      - { en: "And please walk carefully on the boat. Last year Ben fell into the water!", de: "Und bitte geht auf dem Boot vorsichtig. Letztes Jahr ist Ben ins Wasser gefallen!" }
+    questions:
+      - { q: "Wann fährt das Boot ab?", options: [ Um neun Uhr, Um halb neun, Um fünf Uhr ] }
+      - { q: "Was sollen alle mitnehmen?", options: [ Eine warme Jacke, Etwas zu essen, Eine Decke ] }
+      - { q: "Was passiert, wenn der Wind zu stark ist?", options: [ Die Klasse geht zur Burg., Der Ausflug fällt aus., Das Boot fährt später. ] }
+      - { q: "Was ist letztes Jahr passiert?", options: [ Ben fiel ins Wasser., Ben hat das Boot verpasst., Ben hat eine Robbe gefüttert. ] }
+  writing:
+    task: Schreib über deine Pläne für die nächsten Ferien. Vier oder fünf Sätze genügen.
+    voice: ruby
+    points:
+      - "Ich habe mit *going to* geschrieben, was ich vorhabe."
+      - "Ich habe gesagt, wann das ist, mit *at*, *on* oder *in*."
+      - "Ich habe etwas verglichen, zum Beispiel mit *better than*."
+    lines:
+      - { en: "This summer we're going to visit my aunt in Ireland.", de: "Diesen Sommer werden wir meine Tante in Irland besuchen." }
+      - { en: "We're going to take the ferry on Friday.", de: "Wir werden am Freitag die Fähre nehmen." }
+      - { en: "My aunt's house is bigger than our house.", de: "Das Haus meiner Tante ist größer als unser Haus." }
+      - { en: "If the weather is good, we'll go to the beach.", de: "Wenn das Wetter gut ist, gehen wir an den Strand." }
+  speaking:
+    task: Du bist in einem Café. Bestell etwas zu essen und zu trinken und frag dann nach der Rechnung.
+    voice: ben
+    points:
+      - "Ich habe höflich bestellt, zum Beispiel mit *I'd like*."
+      - "Ich habe etwas zu essen und etwas zu trinken genannt."
+      - "Ich habe nach dem Preis oder der Rechnung gefragt."
+    lines:
+      - { en: "Hello! I'd like some soup and an apple juice, please.", de: "Hallo! Ich hätte gern eine Suppe und einen Apfelsaft, bitte." }
+      - { en: "Have you got any chocolate cake?", de: "Haben Sie Schokoladenkuchen?" }
+      - { en: "Can I have the bill, please? How much is it?", de: "Kann ich bitte die Rechnung haben? Was kostet das?" }

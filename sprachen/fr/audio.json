@@ -791,6 +791,1690 @@
   "text": "Le poisson a les clés dans la bouche !",
   "voice": "laurent"
  },
+ "la-semaine.le-velo": {
+  "text": "le vélo",
+  "voice": "malik"
+ },
+ "la-semaine.la-musique": {
+  "text": "la musique",
+  "voice": "laurent"
+ },
+ "la-semaine.la-danse": {
+  "text": "la danse",
+  "voice": "laurent"
+ },
+ "la-semaine.les-devoirs": {
+  "text": "les devoirs",
+  "voice": "laurent"
+ },
+ "la-semaine.beau": {
+  "text": "beau",
+  "voice": "laurent"
+ },
+ "la-semaine.s01": {
+  "text": "Je fais du vélo.",
+  "voice": "henri"
+ },
+ "la-semaine.s02": {
+  "text": "Tu fais de la musique ?",
+  "voice": "laurent"
+ },
+ "la-semaine.s03": {
+  "text": "Il fait beau.",
+  "voice": "malik"
+ },
+ "la-semaine.s04": {
+  "text": "Nous faisons du sport.",
+  "voice": "lea"
+ },
+ "la-semaine.s05": {
+  "text": "Vous faites quoi le mercredi ?",
+  "voice": "henri"
+ },
+ "la-semaine.s06": {
+  "text": "Mes sœurs font de la danse.",
+  "voice": "laurent"
+ },
+ "la-semaine.quand": {
+  "text": "quand",
+  "voice": "lea"
+ },
+ "la-semaine.pourquoi": {
+  "text": "pourquoi",
+  "voice": "henri"
+ },
+ "la-semaine.la-matiere": {
+  "text": "la matière",
+  "voice": "laurent"
+ },
+ "la-semaine.le-cours": {
+  "text": "le cours",
+  "voice": "henri"
+ },
+ "la-semaine.commencer": {
+  "text": "commencer",
+  "voice": "lea"
+ },
+ "la-semaine.s07": {
+  "text": "Est-ce que tu aimes le sport ?",
+  "voice": "malik"
+ },
+ "la-semaine.s08": {
+  "text": "Qu'est-ce que tu fais ?",
+  "voice": "lea"
+ },
+ "la-semaine.s09": {
+  "text": "Quand est-ce que le cours commence ?",
+  "voice": "henri"
+ },
+ "la-semaine.s10": {
+  "text": "Pourquoi est-ce qu'elle est fatiguée ?",
+  "voice": "malik"
+ },
+ "la-semaine.s11": {
+  "text": "Le français est ma matière préférée.",
+  "voice": "lea"
+ },
+ "la-semaine.s12": {
+  "text": "Où est-ce que vous mangez ?",
+  "voice": "henri"
+ },
+ "la-semaine.onze": {
+  "text": "onze",
+  "voice": "henri"
+ },
+ "la-semaine.quinze": {
+  "text": "quinze",
+  "voice": "malik"
+ },
+ "la-semaine.vingt": {
+  "text": "vingt",
+  "voice": "henri"
+ },
+ "la-semaine.trente": {
+  "text": "trente",
+  "voice": "malik"
+ },
+ "la-semaine.midi": {
+  "text": "midi",
+  "voice": "lea"
+ },
+ "la-semaine.s13": {
+  "text": "Il est quelle heure ?",
+  "voice": "laurent"
+ },
+ "la-semaine.s14": {
+  "text": "Il est huit heures et demie.",
+  "voice": "malik"
+ },
+ "la-semaine.s15": {
+  "text": "Le cours commence à neuf heures.",
+  "voice": "lea"
+ },
+ "la-semaine.s16": {
+  "text": "Il est midi et quart.",
+  "voice": "henri"
+ },
+ "la-semaine.s17": {
+  "text": "Le bus arrive à onze heures vingt.",
+  "voice": "laurent"
+ },
+ "la-semaine.s18": {
+  "text": "Il est sept heures moins le quart.",
+  "voice": "malik"
+ },
+ "la-semaine.la-classe": {
+  "text": "la classe",
+  "voice": "laurent"
+ },
+ "la-semaine.le-livre": {
+  "text": "le livre",
+  "voice": "malik"
+ },
+ "la-semaine.un-eleve": {
+  "text": "un élève",
+  "voice": "lea"
+ },
+ "la-semaine.la-cantine": {
+  "text": "la cantine",
+  "voice": "malik"
+ },
+ "la-semaine.la-recre": {
+  "text": "la récré",
+  "voice": "laurent"
+ },
+ "la-semaine.s19": {
+  "text": "Notre classe est sympa.",
+  "voice": "lea"
+ },
+ "la-semaine.s20": {
+  "text": "Où sont vos livres ?",
+  "voice": "laurent"
+ },
+ "la-semaine.s21": {
+  "text": "Léa et Malik cherchent leur prof.",
+  "voice": "malik"
+ },
+ "la-semaine.s22": {
+  "text": "Les élèves font leurs devoirs.",
+  "voice": "lea"
+ },
+ "la-semaine.s23": {
+  "text": "Nos copains sont à la cantine.",
+  "voice": "henri"
+ },
+ "la-semaine.s24": {
+  "text": "Votre école est très grande.",
+  "voice": "laurent"
+ },
+ "la-semaine.jouer": {
+  "text": "jouer",
+  "voice": "laurent"
+ },
+ "la-semaine.nager": {
+  "text": "nager",
+  "voice": "laurent"
+ },
+ "la-semaine.venir": {
+  "text": "venir",
+  "voice": "henri"
+ },
+ "la-semaine.fermer": {
+  "text": "fermer",
+  "voice": "laurent"
+ },
+ "la-semaine.la-fenetre": {
+  "text": "la fenêtre",
+  "voice": "lea"
+ },
+ "la-semaine.s25": {
+  "text": "Tu veux jouer avec nous ?",
+  "voice": "malik"
+ },
+ "la-semaine.s26": {
+  "text": "Je ne peux pas venir.",
+  "voice": "lea"
+ },
+ "la-semaine.s27": {
+  "text": "Est-ce que je peux fermer la fenêtre ?",
+  "voice": "henri"
+ },
+ "la-semaine.s28": {
+  "text": "Nous voulons faire une pause.",
+  "voice": "laurent"
+ },
+ "la-semaine.s29": {
+  "text": "Ils ne veulent pas nager.",
+  "voice": "malik"
+ },
+ "la-semaine.s30": {
+  "text": "Elle peut venir à midi.",
+  "voice": "henri"
+ },
+ "la-semaine.nouveau": {
+  "text": "nouveau",
+  "voice": "lea"
+ },
+ "la-semaine.timide": {
+  "text": "timide",
+  "voice": "henri"
+ },
+ "la-semaine.le-banc": {
+  "text": "le banc",
+  "voice": "henri"
+ },
+ "la-semaine.la-cour": {
+  "text": "la cour",
+  "voice": "laurent"
+ },
+ "la-semaine.partager": {
+  "text": "partager",
+  "voice": "henri"
+ },
+ "la-semaine.le-gateau": {
+  "text": "le gâteau",
+  "voice": "lea"
+ },
+ "la-semaine.le-dessin": {
+  "text": "le dessin",
+  "voice": "malik"
+ },
+ "la-semaine.la-guitare": {
+  "text": "la guitare",
+  "voice": "laurent"
+ },
+ "la-semaine.ensemble": {
+  "text": "ensemble",
+  "voice": "lea"
+ },
+ "la-semaine.derriere": {
+  "text": "derrière",
+  "voice": "malik"
+ },
+ "la-semaine.dialog-1": {
+  "text": "Salut ! Alors, tu aimes notre école ?",
+  "voice": "malik"
+ },
+ "la-semaine.dialog-2": {
+  "text": "Oui, votre école est très sympa.",
+  "voice": "lea"
+ },
+ "la-semaine.dialog-3": {
+  "text": "Qu'est-ce que tu fais cet après-midi ?",
+  "voice": "malik"
+ },
+ "la-semaine.dialog-4": {
+  "text": "Je fais mes devoirs.",
+  "voice": "lea"
+ },
+ "la-semaine.dialog-5": {
+  "text": "Et après, tu veux venir au foot avec moi ?",
+  "voice": "malik"
+ },
+ "la-semaine.dialog-6": {
+  "text": "Oui, super ! À quelle heure ?",
+  "voice": "lea"
+ },
+ "la-semaine.dialog-7": {
+  "text": "Le match commence à quatre heures et demie.",
+  "voice": "malik"
+ },
+ "la-semaine.dialog-8": {
+  "text": "D'accord. Et où est-ce qu'on joue ?",
+  "voice": "lea"
+ },
+ "la-semaine.dialog-9": {
+  "text": "Dans le parc, à côté de l'école.",
+  "voice": "malik"
+ },
+ "la-semaine.dialog-10": {
+  "text": "Parfait, je peux venir à vélo.",
+  "voice": "lea"
+ },
+ "la-semaine.dialog-11": {
+  "text": "Génial ! Mais où est mon sac de sport ?",
+  "voice": "malik"
+ },
+ "la-semaine.story-1": {
+  "text": "Il est huit heures moins le quart et Malik dort encore.",
+  "voice": "henri"
+ },
+ "la-semaine.story-2": {
+  "text": "Oh non ! Le cours commence à huit heures !",
+  "voice": "malik"
+ },
+ "la-semaine.story-3": {
+  "text": "Il ne mange pas et il cherche ses chaussures.",
+  "voice": "henri"
+ },
+ "la-semaine.story-4": {
+  "text": "Il va à l'école à vélo, très vite.",
+  "voice": "henri"
+ },
+ "la-semaine.story-5": {
+  "text": "Mais devant l'école, il n'y a pas d'élèves.",
+  "voice": "henri"
+ },
+ "la-semaine.story-6": {
+  "text": "Allô, Léa ? Pourquoi est-ce que l'école est fermée ?",
+  "voice": "malik"
+ },
+ "la-semaine.story-7": {
+  "text": "Malik, c'est samedi ! Je veux dormir !",
+  "voice": "lea"
+ },
+ "la-semaine.listening-1": {
+  "text": "Salut, c'est Malik ! Tu as le temps mercredi ?",
+  "voice": "malik"
+ },
+ "la-semaine.listening-2": {
+  "text": "Le mercredi après-midi, nous n'avons pas cours.",
+  "voice": "malik"
+ },
+ "la-semaine.listening-3": {
+  "text": "À deux heures, je fais de la musique avec mes copains.",
+  "voice": "malik"
+ },
+ "la-semaine.listening-4": {
+  "text": "Après, nous voulons aller à la piscine.",
+  "voice": "malik"
+ },
+ "la-semaine.listening-5": {
+  "text": "Léa ne peut pas venir, elle a un cours de danse.",
+  "voice": "malik"
+ },
+ "la-semaine.listening-6": {
+  "text": "La piscine ferme à six heures et demie.",
+  "voice": "malik"
+ },
+ "la-semaine.listening-7": {
+  "text": "Alors, est-ce que tu veux venir avec nous ?",
+  "voice": "malik"
+ },
+ "la-semaine.reading-1": {
+  "text": "Tom est nouveau dans la classe de Léa.",
+  "voice": "henri"
+ },
+ "la-semaine.reading-2": {
+  "text": "Il est timide et il ne parle pas beaucoup.",
+  "voice": "henri"
+ },
+ "la-semaine.reading-3": {
+  "text": "À la récré, il est seul sur un banc dans la cour.",
+  "voice": "henri"
+ },
+ "la-semaine.reading-4": {
+  "text": "Léa veut partager son gâteau avec Tom.",
+  "voice": "henri"
+ },
+ "la-semaine.reading-5": {
+  "text": "Tom a un joli dessin dans son livre.",
+  "voice": "henri"
+ },
+ "la-semaine.reading-6": {
+  "text": "C'est madame Laurent avec une grande guitare !",
+  "voice": "henri"
+ },
+ "la-semaine.reading-7": {
+  "text": "Tom et Léa regardent le dessin ensemble.",
+  "voice": "henri"
+ },
+ "la-semaine.reading-8": {
+  "text": "Mais qui est derrière le banc ? Madame Laurent !",
+  "voice": "henri"
+ },
+ "a-bruxelles.le-train": {
+  "text": "le train",
+  "voice": "malik"
+ },
+ "a-bruxelles.le-metro": {
+  "text": "le métro",
+  "voice": "lea"
+ },
+ "a-bruxelles.le-billet": {
+  "text": "le billet",
+  "voice": "malik"
+ },
+ "a-bruxelles.apprendre": {
+  "text": "apprendre",
+  "voice": "laurent"
+ },
+ "a-bruxelles.le-voyage": {
+  "text": "le voyage",
+  "voice": "lea"
+ },
+ "a-bruxelles.s01": {
+  "text": "Nous prenons le train.",
+  "voice": "henri"
+ },
+ "a-bruxelles.s02": {
+  "text": "Tu prends le métro ?",
+  "voice": "laurent"
+ },
+ "a-bruxelles.s03": {
+  "text": "Malik prend les billets.",
+  "voice": "malik"
+ },
+ "a-bruxelles.s04": {
+  "text": "J'apprends le français.",
+  "voice": "lea"
+ },
+ "a-bruxelles.s05": {
+  "text": "Ils ne comprennent pas la question.",
+  "voice": "henri"
+ },
+ "a-bruxelles.s06": {
+  "text": "Le voyage est long.",
+  "voice": "laurent"
+ },
+ "a-bruxelles.tourner": {
+  "text": "tourner",
+  "voice": "lea"
+ },
+ "a-bruxelles.a-gauche": {
+  "text": "à gauche",
+  "voice": "lea"
+ },
+ "a-bruxelles.a-droite": {
+  "text": "à droite",
+  "voice": "lea"
+ },
+ "a-bruxelles.tout-droit": {
+  "text": "tout droit",
+  "voice": "lea"
+ },
+ "a-bruxelles.traverser": {
+  "text": "traverser",
+  "voice": "henri"
+ },
+ "a-bruxelles.s07": {
+  "text": "Tourne à gauche !",
+  "voice": "malik"
+ },
+ "a-bruxelles.s08": {
+  "text": "Allez tout droit !",
+  "voice": "lea"
+ },
+ "a-bruxelles.s09": {
+  "text": "Traversez la place !",
+  "voice": "henri"
+ },
+ "a-bruxelles.s10": {
+  "text": "Prends la première rue à droite !",
+  "voice": "malik"
+ },
+ "a-bruxelles.s11": {
+  "text": "Ne traverse pas la rue !",
+  "voice": "lea"
+ },
+ "a-bruxelles.s12": {
+  "text": "Regardez, c'est la Grand-Place !",
+  "voice": "henri"
+ },
+ "a-bruxelles.la-belgique": {
+  "text": "la Belgique",
+  "voice": "malik"
+ },
+ "a-bruxelles.la-suisse": {
+  "text": "la Suisse",
+  "voice": "malik"
+ },
+ "a-bruxelles.le-canada": {
+  "text": "le Canada",
+  "voice": "malik"
+ },
+ "a-bruxelles.le-pays": {
+  "text": "le pays",
+  "voice": "lea"
+ },
+ "a-bruxelles.la-langue": {
+  "text": "la langue",
+  "voice": "malik"
+ },
+ "a-bruxelles.s13": {
+  "text": "Nous sommes en Belgique.",
+  "voice": "laurent"
+ },
+ "a-bruxelles.s14": {
+  "text": "Ma tante habite à Bruxelles.",
+  "voice": "malik"
+ },
+ "a-bruxelles.s15": {
+  "text": "Tu vas au Canada ?",
+  "voice": "lea"
+ },
+ "a-bruxelles.s16": {
+  "text": "La Belgique a trois langues.",
+  "voice": "henri"
+ },
+ "a-bruxelles.s17": {
+  "text": "En Suisse, on parle aussi français.",
+  "voice": "laurent"
+ },
+ "a-bruxelles.s18": {
+  "text": "C'est un petit pays.",
+  "voice": "malik"
+ },
+ "a-bruxelles.le-musee": {
+  "text": "le musée",
+  "voice": "laurent"
+ },
+ "a-bruxelles.un-hotel": {
+  "text": "un hôtel",
+  "voice": "malik"
+ },
+ "a-bruxelles.le-pont": {
+  "text": "le pont",
+  "voice": "laurent"
+ },
+ "a-bruxelles.un-arret": {
+  "text": "un arrêt",
+  "voice": "malik"
+ },
+ "a-bruxelles.devant": {
+  "text": "devant",
+  "voice": "henri"
+ },
+ "a-bruxelles.s19": {
+  "text": "Le musée est à côté du parc.",
+  "voice": "lea"
+ },
+ "a-bruxelles.s20": {
+  "text": "L'hôtel est en face de la gare.",
+  "voice": "laurent"
+ },
+ "a-bruxelles.s21": {
+  "text": "Il y a un café près du pont.",
+  "voice": "malik"
+ },
+ "a-bruxelles.s22": {
+  "text": "Je suis devant le musée.",
+  "voice": "lea"
+ },
+ "a-bruxelles.s23": {
+  "text": "Le parc est derrière l'hôtel.",
+  "voice": "henri"
+ },
+ "a-bruxelles.s24": {
+  "text": "Où est l'arrêt de bus ?",
+  "voice": "laurent"
+ },
+ "a-bruxelles.attendre": {
+  "text": "attendre",
+  "voice": "lea"
+ },
+ "a-bruxelles.payer": {
+  "text": "payer",
+  "voice": "laurent"
+ },
+ "a-bruxelles.changer": {
+  "text": "changer",
+  "voice": "malik"
+ },
+ "a-bruxelles.la-place": {
+  "text": "la place",
+  "voice": "laurent"
+ },
+ "a-bruxelles.vite": {
+  "text": "vite",
+  "voice": "malik"
+ },
+ "a-bruxelles.s25": {
+  "text": "Nous devons changer à Lille.",
+  "voice": "malik"
+ },
+ "a-bruxelles.s26": {
+  "text": "Il faut payer le billet.",
+  "voice": "lea"
+ },
+ "a-bruxelles.s27": {
+  "text": "Tu dois attendre le bus.",
+  "voice": "henri"
+ },
+ "a-bruxelles.s28": {
+  "text": "Vous devez manger vite.",
+  "voice": "laurent"
+ },
+ "a-bruxelles.s29": {
+  "text": "Il ne faut pas parler ici.",
+  "voice": "malik"
+ },
+ "a-bruxelles.s30": {
+  "text": "Les enfants doivent rester sur la place.",
+  "voice": "henri"
+ },
+ "a-bruxelles.gouter": {
+  "text": "goûter",
+  "voice": "malik"
+ },
+ "a-bruxelles.les-frites": {
+  "text": "les frites",
+  "voice": "malik"
+ },
+ "a-bruxelles.la-gaufre": {
+  "text": "la gaufre",
+  "voice": "malik"
+ },
+ "a-bruxelles.la-sauce": {
+  "text": "la sauce",
+  "voice": "lea"
+ },
+ "a-bruxelles.preferer": {
+  "text": "préférer",
+  "voice": "lea"
+ },
+ "a-bruxelles.le-sucre": {
+  "text": "le sucre",
+  "voice": "malik"
+ },
+ "a-bruxelles.la-pluie": {
+  "text": "la pluie",
+  "voice": "lea"
+ },
+ "a-bruxelles.le-parapluie": {
+  "text": "le parapluie",
+  "voice": "lea"
+ },
+ "a-bruxelles.le-pigeon": {
+  "text": "le pigeon",
+  "voice": "malik"
+ },
+ "a-bruxelles.gros": {
+  "text": "gros",
+  "voice": "laurent"
+ },
+ "a-bruxelles.dialog-1": {
+  "text": "Allô ? Où est-ce que tu es ?",
+  "voice": "laurent"
+ },
+ "a-bruxelles.dialog-2": {
+  "text": "Je suis devant un grand hôtel.",
+  "voice": "lea"
+ },
+ "a-bruxelles.dialog-3": {
+  "text": "D'accord. La gare est en face ?",
+  "voice": "laurent"
+ },
+ "a-bruxelles.dialog-4": {
+  "text": "Oui, elle est en face de l'hôtel.",
+  "voice": "lea"
+ },
+ "a-bruxelles.dialog-5": {
+  "text": "Très bien. Va tout droit et prends la deuxième rue à gauche.",
+  "voice": "laurent"
+ },
+ "a-bruxelles.dialog-6": {
+  "text": "Est-ce que je dois prendre le bus ?",
+  "voice": "lea"
+ },
+ "a-bruxelles.dialog-7": {
+  "text": "Non, tu peux venir à pied. C'est à cinq minutes.",
+  "voice": "laurent"
+ },
+ "a-bruxelles.dialog-8": {
+  "text": "Et après la deuxième rue ?",
+  "voice": "lea"
+ },
+ "a-bruxelles.dialog-9": {
+  "text": "Traverse la place. Nous sommes à côté du musée.",
+  "voice": "laurent"
+ },
+ "a-bruxelles.dialog-10": {
+  "text": "Merci, j'arrive !",
+  "voice": "lea"
+ },
+ "a-bruxelles.dialog-11": {
+  "text": "Et achète une gaufre pour moi, s'il te plaît !",
+  "voice": "laurent"
+ },
+ "a-bruxelles.story-1": {
+  "text": "La classe est sur une petite place à Bruxelles.",
+  "voice": "henri"
+ },
+ "a-bruxelles.story-2": {
+  "text": "Regardez-moi, les enfants ! Je veux faire une photo !",
+  "voice": "laurent"
+ },
+ "a-bruxelles.story-3": {
+  "text": "Malik est grand, il doit aller derrière.",
+  "voice": "henri"
+ },
+ "a-bruxelles.story-4": {
+  "text": "Attention, Malik ! Il y a une fontaine derrière toi !",
+  "voice": "lea"
+ },
+ "a-bruxelles.story-5": {
+  "text": "Quoi ? Je ne comprends pas !",
+  "voice": "malik"
+ },
+ "a-bruxelles.story-6": {
+  "text": "Plouf ! Maintenant, Malik est dans l'eau.",
+  "voice": "henri"
+ },
+ "a-bruxelles.story-7": {
+  "text": "Parfait ! La photo est magnifique !",
+  "voice": "laurent"
+ },
+ "a-bruxelles.listening-1": {
+  "text": "Bonjour et bienvenue dans le train pour Bruxelles.",
+  "voice": "laurent"
+ },
+ "a-bruxelles.listening-2": {
+  "text": "Nous arrivons à Lille à dix heures vingt.",
+  "voice": "laurent"
+ },
+ "a-bruxelles.listening-3": {
+  "text": "Vous allez à Bruges ? Vous devez changer à Lille.",
+  "voice": "laurent"
+ },
+ "a-bruxelles.listening-4": {
+  "text": "Votre train est en face, à droite.",
+  "voice": "laurent"
+ },
+ "a-bruxelles.listening-5": {
+  "text": "Vous avez faim ? Le café est dans la voiture cinq.",
+  "voice": "laurent"
+ },
+ "a-bruxelles.listening-6": {
+  "text": "Préparez vos billets, s'il vous plaît.",
+  "voice": "laurent"
+ },
+ "a-bruxelles.listening-7": {
+  "text": "Merci et bon voyage !",
+  "voice": "laurent"
+ },
+ "a-bruxelles.reading-1": {
+  "text": "À Bruxelles, Malik veut goûter les frites.",
+  "voice": "henri"
+ },
+ "a-bruxelles.reading-2": {
+  "text": "Il prend un grand cornet avec trois sauces.",
+  "voice": "henri"
+ },
+ "a-bruxelles.reading-3": {
+  "text": "Léa préfère une gaufre avec du sucre.",
+  "voice": "henri"
+ },
+ "a-bruxelles.reading-4": {
+  "text": "Mais la pluie arrive et Malik cherche son parapluie.",
+  "voice": "henri"
+ },
+ "a-bruxelles.reading-5": {
+  "text": "Il pose ses frites sur un banc.",
+  "voice": "henri"
+ },
+ "a-bruxelles.reading-6": {
+  "text": "Un gros pigeon regarde les frites.",
+  "voice": "henri"
+ },
+ "a-bruxelles.reading-7": {
+  "text": "Il appelle ses copains, et dix pigeons arrivent.",
+  "voice": "henri"
+ },
+ "a-bruxelles.reading-8": {
+  "text": "Maintenant, Malik a un parapluie, mais il a encore faim !",
+  "voice": "henri"
+ },
+ "a-bruges.hier": {
+  "text": "hier",
+  "voice": "malik"
+ },
+ "a-bruges.acheter": {
+  "text": "acheter",
+  "voice": "henri"
+ },
+ "a-bruges.regarder": {
+  "text": "regarder",
+  "voice": "henri"
+ },
+ "a-bruges.trouver": {
+  "text": "trouver",
+  "voice": "laurent"
+ },
+ "a-bruges.le-canal": {
+  "text": "le canal",
+  "voice": "lea"
+ },
+ "a-bruges.s01": {
+  "text": "Hier, j'ai visité Bruges.",
+  "voice": "malik"
+ },
+ "a-bruges.s02": {
+  "text": "Nous avons mangé une glace.",
+  "voice": "lea"
+ },
+ "a-bruges.s03": {
+  "text": "Tu as acheté une carte ?",
+  "voice": "henri"
+ },
+ "a-bruges.s04": {
+  "text": "Elle a regardé les bateaux.",
+  "voice": "laurent"
+ },
+ "a-bruges.s05": {
+  "text": "Malik a trouvé un café près du canal.",
+  "voice": "malik"
+ },
+ "a-bruges.s06": {
+  "text": "Ils ont joué dans le train.",
+  "voice": "lea"
+ },
+ "a-bruges.voir": {
+  "text": "voir",
+  "voice": "malik"
+ },
+ "a-bruges.boire": {
+  "text": "boire",
+  "voice": "laurent"
+ },
+ "a-bruges.perdre": {
+  "text": "perdre",
+  "voice": "malik"
+ },
+ "a-bruges.la-photo": {
+  "text": "la photo",
+  "voice": "malik"
+ },
+ "a-bruges.le-chocolat": {
+  "text": "le chocolat",
+  "voice": "lea"
+ },
+ "a-bruges.s07": {
+  "text": "J'ai pris une photo.",
+  "voice": "henri"
+ },
+ "a-bruges.s08": {
+  "text": "Tu as vu le bateau ?",
+  "voice": "laurent"
+ },
+ "a-bruges.s09": {
+  "text": "Nous avons bu un chocolat chaud.",
+  "voice": "malik"
+ },
+ "a-bruges.s10": {
+  "text": "Elle a perdu son billet.",
+  "voice": "henri"
+ },
+ "a-bruges.s11": {
+  "text": "Qu'est-ce que vous avez fait hier ?",
+  "voice": "laurent"
+ },
+ "a-bruges.s12": {
+  "text": "J'ai compris la question.",
+  "voice": "malik"
+ },
+ "a-bruges.partir": {
+  "text": "partir",
+  "voice": "henri"
+ },
+ "a-bruges.rester": {
+  "text": "rester",
+  "voice": "laurent"
+ },
+ "a-bruges.tomber": {
+  "text": "tomber",
+  "voice": "laurent"
+ },
+ "a-bruges.tard": {
+  "text": "tard",
+  "voice": "lea"
+ },
+ "a-bruges.le-matin": {
+  "text": "le matin",
+  "voice": "laurent"
+ },
+ "a-bruges.s13": {
+  "text": "Léa est allée au musée.",
+  "voice": "lea"
+ },
+ "a-bruges.s14": {
+  "text": "Malik est tombé dans le canal.",
+  "voice": "henri"
+ },
+ "a-bruges.s15": {
+  "text": "Nous sommes partis très tard.",
+  "voice": "laurent"
+ },
+ "a-bruges.s16": {
+  "text": "Les filles sont restées au café.",
+  "voice": "malik"
+ },
+ "a-bruges.s17": {
+  "text": "Tu es arrivé quand ?",
+  "voice": "lea"
+ },
+ "a-bruges.s18": {
+  "text": "Le bus est parti ce matin.",
+  "voice": "henri"
+ },
+ "a-bruges.rien": {
+  "text": "rien",
+  "voice": "henri"
+ },
+ "a-bruges.jamais": {
+  "text": "jamais",
+  "voice": "laurent"
+ },
+ "a-bruges.encore": {
+  "text": "encore",
+  "voice": "henri"
+ },
+ "a-bruges.oublier": {
+  "text": "oublier",
+  "voice": "henri"
+ },
+ "a-bruges.le-message": {
+  "text": "le message",
+  "voice": "lea"
+ },
+ "a-bruges.s19": {
+  "text": "Je n'ai pas oublié mon sac.",
+  "voice": "laurent"
+ },
+ "a-bruges.s20": {
+  "text": "Elle n'est pas venue.",
+  "voice": "lea"
+ },
+ "a-bruges.s21": {
+  "text": "Nous n'avons rien acheté.",
+  "voice": "henri"
+ },
+ "a-bruges.s22": {
+  "text": "Je n'ai jamais vu la mer.",
+  "voice": "laurent"
+ },
+ "a-bruges.s23": {
+  "text": "Tu n'as pas vu mon message ?",
+  "voice": "malik"
+ },
+ "a-bruges.s24": {
+  "text": "Le train n'est pas encore arrivé.",
+  "voice": "lea"
+ },
+ "a-bruges.la-semaine": {
+  "text": "la semaine",
+  "voice": "malik"
+ },
+ "a-bruges.le-mois": {
+  "text": "le mois",
+  "voice": "malik"
+ },
+ "a-bruges.le-jour": {
+  "text": "le jour",
+  "voice": "henri"
+ },
+ "a-bruges.dabord": {
+  "text": "d'abord",
+  "voice": "henri"
+ },
+ "a-bruges.puis": {
+  "text": "puis",
+  "voice": "lea"
+ },
+ "a-bruges.s25": {
+  "text": "Il y a deux jours, j'ai perdu ma clé.",
+  "voice": "henri"
+ },
+ "a-bruges.s26": {
+  "text": "Nous avons joué pendant une heure.",
+  "voice": "laurent"
+ },
+ "a-bruges.s27": {
+  "text": "D'abord, nous avons pris le bus.",
+  "voice": "malik"
+ },
+ "a-bruges.s28": {
+  "text": "Puis, nous avons visité la ville.",
+  "voice": "lea"
+ },
+ "a-bruges.s29": {
+  "text": "La semaine dernière, il est resté à la maison.",
+  "voice": "henri"
+ },
+ "a-bruges.s30": {
+  "text": "Le mois dernier, elle est allée en Suisse.",
+  "voice": "malik"
+ },
+ "a-bruges.la-machine": {
+  "text": "la machine",
+  "voice": "lea"
+ },
+ "a-bruges.la-tasse": {
+  "text": "la tasse",
+  "voice": "henri"
+ },
+ "a-bruges.sucre": {
+  "text": "sucré",
+  "voice": "malik"
+ },
+ "a-bruges.casser": {
+  "text": "casser",
+  "voice": "lea"
+ },
+ "a-bruges.le-lapin": {
+  "text": "le lapin",
+  "voice": "henri"
+ },
+ "a-bruges.cacher": {
+  "text": "cacher",
+  "voice": "henri"
+ },
+ "a-bruges.le-morceau": {
+  "text": "le morceau",
+  "voice": "malik"
+ },
+ "a-bruges.la-poche": {
+  "text": "la poche",
+  "voice": "laurent"
+ },
+ "a-bruges.le-pantalon": {
+  "text": "le pantalon",
+  "voice": "lea"
+ },
+ "a-bruges.le-vendeur": {
+  "text": "le vendeur",
+  "voice": "laurent"
+ },
+ "a-bruges.dialog-1": {
+  "text": "Alors, vous avez fait quoi aujourd'hui ?",
+  "voice": "henri"
+ },
+ "a-bruges.dialog-2": {
+  "text": "Nous avons visité Bruges.",
+  "voice": "lea"
+ },
+ "a-bruges.dialog-3": {
+  "text": "Oh, Bruges ! Vous avez pris le bateau ?",
+  "voice": "henri"
+ },
+ "a-bruges.dialog-4": {
+  "text": "Oui, pendant une heure.",
+  "voice": "lea"
+ },
+ "a-bruges.dialog-5": {
+  "text": "Et qu'est-ce que vous avez mangé ?",
+  "voice": "henri"
+ },
+ "a-bruges.dialog-6": {
+  "text": "D'abord des frites, puis des gaufres.",
+  "voice": "lea"
+ },
+ "a-bruges.dialog-7": {
+  "text": "Miam ! Et Malik ? Il est encore tombé dans l'eau ?",
+  "voice": "henri"
+ },
+ "a-bruges.dialog-8": {
+  "text": "Non, mais il a perdu son téléphone.",
+  "voice": "lea"
+ },
+ "a-bruges.dialog-9": {
+  "text": "Oh non ! Il n'a pas trouvé son téléphone ?",
+  "voice": "henri"
+ },
+ "a-bruges.dialog-10": {
+  "text": "Si, il est tombé dans les frites.",
+  "voice": "lea"
+ },
+ "a-bruges.dialog-11": {
+  "text": "Ah, Malik ! Et qui a mangé les frites ?",
+  "voice": "henri"
+ },
+ "a-bruges.story-1": {
+  "text": "Samedi dernier, Léa et Malik ont pris un bateau à Bruges.",
+  "voice": "henri"
+ },
+ "a-bruges.story-2": {
+  "text": "Regarde ce cygne ! Il est magnifique !",
+  "voice": "lea"
+ },
+ "a-bruges.story-3": {
+  "text": "Léa a pris une photo.",
+  "voice": "henri"
+ },
+ "a-bruges.story-4": {
+  "text": "Malik a posé sa gaufre à côté de son sac.",
+  "voice": "henri"
+ },
+ "a-bruges.story-5": {
+  "text": "Le cygne est arrivé, très vite.",
+  "voice": "henri"
+ },
+ "a-bruges.story-6": {
+  "text": "Hé ! Ma gaufre !",
+  "voice": "malik"
+ },
+ "a-bruges.story-7": {
+  "text": "Le cygne est parti avec la gaufre.",
+  "voice": "henri"
+ },
+ "a-bruges.story-8": {
+  "text": "Super ! J'ai une photo du voleur !",
+  "voice": "lea"
+ },
+ "a-bruges.listening-1": {
+  "text": "Il y a cinquante ans, j'ai fait un grand voyage.",
+  "voice": "henri"
+ },
+ "a-bruges.listening-2": {
+  "text": "Je suis allé en Belgique à vélo, avec mon frère.",
+  "voice": "henri"
+ },
+ "a-bruges.listening-3": {
+  "text": "Nous sommes restés une semaine à Bruges.",
+  "voice": "henri"
+ },
+ "a-bruges.listening-4": {
+  "text": "Le premier jour, j'ai perdu notre carte.",
+  "voice": "henri"
+ },
+ "a-bruges.listening-5": {
+  "text": "Une jeune fille a vu le problème.",
+  "voice": "henri"
+ },
+ "a-bruges.listening-6": {
+  "text": "Elle a pris son vélo et elle est venue avec nous.",
+  "voice": "henri"
+ },
+ "a-bruges.listening-7": {
+  "text": "Et cette jeune fille, Léa, c'est ta grand-mère !",
+  "voice": "henri"
+ },
+ "a-bruges.reading-1": {
+  "text": "À Bruges, Léa et Malik ont visité le musée du chocolat.",
+  "voice": "malik"
+ },
+ "a-bruges.reading-2": {
+  "text": "Ils ont vu une grande machine.",
+  "voice": "malik"
+ },
+ "a-bruges.reading-3": {
+  "text": "Puis, ils ont bu une tasse de chocolat très sucré.",
+  "voice": "malik"
+ },
+ "a-bruges.reading-4": {
+  "text": "Malik a cassé un lapin en chocolat.",
+  "voice": "malik"
+ },
+ "a-bruges.reading-5": {
+  "text": "Il a caché les morceaux dans sa poche.",
+  "voice": "malik"
+ },
+ "a-bruges.reading-6": {
+  "text": "Mais il a fait très chaud.",
+  "voice": "malik"
+ },
+ "a-bruges.reading-7": {
+  "text": "Le vendeur a regardé le pantalon de Malik.",
+  "voice": "malik"
+ },
+ "a-bruges.reading-8": {
+  "text": "Malik a payé le lapin, et Léa a mangé les morceaux.",
+  "voice": "malik"
+ },
+ "les-cadeaux.beaucoup": {
+  "text": "beaucoup",
+  "voice": "malik"
+ },
+ "les-cadeaux.trop": {
+  "text": "trop",
+  "voice": "lea"
+ },
+ "les-cadeaux.combien": {
+  "text": "combien",
+  "voice": "lea"
+ },
+ "les-cadeaux.la-bouteille": {
+  "text": "la bouteille",
+  "voice": "laurent"
+ },
+ "les-cadeaux.le-magasin": {
+  "text": "le magasin",
+  "voice": "malik"
+ },
+ "les-cadeaux.s01": {
+  "text": "Un kilo de pommes, s'il vous plaît.",
+  "voice": "malik"
+ },
+ "les-cadeaux.s02": {
+  "text": "Il y a beaucoup de magasins ici.",
+  "voice": "lea"
+ },
+ "les-cadeaux.s03": {
+  "text": "J'ai acheté une bouteille d'eau.",
+  "voice": "henri"
+ },
+ "les-cadeaux.s04": {
+  "text": "Tu veux combien de pommes ?",
+  "voice": "laurent"
+ },
+ "les-cadeaux.s05": {
+  "text": "Ça coûte combien ?",
+  "voice": "malik"
+ },
+ "les-cadeaux.s06": {
+  "text": "C'est trop cher.",
+  "voice": "lea"
+ },
+ "les-cadeaux.le-cadeau": {
+  "text": "le cadeau",
+  "voice": "laurent"
+ },
+ "les-cadeaux.la-veste": {
+  "text": "la veste",
+  "voice": "laurent"
+ },
+ "les-cadeaux.la-chaussure": {
+  "text": "la chaussure",
+  "voice": "lea"
+ },
+ "les-cadeaux.rouge": {
+  "text": "rouge",
+  "voice": "henri"
+ },
+ "les-cadeaux.un-euro": {
+  "text": "un euro",
+  "voice": "lea"
+ },
+ "les-cadeaux.s07": {
+  "text": "Ce cadeau est pour ma mère.",
+  "voice": "henri"
+ },
+ "les-cadeaux.s08": {
+  "text": "J'aime cette veste.",
+  "voice": "laurent"
+ },
+ "les-cadeaux.s09": {
+  "text": "Ces chaussures sont trop petites.",
+  "voice": "malik"
+ },
+ "les-cadeaux.s10": {
+  "text": "Cet hôtel est magnifique.",
+  "voice": "henri"
+ },
+ "les-cadeaux.s11": {
+  "text": "Tu veux ce pull rouge ?",
+  "voice": "laurent"
+ },
+ "les-cadeaux.s12": {
+  "text": "Ces livres coûtent dix euros.",
+  "voice": "malik"
+ },
+ "les-cadeaux.choisir": {
+  "text": "choisir",
+  "voice": "lea"
+ },
+ "les-cadeaux.finir": {
+  "text": "finir",
+  "voice": "malik"
+ },
+ "les-cadeaux.la-couleur": {
+  "text": "la couleur",
+  "voice": "lea"
+ },
+ "les-cadeaux.le-film": {
+  "text": "le film",
+  "voice": "malik"
+ },
+ "les-cadeaux.le-prix": {
+  "text": "le prix",
+  "voice": "lea"
+ },
+ "les-cadeaux.s13": {
+  "text": "Je choisis la couleur.",
+  "voice": "lea"
+ },
+ "les-cadeaux.s14": {
+  "text": "Nous choisissons un cadeau.",
+  "voice": "henri"
+ },
+ "les-cadeaux.s15": {
+  "text": "Le film finit à dix heures.",
+  "voice": "laurent"
+ },
+ "les-cadeaux.s16": {
+  "text": "Tu as choisi ?",
+  "voice": "malik"
+ },
+ "les-cadeaux.s17": {
+  "text": "Ils finissent leurs devoirs.",
+  "voice": "lea"
+ },
+ "les-cadeaux.s18": {
+  "text": "Regarde le prix !",
+  "voice": "henri"
+ },
+ "les-cadeaux.meilleur": {
+  "text": "meilleur",
+  "voice": "laurent"
+ },
+ "les-cadeaux.rapide": {
+  "text": "rapide",
+  "voice": "laurent"
+ },
+ "les-cadeaux.leger": {
+  "text": "léger",
+  "voice": "laurent"
+ },
+ "les-cadeaux.vieux": {
+  "text": "vieux",
+  "voice": "lea"
+ },
+ "les-cadeaux.jeune": {
+  "text": "jeune",
+  "voice": "lea"
+ },
+ "les-cadeaux.s19": {
+  "text": "Le train est plus rapide que le bus.",
+  "voice": "laurent"
+ },
+ "les-cadeaux.s20": {
+  "text": "Ce livre est moins cher.",
+  "voice": "lea"
+ },
+ "les-cadeaux.s21": {
+  "text": "Léa est aussi grande que Malik.",
+  "voice": "henri"
+ },
+ "les-cadeaux.s22": {
+  "text": "Cette glace est meilleure que le gâteau.",
+  "voice": "laurent"
+ },
+ "les-cadeaux.s23": {
+  "text": "Papi est plus vieux que mon père.",
+  "voice": "malik"
+ },
+ "les-cadeaux.s24": {
+  "text": "Mon sac est plus léger que ton sac.",
+  "voice": "lea"
+ },
+ "les-cadeaux.essayer": {
+  "text": "essayer",
+  "voice": "henri"
+ },
+ "les-cadeaux.chercher": {
+  "text": "chercher",
+  "voice": "henri"
+ },
+ "les-cadeaux.la-caisse": {
+  "text": "la caisse",
+  "voice": "henri"
+ },
+ "les-cadeaux.une-idee": {
+  "text": "une idée",
+  "voice": "henri"
+ },
+ "les-cadeaux.la-montre": {
+  "text": "la montre",
+  "voice": "laurent"
+ },
+ "les-cadeaux.s25": {
+  "text": "Cette veste est jolie, je la prends.",
+  "voice": "henri"
+ },
+ "les-cadeaux.s26": {
+  "text": "Où est Malik ? Je le cherche.",
+  "voice": "laurent"
+ },
+ "les-cadeaux.s27": {
+  "text": "Ces chaussures ? Tu peux les essayer.",
+  "voice": "malik"
+ },
+ "les-cadeaux.s28": {
+  "text": "Ma montre ! Je ne la trouve pas !",
+  "voice": "lea"
+ },
+ "les-cadeaux.s29": {
+  "text": "Ce pull est cher, mais je vais le prendre.",
+  "voice": "henri"
+ },
+ "les-cadeaux.s30": {
+  "text": "C'est une bonne idée.",
+  "voice": "malik"
+ },
+ "les-cadeaux.la-dame": {
+  "text": "la dame",
+  "voice": "lea"
+ },
+ "les-cadeaux.vendre": {
+  "text": "vendre",
+  "voice": "henri"
+ },
+ "les-cadeaux.la-lampe": {
+  "text": "la lampe",
+  "voice": "laurent"
+ },
+ "les-cadeaux.jaune": {
+  "text": "jaune",
+  "voice": "lea"
+ },
+ "les-cadeaux.la-boite": {
+  "text": "la boîte",
+  "voice": "laurent"
+ },
+ "les-cadeaux.ouvrir": {
+  "text": "ouvrir",
+  "voice": "lea"
+ },
+ "les-cadeaux.la-lettre": {
+  "text": "la lettre",
+  "voice": "malik"
+ },
+ "les-cadeaux.la-grand-mere": {
+  "text": "la grand-mère",
+  "voice": "malik"
+ },
+ "les-cadeaux.lire": {
+  "text": "lire",
+  "voice": "henri"
+ },
+ "les-cadeaux.content": {
+  "text": "content",
+  "voice": "lea"
+ },
+ "les-cadeaux.dialog-1": {
+  "text": "Regarde ce magasin ! On cherche ici ?",
+  "voice": "lea"
+ },
+ "les-cadeaux.dialog-2": {
+  "text": "Oui, madame Laurent adore le chocolat.",
+  "voice": "malik"
+ },
+ "les-cadeaux.dialog-3": {
+  "text": "Ces chocolats sont magnifiques, mais ils coûtent trente euros.",
+  "voice": "lea"
+ },
+ "les-cadeaux.dialog-4": {
+  "text": "C'est trop cher !",
+  "voice": "malik"
+ },
+ "les-cadeaux.dialog-5": {
+  "text": "Et cette tasse ? Elle est moins chère.",
+  "voice": "lea"
+ },
+ "les-cadeaux.dialog-6": {
+  "text": "Oui, et elle est plus jolie.",
+  "voice": "malik"
+ },
+ "les-cadeaux.dialog-7": {
+  "text": "Il y a deux couleurs. On prend la rouge ?",
+  "voice": "lea"
+ },
+ "les-cadeaux.dialog-8": {
+  "text": "Oui, on la prend !",
+  "voice": "malik"
+ },
+ "les-cadeaux.dialog-9": {
+  "text": "Parfait. Tu as combien ?",
+  "voice": "lea"
+ },
+ "les-cadeaux.dialog-10": {
+  "text": "J'ai dix euros.",
+  "voice": "malik"
+ },
+ "les-cadeaux.dialog-11": {
+  "text": "Moi aussi. Attention, madame Laurent arrive, cache la tasse !",
+  "voice": "lea"
+ },
+ "les-cadeaux.story-1": {
+  "text": "À Dinant, Papi cherche un cadeau pour Léa.",
+  "voice": "henri"
+ },
+ "les-cadeaux.story-2": {
+  "text": "Dans un vieux magasin, il voit un saxophone.",
+  "voice": "henri"
+ },
+ "les-cadeaux.story-3": {
+  "text": "Quel bel instrument ! Je peux l'essayer ?",
+  "voice": "henri"
+ },
+ "les-cadeaux.story-4": {
+  "text": "Papi joue pendant cinq minutes, et c'est terrible.",
+  "voice": "henri"
+ },
+ "les-cadeaux.story-5": {
+  "text": "Dans la rue, un chien commence à chanter.",
+  "voice": "henri"
+ },
+ "les-cadeaux.story-6": {
+  "text": "Une dame ferme sa fenêtre très vite.",
+  "voice": "henri"
+ },
+ "les-cadeaux.story-7": {
+  "text": "D'accord, d'accord ! Je prends un livre !",
+  "voice": "henri"
+ },
+ "les-cadeaux.listening-1": {
+  "text": "Bonjour et bienvenue dans notre magasin !",
+  "voice": "laurent"
+ },
+ "les-cadeaux.listening-2": {
+  "text": "Cette semaine, beaucoup de vêtements sont moins chers.",
+  "voice": "laurent"
+ },
+ "les-cadeaux.listening-3": {
+  "text": "Vous cherchez une veste ? Nos vestes coûtent trente euros.",
+  "voice": "laurent"
+ },
+ "les-cadeaux.listening-4": {
+  "text": "Vous pouvez les essayer à côté de la caisse.",
+  "voice": "laurent"
+ },
+ "les-cadeaux.listening-5": {
+  "text": "Vous avez acheté deux livres ? Choisissez un petit cadeau !",
+  "voice": "laurent"
+ },
+ "les-cadeaux.listening-6": {
+  "text": "Notre café est derrière les chaussures.",
+  "voice": "laurent"
+ },
+ "les-cadeaux.listening-7": {
+  "text": "Le magasin ferme à sept heures et demie. Merci !",
+  "voice": "laurent"
+ },
+ "les-cadeaux.reading-1": {
+  "text": "Au marché de Dinant, une dame vend une lampe jaune.",
+  "voice": "malik"
+ },
+ "les-cadeaux.reading-2": {
+  "text": "Léa la regarde, mais elle est trop chère.",
+  "voice": "malik"
+ },
+ "les-cadeaux.reading-3": {
+  "text": "À côté de la lampe, il y a une vieille boîte.",
+  "voice": "malik"
+ },
+ "les-cadeaux.reading-4": {
+  "text": "Elle coûte deux euros, et Léa la prend.",
+  "voice": "malik"
+ },
+ "les-cadeaux.reading-5": {
+  "text": "Le soir, elle ouvre la boîte et trouve une lettre.",
+  "voice": "malik"
+ },
+ "les-cadeaux.reading-6": {
+  "text": "C'est une lettre pour une Marie, à Bruges.",
+  "voice": "malik"
+ },
+ "les-cadeaux.reading-7": {
+  "text": "Marie ? C'est ma grand-mère !",
+  "voice": "lea"
+ },
+ "les-cadeaux.reading-8": {
+  "text": "Papi lit la lettre et il est très content. C'est sa lettre !",
+  "voice": "malik"
+ },
+ "exam-1.listening-1": {
+  "text": "Salut, c'est Léa ! Samedi, je vais faire une fête.",
+  "voice": "lea"
+ },
+ "exam-1.listening-2": {
+  "text": "Nous allons dans le jardin de mon grand-père.",
+  "voice": "lea"
+ },
+ "exam-1.listening-3": {
+  "text": "La fête commence à trois heures et demie.",
+  "voice": "lea"
+ },
+ "exam-1.listening-4": {
+  "text": "Papi prépare des crêpes et Malik fait de la musique.",
+  "voice": "lea"
+ },
+ "exam-1.listening-5": {
+  "text": "Est-ce que tu peux acheter du fromage ?",
+  "voice": "lea"
+ },
+ "exam-1.listening-6": {
+  "text": "Il va pleuvoir ? Ce n'est pas grave, nous pouvons aller dans la maison.",
+  "voice": "lea"
+ },
+ "exam-1.listening-7": {
+  "text": "Ah, notre chien est très grand, mais il est gentil !",
+  "voice": "lea"
+ },
+ "exam-1.writing-1": {
+  "text": "Je m'appelle Malik, j'ai treize ans et j'habite à Paris.",
+  "voice": "malik"
+ },
+ "exam-1.writing-2": {
+  "text": "J'ai une sœur et un chat.",
+  "voice": "malik"
+ },
+ "exam-1.writing-3": {
+  "text": "Ma sœur est petite et elle aime la danse.",
+  "voice": "malik"
+ },
+ "exam-1.writing-4": {
+  "text": "Le mercredi, je fais du foot avec mes copains.",
+  "voice": "malik"
+ },
+ "exam-1.speaking-1": {
+  "text": "Salut ! Qu'est-ce que tu fais cet après-midi ?",
+  "voice": "lea"
+ },
+ "exam-1.speaking-2": {
+  "text": "Tu veux aller à la piscine avec moi ?",
+  "voice": "lea"
+ },
+ "exam-1.speaking-3": {
+  "text": "Je peux venir à trois heures.",
+  "voice": "lea"
+ },
+ "exam-2.listening-1": {
+  "text": "Salut, c'est Malik ! Je suis encore à Bruxelles.",
+  "voice": "malik"
+ },
+ "exam-2.listening-2": {
+  "text": "J'ai pris le métro et j'ai perdu mon billet de train.",
+  "voice": "malik"
+ },
+ "exam-2.listening-3": {
+  "text": "Maintenant, je suis dans un café, en face de la gare.",
+  "voice": "malik"
+ },
+ "exam-2.listening-4": {
+  "text": "Je dois attendre, mon train arrive à six heures moins le quart.",
+  "voice": "malik"
+ },
+ "exam-2.listening-5": {
+  "text": "J'ai acheté des chocolats pour toi. Ils sont meilleurs que les gaufres !",
+  "voice": "malik"
+ },
+ "exam-2.listening-6": {
+  "text": "Mais il y a une heure, j'ai eu très faim.",
+  "voice": "malik"
+ },
+ "exam-2.listening-7": {
+  "text": "Alors, tu vas avoir une très jolie boîte.",
+  "voice": "malik"
+ },
+ "exam-2.writing-1": {
+  "text": "Samedi dernier, je suis allée à Bruges avec ma classe.",
+  "voice": "lea"
+ },
+ "exam-2.writing-2": {
+  "text": "D'abord, nous avons visité un musée.",
+  "voice": "lea"
+ },
+ "exam-2.writing-3": {
+  "text": "Puis, j'ai mangé une gaufre avec beaucoup de sucre.",
+  "voice": "lea"
+ },
+ "exam-2.writing-4": {
+  "text": "Nous sommes partis très tard, et je n'ai rien oublié.",
+  "voice": "lea"
+ },
+ "exam-2.speaking-1": {
+  "text": "Bonjour ! Cette tasse coûte combien ?",
+  "voice": "malik"
+ },
+ "exam-2.speaking-2": {
+  "text": "Le livre est moins cher que la tasse.",
+  "voice": "malik"
+ },
+ "exam-2.speaking-3": {
+  "text": "D'accord, je le prends. Merci et au revoir !",
+  "voice": "malik"
+ },
  "figure.lea": {
   "text": "Salut, je suis Léa ! J'habite à Paris et j'adore les chats.",
   "voice": "lea"

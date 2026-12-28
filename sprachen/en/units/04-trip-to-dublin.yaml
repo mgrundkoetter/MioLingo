@@ -1,0 +1,357 @@
+id: trip-to-dublin
+title: Reise nach Dublin
+subtitle: Pläne machen, Zeiten nennen und im Café bestellen
+stage: 2
+picture: { en: The Ha'penny Bridge in Dublin, de: Die Ha'penny Bridge in Dublin }
+lessons:
+  - rule:
+      id: going-to
+      title: "Pläne: going to"
+      text:
+        - "Was du vorhast, sagst du mit *am*, *are* oder *is*, dann *going to* und der Grundform: *I'm going to swim.*"
+        - "Das geht auch, wenn man etwas schon kommen sieht: *Look at the sky! It's going to rain.*"
+      examples:
+        - { en: "I'm going to read.", de: "Ich werde lesen." }
+        - { en: "He isn't going to swim.", de: "Er wird nicht schwimmen." }
+        - { en: "Are you going to cook?", de: "Wirst du kochen?" }
+      note: "Im Deutschen reicht oft die Gegenwart: *I'm going to call her tomorrow* heißt „Ich rufe sie morgen an“."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Beide Sätze handeln von einem Plan. Woran erkennst du das?"
+      options:
+        - "An „going to“ vor dem Verb"
+        - "An der Endung „-ed“"
+        - "An „did“ am Anfang"
+    words:
+      - { id: tomorrow, en: "tomorrow", de: "morgen" }
+      - { id: suitcase, en: "suitcase", de: "Koffer" }
+      - { id: to-pack, en: "to pack", de: "packen" }
+      - { id: ferry, en: "ferry", de: "Fähre" }
+      - { id: passport, en: "passport", de: "Reisepass" }
+    sentences:
+      - { id: s01, en: "We're going to visit Ireland.", de: "Wir werden Irland besuchen.", alt: [ "We will visit Ireland.", "We're visiting Ireland." ], gap: [ visit, visiting, visited ], why: "Nach *going to* steht die Grundform.", rule: going-to }
+      - { id: s02, en: "I'm going to pack my suitcase tomorrow.", de: "Ich werde morgen meinen Koffer packen.", alt: [ "Tomorrow I'm going to pack my suitcase.", "I will pack my suitcase tomorrow.", "Tomorrow I will pack my suitcase.", "I'm packing my suitcase tomorrow." ] }
+      - { id: s03, en: "Are you going to take the ferry?", de: "Werdet ihr die Fähre nehmen?", alt: [ "Will you take the ferry?", "Are you taking the ferry?" ], gap: [ Are, Do, Will ], why: "Vor *going to* steht eine Form von „sein“. Zu *you* gehört *are*.", rule: going-to }
+      - { id: s04, en: "It's going to rain.", de: "Es wird gleich regnen.", alt: [ "It's about to rain.", "It's going to rain soon.", "It will rain soon.", "It's going to rain in a minute." ], gap: [ going, go, goes ], why: "Man sieht es kommen: *it's going to*.", rule: going-to }
+      - { id: s05, en: "Ruby isn't going to come.", de: "Ruby wird nicht kommen.", alt: [ "Ruby won't come.", "Ruby isn't coming." ], gap: [ "isn't", "doesn't", "aren't" ], why: "Zu Ruby gehört *is*, mit „nicht“ also *isn't*.", rule: going-to }
+      - { id: s06, en: "I can't find my passport.", de: "Ich kann meinen Reisepass nicht finden." }
+  - rule:
+      id: genitive
+      title: "Bens Hund: Ben's dog"
+      text:
+        - "Wem etwas gehört, zeigst du mit einem Apostroph und s: *Ben's dog*, *my sister's room*."
+        - "Endet die Mehrzahl schon auf -s, kommt nur ein Apostroph dazu: *my parents' car*."
+      examples:
+        - { en: "Ruby's phone", de: "Rubys Handy" }
+        - { en: "my brother's bike", de: "das Fahrrad meines Bruders" }
+        - { en: "the girls' room", de: "das Zimmer der Mädchen" }
+      note: "Bei Dingen steht meist *of*: *the end of the street* ist „das Ende der Straße“."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Im Deutschen heißt es „Bens Koffer“. Was ist im Englischen beim Schreiben anders?"
+      options:
+        - "Vor dem „s“ steht ein Apostroph."
+        - "Das „s“ fällt weg."
+        - "Der Koffer steht vor dem Namen."
+    words:
+      - { id: aunt, en: "aunt", de: "Tante" }
+      - { id: cousin, en: "cousin", de: "Cousin, Cousine" }
+      - { id: grandparents, en: "grandparents", de: "Großeltern" }
+      - { id: room, en: "room", de: "Zimmer" }
+      - { id: boat, en: "boat", de: "Boot" }
+    sentences:
+      - { id: s07, en: "This is my aunt's house.", de: "Das ist das Haus meiner Tante.", alt: [ "That is my aunt's house.", "It's my aunt's house." ], gap: [ "aunt's", "aunts", "aunt" ], why: "Das Haus gehört der Tante, also mit Apostroph und s.", rule: genitive }
+      - { id: s08, en: "Where is Ben's suitcase?", de: "Wo ist Bens Koffer?", gap: [ "Ben's", "Bens", "Ben" ], why: "Anders als im Deutschen steht vor dem s ein Apostroph.", rule: genitive }
+      - { id: s09, en: "My grandparents' boat is very old.", de: "Das Boot meiner Großeltern ist sehr alt." }
+      - { id: s10, en: "What's the name of the street?", de: "Wie heißt die Straße?", alt: [ "What's the road called?", "What's the street called?", "What is the street's name?", "What's the name of the road?" ] }
+      - { id: s11, en: "We slept in my cousin's room.", de: "Wir haben im Zimmer meiner Cousine geschlafen.", gap: [ "cousin's", "cousin", "cousins" ], why: "Das Zimmer gehört der Cousine, also mit Apostroph und s.", rule: genitive }
+      - { id: s12, en: "My aunt lives in Dublin.", de: "Meine Tante wohnt in Dublin.", gap: [ lives, live, living ], why: "*My aunt* ist eine *she*, also mit -s.", rule: simple-present }
+  - rule:
+      id: much-many
+      title: "Viel und viele: much, many"
+      text:
+        - "Was du zählen kannst, steht mit *many*: *many bridges*. Was du nicht zählen kannst, steht mit *much*: *much time*."
+        - "In normalen Sätzen sagt man lieber *a lot of*. Das passt zu beidem."
+      examples:
+        - { en: "How many days?", de: "Wie viele Tage?" }
+        - { en: "How much water?", de: "Wie viel Wasser?" }
+        - { en: "a lot of people", de: "viele Leute" }
+      note: "Nach dem Preis fragst du mit *How much is it?*"
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Einmal steht „many“, einmal „much“. Worin unterscheiden sich Koffer und Gepäck?"
+      options:
+        - "Koffer kann man zählen, Gepäck nicht."
+        - "Koffer sind schwerer als Gepäck."
+        - "Gepäck ist Mehrzahl."
+    words:
+      - { id: luggage, en: "luggage", de: "Gepäck" }
+      - { id: time, en: "time", de: "Zeit" }
+      - { id: river, en: "river", de: "Fluss" }
+      - { id: cheap, en: "cheap", de: "billig" }
+      - { id: expensive, en: "expensive", de: "teuer" }
+    sentences:
+      - { id: s13, en: "How many suitcases have you got?", de: "Wie viele Koffer hast du?", alt: [ "How many suitcases do you have?" ], gap: [ many, much, any ], why: "Koffer kann man zählen, also *many*.", rule: much-many }
+      - { id: s14, en: "How much luggage have we got?", de: "Wie viel Gepäck haben wir?", alt: [ "How much luggage do we have?" ], gap: [ much, many, some ], why: "*Luggage* kann man nicht zählen, also *much*.", rule: much-many }
+      - { id: s15, en: "How much is the ticket?", de: "Was kostet die Fahrkarte?", alt: [ "How much does the ticket cost?", "What does the ticket cost?" ], gap: [ much, many, any ], why: "Nach dem Preis fragst du mit *how much*.", rule: much-many }
+      - { id: s16, en: "We haven't got much time.", de: "Wir haben nicht viel Zeit.", alt: [ "We don't have much time.", "We haven't got a lot of time.", "We don't have a lot of time." ], gap: [ much, many, a ], why: "Zeit kann man nicht zählen, also *much*.", rule: much-many }
+      - { id: s17, en: "The hotel was too expensive.", de: "Das Hotel war zu teuer." }
+      - { id: s18, en: "There are a lot of bridges over the river.", de: "Es gibt viele Brücken über den Fluss.", alt: [ "There are many bridges over the river.", "There are lots of bridges over the river.", "There are a lot of bridges across the river.", "There are many bridges across the river.", "There are lots of bridges across the river." ] }
+  - rule:
+      id: at-on-in
+      title: "Um, am, im: at, on, in"
+      text:
+        - "Bei Uhrzeiten steht *at*, bei Tagen *on*. Bei Monaten, Jahreszeiten und Jahren steht *in*."
+        - "Für die Tageszeit sagst du *in the morning* und *in the evening*, aber *at night*."
+      examples:
+        - { en: "at three o'clock", de: "um drei Uhr" }
+        - { en: "on Monday", de: "am Montag" }
+        - { en: "in May", de: "im Mai" }
+        - { en: "in winter", de: "im Winter" }
+      note: "Für „am Wochenende“ sagt man in Großbritannien und Irland *at the weekend*, in den USA *on the weekend*."
+    discover:
+      sentences: [ s20, s21 ]
+      q: "Einmal steht „at“, einmal „on“. Was steht jeweils dahinter?"
+      options:
+        - "Nach „at“ eine Uhrzeit, nach „on“ ein Tag"
+        - "Nach „at“ ein Tag, nach „on“ eine Uhrzeit"
+        - "Beide Male ein Ort"
+    words:
+      - { id: birthday, en: "birthday", de: "Geburtstag" }
+      - { id: evening, en: "evening", de: "Abend" }
+      - { id: midnight, en: "midnight", de: "Mitternacht" }
+      - { id: summer, en: "summer", de: "Sommer" }
+      - { id: to-arrive, en: "to arrive", de: "ankommen" }
+    sentences:
+      - { id: s19, en: "My birthday is in July.", de: "Mein Geburtstag ist im Juli.", gap: [ in, on, at ], why: "Bei Monaten steht *in*.", rule: at-on-in }
+      - { id: s20, en: "The ferry leaves at midnight.", de: "Die Fähre fährt um Mitternacht ab.", alt: [ "The ferry departs at midnight." ], gap: [ at, on, in ], why: "Mitternacht ist eine Uhrzeit, also *at*.", rule: at-on-in }
+      - { id: s21, en: "We arrived on Friday.", de: "Wir sind am Freitag angekommen.", alt: [ "On Friday we arrived." ], gap: [ on, at, in ], why: "Bei Tagen steht *on*.", rule: at-on-in }
+      - { id: s22, en: "It was cold in the evening.", de: "Am Abend war es kalt.", alt: [ "In the evening it was cold." ], gap: [ in, on, at ], why: "Es heißt *in the evening*, obwohl man im Deutschen „am“ sagt.", rule: at-on-in }
+      - { id: s23, en: "What do you do at the weekend?", de: "Was machst du am Wochenende?", alt: [ "What do you do at weekends?", "What will you do at the weekend?", "What do you do on the weekend?", "What are you doing at the weekend?", "What are you doing on the weekend?", "What are you going to do at the weekend?" ] }
+      - { id: s24, en: "In summer we go to the beach.", de: "Im Sommer gehen wir an den Strand.", alt: [ "In the summer we go to the beach.", "We go to the beach in summer.", "We go to the beach in the summer." ] }
+  - rule:
+      id: would-like
+      title: "Ich möchte: I'd like"
+      text:
+        - "„Ich hätte gern“ und „ich möchte“ heißen *I'd like*, lang *I would like*. Das klingt höflicher als *I want*."
+        - "Dahinter steht eine Sache oder *to* mit einem Verb: *I'd like to pay.*"
+      examples:
+        - { en: "I'd like some tea.", de: "Ich hätte gern Tee." }
+        - { en: "I'd like to go home.", de: "Ich möchte nach Hause gehen." }
+        - { en: "Would you like some tea?", de: "Möchtest du Tee?" }
+      note: "*I like tea* heißt „ich mag Tee“, *I'd like some tea* heißt „ich möchte jetzt einen“."
+    discover:
+      sentences: [ s26, s29 ]
+      q: "In beiden Fragen steckt dasselbe höfliche Wort. Welches?"
+      options:
+        - "would"
+        - "do"
+        - "are"
+    words:
+      - { id: menu, en: "menu", de: "Speisekarte" }
+      - { id: soup, en: "soup", de: "Suppe" }
+      - { id: juice, en: "juice", de: "Saft" }
+      - { id: bill, en: "bill", de: "Rechnung" }
+      - { id: to-order, en: "to order", de: "bestellen" }
+    sentences:
+      - { id: s25, en: "I would like some soup, please.", de: "Ich hätte gern Suppe, bitte.", alt: [ "I'd like some soup, please.", "I'd like soup, please.", "I would like soup, please.", "I'd like the soup, please.", "I would like the soup, please." ], gap: [ would, am, do ], why: "„Ich hätte gern“ heißt *I would like*.", rule: would-like }
+      - { id: s26, en: "Would you like some juice?", de: "Möchtest du etwas Saft?", alt: [ "Do you want juice?", "Would you like a juice?", "Do you want some juice?", "Would you like juice?" ], gap: [ Would, Are, Have ], why: "Etwas anbieten kannst du mit *Would you like …?*", rule: would-like }
+      - { id: s27, en: "We would like to order.", de: "Wir möchten bestellen.", alt: [ "We'd like to order.", "We want to order." ], gap: [ order, ordering, ordered ], why: "Nach *would like to* steht die Grundform.", rule: would-like }
+      - { id: s28, en: "Can we have the bill, please?", de: "Können wir bitte die Rechnung haben?", alt: [ "Can we get the bill, please?", "Could we have the bill, please?", "Can we please have the bill?", "May we have the bill, please?", "Could we please have the bill?" ] }
+      - { id: s29, en: "What would you like to drink?", de: "Was möchtest du trinken?", alt: [ "What do you want to drink?" ], gap: [ would, are, have ], why: "„Möchtest du“ heißt *would you like*.", rule: would-like }
+      - { id: s30, en: "Mr Khan would like to see the menu.", de: "Herr Khan möchte die Speisekarte sehen.", alt: [ "Mr Khan wants to see the menu." ], gap: [ would, is, has ], why: "*Would* ist bei allen Personen gleich.", rule: would-like }
+
+dialog:
+  title: Im Café am Fluss
+  setting: Du bist mit Ben und seiner Oma Rose in Dublin. Ihr sitzt in einem Café, Ben ist kurz nach draußen gegangen.
+  partner: rose
+  turns:
+    - en: So, dear, what would you like to eat?
+      de: Also, mein Schatz, was möchtest du essen?
+    - options:
+        - I'd like a cheese sandwich, please.
+        - I'd like to pack my suitcase, please.
+        - I like the river, please.
+      de: Ich hätte gern ein Käsesandwich, bitte.
+      why: "Mit *I'd like* sagst du höflich, was du möchtest."
+    - en: And would you like some juice?
+      de: Und möchtest du etwas Saft?
+    - options:
+        - No, thank you. Just water, please.
+        - No, thank you. It's in July.
+        - No, thank you. I can't swim.
+      de: Nein, danke. Nur Wasser, bitte.
+      why: Sie bietet dir etwas zu trinken an.
+    - en: Good. What are we going to do this afternoon?
+      de: Gut. Was machen wir heute Nachmittag?
+    - options:
+        - Let's go on a boat trip!
+        - We went home yesterday.
+        - It's half past two.
+      de: Lass uns eine Bootsfahrt machen!
+      why: "Mit *going to* fragt sie nach Plänen."
+    - en: Lovely! How much are the tickets?
+      de: Schön! Was kosten die Karten?
+    - options:
+        - They're eight euros.
+        - They're at eight o'clock.
+        - They're eight years old.
+      de: Sie kosten acht Euro.
+      why: "*How much* fragt hier nach dem Preis."
+    - en: That's cheap. But where is Ben?
+      de: Das ist billig. Aber wo ist Ben?
+    - options:
+        - He's outside with the seagulls.
+        - He's going to be thirteen.
+        - He's got two rulers.
+      de: Er ist draußen bei den Möwen.
+      why: "*Where* fragt nach dem Ort."
+    - en: Oh no! They're eating his cousin's birthday cake!
+      de: Oh nein! Sie fressen den Geburtstagskuchen seiner Cousine!
+
+story:
+  title: Mr Khan's suitcase
+  lines:
+    - { en: "The class arrives in Dublin in the evening.", de: "Die Klasse kommt am Abend in Dublin an." }
+    - { en: "In the hotel Mr Khan opens his suitcase.", de: "Im Hotel öffnet Herr Khan seinen Koffer." }
+    - { en: "Oh no! This isn't my suitcase!", de: "Oh nein! Das ist nicht mein Koffer!", voice: khan }
+    - { en: "There are ten dancing shoes and a red dress in it.", de: "Darin sind zehn Tanzschuhe und ein rotes Kleid." }
+    - { en: "Then Mr Khan's phone rings.", de: "Dann klingelt das Handy von Herrn Khan." }
+    - { en: "A dancer has got his suitcase, and there are a lot of maths tests in it.", de: "Eine Tänzerin hat seinen Koffer und darin sind viele Mathearbeiten." }
+    - { en: "On Friday they meet in a café.", de: "Am Freitag treffen sie sich in einem Café." }
+    - { en: "Mr Khan gets his tests back, and all the answers are right!", de: "Herr Khan bekommt seine Arbeiten zurück und alle Antworten sind richtig!" }
+  questions:
+    - q: Was ist in dem falschen Koffer?
+      options:
+        - Schuhe und ein Kleid
+        - Bücher und Lineale
+        - Jacken und eine Gitarre
+    - q: Woher weiß Mr Khan, wo sein Koffer ist?
+      options:
+        - Eine Tänzerin ruft ihn an.
+        - Ben findet ihn.
+        - Er steht im Hotel.
+    - q: Was ist mit den Mathearbeiten passiert?
+      options:
+        - Die Tänzerin hat die Aufgaben gelöst.
+        - Sie sind nass geworden.
+        - Eine Arbeit fehlt.
+
+listening:
+  title: "Durchsage auf der Fähre"
+  setting: "Du bist auf dem Schiff von Wales nach Irland. Der Kapitän begrüßt die Fahrgäste."
+  lines:
+    - { en: "Good morning and welcome on board!", de: "Guten Morgen und willkommen an Bord!", voice: khan }
+    - { en: "We're going to leave at eight o'clock.", de: "Wir werden um acht Uhr abfahren.", voice: khan }
+    - { en: "We arrive in Dublin at half past eleven.", de: "Wir kommen um halb zwölf in Dublin an.", voice: khan }
+    - { en: "Would you like some breakfast? The café is next to the shop.", de: "Möchten Sie frühstücken? Das Café ist neben dem Laden.", voice: khan }
+    - { en: "It's going to be windy, so please be careful outside.", de: "Es wird windig, also seien Sie draußen bitte vorsichtig.", voice: khan }
+    - { en: "You mustn't leave your luggage on the stairs.", de: "Sie dürfen Ihr Gepäck nicht auf der Treppe stehen lassen.", voice: khan }
+    - { en: "Have a good trip!", de: "Gute Reise!", voice: khan }
+  gist:
+    q: "Worum geht es?"
+    options:
+      - "Um den Ablauf der Überfahrt"
+      - "Um eine Verspätung"
+      - "Um einen verlorenen Koffer"
+  details:
+    - q: "Wann kommt die Fähre in Dublin an?"
+      options:
+        - "Um halb zwölf"
+        - "Um halb elf"
+        - "Um acht"
+    - q: "Wo ist das Café?"
+      options:
+        - "Neben dem Laden"
+        - "Neben der Treppe"
+        - "Draußen"
+    - q: "Warum soll man draußen vorsichtig sein?"
+      options:
+        - "Es wird windig."
+        - "Es gibt Möwen."
+        - "Es wird dunkel."
+  points:
+    - "Die Fähre fährt um acht Uhr ab."
+    - "Sie kommt um halb zwölf in Dublin an."
+    - "Frühstück gibt es im Café neben dem Laden."
+    - "Draußen wird es windig."
+    - "Auf der Treppe darf kein Gepäck stehen."
+
+reading:
+  title: "Ruby's postcard"
+  words:
+    - { id: postcard, en: "postcard", de: "Postkarte" }
+    - { id: to-send, en: "to send", de: "schicken" }
+    - { id: narrow, en: "narrow", de: "eng" }
+    - { id: colourful, en: "colourful", de: "bunt" }
+    - { id: musician, en: "musician", de: "Musiker, Musikerin" }
+    - { id: to-dance, en: "to dance", de: "tanzen" }
+    - { id: harbour, en: "harbour", de: "Hafen" }
+    - { id: seal, en: "seal", de: "Robbe" }
+    - { id: to-smell, en: "to smell", de: "riechen" }
+    - { id: to-miss, en: "to miss", de: "vermissen" }
+  lines:
+    - { en: "Dear Grandpa, I'm sending you a postcard from Dublin.", de: "Lieber Opa, ich schicke dir eine Postkarte aus Dublin." }
+    - { en: "The streets are narrow and the doors are colourful.", de: "Die Straßen sind eng und die Türen sind bunt." }
+    - { en: "In the evening there are musicians in the square.", de: "Am Abend sind Musiker auf dem Platz." }
+    - { en: "Ben can't dance, but he danced with his grandma.", de: "Ben kann nicht tanzen, aber er hat mit seiner Oma getanzt." }
+    - { en: "Yesterday we took a boat from the harbour.", de: "Gestern sind wir vom Hafen mit einem Boot gefahren." }
+    - { en: "We saw a lot of seals, and they didn't smell very good!", de: "Wir haben viele Robben gesehen und sie haben nicht sehr gut gerochen!" }
+    - { en: "Tomorrow we're going to buy some presents.", de: "Morgen werden wir ein paar Geschenke kaufen." }
+    - { en: "I miss you and your pancakes! Love, Ruby", de: "Ich vermisse dich und deine Pfannkuchen! Alles Liebe, Ruby" }
+  questions:
+    - q: "Wer steht abends auf dem Platz?"
+      options:
+        - "Musiker"
+        - "Robben"
+        - "Lehrer"
+    - q: "Was war mit den Robben?"
+      options:
+        - "Sie rochen nicht gut."
+        - "Sie waren sehr klein."
+        - "Sie schliefen."
+    - q: "Was hat Ruby morgen vor?"
+      options:
+        - "Sie kauft Geschenke."
+        - "Sie fährt nach Hause."
+        - "Sie macht Pfannkuchen."
+
+literal:
+  dialog:
+    - "Also, Schatz, was würdest du mögen zu essen?"
+    - "Ich-würde mögen ein Käse Sandwich, bitte."
+    - "Und würdest du mögen etwas Saft?"
+    - "Nein, danke dir. Nur Wasser, bitte."
+    - "Gut. Was sind wir gehend zu tun diesen Nachmittag?"
+    - "Lass-uns gehen auf eine Boots Reise!"
+    - "Schön! Wie viel sind die Karten?"
+    - "Sie-sind acht Euro."
+    - "Das-ist billig. Aber wo ist Ben?"
+    - "Er-ist draußen mit den Möwen."
+    - "Oh nein! Sie-sind essend seiner Cousine Geburtstag Kuchen!"
+  story:
+    - "Die Klasse kommt-an in Dublin in dem Abend."
+    - "In dem Hotel Herr Khan öffnet seinen Koffer."
+    - "Oh nein! Dies ist-nicht mein Koffer!"
+    - "Dort sind zehn Tanz Schuhe und ein rotes Kleid in ihm."
+    - "Dann Herr Khans Handy klingelt."
+    - "Eine Tänzerin hat bekommen seinen Koffer, und dort sind eine Menge von Mathe Tests in ihm."
+    - "An Freitag sie treffen in einem Café."
+    - "Herr Khan bekommt seine Tests zurück, und alle die Antworten sind richtig!"
+  listening:
+    - "Guten Morgen und willkommen an Bord!"
+    - "Wir-sind gehend zu abfahren um acht Uhr."
+    - "Wir kommen-an in Dublin um halb nach elf."
+    - "Würden Sie mögen etwas Frühstück? Das Café ist nächst zu dem Laden."
+    - "Es-ist gehend zu sein windig, also bitte seien vorsichtig draußen."
+    - "Sie dürfen-nicht lassen Ihr Gepäck auf der Treppe."
+    - "Haben eine gute Reise!"
+  reading:
+    - "Lieber Opa, ich-bin schickend dir eine Postkarte von Dublin."
+    - "Die Straßen sind eng und die Türen sind bunt."
+    - "In dem Abend dort sind Musiker in dem Platz."
+    - "Ben kann-nicht tanzen, aber er tanzte mit seiner Oma."
+    - "Gestern wir nahmen ein Boot von dem Hafen."
+    - "Wir sahen eine Menge von Robben, und sie taten-nicht riechen sehr gut!"
+    - "Morgen wir-sind gehend zu kaufen einige Geschenke."
+    - "Ich vermisse dich und deine Pfannkuchen! Liebe, Ruby"

@@ -1,0 +1,356 @@
+id: stormy-coast
+title: Sturm an der Küste
+subtitle: Vom Wetter reden und erzählen, was gerade los war
+stage: 2
+picture: { en: Fanad Lighthouse, de: Der Leuchtturm von Fanad im Norden Irlands }
+lessons:
+  - rule:
+      id: will
+      title: "Was wird sein: will"
+      text:
+        - "Mit *will* sagst du, was wahrscheinlich passieren wird, oder du entscheidest dich spontan: *I'll help you!*"
+        - "*Will* ist bei allen Personen gleich, danach steht die Grundform. Kurz heißt es *'ll*, mit „nicht“ *won't*."
+      examples:
+        - { en: "It will be cold.", de: "Es wird kalt sein." }
+        - { en: "I'll open the door.", de: "Ich mache die Tür auf." }
+        - { en: "She won't come.", de: "Sie wird nicht kommen." }
+      note: "Verwechsle es nicht mit „ich will“. Das heißt *I want to*."
+    discover:
+      sentences: [ s01, s05 ]
+      q: "Beide Sätze handeln von der Zukunft. Welches Wort zeigt das?"
+      options:
+        - "will"
+        - "be"
+        - "there"
+    words:
+      - { id: storm, en: "storm", de: "Sturm" }
+      - { id: coast, en: "coast", de: "Küste" }
+      - { id: umbrella, en: "umbrella", de: "Regenschirm" }
+      - { id: soon, en: "soon", de: "bald" }
+      - { id: probably, en: "probably", de: "wahrscheinlich" }
+    sentences:
+      - { id: s01, en: "There will be a storm.", de: "Es wird einen Sturm geben.", alt: [ "There's going to be a storm." ], gap: [ be, is, are ], why: "Nach *will* steht die Grundform. Bei „sein“ ist das *be*.", rule: will }
+      - { id: s02, en: "Wait, I'll help you!", de: "Warte, ich helfe dir!", gap: [ "I'll", "I'm", "I've" ], why: "Du entscheidest dich spontan, also *I'll*.", rule: will }
+      - { id: s03, en: "It probably won't rain tomorrow.", de: "Morgen wird es wahrscheinlich nicht regnen.", alt: [ "Tomorrow it will probably not rain.", "It's probably not going to rain tomorrow.", "Tomorrow it probably won't rain.", "It will probably not rain tomorrow.", "It probably isn't going to rain tomorrow." ], gap: [ "won't", "isn't", "didn't" ], why: "*Will* und *not* werden zusammen zu *won't*.", rule: will }
+      - { id: s04, en: "Will you call me tomorrow?", de: "Rufst du mich morgen an?", alt: [ "Will you phone me tomorrow?", "Will you ring me tomorrow?", "Are you going to call me tomorrow?" ], gap: [ Will, Are, Did ], why: "Es geht um morgen und *call* steht in der Grundform, also *will*.", rule: will }
+      - { id: s05, en: "The bus will be here soon.", de: "Der Bus wird bald hier sein.", alt: [ "The bus will soon be here.", "Soon the bus will be here." ] }
+      - { id: s06, en: "Take an umbrella!", de: "Nimm einen Regenschirm mit!", alt: [ "Take an umbrella with you!", "Bring an umbrella!" ] }
+  - rule:
+      id: past-progressive
+      title: "Was gerade los war: was -ing"
+      text:
+        - "Was zu einem bestimmten Zeitpunkt gerade passierte, sagst du mit *was* oder *were* und dem Verb mit -ing."
+        - "Das kennst du schon aus der Gegenwart: Aus *I'm reading* wird *I was reading*."
+      examples:
+        - { en: "I was reading.", de: "Ich las gerade." }
+        - { en: "They weren't sleeping.", de: "Sie schliefen gerade nicht." }
+        - { en: "Was she singing?", de: "Sang sie gerade?" }
+      note: "*I read a book* heißt: Ich habe es fertig gelesen. *I was reading a book* heißt: Ich war mittendrin."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Etwas war gerade im Gange. Woraus besteht das Verb hier?"
+      options:
+        - "Aus „was“ oder „were“ und einem Verb mit „-ing“"
+        - "Aus einem Verb mit „-ed“"
+        - "Aus „did“ und der Grundform"
+    words:
+      - { id: wave, en: "wave", de: "Welle" }
+      - { id: captain, en: "captain", de: "Kapitän, Kapitänin" }
+      - { id: to-sail, en: "to sail", de: "segeln" }
+      - { id: to-fish, en: "to fish", de: "angeln" }
+      - { id: hand, en: "hand", de: "Hand" }
+    sentences:
+      - { id: s07, en: "I was sleeping at ten o'clock.", de: "Um zehn Uhr habe ich gerade geschlafen.", alt: [ "At ten o'clock I was sleeping." ], gap: [ sleeping, sleep, slept ], why: "Es war gerade im Gange: *was* und -ing.", rule: past-progressive }
+      - { id: s08, en: "They were fishing in the lake.", de: "Sie angelten gerade im See.", alt: [ "They were fishing on the lake." ], gap: [ were, was, did ], why: "Zu *they* gehört *were*.", rule: past-progressive }
+      - { id: s09, en: "What were you doing at eight o'clock?", de: "Was hast du um acht Uhr gerade gemacht?", alt: [ "At eight o'clock, what were you doing?" ], gap: [ were, did, was ], why: "Vor *you* und einem Verb mit -ing steht *were*.", rule: past-progressive }
+      - { id: s10, en: "The captain wasn't listening.", de: "Der Kapitän hörte gerade nicht zu.", gap: [ "wasn't", "didn't", "weren't" ], why: "Vor dem Verb mit -ing steht *was*, mit „nicht“ also *wasn't*.", rule: past-progressive }
+      - { id: s11, en: "The waves were higher than our boat.", de: "Die Wellen waren höher als unser Boot.", gap: [ higher, high, highest ], why: "Beim Vergleichen kommt -er dazu.", rule: comparative }
+      - { id: s12, en: "Give me your hand!", de: "Gib mir deine Hand!" }
+  - rule:
+      id: when-while
+      title: "Als und während: when, while"
+      text:
+        - "Oft ist etwas gerade im Gange und dann passiert etwas Neues. Das Laufende steht mit *was* und -ing, das Neue in der einfachen Vergangenheit."
+        - "*When* heißt hier „als“, *while* heißt „während“."
+      examples:
+        - { en: "I was cooking when he came.", de: "Ich kochte gerade, als er kam." }
+        - { en: "While I was cooking, he came.", de: "Während ich kochte, kam er." }
+      note: "Stell dir einen Film vor: *was cooking* läuft im Hintergrund, *came* ist der Knall. Neue Paare sind *fall, fell* und *hear, heard*."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "In jedem Satz läuft etwas und dann passiert etwas. Woran erkennst du, was schon lief?"
+      options:
+        - "Am Verb mit „-ing“"
+        - "Am Verb mit „-ed“"
+        - "An der Stelle nach „when“"
+    words:
+      - { id: while, en: "while", de: "während" }
+      - { id: light, en: "light", de: "Licht" }
+      - { id: engine, en: "engine", de: "Motor" }
+      - { id: to-hear, en: "to hear", de: "hören" }
+      - { id: to-fall, en: "to fall", de: "fallen" }
+    sentences:
+      - { id: s13, en: "We were eating when the light went out.", de: "Wir aßen gerade, als das Licht ausging.", alt: [ "While we were eating, the light went out.", "We were just eating when the light went out.", "When the light went out, we were eating.", "We were eating when the lights went out.", "When the lights went out, we were eating." ], gap: [ went, goes, going ], why: "Das Neue steht in der einfachen Vergangenheit: *go, went*.", rule: when-while }
+      - { id: s14, en: "I was reading when Ben called.", de: "Ich las gerade, als Ben anrief.", alt: [ "I was just reading when Ben called.", "When Ben called, I was reading.", "I was reading when Ben phoned.", "I was reading when Ben rang." ], gap: [ reading, read, reads ], why: "Das Lesen war schon im Gange, also *was* und -ing.", rule: when-while }
+      - { id: s15, en: "While we were sailing, the engine stopped.", de: "Während wir segelten, ging der Motor aus.", alt: [ "The engine stopped while we were sailing.", "While we were sailing, the engine cut out." ], gap: [ While, Then, Soon ], why: "„Während“ heißt *while*.", rule: when-while }
+      - { id: s16, en: "He fell when he was running.", de: "Er fiel hin, als er rannte.", alt: [ "When he was running, he fell over.", "While he was running, he fell.", "While he was running, he fell over.", "He fell while he was running.", "He fell over when he was running.", "He fell down when he was running.", "When he was running, he fell.", "He fell over while he was running." ], gap: [ fell, falling, falls ], why: "Das Neue steht in der einfachen Vergangenheit: *fall, fell*.", rule: when-while }
+      - { id: s17, en: "Did you hear that?", de: "Hast du das gehört?", gap: [ hear, heard, hears ], why: "Nach *did* steht die Grundform.", rule: did-questions }
+      - { id: s18, en: "I heard a strange noise.", de: "Ich habe ein seltsames Geräusch gehört.", alt: [ "I heard a weird noise.", "I heard a strange sound.", "I heard a weird sound." ] }
+  - rule:
+      id: have-to
+      title: "Müssen: have to, had to"
+      text:
+        - "Statt *must* sagt man oft *have to*. Bei *he*, *she* und *it* heißt es *has to*, in der Vergangenheit *had to*."
+        - "Fragen und „nicht“ bildest du mit *do*: *Do I have to go? I don't have to go.*"
+      examples:
+        - { en: "I have to go.", de: "Ich muss gehen." }
+        - { en: "She has to go.", de: "Sie muss gehen." }
+        - { en: "We had to go.", de: "Wir mussten gehen." }
+      note: "*You don't have to run* heißt „du musst nicht rennen“. *You mustn't run* heißt „du darfst nicht rennen“."
+    discover:
+      sentences: [ s20, s21 ]
+      q: "Einmal steht „has to“, einmal „had to“. Was sagt dir „had“?"
+      options:
+        - "Dass es vorbei ist"
+        - "Dass es verboten ist"
+        - "Dass es um mehrere geht"
+    words:
+      - { id: life-jacket, en: "life jacket", de: "Schwimmweste" }
+      - { id: rope, en: "rope", de: "Seil" }
+      - { id: safe, en: "safe", de: "sicher" }
+      - { id: to-repair, en: "to repair", de: "reparieren" }
+      - { id: to-hurry, en: "to hurry", de: "sich beeilen" }
+    sentences:
+      - { id: s19, en: "You have to wear a life jacket.", de: "Du musst eine Schwimmweste tragen.", alt: [ "You must wear a life jacket.", "You need to wear a life jacket." ], gap: [ have, has, must ], why: "Vor *to* steht *have*. Nach *must* gäbe es kein *to*.", rule: have-to }
+      - { id: s20, en: "She has to repair the boat.", de: "Sie muss das Boot reparieren.", alt: [ "She must repair the boat.", "She has to fix the boat.", "She needs to repair the boat.", "She must fix the boat." ], gap: [ has, have, must ], why: "Bei *she* heißt es *has to*.", rule: have-to }
+      - { id: s21, en: "We had to wait for two hours.", de: "Wir mussten zwei Stunden warten.", alt: [ "We had to wait two hours." ], gap: [ had, has, must ], why: "Es ist vorbei, also *had to*.", rule: have-to }
+      - { id: s22, en: "You don't have to come.", de: "Du musst nicht kommen.", alt: [ "You needn't come.", "You don't need to come." ], gap: [ "don't", "mustn't", "aren't" ], why: "„Nicht müssen“ heißt *don't have to*.", rule: have-to }
+      - { id: s23, en: "Do I have to get up?", de: "Muss ich aufstehen?", alt: [ "Must I get up?", "Do I need to get up?", "Have I got to get up?" ], gap: [ Do, Must, Am ], why: "Fragen mit *have to* beginnen mit *do*.", rule: have-to }
+      - { id: s24, en: "Hurry up, it isn't safe here!", de: "Beeil dich, es ist hier nicht sicher!", alt: [ "Hurry, it isn't safe here!", "Hurry up, it's not safe here!" ] }
+  - rule:
+      id: if-will
+      title: "Wenn, dann: if, will"
+      text:
+        - "„Wenn“ im Sinn von „falls“ heißt *if*. Im Teil mit *if* steht die Gegenwart, im anderen *will*."
+        - "Steht der Teil mit *if* vorn, kommt danach ein Komma."
+      examples:
+        - { en: "If you call, I'll come.", de: "Wenn du anrufst, komme ich." }
+        - { en: "I'll come if you call.", de: "Ich komme, wenn du anrufst." }
+      note: "Direkt hinter *if* steht kein *will*. Also *if it rains* und nicht *if it will rain*."
+    discover:
+      sentences: [ s25, s28 ]
+      q: "Beide Sätze nennen eine Bedingung und eine Folge. Wo steht „will“ oder „'ll“?"
+      options:
+        - "Bei der Folge"
+        - "Bei der Bedingung, direkt nach „if“"
+        - "In beiden Teilen"
+    words:
+      - { id: fire, en: "fire", de: "Feuer" }
+      - { id: blanket, en: "blanket", de: "Decke" }
+      - { id: dolphin, en: "dolphin", de: "Delfin" }
+      - { id: clear, en: "clear", de: "klar" }
+      - { id: to-look-for, en: "to look for", de: "suchen" }
+    sentences:
+      - { id: s25, en: "If it rains, we'll stay at home.", de: "Falls es regnet, bleiben wir zu Hause.", alt: [ "We'll stay at home if it rains.", "If it rains, we'll stay home.", "If it's raining, we'll stay at home." ], gap: [ rains, rain, raining ], why: "Nach *if* steht die Gegenwart. *It* braucht ein -s.", rule: if-will }
+      - { id: s26, en: "If the sky is clear, you'll see dolphins.", de: "Wenn der Himmel klar ist, wirst du Delfine sehen.", alt: [ "You'll see dolphins if the sky is clear." ], gap: [ is, be, was ], why: "Nach *if* steht die Gegenwart, also *is*.", rule: if-will }
+      - { id: s27, en: "I'll be cold without a blanket.", de: "Ohne Decke wird mir kalt sein.", alt: [ "Without a blanket I'll be cold." ] }
+      - { id: s28, en: "If you hurry, you will get the bus.", de: "Wenn du dich beeilst, bekommst du den Bus.", alt: [ "If you hurry up, you'll get the bus.", "If you hurry up, you'll catch the bus.", "You'll get the bus if you hurry.", "If you hurry, you'll catch the bus.", "You'll catch the bus if you hurry." ], gap: [ will, are, did ], why: "Bei der Folge steht *will*.", rule: if-will }
+      - { id: s29, en: "What will you do if it snows?", de: "Was wirst du machen, falls es schneit?", alt: [ "If it snows, what will you do?", "What are you going to do if it snows?" ], gap: [ snows, snow, snowing ], why: "Nach *if* steht die Gegenwart. *It* braucht ein -s.", rule: if-will }
+      - { id: s30, en: "We're looking for a dry place.", de: "Wir suchen gerade einen trockenen Ort.", alt: [ "We're looking for a dry spot." ] }
+
+dialog:
+  title: Nacht im Leuchtturm
+  setting: Du übernachtest mit Ben in einem alten Leuchtturm. Draußen tobt ein Sturm, mitten in der Nacht weckt dich Ben.
+  partner: ben
+  turns:
+    - en: Are you awake? Did you hear that noise?
+      de: Bist du wach? Hast du das Geräusch gehört?
+    - options:
+        - No, I was sleeping.
+        - No, I'm a musician.
+        - No, it's cheaper.
+      de: Nein, ich habe gerade geschlafen.
+      why: "Du warst mitten im Schlaf: *I was sleeping*."
+    - en: The storm is worse now. Will the lighthouse fall down?
+      de: Der Sturm ist jetzt schlimmer. Wird der Leuchtturm umfallen?
+    - options:
+        - No, it won't. It's very strong.
+        - No, it won't. It's a postcard.
+        - No, it didn't. It was in July.
+      de: Nein. Er ist sehr stabil.
+      why: "Auf *Will …?* antwortest du mit *it will* oder *it won't*."
+    - en: Oh no, the light went out! What do we have to do?
+      de: Oh nein, das Licht ist ausgegangen! Was müssen wir tun?
+    - options:
+        - We have to find a candle.
+        - We have to find a dolphin.
+        - We don't have to buy a cow.
+      de: Wir müssen eine Kerze finden.
+      why: Es ist dunkel, also braucht ihr Licht.
+    - en: Wait! There's somebody on the stairs!
+      de: Warte! Da ist jemand auf der Treppe!
+    - options:
+        - If it's a ghost, I'll scream!
+        - If it's a test, I'll swim!
+        - If it's Friday, I'll cook!
+      de: Wenn das ein Geist ist, schreie ich!
+      why: "Nach *if* steht die Gegenwart, dann folgt *I'll*."
+    - en: It isn't a ghost. It's my grandma!
+      de: Das ist kein Geist. Das ist meine Oma!
+    - options:
+        - Rose! What are you doing here?
+        - Rose! How much are you?
+        - Rose! When were you a boat?
+      de: Rose! Was machst du hier?
+      why: "*What are you doing?* fragt, was sie gerade macht."
+    - en: She's got hot chocolate and three blankets. She's the best!
+      de: Sie hat heiße Schokolade und drei Decken dabei. Sie ist die Beste!
+
+story:
+  title: The light in the fog
+  lines:
+    - { en: "When I was young, my brother and I had a small boat.", de: "Als ich jung war, hatten mein Bruder und ich ein kleines Boot." }
+    - { en: "One evening we were fishing when the fog came.", de: "Eines Abends angelten wir gerade, als der Nebel kam." }
+    - { en: "Then the engine stopped, and we had to wait.", de: "Dann ging der Motor aus und wir mussten warten." }
+    - { en: "It was cold, and we didn't know the way home.", de: "Es war kalt und wir kannten den Weg nach Hause nicht." }
+    - { en: "Suddenly I saw a light. It was the lighthouse!", de: "Plötzlich sah ich ein Licht. Es war der Leuchtturm!" }
+    - { en: "We followed the light and came home at midnight.", de: "Wir folgten dem Licht und kamen um Mitternacht nach Hause." }
+    - { en: "But my mother said that the lighthouse was broken that night!", de: "Aber meine Mutter sagte, dass der Leuchtturm in dieser Nacht kaputt war!" }
+    - { en: "My dad was standing on the cliff with a big lamp.", de: "Mein Vater stand mit einer großen Lampe auf der Klippe." }
+  questions:
+    - q: Was machten Rose und ihr Bruder, als der Nebel kam?
+      options:
+        - Sie angelten.
+        - Sie schliefen.
+        - Sie reparierten das Boot.
+    - q: Warum mussten sie warten?
+      options:
+        - Der Motor ging aus.
+        - Das Boot war voll Wasser.
+        - Der Hafen war geschlossen.
+    - q: Woher kam das Licht wirklich?
+      options:
+        - Vom Vater mit einer Lampe
+        - Vom Leuchtturm
+        - Von einem anderen Boot
+
+listening:
+  title: "Wetterbericht im Radio"
+  setting: "Du bist an der Westküste von Irland und hörst im Radio den Wetterbericht."
+  lines:
+    - { en: "Good evening! Here is the weather for the west coast.", de: "Guten Abend! Hier ist das Wetter für die Westküste.", voice: rose }
+    - { en: "Tonight there will be a big storm with a lot of rain.", de: "Heute Nacht wird es einen großen Sturm mit viel Regen geben.", voice: rose }
+    - { en: "If you've got a boat, you have to bring it into the harbour.", de: "Wenn Sie ein Boot haben, müssen Sie es in den Hafen bringen.", voice: rose }
+    - { en: "There won't be a ferry to the islands tomorrow.", de: "Morgen wird keine Fähre zu den Inseln fahren.", voice: rose }
+    - { en: "The schools will be closed too.", de: "Auch die Schulen werden geschlossen sein.", voice: rose }
+    - { en: "On Thursday it will be warmer and drier.", de: "Am Donnerstag wird es wärmer und trockener sein.", voice: rose }
+    - { en: "Stay safe and stay at home!", de: "Passen Sie auf sich auf und bleiben Sie zu Hause!", voice: rose }
+  gist:
+    q: "Worum geht es im Bericht?"
+    options:
+      - "Um einen Sturm in der Nacht"
+      - "Um einen Unfall mit einer Fähre"
+      - "Um die Ferien im Sommer"
+  details:
+    - q: "Was soll man mit seinem Boot machen?"
+      options:
+        - "Es in den Hafen bringen"
+        - "Es reparieren"
+        - "Damit zur Insel fahren"
+    - q: "Was ist morgen geschlossen?"
+      options:
+        - "Die Schulen"
+        - "Die Läden"
+        - "Der Bahnhof"
+    - q: "Wie wird das Wetter am Donnerstag?"
+      options:
+        - "Wärmer und trockener"
+        - "Kälter und nass"
+        - "Stürmisch"
+  points:
+    - "Heute Nacht kommt ein großer Sturm mit viel Regen."
+    - "Boote müssen in den Hafen."
+    - "Morgen fährt keine Fähre zu den Inseln."
+    - "Die Schulen sind morgen geschlossen."
+    - "Am Donnerstag wird es wärmer und trockener."
+
+reading:
+  title: "The letter in the bottle"
+  words:
+    - { id: bottle, en: "bottle", de: "Flasche" }
+    - { id: letter, en: "letter", de: "Brief" }
+    - { id: shell, en: "shell", de: "Muschel" }
+    - { id: stone, en: "stone", de: "Stein" }
+    - { id: to-float, en: "to float", de: "treiben" }
+    - { id: address, en: "address", de: "Adresse" }
+    - { id: secret, en: "secret", de: "Geheimnis" }
+    - { id: cave, en: "cave", de: "Höhle" }
+    - { id: to-write, en: "to write", de: "schreiben" }
+    - { id: village, en: "village", de: "Dorf" }
+  lines:
+    - { en: "Ruby was looking for shells when she saw a bottle.", de: "Ruby suchte gerade Muscheln, als sie eine Flasche sah." }
+    - { en: "It was floating between two big stones.", de: "Sie trieb zwischen zwei großen Steinen." }
+    - { en: "There was a letter in it, but there wasn't an address.", de: "Darin war ein Brief, aber es gab keine Adresse." }
+    - { en: "My name is Sean, I'm ten and I know a secret.", de: "Ich heiße Sean, bin zehn und kenne ein Geheimnis." }
+    - { en: "There is a cave under the lighthouse.", de: "Unter dem Leuchtturm gibt es eine Höhle." }
+    - { en: "If you find it, you have to write to me!", de: "Wenn du sie findest, musst du mir schreiben!" }
+    - { en: "The letter was forty years old.", de: "Der Brief war vierzig Jahre alt." }
+    - { en: "Ruby asked in the village, and everybody knew Sean.", de: "Ruby fragte im Dorf nach und jeder kannte Sean." }
+    - { en: "Today he is the captain of the ferry!", de: "Heute ist er der Kapitän der Fähre!" }
+  questions:
+    - q: "Was suchte Ruby, als sie die Flasche sah?"
+      options:
+        - "Muscheln"
+        - "Ihren Schlüssel"
+        - "Delfine"
+    - q: "Was ist Seans Geheimnis?"
+      options:
+        - "Eine Höhle unter dem Leuchtturm"
+        - "Ein Schatz im Hafen"
+        - "Ein Geist im Dorf"
+    - q: "Was ist aus Sean geworden?"
+      options:
+        - "Er ist Kapitän."
+        - "Er ist Lehrer."
+        - "Niemand weiß es."
+
+literal:
+  dialog:
+    - "Bist du wach? Tatest du hören jenes Geräusch?"
+    - "Nein, ich war schlafend."
+    - "Der Sturm ist schlimmer jetzt. Wird der Leuchtturm fallen um?"
+    - "Nein, er wird-nicht. Er-ist sehr stark."
+    - "Oh nein, das Licht ging aus! Was tun wir haben zu tun?"
+    - "Wir haben zu finden eine Kerze."
+    - "Warte! Dort-ist jemand auf der Treppe!"
+    - "Wenn es-ist ein Geist, ich-werde schreien!"
+    - "Es ist-nicht ein Geist. Es-ist meine Oma!"
+    - "Rose! Was bist du tuend hier?"
+    - "Sie-hat bekommen heiße Schokolade und drei Decken. Sie-ist die beste!"
+  story:
+    - "Als ich war jung, mein Bruder und ich hatten ein kleines Boot."
+    - "Einen Abend wir waren angelnd als der Nebel kam."
+    - "Dann der Motor stoppte, und wir hatten zu warten."
+    - "Es war kalt, und wir taten-nicht kennen den Weg nachhause."
+    - "Plötzlich ich sah ein Licht. Es war der Leuchtturm!"
+    - "Wir folgten dem Licht und kamen nachhause um Mitternacht."
+    - "Aber meine Mutter sagte dass der Leuchtturm war kaputt diese Nacht!"
+    - "Mein Papa war stehend auf der Klippe mit einer großen Lampe."
+  listening:
+    - "Guten Abend! Hier ist das Wetter für die West Küste."
+    - "Heute-Nacht dort wird sein ein großer Sturm mit einer Menge von Regen."
+    - "Wenn Sie-haben bekommen ein Boot, Sie haben zu bringen es in den Hafen."
+    - "Dort wird-nicht sein eine Fähre zu den Inseln morgen."
+    - "Die Schulen werden sein geschlossen auch."
+    - "An Donnerstag es wird sein wärmer und trockener."
+    - "Bleiben sicher und bleiben an Zuhause!"
+  reading:
+    - "Ruby war suchend nach Muscheln als sie sah eine Flasche."
+    - "Sie war treibend zwischen zwei großen Steinen."
+    - "Dort war ein Brief in ihr, aber dort war-nicht eine Adresse."
+    - "Mein Name ist Sean, ich-bin zehn und ich kenne ein Geheimnis."
+    - "Dort ist eine Höhle unter dem Leuchtturm."
+    - "Wenn du findest sie, du hast zu schreiben zu mir!"
+    - "Der Brief war vierzig Jahre alt."
+    - "Ruby fragte in dem Dorf, und jeder kannte Sean."
+    - "Heute er ist der Kapitän von der Fähre!"
