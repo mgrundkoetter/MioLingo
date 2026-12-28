@@ -26,30 +26,33 @@ export function GapStep({ step: { item, options }, checked, onCheck }: Props) {
   const [before, after] = splitAt(item.text, answer)
 
   return (
-    <>
-      <h1>Was fehlt?</h1>
-      <div className="prompt">
-        <p className="phrase foreign" lang={language.code}>
-          {before}
-          <span className="gap">{choice ?? <span className="visually-hidden">Lücke</span>}</span>
-          {after}
-        </p>
-        <p>{item.de}</p>
+    <div className="sides">
+      <div>
+        <h1>Was fehlt?</h1>
+        <div className="prompt">
+          <p className="phrase foreign" lang={language.code}>
+            {before}
+            <span className="gap">{choice ?? <span className="visually-hidden">Lücke</span>}</span>
+            {after}
+          </p>
+          <p>{item.de}</p>
+        </div>
       </div>
+      <div>
+        <div className="column" lang={language.code}>
+          {options.map((option) => (
+            <button key={option} className="choice" aria-pressed={choice === option} disabled={checked} onClick={() => setChoice(option)}>
+              {option}
+            </button>
+          ))}
+        </div>
 
-      <div className="column" lang={language.code}>
-        {options.map((option) => (
-          <button key={option} className="choice" aria-pressed={choice === option} disabled={checked} onClick={() => setChoice(option)}>
-            {option}
+        {!checked && (
+          <button className="btn primary bottom" disabled={!choice} onClick={() => onCheck(choice === answer ? 'correct' : 'wrong')}>
+            Prüfen
           </button>
-        ))}
+        )}
       </div>
-
-      {!checked && (
-        <button className="btn primary bottom" disabled={!choice} onClick={() => onCheck(choice === answer ? 'correct' : 'wrong')}>
-          Prüfen
-        </button>
-      )}
-    </>
+    </div>
   )
 }

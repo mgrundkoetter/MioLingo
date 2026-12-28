@@ -16,68 +16,71 @@ export function TellStep({ scene, onDone }: { scene: Tell; onDone: () => void })
   const playExample = async () => setFailed((await playSequence(scene.lines.map((l) => l.audioId))) === 'failed')
 
   return (
-    <>
+    <div className="sides">
       <div>
-        <h1>{scene.title}</h1>
-        <p>{scene.task} Zwei oder drei Sätze genügen, Fehler sind erlaubt.</p>
-      </div>
+        <div>
+          <h1>{scene.title}</h1>
+          <p>{scene.task} Zwei oder drei Sätze genügen, Fehler sind erlaubt.</p>
+        </div>
 
-      <ul className="cues">
-        {scene.cues.map((cue) => (
-          <li key={cue.de}>
-            {cue.de}
-            {help && (
-              <span className="foreign" lang={language.code}>
-                {cue.text}
-              </span>
-            )}
-          </li>
-        ))}
-      </ul>
-      {!help && (
-        <button className="link" onClick={() => setHelp(true)}>
-          Satzanfänge zeigen
-        </button>
-      )}
-
-      <Recorder recorder={recorder} />
-
-      {example && (
-        <section>
-          <h2>So könnte es klingen</h2>
-          <Lines lines={scene.lines} disabled={recording} />
-          {failed && <SoundError />}
-        </section>
-      )}
-
-      {example ? (
-        <div className="bottom split">
-          <button className="btn" disabled={recording} onClick={() => void playExample()}>
-            Noch mal hören
+        <ul className="cues">
+          {scene.cues.map((cue) => (
+            <li key={cue.de}>
+              {cue.de}
+              {help && (
+                <span className="foreign" lang={language.code}>
+                  {cue.text}
+                </span>
+              )}
+            </li>
+          ))}
+        </ul>
+        {!help && (
+          <button className="link" onClick={() => setHelp(true)}>
+            Satzanfänge zeigen
           </button>
+        )}
+      </div>
+      <div>
+        <Recorder recorder={recorder} />
+
+        {example && (
+          <section>
+            <h2>So könnte es klingen</h2>
+            <Lines lines={scene.lines} disabled={recording} />
+            {failed && <SoundError />}
+          </section>
+        )}
+
+        {example ? (
+          <div className="bottom split">
+            <button className="btn" disabled={recording} onClick={() => void playExample()}>
+              Noch mal hören
+            </button>
+            <button
+              className="btn primary"
+              disabled={recording || guarded}
+              onClick={() => {
+                stopAudio()
+                onDone()
+              }}
+            >
+              Fertig
+            </button>
+          </div>
+        ) : (
           <button
-            className="btn primary"
-            disabled={recording || guarded}
+            className="btn primary bottom"
+            disabled={recording}
             onClick={() => {
-              stopAudio()
-              onDone()
+              setExample(true)
+              void playExample()
             }}
           >
-            Fertig
+            Beispiel anhören
           </button>
-        </div>
-      ) : (
-        <button
-          className="btn primary bottom"
-          disabled={recording}
-          onClick={() => {
-            setExample(true)
-            void playExample()
-          }}
-        >
-          Beispiel anhören
-        </button>
-      )}
-    </>
+        )}
+      </div>
+    </div>
   )
 }

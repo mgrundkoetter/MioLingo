@@ -21,60 +21,63 @@ export function ExamTaskStep({ exam, skill, onDone }: Props) {
   const writing = skill === 'writing'
 
   return (
-    <>
+    <div className="sides">
       <div>
-        <h1 ref={focusOnMount} tabIndex={-1}>
-          {writing ? 'Schreib selbst' : 'Sprich frei'}
-        </h1>
-        <p>{task}</p>
+        <div>
+          <h1 ref={focusOnMount} tabIndex={-1}>
+            {writing ? 'Schreib selbst' : 'Sprich frei'}
+          </h1>
+          <p>{task}</p>
+        </div>
       </div>
+      <div>
+        {writing ? (
+          <textarea
+            lang={language.code}
+            rows={6}
+            aria-label="Dein Text"
+            placeholder={`Auf ${language.language}`}
+            autoComplete="off"
+            autoCorrect="off"
+            spellCheck={false}
+            readOnly={checking}
+            value={text}
+            onChange={(e) => setText(e.target.value)}
+          />
+        ) : (
+          <Recorder recorder={recorder} />
+        )}
 
-      {writing ? (
-        <textarea
-          lang={language.code}
-          rows={6}
-          aria-label="Dein Text"
-          placeholder={`Auf ${language.language}`}
-          autoComplete="off"
-          autoCorrect="off"
-          spellCheck={false}
-          readOnly={checking}
-          value={text}
-          onChange={(e) => setText(e.target.value)}
-        />
-      ) : (
-        <Recorder recorder={recorder} />
-      )}
+        {checking && (
+          <>
+            <section>
+              <h2>So könnte es klingen</h2>
+              <Lines lines={lines} disabled={recording} />
+            </section>
+            <section>
+              <h2>Was hast du geschafft?</h2>
+              {points.map((point, i) => (
+                <label key={point} className="check">
+                  <input type="checkbox" checked={reached[i]} onChange={() => setReached(reached.map((r, k) => (k === i ? !r : r)))} />
+                  <span>
+                    <Mixed text={point} />
+                  </span>
+                </label>
+              ))}
+            </section>
+          </>
+        )}
 
-      {checking && (
-        <>
-          <section>
-            <h2>So könnte es klingen</h2>
-            <Lines lines={lines} disabled={recording} />
-          </section>
-          <section>
-            <h2>Was hast du geschafft?</h2>
-            {points.map((point, i) => (
-              <label key={point} className="check">
-                <input type="checkbox" checked={reached[i]} onChange={() => setReached(reached.map((r, k) => (k === i ? !r : r)))} />
-                <span>
-                  <Mixed text={point} />
-                </span>
-              </label>
-            ))}
-          </section>
-        </>
-      )}
-
-      {checking ? (
-        <button className="btn primary bottom" disabled={recording || guarded} onClick={() => onDone(Object.fromEntries(reached.map((r, i) => [examResultId(exam, skill, i), r])))}>
-          Weiter
-        </button>
-      ) : (
-        <button className="btn primary bottom" disabled={recording || (writing && !text.trim())} onClick={() => setChecking(true)}>
-          Vergleichen
-        </button>
-      )}
-    </>
+        {checking ? (
+          <button className="btn primary bottom" disabled={recording || guarded} onClick={() => onDone(Object.fromEntries(reached.map((r, i) => [examResultId(exam, skill, i), r])))}>
+            Weiter
+          </button>
+        ) : (
+          <button className="btn primary bottom" disabled={recording || (writing && !text.trim())} onClick={() => setChecking(true)}>
+            Vergleichen
+          </button>
+        )}
+      </div>
+    </div>
   )
 }

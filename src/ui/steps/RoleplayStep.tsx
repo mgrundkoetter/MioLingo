@@ -34,25 +34,29 @@ export function RoleplayStep({ scene: { title, setting, partner, turns }, onDone
   }
 
   return (
-    <>
+    <div className="sides">
       <div>
-        <h1>{title}</h1>
-        <p>{setting} Diesmal sprichst du deine Rolle selbst.</p>
+        <div>
+          <h1>{title}</h1>
+          <p>{setting} Diesmal sprichst du deine Rolle selbst.</p>
+        </div>
+        <ol className="chat">
+          {turns.slice(0, at).map((turn) => (
+            <Bubble key={turn.audioId} turn={turn} partner={partner} onPlay={() => void playAudio(turn.audioId).then((ok) => setFailed(!ok))} />
+          ))}
+        </ol>
       </div>
-      <ol className="chat">
-        {turns.slice(0, at).map((turn) => (
-          <Bubble key={turn.audioId} turn={turn} partner={partner} onPlay={() => void playAudio(turn.audioId).then((ok) => setFailed(!ok))} />
-        ))}
-      </ol>
-      {failed && <SoundError />}
-      {current ? (
-        <MyTurn key={at} turn={current} focus={heard > 0} guarded={guarded} onNext={proceed} />
-      ) : (
-        <button ref={focusOnMount} className="btn primary bottom" disabled={guarded} onClick={onDone}>
-          Fertig
-        </button>
-      )}
-    </>
+      <div>
+        {failed && <SoundError />}
+        {current ? (
+          <MyTurn key={at} turn={current} focus={heard > 0} guarded={guarded} onNext={proceed} />
+        ) : (
+          <button ref={focusOnMount} className="btn primary bottom" disabled={guarded} onClick={onDone}>
+            Fertig
+          </button>
+        )}
+      </div>
+    </div>
   )
 }
 

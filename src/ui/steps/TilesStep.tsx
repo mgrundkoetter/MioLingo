@@ -11,19 +11,22 @@ export function TilesStep({ step: { item, tiles, prompt }, checked, onCheck }: P
   const submit = () => onCheck(checkAnswer(chosen.map((i) => tiles[i]).join(' '), [item.text, ...item.alt]))
 
   return (
-    <>
-      <h1>{prompt === 'audio' ? 'Was hörst du?' : 'Übersetze den Satz'}</h1>
-      <div className="prompt">
-        {prompt === 'audio' ? <Player itemId={item.id} autoPlay large /> : <p className="phrase">{item.de}</p>}
+    <div className="sides">
+      <div>
+        <h1>{prompt === 'audio' ? 'Was hörst du?' : 'Übersetze den Satz'}</h1>
+        <div className="prompt">
+          {prompt === 'audio' ? <Player itemId={item.id} autoPlay large /> : <p className="phrase">{item.de}</p>}
+        </div>
       </div>
+      <div>
+        <WordTiles tiles={tiles} solution={item.text} chosen={chosen} disabled={checked} onChange={setChosen} />
 
-      <WordTiles tiles={tiles} solution={item.text} chosen={chosen} disabled={checked} onChange={setChosen} />
-
-      {!checked && (
-        <button className="btn primary bottom" disabled={!chosen.length} onClick={submit}>
-          Prüfen
-        </button>
-      )}
-    </>
+        {!checked && (
+          <button className="btn primary bottom" disabled={!chosen.length} onClick={submit}>
+            Prüfen
+          </button>
+        )}
+      </div>
+    </div>
   )
 }

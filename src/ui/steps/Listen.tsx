@@ -19,34 +19,37 @@ type Props = { title: string; text: string; figure?: Voice; lines: Line[]; next:
 export function Listen({ title, text, figure, lines, next, onNext, children }: Props) {
   const { line, heard, failed, listen } = useSequence(lines)
   return (
-    <>
-      <div className="told">
-        <div>
-          <h1 ref={focusOnMount} tabIndex={-1}>
-            {title}
-          </h1>
-          <p>{text}</p>
+    <div className="sides">
+      <div>
+        <div className="told">
+          <div>
+            <h1 ref={focusOnMount} tabIndex={-1}>
+              {title}
+            </h1>
+            <p>{text}</p>
+          </div>
+          {figure && <Figure who={figure} talking={line !== undefined} />}
         </div>
-        {figure && <Figure who={figure} talking={line !== undefined} />}
+        {children}
       </div>
-      {children}
+      <div>
+        <div className="player large">
+          <ListenButton label="Anhören" onClick={() => void listen()} />
+        </div>
+        <progress value={line === undefined ? (heard ? 1 : 0) : line / lines.length} max={1} aria-label="Fortschritt beim Hören" />
+        {failed && <SoundError />}
 
-      <div className="player large">
-        <ListenButton label="Anhören" onClick={() => void listen()} />
+        <button
+          className="btn primary bottom"
+          disabled={!heard && !failed}
+          onClick={() => {
+            stopAudio()
+            onNext()
+          }}
+        >
+          {next}
+        </button>
       </div>
-      <progress value={line === undefined ? (heard ? 1 : 0) : line / lines.length} max={1} aria-label="Fortschritt beim Hören" />
-      {failed && <SoundError />}
-
-      <button
-        className="btn primary bottom"
-        disabled={!heard && !failed}
-        onClick={() => {
-          stopAudio()
-          onNext()
-        }}
-      >
-        {next}
-      </button>
-    </>
+    </div>
   )
 }
