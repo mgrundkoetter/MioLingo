@@ -5,6 +5,7 @@ import { belongsTo, emptyProgress, parseProgress, type Progress } from '../core/
 import { exportProgress } from '../platform/storage'
 import { BackLink } from './controls'
 import { browserUrl, isInstalled } from '../platform/install'
+import { AnswerSettings } from './AnswerSettings'
 import { MicrophoneSettings } from './MicrophoneSettings'
 import { PronunciationSettings } from './PronunciationSettings'
 import { language, otherApps } from '../language'
@@ -107,6 +108,7 @@ export function SettingsView({ progress, today, onReplace }: Props) {
 
           <PronunciationSettings />
           <MicrophoneSettings />
+          <AnswerSettings />
 
           <section className="note">
             <h2>Tägliche Erinnerung</h2>

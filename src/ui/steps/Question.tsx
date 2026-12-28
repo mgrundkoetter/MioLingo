@@ -1,7 +1,9 @@
 import { useState, type ReactNode } from 'react'
 import type { Question as Source } from '../../content'
 import { seeded, shuffle } from '../../core/random'
+import { isAnswerConfirmed } from '../../platform/answers'
 import { focusOnMount } from '../controls'
+import { useTapGuard } from '../hooks'
 
 type Props = { question: Source; praise?: string; next?: string; onAnswer?: (right: boolean) => void; onNext: () => void; children?: ReactNode }
 
@@ -9,7 +11,15 @@ type Props = { question: Source; praise?: string; next?: string; onAnswer?: (rig
 export function Question({ question: { q, options }, praise = 'Richtig verstanden.', next = 'Weiter', onAnswer, onNext, children }: Props) {
   const [order] = useState(() => shuffle(options, seeded(Date.now())))
   const [choice, setChoice] = useState<string>()
+  const [marked, setMarked] = useState<string>()
+  const [confirm] = useState(isAnswerConfirmed)
+  const guarded = useTapGuard(choice) && confirm
   const right = options[0]
+
+  const answer = (option: string) => {
+    setChoice(option)
+    onAnswer?.(option === right)
+  }
 
   return (
     <>
@@ -23,10 +33,8 @@ export function Question({ question: { q, options }, praise = 'Richtig verstande
             key={option}
             className={`choice ${choice && option === right ? 'solution' : ''} ${choice === option && option !== right ? 'clash' : ''}`}
             disabled={!!choice}
-            onClick={() => {
-              setChoice(option)
-              onAnswer?.(option === right)
-            }}
+            aria-pressed={confirm && !choice ? marked === option : undefined}
+            onClick={() => (confirm ? setMarked(option) : answer(option))}
           >
             {option}
           </button>
@@ -35,9 +43,15 @@ export function Question({ question: { q, options }, praise = 'Richtig verstande
       <p aria-live="polite" className="why">
         {choice && (choice === right ? praise : `Nicht ganz. Richtig ist: ${right}`)}
       </p>
-      <button key={choice} ref={choice ? focusOnMount : undefined} className="btn primary bottom" disabled={!choice} onClick={onNext}>
-        {next}
-      </button>
+      {confirm && !choice ? (
+        <button className="btn primary bottom" disabled={!marked} onClick={() => answer(marked!)}>
+          Prüfen
+        </button>
+      ) : (
+        <button key={choice} ref={choice ? focusOnMount : undefined} className="btn primary bottom" disabled={!choice} aria-disabled={guarded} onClick={() => guarded || onNext()}>
+          {next}
+        </button>
+      )}
     </>
   )
 }
