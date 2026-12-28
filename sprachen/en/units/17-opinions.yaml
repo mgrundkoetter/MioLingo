@@ -169,9 +169,9 @@ dialog:
       de: "Was ist los?"
       why: "„Was ist los?“ heißt *What's the matter?*"
     - { en: "The clock says ten past six! We must have the wrong time.", de: "Auf der Uhr ist es zehn nach sechs! Wir haben bestimmt die falsche Zeit." }
-    - options: [ "Then we can only go to the beach.", "Then can we only go to the beach.", "Then we can only going to the beach." ]
-      de: "Dann können wir nur noch an den Strand gehen."
-      why: "Nach *then* bleibt die Reihenfolge: erst *we*, dann *can*."
+    - options: [ "Then we'll have to go to the beach.", "Then will we have to go to the beach.", "Then we'll have to going to the beach." ]
+      de: "Dann müssen wir wohl an den Strand gehen."
+      why: "Nach *then* bleibt die Reihenfolge: erst *we*, dann *will*."
     - { en: "Look at Ben. He's smiling. He must be the happiest boy in Melbourne!", de: "Schau dir Ben an. Er lächelt. Er ist bestimmt der glücklichste Junge in Melbourne!" }
 
 story:
@@ -264,7 +264,7 @@ literal:
     - "Um sechs, ich denke. Oh! Das kann-nicht sein richtig."
     - "Was-ist die Sache?"
     - "Die Uhr sagt zehn nach sechs! Wir müssen haben die falsche Zeit."
-    - "Dann wir können nur gehen zu dem Strand."
+    - "Dann wir-werden haben zu gehen zu dem Strand."
     - "Schau auf Ben. Er-ist lächelnd. Er muss sein der glücklichste Junge in Melbourne!"
   story:
     - "Ben war wartend auf die Straßenbahn als er sah einen Jungen auf der anderen Seite von der Straße."

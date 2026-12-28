@@ -85,7 +85,7 @@ lessons:
     sentences:
       - { id: s13, en: "They let me stay up late.", de: "Sie ließen mich lange aufbleiben.", alt: [ "They allowed me to stay up late.", "They've let me stay up late." ], gap: [ "stay", "to stay", "staying" ], why: "Nach *let me* steht die Grundform ohne *to*.", rule: make-let }
       - { id: s14, en: "Ben always makes us laugh.", de: "Ben bringt uns immer zum Lachen.", alt: [ "Ben makes us laugh all the time." ], gap: [ "laugh", "laughing", "to laugh" ], why: "Nach *makes us* steht die Grundform ohne *to*.", rule: make-let }
-      - { id: s15, en: "My host mother made me tidy up my room.", de: "Meine Gastmutter ließ mich mein Zimmer aufräumen.", alt: [ "My host mother made me tidy my room.", "My host mum made me tidy up my room.", "My host mother made me tidy my room up.", "My host mother told me to tidy up my room." ], gap: [ "made", "let", "did" ], why: "Du musstest es tun, also *made me*.", rule: make-let }
+      - { id: s15, en: "My host mother made me tidy up my room.", de: "Meine Gastmutter brachte mich dazu, mein Zimmer aufzuräumen.", alt: [ "My host mother made me tidy my room.", "My host mum made me tidy up my room.", "My host mother made me tidy my room up.", "My host mother got me to tidy up my room." ], gap: [ "made", "told", "did" ], why: "„Jemanden dazu bringen“ heißt *make*, danach folgt die Grundform ohne *to*.", rule: make-let }
       - { id: s16, en: "We weren't allowed to go without permission.", de: "Wir durften nicht ohne Erlaubnis gehen.", alt: [ "We weren't allowed to leave without permission.", "We couldn't go without permission." ], gap: [ "weren't", "didn't", "hadn't" ], why: "Vor *allowed* steht eine Form von *be*.", rule: allowed-to }
       - { id: s17, en: "Let me wash up tonight.", de: "Lass mich heute Abend abspülen.", alt: [ "Tonight let me wash up.", "Let me do the dishes tonight.", "Let me wash the dishes tonight.", "Let me do the washing-up tonight." ], gap: [ "Let", "Make", "Leave" ], why: "„Lass mich“ heißt *let me*.", rule: make-let }
       - { id: s18, en: "My parents are not as strict as yours.", de: "Meine Eltern sind nicht so streng wie deine.", alt: [ "My parents aren't as strict as yours.", "My parents are less strict than yours.", "My parents aren't so strict as yours." ], gap: [ "strict", "stricter", "strictly" ], why: "Zwischen *as* und *as* steht das einfache Wort.", rule: more-as }
@@ -114,7 +114,7 @@ lessons:
       - { id: s19, en: "If I had set my alarm clock, I wouldn't have overslept.", de: "Wenn ich meinen Wecker gestellt hätte, hätte ich nicht verschlafen.", alt: [ "I wouldn't have overslept if I had set my alarm clock.", "If I had set my alarm, I wouldn't have overslept.", "If I'd set my alarm clock, I wouldn't have overslept." ], gap: [ "had", "have", "would" ], why: "Nach *if* steht hier *had*.", rule: if-had }
       - { id: s20, en: "If we hadn't hurried, we wouldn't have caught the train.", de: "Wenn wir uns nicht beeilt hätten, hätten wir den Zug nicht erwischt.", alt: [ "We wouldn't have caught the train if we hadn't hurried.", "If we hadn't hurried, we wouldn't have got the train.", "If we hadn't hurried, we would have missed the train." ], gap: [ "caught", "catch", "catching" ], why: "Nach *have* steht die dritte Form: *catch, caught, caught*.", rule: if-had }
       - { id: s21, en: "I would have helped you.", de: "Ich hätte dir geholfen.", gap: [ "helped", "help", "helping" ], why: "Nach *would have* steht die dritte Form.", rule: if-had }
-      - { id: s22, en: "What would you have done?", de: "Was hättest du getan?", alt: [ "What would you have done instead?" ], gap: [ "done", "did", "do" ], why: "Nach *would have* steht die dritte Form: *do, did, done*.", rule: if-had }
+      - { id: s22, en: "What would you have done?", de: "Was hättest du getan?", gap: [ "done", "did", "do" ], why: "Nach *would have* steht die dritte Form: *do, did, done*.", rule: if-had }
       - { id: s23, en: "We were lucky that nobody noticed.", de: "Wir hatten Glück, dass es niemand bemerkt hat.", alt: [ "Luckily, nobody noticed.", "We were lucky that nobody noticed it.", "We were lucky nobody noticed." ], gap: [ "were", "had", "have" ], why: "„Glück haben“ heißt *be lucky*.", rule: if-had }
       - { id: s24, en: "I wish I had stayed longer.", de: "Ich wünschte, ich wäre länger geblieben.", alt: [ "I wish that I had stayed longer.", "I wish I'd stayed longer." ], gap: [ "stayed", "stay", "staying" ], why: "Nach *I wish I had* steht hier die dritte Form.", rule: if-had }
   - rule:
@@ -168,7 +168,7 @@ dialog:
       de: "Ich hätte mehr Fotos gemacht."
       why: "Nach *would have* steht die dritte Form: *taken*."
     - { en: "You can have mine. I've got two thousand!", de: "Du kannst meine haben. Ich habe zweitausend!" }
-    - options: [ "When do we have to be ready by?", "When do we must be ready by?", "Until when we be ready?" ]
+    - options: [ "What time do we have to be ready by?", "When do we must be ready by?", "Until when we be ready?" ]
       de: "Bis wann müssen wir morgen fertig sein?"
       why: "Spätestens bis: *by*. Es steht hier am Ende der Frage."
     - { en: "By six. So let's stay up until the last star disappears!", de: "Bis sechs. Also lass uns aufbleiben, bis der letzte Stern verschwindet!" }
@@ -223,7 +223,7 @@ tell:
     - { de: "Worauf freust du dich?", en: "I'm looking forward to …" }
   lines:
     - { en: "I've been learning English for two years, and it has made me braver.", de: "Ich lerne seit zwei Jahren Englisch, und es hat mich mutiger gemacht." }
-    - { en: "If I had practised more in the beginning, I would have understood more films.", de: "Wenn ich am Anfang mehr geübt hätte, hätte ich mehr Filme verstanden." }
+    - { en: "If I had practised more at the beginning, I would have understood more films.", de: "Wenn ich am Anfang mehr geübt hätte, hätte ich mehr Filme verstanden." }
     - { en: "I'm looking forward to travelling, and I want to speak only English until the end of the trip!", de: "Ich freue mich aufs Reisen, und ich will bis zum Ende der Reise nur Englisch sprechen!" }
 
 reading:
@@ -237,7 +237,7 @@ reading:
     - { id: flight-attendant, en: "flight attendant", de: "Flugbegleiter, Flugbegleiterin" }
     - { id: wing, en: "wing", de: "Flügel" }
     - { id: homesick, en: "homesick", de: "heimwehkrank" }
-    - { id: page, en: "page", de: "Seite" }
+    - { id: page, en: "page", de: "Seite (im Buch)" }
     - { id: to-fold, en: "to fold", de: "falten" }
   lines:
     - { en: "Ruby had the window seat and was looking at the wing.", de: "Ruby hatte den Fensterplatz und schaute auf den Flügel." }
@@ -247,7 +247,7 @@ reading:
     - { en: "A tear fell on the paper.", de: "Eine Träne fiel auf das Papier." }
     - { en: "The flight attendant asked her if she was homesick.", de: "Der Flugbegleiter fragte sie, ob sie Heimweh hat." }
     - { en: "Yes. But I don't know which home I'm missing.", de: "Ja. Aber ich weiß nicht, welches Zuhause ich vermisse.", voice: ruby }
-    - { en: "She folded the letter, opened her seat belt and went to look for Ben.", de: "Sie faltete den Brief zusammen, öffnete den Sicherheitsgurt und ging Ben suchen." }
+    - { en: "She folded the letter, unfastened her seat belt and went to look for Ben.", de: "Sie faltete den Brief zusammen, öffnete den Sicherheitsgurt und ging Ben suchen." }
     - { en: "He was asleep, and he was still wearing only one shoe.", de: "Er schlief und trug immer noch nur einen Schuh." }
   questions:
     - { q: "Wann durfte Ruby den Umschlag öffnen?", options: [ "Wenn das Flugzeug in der Luft ist", "Erst in London", "An ihrem Geburtstag" ] }
@@ -265,7 +265,7 @@ literal:
     - "Und du? Was würdest du haben getan anders?"
     - "Ich würde haben genommen mehr Fotos."
     - "Du kannst haben meine. Ich-habe bekommen zwei tausend!"
-    - "Wann tun wir haben zu sein bereit bis?"
+    - "Welche Zeit tun wir haben zu sein bereit bis?"
     - "Bis sechs. So lass-uns bleiben auf bis der letzte Stern verschwindet!"
   story:
     - "Das Flugzeug nach London ging um neun, und wir hatten zu sein an dem Flughafen bis sieben."

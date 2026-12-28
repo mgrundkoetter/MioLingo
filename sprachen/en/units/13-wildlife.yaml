@@ -32,7 +32,7 @@ lessons:
       - { id: s03, en: "English is spoken in Australia.", de: "In Australien wird Englisch gesprochen.", alt: [ "In Australia English is spoken.", "They speak English in Australia.", "People speak English in Australia." ], gap: [ "spoken", "spoke", "speaking" ], why: "Die dritte Form von *speak* heißt *spoken*.", rule: passive-present }
       - { id: s04, en: "The insects are eaten by birds.", de: "Die Insekten werden von Vögeln gefressen.", alt: [ "The insects get eaten by birds.", "Birds eat the insects." ], gap: [ "by", "from", "of" ], why: "Wer es tut, steht mit *by*.", rule: passive-present }
       - { id: s05, en: "Are the kangaroos fed every day?", de: "Werden die Kängurus jeden Tag gefüttert?", alt: [ "Do the kangaroos get fed every day?" ], gap: [ "fed", "feed", "feeding" ], why: "Nach *are* steht die dritte Form: *feed, fed, fed*.", rule: passive-present }
-      - { id: s06, en: "A kangaroo can jump over a car.", de: "Ein Känguru kann über ein Auto springen.", alt: [ "Kangaroos can jump over a car." ], gap: [ "jump", "jumps", "jumped" ], why: "Nach *can* steht die Grundform.", rule: can-must }
+      - { id: s06, en: "A kangaroo can be bigger than a man.", de: "Ein Känguru kann größer sein als ein Mann.", alt: [ "A kangaroo can be taller than a man.", "Kangaroos can be bigger than a man." ], gap: [ "be", "is", "being" ], why: "Nach *can* steht die Grundform, hier *be*.", rule: can-must }
   - rule:
       id: passive-past
       title: "Es wurde gemacht: was made"
@@ -144,7 +144,7 @@ lessons:
       - { id: s25, en: "Every bird has got its own song.", de: "Jeder Vogel hat sein eigenes Lied.", alt: [ "Every bird has its own song.", "Each bird has got its own song.", "Each bird has its own song." ], gap: [ "Every", "All", "Both" ], why: "Dahinter steht die Einzahl *bird*, also *every*.", rule: each-every-all }
       - { id: s26, en: "All the birds are singing.", de: "Alle Vögel singen gerade.", alt: [ "All of the birds are singing.", "All birds are singing." ], gap: [ "All", "Every", "Each" ], why: "Dahinter steht die Mehrzahl, also *all*.", rule: each-every-all }
       - { id: s27, en: "We were awake the whole night.", de: "Wir waren die ganze Nacht wach.", alt: [ "We were awake all night.", "We've been awake the whole night.", "We were awake all night long." ], gap: [ "whole", "all", "every" ], why: "Zwischen *the* und der Sache steht *whole*.", rule: each-every-all }
-      - { id: s28, en: "Each of us found a feather.", de: "Jeder von uns hat eine Feder gefunden.", alt: [ "Every one of us found a feather.", "Each of us has found a feather.", "We each found a feather." ], gap: [ "Each", "Every", "All" ], why: "Vor *of us* steht *each*.", rule: each-every-all }
+      - { id: s28, en: "Each of us found a feather.", de: "Jeder von uns hat eine Feder gefunden.", alt: [ "Every one of us found a feather.", "Each of us has found a feather.", "We each found a feather." ], gap: [ "Each", "Every", "Whole" ], why: "Vor *of us* steht *each*.", rule: each-every-all }
       - { id: s29, en: "The feathers are used for hats.", de: "Die Federn werden für Hüte benutzt.", alt: [ "The feathers are used to make hats." ], gap: [ "used", "use", "using" ], why: "Nach *are* steht hier die dritte Form.", rule: passive-present }
       - { id: s30, en: "I've read the whole book.", de: "Ich habe das ganze Buch gelesen.", alt: [ "I read the whole book.", "I've read all of the book.", "I've read the entire book." ], gap: [ "whole", "all", "every" ], why: "Zwischen *the* und der Sache steht *whole*.", rule: each-every-all }
 
@@ -158,15 +158,15 @@ dialog:
       de: "Oh, ein kleines Känguru! Wie heißt sie?"
       why: "„Wird genannt“ heißt *is called*."
     - { en: "Matilda. She was found next to the road last week.", de: "Matilda. Sie wurde letzte Woche neben der Straße gefunden." }
-    - options: [ "Was she hurt?", "Did she hurt?", "Has she hurts?" ]
+    - options: [ "Was she hurt?", "Did she was hurt?", "Has she hurts?" ]
       de: "Wurde sie verletzt?"
       why: "Es geht darum, was mit ihr geschah: *was* und die dritte Form."
-    - { en: "Only a little. She is fed every three hours, day and night.", de: "Nur ein bisschen. Sie wird alle drei Stunden gefüttert, Tag und Nacht." }
+    - { en: "No, but she was cold. She is fed every three hours, day and night.", de: "Nein, aber ihr war kalt. Sie wird alle drei Stunden gefüttert, Tag und Nacht." }
     - options: [ "Were you awake the whole night?", "Were you awake every night long?", "Were you awake the all night?" ]
       de: "Waren Sie die ganze Nacht wach?"
       why: "„Die ganze Nacht“ heißt *the whole night*."
     - { en: "Yes, and now I feel like an old koala.", de: "Ja, und jetzt fühle ich mich wie ein alter Koala." }
-    - options: [ "Whose bag is this? It's moving!", "Who's bag is this? It's moving!", "Which bag is whose? It's moving!" ]
+    - options: [ "Whose bag is this? It's moving!", "Who's bag is this? It's moving!", "Whom bag is this? It's moving!" ]
       de: "Wessen Tasche ist das? Sie bewegt sich!"
       why: "„Wessen“ heißt *whose*. *Who's* steht für *who is*."
     - { en: "Mine! She sleeps in it because it's warm and dark.", de: "Meine! Sie schläft darin, weil es warm und dunkel ist." }
@@ -200,7 +200,7 @@ listening:
     - { en: "Good morning! The rock which you can see is called Uluru.", de: "Guten Morgen! Der Felsen, den ihr sehen könnt, heißt Uluru.", voice: ruby }
     - { en: "It belongs to the Anangu, whose families have lived here for thousands of years.", de: "Er gehört den Anangu, deren Familien seit Tausenden von Jahren hier leben.", voice: ruby }
     - { en: "There are caves where you can see very old paintings.", de: "Es gibt Höhlen, in denen man sehr alte Malereien sehen kann.", voice: ruby }
-    - { en: "Climbing has not been allowed since 2019.", de: "Das Klettern ist seit 2019 nicht mehr erlaubt.", voice: ruby }
+    - { en: "Climbing was banned in 2019.", de: "Das Klettern wurde 2019 verboten.", voice: ruby }
     - { en: "Please don't touch the paintings, because they are easily destroyed.", de: "Bitte fasst die Malereien nicht an, denn sie werden leicht zerstört.", voice: ruby }
     - { en: "The whole walk is ten kilometres, and there isn't much shade.", de: "Der ganze Weg ist zehn Kilometer lang, und es gibt nicht viel Schatten.", voice: ruby }
     - { en: "Each of you needs a hat and two bottles of water.", de: "Jeder von euch braucht einen Hut und zwei Flaschen Wasser.", voice: ruby }
@@ -263,7 +263,7 @@ literal:
     - "Oh, ein kleines Känguru! Wie ist sie genannt?"
     - "Matilda. Sie wurde gefunden nächst zu der Straße letzte Woche."
     - "Wurde sie verletzt?"
-    - "Nur ein wenig. Sie wird gefüttert jede drei Stunden, Tag und Nacht."
+    - "Nein, aber sie war kalt. Sie wird gefüttert jede drei Stunden, Tag und Nacht."
     - "Waren Sie wach die ganze Nacht?"
     - "Ja, und jetzt ich fühle wie ein alter Koala."
     - "Wessen Tasche ist dies? Sie-ist bewegend!"
@@ -285,7 +285,7 @@ literal:
     - "Guten Morgen! Der Felsen den ihr könnt sehen ist genannt Uluru."
     - "Er gehört zu den Anangu, deren Familien haben gelebt hier für Tausende von Jahren."
     - "Dort sind Höhlen wo du kannst sehen sehr alte Malereien."
-    - "Klettern hat nicht gewesen erlaubt seit 2019."
+    - "Klettern wurde verboten in 2019."
     - "Bitte tut-nicht anfassen die Malereien, weil sie sind leicht zerstört."
     - "Der ganze Weg ist zehn Kilometer, und dort ist-nicht viel Schatten."
     - "Jeder von euch braucht einen Hut und zwei Flaschen von Wasser."

@@ -114,7 +114,7 @@ lessons:
       - { id: s19, en: "I wish we had a garden.", de: "Ich wünschte, wir hätten einen Garten.", alt: [ "I wish that we had a garden." ], gap: [ "had", "have", "will have" ], why: "Nach *I wish* steht die Vergangenheit.", rule: i-wish }
       - { id: s20, en: "I wish I weren't so shy.", de: "Ich wünschte, ich wäre nicht so schüchtern.", alt: [ "I wish I wasn't so shy.", "I wish that I weren't so shy." ], gap: [ "weren't", "aren't", "won't" ], why: "Nach *I wish* steht die Vergangenheit, bei *be* meist *were*.", rule: i-wish }
       - { id: s21, en: "I wish I could speak every language.", de: "Ich wünschte, ich könnte jede Sprache sprechen.", alt: [ "I wish I could speak all languages.", "I wish that I could speak every language." ], gap: [ "could", "can", "will" ], why: "Aus *can* wird nach *I wish* *could*.", rule: i-wish }
-      - { id: s22, en: "She wishes she were older.", de: "Sie wünschte, sie wäre älter.", alt: [ "She wishes she was older.", "She wishes that she were older." ], gap: [ "wishes", "wish", "wishing" ], why: "*She* braucht die Endung -es.", rule: simple-present }
+      - { id: s22, en: "She wishes she were older.", de: "Sie wünscht sich, sie wäre älter.", alt: [ "She wishes she was older.", "She wishes that she were older." ], gap: [ "wishes", "wish", "wishing" ], why: "*She* braucht die Endung -es.", rule: simple-present }
       - { id: s23, en: "If I were more patient, I would learn the guitar.", de: "Wenn ich geduldiger wäre, würde ich Gitarre lernen.", alt: [ "I would learn the guitar if I were more patient.", "If I was more patient, I would learn the guitar.", "If I were more patient, I would learn to play the guitar.", "If I were more patient, I would learn guitar." ], gap: [ "were", "am", "would" ], why: "Es ist nur gedacht, also *were*.", rule: if-i-were-you }
       - { id: s24, en: "Every language has got its own rules.", de: "Jede Sprache hat ihre eigenen Regeln.", alt: [ "Every language has its own rules.", "Each language has its own rules.", "Each language has got its own rules." ], gap: [ "Every", "All", "Both" ], why: "Dahinter steht die Einzahl, also *every*.", rule: each-every-all }
   - rule:
@@ -140,12 +140,12 @@ lessons:
       - { id: crowded, en: "crowded", de: "überfüllt, voll" }
       - { id: inside, en: "inside", de: "drinnen, hinein" }
     sentences:
-      - { id: s25, en: "I'd rather go hiking than swim.", de: "Ich würde lieber wandern als schwimmen.", alt: [ "I would rather hike than swim.", "I'd prefer to go hiking than swim.", "I'd rather go hiking than swimming." ], gap: [ "than", "to", "as" ], why: "Nach *rather* heißt „als“ *than*.", rule: would-rather }
+      - { id: s25, en: "I'd rather go hiking than swim.", de: "Ich würde lieber wandern als schwimmen.", alt: [ "I would rather hike than swim.", "I'd rather go hiking than swimming." ], gap: [ "than", "to", "as" ], why: "Nach *rather* heißt „als“ *than*.", rule: would-rather }
       - { id: s26, en: "Would you rather stay inside?", de: "Würdest du lieber drinnen bleiben?", alt: [ "Would you prefer to stay inside?", "Would you rather stay indoors?" ], gap: [ "stay", "staying", "to stay" ], why: "Nach *rather* steht die Grundform ohne *to*.", rule: would-rather }
       - { id: s27, en: "He prefers the desert to the sea.", de: "Er mag die Wüste lieber als das Meer.", alt: [ "He likes the desert better than the sea.", "He likes the desert more than the sea." ], gap: [ "to", "than", "as" ], why: "Nach *prefer* heißt „als“ *to*.", rule: would-rather }
       - { id: s28, en: "I would rather not go alone.", de: "Ich würde lieber nicht allein gehen.", alt: [ "I'd prefer not to go alone." ], gap: [ "not", "don't", "no" ], why: "„Lieber nicht“ heißt *rather not*.", rule: would-rather }
       - { id: s29, en: "The beach is too crowded for me.", de: "Der Strand ist mir zu voll.", alt: [ "The beach is too full for me.", "For me the beach is too crowded." ], gap: [ "too", "enough", "much" ], why: "„Zu voll“ heißt *too crowded*.", rule: too-enough }
-      - { id: s30, en: "Which do you prefer, tea or juice?", de: "Was magst du lieber, Tee oder Saft?", alt: [ "What do you prefer, tea or juice?", "Do you prefer tea or juice?", "Which do you like better, tea or juice?", "What do you like better, tea or juice?" ], gap: [ "do", "are", "would" ], why: "Fragen mit einem normalen Verb brauchen *do*.", rule: do-does }
+      - { id: s30, en: "Which do you prefer, tea or juice?", de: "Was magst du lieber, Tee oder Saft?", alt: [ "What do you prefer, tea or juice?", "Do you prefer tea or juice?", "Which do you like better, tea or juice?", "What do you like better, tea or juice?" ], gap: [ "do", "are", "have" ], why: "Fragen mit einem normalen Verb brauchen *do*.", rule: do-does }
 
 dialog:
   title: "Wenn wir im Lotto gewinnen"
@@ -202,7 +202,7 @@ listening:
     - { en: "My grandson wishes he had a horse, so I'd buy him one.", de: "Mein Enkel wünscht sich ein Pferd, also würde ich ihm eins kaufen.", voice: rose }
     - { en: "And I'd share the rest with people who are poor.", de: "Und den Rest würde ich mit Menschen teilen, die arm sind.", voice: rose }
     - { en: "But if I were you, I wouldn't wait for a million dollars.", de: "Aber an Ihrer Stelle würde ich nicht auf eine Million Dollar warten.", voice: rose }
-    - { en: "Life is short, dear. Go swimming today!", de: "Das Leben ist kurz, mein Kind. Gehen Sie heute schwimmen!", voice: rose }
+    - { en: "Life is short, dear. Go swimming today!", de: "Das Leben ist kurz, meine Liebe. Gehen Sie heute schwimmen!", voice: rose }
   gist: { q: "Worüber spricht Rose?", options: [ "Was sie tun würde, wenn sie reich wäre", "Was sie gestern gekauft hat", "Wie sie reich geworden ist" ] }
   details:
     - { q: "Was würde Rose nicht kaufen?", options: [ "Ein größeres Haus", "Ein Pferd", "Ein Boot" ] }

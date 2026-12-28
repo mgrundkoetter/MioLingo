@@ -85,7 +85,7 @@ lessons:
       - { id: ready, en: "ready", de: "bereit, fertig" }
     sentences:
       - { id: s13, en: "I'll call you when we get back.", de: "Ich rufe dich an, wenn wir zurück sind.", alt: [ "When we get back, I'll call you.", "I'll phone you when we get back.", "I'll call you when we're back.", "When we're back, I'll call you.", "I'll ring you when we get back." ], gap: [ "get", "will get", "got" ], why: "Nach *when* steht die Gegenwart.", rule: when-as-soon-as }
-      - { id: s14, en: "As soon as you're ready, we'll start.", de: "Sobald du fertig bist, fangen wir an.", alt: [ "We'll start as soon as you're ready.", "As soon as you're ready, we'll begin." ], gap: [ "soon", "long", "early" ], why: "„Sobald“ heißt *as soon as*.", rule: when-as-soon-as }
+      - { id: s14, en: "As soon as you're ready, we'll start.", de: "Sobald du fertig bist, fangen wir an.", alt: [ "We'll start as soon as you're ready.", "As soon as you're ready, we'll begin." ], gap: [ "soon", "fast", "early" ], why: "„Sobald“ heißt *as soon as*.", rule: when-as-soon-as }
       - { id: s15, en: "We'll swim to the surface before it gets dark.", de: "Wir schwimmen an die Oberfläche, bevor es dunkel wird.", alt: [ "Before it gets dark, we'll swim to the surface.", "We'll swim up to the surface before it gets dark." ], gap: [ "gets", "will get", "got" ], why: "Nach *before* steht die Gegenwart.", rule: when-as-soon-as }
       - { id: s16, en: "What will you do when you see a shark?", de: "Was machst du, wenn du einen Hai siehst?", alt: [ "When you see a shark, what will you do?", "What are you going to do when you see a shark?" ], gap: [ "see", "will see", "saw" ], why: "Nach *when* steht die Gegenwart.", rule: when-as-soon-as }
       - { id: s17, en: "The boat returns at four o'clock.", de: "Das Boot kehrt um vier Uhr zurück.", alt: [ "The boat comes back at four o'clock.", "The boat gets back at four o'clock.", "The boat returns at four." ], gap: [ "returns", "return", "returning" ], why: "Das steht im Fahrplan, also einfache Gegenwart mit -s.", rule: meeting-tomorrow }
@@ -161,7 +161,7 @@ dialog:
       de: "Gibt es dort Haie?"
       why: "Haie sind mehrere, also *are there*."
     - { en: "There might be a small one. But they aren't interested in us.", de: "Vielleicht ein kleiner. Aber sie interessieren sich nicht für uns." }
-    - options: [ "I won't come unless you swim in front of me!", "I won't come if you swim in front of me!", "I won't come unless you will swim in front of me!" ]
+    - options: [ "I won't come unless you swim in front of me!", "I won't come unless you swimming in front of me!", "I won't come unless you will swim in front of me!" ]
       de: "Ich komme nicht mit, außer wenn du vor mir schwimmst!"
       why: "„Außer wenn“ heißt *unless*, danach steht die Gegenwart."
     - { en: "Deal! What does the forecast say?", de: "Abgemacht! Was sagt die Vorhersage?" }
@@ -196,7 +196,7 @@ listening:
   lines:
     - { en: "Hi, everybody! We're arriving at the reef in ten minutes.", de: "Hallo zusammen! In zehn Minuten sind wir am Riff.", voice: ruby }
     - { en: "As soon as the boat stops, put on your masks.", de: "Sobald das Boot hält, setzt ihr eure Masken auf.", voice: ruby }
-    - { en: "Don't touch anything, otherwise the reef might be destroyed.", de: "Fasst nichts an, sonst könnte das Riff zerstört werden.", voice: ruby }
+    - { en: "Don't touch anything, otherwise you might destroy the reef.", de: "Fasst nichts an, sonst zerstört ihr vielleicht das Riff.", voice: ruby }
     - { en: "We'll stay in the water for forty minutes unless the current gets too strong.", de: "Wir bleiben vierzig Minuten im Wasser, außer wenn die Strömung zu stark wird.", voice: ruby }
     - { en: "If you hear three whistles, swim back to the boat.", de: "Wenn ihr drei Pfiffe hört, schwimmt zum Boot zurück.", voice: ruby }
     - { en: "After that we're having lunch on a small island.", de: "Danach essen wir auf einer kleinen Insel zu Mittag.", voice: ruby }
@@ -280,7 +280,7 @@ literal:
   listening:
     - "Hallo, jeder! Wir-sind ankommend an dem Riff in zehn Minuten."
     - "So bald wie das Boot hält, setzt auf eure Masken."
-    - "Tut-nicht anfassen etwas, sonst das Riff könnte sein zerstört."
+    - "Tut-nicht anfassen etwas, sonst ihr könntet zerstören das Riff."
     - "Wir-werden bleiben in dem Wasser für vierzig Minuten außer-wenn die Strömung wird zu stark."
     - "Wenn ihr hört drei Pfiffe, schwimmt zurück zu dem Boot."
     - "Nach dem wir-sind habend Mittagessen auf einer kleinen Insel."
