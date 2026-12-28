@@ -1,0 +1,374 @@
+id: la-planete
+title: "Umwelt, Stadt und Land"
+subtitle: "Über Umweltschutz reden, Vorschläge machen und Stadt und Land vergleichen"
+stage: 3
+schoolOnly: true
+picture:
+  fr: "La dune du Pilat"
+  de: "Die Dune du Pilat am Atlantik"
+  about: "Die Düne bei Arcachon ist die höchste in Europa. Sie ist gut 100 Meter hoch und fast drei Kilometer lang. Der Wind schiebt sie jedes Jahr einige Meter weiter in den Wald."
+lessons:
+  - rule:
+      id: futur-anterieur
+      title: "Wenn ich fertig bin: quand j'aurai fini"
+      text:
+        - "Was in der Zukunft schon erledigt sein wird, sagst du mit *j'aurai* oder *je serai* und dem Partizip: *j'aurai fini*, *je serai parti*."
+        - "Du brauchst es oft nach *quand*: *Quand j'aurai mangé, je sortirai.* Im Deutschen genügt „Wenn ich gegessen habe, gehe ich raus.“"
+      examples:
+        - { fr: "Demain, nous aurons fini.", de: "Morgen werden wir fertig sein." }
+        - { fr: "Elle sera déjà partie.", de: "Sie wird schon weg sein." }
+        - { fr: "Quand tu auras lu ce livre, je le prendrai.", de: "Wenn du dieses Buch gelesen hast, nehme ich es." }
+      note: "Im Unterricht heißt diese Zeit *futur antérieur*. Ob *avoir* oder *être*, bleibt wie im *passé composé*."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Was passiert hier zuerst?"
+      options:
+        - "Das, was direkt nach „quand“ steht"
+        - "Das, was nach dem Komma steht"
+        - "Beides gleichzeitig"
+    words:
+      - { id: le-papier, fr: "le papier", de: "das Papier" }
+      - { id: planter, fr: "planter", de: "pflanzen" }
+      - { id: un-arbre, fr: "un arbre", de: "ein Baum" }
+      - { id: disparaitre, fr: "disparaître", de: "verschwinden" }
+      - { id: une-espece, fr: "une espèce", de: "eine Art" }
+    sentences:
+      - { id: s01, fr: "Quand nous aurons trié le papier, nous sortirons.", de: "Wenn wir das Papier sortiert haben, gehen wir raus.", alt: [ "Nous sortirons quand nous aurons trié le papier.", "Quand on aura trié le papier, on sortira.", "On sortira quand on aura trié le papier." ], gap: [ "aurons", "avons", "serons" ], why: "Das Sortieren ist vorher erledigt, also *aurons trié*.", rule: futur-anterieur }
+      - { id: s02, fr: "Quand j'aurai fini, je t'aiderai.", de: "Wenn ich fertig bin, helfe ich dir.", alt: [ "Je t'aiderai quand j'aurai fini." ], gap: [ "j'aurai", "j'ai", "j'aurais" ], why: "Es ist in der Zukunft schon erledigt, also *j'aurai fini*.", rule: futur-anterieur }
+      - { id: s03, fr: "Dans trente ans, beaucoup d'espèces auront disparu.", de: "In dreißig Jahren werden viele Arten verschwunden sein.", alt: [ "Beaucoup d'espèces auront disparu dans trente ans." ], gap: [ "auront", "ont", "avaient" ], why: "Es geht um die Zukunft, also *auront disparu*.", rule: futur-anterieur }
+      - { id: s04, fr: "Nous planterons cent arbres au printemps.", de: "Wir pflanzen im Frühling hundert Bäume.", alt: [ "Au printemps, nous planterons cent arbres.", "On plantera cent arbres au printemps.", "Au printemps, on plantera cent arbres.", "Nous allons planter cent arbres au printemps." ] }
+      - { id: s05, fr: "À midi, elle sera déjà partie.", de: "Um zwölf wird sie schon weg sein.", alt: [ "Elle sera déjà partie à midi." ], gap: [ "partie", "parti", "partir" ], why: "Nach *sera* steht das Partizip, und *elle* braucht ein -e.", rule: futur-anterieur }
+      - { id: s06, fr: "Les arbres donnent de l'ombre.", de: "Die Bäume geben Schatten." }
+  - rule:
+      id: sans-au-lieu-de
+      title: "Ohne zu, statt zu: sans, au lieu de"
+      text:
+        - "Nach *sans* (ohne) und *au lieu de* (statt) steht das Verb in der Grundform: *Il part sans payer.* Er geht, ohne zu bezahlen."
+        - "Das passt, wenn dieselbe Person beides tut. Genauso geht *pour*: *pour aller plus vite*, um schneller zu sein."
+      examples:
+        - { fr: "Elle sort sans fermer la porte.", de: "Sie geht raus, ohne die Tür zuzumachen." }
+        - { fr: "Au lieu de dormir, il joue.", de: "Statt zu schlafen, spielt er." }
+        - { fr: "Je prends le train pour voir le paysage.", de: "Ich nehme den Zug, um die Landschaft zu sehen." }
+      note: "Vor einem Vokal wird *de* zu *d'*: *au lieu d'acheter*."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Welche Form hat das Verb nach „sans“ und „au lieu de“?"
+      options:
+        - "Die Grundform"
+        - "Die Form für „du“"
+        - "Die Vergangenheit"
+    words:
+      - { id: jeter, fr: "jeter", de: "wegwerfen" }
+      - { id: reparer, fr: "réparer", de: "reparieren" }
+      - { id: le-plastique, fr: "le plastique", de: "das Plastik" }
+      - { id: le-robinet, fr: "le robinet", de: "der Wasserhahn" }
+      - { id: gaspiller, fr: "gaspiller", de: "verschwenden" }
+    sentences:
+      - { id: s07, fr: "Elle est partie sans fermer le robinet.", de: "Sie ist gegangen, ohne den Wasserhahn zuzudrehen.", gap: [ "fermer", "fermé", "ferme" ], why: "Nach *sans* steht die Grundform.", rule: sans-au-lieu-de }
+      - { id: s08, fr: "Au lieu de jeter ton vélo, répare-le !", de: "Statt dein Fahrrad wegzuwerfen, reparier es!", alt: [ "Répare ton vélo au lieu de le jeter !" ], gap: [ "jeter", "jeté", "jettes" ], why: "Nach *au lieu de* steht die Grundform.", rule: sans-au-lieu-de }
+      - { id: s09, fr: "Nous marchons au lieu de prendre la voiture.", de: "Wir gehen zu Fuß, statt das Auto zu nehmen.", alt: [ "Au lieu de prendre la voiture, nous marchons.", "On marche au lieu de prendre la voiture.", "Au lieu de prendre la voiture, on marche.", "Nous allons à pied au lieu de prendre la voiture.", "On va à pied au lieu de prendre la voiture." ], gap: [ "lieu", "place", "côté" ], why: "„Statt zu“ heißt *au lieu de*.", rule: sans-au-lieu-de }
+      - { id: s10, fr: "Ne gaspille pas l'eau !", de: "Verschwende das Wasser nicht!", alt: [ "Gaspille pas l'eau !" ] }
+      - { id: s11, fr: "On ne peut pas vivre sans boire.", de: "Ohne zu trinken, kann man nicht leben.", alt: [ "Sans boire, on ne peut pas vivre.", "On peut pas vivre sans boire." ], gap: [ "boire", "boit", "bu" ], why: "Nach *sans* steht die Grundform.", rule: sans-au-lieu-de }
+      - { id: s12, fr: "Ce sac est en plastique.", de: "Diese Tasche ist aus Plastik." }
+  - rule:
+      id: autant-de
+      title: "Mehr, weniger, gleich viel: autant de"
+      text:
+        - "Mengen vergleichst du mit *plus de* (mehr), *moins de* (weniger) und *autant de* (genauso viel). Danach steht das Ding ohne Artikel."
+        - "Womit du vergleichst, kommt wieder nach *que*: *moins de bruit que chez nous*."
+      examples:
+        - { fr: "Il y a plus de vélos qu'avant.", de: "Es gibt mehr Fahrräder als früher." }
+        - { fr: "Nous avons moins de déchets que vous.", de: "Wir haben weniger Müll als ihr." }
+        - { fr: "J'ai autant de livres que toi.", de: "Ich habe genauso viele Bücher wie du." }
+      note: "Vor Eigenschaften steht *aussi*, vor Dingen *autant de*: *aussi grand que*, *autant de temps que*."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Welches Wort verbindet „moins“ und „plus“ mit dem Ding dahinter?"
+      options:
+        - "„De“"
+        - "„Que“"
+        - "Gar keins"
+    words:
+      - { id: la-pollution, fr: "la pollution", de: "die Umweltverschmutzung" }
+      - { id: la-circulation, fr: "la circulation", de: "der Verkehr" }
+      - { id: la-ferme, fr: "la ferme", de: "der Bauernhof" }
+      - { id: un-espace-vert, fr: "un espace vert", de: "eine Grünfläche" }
+      - { id: un-agriculteur, fr: "un agriculteur", de: "ein Landwirt" }
+    sentences:
+      - { id: s13, fr: "Il y a moins de circulation à la campagne.", de: "Auf dem Land gibt es weniger Verkehr.", alt: [ "À la campagne, il y a moins de circulation." ], gap: [ "moins", "aussi", "petit" ], why: "„Weniger“ heißt *moins de*.", rule: autant-de }
+      - { id: s14, fr: "En ville, il y a plus de bruit.", de: "In der Stadt gibt es mehr Lärm.", alt: [ "Il y a plus de bruit en ville." ], gap: [ "de", "que", "du" ], why: "Zwischen *plus* und dem Ding steht nur *de*.", rule: autant-de }
+      - { id: s15, fr: "Nous avons autant d'espaces verts que vous.", de: "Wir haben genauso viele Grünflächen wie ihr.", alt: [ "On a autant d'espaces verts que vous." ], gap: [ "autant", "aussi", "comme" ], why: "Bei Dingen heißt „genauso viele“ *autant de*.", rule: autant-de }
+      - { id: s16, fr: "Cette ferme a moins de vaches qu'avant.", de: "Dieser Hof hat weniger Kühe als früher.", alt: [ "Il y a moins de vaches qu'avant dans cette ferme." ] }
+      - { id: s17, fr: "L'agriculteur se lève plus tôt que moi.", de: "Der Landwirt steht früher auf als ich." }
+      - { id: s18, fr: "La pollution est un problème grave.", de: "Die Umweltverschmutzung ist ein ernstes Problem." }
+  - rule:
+      id: vorschlag-si-on
+      title: "Vorschläge: Et si on partait ?"
+      text:
+        - "Mit *Et si on …* und dem *imparfait* schlägst du etwas vor: *Et si on partait ?* Wie wäre es, wenn wir losgehen?"
+        - "Du kannst auch *on pourrait* (wir könnten) oder *il vaut mieux* (es ist besser) sagen. Danach steht die Grundform."
+      examples:
+        - { fr: "Et si on allait à la ferme ?", de: "Wie wäre es, wenn wir zum Bauernhof gehen?" }
+        - { fr: "On pourrait prendre le bus.", de: "Wir könnten den Bus nehmen." }
+        - { fr: "Il vaut mieux attendre.", de: "Es ist besser zu warten." }
+      note: "*Il vaut mieux* passt auch, wenn du auf Deutsch „lieber“ sagst: *Il vaut mieux partir.* Wir gehen lieber."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Was will jemand mit „Et si on …“ sagen?"
+      options:
+        - "Er schlägt etwas vor."
+        - "Er erzählt von früher."
+        - "Er verbietet etwas."
+    words:
+      - { id: une-association, fr: "une association", de: "ein Verein" }
+      - { id: baisser, fr: "baisser", de: "herunterdrehen, senken" }
+      - { id: le-chauffage, fr: "le chauffage", de: "die Heizung" }
+      - { id: ramasser, fr: "ramasser", de: "aufsammeln" }
+      - { id: le-covoiturage, fr: "le covoiturage", de: "die Fahrgemeinschaft" }
+    sentences:
+      - { id: s19, fr: "Et si on ramassait les déchets ?", de: "Wie wäre es, wenn wir den Müll aufsammeln?", alt: [ "Et si nous ramassions les déchets ?", "Si on ramassait les déchets ?" ], gap: [ "ramassait", "ramassera", "ramasserait" ], why: "Nach *et si on* steht das *imparfait*.", rule: vorschlag-si-on }
+      - { id: s20, fr: "Et si on baissait le chauffage ?", de: "Wie wäre es, wenn wir die Heizung herunterdrehen?", alt: [ "Et si nous baissions le chauffage ?", "Si on baissait le chauffage ?" ], gap: [ "baissait", "baissera", "baisserait" ], why: "Nach *et si on* steht das *imparfait*.", rule: vorschlag-si-on }
+      - { id: s21, fr: "On pourrait créer une association.", de: "Wir könnten einen Verein gründen.", alt: [ "Nous pourrions créer une association.", "On pourrait fonder une association.", "Nous pourrions fonder une association." ], gap: [ "créer", "créé", "créait" ], why: "Nach *on pourrait* steht die Grundform.", rule: vorschlag-si-on }
+      - { id: s22, fr: "Il vaut mieux prendre le train.", de: "Es ist besser, den Zug zu nehmen.", alt: [ "C'est mieux de prendre le train." ], gap: [ "vaut", "faut", "veut" ], why: "„Es ist besser“ heißt *il vaut mieux*.", rule: vorschlag-si-on }
+      - { id: s23, fr: "Le covoiturage coûte moins cher.", de: "Eine Fahrgemeinschaft ist billiger.", alt: [ "Le covoiturage est moins cher." ] }
+      - { id: s24, fr: "Vous avez froid ? Mettez un pull !", de: "Ist euch kalt? Zieht einen Pullover an!" }
+  - rule:
+      id: faire-infinitif
+      title: "Machen lassen: faire réparer"
+      text:
+        - "Tust du etwas nicht selbst, sagst du *faire* und die Grundform: *Je fais réparer mon vélo*, ich lasse mein Fahrrad reparieren."
+        - "Es passt auch, wenn jemand etwas bei anderen auslöst: *Tu me fais rire*, du bringst mich zum Lachen."
+      examples:
+        - { fr: "Elle a fait réparer son téléphone.", de: "Sie hat ihr Handy reparieren lassen." }
+        - { fr: "Ce film me fait pleurer.", de: "Dieser Film bringt mich zum Weinen." }
+        - { fr: "Nous faisons venir un médecin.", de: "Wir lassen einen Arzt kommen." }
+      note: "Die beiden Verben bleiben zusammen. Das Ding steht dahinter, anders als im Deutschen."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Wer repariert im zweiten Satz das Fahrrad?"
+      options:
+        - "Jemand anders"
+        - "Ich selbst"
+        - "Niemand"
+    words:
+      - { id: un-atelier, fr: "un atelier", de: "eine Werkstatt" }
+      - { id: une-eolienne, fr: "une éolienne", de: "ein Windrad" }
+      - { id: installer, fr: "installer", de: "aufstellen, einbauen" }
+      - { id: le-panneau-solaire, fr: "le panneau solaire", de: "das Solarmodul" }
+      - { id: fondre, fr: "fondre", de: "schmelzen" }
+    sentences:
+      - { id: s25, fr: "Je répare mon vélo.", de: "Ich repariere mein Fahrrad." }
+      - { id: s26, fr: "Je fais réparer mon vélo.", de: "Ich lasse mein Fahrrad reparieren.", gap: [ "réparer", "réparé", "répare" ], why: "Nach *faire* steht die Grundform.", rule: faire-infinitif }
+      - { id: s27, fr: "Le soleil fait fondre le glacier.", de: "Die Sonne lässt den Gletscher schmelzen.", gap: [ "fait", "est", "a" ], why: "Die Sonne löst es aus, also *faire* und die Grundform.", rule: faire-infinitif }
+      - { id: s28, fr: "Le village a fait installer trois éoliennes.", de: "Das Dorf hat drei Windräder aufstellen lassen.", gap: [ "installer", "installé", "installées" ], why: "Auch in der Vergangenheit steht nach *fait* die Grundform.", rule: faire-infinitif }
+      - { id: s29, fr: "Tu m'as fait rire !", de: "Du hast mich zum Lachen gebracht!", gap: [ "fait", "mis", "rendu" ], why: "„Zum Lachen bringen“ heißt *faire rire*.", rule: faire-infinitif }
+      - { id: s30, fr: "Il y a un atelier dans ma rue.", de: "In meiner Straße gibt es eine Werkstatt.", alt: [ "Dans ma rue, il y a un atelier." ] }
+
+dialog:
+  title: "Müll am Strand"
+  setting: "Du bist mit Léa am Atlantik. Ihr wolltet eigentlich nur baden."
+  partner: lea
+  turns:
+    - fr: "Regarde cette plage ! Il y a plus de plastique que de sable."
+      de: "Schau dir diesen Strand an! Da ist mehr Plastik als Sand."
+    - options:
+        - "Et si on ramassait tout ?"
+        - "Et si on ramasserait tout ?"
+        - "Et si on ramasser tout ?"
+      de: "Wie wäre es, wenn wir alles aufsammeln?"
+      why: "Nach *et si on* steht das *imparfait*."
+    - fr: "D'accord ! Mais tu n'as pas de sac."
+      de: "Einverstanden! Aber du hast keinen Beutel."
+    - options:
+        - "Au lieu d'acheter un sac, je prends mon chapeau."
+        - "Au lieu d'acheté un sac, je prends mon chapeau."
+        - "Au lieu achète un sac, je prends mon chapeau."
+      de: "Statt einen Beutel zu kaufen, nehme ich meinen Hut."
+      why: "Nach *au lieu de* steht die Grundform."
+    - fr: "Ton beau chapeau ! Et quand il sera plein ?"
+      de: "Dein schöner Hut! Und wenn er voll ist?"
+    - options:
+        - "Quand on aura rempli le chapeau, on prendra ton anorak !"
+        - "Quand on aura remplir le chapeau, on prendra ton anorak !"
+        - "Quand on avait rempli le chapeau, on prendra ton anorak !"
+      de: "Wenn wir den Hut gefüllt haben, nehmen wir deinen Anorak!"
+      why: "Der Hut ist dann schon voll, also *on aura rempli*."
+    - fr: "Ha ha ! Tu me fais rire. Et le gros pneu, là-bas ?"
+      de: "Haha! Du bringst mich zum Lachen. Und der dicke Reifen da drüben?"
+    - options:
+        - "On pourrait faire venir un camion."
+        - "On pourrait fait venir un camion."
+        - "On pourrait faire venu un camion."
+      de: "Wir könnten einen Lastwagen kommen lassen."
+      why: "„Kommen lassen“ heißt *faire venir*, beides in der Grundform."
+    - fr: "Ou Papi ! Il est fort, il a de gros bras."
+      de: "Oder Papi! Er ist stark, er hat kräftige Arme."
+    - options:
+        - "Il vaut mieux demander d'abord."
+        - "Il faut mieux demander d'abord."
+        - "Il vaut mieux demandé d'abord."
+      de: "Es ist besser, zuerst zu fragen."
+      why: "„Es ist besser“ heißt *il vaut mieux*, danach steht die Grundform."
+    - fr: "Trop tard. Il arrive déjà, avec autant de sandwichs que de sacs !"
+      de: "Zu spät. Er kommt schon, mit genauso vielen Sandwiches wie Beuteln!"
+
+story:
+  title: "Une semaine sans déchets"
+  lines:
+    - { fr: "Malik veut vivre une semaine sans produire de déchets.", de: "Malik will eine Woche leben, ohne Müll zu machen." }
+    - { fr: "Lundi, il mange une pomme au lieu d'acheter des chips.", de: "Am Montag isst er einen Apfel, statt Chips zu kaufen." }
+    - { fr: "Mardi, il fait réparer ses vieilles chaussures.", de: "Am Dienstag lässt er seine alten Schuhe reparieren." }
+    - { fr: "Bravo ! Et si tu mangeais avec nous ce soir ?", de: "Bravo! Wie wäre es, wenn du heute Abend mit uns isst?", voice: lea }
+    - { fr: "D'accord, quand j'aurai fini mes devoirs.", de: "Gern, wenn ich meine Hausaufgaben fertig habe.", voice: malik }
+    - { fr: "Il arrive à huit heures avec sa propre assiette.", de: "Er kommt um acht mit seinem eigenen Teller." }
+    - { fr: "Sur la table, il y a quatre grandes pizzas dans des cartons.", de: "Auf dem Tisch stehen vier große Pizzen im Karton." }
+    - { fr: "Bon, ma semaine commencera demain !", de: "Na gut, meine Woche fängt morgen an!", voice: malik }
+  questions:
+    - q: "Was hat Malik vor?"
+      options:
+        - "Eine Woche ohne Müll"
+        - "Eine Woche ohne Handy"
+        - "Eine Woche ohne Fleisch"
+    - q: "Was bringt er zum Essen mit?"
+      options:
+        - "Einen Teller"
+        - "Eine Pizza"
+        - "Einen Apfel"
+    - q: "Woran scheitert sein Plan?"
+      options:
+        - "An den Pizzakartons"
+        - "An den Hausaufgaben"
+        - "An den alten Schuhen"
+
+listening:
+  title: "Von der Stadt aufs Land"
+  setting: "Im Radio erzählt ein junger Mann, wie sich sein Leben geändert hat."
+  lines:
+    - { fr: "Avant, j'habitais à Bordeaux, dans un petit appartement.", de: "Früher wohnte ich in Bordeaux in einer kleinen Wohnung.", voice: malik }
+    - { fr: "Il y avait trop de circulation et trop de bruit.", de: "Es gab zu viel Verkehr und zu viel Lärm.", voice: malik }
+    - { fr: "Maintenant, je vis dans une ferme avec dix vaches.", de: "Jetzt lebe ich auf einem Bauernhof mit zehn Kühen.", voice: malik }
+    - { fr: "Je gagne moins d'argent, mais j'ai plus de temps.", de: "Ich verdiene weniger Geld, aber ich habe mehr Zeit.", voice: malik }
+    - { fr: "Le premier bus passe à dix heures, alors il vaut mieux avoir un vélo.", de: "Der erste Bus kommt um zehn, da hat man besser ein Fahrrad.", voice: malik }
+    - { fr: "L'année prochaine, je ferai installer une éolienne.", de: "Nächstes Jahr lasse ich ein Windrad aufstellen.", voice: malik }
+    - { fr: "Quand elle aura commencé à tourner, je vous inviterai !", de: "Wenn es sich zu drehen begonnen hat, lade ich euch ein!", voice: malik }
+  gist:
+    q: "Worüber spricht der Mann?"
+    options:
+      - "Über sein neues Leben auf dem Land"
+      - "Über seinen Urlaub am Meer"
+      - "Über seine Arbeit als Busfahrer"
+  details:
+    - q: "Was störte ihn in Bordeaux?"
+      options:
+        - "Verkehr und Lärm"
+        - "Die hohen Preise"
+        - "Der viele Regen"
+    - q: "Wovon hat er jetzt mehr?"
+      options:
+        - "Zeit"
+        - "Geld"
+        - "Nachbarn"
+    - q: "Was plant er für nächstes Jahr?"
+      options:
+        - "Ein Windrad"
+        - "Einen Umzug in die Stadt"
+        - "Zehn neue Kühe"
+  points:
+    - "Früher wohnte er in Bordeaux, dort war es zu laut."
+    - "Jetzt lebt er auf einem Bauernhof mit zehn Kühen."
+    - "Er verdient weniger, hat aber mehr Zeit."
+    - "Ohne Fahrrad ist es schwierig, denn der erste Bus kommt erst um zehn."
+    - "Nächstes Jahr will er ein Windrad aufstellen lassen."
+
+reading:
+  title: "La dune qui marche"
+  words:
+    - { id: la-dune, fr: "la dune", de: "die Düne" }
+    - { id: avancer, fr: "avancer", de: "vorrücken, vorankommen" }
+    - { id: le-pin, fr: "le pin", de: "die Kiefer" }
+    - { id: recouvrir, fr: "recouvrir", de: "zudecken" }
+    - { id: le-sommet, fr: "le sommet", de: "der Gipfel" }
+    - { id: un-ocean, fr: "un océan", de: "ein Ozean" }
+    - { id: le-camping, fr: "le camping", de: "der Campingplatz" }
+    - { id: le-grain, fr: "le grain", de: "das Korn" }
+    - { id: la-marche, fr: "la marche", de: "die Stufe" }
+    - { id: vider, fr: "vider", de: "leeren" }
+  lines:
+    - { fr: "Près d'Arcachon, il y a la plus haute dune d'Europe.", de: "Bei Arcachon gibt es die höchste Düne Europas." }
+    - { fr: "Elle avance chaque année de quelques mètres et recouvre les pins.", de: "Sie rückt jedes Jahr einige Meter vor und deckt die Kiefern zu." }
+    - { fr: "Pour monter au sommet, on peut prendre un escalier avec beaucoup de marches.", de: "Um zum Gipfel zu kommen, kann man eine Treppe mit vielen Stufen nehmen." }
+    - { fr: "Papi, lui, monte dans le sable, sans s'arrêter.", de: "Papi steigt durch den Sand hinauf, ohne anzuhalten." }
+    - { fr: "En haut, on voit l'océan d'un côté et la forêt de l'autre.", de: "Oben sieht man auf der einen Seite den Ozean und auf der anderen den Wald." }
+    - { fr: "Ne prends pas de sable ! Chaque grain est important pour la dune.", de: "Nimm keinen Sand mit! Jedes Korn ist wichtig für die Düne.", voice: lea }
+    - { fr: "Le soir, au camping, Papi vide ses poches.", de: "Am Abend auf dem Campingplatz leert Papi seine Taschen." }
+    - { fr: "Regarde ! Maintenant, nous avons une dune devant la tente !", de: "Schau! Jetzt haben wir eine Düne vor dem Zelt!", voice: henri }
+  questions:
+    - q: "Was macht die Düne jedes Jahr?"
+      options:
+        - "Sie rückt einige Meter vor."
+        - "Sie wird viel kleiner."
+        - "Sie bleibt genau gleich."
+    - q: "Wie steigt Papi hinauf?"
+      options:
+        - "Durch den Sand"
+        - "Über die Treppe"
+        - "Gar nicht"
+    - q: "Woher kommt der Sand vor dem Zelt?"
+      options:
+        - "Aus Papis Taschen"
+        - "Vom Wind"
+        - "Aus Léas Eimer"
+
+tell:
+  title: "Was ich für die Umwelt tue"
+  task: "Erzähl, was du für die Umwelt tust, und schlag etwas Neues vor."
+  voice: malik
+  cues:
+    - { de: "Was machst du anders als früher?", fr: "Au lieu de …, je …" }
+    - { de: "Was kaufst oder brauchst du weniger?", fr: "J'achète moins de …" }
+    - { de: "Was schlägst du vor?", fr: "Et si on … ?" }
+  lines:
+    - { fr: "Au lieu de prendre le bus, je vais au collège à vélo.", de: "Statt den Bus zu nehmen, fahre ich mit dem Fahrrad zur Schule." }
+    - { fr: "J'achète moins de plastique qu'avant.", de: "Ich kaufe weniger Plastik als früher." }
+    - { fr: "Et si on plantait des arbres devant le collège ?", de: "Wie wäre es, wenn wir vor der Schule Bäume pflanzen?" }
+    - { fr: "Quand ils auront grandi, nous aurons de l'ombre.", de: "Wenn sie gewachsen sind, haben wir Schatten." }
+
+literal:
+  dialog:
+    - "Schau diesen Strand! Es dort hat mehr von Plastik als von Sand."
+    - "Und wenn man sammelte alles?"
+    - "Einverstanden! Aber du nicht-hast (nicht) von Sack."
+    - "An Stelle zu-kaufen einen Sack, ich nehme meinen Hut."
+    - "Dein schöner Hut! Und wenn er wird-sein voll?"
+    - "Wenn man wird-haben gefüllt den Hut, man wird-nehmen deinen Anorak!"
+    - "Ha ha! Du mich machst lachen. Und der dicke Reifen, dort-unten?"
+    - "Man könnte machen kommen einen Lastwagen."
+    - "Oder Papi! Er ist stark, er hat von dicken Armen."
+    - "Es taugt besser fragen zuerst."
+    - "Zu spät. Er kommt schon, mit genauso-viel von Sandwiches wie von Säcken!"
+  story:
+    - "Malik will leben eine Woche ohne produzieren von Abfällen."
+    - "Montag, er isst einen Apfel an Stelle zu-kaufen welche Chips."
+    - "Dienstag, er macht reparieren seine alten Schuhe."
+    - "Bravo! Und wenn du äßest mit uns diesen Abend?"
+    - "Einverstanden, wenn ich-werde-haben beendet meine Hausaufgaben."
+    - "Er kommt-an um acht Stunden mit seinem eigenen Teller."
+    - "Auf dem Tisch, es dort hat vier große Pizzen in ein-paar Kartons."
+    - "Gut, meine Woche wird-beginnen morgen!"
+  listening:
+    - "Vorher, ich-wohnte in Bordeaux, in einer kleinen Wohnung."
+    - "Es dort hatte zu-viel von Verkehr und zu-viel von Lärm."
+    - "Jetzt, ich lebe in einem Hof mit zehn Kühen."
+    - "Ich verdiene weniger von-Geld, aber ich-habe mehr von Zeit."
+    - "Der erste Bus vorbeikommt um zehn Stunden, also es taugt besser haben ein Fahrrad."
+    - "Das-Jahr nächste, ich werde-machen aufstellen ein Windrad."
+    - "Wenn es wird-haben begonnen zu drehen, ich euch werde-einladen!"
+  reading:
+    - "Nah von-Arcachon, es dort hat die mehr hohe Düne von-Europa."
+    - "Sie vorrückt jedes Jahr von einigen Metern und bedeckt die Kiefern."
+    - "Um hochsteigen zum Gipfel, man kann nehmen eine Treppe mit viel von Stufen."
+    - "Papi, er, steigt in dem Sand, ohne sich-anhalten."
+    - "In hoch, man sieht den-Ozean von-einer Seite und den Wald von der-anderen."
+    - "Nicht nimm (nicht) von Sand! Jedes Korn ist wichtig für die Düne."
+    - "Den Abend, auf-dem Campingplatz, Papi leert seine Taschen."
+    - "Schau! Jetzt, wir haben eine Düne vor dem Zelt!"

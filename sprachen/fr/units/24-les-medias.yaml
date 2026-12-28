@@ -1,0 +1,374 @@
+id: les-medias
+title: "Medien und Meinungen"
+subtitle: "Über Nachrichten und soziale Netzwerke reden und Falschmeldungen erkennen"
+stage: 4
+schoolOnly: true
+picture:
+  fr: "Le centre Pompidou"
+  de: "Das Centre Pompidou in Paris"
+  about: "Das Kulturzentrum in Paris wurde 1977 eröffnet. Die Rohre liegen außen und haben Farben: blau für Luft, grün für Wasser, gelb für Strom. Seit 2025 wird das Haus renoviert und bleibt mehrere Jahre geschlossen."
+lessons:
+  - rule:
+      id: passif-praesens
+      title: "Es wird gemacht: est publié"
+      text:
+        - "Ist wichtiger, was passiert, als wer es tut, nimmst du *être* und das Partizip: *La vidéo est partagée*, das Video wird geteilt."
+        - "Das Partizip passt sich an wie eine Eigenschaft. Wer es tut, steht mit *par*: *par des jeunes*, von Jugendlichen."
+      examples:
+        - { fr: "Le journal est lu partout.", de: "Die Zeitung wird überall gelesen." }
+        - { fr: "Les photos sont prises par Malik.", de: "Die Fotos werden von Malik gemacht." }
+        - { fr: "Cette page est visitée par beaucoup de gens.", de: "Diese Seite wird von vielen Leuten besucht." }
+      note: "Im Unterricht heißt das Passiv. Im Alltag nimmt man oft lieber *on*: *On partage la vidéo.*"
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Beide Sätze erzählen dasselbe. Was ist im zweiten anders?"
+      options:
+        - "Das Foto steht vorn, und „par“ nennt, wer es tut."
+        - "Der Journalist tut nichts mehr."
+        - "Es ist schon lange her."
+    words:
+      - { id: la-video, fr: "la vidéo", de: "das Video" }
+      - { id: publier, fr: "publier", de: "veröffentlichen" }
+      - { id: le-reseau-social, fr: "le réseau social", de: "das soziale Netzwerk" }
+      - { id: le-journaliste, fr: "le journaliste", de: "der Journalist" }
+      - { id: un-abonne, fr: "un abonné", de: "ein Follower, ein Abonnent" }
+    sentences:
+      - { id: s01, fr: "Un journaliste publie cette photo.", de: "Ein Journalist veröffentlicht dieses Foto." }
+      - { id: s02, fr: "Cette photo est publiée par un journaliste.", de: "Dieses Foto wird von einem Journalisten veröffentlicht.", gap: [ "publiée", "publié", "publier" ], why: "*Photo* ist weiblich, also bekommt das Partizip ein -e.", rule: passif-praesens }
+      - { id: s03, fr: "Les vidéos sont regardées par des millions de jeunes.", de: "Die Videos werden von Millionen Jugendlichen angeschaut.", gap: [ "par", "pour", "avec" ], why: "Wer es tut, steht mit *par*.", rule: passif-praesens }
+      - { id: s04, fr: "Ce journal est lu dans le monde entier.", de: "Diese Zeitung wird auf der ganzen Welt gelesen.", gap: [ "lu", "lit", "lire" ], why: "Nach *est* steht das Partizip von *lire*, also *lu*.", rule: passif-praesens }
+      - { id: s05, fr: "Elle a deux mille abonnés.", de: "Sie hat zweitausend Follower." }
+      - { id: s06, fr: "Quels réseaux sociaux utilises-tu ?", de: "Welche sozialen Netzwerke nutzt du?", alt: [ "Quels réseaux sociaux est-ce que tu utilises ?", "Tu utilises quels réseaux sociaux ?", "Quels réseaux sociaux tu utilises ?" ] }
+  - rule:
+      id: passif-vergangenheit
+      title: "Es wurde gemacht: a été publié"
+      text:
+        - "In der Vergangenheit wird aus *est* ein *a été* und aus *sont* ein *ont été*: *L'article a été publié hier.*"
+        - "*Été* bleibt immer gleich. Das zweite Partizip passt sich an: *Les photos ont été publiées.*"
+      examples:
+        - { fr: "La lettre a été écrite par un élève.", de: "Der Brief wurde von einem Schüler geschrieben." }
+        - { fr: "Les voleurs ont été trouvés.", de: "Die Diebe wurden gefunden." }
+        - { fr: "La vidéo n'a pas été supprimée.", de: "Das Video wurde nicht gelöscht." }
+      note: "„Er wurde Lehrer“ ist etwas anderes, denn da macht niemand etwas mit ihm: *Il est devenu professeur.*"
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Woran erkennst du, dass es schon passiert ist?"
+      options:
+        - "An „a été“ und „ont été“"
+        - "An dem „-s“ am Ende"
+        - "An „mes“"
+    words:
+      - { id: un-article, fr: "un article", de: "ein Artikel" }
+      - { id: supprimer, fr: "supprimer", de: "löschen" }
+      - { id: pirater, fr: "pirater", de: "hacken" }
+      - { id: le-compte, fr: "le compte", de: "das Konto" }
+      - { id: le-mot-de-passe, fr: "le mot de passe", de: "das Passwort" }
+    sentences:
+      - { id: s07, fr: "L'article a été publié hier.", de: "Der Artikel wurde gestern veröffentlicht.", alt: [ "Hier, l'article a été publié." ], gap: [ "été", "était", "être" ], why: "„Wurde“ heißt hier *a été*.", rule: passif-vergangenheit }
+      - { id: s08, fr: "Mes photos ont été supprimées.", de: "Meine Fotos wurden gelöscht.", gap: [ "supprimées", "supprimé", "supprimer" ], why: "*Photos* ist weiblich und Mehrzahl, also -ées.", rule: passif-vergangenheit }
+      - { id: s09, fr: "Mon compte a été piraté.", de: "Mein Konto wurde gehackt.", gap: [ "a", "est", "ont" ], why: "*Été* steht mit *avoir*, und *compte* ist Einzahl.", rule: passif-vergangenheit }
+      - { id: s10, fr: "Choisis un nouveau mot de passe !", de: "Such dir ein neues Passwort aus!" }
+      - { id: s11, fr: "La vidéo a été partagée mille fois.", de: "Das Video wurde tausendmal geteilt.", gap: [ "partagée", "partagé", "partager" ], why: "*Vidéo* ist weiblich, also bekommt das Partizip ein -e.", rule: passif-vergangenheit }
+      - { id: s12, fr: "Cet article est trop long.", de: "Dieser Artikel ist zu lang." }
+  - rule:
+      id: mise-en-relief
+      title: "Betonen: C'est Léa qui …"
+      text:
+        - "Willst du etwas betonen, rahmst du es ein: *C'est Léa qui a gagné.* Im Deutschen betonst du „Léa“ nur mit der Stimme."
+        - "*Qui* steht, wenn die Person oder das Ding selbst etwas tut. Sonst steht *que*, auch bei Orten und Zeiten: *C'est ici que j'habite.*"
+      examples:
+        - { fr: "C'est ce film que je préfère.", de: "Diesen Film mag ich am liebsten." }
+        - { fr: "C'est demain que nous partons.", de: "Morgen fahren wir los." }
+        - { fr: "Ce sont les jeunes qui décident.", de: "Die Jugendlichen entscheiden." }
+      note: "Das Verb richtet sich nach der betonten Person: *C'est moi qui ai raison*, *c'est toi qui as raison*."
+    discover:
+      sentences: [ s13, s15 ]
+      q: "Was machen „c'est … qui“ und „c'est … que“ mit dem Wort in der Mitte?"
+      options:
+        - "Sie heben es hervor."
+        - "Sie verneinen es."
+        - "Sie machen daraus eine Frage."
+    words:
+      - { id: la-source, fr: "la source", de: "die Quelle" }
+      - { id: le-commentaire, fr: "le commentaire", de: "der Kommentar" }
+      - { id: filmer, fr: "filmer", de: "filmen" }
+      - { id: une-emission, fr: "une émission", de: "eine Sendung" }
+      - { id: influencer, fr: "influencer", de: "beeinflussen" }
+    sentences:
+      - { id: s13, fr: "C'est Malik qui a filmé la scène.", de: "Malik hat die Szene gefilmt (und niemand sonst).", gap: [ "qui", "que", "dont" ], why: "Malik hat es selbst getan, also *qui*.", rule: mise-en-relief }
+      - { id: s14, fr: "Quelle est ta source ?", de: "Was ist deine Quelle?", alt: [ "C'est quoi, ta source ?" ] }
+      - { id: s15, fr: "C'est cette émission que je préfère.", de: "Diese Sendung mag ich am liebsten.", alt: [ "C'est cette émission que j'aime le plus." ], gap: [ "que", "qui", "dont" ], why: "Die Sendung tut nichts, ich mag sie. Also *que*.", rule: mise-en-relief }
+      - { id: s16, fr: "C'est moi qui ai écrit ce commentaire.", de: "Ich habe diesen Kommentar geschrieben (und niemand sonst).", gap: [ "ai", "a", "est" ], why: "Das Verb richtet sich nach *moi*, also *ai*.", rule: mise-en-relief }
+      - { id: s17, fr: "C'est sur Internet que les jeunes s'informent.", de: "Im Internet informieren sich die Jugendlichen.", gap: [ "que", "qui", "dont" ], why: "Bei einem Ort steht *que*.", rule: mise-en-relief }
+      - { id: s18, fr: "Les images nous influencent.", de: "Die Bilder beeinflussen uns." }
+  - rule:
+      id: ce-qui-ce-que
+      title: "Er fragt, was …: ce que, ce qui"
+      text:
+        - "Fragen mit *si* (ob) und Fragewörtern gibst du schon weiter. Aus *qu'est-ce que* wird dabei *ce que*: *Elle demande ce que tu fais.*"
+        - "*Ce qui* steht, wenn danach gleich das Verb kommt: *Il demande ce qui se passe.*"
+      examples:
+        - { fr: "Je ne sais pas ce que je veux.", de: "Ich weiß nicht, was ich will." }
+        - { fr: "Dis-moi ce qui ne va pas.", de: "Sag mir, was nicht stimmt." }
+        - { fr: "Elle veut savoir pourquoi tu pars.", de: "Sie will wissen, warum du gehst." }
+      note: "Beide heißen auch „das, was“: *Ce que tu dis est vrai.* Das, was du sagst, stimmt."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Wann steht „ce qui“ statt „ce que“?"
+      options:
+        - "Wenn danach gleich das Verb kommt"
+        - "Wenn es um Menschen geht"
+        - "Wenn der Satz verneint ist"
+    words:
+      - { id: se-demander, fr: "se demander", de: "sich fragen" }
+      - { id: une-enquete, fr: "une enquête", de: "eine Umfrage" }
+      - { id: le-lecteur, fr: "le lecteur", de: "der Leser" }
+      - { id: verifier, fr: "vérifier", de: "überprüfen" }
+      - { id: faux, fr: "faux", de: "falsch" }
+    sentences:
+      - { id: s19, fr: "Elle demande ce que tu fais.", de: "Sie fragt, was du machst.", gap: [ "que", "qui", "quoi" ], why: "Danach kommt *tu*, also *ce que*.", rule: ce-qui-ce-que }
+      - { id: s20, fr: "Je ne sais pas ce qui se passe.", de: "Ich weiß nicht, was los ist.", alt: [ "Je sais pas ce qui se passe." ], gap: [ "qui", "que", "quoi" ], why: "Danach kommt gleich das Verb, also *ce qui*.", rule: ce-qui-ce-que }
+      - { id: s21, fr: "Il veut savoir ce que les lecteurs pensent.", de: "Er will wissen, was die Leser denken.", alt: [ "Il veut savoir ce que pensent les lecteurs." ], gap: [ "que", "qui", "quoi" ], why: "Danach kommen die Leser, also *ce que*.", rule: ce-qui-ce-que }
+      - { id: s22, fr: "Je me demande si cette photo est fausse.", de: "Ich frage mich, ob dieses Foto gefälscht ist.", gap: [ "si", "que", "quoi" ], why: "„Ob“ heißt *si*.", rule: ce-qui-ce-que }
+      - { id: s23, fr: "Nous avons fait une enquête au collège.", de: "Wir haben in der Schule eine Umfrage gemacht.", alt: [ "On a fait une enquête au collège." ] }
+      - { id: s24, fr: "Vérifie toujours tes sources !", de: "Überprüf immer deine Quellen!" }
+  - rule:
+      id: indefinit
+      title: "Manche, mehrere, jeder: certains, plusieurs, chacun"
+      text:
+        - "*Certains* (manche), *d'autres* (andere) und *plusieurs* (mehrere) können vor einem Ding oder allein stehen: *Certains lisent, d'autres écoutent.*"
+        - "*Chacun* und *chacune* heißen „jeder“ und „jede“. *Aucun* und *aucune* heißen „kein“ und brauchen *ne*: *Aucun élève n'est venu.*"
+      examples:
+        - { fr: "Plusieurs ont déjà répondu.", de: "Mehrere haben schon geantwortet." }
+        - { fr: "Chacune a choisi un livre.", de: "Jede hat ein Buch ausgesucht." }
+        - { fr: "Je n'ai aucune idée.", de: "Ich habe keine Ahnung." }
+      note: "*Chaque* steht vor einem Ding, *chacun* steht allein: *chaque élève*, aber *chacun*."
+    discover:
+      sentences: [ s25 ]
+      q: "Das Verb „a“ steht in der Einzahl. Was heißt „chacun“ also?"
+      options:
+        - "„Jeder“"
+        - "„Alle“"
+        - "„Mehrere“"
+    words:
+      - { id: la-plupart, fr: "la plupart", de: "die meisten" }
+      - { id: un-adolescent, fr: "un adolescent", de: "ein Jugendlicher" }
+      - { id: la-publicite, fr: "la publicité", de: "die Werbung" }
+      - { id: la-liberte, fr: "la liberté", de: "die Freiheit" }
+      - { id: le-debat, fr: "le débat", de: "die Diskussion" }
+    sentences:
+      - { id: s25, fr: "Chacun a son avis.", de: "Jeder hat seine Meinung.", gap: [ "Chacun", "Chaque", "Plusieurs" ], why: "„Jeder“ steht hier allein, also *chacun*.", rule: indefinit }
+      - { id: s26, fr: "Certains lisent, d'autres écoutent.", de: "Manche lesen, andere hören zu.", gap: [ "Certains", "Chacun", "Aucun" ], why: "Es sind mehrere, denn das Verb endet auf -ent.", rule: indefinit }
+      - { id: s27, fr: "Plusieurs adolescents ont participé au débat.", de: "Mehrere Jugendliche haben an der Diskussion teilgenommen.", alt: [ "Plusieurs ados ont participé au débat." ], gap: [ "Plusieurs", "Chaque", "Aucun" ], why: "Es sind mehrere, denn das Verb ist *ont*.", rule: indefinit }
+      - { id: s28, fr: "Aucune publicité n'est gratuite.", de: "Keine Werbung ist umsonst.", gap: [ "n'est", "est", "n'ai" ], why: "*Aucune* braucht *ne* vor dem Verb.", rule: indefinit }
+      - { id: s29, fr: "La plupart des jeunes connaissent le danger.", de: "Die meisten Jugendlichen kennen die Gefahr." }
+      - { id: s30, fr: "La liberté est importante pour chacun.", de: "Freiheit ist für jeden wichtig." }
+
+dialog:
+  title: "Dreitausend Mal geteilt"
+  setting: "Vor dem Centre Pompidou hält dir Malik aufgeregt sein Handy vor die Nase."
+  partner: malik
+  turns:
+    - fr: "Regarde ! Ma vidéo a été partagée trois mille fois !"
+      de: "Schau! Mein Video wurde dreitausendmal geteilt!"
+    - options:
+        - "C'est toi qui as filmé ça ?"
+        - "C'est toi qui a filmé ça ?"
+        - "C'est toi que as filmé ça ?"
+      de: "Hast du das selbst gefilmt?"
+      why: "Das Verb richtet sich nach *toi*, also *as*."
+    - fr: "Oui, c'est mon chat Minou dans l'escalier roulant."
+      de: "Ja, das ist mein Kater Minou auf der Rolltreppe."
+    - options:
+        - "Et tu as lu ce que les gens écrivent ?"
+        - "Et tu as lu ce qui les gens écrivent ?"
+        - "Et tu as lu quoi les gens écrivent ?"
+      de: "Und hast du gelesen, was die Leute schreiben?"
+      why: "Danach kommen *les gens*, also *ce que*."
+    - fr: "Certains adorent, d'autres disent que la vidéo est fausse."
+      de: "Manche lieben es, andere sagen, das Video ist gefälscht."
+    - options:
+        - "Chacun a son avis. Mais vérifie ton mot de passe !"
+        - "Chaque a son avis. Mais vérifie ton mot de passe !"
+        - "Chacun ont son avis. Mais vérifie ton mot de passe !"
+      de: "Jeder hat seine Meinung. Aber überprüf dein Passwort!"
+      why: "„Jeder“ steht allein, also *chacun*, und zwar mit der Einzahl."
+    - fr: "Pourquoi ? C'est « Minou ». Personne ne le sait !"
+      de: "Warum? Es ist „Minou“. Das weiß keiner!"
+    - options:
+        - "Trois mille personnes connaissent le nom de ton chat !"
+        - "Trois mille personnes connaît le nom de ton chat !"
+        - "Trois milles personnes connaissent le nom de ton chat !"
+      de: "Dreitausend Leute kennen den Namen deiner Katze!"
+      why: "Es sind viele, also *connaissent*, und *mille* bekommt nie ein -s."
+    - fr: "Oh non ! Attends… mon compte a été piraté !"
+      de: "Oh nein! Warte … mein Konto wurde gehackt!"
+    - options:
+        - "Qu'est-ce qui a été publié ?"
+        - "Qu'est-ce qui a été publier ?"
+        - "Qu'est-ce qui a était publié ?"
+      de: "Was wurde veröffentlicht?"
+      why: "„Wurde veröffentlicht“ heißt *a été publié*."
+    - fr: "Cent photos d'un chien ! Minou ne me parlera plus jamais."
+      de: "Hundert Fotos von einem Hund! Minou wird nie wieder mit mir reden."
+
+story:
+  title: "Le crocodile"
+  lines:
+    - { fr: "Un matin, une photo est publiée sur le site du collège.", de: "Eines Morgens wird auf der Website der Schule ein Foto veröffentlicht." }
+    - { fr: "On y voit un crocodile dans la piscine.", de: "Man sieht darauf ein Krokodil im Schwimmbad." }
+    - { fr: "La photo est partagée par tout le monde.", de: "Das Foto wird von allen geteilt." }
+    - { fr: "Certains ont peur, d'autres cherchent leur maillot de bain.", de: "Manche haben Angst, andere suchen ihre Badehose." }
+    - { fr: "Je me demande ce qui se passe ici.", de: "Ich frage mich, was hier los ist.", voice: laurent }
+    - { fr: "Madame Laurent va à la piscine et vérifie la source.", de: "Frau Laurent geht zum Schwimmbad und überprüft die Quelle." }
+    - { fr: "Le crocodile est en plastique. Il a été oublié par un petit garçon.", de: "Das Krokodil ist aus Plastik. Es wurde von einem kleinen Jungen vergessen." }
+    - { fr: "Le soir, c'est une photo de madame Laurent sur le crocodile qui est partagée !", de: "Am Abend wird ein Foto von Frau Laurent auf dem Krokodil geteilt!" }
+  questions:
+    - q: "Was zeigt das Foto am Morgen?"
+      options:
+        - "Ein Krokodil im Schwimmbad"
+        - "Eine Schlange in der Schule"
+        - "Einen Hai im Meer"
+    - q: "Was macht Frau Laurent?"
+      options:
+        - "Sie überprüft, ob es stimmt."
+        - "Sie teilt das Foto."
+        - "Sie ruft die Polizei."
+    - q: "Was findet sie heraus?"
+      options:
+        - "Das Krokodil ist aus Plastik."
+        - "Das Foto ist zehn Jahre alt."
+        - "Das Schwimmbad ist geschlossen."
+
+listening:
+  title: "Die Umfrage im Schulradio"
+  setting: "Das Schulradio hat Jugendliche gefragt, welche Medien sie nutzen."
+  lines:
+    - { fr: "Bonjour à tous ! Nous avons fait une enquête sur les médias.", de: "Hallo zusammen! Wir haben eine Umfrage zu Medien gemacht.", voice: lea }
+    - { fr: "Deux cents élèves ont été interrogés.", de: "Zweihundert Schüler wurden befragt.", voice: lea }
+    - { fr: "La plupart utilisent leur téléphone plus de deux heures par jour.", de: "Die meisten nutzen ihr Handy mehr als zwei Stunden am Tag.", voice: lea }
+    - { fr: "Ce sont les vidéos qui sont regardées le plus souvent.", de: "Am häufigsten werden Videos angeschaut.", voice: lea }
+    - { fr: "Plusieurs élèves disent qu'ils lisent encore un journal.", de: "Mehrere Schüler sagen, dass sie noch eine Zeitung lesen.", voice: lea }
+    - { fr: "Aucun ne vérifie toujours les sources.", de: "Keiner überprüft immer die Quellen.", voice: lea }
+    - { fr: "Vendredi, un journaliste nous expliquera comment on fait.", de: "Am Freitag erklärt uns ein Journalist, wie man das macht.", voice: lea }
+  gist:
+    q: "Worum geht es?"
+    options:
+      - "Wie Schüler Medien nutzen"
+      - "Wie man ein Video dreht"
+      - "Warum das Schulradio aufhört"
+  details:
+    - q: "Wie viele Schüler wurden befragt?"
+      options:
+        - "Zweihundert"
+        - "Zwanzig"
+        - "Zweitausend"
+    - q: "Was schauen sie am häufigsten an?"
+      options:
+        - "Videos"
+        - "Zeitungen"
+        - "Nachrichten im Fernsehen"
+    - q: "Was passiert am Freitag?"
+      options:
+        - "Ein Journalist kommt."
+        - "Es gibt eine neue Umfrage."
+        - "Alle Handys werden eingesammelt."
+  points:
+    - "Zweihundert Schüler wurden befragt."
+    - "Die meisten nutzen ihr Handy mehr als zwei Stunden am Tag."
+    - "Am häufigsten schauen sie Videos."
+    - "Mehrere lesen noch eine Zeitung, aber keiner überprüft immer die Quellen."
+    - "Am Freitag erklärt ein Journalist, wie das geht."
+
+reading:
+  title: "Le musée aux tuyaux"
+  words:
+    - { id: le-tuyau, fr: "le tuyau", de: "das Rohr" }
+    - { id: un-architecte, fr: "un architecte", de: "ein Architekt" }
+    - { id: la-facade, fr: "la façade", de: "die Fassade" }
+    - { id: une-exposition, fr: "une exposition", de: "eine Ausstellung" }
+    - { id: la-bibliotheque, fr: "la bibliothèque", de: "die Bibliothek" }
+    - { id: le-tableau, fr: "le tableau", de: "das Gemälde" }
+    - { id: le-peintre, fr: "le peintre", de: "der Maler" }
+    - { id: moderne, fr: "moderne", de: "modern" }
+    - { id: bleu, fr: "bleu", de: "blau" }
+    - { id: choque, fr: "choqué", de: "schockiert" }
+  lines:
+    - { fr: "Le centre Pompidou a été construit dans les années soixante-dix.", de: "Das Centre Pompidou wurde in den Siebzigerjahren gebaut." }
+    - { fr: "Les architectes ont mis les tuyaux sur la façade, et non à l'intérieur.", de: "Die Architekten haben die Rohre an die Fassade gesetzt und nicht ins Innere." }
+    - { fr: "Les bleus sont pour l'air, les verts pour l'eau.", de: "Die blauen sind für die Luft, die grünen für das Wasser." }
+    - { fr: "Au début, beaucoup de Parisiens étaient choqués.", de: "Am Anfang waren viele Pariser schockiert." }
+    - { fr: "Certains trouvaient que ce musée moderne ressemblait à une usine.", de: "Manche fanden, dieses moderne Museum sah aus wie eine Fabrik." }
+    - { fr: "Mais les expositions et la bibliothèque ont été visitées par des millions de gens.", de: "Aber die Ausstellungen und die Bibliothek wurden von Millionen Menschen besucht." }
+    - { fr: "Devant un tableau bleu, Malik demande à Léa ce que le peintre a voulu dire.", de: "Vor einem blauen Gemälde fragt Malik Léa, was der Maler sagen wollte." }
+    - { fr: "Rien. Tu es devant une porte, Malik !", de: "Nichts. Du stehst vor einer Tür, Malik!", voice: lea }
+  questions:
+    - q: "Wo sind die Rohre?"
+      options:
+        - "Außen an der Fassade"
+        - "Im Keller"
+        - "Unter der Straße"
+    - q: "Was dachten manche am Anfang?"
+      options:
+        - "Das Museum sieht aus wie eine Fabrik."
+        - "Das Museum ist zu klein."
+        - "Das Museum ist zu teuer."
+    - q: "Wovor steht Malik in Wirklichkeit?"
+      options:
+        - "Vor einer Tür"
+        - "Vor einem Fenster"
+        - "Vor einem Spiegel"
+
+tell:
+  title: "Medien und ich"
+  task: "Erzähl, welche Medien du nutzt, was andere machen und was du davon hältst."
+  voice: malik
+  cues:
+    - { de: "Was nutzt du am meisten?", fr: "C'est … que j'utilise le plus." }
+    - { de: "Was machen andere in deiner Klasse?", fr: "Certains …, d'autres …" }
+    - { de: "Was fragst du dich?", fr: "Je me demande …" }
+  lines:
+    - { fr: "C'est mon téléphone que j'utilise le plus.", de: "Am meisten nutze ich mein Handy." }
+    - { fr: "Dans ma classe, certains lisent le journal, d'autres regardent des vidéos.", de: "In meiner Klasse lesen manche Zeitung, andere schauen Videos." }
+    - { fr: "Je vérifie les photos avant de les partager.", de: "Ich überprüfe Fotos, bevor ich sie teile." }
+    - { fr: "Je me demande ce que mes parents faisaient sans Internet !", de: "Ich frage mich, was meine Eltern ohne Internet gemacht haben!" }
+
+literal:
+  dialog:
+    - "Schau! Mein Video hat gewesen geteilt drei tausend Male!"
+    - "Es-ist du der hast gefilmt das?"
+    - "Ja, es-ist mein Kater Minou in der-Treppe rollenden."
+    - "Und du hast gelesen das was die Leute schreiben?"
+    - "Manche lieben, andere sagen dass das Video ist falsch."
+    - "Jeder hat seine Meinung. Aber überprüfe dein Wort von Durchgang!"
+    - "Warum? Es-ist „Minou“. Niemand nicht es weiß!"
+    - "Drei tausend Personen kennen den Namen von deinem Kater!"
+    - "Oh nein! Warte… mein Konto hat gewesen gehackt!"
+    - "Was-ist-es das hat gewesen veröffentlicht?"
+    - "Hundert Fotos von-einem Hund! Minou nicht mir wird-sprechen mehr nie."
+  story:
+    - "Einen Morgen, ein Foto ist veröffentlicht auf der Seite von-der Schule."
+    - "Man dort sieht ein Krokodil in dem Schwimmbad."
+    - "Das Foto ist geteilt von all der Welt."
+    - "Manche haben Angst, andere suchen ihr Trikot von Bad."
+    - "Ich mich frage das was sich passiert hier."
+    - "Frau Laurent geht zu dem Schwimmbad und überprüft die Quelle."
+    - "Das Krokodil ist in Plastik. Es hat gewesen vergessen von einem kleinen Jungen."
+    - "Den Abend, es-ist ein Foto von Frau Laurent auf dem Krokodil das ist geteilt!"
+  listening:
+    - "Guten-Tag zu allen! Wir haben gemacht eine Umfrage über die Medien."
+    - "Zwei hundert Schüler haben gewesen befragt."
+    - "Die meisten benutzen ihr Telefon mehr von zwei Stunden pro Tag."
+    - "Es sind die Videos die sind angeschaut das mehr oft."
+    - "Mehrere Schüler sagen dass-sie lesen noch eine Zeitung."
+    - "Keiner nicht überprüft immer die Quellen."
+    - "Freitag, ein Journalist uns wird-erklären wie man macht."
+  reading:
+    - "Das Zentrum Pompidou hat gewesen gebaut in den Jahren siebzig."
+    - "Die Architekten haben gesetzt die Rohre auf die Fassade, und nicht in das-Innere."
+    - "Die blauen sind für die-Luft, die grünen für das-Wasser."
+    - "Am Anfang, viele von Parisern waren schockiert."
+    - "Manche fanden dass dieses Museum modern ähnelte zu einer Fabrik."
+    - "Aber die Ausstellungen und die Bibliothek haben gewesen besucht von welchen Millionen von Leuten."
+    - "Vor einem Gemälde blau, Malik fragt zu Léa das was der Maler hat gewollt sagen."
+    - "Nichts. Du bist vor einer Tür, Malik!"

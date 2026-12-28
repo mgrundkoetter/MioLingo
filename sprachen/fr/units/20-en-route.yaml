@@ -1,0 +1,360 @@
+id: en-route
+title: "Unterwegs in Frankreich"
+subtitle: "Erzählen, womit du fährst, woher du kommst und was du unterwegs siehst"
+stage: 2
+schoolOnly: true
+picture:
+  fr: "Le pont du Gard"
+  de: "Der Pont du Gard bei Nîmes"
+  about: "Die Römer bauten die Brücke im 1. Jahrhundert für eine Wasserleitung nach Nîmes. Sie ist fast 49 Meter hoch und hat drei Reihen von Bögen übereinander. Seit 1985 gehört sie zum Welterbe."
+lessons:
+  - rule:
+      id: womit-fahren
+      title: "Womit? En train, à vélo"
+      text:
+        - "Sitzt du in etwas drin, steht *en*: *en train*, *en bus*, *en voiture*, *en avion*."
+        - "Sitzt du oben drauf oder gehst zu Fuß, steht *à*: *à vélo*, *à moto*, *à cheval*, *à pied*."
+      examples:
+        - { fr: "Je vais à Lyon en train.", de: "Ich fahre mit dem Zug nach Lyon." }
+        - { fr: "Elle rentre à vélo.", de: "Sie fährt mit dem Rad nach Hause." }
+        - { fr: "Nous visitons la ville à pied.", de: "Wir besichtigen die Stadt zu Fuß." }
+      note: "Mit *prendre* steht dagegen der Artikel: *Je prends le train.*"
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Im Zug sitzt man drin, auf dem Fahrrad obendrauf. Welches Wort passt zum Fahrrad?"
+      options:
+        - "„À“"
+        - "„En“"
+        - "„Pour“"
+    words:
+      - { id: un-avion, fr: "un avion", de: "ein Flugzeug" }
+      - { id: le-ferry, fr: "le ferry", de: "die Fähre" }
+      - { id: la-moto, fr: "la moto", de: "das Motorrad" }
+      - { id: le-trajet, fr: "le trajet", de: "die Fahrt, die Strecke" }
+      - { id: la-trottinette, fr: "la trottinette", de: "der Tretroller" }
+    sentences:
+      - { id: s01, fr: "Nous allons à Marseille en train.", de: "Wir fahren mit dem Zug nach Marseille.", alt: [ "On va à Marseille en train.", "Nous prenons le train pour Marseille.", "On prend le train pour Marseille." ], gap: [ "en", "avec", "sur" ], why: "Im Zug sitzt du drin, also *en*.", rule: womit-fahren }
+      - { id: s02, fr: "Malik rentre à vélo.", de: "Malik fährt mit dem Fahrrad nach Hause.", alt: [ "Malik rentre à la maison à vélo.", "Malik rentre chez lui à vélo." ], gap: [ "à", "avec", "dans" ], why: "Auf dem Fahrrad sitzt du obendrauf, also *à*.", rule: womit-fahren }
+      - { id: s03, fr: "Papi voyage en avion.", de: "Papi reist mit dem Flugzeug.", gap: [ "en", "à", "avec" ], why: "Im Flugzeug sitzt du drin, also *en*.", rule: womit-fahren }
+      - { id: s04, fr: "Le trajet dure trois heures.", de: "Die Fahrt dauert drei Stunden." }
+      - { id: s05, fr: "Tu viens à pied ?", de: "Kommst du zu Fuß?", alt: [ "Est-ce que tu viens à pied ?", "Viens-tu à pied ?" ], gap: [ "à", "avec", "sur" ], why: "„Zu Fuß“ heißt *à pied*.", rule: womit-fahren }
+      - { id: s06, fr: "Nous prenons le ferry pour la Corse.", de: "Wir nehmen die Fähre nach Korsika.", alt: [ "On prend le ferry pour la Corse." ] }
+  - rule:
+      id: venir-herkunft
+      title: "Woher? Je viens de Lyon"
+      text:
+        - "*Venir* heißt „kommen“: *je viens, tu viens, il vient, nous venons, vous venez, ils viennent*."
+        - "Woher jemand kommt, sagst du mit *de*: *de Lyon*, *de France*. Bei männlichen Ländern wird daraus *du*, in der Mehrzahl *des*: *du Canada*, *des Alpes*."
+      examples:
+        - { fr: "Je viens de Berlin.", de: "Ich komme aus Berlin." }
+        - { fr: "Elle vient du Canada.", de: "Sie kommt aus Kanada." }
+        - { fr: "Ils viennent des Pyrénées.", de: "Sie kommen aus den Pyrenäen." }
+      note: "Vor einem Vokal steht *d'*: *Nous venons d'Allemagne.*"
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Einmal steht „de“, einmal „du“. Woran liegt das?"
+      options:
+        - "„France“ ist weiblich, „Canada“ männlich."
+        - "Kanada ist weiter weg."
+        - "„France“ ist eine Stadt."
+    words:
+      - { id: lallemagne, fr: "l'Allemagne", de: "Deutschland" }
+      - { id: la-region, fr: "la région", de: "die Gegend" }
+      - { id: les-alpes, fr: "les Alpes", de: "die Alpen" }
+      - { id: le-touriste, fr: "le touriste", de: "der Tourist" }
+      - { id: le-sud, fr: "le sud", de: "der Süden" }
+    sentences:
+      - { id: s07, fr: "Cette touriste vient de France.", de: "Diese Touristin kommt aus Frankreich.", gap: [ "de", "du", "des" ], why: "*La France* ist weiblich, also bleibt es bei *de*.", rule: venir-herkunft }
+      - { id: s08, fr: "Mon voisin vient du Canada.", de: "Mein Nachbar kommt aus Kanada.", gap: [ "du", "de", "des" ], why: "*Le Canada* ist männlich, also *du*.", rule: venir-herkunft }
+      - { id: s09, fr: "Nous venons d'Allemagne.", de: "Wir kommen aus Deutschland.", alt: [ "On vient d'Allemagne." ], gap: [ "venons", "venez", "viennent" ], why: "Bei *nous* endet das Verb auf -ons.", rule: venir-herkunft }
+      - { id: s10, fr: "Ce fromage vient des Alpes.", de: "Dieser Käse kommt aus den Alpen.", gap: [ "des", "de", "du" ], why: "*Les Alpes* steht in der Mehrzahl, also *des*.", rule: venir-herkunft }
+      - { id: s11, fr: "Marseille est dans le sud de la France.", de: "Marseille liegt im Süden Frankreichs." }
+      - { id: s12, fr: "Quelle région est-ce que tu préfères ?", de: "Welche Gegend magst du lieber?", alt: [ "Tu préfères quelle région ?", "Quelle région tu préfères ?", "Quelle région préfères-tu ?" ] }
+  - rule:
+      id: mehrzahl-x
+      title: "Mehrzahl mit -x: les châteaux"
+      text:
+        - "Die meisten Wörter bekommen in der Mehrzahl ein -s. Wörter auf *-eau* bekommen ein -x: *le château*, *les châteaux*."
+        - "Aus *-al* wird *-aux*: *un animal*, *des animaux*."
+      examples:
+        - { fr: "un bateau, deux bateaux", de: "ein Boot, zwei Boote" }
+        - { fr: "un cheval, deux chevaux", de: "ein Pferd, zwei Pferde" }
+        - { fr: "un journal, des journaux", de: "eine Zeitung, Zeitungen" }
+      note: "Das -s und das -x hörst du nicht. Achte auf das Wort davor: *le château*, *les châteaux*."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Was passiert mit „château“ in der Mehrzahl?"
+      options:
+        - "Es bekommt ein „-x“."
+        - "Es bekommt ein „-s“."
+        - "Es bleibt gleich."
+    words:
+      - { id: le-chateau, fr: "le château", de: "das Schloss, die Burg" }
+      - { id: le-fleuve, fr: "le fleuve", de: "der Fluss" }
+      - { id: la-colline, fr: "la colline", de: "der Hügel" }
+      - { id: le-champ, fr: "le champ", de: "das Feld" }
+      - { id: le-paysage, fr: "le paysage", de: "die Landschaft" }
+    sentences:
+      - { id: s13, fr: "Il y a un château près du fleuve.", de: "In der Nähe des Flusses gibt es ein Schloss.", alt: [ "Près du fleuve, il y a un château." ] }
+      - { id: s14, fr: "Nous avons visité trois châteaux.", de: "Wir haben drei Schlösser besichtigt.", alt: [ "On a visité trois châteaux." ], gap: [ "châteaux", "château", "châteaus" ], why: "Wörter auf *-eau* bekommen in der Mehrzahl ein -x.", rule: mehrzahl-x }
+      - { id: s15, fr: "Les chevaux sont dans le champ.", de: "Die Pferde sind auf dem Feld.", gap: [ "chevaux", "cheval", "chevals" ], why: "Aus *-al* wird in der Mehrzahl *-aux*.", rule: mehrzahl-x }
+      - { id: s16, fr: "Ces animaux dorment sur la colline.", de: "Diese Tiere schlafen auf dem Hügel.", gap: [ "animaux", "animal", "animals" ], why: "Aus *-al* wird in der Mehrzahl *-aux*.", rule: mehrzahl-x }
+      - { id: s17, fr: "Quel beau paysage !", de: "Was für eine schöne Landschaft!", alt: [ "Quel joli paysage !" ] }
+      - { id: s18, fr: "Il y a beaucoup de bateaux sur le fleuve.", de: "Auf dem Fluss sind viele Boote.", alt: [ "Sur le fleuve, il y a beaucoup de bateaux." ], gap: [ "bateaux", "bateau", "bateaus" ], why: "Es sind viele, und *-eau* bekommt ein -x.", rule: mehrzahl-x }
+  - rule:
+      id: verben-a-de
+      title: "Anfangen zu, versuchen zu: à oder de"
+      text:
+        - "Nach manchen Verben steht vor der Grundform ein kleines Wort. *Commencer* (anfangen) und *apprendre* (lernen) stehen mit *à*: *Je commence à lire.*"
+        - "*Finir* (aufhören), *essayer* (versuchen) und *oublier* (vergessen) stehen mit *de*: *J'essaie de dormir.*"
+      examples:
+        - { fr: "J'apprends à nager.", de: "Ich lerne schwimmen." }
+        - { fr: "Elle a oublié de fermer la fenêtre.", de: "Sie hat vergessen, das Fenster zuzumachen." }
+        - { fr: "Nous essayons de comprendre.", de: "Wir versuchen zu verstehen." }
+      note: "Nach *vouloir*, *pouvoir*, *devoir* und *aimer* steht nichts dazwischen: *Je veux partir.*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Im Deutschen steht beide Male „zu“. Wie ist es im Französischen?"
+      options:
+        - "Je nach Verb steht „à“ oder „de“."
+        - "Es steht immer „à“."
+        - "Es steht nie ein Wort dazwischen."
+    words:
+      - { id: le-depart, fr: "le départ", de: "die Abfahrt" }
+      - { id: la-voie, fr: "la voie", de: "das Gleis" }
+      - { id: les-bagages, fr: "les bagages", de: "das Gepäck" }
+      - { id: le-conducteur, fr: "le conducteur", de: "der Fahrer" }
+      - { id: la-correspondance, fr: "la correspondance", de: "der Anschluss" }
+    sentences:
+      - { id: s19, fr: "Il commence à pleuvoir.", de: "Es fängt an zu regnen.", gap: [ "à", "en", "pour" ], why: "*Commencer* steht mit *à*.", rule: verben-a-de }
+      - { id: s20, fr: "J'ai oublié de prendre mes bagages.", de: "Ich habe vergessen, mein Gepäck mitzunehmen.", gap: [ "de", "à", "pour" ], why: "*Oublier* steht mit *de*.", rule: verben-a-de }
+      - { id: s21, fr: "Nous essayons de trouver la bonne voie.", de: "Wir versuchen, das richtige Gleis zu finden.", alt: [ "On essaie de trouver la bonne voie.", "On essaye de trouver la bonne voie." ], gap: [ "de", "à", "pour" ], why: "*Essayer* steht mit *de*.", rule: verben-a-de }
+      - { id: s22, fr: "Le conducteur attend, le départ est à neuf heures.", de: "Der Fahrer wartet, die Abfahrt ist um neun Uhr." }
+      - { id: s23, fr: "Mon frère apprend à conduire.", de: "Mein Bruder lernt Auto fahren.", gap: [ "à", "de", "pour" ], why: "*Apprendre* steht mit *à*.", rule: verben-a-de }
+      - { id: s24, fr: "Nous avons une correspondance à Lyon.", de: "Wir haben in Lyon einen Anschluss.", alt: [ "On a une correspondance à Lyon.", "À Lyon, nous avons une correspondance." ] }
+  - rule:
+      id: quand-immer
+      title: "Immer wenn: quand il pleut"
+      text:
+        - "*Quand* kennst du als „wann“. Vor einem ganzen Satz heißt es „wenn“: *Quand il pleut, je prends le bus.*"
+        - "Das Verb bleibt dabei hinter der Person und wandert nicht ans Ende. Auch im anderen Teil kommt zuerst die Person: *je prends*, anders als „nehme ich“."
+      examples:
+        - { fr: "Quand il fait beau, je viens à vélo.", de: "Wenn es schön ist, komme ich mit dem Rad." }
+        - { fr: "Je lis quand je suis dans le train.", de: "Ich lese, wenn ich im Zug bin." }
+        - { fr: "Quand le bus arrive, nous montons.", de: "Wenn der Bus kommt, steigen wir ein." }
+      note: "Den Grund nennst du mit *parce que* (weil). Auch dort bleibt das Verb vorn: *Je prends le bus parce qu'il pleut.*"
+    discover:
+      sentences: [ s25, s27 ]
+      q: "Wo steht das Verb nach „quand“?"
+      options:
+        - "Gleich hinter „il“"
+        - "Am Ende des Satzes"
+        - "Vor „il“"
+    words:
+      - { id: la-route, fr: "la route", de: "die Landstraße" }
+      - { id: un-embouteillage, fr: "un embouteillage", de: "ein Stau" }
+      - { id: le-passager, fr: "le passager", de: "der Fahrgast" }
+      - { id: le-feu-rouge, fr: "le feu rouge", de: "die rote Ampel" }
+      - { id: la-panne, fr: "la panne", de: "die Panne" }
+    sentences:
+      - { id: s25, fr: "Quand il pleut, je prends le bus.", de: "Wenn es regnet, nehme ich den Bus.", alt: [ "Je prends le bus quand il pleut." ], gap: [ "Quand", "Où", "Comment" ], why: "„Wenn“ heißt hier *quand*.", rule: quand-immer }
+      - { id: s26, fr: "Le bus attend au feu rouge.", de: "Der Bus wartet an der roten Ampel." }
+      - { id: s27, fr: "Quand il fait beau, nous allons à l'école à vélo.", de: "Wenn es schön ist, fahren wir mit dem Fahrrad zur Schule.", alt: [ "Nous allons à l'école à vélo quand il fait beau.", "Quand il fait beau, on va à l'école à vélo.", "On va à l'école à vélo quand il fait beau." ] }
+      - { id: s28, fr: "Papi chante quand il y a un embouteillage.", de: "Papi singt, wenn Stau ist.", alt: [ "Quand il y a un embouteillage, Papi chante." ], gap: [ "quand", "où", "comment" ], why: "„Wenn“ heißt hier *quand*.", rule: quand-immer }
+      - { id: s29, fr: "Quand le train arrive, les passagers prennent leurs bagages.", de: "Wenn der Zug kommt, nehmen die Fahrgäste ihr Gepäck.", alt: [ "Les passagers prennent leurs bagages quand le train arrive." ], gap: [ "arrive", "arriver", "arrivent" ], why: "Nach *quand* steht das Verb wie immer: *le train arrive*.", rule: quand-immer }
+      - { id: s30, fr: "Nous avons eu une panne sur la route.", de: "Wir hatten auf der Landstraße eine Panne.", alt: [ "On a eu une panne sur la route.", "Sur la route, nous avons eu une panne." ] }
+
+dialog:
+  title: "Am Bahnhof in Lyon"
+  setting: "Du willst mit Malik zum Pont du Gard. Ihr steht im Bahnhof und seid noch nicht ganz wach."
+  partner: malik
+  turns:
+    - fr: "Salut ! On va au pont du Gard en train ou en bus ?"
+      de: "Hallo! Fahren wir mit dem Zug oder mit dem Bus zum Pont du Gard?"
+    - options:
+        - "En train, c'est plus rapide."
+        - "Sur train, c'est plus rapide."
+        - "En train, c'est plus sucré."
+      de: "Mit dem Zug, das ist schneller."
+      why: "Im Zug sitzt du drin, also *en train*."
+    - fr: "D'accord. Mais quand je voyage, j'ai toujours faim !"
+      de: "In Ordnung. Aber wenn ich reise, habe ich immer Hunger!"
+    - options:
+        - "Moi, j'ai oublié d'acheter des sandwichs."
+        - "Moi, j'ai oublié à acheter des sandwichs."
+        - "Moi, j'ai oublié d'acheté des sandwichs."
+      de: "Ich habe vergessen, Sandwiches zu kaufen."
+      why: "*Oublier* steht mit *de* und der Grundform."
+    - fr: "Ce n'est pas grave. Regarde ce groupe ! Ils viennent d'où ?"
+      de: "Das ist nicht schlimm. Schau mal, die Gruppe da! Woher kommen die?"
+    - options:
+        - "Ils viennent du Canada."
+        - "Ils viennent de Canada."
+        - "Ils vient du Canada."
+      de: "Sie kommen aus Kanada."
+      why: "*Le Canada* ist männlich, also *du Canada*."
+    - fr: "Ah oui, ils ont le drapeau. Et leurs bagages sont énormes !"
+      de: "Ach ja, sie haben die Flagge dabei. Und ihr Gepäck ist riesig!"
+    - options:
+        - "Ils ont visité beaucoup de châteaux."
+        - "Ils ont visité beaucoup de château."
+        - "Ils ont visité beaucoup des châteaus."
+      de: "Sie haben viele Schlösser besichtigt."
+      why: "Wörter auf *-eau* bekommen in der Mehrzahl ein -x."
+    - fr: "Et beaucoup de magasins ! Quelle heure est-il ? Notre train part quand ?"
+      de: "Und viele Geschäfte! Wie spät ist es? Wann fährt unser Zug?"
+    - options:
+        - "À dix heures, voie deux."
+        - "À dix ans, voie deux."
+        - "À dix heures, vélo deux."
+      de: "Um zehn Uhr, Gleis zwei."
+      why: "Die Uhrzeit nennst du mit *heures*, das Gleis heißt *voie*."
+    - fr: "Il est dix heures cinq. Bon, alors on prend le bus !"
+      de: "Es ist fünf nach zehn. Gut, dann nehmen wir den Bus!"
+
+story:
+  title: "Papi va à la mer"
+  lines:
+    - { fr: "Papi veut aller à Marseille en voiture.", de: "Papi will mit dem Auto nach Marseille fahren." }
+    - { fr: "Sur la route, il y a un grand embouteillage.", de: "Auf der Landstraße ist ein großer Stau." }
+    - { fr: "Quand je ne bouge pas, j'ai faim !", de: "Wenn ich nicht vorankomme, habe ich Hunger!", voice: henri }
+    - { fr: "Il commence à manger son fromage.", de: "Er fängt an, seinen Käse zu essen." }
+    - { fr: "Un homme à vélo le regarde et rit.", de: "Ein Mann auf dem Fahrrad schaut ihn an und lacht." }
+    - { fr: "Je viens de Lille, monsieur, et je vais à la mer à vélo !", de: "Ich komme aus Lille, mein Herr, und fahre mit dem Rad ans Meer!", voice: malik }
+    - { fr: "Le soir, Papi arrive à Marseille.", de: "Am Abend kommt Papi in Marseille an." }
+    - { fr: "L'homme à vélo est déjà sur la plage et mange une glace.", de: "Der Mann mit dem Fahrrad ist schon am Strand und isst ein Eis." }
+  questions:
+    - q: "Warum kommt Papi nicht voran?"
+      options:
+        - "Es ist Stau."
+        - "Sein Auto ist kaputt."
+        - "Er hat sich verfahren."
+    - q: "Woher kommt der Mann mit dem Fahrrad?"
+      options:
+        - "Aus Lille"
+        - "Aus Marseille"
+        - "Aus Lyon"
+    - q: "Wer ist zuerst am Meer?"
+      options:
+        - "Der Mann mit dem Fahrrad"
+        - "Papi"
+        - "Beide gleichzeitig"
+
+listening:
+  title: "Das Frankreich-Quiz"
+  setting: "Im Radio kann man eine Reise gewinnen. Ein Hörer ist am Telefon."
+  lines:
+    - { fr: "Bonjour et bienvenue à notre grand quiz sur la France !", de: "Guten Tag und willkommen zu unserem großen Frankreich-Quiz!", voice: laurent }
+    - { fr: "Première question : quel fleuve traverse Paris ?", de: "Erste Frage: Welcher Fluss fließt durch Paris?", voice: laurent }
+    - { fr: "C'est la Seine ! Elle finit dans la Manche.", de: "Das ist die Seine! Sie mündet in den Ärmelkanal.", voice: henri }
+    - { fr: "Bravo ! Et le mont Blanc, il est dans quelle région ?", de: "Bravo! Und in welcher Gegend liegt der Mont Blanc?", voice: laurent }
+    - { fr: "Facile, dans les Alpes ! Je viens des Alpes !", de: "Leicht, in den Alpen! Ich komme aus den Alpen!", voice: henri }
+    - { fr: "Parfait ! Vous avez gagné un voyage à Marseille, en train.", de: "Perfekt! Sie haben eine Zugreise nach Marseille gewonnen.", voice: laurent }
+    - { fr: "Oh, merci ! Mais maintenant, j'habite à Marseille !", de: "Oh, danke! Aber inzwischen wohne ich in Marseille!", voice: henri }
+  gist:
+    q: "Was hörst du?"
+    options:
+      - "Ein Quiz im Radio"
+      - "Eine Durchsage am Bahnhof"
+      - "Den Verkehrsfunk"
+  details:
+    - q: "Wo mündet die Seine?"
+      options:
+        - "Im Ärmelkanal"
+        - "Im Mittelmeer"
+        - "In einem See"
+    - q: "Wo liegt der Mont Blanc?"
+      options:
+        - "In den Alpen"
+        - "In den Pyrenäen"
+        - "Auf Korsika"
+    - q: "Was ist an dem Gewinn komisch?"
+      options:
+        - "Der Gewinner wohnt schon in Marseille."
+        - "Der Gewinner fährt nie Zug."
+        - "Der Gewinner mag das Meer nicht."
+  points:
+    - "Im Radio läuft ein Quiz über Frankreich."
+    - "Die Seine fließt durch Paris und mündet in den Ärmelkanal."
+    - "Der Mont Blanc liegt in den Alpen."
+    - "Der Hörer gewinnt eine Zugreise nach Marseille."
+    - "Er wohnt aber schon dort."
+
+reading:
+  title: "Sous le pont du Gard"
+  words:
+    - { id: un-aqueduc, fr: "un aqueduc", de: "ein Aquädukt" }
+    - { id: le-romain, fr: "le Romain", de: "der Römer" }
+    - { id: une-arche, fr: "une arche", de: "ein Brückenbogen" }
+    - { id: le-metre, fr: "le mètre", de: "der Meter" }
+    - { id: le-kayak, fr: "le kayak", de: "das Kajak" }
+    - { id: la-pagaie, fr: "la pagaie", de: "das Paddel" }
+    - { id: ramer, fr: "ramer", de: "rudern, paddeln" }
+    - { id: la-rive, fr: "la rive", de: "das Ufer" }
+    - { id: la-chaleur, fr: "la chaleur", de: "die Hitze" }
+    - { id: sec, fr: "sec", de: "trocken" }
+  lines:
+    - { fr: "Quand il fait beau, les touristes viennent au pont du Gard.", de: "Wenn das Wetter schön ist, kommen die Touristen zum Pont du Gard." }
+    - { fr: "Ce vieil aqueduc fait presque cinquante mètres de haut.", de: "Dieses alte Aquädukt ist fast fünfzig Meter hoch." }
+    - { fr: "Les Romains ont construit ce pont pour la ville de Nîmes.", de: "Die Römer haben diese Brücke für die Stadt Nîmes gebaut." }
+    - { fr: "Malik et Léa ont loué un kayak rouge.", de: "Malik und Léa haben ein rotes Kajak gemietet." }
+    - { fr: "Malik rame et regarde les arches, mais pas la rive.", de: "Malik paddelt und schaut die Bögen an, aber nicht das Ufer." }
+    - { fr: "Attention, Malik ! Tu as perdu ta pagaie !", de: "Pass auf, Malik! Du hast dein Paddel verloren!", voice: lea }
+    - { fr: "Je vais la chercher. Avec cette chaleur, j'aime bien nager !", de: "Ich hole es. Bei dieser Hitze schwimme ich gern!", voice: malik }
+    - { fr: "Dix minutes plus tard, Léa est encore sèche, mais Malik non.", de: "Zehn Minuten später ist Léa noch trocken, Malik aber nicht." }
+  questions:
+    - q: "Für welche Stadt bauten die Römer die Brücke?"
+      options:
+        - "Für Nîmes"
+        - "Für Marseille"
+        - "Für Lyon"
+    - q: "Was haben Malik und Léa gemietet?"
+      options:
+        - "Ein Kajak"
+        - "Zwei Fahrräder"
+        - "Ein Auto"
+    - q: "Was verliert Malik?"
+      options:
+        - "Sein Paddel"
+        - "Seinen Hut"
+        - "Sein Handy"
+
+literal:
+  dialog:
+    - "Hallo! Man geht zur Brücke vom Gard in Zug oder in Bus?"
+    - "In Zug, es-ist mehr schnell."
+    - "Einverstanden. Aber wenn ich reise, ich-habe immer Hunger!"
+    - "Ich, ich-habe vergessen zu-kaufen welche Sandwiches."
+    - "Das nicht-ist (nicht) schlimm. Schau diese Gruppe! Sie kommen von-wo?"
+    - "Sie kommen vom Kanada."
+    - "Ach ja, sie haben die Flagge. Und ihre Gepäckstücke sind riesig!"
+    - "Sie haben besichtigt viel von Schlössern."
+    - "Und viel von Geschäften! Welche Stunde ist-es? Unser Zug fährt-ab wann?"
+    - "Um zehn Stunden, Gleis zwei."
+    - "Es ist zehn Stunden fünf. Gut, also man nimmt den Bus!"
+  story:
+    - "Papi will gehen nach Marseille in Auto."
+    - "Auf der Landstraße, es dort hat einen großen Stau."
+    - "Wenn ich nicht bewege (nicht), ich-habe Hunger!"
+    - "Er beginnt zu essen seinen Käse."
+    - "Ein Mann auf Fahrrad ihn anschaut und lacht."
+    - "Ich komme von Lille, Herr, und ich gehe zu dem Meer auf Fahrrad!"
+    - "Den Abend, Papi kommt-an in Marseille."
+    - "Der-Mann auf Fahrrad ist schon auf dem Strand und isst ein Eis."
+  listening:
+    - "Guten-Tag und willkommen zu unserem großen Quiz über das Frankreich!"
+    - "Erste Frage: welcher Fluss durchquert Paris?"
+    - "Es-ist die Seine! Sie endet in dem Ärmelkanal."
+    - "Bravo! Und der Berg Weiß, er ist in welcher Gegend?"
+    - "Leicht, in den Alpen! Ich komme von-den Alpen!"
+    - "Perfekt! Sie haben gewonnen eine Reise nach Marseille, in Zug."
+    - "Oh, danke! Aber jetzt, ich-wohne in Marseille!"
+  reading:
+    - "Wenn es macht schön, die Touristen kommen zur Brücke vom Gard."
+    - "Dieses alte Aquädukt macht fast fünfzig Meter von hoch."
+    - "Die Römer haben gebaut diese Brücke für die Stadt von Nîmes."
+    - "Malik und Léa haben gemietet ein Kajak rot."
+    - "Malik rudert und anschaut die Bögen, aber nicht das Ufer."
+    - "Achtung, Malik! Du hast verloren dein Paddel!"
+    - "Ich gehe es suchen. Mit dieser Hitze, ich-mag gut schwimmen!"
+    - "Zehn Minuten mehr spät, Léa ist noch trocken, aber Malik nein."

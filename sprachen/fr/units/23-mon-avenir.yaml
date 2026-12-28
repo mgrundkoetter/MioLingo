@@ -1,0 +1,374 @@
+id: mon-avenir
+title: "Beruf und Bewerbung"
+subtitle: "Über Pläne und verpasste Chancen reden und dich um ein Praktikum bewerben"
+stage: 4
+schoolOnly: true
+picture:
+  fr: "Le centre spatial de Kourou"
+  de: "Der Weltraumbahnhof in Kourou"
+  about: "In Französisch-Guayana, nahe am Äquator, steht Europas Weltraumbahnhof. Dort gibt die Drehung der Erde den Raketen zusätzlichen Schwung. Im Juli 2024 startete hier zum ersten Mal die Ariane 6."
+lessons:
+  - rule:
+      id: participe-present
+      title: "Jemand, der … spricht: parlant"
+      text:
+        - "Die Form auf *-ant* kennst du aus *en marchant*. Ohne *en* ersetzt sie *qui* und ein Verb: *une fille parlant trois langues*, ein Mädchen, das drei Sprachen spricht."
+        - "Vorn im Satz nennt sie einen Grund: *Habitant loin, je prends le train.* Da ich weit weg wohne, nehme ich den Zug. Sie ändert sich nie."
+      examples:
+        - { fr: "un homme portant un casque", de: "ein Mann, der einen Helm trägt" }
+        - { fr: "Étant malade, elle reste au lit.", de: "Da sie krank ist, bleibt sie im Bett." }
+        - { fr: "N'ayant pas le temps, il est parti.", de: "Da er keine Zeit hatte, ist er gegangen." }
+      note: "Unregelmäßig sind *étant* (être), *ayant* (avoir) und *sachant* (savoir). Im Unterricht heißt die Form *participe présent*. Du liest sie vor allem in Anzeigen und Zeitungen."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Wofür stehen „parlant“ und „demandant“ hier?"
+      options:
+        - "Für „der … spricht“ und „die … verlangt“"
+        - "Für „beim Sprechen“ und „beim Verlangen“"
+        - "Für „gesprochen“ und „verlangt“"
+    words:
+      - { id: le-candidat, fr: "le candidat", de: "der Bewerber" }
+      - { id: une-annonce, fr: "une annonce", de: "eine Anzeige" }
+      - { id: la-competence, fr: "la compétence", de: "die Fähigkeit" }
+      - { id: le-salaire, fr: "le salaire", de: "das Gehalt" }
+      - { id: motive, fr: "motivé", de: "motiviert" }
+    sentences:
+      - { id: s01, fr: "Nous cherchons un candidat parlant anglais.", de: "Wir suchen einen Bewerber, der Englisch spricht.", alt: [ "On cherche un candidat parlant anglais.", "Nous cherchons un candidat qui parle anglais.", "On cherche un candidat qui parle anglais." ], gap: [ "parlant", "parler", "parlé" ], why: "Die Form ersetzt *qui parle*, also *parlant*.", rule: participe-present }
+      - { id: s02, fr: "C'est une annonce demandant beaucoup de compétences.", de: "Das ist eine Anzeige, die viele Fähigkeiten verlangt.", alt: [ "C'est une annonce qui demande beaucoup de compétences." ], gap: [ "demandant", "demander", "demandé" ], why: "Die Form ersetzt *qui demande*, also *demandant*.", rule: participe-present }
+      - { id: s03, fr: "Étant malade, je ne peux pas venir.", de: "Da ich krank bin, kann ich nicht kommen.", alt: [ "Comme je suis malade, je ne peux pas venir." ], gap: [ "Étant", "Être", "Été" ], why: "„Da ich … bin“ heißt *étant*.", rule: participe-present }
+      - { id: s04, fr: "Quel est le salaire ?", de: "Wie hoch ist das Gehalt?", alt: [ "C'est quoi, le salaire ?" ] }
+      - { id: s05, fr: "Ne connaissant personne, il a téléphoné à Léa.", de: "Da er niemanden kannte, hat er Léa angerufen.", alt: [ "Comme il ne connaissait personne, il a téléphoné à Léa.", "Ne connaissant personne, il a appelé Léa." ], gap: [ "connaissant", "connaître", "connu" ], why: "*Nous connaissons* wird zu *connaissant*.", rule: participe-present }
+      - { id: s06, fr: "Elle est motivée et curieuse.", de: "Sie ist motiviert und neugierig." }
+  - rule:
+      id: apres-avoir
+      title: "Nachdem ich gegessen habe: après avoir mangé"
+      text:
+        - "„Bevor“ kennst du als *avant de*. „Nachdem“ heißt *après*, dann folgen *avoir* oder *être* und das Partizip: *après avoir mangé*."
+        - "Das passt nur, wenn dieselbe Person beides tut. Bei *être* richtet sich das Partizip nach ihr: *Après être rentrée, elle a dormi.*"
+      examples:
+        - { fr: "Après avoir fini, nous sommes sortis.", de: "Nachdem wir fertig waren, sind wir rausgegangen." }
+        - { fr: "Après être arrivé, il a téléphoné.", de: "Nachdem er angekommen war, hat er telefoniert." }
+        - { fr: "Avant de signer, lis la lettre !", de: "Lies den Brief, bevor du unterschreibst!" }
+      note: "Bei Verben mit „sich“ steht das kleine Wort vor *être*: *après m'être levé*, nachdem ich aufgestanden bin."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Was passiert hier zuerst?"
+      options:
+        - "Das, was nach „après“ steht"
+        - "Das, was nach dem Komma steht"
+        - "Beides gleichzeitig"
+    words:
+      - { id: les-etudes, fr: "les études", de: "das Studium" }
+      - { id: le-diplome, fr: "le diplôme", de: "der Abschluss" }
+      - { id: une-entreprise, fr: "une entreprise", de: "eine Firma" }
+      - { id: une-formation, fr: "une formation", de: "eine Ausbildung" }
+      - { id: le-bac, fr: "le bac", de: "das Abitur" }
+    sentences:
+      - { id: s07, fr: "Après avoir passé le bac, elle fera des études.", de: "Nachdem sie das Abitur gemacht hat, wird sie studieren.", alt: [ "Elle fera des études après avoir passé le bac.", "Après avoir passé son bac, elle fera des études." ], gap: [ "avoir", "être", "avant" ], why: "*Passer le bac* steht mit *avoir*.", rule: apres-avoir }
+      - { id: s08, fr: "Après être rentré, il a lu l'annonce.", de: "Nachdem er nach Hause gekommen war, hat er die Anzeige gelesen.", alt: [ "Il a lu l'annonce après être rentré." ], gap: [ "être", "avoir", "est" ], why: "*Rentrer* steht mit *être*, und nach *après* kommt die Grundform.", rule: apres-avoir }
+      - { id: s09, fr: "Après avoir travaillé un an, je voyagerai.", de: "Nachdem ich ein Jahr gearbeitet habe, werde ich reisen.", alt: [ "Je voyagerai après avoir travaillé un an.", "Après avoir travaillé pendant un an, je voyagerai." ], gap: [ "travaillé", "travailler", "travaillant" ], why: "Nach *après avoir* steht das Partizip.", rule: apres-avoir }
+      - { id: s10, fr: "Cette entreprise cherche des jeunes.", de: "Diese Firma sucht junge Leute." }
+      - { id: s11, fr: "Avant de commencer, posez vos questions.", de: "Stellen Sie Ihre Fragen, bevor Sie anfangen.", alt: [ "Posez vos questions avant de commencer." ] }
+      - { id: s12, fr: "Ma formation dure trois ans.", de: "Meine Ausbildung dauert drei Jahre." }
+  - rule:
+      id: conditionnel-passe
+      title: "Ich hätte gern: j'aurais aimé"
+      text:
+        - "Was jemand getan hätte, sagst du mit *j'aurais* oder *je serais* und dem Partizip: *j'aurais choisi*, ich hätte gewählt."
+        - "Es ist also anders gekommen: *J'aurais aimé être acteur.* Ich wäre gern Schauspieler geworden."
+      examples:
+        - { fr: "Elle serait venue.", de: "Sie wäre gekommen." }
+        - { fr: "Nous aurions préféré rester.", de: "Wir wären lieber geblieben." }
+        - { fr: "Tu aurais pu m'aider !", de: "Du hättest mir helfen können!" }
+      note: "*Tu aurais dû* heißt „du hättest sollen“, *tu aurais pu* „du hättest können“. Im Unterricht heißt die Form *conditionnel passé*."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Ist es so gekommen, wie es hier steht?"
+      options:
+        - "Nein, es blieb bei der Idee."
+        - "Ja, vor langer Zeit."
+        - "Ja, gerade eben."
+    words:
+      - { id: un-ingenieur, fr: "un ingénieur", de: "ein Ingenieur" }
+      - { id: le-pilote, fr: "le pilote", de: "der Pilot" }
+      - { id: le-regret, fr: "le regret", de: "das Bedauern" }
+      - { id: renoncer-a, fr: "renoncer à", de: "verzichten auf" }
+      - { id: un-entretien, fr: "un entretien", de: "ein Vorstellungsgespräch" }
+    sentences:
+      - { id: s13, fr: "J'aurais aimé devenir pilote.", de: "Ich wäre gern Pilot geworden.", alt: [ "J'aurais bien aimé devenir pilote.", "J'aurais aimé être pilote." ], gap: [ "J'aurais", "J'aurai", "J'ai" ], why: "„Hätte“ oder „wäre“ heißt hier *j'aurais*.", rule: conditionnel-passe }
+      - { id: s14, fr: "Elle aurait choisi un autre métier.", de: "Sie hätte einen anderen Beruf gewählt.", gap: [ "aurait", "serait", "aurais" ], why: "*Choisir* steht mit *avoir*, bei *elle* also *aurait*.", rule: conditionnel-passe }
+      - { id: s15, fr: "Tu aurais dû préparer ton entretien.", de: "Du hättest dein Vorstellungsgespräch vorbereiten sollen.", gap: [ "dû", "devoir", "dois" ], why: "Nach *aurais* steht das Partizip von *devoir*, also *dû*.", rule: conditionnel-passe }
+      - { id: s16, fr: "Ils seraient venus plus tôt.", de: "Sie wären früher gekommen.", alt: [ "Elles seraient venues plus tôt." ], gap: [ "seraient", "auraient", "seront" ], why: "*Venir* steht mit *être*, also *seraient*.", rule: conditionnel-passe }
+      - { id: s17, fr: "Mon père a renoncé à ce travail.", de: "Mein Vater hat auf diese Arbeit verzichtet." }
+      - { id: s18, fr: "Je n'ai pas de regrets.", de: "Ich bereue nichts.", alt: [ "J'ai pas de regrets.", "Je ne regrette rien." ] }
+  - rule:
+      id: si-plus-que-parfait
+      title: "Wenn ich das gewusst hätte: si j'avais su"
+      text:
+        - "Was nicht mehr zu ändern ist, steht nach *si* mit *j'avais* oder *j'étais* und dem Partizip: *si j'avais su*, wenn ich das gewusst hätte."
+        - "Die Folge steht mit *j'aurais* oder *je serais*: *Si j'avais su, je serais resté.*"
+      examples:
+        - { fr: "Si tu m'avais appelé, je serais venu.", de: "Wenn du mich angerufen hättest, wäre ich gekommen." }
+        - { fr: "S'il avait travaillé, il aurait réussi.", de: "Wenn er gearbeitet hätte, hätte er es geschafft." }
+        - { fr: "Nous aurions gagné si Léa avait joué.", de: "Wir hätten gewonnen, wenn Léa gespielt hätte." }
+      note: "Das Deutsche sagt zweimal „hätte“. Nach *si* steht trotzdem nie *aurais* oder *serais*."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Was steht direkt im Teil mit „si“?"
+      options:
+        - "„Avais“ oder „avait“ und das Partizip"
+        - "„Aurais“ oder „aurait“ und das Partizip"
+        - "Die Gegenwart"
+    words:
+      - { id: la-candidature, fr: "la candidature", de: "die Bewerbung" }
+      - { id: refuser, fr: "refuser", de: "ablehnen" }
+      - { id: accepter, fr: "accepter", de: "annehmen, zusagen" }
+      - { id: le-chomage, fr: "le chômage", de: "die Arbeitslosigkeit" }
+      - { id: le-patron, fr: "le patron", de: "der Chef" }
+    sentences:
+      - { id: s19, fr: "Si j'avais su, je serais venu.", de: "Wenn ich das gewusst hätte, wäre ich gekommen.", alt: [ "Si j'avais su, je serais venue.", "Je serais venu si j'avais su.", "Je serais venue si j'avais su." ], gap: [ "j'avais", "j'aurais", "j'ai" ], why: "Nach *si* steht *avais*, nie *aurais*.", rule: si-plus-que-parfait }
+      - { id: s20, fr: "Si elle avait envoyé sa candidature, le patron aurait répondu.", de: "Wenn sie ihre Bewerbung geschickt hätte, hätte der Chef geantwortet.", alt: [ "Le patron aurait répondu si elle avait envoyé sa candidature." ], gap: [ "avait", "aurait", "a" ], why: "Nach *si* steht *avait*, nie *aurait*.", rule: si-plus-que-parfait }
+      - { id: s21, fr: "S'il avait refusé, j'aurais compris.", de: "Wenn er abgelehnt hätte, hätte ich es verstanden.", alt: [ "J'aurais compris s'il avait refusé.", "S'il avait refusé, je l'aurais compris.", "Je l'aurais compris s'il avait refusé." ], gap: [ "j'aurais", "j'avais", "j'aurai" ], why: "Die Folge steht mit *aurais*.", rule: si-plus-que-parfait }
+      - { id: s22, fr: "Nous serions partis si tu avais téléphoné.", de: "Wir wären losgefahren, wenn du angerufen hättest.", alt: [ "Nous serions parties si tu avais téléphoné.", "Si tu avais téléphoné, nous serions partis.", "Si tu avais téléphoné, nous serions parties.", "On serait partis si tu avais téléphoné.", "Nous serions partis si tu avais appelé." ], gap: [ "avais", "aurais", "as" ], why: "Nach *si* steht *avais*, nie *aurais*.", rule: si-plus-que-parfait }
+      - { id: s23, fr: "Le patron a accepté.", de: "Der Chef hat zugesagt." }
+      - { id: s24, fr: "Dans cette région, le chômage est élevé.", de: "In dieser Gegend ist die Arbeitslosigkeit hoch.", alt: [ "Le chômage est élevé dans cette région." ] }
+  - rule:
+      id: brief-formell
+      title: "Ein höflicher Brief"
+      text:
+        - "Einen offiziellen Brief beginnst du mit *Madame, Monsieur,* und schreibst immer *vous*. *Cher* und *chère* passen nur bei Leuten, die du kennst."
+        - "Am Ende steht ein ganzer Satz: *Veuillez agréer, Madame, Monsieur, mes salutations distinguées.* Das entspricht „Mit freundlichen Grüßen“."
+      examples:
+        - { fr: "Je vous écris au sujet du stage.", de: "Ich schreibe Ihnen wegen des Praktikums." }
+        - { fr: "Je souhaiterais poser ma candidature.", de: "Ich möchte mich gern bewerben." }
+        - { fr: "Veuillez trouver ci-joint une photo.", de: "Anbei finden Sie ein Foto." }
+      note: "In einer E-Mail reicht am Ende *Cordialement*. *Veuillez* ist die höfliche Aufforderung von *vouloir*."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Kennt die Person, die das schreibt, ihren Empfänger gut?"
+      options:
+        - "Nein, sie schreibt sehr höflich an Fremde."
+        - "Ja, sie schreibt an einen Freund."
+        - "Ja, sie schreibt an ihre Eltern."
+    words:
+      - { id: le-cv, fr: "le CV", de: "der Lebenslauf" }
+      - { id: ci-joint, fr: "ci-joint", de: "anbei" }
+      - { id: au-sujet-de, fr: "au sujet de", de: "wegen, bezüglich" }
+      - { id: cordialement, fr: "cordialement", de: "mit freundlichen Grüßen" }
+      - { id: une-experience, fr: "une expérience", de: "eine Erfahrung" }
+    sentences:
+      - { id: s25, fr: "Je vous écris au sujet de votre annonce.", de: "Ich schreibe Ihnen wegen Ihrer Anzeige.", gap: [ "votre", "ta", "vos" ], why: "Im offiziellen Brief steht *vous*, und *annonce* ist Einzahl.", rule: brief-formell }
+      - { id: s26, fr: "Veuillez trouver ci-joint mon CV.", de: "Anbei finden Sie meinen Lebenslauf.", alt: [ "Vous trouverez ci-joint mon CV.", "Veuillez trouver mon CV ci-joint.", "Vous trouverez mon CV ci-joint." ], gap: [ "Veuillez", "Voulez", "Voudrez" ], why: "Die höfliche Aufforderung heißt *veuillez*.", rule: brief-formell }
+      - { id: s27, fr: "Je souhaiterais faire un stage chez vous.", de: "Ich würde gern ein Praktikum bei Ihnen machen.", alt: [ "J'aimerais faire un stage chez vous.", "Je voudrais faire un stage chez vous." ], gap: [ "vous", "toi", "te" ], why: "Im offiziellen Brief heißt es immer *vous*.", rule: brief-formell }
+      - { id: s28, fr: "J'ai déjà un peu d'expérience.", de: "Ich habe schon etwas Erfahrung." }
+      - { id: s29, fr: "Pourriez-vous me répondre avant vendredi ?", de: "Könnten Sie mir vor Freitag antworten?", alt: [ "Est-ce que vous pourriez me répondre avant vendredi ?", "Vous pourriez me répondre avant vendredi ?" ] }
+      - { id: s30, fr: "Je vous remercie d'avance.", de: "Ich danke Ihnen im Voraus.", alt: [ "Merci d'avance." ] }
+
+dialog:
+  title: "Papi spielt den Chef"
+  setting: "Morgen hast du ein Gespräch für ein Praktikum im Weltraumzentrum. Papi Henri übt mit dir und setzt sich dafür eine Krawatte auf den Kopf."
+  partner: henri
+  turns:
+    - fr: "Bonjour ! Je suis le patron. Asseyez-vous et souriez !"
+      de: "Guten Tag! Ich bin der Chef. Setzen Sie sich und lächeln Sie!"
+    - options:
+        - "Bonjour, monsieur. Je vous ai écrit au sujet du stage."
+        - "Salut, toi. Je t'ai écrit au sujet du stage."
+        - "Bonjour, monsieur. Je vous ai écrire au sujet du stage."
+      de: "Guten Tag. Ich habe Ihnen wegen des Praktikums geschrieben."
+      why: "Mit dem Chef sprichst du höflich, und nach *ai* steht das Partizip."
+    - fr: "Ah oui. Nous cherchons un jeune aimant les fusées. Et vous ?"
+      de: "Ach ja. Wir suchen einen jungen Menschen, der Raketen liebt. Und Sie?"
+    - options:
+        - "Je les adore ! Après avoir passé le bac, j'aimerais travailler dans l'espace."
+        - "Je les adore ! Après être passé le bac, j'aimerais travailler dans l'espace."
+        - "Je les adore ! Après passer le bac, j'aimerais travailler dans l'espace."
+      de: "Ich liebe sie! Nach dem Abitur würde ich gern im Weltraum arbeiten."
+      why: "„Nachdem“ heißt hier *après avoir* mit dem Partizip."
+    - fr: "Très bien ! Et pourquoi êtes-vous en retard ?"
+      de: "Sehr gut! Und warum kommen Sie zu spät?"
+    - options:
+        - "Si le bus n'avait pas eu de panne, j'aurais été à l'heure."
+        - "Si le bus n'aurait pas eu de panne, j'aurais été à l'heure."
+        - "Si le bus n'avait pas eu de panne, j'avais été à l'heure."
+      de: "Wenn der Bus keine Panne gehabt hätte, wäre ich pünktlich gewesen."
+      why: "Nach *si* steht *avait*, die Folge steht mit *aurais*."
+    - fr: "Hum. Moi, j'aurais pris une fusée ! Quelles langues parlez-vous ?"
+      de: "Hm. Ich hätte eine Rakete genommen! Welche Sprachen sprechen Sie?"
+    - options:
+        - "L'allemand, l'anglais et le français."
+        - "L'Allemagne, l'Angleterre et la France."
+        - "L'allemand, l'anglais et le fromage."
+      de: "Deutsch, Englisch und Französisch."
+      why: "Gefragt sind Sprachen, keine Länder."
+    - fr: "Parfait ! Et quelle est votre plus grande compétence ?"
+      de: "Perfekt! Und was können Sie am besten?"
+    - options:
+        - "Je reste calme, même avec un patron comme vous !"
+        - "Je restant calme, même avec un patron comme vous !"
+        - "Je reste calme, même avec un patron comme tu !"
+      de: "Ich bleibe ruhig, sogar bei einem Chef wie Ihnen!"
+      why: "Nach *je* steht das normale Verb, nach *comme* steht *vous*."
+    - fr: "Ha ha ! Je vous aurais pris tout de suite ! Demain, tu réussiras."
+      de: "Haha! Ich hätte Sie sofort genommen! Morgen schaffst du das."
+
+story:
+  title: "La lettre parfaite"
+  lines:
+    - { fr: "Après avoir lu une annonce, Malik écrit une lettre très sérieuse.", de: "Nachdem Malik eine Anzeige gelesen hat, schreibt er einen sehr ernsten Brief." }
+    - { fr: "Madame, Monsieur, je souhaiterais travailler dans votre cinéma.", de: "Sehr geehrte Damen und Herren, ich würde gern in Ihrem Kino arbeiten.", voice: malik }
+    - { fr: "Aimant les films, j'en regarde cinq par semaine.", de: "Da ich Filme liebe, schaue ich fünf pro Woche.", voice: malik }
+    - { fr: "Le lendemain, la patronne l'invite à un entretien.", de: "Am nächsten Tag lädt ihn die Chefin zu einem Gespräch ein." }
+    - { fr: "Votre lettre est parfaite. Vous commencez ce soir !", de: "Ihr Brief ist perfekt. Sie fangen heute Abend an!", voice: laurent }
+    - { fr: "Elle lui donne un seau et lui montre les toilettes.", de: "Sie gibt ihm einen Eimer und zeigt ihm die Toiletten." }
+    - { fr: "Si j'avais lu toute l'annonce, je serais resté au lit !", de: "Wenn ich die ganze Anzeige gelesen hätte, wäre ich im Bett geblieben!", voice: malik }
+    - { fr: "Mais après avoir nettoyé, il peut voir tous les films gratuitement.", de: "Aber nach dem Putzen darf er alle Filme umsonst sehen." }
+  questions:
+    - q: "Wo bewirbt sich Malik?"
+      options:
+        - "In einem Kino"
+        - "In einem Hotel"
+        - "In einem Museum"
+    - q: "Was hat Malik übersehen?"
+      options:
+        - "Dass er putzen soll"
+        - "Dass er abends arbeitet"
+        - "Dass er kein Geld bekommt"
+    - q: "Was ist das Gute an der Arbeit?"
+      options:
+        - "Er sieht alle Filme umsonst."
+        - "Er darf im Bett bleiben."
+        - "Er trifft Schauspieler."
+
+listening:
+  title: "Mein Weg zur Rakete"
+  setting: "Im Radio erzählt eine Ingenieurin, wie sie zu ihrem Beruf gekommen ist."
+  lines:
+    - { fr: "Quand j'étais petite, j'aurais aimé devenir danseuse.", de: "Als ich klein war, wäre ich gern Tänzerin geworden.", voice: laurent }
+    - { fr: "Mais mes parents ont choisi une école d'ingénieurs pour moi.", de: "Aber meine Eltern haben für mich eine Ingenieurschule ausgesucht.", voice: laurent }
+    - { fr: "Après avoir eu mon diplôme, j'ai envoyé soixante candidatures.", de: "Nachdem ich meinen Abschluss hatte, habe ich sechzig Bewerbungen verschickt.", voice: laurent }
+    - { fr: "Toutes les entreprises ont refusé, sauf une.", de: "Alle Firmen haben abgelehnt, außer einer.", voice: laurent }
+    - { fr: "Cette entreprise se trouve en Guyane et construit des fusées.", de: "Diese Firma ist in Guayana und baut Raketen.", voice: laurent }
+    - { fr: "Si j'avais renoncé, je n'aurais jamais vu une fusée partir.", de: "Wenn ich aufgegeben hätte, hätte ich nie eine Rakete starten sehen.", voice: laurent }
+    - { fr: "Et le samedi, je danse avec mes collègues !", de: "Und samstags tanze ich mit meinen Kollegen!", voice: laurent }
+  gist:
+    q: "Worum geht es?"
+    options:
+      - "Wie eine Frau ihren Beruf gefunden hat"
+      - "Wie man eine Rakete steuert"
+      - "Warum eine Frau gekündigt hat"
+  details:
+    - q: "Was wollte sie als Kind werden?"
+      options:
+        - "Tänzerin"
+        - "Pilotin"
+        - "Lehrerin"
+    - q: "Wie viele Firmen haben zugesagt?"
+      options:
+        - "Eine"
+        - "Sechzig"
+        - "Sechs"
+    - q: "Was macht sie samstags?"
+      options:
+        - "Sie tanzt mit Kollegen."
+        - "Sie baut Raketen."
+        - "Sie schreibt Bewerbungen."
+  points:
+    - "Als Kind wäre sie gern Tänzerin geworden."
+    - "Ihre Eltern haben eine Ingenieurschule ausgesucht."
+    - "Sie hat sechzig Bewerbungen geschickt, nur eine Firma sagte zu."
+    - "Die Firma in Guayana baut Raketen."
+    - "Samstags tanzt sie mit ihren Kollegen."
+
+reading:
+  title: "Le singe et la fusée"
+  words:
+    - { id: le-compte-a-rebours, fr: "le compte à rebours", de: "der Countdown" }
+    - { id: le-lancement, fr: "le lancement", de: "der Raketenstart" }
+    - { id: le-satellite, fr: "le satellite", de: "der Satellit" }
+    - { id: la-jungle, fr: "la jungle", de: "der Dschungel" }
+    - { id: la-base, fr: "la base", de: "die Basis, der Stützpunkt" }
+    - { id: decoller, fr: "décoller", de: "abheben" }
+    - { id: le-singe, fr: "le singe", de: "der Affe" }
+    - { id: applaudir, fr: "applaudir", de: "klatschen" }
+    - { id: le-moteur, fr: "le moteur", de: "der Motor" }
+    - { id: le-spectateur, fr: "le spectateur", de: "der Zuschauer" }
+  lines:
+    - { fr: "En Guyane, la base de Kourou se trouve entre la jungle et la mer.", de: "In Guayana liegt die Basis von Kourou zwischen Dschungel und Meer." }
+    - { fr: "Ce soir, une fusée doit mettre un satellite dans l'espace.", de: "Heute Abend soll eine Rakete einen Satelliten in den Weltraum bringen." }
+    - { fr: "Malik et Papi attendent le lancement avec des centaines de spectateurs.", de: "Malik und Papi warten mit Hunderten von Zuschauern auf den Start." }
+    - { fr: "Le compte à rebours commence : dix, neuf, huit…", de: "Der Countdown beginnt: zehn, neun, acht …" }
+    - { fr: "Soudain, un singe saute sur la tête de Papi.", de: "Plötzlich springt ein Affe auf Papis Kopf." }
+    - { fr: "Après avoir pris son chapeau, il disparaît dans les arbres.", de: "Nachdem er seinen Hut genommen hat, verschwindet er in den Bäumen." }
+    - { fr: "Les moteurs hurlent, la fusée décolle et tout le monde applaudit.", de: "Die Motoren heulen, die Rakete hebt ab, und alle klatschen." }
+    - { fr: "Si je n'avais pas cherché mon chapeau, j'aurais vu la fusée !", de: "Wenn ich nicht meinen Hut gesucht hätte, hätte ich die Rakete gesehen!", voice: henri }
+  questions:
+    - q: "Was soll die Rakete in den Weltraum bringen?"
+      options:
+        - "Einen Satelliten"
+        - "Einen Affen"
+        - "Drei Menschen"
+    - q: "Was nimmt der Affe mit?"
+      options:
+        - "Papis Hut"
+        - "Maliks Handy"
+        - "Papis Brille"
+    - q: "Warum hat Papi die Rakete nicht gesehen?"
+      options:
+        - "Er hat seinen Hut gesucht."
+        - "Er ist eingeschlafen."
+        - "Es war zu neblig."
+
+tell:
+  title: "Meine Zukunft"
+  task: "Erzähl, was du nach der Schule machen willst, was du gut kannst und was du früher werden wolltest."
+  voice: lea
+  cues:
+    - { de: "Was machst du nach dem Abschluss?", fr: "Après avoir passé …, je …" }
+    - { de: "Warum passt das zu dir?", fr: "Étant …, j'aimerais …" }
+    - { de: "Was wärst du früher gern geworden?", fr: "Quand j'étais petit, j'aurais aimé …" }
+  lines:
+    - { fr: "Après avoir passé le bac, je ferai un stage à Lyon.", de: "Nach dem Abitur mache ich ein Praktikum in Lyon." }
+    - { fr: "Étant curieuse, j'aimerais travailler pour un journal.", de: "Da ich neugierig bin, würde ich gern für eine Zeitung arbeiten." }
+    - { fr: "Quand j'étais petite, j'aurais aimé devenir pilote.", de: "Als ich klein war, wäre ich gern Pilotin geworden." }
+    - { fr: "Mais si j'étais devenue pilote, j'aurais eu peur tous les jours !", de: "Aber wenn ich Pilotin geworden wäre, hätte ich jeden Tag Angst gehabt!" }
+
+literal:
+  dialog:
+    - "Guten-Tag! Ich bin der Chef. Setzen-Sie-sich und lächeln!"
+    - "Guten-Tag, Herr. Ich Ihnen habe geschrieben zum Thema vom Praktikum."
+    - "Ach ja. Wir suchen einen Jugendlichen liebend die Raketen. Und Sie?"
+    - "Ich sie liebe! Nach haben abgelegt das Abitur, ich-würde-mögen arbeiten in dem-Weltraum."
+    - "Sehr gut! Und warum sind-Sie in Verspätung?"
+    - "Wenn der Bus nicht-hatte (nicht) gehabt von Panne, ich-hätte gewesen zu der-Stunde."
+    - "Hm. Ich, ich-hätte genommen eine Rakete! Welche Sprachen sprechen-Sie?"
+    - "Das-Deutsche, das-Englische und das Französische."
+    - "Perfekt! Und welche ist Ihre mehr große Fähigkeit?"
+    - "Ich bleibe ruhig, sogar mit einem Chef wie Ihnen!"
+    - "Ha ha! Ich Sie hätte genommen ganz von Folge! Morgen, du wirst-es-schaffen."
+  story:
+    - "Nach haben gelesen eine Anzeige, Malik schreibt einen Brief sehr ernst."
+    - "Dame, Herr, ich würde-wünschen arbeiten in Ihrem Kino."
+    - "Liebend die Filme, ich-davon schaue fünf pro Woche."
+    - "Den nächsten-Tag, die Chefin ihn-einlädt zu einem Gespräch."
+    - "Ihr Brief ist perfekt. Sie beginnen diesen Abend!"
+    - "Sie ihm gibt einen Eimer und ihm zeigt die Toiletten."
+    - "Wenn ich-hatte gelesen ganze die-Anzeige, ich wäre geblieben im Bett!"
+    - "Aber nach haben geputzt, er kann sehen alle die Filme kostenlos."
+  listening:
+    - "Als ich-war klein, ich-hätte gemocht werden Tänzerin."
+    - "Aber meine Eltern haben gewählt eine Schule von-Ingenieuren für mich."
+    - "Nach haben gehabt meinen Abschluss, ich-habe geschickt sechzig Bewerbungen."
+    - "Alle die Firmen haben abgelehnt, außer einer."
+    - "Diese Firma sich befindet in Guayana und baut welche Raketen."
+    - "Wenn ich-hatte verzichtet, ich nicht-hätte nie gesehen eine Rakete losfliegen."
+    - "Und den Samstag, ich tanze mit meinen Kollegen!"
+  reading:
+    - "In Guayana, die Basis von Kourou sich befindet zwischen dem Dschungel und dem Meer."
+    - "Diesen Abend, eine Rakete soll setzen einen Satelliten in den-Weltraum."
+    - "Malik und Papi erwarten den Start mit welchen Hunderten von Zuschauern."
+    - "Die Zählung zu rückwärts beginnt: zehn, neun, acht…"
+    - "Plötzlich, ein Affe springt auf den Kopf von Papi."
+    - "Nach haben genommen seinen Hut, er verschwindet in den Bäumen."
+    - "Die Motoren heulen, die Rakete abhebt und all die Welt klatscht."
+    - "Wenn ich nicht-hatte (nicht) gesucht meinen Hut, ich-hätte gesehen die Rakete!"
