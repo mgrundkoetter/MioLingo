@@ -37,10 +37,13 @@ export function solver(language: string) {
   }
 
   async function solvePairs(page: Page) {
-    for (const text of await page.locator(`.column[lang=${language}] button`).allTextContents()) {
-      await button(page, text).click()
-      const shown = await page.locator(`.column:not([lang=${language}]) button`).allTextContents()
-      await button(page, find(page, wordsOf, (w) => w.text === text && shown.includes(w.de)).de).click()
+    const foreign = page.locator(`.column[lang=${language}]`)
+    const german = page.locator(`.column:not([lang=${language}])`)
+    for (const text of await foreign.locator('button').allTextContents()) {
+      const shown = await german.locator('button').allTextContents()
+      const { de } = find(page, wordsOf, (w) => w.text === text && shown.includes(w.de))
+      await foreign.getByRole('button', { name: text, exact: true }).click()
+      await german.getByRole('button', { name: de, exact: true }).click()
     }
     await button(page, 'Weiter').click()
   }

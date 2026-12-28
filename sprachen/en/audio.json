@@ -2383,6 +2383,7370 @@
   "text": "Today he is the captain of the ferry!",
   "voice": "ruby"
  },
+ "new-york.skyscraper": {
+  "text": "skyscraper",
+  "voice": "khan"
+ },
+ "new-york.island": {
+  "text": "island",
+  "voice": "khan"
+ },
+ "new-york.to-lose": {
+  "text": "to lose",
+  "voice": "khan"
+ },
+ "new-york.crowd": {
+  "text": "crowd",
+  "voice": "ruby"
+ },
+ "new-york.view": {
+  "text": "view",
+  "voice": "khan"
+ },
+ "new-york.s01": {
+  "text": "We have visited the island.",
+  "voice": "ben"
+ },
+ "new-york.s02": {
+  "text": "I have lost my hat in the crowd.",
+  "voice": "ruby"
+ },
+ "new-york.s03": {
+  "text": "Ben has climbed a lot of stairs.",
+  "voice": "rose"
+ },
+ "new-york.s04": {
+  "text": "Have you opened your suitcase?",
+  "voice": "khan"
+ },
+ "new-york.s05": {
+  "text": "The view is beautiful.",
+  "voice": "ben"
+ },
+ "new-york.s06": {
+  "text": "This is the highest skyscraper in the city.",
+  "voice": "ruby"
+ },
+ "new-york.airport": {
+  "text": "airport",
+  "voice": "khan"
+ },
+ "new-york.plane": {
+  "text": "plane",
+  "voice": "ben"
+ },
+ "new-york.to-leave": {
+  "text": "to leave",
+  "voice": "khan"
+ },
+ "new-york.breakfast": {
+  "text": "breakfast",
+  "voice": "khan"
+ },
+ "new-york.to-drink": {
+  "text": "to drink",
+  "voice": "ben"
+ },
+ "new-york.s07": {
+  "text": "I have seen the plane.",
+  "voice": "rose"
+ },
+ "new-york.s08": {
+  "text": "We have eaten our breakfast.",
+  "voice": "khan"
+ },
+ "new-york.s09": {
+  "text": "Mr Khan has gone to the airport.",
+  "voice": "ben"
+ },
+ "new-york.s10": {
+  "text": "Who has drunk my juice?",
+  "voice": "rose"
+ },
+ "new-york.s11": {
+  "text": "The bus has left.",
+  "voice": "khan"
+ },
+ "new-york.s12": {
+  "text": "Have you taken my key?",
+  "voice": "ben"
+ },
+ "new-york.ever": {
+  "text": "ever",
+  "voice": "ben"
+ },
+ "new-york.never": {
+  "text": "never",
+  "voice": "ben"
+ },
+ "new-york.underground": {
+  "text": "underground",
+  "voice": "khan"
+ },
+ "new-york.abroad": {
+  "text": "abroad",
+  "voice": "khan"
+ },
+ "new-york.famous": {
+  "text": "famous",
+  "voice": "ruby"
+ },
+ "new-york.s13": {
+  "text": "Have you ever been abroad?",
+  "voice": "ruby"
+ },
+ "new-york.s14": {
+  "text": "I have never flown before.",
+  "voice": "rose"
+ },
+ "new-york.s15": {
+  "text": "Ruby has never met a famous person.",
+  "voice": "khan"
+ },
+ "new-york.s16": {
+  "text": "We've never taken the underground.",
+  "voice": "ben"
+ },
+ "new-york.s17": {
+  "text": "Has he ever won a match?",
+  "voice": "ruby"
+ },
+ "new-york.s18": {
+  "text": "New York is famous for its skyscrapers.",
+  "voice": "rose"
+ },
+ "new-york.already": {
+  "text": "already",
+  "voice": "ben"
+ },
+ "new-york.just": {
+  "text": "just",
+  "voice": "rose"
+ },
+ "new-york.yet": {
+  "text": "yet",
+  "voice": "ben"
+ },
+ "new-york.to-book": {
+  "text": "to book",
+  "voice": "khan"
+ },
+ "new-york.entrance": {
+  "text": "entrance",
+  "voice": "ben"
+ },
+ "new-york.s19": {
+  "text": "I have already booked the tickets.",
+  "voice": "khan"
+ },
+ "new-york.s20": {
+  "text": "We haven't found the entrance yet.",
+  "voice": "ruby"
+ },
+ "new-york.s21": {
+  "text": "The train has just arrived.",
+  "voice": "rose"
+ },
+ "new-york.s22": {
+  "text": "Have you packed your suitcase yet?",
+  "voice": "khan"
+ },
+ "new-york.s23": {
+  "text": "Ben has already forgotten the way.",
+  "voice": "ben"
+ },
+ "new-york.s24": {
+  "text": "I have just seen a famous player.",
+  "voice": "ruby"
+ },
+ "new-york.ago": {
+  "text": "ago",
+  "voice": "ruby"
+ },
+ "new-york.trip": {
+  "text": "trip",
+  "voice": "khan"
+ },
+ "new-york.to-pay": {
+  "text": "to pay",
+  "voice": "ben"
+ },
+ "new-york.lift": {
+  "text": "lift",
+  "voice": "ruby"
+ },
+ "new-york.tired": {
+  "text": "tired",
+  "voice": "ben"
+ },
+ "new-york.s25": {
+  "text": "I have been to New York.",
+  "voice": "rose"
+ },
+ "new-york.s26": {
+  "text": "We arrived two days ago.",
+  "voice": "khan"
+ },
+ "new-york.s27": {
+  "text": "Mr Khan paid the bill yesterday.",
+  "voice": "ben"
+ },
+ "new-york.s28": {
+  "text": "Did you take the lift?",
+  "voice": "ruby"
+ },
+ "new-york.s29": {
+  "text": "We're tired after the long trip.",
+  "voice": "rose"
+ },
+ "new-york.s30": {
+  "text": "When did you lose your ticket?",
+  "voice": "ben"
+ },
+ "new-york.to-queue": {
+  "text": "to queue",
+  "voice": "ruby"
+ },
+ "new-york.torch": {
+  "text": "torch",
+  "voice": "ben"
+ },
+ "new-york.crown": {
+  "text": "crown",
+  "voice": "khan"
+ },
+ "new-york.step": {
+  "text": "step",
+  "voice": "rose"
+ },
+ "new-york.top": {
+  "text": "top",
+  "voice": "ruby"
+ },
+ "new-york.pigeon": {
+  "text": "pigeon",
+  "voice": "ben"
+ },
+ "new-york.to-steal": {
+  "text": "to steal",
+  "voice": "khan"
+ },
+ "new-york.bench": {
+  "text": "bench",
+  "voice": "ben"
+ },
+ "new-york.pocket": {
+  "text": "pocket",
+  "voice": "ben"
+ },
+ "new-york.to-point": {
+  "text": "to point",
+  "voice": "ben"
+ },
+ "new-york.dialog-1": {
+  "text": "Look at that view! Have you ever been so high up?",
+  "voice": "ruby"
+ },
+ "new-york.dialog-2": {
+  "text": "No, I haven't. Never.",
+  "voice": "ben"
+ },
+ "new-york.dialog-3": {
+  "text": "I love it. Where is Ben? Has he come up yet?",
+  "voice": "ruby"
+ },
+ "new-york.dialog-4": {
+  "text": "Yes, he has just taken the lift.",
+  "voice": "ben"
+ },
+ "new-york.dialog-5": {
+  "text": "Good. Have you seen the Statue of Liberty?",
+  "voice": "ruby"
+ },
+ "new-york.dialog-6": {
+  "text": "Yes, we visited it yesterday.",
+  "voice": "ben"
+ },
+ "new-york.dialog-7": {
+  "text": "Oh right, I was with you! I'm so tired.",
+  "voice": "ruby"
+ },
+ "new-york.dialog-8": {
+  "text": "Have you had breakfast yet?",
+  "voice": "ben"
+ },
+ "new-york.dialog-9": {
+  "text": "Not yet. I gave my sandwich to Ben.",
+  "voice": "ruby"
+ },
+ "new-york.dialog-10": {
+  "text": "Then let's go and eat pancakes!",
+  "voice": "ben"
+ },
+ "new-york.dialog-11": {
+  "text": "Great idea! But first, one photo of us and the city!",
+  "voice": "ruby"
+ },
+ "new-york.story-1": {
+  "text": "The plane has just landed in New York.",
+  "voice": "rose"
+ },
+ "new-york.story-2": {
+  "text": "Ruby, Ben and Mr Khan are looking for the exit.",
+  "voice": "rose"
+ },
+ "new-york.story-3": {
+  "text": "A man in a black suit is holding a sign.",
+  "voice": "rose"
+ },
+ "new-york.story-4": {
+  "text": "Look, it says Ben! They've sent a car for me!",
+  "voice": "ben"
+ },
+ "new-york.story-5": {
+  "text": "Ben gets into the long car and waves.",
+  "voice": "rose"
+ },
+ "new-york.story-6": {
+  "text": "Ten minutes later, he arrives at a stadium.",
+  "voice": "rose"
+ },
+ "new-york.story-7": {
+  "text": "Hello, Ben! The team has already started. Here are your shoes!",
+  "voice": "khan"
+ },
+ "new-york.story-8": {
+  "text": "Ben has never played basketball, and the shoes are size fifty.",
+  "voice": "rose"
+ },
+ "new-york.story-9": {
+  "text": "Two hours later, everybody in New York knows his name.",
+  "voice": "rose"
+ },
+ "new-york.listening-1": {
+  "text": "Good afternoon and welcome to New York!",
+  "voice": "rose"
+ },
+ "new-york.listening-2": {
+  "text": "The plane from London has just landed.",
+  "voice": "rose"
+ },
+ "new-york.listening-3": {
+  "text": "Your suitcases haven't arrived yet. Please wait twenty minutes.",
+  "voice": "rose"
+ },
+ "new-york.listening-4": {
+  "text": "Somebody has lost a blue passport.",
+  "voice": "rose"
+ },
+ "new-york.listening-5": {
+  "text": "We found it on the stairs ten minutes ago.",
+  "voice": "rose"
+ },
+ "new-york.listening-6": {
+  "text": "The lift is broken, so please take the stairs.",
+  "voice": "rose"
+ },
+ "new-york.listening-7": {
+  "text": "The underground to the city leaves at half past four.",
+  "voice": "rose"
+ },
+ "new-york.reading-1": {
+  "text": "We have just visited the Statue of Liberty.",
+  "voice": "ben"
+ },
+ "new-york.reading-2": {
+  "text": "First we queued for an hour.",
+  "voice": "ben"
+ },
+ "new-york.reading-3": {
+  "text": "Then we climbed three hundred steps to the crown.",
+  "voice": "ben"
+ },
+ "new-york.reading-4": {
+  "text": "From the top you can see the whole city.",
+  "voice": "ben"
+ },
+ "new-york.reading-5": {
+  "text": "You can't go up to the torch.",
+  "voice": "ben"
+ },
+ "new-york.reading-6": {
+  "text": "After that we ate our sandwiches on a bench.",
+  "voice": "ben"
+ },
+ "new-york.reading-7": {
+  "text": "Suddenly Mr Khan pointed at Ben and laughed.",
+  "voice": "ben"
+ },
+ "new-york.reading-8": {
+  "text": "A pigeon was sitting on his arm and stealing chips from his pocket!",
+  "voice": "ben"
+ },
+ "new-york.reading-9": {
+  "text": "I've seen a lot of thieves in films, but never a thief with wings!",
+  "voice": "ben"
+ },
+ "new-york.tell-1": {
+  "text": "I've been to three countries: Ireland, France and Italy.",
+  "voice": "ruby"
+ },
+ "new-york.tell-2": {
+  "text": "I went to Italy last summer, and I ate ice cream every day.",
+  "voice": "ruby"
+ },
+ "new-york.tell-3": {
+  "text": "I've never been to Australia, but I've seen a lot of films about it.",
+  "voice": "ruby"
+ },
+ "cooking.cup": {
+  "text": "cup",
+  "voice": "rose"
+ },
+ "cooking.glass": {
+  "text": "glass",
+  "voice": "ben"
+ },
+ "cooking.slice": {
+  "text": "slice",
+  "voice": "rose"
+ },
+ "cooking.piece": {
+  "text": "piece",
+  "voice": "rose"
+ },
+ "cooking.cheese": {
+  "text": "cheese",
+  "voice": "ruby"
+ },
+ "cooking.s01": {
+  "text": "Would you like a cup of tea?",
+  "voice": "ben"
+ },
+ "cooking.s02": {
+  "text": "I'd like two slices of cheese, please.",
+  "voice": "ruby"
+ },
+ "cooking.s03": {
+  "text": "Can I have a glass of water?",
+  "voice": "rose"
+ },
+ "cooking.s04": {
+  "text": "He has eaten three pieces of cake.",
+  "voice": "khan"
+ },
+ "cooking.s05": {
+  "text": "There isn't any cheese.",
+  "voice": "ben"
+ },
+ "cooking.s06": {
+  "text": "Your cup is on the table.",
+  "voice": "ruby"
+ },
+ "cooking.flour": {
+  "text": "flour",
+  "voice": "rose"
+ },
+ "cooking.egg": {
+  "text": "egg",
+  "voice": "ruby"
+ },
+ "cooking.sugar": {
+  "text": "sugar",
+  "voice": "rose"
+ },
+ "cooking.guest": {
+  "text": "guest",
+  "voice": "ben"
+ },
+ "cooking.spoon": {
+  "text": "spoon",
+  "voice": "ruby"
+ },
+ "cooking.s07": {
+  "text": "We need a few eggs.",
+  "voice": "rose"
+ },
+ "cooking.s08": {
+  "text": "Add a little sugar.",
+  "voice": "khan"
+ },
+ "cooking.s09": {
+  "text": "How much flour do we need?",
+  "voice": "ben"
+ },
+ "cooking.s10": {
+  "text": "A few guests are already here.",
+  "voice": "rose"
+ },
+ "cooking.s11": {
+  "text": "How many spoons are there?",
+  "voice": "khan"
+ },
+ "cooking.s12": {
+  "text": "I've got a little time now.",
+  "voice": "ben"
+ },
+ "cooking.enough": {
+  "text": "enough",
+  "voice": "rose"
+ },
+ "cooking.spicy": {
+  "text": "spicy",
+  "voice": "rose"
+ },
+ "cooking.salt": {
+  "text": "salt",
+  "voice": "ben"
+ },
+ "cooking.sour": {
+  "text": "sour",
+  "voice": "khan"
+ },
+ "cooking.pan": {
+  "text": "pan",
+  "voice": "ruby"
+ },
+ "cooking.s13": {
+  "text": "The pan isn't hot enough.",
+  "voice": "ruby"
+ },
+ "cooking.s14": {
+  "text": "This soup is too spicy for me.",
+  "voice": "rose"
+ },
+ "cooking.s15": {
+  "text": "Have we got enough salt?",
+  "voice": "khan"
+ },
+ "cooking.s16": {
+  "text": "There are too many cooks in the kitchen.",
+  "voice": "ben"
+ },
+ "cooking.s17": {
+  "text": "The milk is sour.",
+  "voice": "ruby"
+ },
+ "cooking.s18": {
+  "text": "You've used too much sugar.",
+  "voice": "rose"
+ },
+ "cooking.to-cut": {
+  "text": "to cut",
+  "voice": "rose"
+ },
+ "cooking.to-stir": {
+  "text": "to stir",
+  "voice": "ben"
+ },
+ "cooking.to-add": {
+  "text": "to add",
+  "voice": "ruby"
+ },
+ "cooking.onion": {
+  "text": "onion",
+  "voice": "ruby"
+ },
+ "cooking.knife": {
+  "text": "knife",
+  "voice": "ruby"
+ },
+ "cooking.s19": {
+  "text": "First cut the onions.",
+  "voice": "khan"
+ },
+ "cooking.s20": {
+  "text": "Don't stir the rice.",
+  "voice": "ruby"
+ },
+ "cooking.s21": {
+  "text": "Be careful with the knife!",
+  "voice": "rose"
+ },
+ "cooking.s22": {
+  "text": "Then add the tomatoes.",
+  "voice": "khan"
+ },
+ "cooking.s23": {
+  "text": "Has she cut the bread yet?",
+  "voice": "ben"
+ },
+ "cooking.s24": {
+  "text": "This knife is sharper than the other one.",
+  "voice": "ruby"
+ },
+ "cooking.something": {
+  "text": "something",
+  "voice": "rose"
+ },
+ "cooking.nothing": {
+  "text": "nothing",
+  "voice": "ruby"
+ },
+ "cooking.nobody": {
+  "text": "nobody",
+  "voice": "ruby"
+ },
+ "cooking.fridge": {
+  "text": "fridge",
+  "voice": "khan"
+ },
+ "cooking.empty": {
+  "text": "empty",
+  "voice": "ruby"
+ },
+ "cooking.s25": {
+  "text": "There's nothing in the fridge.",
+  "voice": "rose"
+ },
+ "cooking.s26": {
+  "text": "I haven't eaten anything today.",
+  "voice": "khan"
+ },
+ "cooking.s27": {
+  "text": "Would you like something to drink?",
+  "voice": "ben"
+ },
+ "cooking.s28": {
+  "text": "Nobody likes this soup.",
+  "voice": "ruby"
+ },
+ "cooking.s29": {
+  "text": "The bottle is already empty.",
+  "voice": "rose"
+ },
+ "cooking.s30": {
+  "text": "Somebody has eaten my sandwich!",
+  "voice": "ben"
+ },
+ "cooking.recipe": {
+  "text": "recipe",
+  "voice": "ben"
+ },
+ "cooking.bowl": {
+  "text": "bowl",
+  "voice": "ben"
+ },
+ "cooking.smoke": {
+  "text": "smoke",
+  "voice": "khan"
+ },
+ "cooking.to-burn": {
+  "text": "to burn",
+  "voice": "ruby"
+ },
+ "cooking.oven": {
+  "text": "oven",
+  "voice": "rose"
+ },
+ "cooking.pepper": {
+  "text": "pepper",
+  "voice": "ben"
+ },
+ "cooking.to-taste": {
+  "text": "to taste",
+  "voice": "khan"
+ },
+ "cooking.cook": {
+  "text": "cook",
+  "voice": "rose"
+ },
+ "cooking.delicious": {
+  "text": "delicious",
+  "voice": "ruby"
+ },
+ "cooking.prawn": {
+  "text": "prawn",
+  "voice": "rose"
+ },
+ "cooking.dialog-1": {
+  "text": "Right, let's start. First cut the onions, please.",
+  "voice": "khan"
+ },
+ "cooking.dialog-2": {
+  "text": "How many onions do we need?",
+  "voice": "ruby"
+ },
+ "cooking.dialog-3": {
+  "text": "Three. Have we got enough rice?",
+  "voice": "khan"
+ },
+ "cooking.dialog-4": {
+  "text": "Yes, but there aren't any eggs.",
+  "voice": "ruby"
+ },
+ "cooking.dialog-5": {
+  "text": "We don't need any. Now add a little salt.",
+  "voice": "khan"
+ },
+ "cooking.dialog-6": {
+  "text": "Oh no, that was too much!",
+  "voice": "ruby"
+ },
+ "cooking.dialog-7": {
+  "text": "Don't worry. Add a cup of water and stir slowly.",
+  "voice": "khan"
+ },
+ "cooking.dialog-8": {
+  "text": "Have you ever cooked this before?",
+  "voice": "ruby"
+ },
+ "cooking.dialog-9": {
+  "text": "Never. My wife cooks at home. I only wash the dishes!",
+  "voice": "khan"
+ },
+ "cooking.dialog-10": {
+  "text": "Hm. Can you smell something strange?",
+  "voice": "ruby"
+ },
+ "cooking.dialog-11": {
+  "text": "The rice! Quick, take it off the cooker!",
+  "voice": "khan"
+ },
+ "cooking.story-1": {
+  "text": "Every Sunday I cook a big pan of soup for my family.",
+  "voice": "rose"
+ },
+ "cooking.story-2": {
+  "text": "Everybody loves it, but nobody knows what's in it.",
+  "voice": "rose"
+ },
+ "cooking.story-3": {
+  "text": "Last week Ben stood next to me with a pen.",
+  "voice": "rose"
+ },
+ "cooking.story-4": {
+  "text": "How many onions, Grandma? How much salt?",
+  "voice": "ben"
+ },
+ "cooking.story-5": {
+  "text": "Oh, a few of these and a little of that!",
+  "voice": "rose"
+ },
+ "cooking.story-6": {
+  "text": "Then he opened the cupboard and found ten empty packets.",
+  "voice": "rose"
+ },
+ "cooking.story-7": {
+  "text": "Grandma! The soup comes from the supermarket!",
+  "voice": "ben"
+ },
+ "cooking.story-8": {
+  "text": "Sssh! Now you're the only person in the world with my recipe.",
+  "voice": "rose"
+ },
+ "cooking.listening-1": {
+  "text": "Hello, everybody! Today we're making American pancakes.",
+  "voice": "rose"
+ },
+ "cooking.listening-2": {
+  "text": "You need two cups of flour, two eggs and a little sugar.",
+  "voice": "rose"
+ },
+ "cooking.listening-3": {
+  "text": "Add a glass of milk and stir everything well.",
+  "voice": "rose"
+ },
+ "cooking.listening-4": {
+  "text": "Don't use too much milk!",
+  "voice": "rose"
+ },
+ "cooking.listening-5": {
+  "text": "Wait ten minutes. Then put a little butter in the pan.",
+  "voice": "rose"
+ },
+ "cooking.listening-6": {
+  "text": "The pancakes are ready when they're golden.",
+  "voice": "rose"
+ },
+ "cooking.listening-7": {
+  "text": "Eat them with a few strawberries. Enjoy!",
+  "voice": "rose"
+ },
+ "cooking.reading-1": {
+  "text": "New Orleans is famous for its food.",
+  "voice": "ben"
+ },
+ "cooking.reading-2": {
+  "text": "Our cook, Louis, has given us his mother's recipe.",
+  "voice": "ben"
+ },
+ "cooking.reading-3": {
+  "text": "You need rice, onions, a bowl of prawns and a little pepper.",
+  "voice": "ben"
+ },
+ "cooking.reading-4": {
+  "text": "Ruby cut the onions, and Ben added the pepper.",
+  "voice": "ben"
+ },
+ "cooking.reading-5": {
+  "text": "Suddenly there was smoke in the kitchen. Ben's bread was burning in the oven!",
+  "voice": "ben"
+ },
+ "cooking.reading-6": {
+  "text": "Then Louis tasted the prawns, and his face went red.",
+  "voice": "ben"
+ },
+ "cooking.reading-7": {
+  "text": "Ben, how much pepper did you use?",
+  "voice": "ben"
+ },
+ "cooking.reading-8": {
+  "text": "All of it. Isn't that enough?",
+  "voice": "ben"
+ },
+ "cooking.reading-9": {
+  "text": "Louis drank six glasses of milk. But the rice was delicious!",
+  "voice": "ben"
+ },
+ "cooking.tell-1": {
+  "text": "My favourite food is tomato soup. You need six tomatoes, an onion and a little salt.",
+  "voice": "khan"
+ },
+ "cooking.tell-2": {
+  "text": "First cut the onion and the tomatoes. Then add two cups of water and cook everything for twenty minutes.",
+  "voice": "khan"
+ },
+ "cooking.tell-3": {
+  "text": "Don't use too much salt, and eat it with a slice of bread.",
+  "voice": "khan"
+ },
+ "rules.to-cheat": {
+  "text": "to cheat",
+  "voice": "rose"
+ },
+ "rules.rule": {
+  "text": "rule",
+  "voice": "ruby"
+ },
+ "rules.locker": {
+  "text": "locker",
+  "voice": "ruby"
+ },
+ "rules.exam": {
+  "text": "exam",
+  "voice": "ben"
+ },
+ "rules.to-touch": {
+  "text": "to touch",
+  "voice": "rose"
+ },
+ "rules.s01": {
+  "text": "You mustn't cheat in the exam.",
+  "voice": "ruby"
+ },
+ "rules.s02": {
+  "text": "You needn't write down the rules.",
+  "voice": "rose"
+ },
+ "rules.s03": {
+  "text": "Don't touch my locker!",
+  "voice": "khan"
+ },
+ "rules.s04": {
+  "text": "We mustn't use our phones here.",
+  "voice": "ben"
+ },
+ "rules.s05": {
+  "text": "She needn't get up early tomorrow.",
+  "voice": "ruby"
+ },
+ "rules.s06": {
+  "text": "There are too many rules here.",
+  "voice": "rose"
+ },
+ "rules.allowed": {
+  "text": "allowed",
+  "voice": "ruby"
+ },
+ "rules.chewing-gum": {
+  "text": "chewing gum",
+  "voice": "rose"
+ },
+ "rules.to-use": {
+  "text": "to use",
+  "voice": "rose"
+ },
+ "rules.corridor": {
+  "text": "corridor",
+  "voice": "khan"
+ },
+ "rules.trainers": {
+  "text": "trainers",
+  "voice": "khan"
+ },
+ "rules.s07": {
+  "text": "We aren't allowed to eat chewing gum.",
+  "voice": "khan"
+ },
+ "rules.s08": {
+  "text": "Are you allowed to wear trainers at school?",
+  "voice": "ben"
+ },
+ "rules.s09": {
+  "text": "Ruby is allowed to stay up late.",
+  "voice": "ruby"
+ },
+ "rules.s10": {
+  "text": "I wasn't allowed to go to the party.",
+  "voice": "khan"
+ },
+ "rules.s11": {
+  "text": "May I use your pen?",
+  "voice": "ben"
+ },
+ "rules.s12": {
+  "text": "Nobody is allowed to run in the corridor.",
+  "voice": "ruby"
+ },
+ "rules.to-practise": {
+  "text": "to practise",
+  "voice": "rose"
+ },
+ "rules.mistake": {
+  "text": "mistake",
+  "voice": "khan"
+ },
+ "rules.advice": {
+  "text": "advice",
+  "voice": "ruby"
+ },
+ "rules.to-worry": {
+  "text": "to worry",
+  "voice": "ben"
+ },
+ "rules.head-teacher": {
+  "text": "head teacher",
+  "voice": "rose"
+ },
+ "rules.s13": {
+  "text": "You should practise every day.",
+  "voice": "rose"
+ },
+ "rules.s14": {
+  "text": "What should I do?",
+  "voice": "khan"
+ },
+ "rules.s15": {
+  "text": "She shouldn't worry about her mistakes.",
+  "voice": "ben"
+ },
+ "rules.s16": {
+  "text": "He should talk to the head teacher.",
+  "voice": "ruby"
+ },
+ "rules.s17": {
+  "text": "Can you give me some advice?",
+  "voice": "rose"
+ },
+ "rules.s18": {
+  "text": "I've made a big mistake.",
+  "voice": "khan"
+ },
+ "rules.to-carry": {
+  "text": "to carry",
+  "voice": "rose"
+ },
+ "rules.machine": {
+  "text": "machine",
+  "voice": "ben"
+ },
+ "rules.caretaker": {
+  "text": "caretaker",
+  "voice": "khan"
+ },
+ "rules.to-explain": {
+  "text": "to explain",
+  "voice": "rose"
+ },
+ "rules.to-build": {
+  "text": "to build",
+  "voice": "ruby"
+ },
+ "rules.s19": {
+  "text": "He is a teacher who explains everything well.",
+  "voice": "ben"
+ },
+ "rules.s20": {
+  "text": "We've built a machine which can sing.",
+  "voice": "rose"
+ },
+ "rules.s21": {
+  "text": "The girl who is carrying the books is my cousin.",
+  "voice": "khan"
+ },
+ "rules.s22": {
+  "text": "Do you know the caretaker who works here?",
+  "voice": "ben"
+ },
+ "rules.s23": {
+  "text": "Where is the key which opens this locker?",
+  "voice": "ruby"
+ },
+ "rules.s24": {
+  "text": "Can you explain that again, please?",
+  "voice": "rose"
+ },
+ "rules.mine": {
+  "text": "mine",
+  "voice": "ben"
+ },
+ "rules.yours": {
+  "text": "yours",
+  "voice": "ruby"
+ },
+ "rules.to-belong-to": {
+  "text": "to belong to",
+  "voice": "ben"
+ },
+ "rules.desk": {
+  "text": "desk",
+  "voice": "rose"
+ },
+ "rules.scissors": {
+  "text": "scissors",
+  "voice": "ben"
+ },
+ "rules.s25": {
+  "text": "Is this your desk?",
+  "voice": "khan"
+ },
+ "rules.s26": {
+  "text": "No, it's not mine.",
+  "voice": "ben"
+ },
+ "rules.s27": {
+  "text": "These scissors belong to Ruby.",
+  "voice": "ruby"
+ },
+ "rules.s28": {
+  "text": "My phone is older than yours.",
+  "voice": "rose"
+ },
+ "rules.s29": {
+  "text": "That isn't our bus, it's theirs.",
+  "voice": "khan"
+ },
+ "rules.s30": {
+  "text": "Ben lost his key, but Ruby found hers.",
+  "voice": "ruby"
+ },
+ "rules.to-whisper": {
+  "text": "to whisper",
+  "voice": "ruby"
+ },
+ "rules.detention": {
+  "text": "detention",
+  "voice": "ruby"
+ },
+ "rules.excuse": {
+  "text": "excuse",
+  "voice": "ben"
+ },
+ "rules.to-believe": {
+  "text": "to believe",
+  "voice": "khan"
+ },
+ "rules.true": {
+  "text": "true",
+  "voice": "khan"
+ },
+ "rules.to-sign": {
+  "text": "to sign",
+  "voice": "ben"
+ },
+ "rules.parrot": {
+  "text": "parrot",
+  "voice": "khan"
+ },
+ "rules.cage": {
+  "text": "cage",
+  "voice": "ruby"
+ },
+ "rules.to-repeat": {
+  "text": "to repeat",
+  "voice": "rose"
+ },
+ "rules.to-promise": {
+  "text": "to promise",
+  "voice": "rose"
+ },
+ "rules.dialog-1": {
+  "text": "Welcome to our American school! This locker is yours.",
+  "voice": "ruby"
+ },
+ "rules.dialog-2": {
+  "text": "Thanks! And which one is yours?",
+  "voice": "ben"
+ },
+ "rules.dialog-3": {
+  "text": "Mine is over there. Be careful, there are a lot of rules.",
+  "voice": "ruby"
+ },
+ "rules.dialog-4": {
+  "text": "Are we allowed to use our phones?",
+  "voice": "ben"
+ },
+ "rules.dialog-5": {
+  "text": "Only in the break. And you mustn't run in the corridors.",
+  "voice": "ruby"
+ },
+ "rules.dialog-6": {
+  "text": "Do we have to wear a uniform?",
+  "voice": "ben"
+ },
+ "rules.dialog-7": {
+  "text": "No, you needn't. You can wear trainers and a T-shirt!",
+  "voice": "ruby"
+ },
+ "rules.dialog-8": {
+  "text": "Great! Who is the man who is carrying the boxes?",
+  "voice": "ben"
+ },
+ "rules.dialog-9": {
+  "text": "I think he's the caretaker. Oh no, my key! I've lost it!",
+  "voice": "ruby"
+ },
+ "rules.dialog-10": {
+  "text": "You should ask him for help.",
+  "voice": "ben"
+ },
+ "rules.dialog-11": {
+  "text": "I did. And he isn't the caretaker. He's the head teacher!",
+  "voice": "ruby"
+ },
+ "rules.story-1": {
+  "text": "It was the quietest hour of the day. Everybody was taking an exam.",
+  "voice": "rose"
+ },
+ "rules.story-2": {
+  "text": "Suddenly there was music in the corridor.",
+  "voice": "rose"
+ },
+ "rules.story-3": {
+  "text": "You aren't allowed to use your phones!",
+  "voice": "khan"
+ },
+ "rules.story-4": {
+  "text": "But all the phones were on his desk.",
+  "voice": "rose"
+ },
+ "rules.story-5": {
+  "text": "Mr Khan followed the music to a row of lockers.",
+  "voice": "rose"
+ },
+ "rules.story-6": {
+  "text": "The locker which was singing had the number eighty-one.",
+  "voice": "rose"
+ },
+ "rules.story-7": {
+  "text": "Who does this belong to?",
+  "voice": "khan"
+ },
+ "rules.story-8": {
+  "text": "The caretaker opened it and found Mr Khan's lunch and his radio.",
+  "voice": "rose"
+ },
+ "rules.story-9": {
+  "text": "The class got ten more minutes for the exam.",
+  "voice": "rose"
+ },
+ "rules.listening-1": {
+  "text": "Hello, it's Mr Khan. Don't worry about the exam tomorrow.",
+  "voice": "khan"
+ },
+ "rules.listening-2": {
+  "text": "You should go to bed early tonight.",
+  "voice": "khan"
+ },
+ "rules.listening-3": {
+  "text": "Learn the rules which are on page thirty.",
+  "voice": "khan"
+ },
+ "rules.listening-4": {
+  "text": "You needn't learn the whole book.",
+  "voice": "khan"
+ },
+ "rules.listening-5": {
+  "text": "You're allowed to use a ruler, but you mustn't bring a phone.",
+  "voice": "khan"
+ },
+ "rules.listening-6": {
+  "text": "And I found some blue scissors yesterday. Are they yours?",
+  "voice": "khan"
+ },
+ "rules.listening-7": {
+  "text": "Good luck, and don't be late!",
+  "voice": "khan"
+ },
+ "rules.reading-1": {
+  "text": "Ben has never done his homework so badly. There was only one word on the page.",
+  "voice": "ruby"
+ },
+ "rules.reading-2": {
+  "text": "What's your excuse today?",
+  "voice": "khan"
+ },
+ "rules.reading-3": {
+  "text": "Ben whispered something about a parrot which eats paper.",
+  "voice": "ruby"
+ },
+ "rules.reading-4": {
+  "text": "Mr Khan didn't believe him. Ben got detention.",
+  "voice": "ruby"
+ },
+ "rules.reading-5": {
+  "text": "You should tell the truth! And your parents have to sign this letter.",
+  "voice": "khan"
+ },
+ "rules.reading-6": {
+  "text": "The next morning there was a big cage on Mr Khan's desk.",
+  "voice": "ruby"
+ },
+ "rules.reading-7": {
+  "text": "The parrot looked at the exams which were next to it.",
+  "voice": "ruby"
+ },
+ "rules.reading-8": {
+  "text": "It repeated two words again and again: homework and delicious.",
+  "voice": "ruby"
+ },
+ "rules.reading-9": {
+  "text": "So it's true! I promise I'll never ask again.",
+  "voice": "khan"
+ },
+ "rules.tell-1": {
+  "text": "At my school we aren't allowed to use our phones.",
+  "voice": "ben"
+ },
+ "rules.tell-2": {
+  "text": "We mustn't eat in the library, but we're allowed to drink water in lessons.",
+  "voice": "ben"
+ },
+ "rules.tell-3": {
+  "text": "We needn't wear a tie. I think school should start later!",
+  "voice": "ben"
+ },
+ "road-trip.since": {
+  "text": "since",
+  "voice": "rose"
+ },
+ "road-trip.petrol-station": {
+  "text": "petrol station",
+  "voice": "ruby"
+ },
+ "road-trip.to-rent": {
+  "text": "to rent",
+  "voice": "khan"
+ },
+ "road-trip.motorway": {
+  "text": "motorway",
+  "voice": "ben"
+ },
+ "road-trip.desert": {
+  "text": "desert",
+  "voice": "khan"
+ },
+ "road-trip.s01": {
+  "text": "We've been in the desert for two hours.",
+  "voice": "ben"
+ },
+ "road-trip.s02": {
+  "text": "We've had this car since Monday.",
+  "voice": "ruby"
+ },
+ "road-trip.s03": {
+  "text": "How long have you known Ruby?",
+  "voice": "rose"
+ },
+ "road-trip.s04": {
+  "text": "I haven't seen a petrol station for an hour.",
+  "voice": "khan"
+ },
+ "road-trip.s05": {
+  "text": "The motorway is closed.",
+  "voice": "ben"
+ },
+ "road-trip.s06": {
+  "text": "We rented the car a week ago.",
+  "voice": "ruby"
+ },
+ "road-trip.to-enjoy": {
+  "text": "to enjoy",
+  "voice": "khan"
+ },
+ "road-trip.to-mind": {
+  "text": "to mind",
+  "voice": "ben"
+ },
+ "road-trip.to-hike": {
+  "text": "to hike",
+  "voice": "ruby"
+ },
+ "road-trip.to-finish": {
+  "text": "to finish",
+  "voice": "ruby"
+ },
+ "road-trip.sunrise": {
+  "text": "sunrise",
+  "voice": "ruby"
+ },
+ "road-trip.s07": {
+  "text": "I enjoy hiking in the mountains.",
+  "voice": "rose"
+ },
+ "road-trip.s08": {
+  "text": "Do you mind opening the window?",
+  "voice": "khan"
+ },
+ "road-trip.s09": {
+  "text": "We finished packing at midnight.",
+  "voice": "ben"
+ },
+ "road-trip.s10": {
+  "text": "My dad hates driving in the dark.",
+  "voice": "rose"
+ },
+ "road-trip.s11": {
+  "text": "He left without saying goodbye.",
+  "voice": "khan"
+ },
+ "road-trip.s12": {
+  "text": "Have you ever seen the sunrise in the desert?",
+  "voice": "ben"
+ },
+ "road-trip.to-want": {
+  "text": "to want",
+  "voice": "rose"
+ },
+ "road-trip.to-decide": {
+  "text": "to decide",
+  "voice": "rose"
+ },
+ "road-trip.to-try": {
+  "text": "to try",
+  "voice": "khan"
+ },
+ "road-trip.to-hope": {
+  "text": "to hope",
+  "voice": "rose"
+ },
+ "road-trip.to-turn": {
+  "text": "to turn",
+  "voice": "khan"
+ },
+ "road-trip.s13": {
+  "text": "I want to see the sunrise.",
+  "voice": "ruby"
+ },
+ "road-trip.s14": {
+  "text": "We decided to stay for another night.",
+  "voice": "rose"
+ },
+ "road-trip.s15": {
+  "text": "Ben is trying to read the map.",
+  "voice": "khan"
+ },
+ "road-trip.s16": {
+  "text": "They stopped to buy some water.",
+  "voice": "ben"
+ },
+ "road-trip.s17": {
+  "text": "Turn left at the petrol station.",
+  "voice": "ruby"
+ },
+ "road-trip.s18": {
+  "text": "She hopes to visit us again soon.",
+  "voice": "rose"
+ },
+ "road-trip.through": {
+  "text": "through",
+  "voice": "ruby"
+ },
+ "road-trip.across": {
+  "text": "across",
+  "voice": "ruby"
+ },
+ "road-trip.along": {
+  "text": "along",
+  "voice": "ruby"
+ },
+ "road-trip.past": {
+  "text": "past",
+  "voice": "ben"
+ },
+ "road-trip.valley": {
+  "text": "valley",
+  "voice": "ruby"
+ },
+ "road-trip.s19": {
+  "text": "We drove along the river.",
+  "voice": "khan"
+ },
+ "road-trip.s20": {
+  "text": "The road goes through a deep valley.",
+  "voice": "ruby"
+ },
+ "road-trip.s21": {
+  "text": "A horse ran across the road.",
+  "voice": "rose"
+ },
+ "road-trip.s22": {
+  "text": "Go past the school and turn right.",
+  "voice": "khan"
+ },
+ "road-trip.s23": {
+  "text": "I want to walk across the bridge.",
+  "voice": "ben"
+ },
+ "road-trip.s24": {
+  "text": "Can you see the farm in the valley?",
+  "voice": "ruby"
+ },
+ "road-trip.far": {
+  "text": "far",
+  "voice": "khan"
+ },
+ "road-trip.mile": {
+  "text": "mile",
+  "voice": "khan"
+ },
+ "road-trip.often": {
+  "text": "often",
+  "voice": "rose"
+ },
+ "road-trip.to-last": {
+  "text": "to last",
+  "voice": "ben"
+ },
+ "road-trip.crossroads": {
+  "text": "crossroads",
+  "voice": "ruby"
+ },
+ "road-trip.s25": {
+  "text": "How far is it to the next town?",
+  "voice": "rose"
+ },
+ "road-trip.s26": {
+  "text": "How often do you visit your aunt?",
+  "voice": "khan"
+ },
+ "road-trip.s27": {
+  "text": "How long does the film last?",
+  "voice": "ben"
+ },
+ "road-trip.s28": {
+  "text": "It's fifty miles to the motorway.",
+  "voice": "ruby"
+ },
+ "road-trip.s29": {
+  "text": "I go hiking twice a month.",
+  "voice": "rose"
+ },
+ "road-trip.s30": {
+  "text": "Go straight on at the crossroads.",
+  "voice": "ben"
+ },
+ "road-trip.lorry": {
+  "text": "lorry",
+  "voice": "rose"
+ },
+ "road-trip.to-break-down": {
+  "text": "to break down",
+  "voice": "rose"
+ },
+ "road-trip.snake": {
+  "text": "snake",
+  "voice": "ben"
+ },
+ "road-trip.shade": {
+  "text": "shade",
+  "voice": "ruby"
+ },
+ "road-trip.heat": {
+  "text": "heat",
+  "voice": "rose"
+ },
+ "road-trip.tyre": {
+  "text": "tyre",
+  "voice": "rose"
+ },
+ "road-trip.to-lend": {
+  "text": "to lend",
+  "voice": "ruby"
+ },
+ "road-trip.sunset": {
+  "text": "sunset",
+  "voice": "ben"
+ },
+ "road-trip.rock": {
+  "text": "rock",
+  "voice": "khan"
+ },
+ "road-trip.toolbox": {
+  "text": "toolbox",
+  "voice": "khan"
+ },
+ "road-trip.dialog-1": {
+  "text": "How far is it to the next petrol station, dear?",
+  "voice": "rose"
+ },
+ "road-trip.dialog-2": {
+  "text": "It's another forty miles.",
+  "voice": "ruby"
+ },
+ "road-trip.dialog-3": {
+  "text": "Oh dear. We haven't got enough petrol. How long have we been in this desert?",
+  "voice": "rose"
+ },
+ "road-trip.dialog-4": {
+  "text": "For three hours.",
+  "voice": "ruby"
+ },
+ "road-trip.dialog-5": {
+  "text": "It feels like three days! Do you mind opening the window?",
+  "voice": "rose"
+ },
+ "road-trip.dialog-6": {
+  "text": "No problem. Look, there's a farm over there!",
+  "voice": "ruby"
+ },
+ "road-trip.dialog-7": {
+  "text": "Wonderful! How do we get there?",
+  "voice": "rose"
+ },
+ "road-trip.dialog-8": {
+  "text": "We have to drive along the river.",
+  "voice": "ruby"
+ },
+ "road-trip.dialog-9": {
+  "text": "And then? I don't want to turn around again.",
+  "voice": "rose"
+ },
+ "road-trip.dialog-10": {
+  "text": "Then across the bridge and past the trees.",
+  "voice": "ruby"
+ },
+ "road-trip.dialog-11": {
+  "text": "You're a better guide than my phone. If they have tea, we'll stay for the night!",
+  "voice": "rose"
+ },
+ "road-trip.story-1": {
+  "text": "We rented a big red car and drove west.",
+  "voice": "rose"
+ },
+ "road-trip.story-2": {
+  "text": "Ben wanted to read the map.",
+  "voice": "rose"
+ },
+ "road-trip.story-3": {
+  "text": "Go past the big rock, turn left and drive along the river!",
+  "voice": "ben"
+ },
+ "road-trip.story-4": {
+  "text": "One hour later we saw a big rock and a river.",
+  "voice": "rose"
+ },
+ "road-trip.story-5": {
+  "text": "Two hours later we saw a big rock and a river again.",
+  "voice": "rose"
+ },
+ "road-trip.story-6": {
+  "text": "Ben, how often have we been here?",
+  "voice": "rose"
+ },
+ "road-trip.story-7": {
+  "text": "Three times. But every time the rock is more beautiful!",
+  "voice": "ben"
+ },
+ "road-trip.story-8": {
+  "text": "He was right. The sun was going down, and the whole valley was red.",
+  "voice": "rose"
+ },
+ "road-trip.story-9": {
+  "text": "We've travelled a lot since then, but that was our best wrong turn.",
+  "voice": "rose"
+ },
+ "road-trip.listening-1": {
+  "text": "Good afternoon! Here is the traffic news.",
+  "voice": "khan"
+ },
+ "road-trip.listening-2": {
+  "text": "The motorway to Las Vegas has been closed since two o'clock.",
+  "voice": "khan"
+ },
+ "road-trip.listening-3": {
+  "text": "A lorry has lost its load, and there are oranges on the road.",
+  "voice": "khan"
+ },
+ "road-trip.listening-4": {
+  "text": "Drive through the valley and turn left at the second crossroads.",
+  "voice": "khan"
+ },
+ "road-trip.listening-5": {
+  "text": "It's thirty miles longer, but it's a beautiful road.",
+  "voice": "khan"
+ },
+ "road-trip.listening-6": {
+  "text": "There isn't a petrol station for ninety miles, so check your car.",
+  "voice": "khan"
+ },
+ "road-trip.listening-7": {
+  "text": "And please don't stop to eat the oranges!",
+  "voice": "khan"
+ },
+ "road-trip.reading-1": {
+  "text": "We have been on the road since seven o'clock.",
+  "voice": "ben"
+ },
+ "road-trip.reading-2": {
+  "text": "At noon we heard a loud bang. It was a tyre.",
+  "voice": "ben"
+ },
+ "road-trip.reading-3": {
+  "text": "There was no shade, and the heat was terrible.",
+  "voice": "ben"
+ },
+ "road-trip.reading-4": {
+  "text": "Ben sat down on a rock. The rock moved. It was a snake!",
+  "voice": "ben"
+ },
+ "road-trip.reading-5": {
+  "text": "I've never seen him run so fast.",
+  "voice": "ben"
+ },
+ "road-trip.reading-6": {
+  "text": "After an hour a lorry stopped, and a woman lent us her toolbox.",
+  "voice": "ben"
+ },
+ "road-trip.reading-7": {
+  "text": "Cars often break down here, so I always carry two boxes of cold water.",
+  "voice": "rose"
+ },
+ "road-trip.reading-8": {
+  "text": "We repaired the tyre and watched the sunset together.",
+  "voice": "ben"
+ },
+ "road-trip.reading-9": {
+  "text": "Ben watched it from the roof of the car.",
+  "voice": "ben"
+ },
+ "road-trip.tell-1": {
+  "text": "Last summer we wanted to see the sea, so we rented a small car.",
+  "voice": "rose"
+ },
+ "road-trip.tell-2": {
+  "text": "It was two hundred miles, and we drove for five hours.",
+  "voice": "rose"
+ },
+ "road-trip.tell-3": {
+  "text": "I enjoyed walking along the beach, but I didn't enjoy sleeping in the car!",
+  "voice": "rose"
+ },
+ "feeling-ill.ill": {
+  "text": "ill",
+  "voice": "khan"
+ },
+ "feeling-ill.to-feel": {
+  "text": "to feel",
+  "voice": "rose"
+ },
+ "feeling-ill.pale": {
+  "text": "pale",
+  "voice": "rose"
+ },
+ "feeling-ill.headache": {
+  "text": "headache",
+  "voice": "khan"
+ },
+ "feeling-ill.to-look": {
+  "text": "to look",
+  "voice": "khan"
+ },
+ "feeling-ill.s01": {
+  "text": "I feel very ill today.",
+  "voice": "rose"
+ },
+ "feeling-ill.s02": {
+  "text": "I've got a terrible headache.",
+  "voice": "khan"
+ },
+ "feeling-ill.s03": {
+  "text": "You look pale.",
+  "voice": "ben"
+ },
+ "feeling-ill.s04": {
+  "text": "The soup smells good.",
+  "voice": "ruby"
+ },
+ "feeling-ill.s05": {
+  "text": "She has felt tired since Sunday.",
+  "voice": "rose"
+ },
+ "feeling-ill.s06": {
+  "text": "Your idea sounds dangerous.",
+  "voice": "khan"
+ },
+ "feeling-ill.to-hurt": {
+  "text": "to hurt",
+  "voice": "khan"
+ },
+ "feeling-ill.myself": {
+  "text": "myself",
+  "voice": "ben"
+ },
+ "feeling-ill.mirror": {
+  "text": "mirror",
+  "voice": "khan"
+ },
+ "feeling-ill.to-introduce": {
+  "text": "to introduce",
+  "voice": "ruby"
+ },
+ "feeling-ill.knee": {
+  "text": "knee",
+  "voice": "khan"
+ },
+ "feeling-ill.s07": {
+  "text": "I've hurt myself.",
+  "voice": "ben"
+ },
+ "feeling-ill.s08": {
+  "text": "Ruby is looking at herself in the mirror.",
+  "voice": "ruby"
+ },
+ "feeling-ill.s09": {
+  "text": "My knee hurts.",
+  "voice": "rose"
+ },
+ "feeling-ill.s10": {
+  "text": "May I introduce myself?",
+  "voice": "ben"
+ },
+ "feeling-ill.s11": {
+  "text": "Did he repair the bike himself?",
+  "voice": "ruby"
+ },
+ "feeling-ill.s12": {
+  "text": "Be careful, you'll hurt yourself!",
+  "voice": "rose"
+ },
+ "feeling-ill.could": {
+  "text": "could",
+  "voice": "khan"
+ },
+ "feeling-ill.to-breathe": {
+  "text": "to breathe",
+  "voice": "khan"
+ },
+ "feeling-ill.crutches": {
+  "text": "crutches",
+  "voice": "ruby"
+ },
+ "feeling-ill.to-move": {
+  "text": "to move",
+  "voice": "ruby"
+ },
+ "feeling-ill.leg": {
+  "text": "leg",
+  "voice": "ben"
+ },
+ "feeling-ill.s13": {
+  "text": "I couldn't move my leg.",
+  "voice": "khan"
+ },
+ "feeling-ill.s14": {
+  "text": "He could walk with crutches after a week.",
+  "voice": "ben"
+ },
+ "feeling-ill.s15": {
+  "text": "Could you call a doctor, please?",
+  "voice": "ruby"
+ },
+ "feeling-ill.s16": {
+  "text": "Breathe in slowly.",
+  "voice": "rose"
+ },
+ "feeling-ill.s17": {
+  "text": "We were able to help the boy.",
+  "voice": "khan"
+ },
+ "feeling-ill.s18": {
+  "text": "My legs still hurt.",
+  "voice": "ben"
+ },
+ "feeling-ill.because": {
+  "text": "because",
+  "voice": "ben"
+ },
+ "feeling-ill.although": {
+  "text": "although",
+  "voice": "rose"
+ },
+ "feeling-ill.medicine": {
+  "text": "medicine",
+  "voice": "rose"
+ },
+ "feeling-ill.cough": {
+  "text": "cough",
+  "voice": "ben"
+ },
+ "feeling-ill.appointment": {
+  "text": "appointment",
+  "voice": "ruby"
+ },
+ "feeling-ill.s19": {
+  "text": "Ben is in bed because he is ill.",
+  "voice": "ruby"
+ },
+ "feeling-ill.s20": {
+  "text": "Although she was tired, she couldn't sleep.",
+  "voice": "khan"
+ },
+ "feeling-ill.s21": {
+  "text": "This medicine tastes awful.",
+  "voice": "ben"
+ },
+ "feeling-ill.s22": {
+  "text": "I've had this cough for a week.",
+  "voice": "ruby"
+ },
+ "feeling-ill.s23": {
+  "text": "I'm late because of the rain.",
+  "voice": "rose"
+ },
+ "feeling-ill.s24": {
+  "text": "You should make an appointment.",
+  "voice": "khan"
+ },
+ "feeling-ill.to-lie-down": {
+  "text": "to lie down",
+  "voice": "khan"
+ },
+ "feeling-ill.to-turn-off": {
+  "text": "to turn off",
+  "voice": "khan"
+ },
+ "feeling-ill.to-put-on": {
+  "text": "to put on",
+  "voice": "ruby"
+ },
+ "feeling-ill.to-take-off": {
+  "text": "to take off",
+  "voice": "ruby"
+ },
+ "feeling-ill.to-throw-away": {
+  "text": "to throw away",
+  "voice": "ruby"
+ },
+ "feeling-ill.s25": {
+  "text": "You should lie down.",
+  "voice": "ben"
+ },
+ "feeling-ill.s26": {
+  "text": "Put on a warm jumper.",
+  "voice": "ruby"
+ },
+ "feeling-ill.s27": {
+  "text": "Please take off your shoes.",
+  "voice": "rose"
+ },
+ "feeling-ill.s28": {
+  "text": "The TV is too loud. Turn it off!",
+  "voice": "khan"
+ },
+ "feeling-ill.s29": {
+  "text": "Have you thrown away the empty bottle?",
+  "voice": "ben"
+ },
+ "feeling-ill.s30": {
+  "text": "I couldn't get up this morning.",
+  "voice": "rose"
+ },
+ "feeling-ill.nurse": {
+  "text": "nurse",
+  "voice": "khan"
+ },
+ "feeling-ill.plaster": {
+  "text": "plaster",
+  "voice": "ruby"
+ },
+ "feeling-ill.ambulance": {
+  "text": "ambulance",
+  "voice": "rose"
+ },
+ "feeling-ill.to-bleed": {
+  "text": "to bleed",
+  "voice": "ben"
+ },
+ "feeling-ill.ankle": {
+  "text": "ankle",
+  "voice": "ruby"
+ },
+ "feeling-ill.waiting-room": {
+  "text": "waiting room",
+  "voice": "khan"
+ },
+ "feeling-ill.pain": {
+  "text": "pain",
+  "voice": "rose"
+ },
+ "feeling-ill.bandage": {
+  "text": "bandage",
+  "voice": "ben"
+ },
+ "feeling-ill.brave": {
+  "text": "brave",
+  "voice": "rose"
+ },
+ "feeling-ill.to-faint": {
+  "text": "to faint",
+  "voice": "rose"
+ },
+ "feeling-ill.dialog-1": {
+  "text": "Ouch! I've hurt myself.",
+  "voice": "ben"
+ },
+ "feeling-ill.dialog-2": {
+  "text": "You look pale. What happened?",
+  "voice": "ruby"
+ },
+ "feeling-ill.dialog-3": {
+  "text": "I tried to skate down this hill. I couldn't stop!",
+  "voice": "ben"
+ },
+ "feeling-ill.dialog-4": {
+  "text": "Can you move your leg?",
+  "voice": "ruby"
+ },
+ "feeling-ill.dialog-5": {
+  "text": "Yes, but my knee really hurts. I feel stupid.",
+  "voice": "ben"
+ },
+ "feeling-ill.dialog-6": {
+  "text": "You should see a doctor, although it isn't bleeding.",
+  "voice": "ruby"
+ },
+ "feeling-ill.dialog-7": {
+  "text": "No, no doctors! Can you tell me a joke?",
+  "voice": "ben"
+ },
+ "feeling-ill.dialog-8": {
+  "text": "Have you seen yourself in the mirror?",
+  "voice": "ruby"
+ },
+ "feeling-ill.dialog-9": {
+  "text": "No. Why are you laughing?",
+  "voice": "ben"
+ },
+ "feeling-ill.dialog-10": {
+  "text": "Because you've got a cactus on your head!",
+  "voice": "ruby"
+ },
+ "feeling-ill.dialog-11": {
+  "text": "What? Take it off! And don't tell Ruby!",
+  "voice": "ben"
+ },
+ "feeling-ill.story-1": {
+  "text": "When Ben was seven, he had a terrible cough.",
+  "voice": "rose"
+ },
+ "feeling-ill.story-2": {
+  "text": "He couldn't sleep, so I made him my special medicine.",
+  "voice": "rose"
+ },
+ "feeling-ill.story-3": {
+  "text": "It was tea with onions, honey and a lot of garlic.",
+  "voice": "rose"
+ },
+ "feeling-ill.story-4": {
+  "text": "It smells like old socks, Grandma!",
+  "voice": "ben"
+ },
+ "feeling-ill.story-5": {
+  "text": "Although it tasted awful, he drank the whole cup.",
+  "voice": "rose"
+ },
+ "feeling-ill.story-6": {
+  "text": "The next morning he jumped out of bed and ran to school.",
+  "voice": "rose"
+ },
+ "feeling-ill.story-7": {
+  "text": "I feel great! I don't need any more medicine!",
+  "voice": "ben"
+ },
+ "feeling-ill.story-8": {
+  "text": "That evening I looked behind his bed and found the tea in a vase.",
+  "voice": "rose"
+ },
+ "feeling-ill.story-9": {
+  "text": "Ben was well again. But my poor flowers were dead.",
+  "voice": "rose"
+ },
+ "feeling-ill.listening-1": {
+  "text": "Hello! This is Doctor Miller's practice.",
+  "voice": "rose"
+ },
+ "feeling-ill.listening-2": {
+  "text": "We can't answer the phone at the moment because we're closed.",
+  "voice": "rose"
+ },
+ "feeling-ill.listening-3": {
+  "text": "If you feel very ill, go to the hospital in Green Street.",
+  "voice": "rose"
+ },
+ "feeling-ill.listening-4": {
+  "text": "If you need an appointment, call again after nine o'clock.",
+  "voice": "rose"
+ },
+ "feeling-ill.listening-5": {
+  "text": "If you've only got a cold, you should stay in bed.",
+  "voice": "rose"
+ },
+ "feeling-ill.listening-6": {
+  "text": "Drink a lot of tea and turn off your phone.",
+  "voice": "rose"
+ },
+ "feeling-ill.listening-7": {
+  "text": "Get well soon!",
+  "voice": "rose"
+ },
+ "feeling-ill.reading-1": {
+  "text": "Ruby fell down the stairs because she was looking at her phone.",
+  "voice": "rose"
+ },
+ "feeling-ill.reading-2": {
+  "text": "Her ankle was blue, and her hand was bleeding.",
+  "voice": "rose"
+ },
+ "feeling-ill.reading-3": {
+  "text": "We don't need an ambulance. I can drive you to the hospital.",
+  "voice": "khan"
+ },
+ "feeling-ill.reading-4": {
+  "text": "They sat in the waiting room for an hour, and Mr Khan told bad jokes.",
+  "voice": "rose"
+ },
+ "feeling-ill.reading-5": {
+  "text": "Although Ruby was in pain, she had to laugh.",
+  "voice": "rose"
+ },
+ "feeling-ill.reading-6": {
+  "text": "A nurse put a plaster on her hand and a bandage on her ankle.",
+  "voice": "rose"
+ },
+ "feeling-ill.reading-7": {
+  "text": "Then Mr Khan saw the blood.",
+  "voice": "rose"
+ },
+ "feeling-ill.reading-8": {
+  "text": "He turned pale, sat down and fainted.",
+  "voice": "rose"
+ },
+ "feeling-ill.reading-9": {
+  "text": "Now the nurse is giving him a glass of water. Ruby is braver than him!",
+  "voice": "rose"
+ },
+ "feeling-ill.tell-1": {
+  "text": "Last winter I fell off my bike and hurt my arm.",
+  "voice": "ruby"
+ },
+ "feeling-ill.tell-2": {
+  "text": "I couldn't write for two weeks because my arm hurt too much.",
+  "voice": "ruby"
+ },
+ "feeling-ill.tell-3": {
+  "text": "Although I didn't have to do any homework, I was happy when I felt better.",
+  "voice": "ruby"
+ },
+ "the-big-game.to-collect": {
+  "text": "to collect",
+  "voice": "khan"
+ },
+ "the-big-game.goal": {
+  "text": "goal",
+  "voice": "rose"
+ },
+ "the-big-game.referee": {
+  "text": "referee",
+  "voice": "khan"
+ },
+ "the-big-game.to-score": {
+  "text": "to score",
+  "voice": "khan"
+ },
+ "the-big-game.crazy": {
+  "text": "crazy",
+  "voice": "ben"
+ },
+ "the-big-game.s01": {
+  "text": "I used to collect stamps.",
+  "voice": "khan"
+ },
+ "the-big-game.s02": {
+  "text": "My dad used to be a referee.",
+  "voice": "ben"
+ },
+ "the-big-game.s03": {
+  "text": "Did you use to play basketball?",
+  "voice": "ruby"
+ },
+ "the-big-game.s04": {
+  "text": "She has scored three goals.",
+  "voice": "rose"
+ },
+ "the-big-game.s05": {
+  "text": "We didn't use to like sport.",
+  "voice": "khan"
+ },
+ "the-big-game.s06": {
+  "text": "The fans are completely crazy.",
+  "voice": "ben"
+ },
+ "the-big-game.such": {
+  "text": "such",
+  "voice": "rose"
+ },
+ "the-big-game.spectator": {
+  "text": "spectator",
+  "voice": "rose"
+ },
+ "the-big-game.race": {
+  "text": "race",
+  "voice": "ben"
+ },
+ "the-big-game.amazing": {
+  "text": "amazing",
+  "voice": "ben"
+ },
+ "the-big-game.noise": {
+  "text": "noise",
+  "voice": "ruby"
+ },
+ "the-big-game.s07": {
+  "text": "It was such an exciting race!",
+  "voice": "ruby"
+ },
+ "the-big-game.s08": {
+  "text": "The spectators were so loud.",
+  "voice": "rose"
+ },
+ "the-big-game.s09": {
+  "text": "I've never heard such a noise.",
+  "voice": "khan"
+ },
+ "the-big-game.s10": {
+  "text": "You're so amazing!",
+  "voice": "ruby"
+ },
+ "the-big-game.s11": {
+  "text": "It was so hot that we stopped.",
+  "voice": "rose"
+ },
+ "the-big-game.s12": {
+  "text": "He ran faster than all the others.",
+  "voice": "khan"
+ },
+ "the-big-game.both": {
+  "text": "both",
+  "voice": "ben"
+ },
+ "the-big-game.neither": {
+  "text": "neither",
+  "voice": "rose"
+ },
+ "the-big-game.side": {
+  "text": "side",
+  "voice": "rose"
+ },
+ "the-big-game.half": {
+  "text": "half",
+  "voice": "rose"
+ },
+ "the-big-game.draw": {
+  "text": "draw",
+  "voice": "khan"
+ },
+ "the-big-game.s13": {
+  "text": "Both teams played very well.",
+  "voice": "ben"
+ },
+ "the-big-game.s14": {
+  "text": "Neither team scored in the first half.",
+  "voice": "ruby"
+ },
+ "the-big-game.s15": {
+  "text": "Both of us used to play for this team.",
+  "voice": "rose"
+ },
+ "the-big-game.s16": {
+  "text": "The match ended in a draw.",
+  "voice": "khan"
+ },
+ "the-big-game.s17": {
+  "text": "You can have either soup or cheese.",
+  "voice": "ben"
+ },
+ "the-big-game.s18": {
+  "text": "We sat on the wrong side.",
+  "voice": "ruby"
+ },
+ "the-big-game.forest": {
+  "text": "forest",
+  "voice": "ben"
+ },
+ "the-big-game.bear": {
+  "text": "bear",
+  "voice": "khan"
+ },
+ "the-big-game.to-hide": {
+  "text": "to hide",
+  "voice": "khan"
+ },
+ "the-big-game.wild": {
+  "text": "wild",
+  "voice": "ruby"
+ },
+ "the-big-game.to-feed": {
+  "text": "to feed",
+  "voice": "khan"
+ },
+ "the-big-game.s19": {
+  "text": "It's a bear, isn't it?",
+  "voice": "rose"
+ },
+ "the-big-game.s20": {
+  "text": "You didn't feed it, did you?",
+  "voice": "ben"
+ },
+ "the-big-game.s21": {
+  "text": "He can climb, can't he?",
+  "voice": "ruby"
+ },
+ "the-big-game.s22": {
+  "text": "Ruby lives in London, doesn't she?",
+  "voice": "rose"
+ },
+ "the-big-game.s23": {
+  "text": "You mustn't feed the wild animals.",
+  "voice": "khan"
+ },
+ "the-big-game.s24": {
+  "text": "They were hiding in the forest.",
+  "voice": "ben"
+ },
+ "the-big-game.shirt": {
+  "text": "shirt",
+  "voice": "ruby"
+ },
+ "the-big-game.size": {
+  "text": "size",
+  "voice": "ben"
+ },
+ "the-big-game.to-choose": {
+  "text": "to choose",
+  "voice": "ben"
+ },
+ "the-big-game.to-fit": {
+  "text": "to fit",
+  "voice": "rose"
+ },
+ "the-big-game.pair": {
+  "text": "pair",
+  "voice": "ruby"
+ },
+ "the-big-game.s25": {
+  "text": "I like the blue shirt, but the red one is cheaper.",
+  "voice": "ruby"
+ },
+ "the-big-game.s26": {
+  "text": "These shoes are too small. Have you got bigger ones?",
+  "voice": "rose"
+ },
+ "the-big-game.s27": {
+  "text": "Which one did you choose?",
+  "voice": "khan"
+ },
+ "the-big-game.s28": {
+  "text": "What size are you?",
+  "voice": "ben"
+ },
+ "the-big-game.s29": {
+  "text": "This pair doesn't fit me.",
+  "voice": "ruby"
+ },
+ "the-big-game.s30": {
+  "text": "That's such a beautiful hat!",
+  "voice": "khan"
+ },
+ "the-big-game.steam": {
+  "text": "steam",
+  "voice": "khan"
+ },
+ "the-big-game.geyser": {
+  "text": "geyser",
+  "voice": "ben"
+ },
+ "the-big-game.squirrel": {
+  "text": "squirrel",
+  "voice": "ben"
+ },
+ "the-big-game.binoculars": {
+  "text": "binoculars",
+  "voice": "khan"
+ },
+ "the-big-game.hole": {
+  "text": "hole",
+  "voice": "khan"
+ },
+ "the-big-game.sign": {
+  "text": "sign",
+  "voice": "ben"
+ },
+ "the-big-game.ground": {
+  "text": "ground",
+  "voice": "rose"
+ },
+ "the-big-game.track": {
+  "text": "track",
+  "voice": "rose"
+ },
+ "the-big-game.paw": {
+  "text": "paw",
+  "voice": "ruby"
+ },
+ "the-big-game.to-sneak": {
+  "text": "to sneak",
+  "voice": "ruby"
+ },
+ "the-big-game.dialog-1": {
+  "text": "This is such an exciting game, isn't it?",
+  "voice": "ben"
+ },
+ "the-big-game.dialog-2": {
+  "text": "Yes, but which team is ours?",
+  "voice": "ruby"
+ },
+ "the-big-game.dialog-3": {
+  "text": "The red one, I think. Or the white one?",
+  "voice": "ben"
+ },
+ "the-big-game.dialog-4": {
+  "text": "Both teams are wearing white!",
+  "voice": "ruby"
+ },
+ "the-big-game.dialog-5": {
+  "text": "Oh. You used to play baseball, didn't you?",
+  "voice": "ben"
+ },
+ "the-big-game.dialog-6": {
+  "text": "No, I used to play tennis.",
+  "voice": "ruby"
+ },
+ "the-big-game.dialog-7": {
+  "text": "Why is everybody standing up? Did somebody score?",
+  "voice": "ben"
+ },
+ "the-big-game.dialog-8": {
+  "text": "No, the ball is flying towards us!",
+  "voice": "ruby"
+ },
+ "the-big-game.dialog-9": {
+  "text": "I've got it! Look, I caught it! With my popcorn box!",
+  "voice": "ben"
+ },
+ "the-big-game.dialog-10": {
+  "text": "That was such a great catch!",
+  "voice": "ruby"
+ },
+ "the-big-game.dialog-11": {
+  "text": "We're on the big screen! Neither of us has got any popcorn now, but we're famous!",
+  "voice": "ben"
+ },
+ "the-big-game.story-1": {
+  "text": "Every year the teachers and the pupils run a race.",
+  "voice": "rose"
+ },
+ "the-big-game.story-2": {
+  "text": "You know, I used to be the fastest boy at my school.",
+  "voice": "khan"
+ },
+ "the-big-game.story-3": {
+  "text": "Ruby and Ben both laughed.",
+  "voice": "rose"
+ },
+ "the-big-game.story-4": {
+  "text": "On the big day Mr Khan wore a pair of very old trainers.",
+  "voice": "rose"
+ },
+ "the-big-game.story-5": {
+  "text": "He started so slowly that everybody was in front of him.",
+  "voice": "rose"
+ },
+ "the-big-game.story-6": {
+  "text": "Suddenly he ran past Ben, and then past Ruby.",
+  "voice": "rose"
+ },
+ "the-big-game.story-7": {
+  "text": "That's not possible, is it?",
+  "voice": "ruby"
+ },
+ "the-big-game.story-8": {
+  "text": "Then they saw the bear behind him.",
+  "voice": "rose"
+ },
+ "the-big-game.story-9": {
+  "text": "It only wanted his sandwich. But Mr Khan still has the school record.",
+  "voice": "rose"
+ },
+ "the-big-game.listening-1": {
+  "text": "Hi! You won't believe it. That was such a crazy match!",
+  "voice": "ruby"
+ },
+ "the-big-game.listening-2": {
+  "text": "Neither team scored in the first half.",
+  "voice": "ruby"
+ },
+ "the-big-game.listening-3": {
+  "text": "Then it rained so much that we couldn't see the ball.",
+  "voice": "ruby"
+ },
+ "the-big-game.listening-4": {
+  "text": "Our goalkeeper used to play for the other team, you know.",
+  "voice": "ruby"
+ },
+ "the-big-game.listening-5": {
+  "text": "In the last minute she ran across the field and scored!",
+  "voice": "ruby"
+ },
+ "the-big-game.listening-6": {
+  "text": "We won one nil, and both teams danced in the rain.",
+  "voice": "ruby"
+ },
+ "the-big-game.listening-7": {
+  "text": "You'll come to the next one, won't you?",
+  "voice": "ruby"
+ },
+ "the-big-game.reading-1": {
+  "text": "There are so many signs in Yellowstone, and all of them say the same.",
+  "voice": "khan"
+ },
+ "the-big-game.reading-2": {
+  "text": "Don't feed the animals!",
+  "voice": "khan"
+ },
+ "the-big-game.reading-3": {
+  "text": "At ten o'clock steam came out of a hole in the ground.",
+  "voice": "khan"
+ },
+ "the-big-game.reading-4": {
+  "text": "The geyser was so loud that both of us jumped.",
+  "voice": "khan"
+ },
+ "the-big-game.reading-5": {
+  "text": "I wanted to get my binoculars, but my bag was open and my biscuits were gone.",
+  "voice": "khan"
+ },
+ "the-big-game.reading-6": {
+  "text": "There were small tracks on the ground. It was a bear, wasn't it?",
+  "voice": "khan"
+ },
+ "the-big-game.reading-7": {
+  "text": "We followed the paw prints through the forest and sneaked behind a tree.",
+  "voice": "khan"
+ },
+ "the-big-game.reading-8": {
+  "text": "There sat the fattest squirrel in America.",
+  "voice": "khan"
+ },
+ "the-big-game.reading-9": {
+  "text": "Next to it was a sign. This one was new: Don't feed the squirrel!",
+  "voice": "khan"
+ },
+ "the-big-game.tell-1": {
+  "text": "I used to collect stones, and my room was full of them.",
+  "voice": "ben"
+ },
+ "the-big-game.tell-2": {
+  "text": "Now I play football twice a week, and both my dogs come with me.",
+  "voice": "ben"
+ },
+ "the-big-game.tell-3": {
+  "text": "Last month I scored in the last minute. It was such an amazing day!",
+  "voice": "ben"
+ },
+ "wildlife.kangaroo": {
+  "text": "kangaroo",
+  "voice": "ben"
+ },
+ "wildlife.to-call": {
+  "text": "to call",
+  "voice": "rose"
+ },
+ "wildlife.to-protect": {
+  "text": "to protect",
+  "voice": "ruby"
+ },
+ "wildlife.to-speak": {
+  "text": "to speak",
+  "voice": "ben"
+ },
+ "wildlife.insect": {
+  "text": "insect",
+  "voice": "ben"
+ },
+ "wildlife.s01": {
+  "text": "These animals are protected.",
+  "voice": "rose"
+ },
+ "wildlife.s02": {
+  "text": "What is this called in English?",
+  "voice": "khan"
+ },
+ "wildlife.s03": {
+  "text": "English is spoken in Australia.",
+  "voice": "ben"
+ },
+ "wildlife.s04": {
+  "text": "The insects are eaten by birds.",
+  "voice": "ruby"
+ },
+ "wildlife.s05": {
+  "text": "Are the kangaroos fed every day?",
+  "voice": "rose"
+ },
+ "wildlife.s06": {
+  "text": "A kangaroo can be bigger than a man.",
+  "voice": "khan"
+ },
+ "wildlife.to-save": {
+  "text": "to save",
+  "voice": "ruby"
+ },
+ "wildlife.to-discover": {
+  "text": "to discover",
+  "voice": "ruby"
+ },
+ "wildlife.to-destroy": {
+  "text": "to destroy",
+  "voice": "ben"
+ },
+ "wildlife.century": {
+  "text": "century",
+  "voice": "rose"
+ },
+ "wildlife.painting": {
+  "text": "painting",
+  "voice": "ben"
+ },
+ "wildlife.s07": {
+  "text": "The cave was discovered by a farmer.",
+  "voice": "ben"
+ },
+ "wildlife.s08": {
+  "text": "The paintings were made a long time ago.",
+  "voice": "ruby"
+ },
+ "wildlife.s09": {
+  "text": "Two hundred koalas were saved.",
+  "voice": "rose"
+ },
+ "wildlife.s10": {
+  "text": "When was this bridge built?",
+  "voice": "ben"
+ },
+ "wildlife.s11": {
+  "text": "The forest was destroyed by a fire.",
+  "voice": "ruby"
+ },
+ "wildlife.s12": {
+  "text": "My grandma was born in the last century.",
+  "voice": "rose"
+ },
+ "wildlife.nature": {
+  "text": "nature",
+  "voice": "khan"
+ },
+ "wildlife.crocodile": {
+  "text": "crocodile",
+  "voice": "ben"
+ },
+ "wildlife.spider": {
+  "text": "spider",
+  "voice": "ruby"
+ },
+ "wildlife.moon": {
+  "text": "moon",
+  "voice": "ruby"
+ },
+ "wildlife.sun": {
+  "text": "sun",
+  "voice": "rose"
+ },
+ "wildlife.s13": {
+  "text": "Crocodiles are dangerous.",
+  "voice": "khan"
+ },
+ "wildlife.s14": {
+  "text": "The crocodiles in this river are asleep.",
+  "voice": "ben"
+ },
+ "wildlife.s15": {
+  "text": "We must protect nature.",
+  "voice": "ruby"
+ },
+ "wildlife.s16": {
+  "text": "The moon is brighter than the stars.",
+  "voice": "rose"
+ },
+ "wildlife.s17": {
+  "text": "She isn't afraid of spiders.",
+  "voice": "khan"
+ },
+ "wildlife.s18": {
+  "text": "The sun rises at six o'clock.",
+  "voice": "ben"
+ },
+ "wildlife.whose": {
+  "text": "whose",
+  "voice": "rose"
+ },
+ "wildlife.place": {
+  "text": "place",
+  "voice": "ruby"
+ },
+ "wildlife.owner": {
+  "text": "owner",
+  "voice": "ruby"
+ },
+ "wildlife.to-grow-up": {
+  "text": "to grow up",
+  "voice": "khan"
+ },
+ "wildlife.tail": {
+  "text": "tail",
+  "voice": "ben"
+ },
+ "wildlife.s19": {
+  "text": "We met a farmer whose dog can swim.",
+  "voice": "ruby"
+ },
+ "wildlife.s20": {
+  "text": "This is the place where I grew up.",
+  "voice": "khan"
+ },
+ "wildlife.s21": {
+  "text": "Whose hat is this?",
+  "voice": "ben"
+ },
+ "wildlife.s22": {
+  "text": "I saw an animal whose tail was longer than its body.",
+  "voice": "ruby"
+ },
+ "wildlife.s23": {
+  "text": "The owner of the shop is very friendly.",
+  "voice": "rose"
+ },
+ "wildlife.s24": {
+  "text": "The park where we camped was very quiet.",
+  "voice": "khan"
+ },
+ "wildlife.each": {
+  "text": "each",
+  "voice": "ruby"
+ },
+ "wildlife.every": {
+  "text": "every",
+  "voice": "ruby"
+ },
+ "wildlife.all": {
+  "text": "all",
+  "voice": "khan"
+ },
+ "wildlife.whole": {
+  "text": "whole",
+  "voice": "ruby"
+ },
+ "wildlife.feather": {
+  "text": "feather",
+  "voice": "ruby"
+ },
+ "wildlife.s25": {
+  "text": "Every bird has got its own song.",
+  "voice": "ben"
+ },
+ "wildlife.s26": {
+  "text": "All the birds are singing.",
+  "voice": "ruby"
+ },
+ "wildlife.s27": {
+  "text": "We were awake the whole night.",
+  "voice": "rose"
+ },
+ "wildlife.s28": {
+  "text": "Each of us found a feather.",
+  "voice": "khan"
+ },
+ "wildlife.s29": {
+  "text": "The feathers are used for hats.",
+  "voice": "ben"
+ },
+ "wildlife.s30": {
+  "text": "I've read the whole book.",
+  "voice": "rose"
+ },
+ "wildlife.pouch": {
+  "text": "pouch",
+  "voice": "ruby"
+ },
+ "wildlife.vet": {
+  "text": "vet",
+  "voice": "khan"
+ },
+ "wildlife.to-weigh": {
+  "text": "to weigh",
+  "voice": "rose"
+ },
+ "wildlife.to-release": {
+  "text": "to release",
+  "voice": "ruby"
+ },
+ "wildlife.bush": {
+  "text": "bush",
+  "voice": "ben"
+ },
+ "wildlife.to-jump": {
+  "text": "to jump",
+  "voice": "rose"
+ },
+ "wildlife.injured": {
+  "text": "injured",
+  "voice": "khan"
+ },
+ "wildlife.orphan": {
+  "text": "orphan",
+  "voice": "ben"
+ },
+ "wildlife.scales": {
+  "text": "scales",
+  "voice": "ruby"
+ },
+ "wildlife.to-whistle": {
+  "text": "to whistle",
+  "voice": "ben"
+ },
+ "wildlife.dialog-1": {
+  "text": "Shh! She's just gone to sleep.",
+  "voice": "khan"
+ },
+ "wildlife.dialog-2": {
+  "text": "Oh, a little kangaroo! What is she called?",
+  "voice": "ruby"
+ },
+ "wildlife.dialog-3": {
+  "text": "Matilda. She was found next to the road last week.",
+  "voice": "khan"
+ },
+ "wildlife.dialog-4": {
+  "text": "Was she hurt?",
+  "voice": "ruby"
+ },
+ "wildlife.dialog-5": {
+  "text": "No, but she was cold. She is fed every three hours, day and night.",
+  "voice": "khan"
+ },
+ "wildlife.dialog-6": {
+  "text": "Were you awake the whole night?",
+  "voice": "ruby"
+ },
+ "wildlife.dialog-7": {
+  "text": "Yes, and now I feel like an old koala.",
+  "voice": "khan"
+ },
+ "wildlife.dialog-8": {
+  "text": "Whose bag is this? It's moving!",
+  "voice": "ruby"
+ },
+ "wildlife.dialog-9": {
+  "text": "Mine! She sleeps in it because it's warm and dark.",
+  "voice": "khan"
+ },
+ "wildlife.dialog-10": {
+  "text": "And where are your books?",
+  "voice": "ruby"
+ },
+ "wildlife.dialog-11": {
+  "text": "She ate them. Every page. I've never had such a good pupil!",
+  "voice": "khan"
+ },
+ "wildlife.story-1": {
+  "text": "In Australia there is a bird which is called a bowerbird.",
+  "voice": "rose"
+ },
+ "wildlife.story-2": {
+  "text": "He builds a small house and collects blue things for it.",
+  "voice": "rose"
+ },
+ "wildlife.story-3": {
+  "text": "One morning my blue pen was gone.",
+  "voice": "rose"
+ },
+ "wildlife.story-4": {
+  "text": "Then Ben's blue toothbrush was stolen.",
+  "voice": "rose"
+ },
+ "wildlife.story-5": {
+  "text": "Whose idea was this? Give it back!",
+  "voice": "ben"
+ },
+ "wildlife.story-6": {
+  "text": "We searched the whole camp, but nothing was found.",
+  "voice": "rose"
+ },
+ "wildlife.story-7": {
+  "text": "Behind the kitchen we saw a bird whose house was full of blue things.",
+  "voice": "rose"
+ },
+ "wildlife.story-8": {
+  "text": "He looked at us and danced.",
+  "voice": "rose"
+ },
+ "wildlife.story-9": {
+  "text": "A female bird was watching him, so we didn't take anything.",
+  "voice": "rose"
+ },
+ "wildlife.story-10": {
+  "text": "Now Ben has got a red toothbrush.",
+  "voice": "rose"
+ },
+ "wildlife.listening-1": {
+  "text": "Good morning! The rock which you can see is called Uluru.",
+  "voice": "ruby"
+ },
+ "wildlife.listening-2": {
+  "text": "It belongs to the Anangu, whose families have lived here for thousands of years.",
+  "voice": "ruby"
+ },
+ "wildlife.listening-3": {
+  "text": "There are caves where you can see very old paintings.",
+  "voice": "ruby"
+ },
+ "wildlife.listening-4": {
+  "text": "Climbing was banned in 2019.",
+  "voice": "ruby"
+ },
+ "wildlife.listening-5": {
+  "text": "Please don't touch the paintings, because they are easily destroyed.",
+  "voice": "ruby"
+ },
+ "wildlife.listening-6": {
+  "text": "The whole walk is ten kilometres, and there isn't much shade.",
+  "voice": "ruby"
+ },
+ "wildlife.listening-7": {
+  "text": "Each of you needs a hat and two bottles of water.",
+  "voice": "ruby"
+ },
+ "wildlife.reading-1": {
+  "text": "Matilda was an orphan. Her mother was hit by a lorry.",
+  "voice": "rose"
+ },
+ "wildlife.reading-2": {
+  "text": "The baby was found in the pouch. She was cold, but she wasn't injured.",
+  "voice": "rose"
+ },
+ "wildlife.reading-3": {
+  "text": "Every morning she was put on the scales by the vet.",
+  "voice": "rose"
+ },
+ "wildlife.reading-4": {
+  "text": "When she weighed five kilos, she jumped over the kitchen table.",
+  "voice": "rose"
+ },
+ "wildlife.reading-5": {
+  "text": "She's ready. We're going to release her on Friday.",
+  "voice": "rose"
+ },
+ "wildlife.reading-6": {
+  "text": "We drove to a place in the bush where other kangaroos live.",
+  "voice": "rose"
+ },
+ "wildlife.reading-7": {
+  "text": "Matilda looked at the trees, and then she looked at us.",
+  "voice": "rose"
+ },
+ "wildlife.reading-8": {
+  "text": "Mr Khan whistled, and she was gone.",
+  "voice": "rose"
+ },
+ "wildlife.reading-9": {
+  "text": "All of us cried a little, but Mr Khan used the whole box of tissues.",
+  "voice": "rose"
+ },
+ "wildlife.tell-1": {
+  "text": "My favourite animal is the koala. It lives in places where there are a lot of trees.",
+  "voice": "rose"
+ },
+ "wildlife.tell-2": {
+  "text": "Koalas sleep nearly the whole day, and each of them eats only one kind of leaf.",
+  "voice": "rose"
+ },
+ "wildlife.tell-3": {
+  "text": "Many forests were destroyed by fire, but today koalas are protected.",
+  "voice": "rose"
+ },
+ "memories.concert": {
+  "text": "concert",
+  "voice": "ruby"
+ },
+ "memories.performance": {
+  "text": "performance",
+  "voice": "khan"
+ },
+ "memories.stage": {
+  "text": "stage",
+  "voice": "ruby"
+ },
+ "memories.curtain": {
+  "text": "curtain",
+  "voice": "ruby"
+ },
+ "memories.to-realise": {
+  "text": "to realise",
+  "voice": "rose"
+ },
+ "memories.s01": {
+  "text": "The concert had already started.",
+  "voice": "khan"
+ },
+ "memories.s02": {
+  "text": "We hadn't bought any tickets.",
+  "voice": "ben"
+ },
+ "memories.s03": {
+  "text": "Then I realised that I had lost my phone.",
+  "voice": "ruby"
+ },
+ "memories.s04": {
+  "text": "The guests had gone home.",
+  "voice": "rose"
+ },
+ "memories.s05": {
+  "text": "Had you ever seen such a big stage?",
+  "voice": "khan"
+ },
+ "memories.s06": {
+  "text": "The curtain was opened slowly.",
+  "voice": "ben"
+ },
+ "memories.before": {
+  "text": "before",
+  "voice": "rose"
+ },
+ "memories.after": {
+  "text": "after",
+  "voice": "khan"
+ },
+ "memories.seat": {
+  "text": "seat",
+  "voice": "ben"
+ },
+ "memories.actor": {
+  "text": "actor",
+  "voice": "ben"
+ },
+ "memories.to-clap": {
+  "text": "to clap",
+  "voice": "ruby"
+ },
+ "memories.s07": {
+  "text": "After we had found our seats, the music began.",
+  "voice": "ruby"
+ },
+ "memories.s08": {
+  "text": "She had practised for weeks before she sang.",
+  "voice": "rose"
+ },
+ "memories.s09": {
+  "text": "After he had thanked us, the actor left the stage.",
+  "voice": "khan"
+ },
+ "memories.s10": {
+  "text": "Everybody clapped after the concert.",
+  "voice": "ruby"
+ },
+ "memories.s11": {
+  "text": "Turn off your phone before going in.",
+  "voice": "rose"
+ },
+ "memories.s12": {
+  "text": "When we arrived, the bus had left.",
+  "voice": "khan"
+ },
+ "memories.to-say": {
+  "text": "to say",
+  "voice": "ben"
+ },
+ "memories.to-tell": {
+  "text": "to tell",
+  "voice": "rose"
+ },
+ "memories.truth": {
+  "text": "truth",
+  "voice": "rose"
+ },
+ "memories.to-lie": {
+  "text": "to lie",
+  "voice": "ruby"
+ },
+ "memories.news": {
+  "text": "news",
+  "voice": "rose"
+ },
+ "memories.s13": {
+  "text": "Ruby said that she was tired.",
+  "voice": "ben"
+ },
+ "memories.s14": {
+  "text": "He told me that he would come later.",
+  "voice": "ruby"
+ },
+ "memories.s15": {
+  "text": "She said that she had seen a ghost.",
+  "voice": "rose"
+ },
+ "memories.s16": {
+  "text": "I told him the truth.",
+  "voice": "khan"
+ },
+ "memories.s17": {
+  "text": "The news was very good.",
+  "voice": "ben"
+ },
+ "memories.s18": {
+  "text": "I think that he was lying.",
+  "voice": "ruby"
+ },
+ "memories.to-wonder": {
+  "text": "to wonder",
+  "voice": "ben"
+ },
+ "memories.whether": {
+  "text": "whether",
+  "voice": "ben"
+ },
+ "memories.to-reply": {
+  "text": "to reply",
+  "voice": "khan"
+ },
+ "memories.stranger": {
+  "text": "stranger",
+  "voice": "ruby"
+ },
+ "memories.memory": {
+  "text": "memory",
+  "voice": "ben"
+ },
+ "memories.s19": {
+  "text": "A stranger asked me if I was from Sydney.",
+  "voice": "rose"
+ },
+ "memories.s20": {
+  "text": "She asked where I lived.",
+  "voice": "ben"
+ },
+ "memories.s21": {
+  "text": "I wondered whether he remembered me.",
+  "voice": "ruby"
+ },
+ "memories.s22": {
+  "text": "He replied that he couldn't swim.",
+  "voice": "rose"
+ },
+ "memories.s23": {
+  "text": "It's my earliest memory.",
+  "voice": "khan"
+ },
+ "memories.s24": {
+  "text": "They asked what had happened.",
+  "voice": "ben"
+ },
+ "memories.to-warn": {
+  "text": "to warn",
+  "voice": "khan"
+ },
+ "memories.to-remind": {
+  "text": "to remind",
+  "voice": "rose"
+ },
+ "memories.to-invite": {
+  "text": "to invite",
+  "voice": "rose"
+ },
+ "memories.to-bring": {
+  "text": "to bring",
+  "voice": "khan"
+ },
+ "memories.to-keep": {
+  "text": "to keep",
+  "voice": "rose"
+ },
+ "memories.s25": {
+  "text": "She told me to bring a jacket.",
+  "voice": "ruby"
+ },
+ "memories.s26": {
+  "text": "He asked us not to talk.",
+  "voice": "rose"
+ },
+ "memories.s27": {
+  "text": "Remind me to call my grandma.",
+  "voice": "khan"
+ },
+ "memories.s28": {
+  "text": "We were invited to a concert.",
+  "voice": "ben"
+ },
+ "memories.s29": {
+  "text": "I want you to keep this ring.",
+  "voice": "ruby"
+ },
+ "memories.s30": {
+  "text": "They warned him not to swim there.",
+  "voice": "khan"
+ },
+ "memories.attic": {
+  "text": "attic",
+  "voice": "rose"
+ },
+ "memories.dust": {
+  "text": "dust",
+  "voice": "ruby"
+ },
+ "memories.diary": {
+  "text": "diary",
+  "voice": "rose"
+ },
+ "memories.wedding": {
+  "text": "wedding",
+  "voice": "khan"
+ },
+ "memories.to-marry": {
+  "text": "to marry",
+  "voice": "rose"
+ },
+ "memories.suit": {
+  "text": "suit",
+  "voice": "ben"
+ },
+ "memories.ship": {
+  "text": "ship",
+  "voice": "khan"
+ },
+ "memories.to-cry": {
+  "text": "to cry",
+  "voice": "khan"
+ },
+ "memories.lonely": {
+  "text": "lonely",
+  "voice": "rose"
+ },
+ "memories.drawer": {
+  "text": "drawer",
+  "voice": "ben"
+ },
+ "memories.dialog-1": {
+  "text": "I was here in 1973, you know, just after they had opened it.",
+  "voice": "rose"
+ },
+ "memories.dialog-2": {
+  "text": "Did you come alone?",
+  "voice": "ruby"
+ },
+ "memories.dialog-3": {
+  "text": "Yes. After I had sold my car, I bought a ticket to Sydney.",
+  "voice": "rose"
+ },
+ "memories.dialog-4": {
+  "text": "What did your parents say?",
+  "voice": "ruby"
+ },
+ "memories.dialog-5": {
+  "text": "They told me not to go. My mother said that I was crazy!",
+  "voice": "rose"
+ },
+ "memories.dialog-6": {
+  "text": "But you went anyway!",
+  "voice": "ruby"
+ },
+ "memories.dialog-7": {
+  "text": "Of course. And that evening the man in the next seat asked me if I was cold.",
+  "voice": "rose"
+ },
+ "memories.dialog-8": {
+  "text": "Did he give you his jacket?",
+  "voice": "ruby"
+ },
+ "memories.dialog-9": {
+  "text": "He did. He had left his passport in it!",
+  "voice": "rose"
+ },
+ "memories.dialog-10": {
+  "text": "Did you see him again?",
+  "voice": "ruby"
+ },
+ "memories.dialog-11": {
+  "text": "Every day for forty years, dear. He was Ben's grandpa.",
+  "voice": "rose"
+ },
+ "memories.story-1": {
+  "text": "When I was twenty, I worked as a cleaner in a big theatre.",
+  "voice": "rose"
+ },
+ "memories.story-2": {
+  "text": "One evening, after everybody had left, I walked onto the stage.",
+  "voice": "rose"
+ },
+ "memories.story-3": {
+  "text": "I sang my favourite song to three hundred empty seats.",
+  "voice": "rose"
+ },
+ "memories.story-4": {
+  "text": "When I had finished, somebody clapped.",
+  "voice": "rose"
+ },
+ "memories.story-5": {
+  "text": "A stranger asked me if I sang every night.",
+  "voice": "rose"
+ },
+ "memories.story-6": {
+  "text": "I replied that I only cleaned the floor.",
+  "voice": "rose"
+ },
+ "memories.story-7": {
+  "text": "He told me to come back the next day in a nice dress.",
+  "voice": "rose"
+ },
+ "memories.story-8": {
+  "text": "And then you became a star, Grandma?",
+  "voice": "ben"
+ },
+ "memories.story-9": {
+  "text": "No, dear. He was the cook, and he needed a waitress!",
+  "voice": "rose"
+ },
+ "memories.listening-1": {
+  "text": "Hey! You won't believe what happened at the opera.",
+  "voice": "ben"
+ },
+ "memories.listening-2": {
+  "text": "Grandma had told me to wear a tie, but I had forgotten it.",
+  "voice": "ben"
+ },
+ "memories.listening-3": {
+  "text": "Before we went in, a man asked me if I worked there.",
+  "voice": "ben"
+ },
+ "memories.listening-4": {
+  "text": "I didn't understand him, so I said yes.",
+  "voice": "ben"
+ },
+ "memories.listening-5": {
+  "text": "Two minutes later I was standing on the stage with a plastic tree!",
+  "voice": "ben"
+ },
+ "memories.listening-6": {
+  "text": "He had told me not to move, so I stood there for an hour.",
+  "voice": "ben"
+ },
+ "memories.listening-7": {
+  "text": "Grandma said that I was the best tree she had ever seen.",
+  "voice": "ben"
+ },
+ "memories.reading-1": {
+  "text": "After Rose's aunt had died, Rose went up to the attic of her house.",
+  "voice": "khan"
+ },
+ "memories.reading-2": {
+  "text": "Under the dust she found a drawer which nobody had opened for years.",
+  "voice": "khan"
+ },
+ "memories.reading-3": {
+  "text": "There was a diary in it, and a photo of a man in a suit.",
+  "voice": "khan"
+ },
+ "memories.reading-4": {
+  "text": "In 1958 her aunt had met a sailor whose ship was going to Australia.",
+  "voice": "khan"
+ },
+ "memories.reading-5": {
+  "text": "He had asked her if she would marry him, and she had said yes.",
+  "voice": "khan"
+ },
+ "memories.reading-6": {
+  "text": "But her father told her not to go, and the wedding never happened.",
+  "voice": "khan"
+ },
+ "memories.reading-7": {
+  "text": "On the last page she had written that she was lonely without him.",
+  "voice": "khan"
+ },
+ "memories.reading-8": {
+  "text": "Rose cried a little. Then she saw an address in Sydney.",
+  "voice": "khan"
+ },
+ "memories.reading-9": {
+  "text": "Last week she knocked on a blue door, and an old man in a suit opened it.",
+  "voice": "khan"
+ },
+ "memories.tell-1": {
+  "text": "When I was six, I got lost at a market. My mum had told me not to run away.",
+  "voice": "rose"
+ },
+ "memories.tell-2": {
+  "text": "After I had looked everywhere, I asked a stranger if she knew my mum.",
+  "voice": "rose"
+ },
+ "memories.tell-3": {
+  "text": "She said that she didn't, but she gave me a strawberry. Then I saw my mum behind her!",
+  "voice": "rose"
+ },
+ "plans.reef": {
+  "text": "reef",
+  "voice": "rose"
+ },
+ "plans.to-dive": {
+  "text": "to dive",
+  "voice": "rose"
+ },
+ "plans.tonight": {
+  "text": "tonight",
+  "voice": "ruby"
+ },
+ "plans.instructor": {
+  "text": "instructor",
+  "voice": "khan"
+ },
+ "plans.to-join": {
+  "text": "to join",
+  "voice": "ben"
+ },
+ "plans.s01": {
+  "text": "We're diving at the reef tomorrow.",
+  "voice": "ben"
+ },
+ "plans.s02": {
+  "text": "I'm meeting the instructor tonight.",
+  "voice": "ruby"
+ },
+ "plans.s03": {
+  "text": "What are you doing on Saturday?",
+  "voice": "rose"
+ },
+ "plans.s04": {
+  "text": "The boat leaves at seven.",
+  "voice": "khan"
+ },
+ "plans.s05": {
+  "text": "Would you like to join us?",
+  "voice": "ben"
+ },
+ "plans.s06": {
+  "text": "She told us to be on time.",
+  "voice": "ruby"
+ },
+ "plans.forecast": {
+  "text": "forecast",
+  "voice": "ruby"
+ },
+ "plans.sun-cream": {
+  "text": "sun cream",
+  "voice": "ruby"
+ },
+ "plans.heavy": {
+  "text": "heavy",
+  "voice": "khan"
+ },
+ "plans.to-sink": {
+  "text": "to sink",
+  "voice": "ruby"
+ },
+ "plans.certainly": {
+  "text": "certainly",
+  "voice": "khan"
+ },
+ "plans.s07": {
+  "text": "That's heavy. I'll help you.",
+  "voice": "rose"
+ },
+ "plans.s08": {
+  "text": "Look at that boat! It's going to sink.",
+  "voice": "khan"
+ },
+ "plans.s09": {
+  "text": "The forecast says it will be sunny.",
+  "voice": "ben"
+ },
+ "plans.s10": {
+  "text": "He will certainly be late again.",
+  "voice": "rose"
+ },
+ "plans.s11": {
+  "text": "I'm going to buy some sun cream.",
+  "voice": "khan"
+ },
+ "plans.s12": {
+  "text": "We've got a lesson at nine tomorrow.",
+  "voice": "ben"
+ },
+ "plans.as-soon-as": {
+  "text": "as soon as",
+  "voice": "khan"
+ },
+ "plans.surface": {
+  "text": "surface",
+  "voice": "ruby"
+ },
+ "plans.to-return": {
+  "text": "to return",
+  "voice": "rose"
+ },
+ "plans.shark": {
+  "text": "shark",
+  "voice": "ruby"
+ },
+ "plans.ready": {
+  "text": "ready",
+  "voice": "khan"
+ },
+ "plans.s13": {
+  "text": "I'll call you when we get back.",
+  "voice": "ruby"
+ },
+ "plans.s14": {
+  "text": "As soon as you're ready, we'll start.",
+  "voice": "rose"
+ },
+ "plans.s15": {
+  "text": "We'll swim to the surface before it gets dark.",
+  "voice": "khan"
+ },
+ "plans.s16": {
+  "text": "What will you do when you see a shark?",
+  "voice": "ben"
+ },
+ "plans.s17": {
+  "text": "The boat returns at four o'clock.",
+  "voice": "ruby"
+ },
+ "plans.s18": {
+  "text": "Sharks are not as dangerous as people think.",
+  "voice": "rose"
+ },
+ "plans.might": {
+  "text": "might",
+  "voice": "khan"
+ },
+ "plans.maybe": {
+  "text": "maybe",
+  "voice": "ben"
+ },
+ "plans.turtle": {
+  "text": "turtle",
+  "voice": "rose"
+ },
+ "plans.current": {
+  "text": "current",
+  "voice": "ruby"
+ },
+ "plans.jellyfish": {
+  "text": "jellyfish",
+  "voice": "rose"
+ },
+ "plans.s19": {
+  "text": "We might see a turtle.",
+  "voice": "khan"
+ },
+ "plans.s20": {
+  "text": "Maybe the water is too cold.",
+  "voice": "ruby"
+ },
+ "plans.s21": {
+  "text": "She might not find the way.",
+  "voice": "rose"
+ },
+ "plans.s22": {
+  "text": "The current is stronger than yesterday.",
+  "voice": "khan"
+ },
+ "plans.s23": {
+  "text": "There might be jellyfish here.",
+  "voice": "ben"
+ },
+ "plans.s24": {
+  "text": "Ruby was stung by a jellyfish.",
+  "voice": "ruby"
+ },
+ "plans.unless": {
+  "text": "unless",
+  "voice": "ben"
+ },
+ "plans.mask": {
+  "text": "mask",
+  "voice": "rose"
+ },
+ "plans.to-cancel": {
+  "text": "to cancel",
+  "voice": "ben"
+ },
+ "plans.otherwise": {
+  "text": "otherwise",
+  "voice": "ben"
+ },
+ "plans.deep": {
+  "text": "deep",
+  "voice": "rose"
+ },
+ "plans.s25": {
+  "text": "We'll go out tomorrow unless the weather is bad.",
+  "voice": "rose"
+ },
+ "plans.s26": {
+  "text": "You can't dive unless you wear a mask.",
+  "voice": "khan"
+ },
+ "plans.s27": {
+  "text": "They will cancel the trip if it's too windy.",
+  "voice": "ben"
+ },
+ "plans.s28": {
+  "text": "Stay with me, otherwise you'll get lost.",
+  "voice": "ruby"
+ },
+ "plans.s29": {
+  "text": "How deep is the water here?",
+  "voice": "rose"
+ },
+ "plans.s30": {
+  "text": "The concert was cancelled because of the storm.",
+  "voice": "ben"
+ },
+ "plans.wreck": {
+  "text": "wreck",
+  "voice": "rose"
+ },
+ "plans.treasure": {
+  "text": "treasure",
+  "voice": "ruby"
+ },
+ "plans.anchor": {
+  "text": "anchor",
+  "voice": "khan"
+ },
+ "plans.coin": {
+  "text": "coin",
+  "voice": "khan"
+ },
+ "plans.crew": {
+  "text": "crew",
+  "voice": "khan"
+ },
+ "plans.to-explore": {
+  "text": "to explore",
+  "voice": "khan"
+ },
+ "plans.octopus": {
+  "text": "octopus",
+  "voice": "khan"
+ },
+ "plans.rusty": {
+  "text": "rusty",
+  "voice": "ruby"
+ },
+ "plans.bubble": {
+  "text": "bubble",
+  "voice": "rose"
+ },
+ "plans.to-glitter": {
+  "text": "to glitter",
+  "voice": "ruby"
+ },
+ "plans.dialog-1": {
+  "text": "Are you doing anything tomorrow morning?",
+  "voice": "ruby"
+ },
+ "plans.dialog-2": {
+  "text": "Yes, I'm meeting Ben at ten.",
+  "voice": "ben"
+ },
+ "plans.dialog-3": {
+  "text": "Bring him! We're diving at the reef. The boat leaves at eleven.",
+  "voice": "ruby"
+ },
+ "plans.dialog-4": {
+  "text": "Are there any sharks there?",
+  "voice": "ben"
+ },
+ "plans.dialog-5": {
+  "text": "There might be a small one. But they aren't interested in us.",
+  "voice": "ruby"
+ },
+ "plans.dialog-6": {
+  "text": "I won't come unless you swim in front of me!",
+  "voice": "ben"
+ },
+ "plans.dialog-7": {
+  "text": "Deal! What does the forecast say?",
+  "voice": "ruby"
+ },
+ "plans.dialog-8": {
+  "text": "It will be sunny, but it might be windy.",
+  "voice": "ben"
+ },
+ "plans.dialog-9": {
+  "text": "Good. I'll buy the sun cream and you carry the bags.",
+  "voice": "ruby"
+ },
+ "plans.dialog-10": {
+  "text": "And what will we do when we get back?",
+  "voice": "ben"
+ },
+ "plans.dialog-11": {
+  "text": "As soon as we're back, we're going to eat the biggest pizza in Australia!",
+  "voice": "ruby"
+ },
+ "plans.story-1": {
+  "text": "Tomorrow the whole class is going to the reef.",
+  "voice": "rose"
+ },
+ "plans.story-2": {
+  "text": "I might stay on the boat. Somebody has to watch the bags.",
+  "voice": "khan"
+ },
+ "plans.story-3": {
+  "text": "Mr Khan, you can't swim, can you?",
+  "voice": "ruby"
+ },
+ "plans.story-4": {
+  "text": "He looked at his shoes and didn't answer.",
+  "voice": "rose"
+ },
+ "plans.story-5": {
+  "text": "We'll teach you tonight. We're meeting at the hotel pool at eight!",
+  "voice": "ruby"
+ },
+ "plans.story-6": {
+  "text": "Unless you let go of the wall, you'll never learn it!",
+  "voice": "ben"
+ },
+ "plans.story-7": {
+  "text": "At midnight Mr Khan swam ten metres, and all the guests clapped.",
+  "voice": "rose"
+ },
+ "plans.story-8": {
+  "text": "The next day he was the first in the water and the last on the boat.",
+  "voice": "rose"
+ },
+ "plans.listening-1": {
+  "text": "Hi, everybody! We're arriving at the reef in ten minutes.",
+  "voice": "ruby"
+ },
+ "plans.listening-2": {
+  "text": "As soon as the boat stops, put on your masks.",
+  "voice": "ruby"
+ },
+ "plans.listening-3": {
+  "text": "Don't touch anything, otherwise you might destroy the reef.",
+  "voice": "ruby"
+ },
+ "plans.listening-4": {
+  "text": "We'll stay in the water for forty minutes unless the current gets too strong.",
+  "voice": "ruby"
+ },
+ "plans.listening-5": {
+  "text": "If you hear three whistles, swim back to the boat.",
+  "voice": "ruby"
+ },
+ "plans.listening-6": {
+  "text": "After that we're having lunch on a small island.",
+  "voice": "ruby"
+ },
+ "plans.listening-7": {
+  "text": "You might see a turtle there. Her name is Doris, and she loves salad.",
+  "voice": "ruby"
+ },
+ "plans.reading-1": {
+  "text": "Tomorrow Ruby and Ben are exploring an old wreck.",
+  "voice": "ben"
+ },
+ "plans.reading-2": {
+  "text": "The ship sank in 1890, but the crew was saved.",
+  "voice": "ben"
+ },
+ "plans.reading-3": {
+  "text": "The captain always said that there was still a treasure on board.",
+  "voice": "ben"
+ },
+ "plans.reading-4": {
+  "text": "We might be rich tomorrow! I'll buy a boat as soon as we find it!",
+  "voice": "ben"
+ },
+ "plans.reading-5": {
+  "text": "The next day they swam past the rusty anchor.",
+  "voice": "ben"
+ },
+ "plans.reading-6": {
+  "text": "Something was glittering behind a door. Coins!",
+  "voice": "ben"
+ },
+ "plans.reading-7": {
+  "text": "But an octopus was sitting on them. It took Ben's mask and gave him nothing.",
+  "voice": "ben"
+ },
+ "plans.reading-8": {
+  "text": "Ben came up in a cloud of bubbles.",
+  "voice": "ben"
+ },
+ "plans.reading-9": {
+  "text": "Then the instructor told him that the coins were made of chocolate.",
+  "voice": "ben"
+ },
+ "plans.reading-10": {
+  "text": "They are put there for the tourists every week!",
+  "voice": "ben"
+ },
+ "plans.tell-1": {
+  "text": "On Saturday I'm meeting two friends at the lake.",
+  "voice": "ben"
+ },
+ "plans.tell-2": {
+  "text": "We'll swim unless it's too cold, and we might rent a boat.",
+  "voice": "ben"
+ },
+ "plans.tell-3": {
+  "text": "As soon as I get home, I'm going to sleep for twelve hours!",
+  "voice": "ben"
+ },
+ "dreams.to-imagine": {
+  "text": "to imagine",
+  "voice": "rose"
+ },
+ "dreams.to-travel": {
+  "text": "to travel",
+  "voice": "ben"
+ },
+ "dreams.dream": {
+  "text": "dream",
+  "voice": "khan"
+ },
+ "dreams.rich": {
+  "text": "rich",
+  "voice": "rose"
+ },
+ "dreams.future": {
+  "text": "future",
+  "voice": "ruby"
+ },
+ "dreams.s01": {
+  "text": "I would live in a lighthouse.",
+  "voice": "ben"
+ },
+ "dreams.s02": {
+  "text": "What would you do in my place?",
+  "voice": "ruby"
+ },
+ "dreams.s03": {
+  "text": "We could travel to Tasmania.",
+  "voice": "rose"
+ },
+ "dreams.s04": {
+  "text": "Imagine a world without school!",
+  "voice": "khan"
+ },
+ "dreams.s05": {
+  "text": "I would never forget such a dream.",
+  "voice": "ben"
+ },
+ "dreams.s06": {
+  "text": "Nobody knows the future.",
+  "voice": "ruby"
+ },
+ "dreams.prize": {
+  "text": "prize",
+  "voice": "rose"
+ },
+ "dreams.to-spend": {
+  "text": "to spend",
+  "voice": "rose"
+ },
+ "dreams.to-share": {
+  "text": "to share",
+  "voice": "khan"
+ },
+ "dreams.poor": {
+  "text": "poor",
+  "voice": "ben"
+ },
+ "dreams.to-change": {
+  "text": "to change",
+  "voice": "rose"
+ },
+ "dreams.s07": {
+  "text": "If I won the prize, I would share it.",
+  "voice": "rose"
+ },
+ "dreams.s08": {
+  "text": "If we had more money, we would travel more.",
+  "voice": "khan"
+ },
+ "dreams.s09": {
+  "text": "What would you change if you could?",
+  "voice": "ben"
+ },
+ "dreams.s10": {
+  "text": "I wouldn't spend it on clothes.",
+  "voice": "rose"
+ },
+ "dreams.s11": {
+  "text": "If she knew the answer, she would tell us.",
+  "voice": "khan"
+ },
+ "dreams.s12": {
+  "text": "My aunt was poor when she was young.",
+  "voice": "ben"
+ },
+ "dreams.instead": {
+  "text": "instead",
+  "voice": "rose"
+ },
+ "dreams.to-apologise": {
+  "text": "to apologise",
+  "voice": "khan"
+ },
+ "dreams.argument": {
+  "text": "argument",
+  "voice": "khan"
+ },
+ "dreams.honest": {
+  "text": "honest",
+  "voice": "ruby"
+ },
+ "dreams.to-trust": {
+  "text": "to trust",
+  "voice": "ben"
+ },
+ "dreams.s13": {
+  "text": "If I were you, I would apologise.",
+  "voice": "ruby"
+ },
+ "dreams.s14": {
+  "text": "If he were honest, I would trust him.",
+  "voice": "rose"
+ },
+ "dreams.s15": {
+  "text": "What should I do instead?",
+  "voice": "khan"
+ },
+ "dreams.s16": {
+  "text": "They had an argument last night.",
+  "voice": "ben"
+ },
+ "dreams.s17": {
+  "text": "If it weren't so late, we could talk.",
+  "voice": "ruby"
+ },
+ "dreams.s18": {
+  "text": "To be honest, I forgot your birthday.",
+  "voice": "rose"
+ },
+ "dreams.to-wish": {
+  "text": "to wish",
+  "voice": "ruby"
+ },
+ "dreams.patient": {
+  "text": "patient",
+  "voice": "ruby"
+ },
+ "dreams.shy": {
+  "text": "shy",
+  "voice": "ben"
+ },
+ "dreams.garden": {
+  "text": "garden",
+  "voice": "khan"
+ },
+ "dreams.language": {
+  "text": "language",
+  "voice": "rose"
+ },
+ "dreams.s19": {
+  "text": "I wish we had a garden.",
+  "voice": "khan"
+ },
+ "dreams.s20": {
+  "text": "I wish I weren't so shy.",
+  "voice": "ruby"
+ },
+ "dreams.s21": {
+  "text": "I wish I could speak every language.",
+  "voice": "rose"
+ },
+ "dreams.s22": {
+  "text": "She wishes she were older.",
+  "voice": "khan"
+ },
+ "dreams.s23": {
+  "text": "If I were more patient, I would learn the guitar.",
+  "voice": "ben"
+ },
+ "dreams.s24": {
+  "text": "Every language has got its own rules.",
+  "voice": "ruby"
+ },
+ "dreams.rather": {
+  "text": "rather",
+  "voice": "rose"
+ },
+ "dreams.to-prefer": {
+  "text": "to prefer",
+  "voice": "rose"
+ },
+ "dreams.alone": {
+  "text": "alone",
+  "voice": "khan"
+ },
+ "dreams.crowded": {
+  "text": "crowded",
+  "voice": "ben"
+ },
+ "dreams.inside": {
+  "text": "inside",
+  "voice": "rose"
+ },
+ "dreams.s25": {
+  "text": "I'd rather go hiking than swim.",
+  "voice": "rose"
+ },
+ "dreams.s26": {
+  "text": "Would you rather stay inside?",
+  "voice": "khan"
+ },
+ "dreams.s27": {
+  "text": "He prefers the desert to the sea.",
+  "voice": "ben"
+ },
+ "dreams.s28": {
+  "text": "I would rather not go alone.",
+  "voice": "ruby"
+ },
+ "dreams.s29": {
+  "text": "The beach is too crowded for me.",
+  "voice": "rose"
+ },
+ "dreams.s30": {
+  "text": "Which do you prefer, tea or juice?",
+  "voice": "ben"
+ },
+ "dreams.genie": {
+  "text": "genie",
+  "voice": "ben"
+ },
+ "dreams.teapot": {
+  "text": "teapot",
+  "voice": "khan"
+ },
+ "dreams.to-rub": {
+  "text": "to rub",
+  "voice": "khan"
+ },
+ "dreams.to-appear": {
+  "text": "to appear",
+  "voice": "khan"
+ },
+ "dreams.to-disappear": {
+  "text": "to disappear",
+  "voice": "khan"
+ },
+ "dreams.invisible": {
+  "text": "invisible",
+  "voice": "ruby"
+ },
+ "dreams.palace": {
+  "text": "palace",
+  "voice": "rose"
+ },
+ "dreams.servant": {
+  "text": "servant",
+  "voice": "ruby"
+ },
+ "dreams.to-regret": {
+  "text": "to regret",
+  "voice": "khan"
+ },
+ "dreams.sausage": {
+  "text": "sausage",
+  "voice": "khan"
+ },
+ "dreams.dialog-1": {
+  "text": "What would you do if we won a million dollars?",
+  "voice": "ben"
+ },
+ "dreams.dialog-2": {
+  "text": "I'd buy a house with a garden.",
+  "voice": "ruby"
+ },
+ "dreams.dialog-3": {
+  "text": "Boring! I'd rather buy an island.",
+  "voice": "ben"
+ },
+ "dreams.dialog-4": {
+  "text": "Wouldn't you be lonely there?",
+  "voice": "ruby"
+ },
+ "dreams.dialog-5": {
+  "text": "I'd take my dogs. And Grandma, if she promised to cook.",
+  "voice": "ben"
+ },
+ "dreams.dialog-6": {
+  "text": "And what about me?",
+  "voice": "ruby"
+ },
+ "dreams.dialog-7": {
+  "text": "If you were nice to me, you could visit me on Sundays.",
+  "voice": "ben"
+ },
+ "dreams.dialog-8": {
+  "text": "I wish I had better friends!",
+  "voice": "ruby"
+ },
+ "dreams.dialog-9": {
+  "text": "Ha! Wait, they're reading out the numbers! Seven, eleven, thirty!",
+  "voice": "ben"
+ },
+ "dreams.dialog-10": {
+  "text": "If I were you, I'd look at the ticket.",
+  "voice": "ruby"
+ },
+ "dreams.dialog-11": {
+  "text": "We've won! Oh. Two dollars. Would you rather have an ice cream or a very small island?",
+  "voice": "ben"
+ },
+ "dreams.story-1": {
+  "text": "It had been a terrible day, and Mr Khan was sitting alone on the beach.",
+  "voice": "rose"
+ },
+ "dreams.story-2": {
+  "text": "I wish I were twelve again!",
+  "voice": "khan"
+ },
+ "dreams.story-3": {
+  "text": "Ruby and Ben heard him and had an idea.",
+  "voice": "rose"
+ },
+ "dreams.story-4": {
+  "text": "If you were twelve, what would you do today?",
+  "voice": "ruby"
+ },
+ "dreams.story-5": {
+  "text": "I'd eat chips for breakfast, I'd build a castle, and I wouldn't do any homework!",
+  "voice": "khan"
+ },
+ "dreams.story-6": {
+  "text": "One hour later they had built the biggest sandcastle in Australia.",
+  "voice": "rose"
+ },
+ "dreams.story-7": {
+  "text": "They shared a huge bag of chips and watched the sunset.",
+  "voice": "rose"
+ },
+ "dreams.story-8": {
+  "text": "And the homework, Mr Khan? You said that you wouldn't do any!",
+  "voice": "ben"
+ },
+ "dreams.story-9": {
+  "text": "That's right. So nobody has to do any tomorrow!",
+  "voice": "khan"
+ },
+ "dreams.listening-1": {
+  "text": "What would I do if I were rich? That's a difficult question.",
+  "voice": "rose"
+ },
+ "dreams.listening-2": {
+  "text": "I wouldn't buy a bigger house. I'd rather have a smaller one!",
+  "voice": "rose"
+ },
+ "dreams.listening-3": {
+  "text": "I would travel for a year and learn a new language.",
+  "voice": "rose"
+ },
+ "dreams.listening-4": {
+  "text": "My grandson wishes he had a horse, so I'd buy him one.",
+  "voice": "rose"
+ },
+ "dreams.listening-5": {
+  "text": "And I'd share the rest with people who are poor.",
+  "voice": "rose"
+ },
+ "dreams.listening-6": {
+  "text": "But if I were you, I wouldn't wait for a million dollars.",
+  "voice": "rose"
+ },
+ "dreams.listening-7": {
+  "text": "Life is short, dear. Go swimming today!",
+  "voice": "rose"
+ },
+ "dreams.reading-1": {
+  "text": "Ben found an old teapot on the beach and rubbed it.",
+  "voice": "ben"
+ },
+ "dreams.reading-2": {
+  "text": "A tired genie appeared. You've got three wishes, but be quick!",
+  "voice": "ben"
+ },
+ "dreams.reading-3": {
+  "text": "I wish I were invisible!",
+  "voice": "ben"
+ },
+ "dreams.reading-4": {
+  "text": "Ben disappeared, and a dog walked right into him.",
+  "voice": "ben"
+ },
+ "dreams.reading-5": {
+  "text": "For his second wish he asked for a palace with a hundred servants.",
+  "voice": "ben"
+ },
+ "dreams.reading-6": {
+  "text": "But the servants couldn't see him, so nobody brought him any food.",
+  "voice": "ben"
+ },
+ "dreams.reading-7": {
+  "text": "If I were you, I would think carefully about the last wish.",
+  "voice": "rose"
+ },
+ "dreams.reading-8": {
+  "text": "Ben was so hungry that he didn't think at all. I wish I had a sausage!",
+  "voice": "ben"
+ },
+ "dreams.reading-9": {
+  "text": "He has never regretted it. It was a very good sausage.",
+  "voice": "ben"
+ },
+ "dreams.tell-1": {
+  "text": "If I could live anywhere, I'd live near the sea.",
+  "voice": "ruby"
+ },
+ "dreams.tell-2": {
+  "text": "I would get up late, play football on the beach and learn a new language every year.",
+  "voice": "ruby"
+ },
+ "dreams.tell-3": {
+  "text": "I wish I had more time. But I'd rather live now than only dream!",
+  "voice": "ruby"
+ },
+ "opinions.opinion": {
+  "text": "opinion",
+  "voice": "khan"
+ },
+ "opinions.to-agree": {
+  "text": "to agree",
+  "voice": "khan"
+ },
+ "opinions.to-disagree": {
+  "text": "to disagree",
+  "voice": "ruby"
+ },
+ "opinions.reason": {
+  "text": "reason",
+  "voice": "ruby"
+ },
+ "opinions.meat": {
+  "text": "meat",
+  "voice": "ben"
+ },
+ "opinions.s01": {
+  "text": "I agree with you.",
+  "voice": "ruby"
+ },
+ "opinions.s02": {
+  "text": "He doesn't agree with his sister.",
+  "voice": "rose"
+ },
+ "opinions.s03": {
+  "text": "In my opinion, we eat too much meat.",
+  "voice": "khan"
+ },
+ "opinions.s04": {
+  "text": "You're right, it's too expensive.",
+  "voice": "ben"
+ },
+ "opinions.s05": {
+  "text": "What is the reason for the noise?",
+  "voice": "ruby"
+ },
+ "opinions.s06": {
+  "text": "We often disagree about food.",
+  "voice": "rose"
+ },
+ "opinions.tram": {
+  "text": "tram",
+  "voice": "khan"
+ },
+ "opinions.traffic": {
+  "text": "traffic",
+  "voice": "rose"
+ },
+ "opinions.to-cycle": {
+  "text": "to cycle",
+  "voice": "ruby"
+ },
+ "opinions.pedestrian": {
+  "text": "pedestrian",
+  "voice": "ben"
+ },
+ "opinions.building": {
+  "text": "building",
+  "voice": "ruby"
+ },
+ "opinions.s07": {
+  "text": "I'm afraid of the traffic. So am I.",
+  "voice": "khan"
+ },
+ "opinions.s08": {
+  "text": "I like this building. So do I.",
+  "voice": "ben"
+ },
+ "opinions.s09": {
+  "text": "I can't see the tram. Neither can I.",
+  "voice": "ruby"
+ },
+ "opinions.s10": {
+  "text": "Ruby went by bus, and so did Ben.",
+  "voice": "khan"
+ },
+ "opinions.s11": {
+  "text": "I'd rather cycle than drive.",
+  "voice": "ben"
+ },
+ "opinions.s12": {
+  "text": "Pedestrians aren't allowed on this bridge.",
+  "voice": "ruby"
+ },
+ "opinions.however": {
+  "text": "however",
+  "voice": "khan"
+ },
+ "opinions.advantage": {
+  "text": "advantage",
+  "voice": "ben"
+ },
+ "opinions.disadvantage": {
+  "text": "disadvantage",
+  "voice": "rose"
+ },
+ "opinions.environment": {
+  "text": "environment",
+  "voice": "ben"
+ },
+ "opinions.besides": {
+  "text": "besides",
+  "voice": "rose"
+ },
+ "opinions.s13": {
+  "text": "Cars are fast. However, they are bad for the environment.",
+  "voice": "rose"
+ },
+ "opinions.s14": {
+  "text": "On the one hand it's cheap, on the other hand it's ugly.",
+  "voice": "khan"
+ },
+ "opinions.s15": {
+  "text": "What are the advantages of living here?",
+  "voice": "ben"
+ },
+ "opinions.s16": {
+  "text": "The biggest disadvantage is the noise.",
+  "voice": "ruby"
+ },
+ "opinions.s17": {
+  "text": "It's late. Besides, I'm hungry.",
+  "voice": "rose"
+ },
+ "opinions.s18": {
+  "text": "Trams are better for the environment than cars.",
+  "voice": "khan"
+ },
+ "opinions.to-guess": {
+  "text": "to guess",
+  "voice": "rose"
+ },
+ "opinions.to-joke": {
+  "text": "to joke",
+  "voice": "rose"
+ },
+ "opinions.impossible": {
+  "text": "impossible",
+  "voice": "rose"
+ },
+ "opinions.wallet": {
+  "text": "wallet",
+  "voice": "rose"
+ },
+ "opinions.twins": {
+  "text": "twins",
+  "voice": "ben"
+ },
+ "opinions.s19": {
+  "text": "They look the same. They must be twins.",
+  "voice": "ben"
+ },
+ "opinions.s20": {
+  "text": "That can't be my wallet.",
+  "voice": "rose"
+ },
+ "opinions.s21": {
+  "text": "You must be joking!",
+  "voice": "khan"
+ },
+ "opinions.s22": {
+  "text": "Can you guess how old she is?",
+  "voice": "ben"
+ },
+ "opinions.s23": {
+  "text": "He must have a lot of money.",
+  "voice": "ruby"
+ },
+ "opinions.s24": {
+  "text": "It's impossible to find a seat.",
+  "voice": "rose"
+ },
+ "opinions.platform": {
+  "text": "platform",
+  "voice": "ben"
+ },
+ "opinions.delay": {
+  "text": "delay",
+  "voice": "ben"
+ },
+ "opinions.clock": {
+  "text": "clock",
+  "voice": "khan"
+ },
+ "opinions.information": {
+  "text": "information",
+  "voice": "ruby"
+ },
+ "opinions.to-hold": {
+  "text": "to hold",
+  "voice": "rose"
+ },
+ "opinions.s25": {
+  "text": "Could you tell me where the platform is?",
+  "voice": "khan"
+ },
+ "opinions.s26": {
+  "text": "Do you know when the next train leaves?",
+  "voice": "ben"
+ },
+ "opinions.s27": {
+  "text": "I'd like to know if there is a delay.",
+  "voice": "ruby"
+ },
+ "opinions.s28": {
+  "text": "We need some information about the trip.",
+  "voice": "rose"
+ },
+ "opinions.s29": {
+  "text": "We'll meet under the clock.",
+  "voice": "khan"
+ },
+ "opinions.s30": {
+  "text": "Can you hold my bag for a moment?",
+  "voice": "ruby"
+ },
+ "opinions.to-vote": {
+  "text": "to vote",
+  "voice": "ruby"
+ },
+ "opinions.headline": {
+  "text": "headline",
+  "voice": "ruby"
+ },
+ "opinions.newspaper": {
+  "text": "newspaper",
+  "voice": "rose"
+ },
+ "opinions.mayor": {
+  "text": "mayor",
+  "voice": "ruby"
+ },
+ "opinions.citizen": {
+  "text": "citizen",
+  "voice": "ruby"
+ },
+ "opinions.speech": {
+  "text": "speech",
+  "voice": "khan"
+ },
+ "opinions.to-paint": {
+  "text": "to paint",
+  "voice": "ruby"
+ },
+ "opinions.majority": {
+  "text": "majority",
+  "voice": "rose"
+ },
+ "opinions.tree": {
+  "text": "tree",
+  "voice": "khan"
+ },
+ "opinions.car-park": {
+  "text": "car park",
+  "voice": "ben"
+ },
+ "opinions.dialog-1": {
+  "text": "They've been here for ten minutes, and they still disagree.",
+  "voice": "khan"
+ },
+ "opinions.dialog-2": {
+  "text": "What is it about?",
+  "voice": "ruby"
+ },
+ "opinions.dialog-3": {
+  "text": "Ruby wants to go to the museum. Ben thinks that museums are boring.",
+  "voice": "khan"
+ },
+ "opinions.dialog-4": {
+  "text": "I agree with Ruby.",
+  "voice": "ruby"
+ },
+ "opinions.dialog-5": {
+  "text": "So do I. However, it's the last sunny day.",
+  "voice": "khan"
+ },
+ "opinions.dialog-6": {
+  "text": "Do you know when the museum closes?",
+  "voice": "ruby"
+ },
+ "opinions.dialog-7": {
+  "text": "At six, I think. Oh! That can't be right.",
+  "voice": "khan"
+ },
+ "opinions.dialog-8": {
+  "text": "What's the matter?",
+  "voice": "ruby"
+ },
+ "opinions.dialog-9": {
+  "text": "The clock says ten past six! We must have the wrong time.",
+  "voice": "khan"
+ },
+ "opinions.dialog-10": {
+  "text": "Then we'll have to go to the beach.",
+  "voice": "ruby"
+ },
+ "opinions.dialog-11": {
+  "text": "Look at Ben. He's smiling. He must be the happiest boy in Melbourne!",
+  "voice": "khan"
+ },
+ "opinions.story-1": {
+  "text": "Ben was waiting for the tram when he saw a boy on the other side of the street.",
+  "voice": "rose"
+ },
+ "opinions.story-2": {
+  "text": "He had the same hair, the same nose and the same red jacket.",
+  "voice": "rose"
+ },
+ "opinions.story-3": {
+  "text": "That can't be true! I must be dreaming!",
+  "voice": "ben"
+ },
+ "opinions.story-4": {
+  "text": "Ben lifted his hand, and so did the boy.",
+  "voice": "rose"
+ },
+ "opinions.story-5": {
+  "text": "Ben jumped, and so did the boy.",
+  "voice": "rose"
+ },
+ "opinions.story-6": {
+  "text": "He must be my twin! I have to talk to him!",
+  "voice": "ben"
+ },
+ "opinions.story-7": {
+  "text": "He ran across the street and hit his nose.",
+  "voice": "rose"
+ },
+ "opinions.story-8": {
+  "text": "Ben, could you tell me why you're talking to a shop window?",
+  "voice": "khan"
+ },
+ "opinions.listening-1": {
+  "text": "Should cars be allowed in the city centre? In my opinion, no.",
+  "voice": "ruby"
+ },
+ "opinions.listening-2": {
+  "text": "The biggest advantage would be clean air.",
+  "voice": "ruby"
+ },
+ "opinions.listening-3": {
+  "text": "Besides, it would be safer for children who cycle to school.",
+  "voice": "ruby"
+ },
+ "opinions.listening-4": {
+  "text": "On the other hand, the trams are already very crowded.",
+  "voice": "ruby"
+ },
+ "opinions.listening-5": {
+  "text": "Many shops don't like the idea, and neither do the taxi drivers.",
+  "voice": "ruby"
+ },
+ "opinions.listening-6": {
+  "text": "However, I think we should try it for one summer.",
+  "voice": "ruby"
+ },
+ "opinions.listening-7": {
+  "text": "Do you agree with me? Call us and tell us why!",
+  "voice": "ruby"
+ },
+ "opinions.reading-1": {
+  "text": "There was a strange headline in the newspaper: The tree must go!",
+  "voice": "ruby"
+ },
+ "opinions.reading-2": {
+  "text": "The mayor wanted to build a car park instead.",
+  "voice": "ruby"
+ },
+ "opinions.reading-3": {
+  "text": "Ruby didn't agree, and neither did Ben.",
+  "voice": "ruby"
+ },
+ "opinions.reading-4": {
+  "text": "They painted a big sign: This tree is older than your car!",
+  "voice": "ruby"
+ },
+ "opinions.reading-5": {
+  "text": "On Saturday there was a meeting, and Mr Khan made a speech.",
+  "voice": "ruby"
+ },
+ "opinions.reading-6": {
+  "text": "A car park has one advantage. However, nobody has ever had a picnic in one!",
+  "voice": "khan"
+ },
+ "opinions.reading-7": {
+  "text": "Then the citizens voted, and the majority wanted to keep the tree.",
+  "voice": "ruby"
+ },
+ "opinions.reading-8": {
+  "text": "The mayor smiled. She was happy too, because she was sitting in the shade.",
+  "voice": "ruby"
+ },
+ "opinions.tell-1": {
+  "text": "In my opinion, phones should be allowed at school, but not in every lesson.",
+  "voice": "khan"
+ },
+ "opinions.tell-2": {
+  "text": "On the one hand you can look for information, on the other hand many pupils only play games.",
+  "voice": "khan"
+ },
+ "opinions.tell-3": {
+  "text": "I think we should keep them in our bags. However, my best friend doesn't agree with me.",
+  "voice": "khan"
+ },
+ "goodbye.to-learn": {
+  "text": "to learn",
+  "voice": "ruby"
+ },
+ "goodbye.rucksack": {
+  "text": "rucksack",
+  "voice": "ben"
+ },
+ "goodbye.blister": {
+  "text": "blister",
+  "voice": "ben"
+ },
+ "goodbye.all-day": {
+  "text": "all day",
+  "voice": "khan"
+ },
+ "goodbye.hut": {
+  "text": "hut",
+  "voice": "rose"
+ },
+ "goodbye.s01": {
+  "text": "I have been learning English for three years.",
+  "voice": "khan"
+ },
+ "goodbye.s02": {
+  "text": "It has been raining all day.",
+  "voice": "ben"
+ },
+ "goodbye.s03": {
+  "text": "How long have you been waiting?",
+  "voice": "ruby"
+ },
+ "goodbye.s04": {
+  "text": "My rucksack is heavier than yours.",
+  "voice": "rose"
+ },
+ "goodbye.s05": {
+  "text": "She's got a blister on her foot.",
+  "voice": "khan"
+ },
+ "goodbye.s06": {
+  "text": "We've been looking for the hut since four o'clock.",
+  "voice": "ben"
+ },
+ "goodbye.to-look-forward-to": {
+  "text": "to look forward to",
+  "voice": "rose"
+ },
+ "goodbye.to-celebrate": {
+  "text": "to celebrate",
+  "voice": "ben"
+ },
+ "goodbye.farewell": {
+  "text": "farewell",
+  "voice": "khan"
+ },
+ "goodbye.to-hug": {
+  "text": "to hug",
+  "voice": "khan"
+ },
+ "goodbye.host-family": {
+  "text": "host family",
+  "voice": "ben"
+ },
+ "goodbye.s07": {
+  "text": "I'm looking forward to the farewell party.",
+  "voice": "ruby"
+ },
+ "goodbye.s08": {
+  "text": "We're looking forward to seeing you again.",
+  "voice": "rose"
+ },
+ "goodbye.s09": {
+  "text": "My host family has invited everybody.",
+  "voice": "khan"
+ },
+ "goodbye.s10": {
+  "text": "They hugged me before I left.",
+  "voice": "ruby"
+ },
+ "goodbye.s11": {
+  "text": "Are you looking forward to going home?",
+  "voice": "rose"
+ },
+ "goodbye.s12": {
+  "text": "We're celebrating Ben's birthday tomorrow.",
+  "voice": "khan"
+ },
+ "goodbye.to-let": {
+  "text": "to let",
+  "voice": "ben"
+ },
+ "goodbye.strict": {
+  "text": "strict",
+  "voice": "ben"
+ },
+ "goodbye.to-tidy-up": {
+  "text": "to tidy up",
+  "voice": "khan"
+ },
+ "goodbye.to-wash-up": {
+  "text": "to wash up",
+  "voice": "rose"
+ },
+ "goodbye.permission": {
+  "text": "permission",
+  "voice": "rose"
+ },
+ "goodbye.s13": {
+  "text": "They let me stay up late.",
+  "voice": "ben"
+ },
+ "goodbye.s14": {
+  "text": "Ben always makes us laugh.",
+  "voice": "ruby"
+ },
+ "goodbye.s15": {
+  "text": "My host mother made me tidy up my room.",
+  "voice": "rose"
+ },
+ "goodbye.s16": {
+  "text": "We weren't allowed to go without permission.",
+  "voice": "khan"
+ },
+ "goodbye.s17": {
+  "text": "Let me wash up tonight.",
+  "voice": "ben"
+ },
+ "goodbye.s18": {
+  "text": "My parents are not as strict as yours.",
+  "voice": "ruby"
+ },
+ "goodbye.to-oversleep": {
+  "text": "to oversleep",
+  "voice": "ben"
+ },
+ "goodbye.alarm-clock": {
+  "text": "alarm clock",
+  "voice": "ruby"
+ },
+ "goodbye.to-notice": {
+  "text": "to notice",
+  "voice": "ruby"
+ },
+ "goodbye.luck": {
+  "text": "luck",
+  "voice": "ben"
+ },
+ "goodbye.to-catch": {
+  "text": "to catch",
+  "voice": "ben"
+ },
+ "goodbye.s19": {
+  "text": "If I had set my alarm clock, I wouldn't have overslept.",
+  "voice": "rose"
+ },
+ "goodbye.s20": {
+  "text": "If we hadn't hurried, we wouldn't have caught the train.",
+  "voice": "ben"
+ },
+ "goodbye.s21": {
+  "text": "I would have helped you.",
+  "voice": "ruby"
+ },
+ "goodbye.s22": {
+  "text": "What would you have done?",
+  "voice": "rose"
+ },
+ "goodbye.s23": {
+  "text": "We were lucky that nobody noticed.",
+  "voice": "khan"
+ },
+ "goodbye.s24": {
+  "text": "I wish I had stayed longer.",
+  "voice": "ben"
+ },
+ "goodbye.until": {
+  "text": "until",
+  "voice": "ruby"
+ },
+ "goodbye.by": {
+  "text": "by",
+  "voice": "rose"
+ },
+ "goodbye.to-hand-in": {
+  "text": "to hand in",
+  "voice": "ben"
+ },
+ "goodbye.form": {
+  "text": "form",
+  "voice": "khan"
+ },
+ "goodbye.to-land": {
+  "text": "to land",
+  "voice": "ben"
+ },
+ "goodbye.s25": {
+  "text": "You must hand in the form by Monday.",
+  "voice": "ruby"
+ },
+ "goodbye.s26": {
+  "text": "The café is open until midnight.",
+  "voice": "rose"
+ },
+ "goodbye.s27": {
+  "text": "We have to be at the airport by six.",
+  "voice": "khan"
+ },
+ "goodbye.s28": {
+  "text": "Let's wait until the rain stops.",
+  "voice": "ben"
+ },
+ "goodbye.s29": {
+  "text": "We talked until three in the morning.",
+  "voice": "ruby"
+ },
+ "goodbye.s30": {
+  "text": "Could you tell me when we land?",
+  "voice": "khan"
+ },
+ "goodbye.envelope": {
+  "text": "envelope",
+  "voice": "khan"
+ },
+ "goodbye.tear": {
+  "text": "tear",
+  "voice": "ruby"
+ },
+ "goodbye.window-seat": {
+  "text": "window seat",
+  "voice": "ruby"
+ },
+ "goodbye.cloud": {
+  "text": "cloud",
+  "voice": "ben"
+ },
+ "goodbye.seat-belt": {
+  "text": "seat belt",
+  "voice": "rose"
+ },
+ "goodbye.flight-attendant": {
+  "text": "flight attendant",
+  "voice": "khan"
+ },
+ "goodbye.wing": {
+  "text": "wing",
+  "voice": "rose"
+ },
+ "goodbye.homesick": {
+  "text": "homesick",
+  "voice": "ben"
+ },
+ "goodbye.page": {
+  "text": "page",
+  "voice": "rose"
+ },
+ "goodbye.to-fold": {
+  "text": "to fold",
+  "voice": "rose"
+ },
+ "goodbye.dialog-1": {
+  "text": "I can't believe it's our last evening. We've been travelling for so long.",
+  "voice": "ruby"
+ },
+ "goodbye.dialog-2": {
+  "text": "Are you looking forward to going home?",
+  "voice": "ben"
+ },
+ "goodbye.dialog-3": {
+  "text": "Yes and no. I miss my bed. But I'll miss the kangaroos too.",
+  "voice": "ruby"
+ },
+ "goodbye.dialog-4": {
+  "text": "What was the best moment?",
+  "voice": "ben"
+ },
+ "goodbye.dialog-5": {
+  "text": "The reef! If I hadn't come, I would never have seen Mr Khan swim.",
+  "voice": "ruby"
+ },
+ "goodbye.dialog-6": {
+  "text": "He made us all laugh.",
+  "voice": "ben"
+ },
+ "goodbye.dialog-7": {
+  "text": "And you? What would you have done differently?",
+  "voice": "ruby"
+ },
+ "goodbye.dialog-8": {
+  "text": "I would have taken more photos.",
+  "voice": "ben"
+ },
+ "goodbye.dialog-9": {
+  "text": "You can have mine. I've got two thousand!",
+  "voice": "ruby"
+ },
+ "goodbye.dialog-10": {
+  "text": "What time do we have to be ready by?",
+  "voice": "ben"
+ },
+ "goodbye.dialog-11": {
+  "text": "By six. So let's stay up until the last star disappears!",
+  "voice": "ruby"
+ },
+ "goodbye.story-1": {
+  "text": "The plane to London left at nine, and we had to be at the airport by seven.",
+  "voice": "rose"
+ },
+ "goodbye.story-2": {
+  "text": "At half past six everybody was sitting on the bus. Only Ben was missing.",
+  "voice": "rose"
+ },
+ "goodbye.story-3": {
+  "text": "He had set his alarm clock, but it was still on London time.",
+  "voice": "rose"
+ },
+ "goodbye.story-4": {
+  "text": "If you had listened to me, you would have noticed it!",
+  "voice": "ruby"
+ },
+ "goodbye.story-5": {
+  "text": "Ben ran to the bus in his pyjamas with one shoe.",
+  "voice": "rose"
+ },
+ "goodbye.story-6": {
+  "text": "At the airport they made us wait for five hours because of the fog.",
+  "voice": "rose"
+ },
+ "goodbye.story-7": {
+  "text": "You see? I could have slept until noon!",
+  "voice": "ben"
+ },
+ "goodbye.story-8": {
+  "text": "He flew across the whole world in his pyjamas.",
+  "voice": "rose"
+ },
+ "goodbye.listening-1": {
+  "text": "Dear pupils, dear host families, we've been travelling together for weeks.",
+  "voice": "khan"
+ },
+ "goodbye.listening-2": {
+  "text": "If somebody had told me that I would learn to swim, I would have laughed.",
+  "voice": "khan"
+ },
+ "goodbye.listening-3": {
+  "text": "You have made me laugh every day, and only sometimes cry.",
+  "voice": "khan"
+ },
+ "goodbye.listening-4": {
+  "text": "Thank you to the families who let us stay in their homes.",
+  "voice": "khan"
+ },
+ "goodbye.listening-5": {
+  "text": "I'm looking forward to seeing you all in London next year.",
+  "voice": "khan"
+ },
+ "goodbye.listening-6": {
+  "text": "Now let's celebrate until midnight!",
+  "voice": "khan"
+ },
+ "goodbye.listening-7": {
+  "text": "And please hand in your homework by Monday. I'm not joking!",
+  "voice": "khan"
+ },
+ "goodbye.reading-1": {
+  "text": "Ruby had the window seat and was looking at the wing.",
+  "voice": "khan"
+ },
+ "goodbye.reading-2": {
+  "text": "Under the clouds Australia was getting smaller and smaller.",
+  "voice": "khan"
+ },
+ "goodbye.reading-3": {
+  "text": "Her host family had given her an envelope and told her not to open it until the plane was in the air.",
+  "voice": "khan"
+ },
+ "goodbye.reading-4": {
+  "text": "On the first page she read: If you hadn't come, our house would have been too quiet.",
+  "voice": "khan"
+ },
+ "goodbye.reading-5": {
+  "text": "A tear fell on the paper.",
+  "voice": "khan"
+ },
+ "goodbye.reading-6": {
+  "text": "The flight attendant asked her if she was homesick.",
+  "voice": "khan"
+ },
+ "goodbye.reading-7": {
+  "text": "Yes. But I don't know which home I'm missing.",
+  "voice": "ruby"
+ },
+ "goodbye.reading-8": {
+  "text": "She folded the letter, unfastened her seat belt and went to look for Ben.",
+  "voice": "khan"
+ },
+ "goodbye.reading-9": {
+  "text": "He was asleep, and he was still wearing only one shoe.",
+  "voice": "khan"
+ },
+ "goodbye.tell-1": {
+  "text": "I've been learning English for two years, and it has made me braver.",
+  "voice": "ruby"
+ },
+ "goodbye.tell-2": {
+  "text": "If I had practised more at the beginning, I would have understood more films.",
+  "voice": "ruby"
+ },
+ "goodbye.tell-3": {
+  "text": "I'm looking forward to travelling, and I want to speak only English until the end of the trip!",
+  "voice": "ruby"
+ },
+ "family-and-pets.parents": {
+  "text": "parents",
+  "voice": "rose"
+ },
+ "family-and-pets.sister": {
+  "text": "sister",
+  "voice": "ruby"
+ },
+ "family-and-pets.brother": {
+  "text": "brother",
+  "voice": "ruby"
+ },
+ "family-and-pets.name": {
+  "text": "name",
+  "voice": "ben"
+ },
+ "family-and-pets.rabbit": {
+  "text": "rabbit",
+  "voice": "khan"
+ },
+ "family-and-pets.s01": {
+  "text": "Ben loves his rabbit.",
+  "voice": "ruby"
+ },
+ "family-and-pets.s02": {
+  "text": "Ruby loves her sister.",
+  "voice": "rose"
+ },
+ "family-and-pets.s03": {
+  "text": "What's your name?",
+  "voice": "khan"
+ },
+ "family-and-pets.s04": {
+  "text": "Our parents are at work.",
+  "voice": "ben"
+ },
+ "family-and-pets.s05": {
+  "text": "My brother is six.",
+  "voice": "ruby"
+ },
+ "family-and-pets.s06": {
+  "text": "They love their dogs.",
+  "voice": "rose"
+ },
+ "family-and-pets.who": {
+  "text": "who",
+  "voice": "khan"
+ },
+ "family-and-pets.what": {
+  "text": "what",
+  "voice": "ruby"
+ },
+ "family-and-pets.where": {
+  "text": "where",
+  "voice": "ben"
+ },
+ "family-and-pets.how": {
+  "text": "how",
+  "voice": "ruby"
+ },
+ "family-and-pets.old": {
+  "text": "old",
+  "voice": "ben"
+ },
+ "family-and-pets.s07": {
+  "text": "Who is your best friend?",
+  "voice": "khan"
+ },
+ "family-and-pets.s08": {
+  "text": "Where does your uncle live?",
+  "voice": "ben"
+ },
+ "family-and-pets.s09": {
+  "text": "How old is your sister?",
+  "voice": "ruby"
+ },
+ "family-and-pets.s10": {
+  "text": "What do you do at the weekend?",
+  "voice": "khan"
+ },
+ "family-and-pets.s11": {
+  "text": "Who are they?",
+  "voice": "ben"
+ },
+ "family-and-pets.s12": {
+  "text": "Where are my shoes?",
+  "voice": "ruby"
+ },
+ "family-and-pets.pet": {
+  "text": "pet",
+  "voice": "ben"
+ },
+ "family-and-pets.cat": {
+  "text": "cat",
+  "voice": "khan"
+ },
+ "family-and-pets.funny": {
+  "text": "funny",
+  "voice": "khan"
+ },
+ "family-and-pets.to-like": {
+  "text": "to like",
+  "voice": "rose"
+ },
+ "family-and-pets.to-bark": {
+  "text": "to bark",
+  "voice": "khan"
+ },
+ "family-and-pets.s13": {
+  "text": "Do you like cats? Yes, I do.",
+  "voice": "rose"
+ },
+ "family-and-pets.s14": {
+  "text": "Is your cat old? No, she isn't.",
+  "voice": "khan"
+ },
+ "family-and-pets.s15": {
+  "text": "Does your dog bark? Yes, he does.",
+  "voice": "ben"
+ },
+ "family-and-pets.s16": {
+  "text": "Have you got a pet? No, I haven't.",
+  "voice": "ruby"
+ },
+ "family-and-pets.s17": {
+  "text": "My rabbit is very funny.",
+  "voice": "rose"
+ },
+ "family-and-pets.s18": {
+  "text": "Are they your cats? Yes, they are.",
+  "voice": "khan"
+ },
+ "family-and-pets.photo": {
+  "text": "photo",
+  "voice": "khan"
+ },
+ "family-and-pets.uncle": {
+  "text": "uncle",
+  "voice": "ben"
+ },
+ "family-and-pets.tall": {
+  "text": "tall",
+  "voice": "rose"
+ },
+ "family-and-pets.glasses": {
+  "text": "glasses",
+  "voice": "khan"
+ },
+ "family-and-pets.hair": {
+  "text": "hair",
+  "voice": "khan"
+ },
+ "family-and-pets.s19": {
+  "text": "This is my uncle in the photo.",
+  "voice": "ben"
+ },
+ "family-and-pets.s20": {
+  "text": "These are my parents.",
+  "voice": "rose"
+ },
+ "family-and-pets.s21": {
+  "text": "Who is that tall man over there?",
+  "voice": "khan"
+ },
+ "family-and-pets.s22": {
+  "text": "My sister has got long hair.",
+  "voice": "ben"
+ },
+ "family-and-pets.s23": {
+  "text": "Those glasses are funny.",
+  "voice": "ruby"
+ },
+ "family-and-pets.s24": {
+  "text": "Are these your glasses?",
+  "voice": "rose"
+ },
+ "family-and-pets.month": {
+  "text": "month",
+  "voice": "ruby"
+ },
+ "family-and-pets.first": {
+  "text": "first",
+  "voice": "ruby"
+ },
+ "family-and-pets.second": {
+  "text": "second",
+  "voice": "ruby"
+ },
+ "family-and-pets.third": {
+  "text": "third",
+  "voice": "ben"
+ },
+ "family-and-pets.date": {
+  "text": "date",
+  "voice": "khan"
+ },
+ "family-and-pets.s25": {
+  "text": "My birthday is on the third of May.",
+  "voice": "khan"
+ },
+ "family-and-pets.s26": {
+  "text": "January is the first month.",
+  "voice": "ben"
+ },
+ "family-and-pets.s27": {
+  "text": "Her birthday is on the tenth of June.",
+  "voice": "ruby"
+ },
+ "family-and-pets.s28": {
+  "text": "What's the date today?",
+  "voice": "rose"
+ },
+ "family-and-pets.s29": {
+  "text": "This is my second cat.",
+  "voice": "khan"
+ },
+ "family-and-pets.s30": {
+  "text": "He lives on the third floor.",
+  "voice": "ruby"
+ },
+ "family-and-pets.guinea-pig": {
+  "text": "guinea pig",
+  "voice": "ruby"
+ },
+ "family-and-pets.carrot": {
+  "text": "carrot",
+  "voice": "ben"
+ },
+ "family-and-pets.kitchen": {
+  "text": "kitchen",
+  "voice": "ruby"
+ },
+ "family-and-pets.sofa": {
+  "text": "sofa",
+  "voice": "ben"
+ },
+ "family-and-pets.to-open": {
+  "text": "to open",
+  "voice": "ruby"
+ },
+ "family-and-pets.door": {
+  "text": "door",
+  "voice": "khan"
+ },
+ "family-and-pets.bathroom": {
+  "text": "bathroom",
+  "voice": "khan"
+ },
+ "family-and-pets.bed": {
+  "text": "bed",
+  "voice": "rose"
+ },
+ "family-and-pets.to-eat": {
+  "text": "to eat",
+  "voice": "khan"
+ },
+ "family-and-pets.ear": {
+  "text": "ear",
+  "voice": "khan"
+ },
+ "family-and-pets.dialog-1": {
+  "text": "Come in! Look, these are our family photos.",
+  "voice": "ruby"
+ },
+ "family-and-pets.dialog-2": {
+  "text": "Who is that tall man?",
+  "voice": "ben"
+ },
+ "family-and-pets.dialog-3": {
+  "text": "That's my uncle Joe. He's got three rabbits.",
+  "voice": "ruby"
+ },
+ "family-and-pets.dialog-4": {
+  "text": "What are their names?",
+  "voice": "ben"
+ },
+ "family-and-pets.dialog-5": {
+  "text": "Salt, Pepper and Ketchup! Have you got a pet?",
+  "voice": "ruby"
+ },
+ "family-and-pets.dialog-6": {
+  "text": "No, I haven't. But I like cats.",
+  "voice": "ben"
+ },
+ "family-and-pets.dialog-7": {
+  "text": "Me too! This is our cat. Her name is Queen.",
+  "voice": "ruby"
+ },
+ "family-and-pets.dialog-8": {
+  "text": "She's cute! How old is she?",
+  "voice": "ben"
+ },
+ "family-and-pets.dialog-9": {
+  "text": "She's two. Her birthday is on the first of April.",
+  "voice": "ruby"
+ },
+ "family-and-pets.dialog-10": {
+  "text": "Really? Is that a joke?",
+  "voice": "ben"
+ },
+ "family-and-pets.dialog-11": {
+  "text": "No, it isn't! But every year she gets a toy mouse.",
+  "voice": "ruby"
+ },
+ "family-and-pets.story-1": {
+  "text": "Ben has got two dogs, but he wants a rabbit too.",
+  "voice": "rose"
+ },
+ "family-and-pets.story-2": {
+  "text": "On his birthday there is a box on the table.",
+  "voice": "rose"
+ },
+ "family-and-pets.story-3": {
+  "text": "Is this my rabbit?",
+  "voice": "ben"
+ },
+ "family-and-pets.story-4": {
+  "text": "His parents smile.",
+  "voice": "rose"
+ },
+ "family-and-pets.story-5": {
+  "text": "Ben opens the box, but there isn't a rabbit.",
+  "voice": "rose"
+ },
+ "family-and-pets.story-6": {
+  "text": "Who is that?",
+  "voice": "ben"
+ },
+ "family-and-pets.story-7": {
+  "text": "It's a small robot with big ears.",
+  "voice": "rose"
+ },
+ "family-and-pets.story-8": {
+  "text": "The two dogs look at it and bark.",
+  "voice": "rose"
+ },
+ "family-and-pets.story-9": {
+  "text": "Then the robot barks too!",
+  "voice": "rose"
+ },
+ "family-and-pets.listening-1": {
+  "text": "Hi, it's Ruby! My family is really big.",
+  "voice": "ruby"
+ },
+ "family-and-pets.listening-2": {
+  "text": "I've got two brothers and a little sister.",
+  "voice": "ruby"
+ },
+ "family-and-pets.listening-3": {
+  "text": "Her name is Lily and she's four.",
+  "voice": "ruby"
+ },
+ "family-and-pets.listening-4": {
+  "text": "My brothers are thirteen. They're twins!",
+  "voice": "ruby"
+ },
+ "family-and-pets.listening-5": {
+  "text": "On Sundays our grandparents come for lunch.",
+  "voice": "ruby"
+ },
+ "family-and-pets.listening-6": {
+  "text": "Their dog comes too, and our cat hates him.",
+  "voice": "ruby"
+ },
+ "family-and-pets.listening-7": {
+  "text": "Have you got brothers or sisters? Tell me!",
+  "voice": "ruby"
+ },
+ "family-and-pets.reading-1": {
+  "text": "Ruby's sister Lily has got a guinea pig.",
+  "voice": "ruby"
+ },
+ "family-and-pets.reading-2": {
+  "text": "Its name is Houdini, and it loves carrots.",
+  "voice": "ruby"
+ },
+ "family-and-pets.reading-3": {
+  "text": "Today the little door is open. Where is Houdini?",
+  "voice": "ruby"
+ },
+ "family-and-pets.reading-4": {
+  "text": "Is he in the kitchen? No, he isn't.",
+  "voice": "ruby"
+ },
+ "family-and-pets.reading-5": {
+  "text": "Is he behind the sofa? No, but there is an old sandwich.",
+  "voice": "ruby"
+ },
+ "family-and-pets.reading-6": {
+  "text": "Ruby looks in the bathroom, and Lily looks in her bed.",
+  "voice": "ruby"
+ },
+ "family-and-pets.reading-7": {
+  "text": "Then their dad opens his bag. Two small ears!",
+  "voice": "ruby"
+ },
+ "family-and-pets.reading-8": {
+  "text": "Houdini is eating Dad's lunch.",
+  "voice": "ruby"
+ },
+ "my-day.wall": {
+  "text": "wall",
+  "voice": "ruby"
+ },
+ "my-day.chair": {
+  "text": "chair",
+  "voice": "ben"
+ },
+ "my-day.window": {
+  "text": "window",
+  "voice": "khan"
+ },
+ "my-day.shelf": {
+  "text": "shelf",
+  "voice": "ruby"
+ },
+ "my-day.lamp": {
+  "text": "lamp",
+  "voice": "khan"
+ },
+ "my-day.s01": {
+  "text": "My bag is under the chair.",
+  "voice": "khan"
+ },
+ "my-day.s02": {
+  "text": "There's a poster on the wall.",
+  "voice": "ben"
+ },
+ "my-day.s03": {
+  "text": "The lamp is next to the window.",
+  "voice": "ruby"
+ },
+ "my-day.s04": {
+  "text": "My books are on the shelf.",
+  "voice": "rose"
+ },
+ "my-day.s05": {
+  "text": "The dog is sleeping behind the door.",
+  "voice": "khan"
+ },
+ "my-day.s06": {
+  "text": "The chair is between the bed and the shelf.",
+  "voice": "ben"
+ },
+ "my-day.midday": {
+  "text": "midday",
+  "voice": "khan"
+ },
+ "my-day.quarter": {
+  "text": "quarter",
+  "voice": "khan"
+ },
+ "my-day.to-get-up": {
+  "text": "to get up",
+  "voice": "khan"
+ },
+ "my-day.to-brush": {
+  "text": "to brush",
+  "voice": "khan"
+ },
+ "my-day.tooth": {
+  "text": "tooth",
+  "voice": "khan"
+ },
+ "my-day.s07": {
+  "text": "I get up at half past six.",
+  "voice": "ruby"
+ },
+ "my-day.s08": {
+  "text": "It's quarter to eight.",
+  "voice": "rose"
+ },
+ "my-day.s09": {
+  "text": "What time is it?",
+  "voice": "khan"
+ },
+ "my-day.s10": {
+  "text": "School starts at ten past eight.",
+  "voice": "ruby"
+ },
+ "my-day.s11": {
+  "text": "I brush my teeth at eight o'clock.",
+  "voice": "rose"
+ },
+ "my-day.s12": {
+  "text": "We have lunch at half past twelve.",
+  "voice": "khan"
+ },
+ "my-day.always": {
+  "text": "always",
+  "voice": "rose"
+ },
+ "my-day.sometimes": {
+  "text": "sometimes",
+  "voice": "ruby"
+ },
+ "my-day.dinner": {
+  "text": "dinner",
+  "voice": "ruby"
+ },
+ "my-day.to-watch": {
+  "text": "to watch",
+  "voice": "ben"
+ },
+ "my-day.shower": {
+  "text": "shower",
+  "voice": "ruby"
+ },
+ "my-day.s13": {
+  "text": "I often read in bed.",
+  "voice": "ben"
+ },
+ "my-day.s14": {
+  "text": "He never cleans his room.",
+  "voice": "ruby"
+ },
+ "my-day.s15": {
+  "text": "We always have dinner at seven.",
+  "voice": "rose"
+ },
+ "my-day.s16": {
+  "text": "She sometimes watches films.",
+  "voice": "khan"
+ },
+ "my-day.s17": {
+  "text": "My brother is always hungry.",
+  "voice": "ben"
+ },
+ "my-day.s18": {
+  "text": "I never have a shower in the morning.",
+  "voice": "ruby"
+ },
+ "my-day.every-day": {
+  "text": "every day",
+  "voice": "ruby"
+ },
+ "my-day.now": {
+  "text": "now",
+  "voice": "ruby"
+ },
+ "my-day.piano": {
+  "text": "piano",
+  "voice": "ben"
+ },
+ "my-day.to-clean": {
+  "text": "to clean",
+  "voice": "rose"
+ },
+ "my-day.song": {
+  "text": "song",
+  "voice": "ben"
+ },
+ "my-day.s19": {
+  "text": "She plays the piano every day.",
+  "voice": "rose"
+ },
+ "my-day.s20": {
+  "text": "She is playing the piano now.",
+  "voice": "ben"
+ },
+ "my-day.s21": {
+  "text": "Look, Dad is cleaning the car!",
+  "voice": "ruby"
+ },
+ "my-day.s22": {
+  "text": "I'm doing my homework at the moment.",
+  "voice": "rose"
+ },
+ "my-day.s23": {
+  "text": "We don't watch TV every day.",
+  "voice": "khan"
+ },
+ "my-day.s24": {
+  "text": "Shh, the baby is sleeping!",
+  "voice": "ben"
+ },
+ "my-day.to-go": {
+  "text": "to go",
+  "voice": "ruby"
+ },
+ "my-day.bus-stop": {
+  "text": "bus stop",
+  "voice": "rose"
+ },
+ "my-day.afternoon": {
+  "text": "afternoon",
+  "voice": "khan"
+ },
+ "my-day.upstairs": {
+  "text": "upstairs",
+  "voice": "ben"
+ },
+ "my-day.work": {
+  "text": "work",
+  "voice": "ben"
+ },
+ "my-day.s25": {
+  "text": "I go to the bus stop at seven.",
+  "voice": "ruby"
+ },
+ "my-day.s26": {
+  "text": "Mum goes to work at half past seven.",
+  "voice": "rose"
+ },
+ "my-day.s27": {
+  "text": "We play in the park in the afternoon.",
+  "voice": "khan"
+ },
+ "my-day.s28": {
+  "text": "He is upstairs at the moment.",
+  "voice": "ben"
+ },
+ "my-day.s29": {
+  "text": "I don't work at the weekend.",
+  "voice": "ruby"
+ },
+ "my-day.s30": {
+  "text": "They meet at the bus stop every day.",
+  "voice": "khan"
+ },
+ "my-day.night": {
+  "text": "night",
+  "voice": "khan"
+ },
+ "my-day.mouse": {
+  "text": "mouse",
+  "voice": "ben"
+ },
+ "my-day.broom": {
+  "text": "broom",
+  "voice": "ben"
+ },
+ "my-day.floor": {
+  "text": "floor",
+  "voice": "khan"
+ },
+ "my-day.cupboard": {
+  "text": "cupboard",
+  "voice": "khan"
+ },
+ "my-day.living-room": {
+  "text": "living room",
+  "voice": "rose"
+ },
+ "my-day.to-wake-up": {
+  "text": "to wake up",
+  "voice": "ruby"
+ },
+ "my-day.clean": {
+  "text": "clean",
+  "voice": "ben"
+ },
+ "my-day.carpet": {
+  "text": "carpet",
+  "voice": "rose"
+ },
+ "my-day.plate": {
+  "text": "plate",
+  "voice": "ruby"
+ },
+ "my-day.dialog-1": {
+  "text": "Oh no, what time is it?",
+  "voice": "ben"
+ },
+ "my-day.dialog-2": {
+  "text": "It's quarter to eight.",
+  "voice": "ruby"
+ },
+ "my-day.dialog-3": {
+  "text": "I can't find my phone. It's always on my shelf!",
+  "voice": "ben"
+ },
+ "my-day.dialog-4": {
+  "text": "Is it under your bed?",
+  "voice": "ruby"
+ },
+ "my-day.dialog-5": {
+  "text": "No, there's only an old pizza. What are you doing?",
+  "voice": "ben"
+ },
+ "my-day.dialog-6": {
+  "text": "I'm calling your phone. Listen!",
+  "voice": "ruby"
+ },
+ "my-day.dialog-7": {
+  "text": "It's ringing! But where?",
+  "voice": "ben"
+ },
+ "my-day.dialog-8": {
+  "text": "Your dog is sleeping on it!",
+  "voice": "ruby"
+ },
+ "my-day.dialog-9": {
+  "text": "Bad dog! The bus comes in five minutes.",
+  "voice": "ben"
+ },
+ "my-day.dialog-10": {
+  "text": "I'm running to the bus stop now!",
+  "voice": "ruby"
+ },
+ "my-day.dialog-11": {
+  "text": "OK. Wait! Where are my shoes?",
+  "voice": "ben"
+ },
+ "my-day.story-1": {
+  "text": "Mr Khan always gets up at six o'clock.",
+  "voice": "rose"
+ },
+ "my-day.story-2": {
+  "text": "He has a shower and makes a cup of tea.",
+  "voice": "rose"
+ },
+ "my-day.story-3": {
+  "text": "Then he plays the guitar for ten minutes.",
+  "voice": "rose"
+ },
+ "my-day.story-4": {
+  "text": "At half past seven he goes to the bus stop.",
+  "voice": "rose"
+ },
+ "my-day.story-5": {
+  "text": "But today there is nobody at the bus stop.",
+  "voice": "rose"
+ },
+ "my-day.story-6": {
+  "text": "Where are the pupils? It's Monday!",
+  "voice": "khan"
+ },
+ "my-day.story-7": {
+  "text": "An old woman is walking her dog.",
+  "voice": "rose"
+ },
+ "my-day.story-8": {
+  "text": "Good morning, dear! It's Sunday today.",
+  "voice": "rose"
+ },
+ "my-day.story-9": {
+  "text": "Mr Khan goes home and sleeps in his tie.",
+  "voice": "rose"
+ },
+ "my-day.listening-1": {
+  "text": "Hey! I'm sitting in my new room.",
+  "voice": "ben"
+ },
+ "my-day.listening-2": {
+  "text": "It's upstairs, next to the bathroom.",
+  "voice": "ben"
+ },
+ "my-day.listening-3": {
+  "text": "My bed is under the window, so I always see the stars.",
+  "voice": "ben"
+ },
+ "my-day.listening-4": {
+  "text": "There's a big shelf between the door and the desk.",
+  "voice": "ben"
+ },
+ "my-day.listening-5": {
+  "text": "My dogs often sleep in front of my bed.",
+  "voice": "ben"
+ },
+ "my-day.listening-6": {
+  "text": "Grandma Rose is singing in the kitchen at the moment.",
+  "voice": "ben"
+ },
+ "my-day.listening-7": {
+  "text": "Come to my house on Saturday at three!",
+  "voice": "ben"
+ },
+ "my-day.reading-1": {
+  "text": "Every night Rose goes to bed at ten.",
+  "voice": "khan"
+ },
+ "my-day.reading-2": {
+  "text": "There are always dirty plates on the table.",
+  "voice": "khan"
+ },
+ "my-day.reading-3": {
+  "text": "But in the morning the kitchen is clean!",
+  "voice": "khan"
+ },
+ "my-day.reading-4": {
+  "text": "Tonight she wakes up at half past two.",
+  "voice": "khan"
+ },
+ "my-day.reading-5": {
+  "text": "Something is moving in the living room.",
+  "voice": "khan"
+ },
+ "my-day.reading-6": {
+  "text": "Rose looks under the carpet and behind the cupboard.",
+  "voice": "khan"
+ },
+ "my-day.reading-7": {
+  "text": "A small mouse is sitting on the floor with a little broom.",
+  "voice": "khan"
+ },
+ "my-day.reading-8": {
+  "text": "Now there is always cheese on Rose's plates.",
+  "voice": "khan"
+ },
+ "clothes-and-party.t-shirt": {
+  "text": "T-shirt",
+  "voice": "rose"
+ },
+ "clothes-and-party.sock": {
+  "text": "sock",
+  "voice": "ruby"
+ },
+ "clothes-and-party.pound": {
+  "text": "pound",
+  "voice": "ruby"
+ },
+ "clothes-and-party.shop-assistant": {
+  "text": "shop assistant",
+  "voice": "ben"
+ },
+ "clothes-and-party.skirt": {
+  "text": "skirt",
+  "voice": "ben"
+ },
+ "clothes-and-party.s01": {
+  "text": "How much is this skirt?",
+  "voice": "ruby"
+ },
+ "clothes-and-party.s02": {
+  "text": "How much are these socks?",
+  "voice": "rose"
+ },
+ "clothes-and-party.s03": {
+  "text": "The T-shirt is ten pounds.",
+  "voice": "khan"
+ },
+ "clothes-and-party.s04": {
+  "text": "Can I pay in euros?",
+  "voice": "ben"
+ },
+ "clothes-and-party.s05": {
+  "text": "The shop assistant is very friendly.",
+  "voice": "ruby"
+ },
+ "clothes-and-party.s06": {
+  "text": "They are five dollars.",
+  "voice": "rose"
+ },
+ "clothes-and-party.trousers": {
+  "text": "trousers",
+  "voice": "ben"
+ },
+ "clothes-and-party.jeans": {
+  "text": "jeans",
+  "voice": "ben"
+ },
+ "clothes-and-party.jacket": {
+  "text": "jacket",
+  "voice": "khan"
+ },
+ "clothes-and-party.blue": {
+  "text": "blue",
+  "voice": "khan"
+ },
+ "clothes-and-party.dress": {
+  "text": "dress",
+  "voice": "ben"
+ },
+ "clothes-and-party.s07": {
+  "text": "These trousers are too long.",
+  "voice": "khan"
+ },
+ "clothes-and-party.s08": {
+  "text": "Where are my blue jeans?",
+  "voice": "ben"
+ },
+ "clothes-and-party.s09": {
+  "text": "I need a new pair of trousers.",
+  "voice": "ruby"
+ },
+ "clothes-and-party.s10": {
+  "text": "Your jacket is on the chair.",
+  "voice": "khan"
+ },
+ "clothes-and-party.s11": {
+  "text": "She's wearing a blue dress.",
+  "voice": "ben"
+ },
+ "clothes-and-party.s12": {
+  "text": "These jeans don't fit me.",
+  "voice": "ruby"
+ },
+ "clothes-and-party.to-swim": {
+  "text": "to swim",
+  "voice": "khan"
+ },
+ "clothes-and-party.to-draw": {
+  "text": "to draw",
+  "voice": "khan"
+ },
+ "clothes-and-party.to-ride": {
+  "text": "to ride",
+  "voice": "khan"
+ },
+ "clothes-and-party.hobby": {
+  "text": "hobby",
+  "voice": "khan"
+ },
+ "clothes-and-party.free-time": {
+  "text": "free time",
+  "voice": "khan"
+ },
+ "clothes-and-party.s13": {
+  "text": "I like drawing animals.",
+  "voice": "rose"
+ },
+ "clothes-and-party.s14": {
+  "text": "She loves riding her bike.",
+  "voice": "khan"
+ },
+ "clothes-and-party.s15": {
+  "text": "Do you like swimming?",
+  "voice": "ben"
+ },
+ "clothes-and-party.s16": {
+  "text": "What do you do in your free time?",
+  "voice": "ruby"
+ },
+ "clothes-and-party.s17": {
+  "text": "He doesn't like dancing.",
+  "voice": "rose"
+ },
+ "clothes-and-party.s18": {
+  "text": "My hobby is cooking.",
+  "voice": "khan"
+ },
+ "clothes-and-party.party": {
+  "text": "party",
+  "voice": "khan"
+ },
+ "clothes-and-party.invitation": {
+  "text": "invitation",
+  "voice": "rose"
+ },
+ "clothes-and-party.cake": {
+  "text": "cake",
+  "voice": "ruby"
+ },
+ "clothes-and-party.idea": {
+  "text": "idea",
+  "voice": "ben"
+ },
+ "clothes-and-party.balloon": {
+  "text": "balloon",
+  "voice": "ben"
+ },
+ "clothes-and-party.s19": {
+  "text": "Let's have a party!",
+  "voice": "ben"
+ },
+ "clothes-and-party.s20": {
+  "text": "Let's bake a cake.",
+  "voice": "rose"
+ },
+ "clothes-and-party.s21": {
+  "text": "Shall we buy some balloons?",
+  "voice": "khan"
+ },
+ "clothes-and-party.s22": {
+  "text": "That's a good idea!",
+  "voice": "ben"
+ },
+ "clothes-and-party.s23": {
+  "text": "Thank you for the invitation.",
+  "voice": "ruby"
+ },
+ "clothes-and-party.s24": {
+  "text": "Let's meet at three o'clock.",
+  "voice": "rose"
+ },
+ "clothes-and-party.or": {
+  "text": "or",
+  "voice": "ben"
+ },
+ "clothes-and-party.so": {
+  "text": "so",
+  "voice": "ruby"
+ },
+ "clothes-and-party.vegetable": {
+  "text": "vegetable",
+  "voice": "rose"
+ },
+ "clothes-and-party.rice": {
+  "text": "rice",
+  "voice": "rose"
+ },
+ "clothes-and-party.chicken": {
+  "text": "chicken",
+  "voice": "rose"
+ },
+ "clothes-and-party.s25": {
+  "text": "I'm happy because it's my birthday.",
+  "voice": "khan"
+ },
+ "clothes-and-party.s26": {
+  "text": "It's cold, so I'm wearing a jacket.",
+  "voice": "ben"
+ },
+ "clothes-and-party.s27": {
+  "text": "He likes rice, but he doesn't like vegetables.",
+  "voice": "ruby"
+ },
+ "clothes-and-party.s28": {
+  "text": "Do you want chicken or fish?",
+  "voice": "rose"
+ },
+ "clothes-and-party.s29": {
+  "text": "I like cakes and sweets.",
+  "voice": "khan"
+ },
+ "clothes-and-party.s30": {
+  "text": "We can't play because it's raining.",
+  "voice": "ruby"
+ },
+ "clothes-and-party.scarf": {
+  "text": "scarf",
+  "voice": "rose"
+ },
+ "clothes-and-party.wool": {
+  "text": "wool",
+  "voice": "rose"
+ },
+ "clothes-and-party.to-knit": {
+  "text": "to knit",
+  "voice": "ruby"
+ },
+ "clothes-and-party.green": {
+  "text": "green",
+  "voice": "ben"
+ },
+ "clothes-and-party.yellow": {
+  "text": "yellow",
+  "voice": "ruby"
+ },
+ "clothes-and-party.coat": {
+  "text": "coat",
+  "voice": "ben"
+ },
+ "clothes-and-party.market-stall": {
+  "text": "market stall",
+  "voice": "ben"
+ },
+ "clothes-and-party.to-sell": {
+  "text": "to sell",
+  "voice": "ruby"
+ },
+ "clothes-and-party.glove": {
+  "text": "glove",
+  "voice": "rose"
+ },
+ "clothes-and-party.friendly": {
+  "text": "friendly",
+  "voice": "ben"
+ },
+ "clothes-and-party.dialog-1": {
+  "text": "It's Ruby's birthday on Friday. Let's have a party!",
+  "voice": "ben"
+ },
+ "clothes-and-party.dialog-2": {
+  "text": "Good idea! Shall we bake a cake?",
+  "voice": "ruby"
+ },
+ "clothes-and-party.dialog-3": {
+  "text": "Yes! I love baking. What does she like?",
+  "voice": "ben"
+ },
+ "clothes-and-party.dialog-4": {
+  "text": "She likes chocolate, but she doesn't like nuts.",
+  "voice": "ruby"
+ },
+ "clothes-and-party.dialog-5": {
+  "text": "OK. And what can we give her?",
+  "voice": "ben"
+ },
+ "clothes-and-party.dialog-6": {
+  "text": "There are nice T-shirts in the new shop.",
+  "voice": "ruby"
+ },
+ "clothes-and-party.dialog-7": {
+  "text": "How much are they? I've only got six pounds.",
+  "voice": "ben"
+ },
+ "clothes-and-party.dialog-8": {
+  "text": "They're twelve pounds, so we can buy one together.",
+  "voice": "ruby"
+ },
+ "clothes-and-party.dialog-9": {
+  "text": "Perfect! But don't tell Ruby!",
+  "voice": "ben"
+ },
+ "clothes-and-party.dialog-10": {
+  "text": "Oh no. She's standing next to me.",
+  "voice": "ruby"
+ },
+ "clothes-and-party.dialog-11": {
+  "text": "Hi, Ruby! We're talking about maths!",
+  "voice": "ben"
+ },
+ "clothes-and-party.story-1": {
+  "text": "Ben needs a new pair of trousers for the school concert.",
+  "voice": "rose"
+ },
+ "clothes-and-party.story-2": {
+  "text": "He doesn't like shopping, so his grandma goes to the shop.",
+  "voice": "rose"
+ },
+ "clothes-and-party.story-3": {
+  "text": "She comes home with a big bag.",
+  "voice": "rose"
+ },
+ "clothes-and-party.story-4": {
+  "text": "Grandma, these trousers are pink!",
+  "voice": "ben"
+ },
+ "clothes-and-party.story-5": {
+  "text": "Yes, dear, because pink is my favourite colour!",
+  "voice": "rose"
+ },
+ "clothes-and-party.story-6": {
+  "text": "There is no time, so Ben wears them.",
+  "voice": "rose"
+ },
+ "clothes-and-party.story-7": {
+  "text": "At the concert everybody looks at his legs.",
+  "voice": "rose"
+ },
+ "clothes-and-party.story-8": {
+  "text": "The next day four boys come to school in pink trousers.",
+  "voice": "rose"
+ },
+ "clothes-and-party.listening-1": {
+  "text": "Good afternoon and welcome to our summer sale!",
+  "voice": "khan"
+ },
+ "clothes-and-party.listening-2": {
+  "text": "Today all T-shirts are only five pounds.",
+  "voice": "khan"
+ },
+ "clothes-and-party.listening-3": {
+  "text": "Do you need a pair of jeans? They're on the second floor.",
+  "voice": "khan"
+ },
+ "clothes-and-party.listening-4": {
+  "text": "Buy two pairs of socks and get one free.",
+  "voice": "khan"
+ },
+ "clothes-and-party.listening-5": {
+  "text": "Our café is next to the main door.",
+  "voice": "khan"
+ },
+ "clothes-and-party.listening-6": {
+  "text": "Try our chocolate cake because it's really good!",
+  "voice": "khan"
+ },
+ "clothes-and-party.listening-7": {
+  "text": "We close at half past six. Enjoy your day!",
+  "voice": "khan"
+ },
+ "clothes-and-party.reading-1": {
+  "text": "Rose likes knitting because she can watch TV at the same time.",
+  "voice": "ruby"
+ },
+ "clothes-and-party.reading-2": {
+  "text": "She is knitting a scarf with green and yellow wool.",
+  "voice": "ruby"
+ },
+ "clothes-and-party.reading-3": {
+  "text": "But the film is very long, and so is the scarf.",
+  "voice": "ruby"
+ },
+ "clothes-and-party.reading-4": {
+  "text": "After the film it is seven metres long!",
+  "voice": "ruby"
+ },
+ "clothes-and-party.reading-5": {
+  "text": "On Saturday she goes to a market stall in Brighton.",
+  "voice": "ruby"
+ },
+ "clothes-and-party.reading-6": {
+  "text": "They sell coats and gloves there, but nobody wants a long scarf.",
+  "voice": "ruby"
+ },
+ "clothes-and-party.reading-7": {
+  "text": "Then a friendly man from the zoo stops.",
+  "voice": "ruby"
+ },
+ "clothes-and-party.reading-8": {
+  "text": "Now the giraffe is never cold in winter.",
+  "voice": "ruby"
+ },
+ "body-and-friends.arm": {
+  "text": "arm",
+  "voice": "ben"
+ },
+ "body-and-friends.back": {
+  "text": "back",
+  "voice": "ruby"
+ },
+ "body-and-friends.stomach": {
+  "text": "stomach",
+  "voice": "khan"
+ },
+ "body-and-friends.head": {
+  "text": "head",
+  "voice": "rose"
+ },
+ "body-and-friends.finger": {
+  "text": "finger",
+  "voice": "khan"
+ },
+ "body-and-friends.s01": {
+  "text": "My arm hurts.",
+  "voice": "ben"
+ },
+ "body-and-friends.s02": {
+  "text": "My fingers hurt.",
+  "voice": "ruby"
+ },
+ "body-and-friends.s03": {
+  "text": "Does your back hurt?",
+  "voice": "rose"
+ },
+ "body-and-friends.s04": {
+  "text": "I've got a stomach ache.",
+  "voice": "khan"
+ },
+ "body-and-friends.s05": {
+  "text": "He broke his arm last week.",
+  "voice": "ben"
+ },
+ "body-and-friends.s06": {
+  "text": "Put your hands on your head!",
+  "voice": "ruby"
+ },
+ "body-and-friends.doctor": {
+  "text": "doctor",
+  "voice": "ruby"
+ },
+ "body-and-friends.chemists": {
+  "text": "chemist's",
+  "voice": "ben"
+ },
+ "body-and-friends.to-come-in": {
+  "text": "to come in",
+  "voice": "rose"
+ },
+ "body-and-friends.to-sit-down": {
+  "text": "to sit down",
+  "voice": "khan"
+ },
+ "body-and-friends.toilet": {
+  "text": "toilet",
+  "voice": "khan"
+ },
+ "body-and-friends.s07": {
+  "text": "May I sit down, please?",
+  "voice": "rose"
+ },
+ "body-and-friends.s08": {
+  "text": "May I open the window?",
+  "voice": "khan"
+ },
+ "body-and-friends.s09": {
+  "text": "You may go to the toilet now.",
+  "voice": "ben"
+ },
+ "body-and-friends.s10": {
+  "text": "She may go home now.",
+  "voice": "rose"
+ },
+ "body-and-friends.s11": {
+  "text": "The doctor is in room two.",
+  "voice": "khan"
+ },
+ "body-and-friends.s12": {
+  "text": "Is there a chemist's near here?",
+  "voice": "ben"
+ },
+ "body-and-friends.to-speak-up": {
+  "text": "to speak up",
+  "voice": "ben"
+ },
+ "body-and-friends.minute": {
+  "text": "minute",
+  "voice": "rose"
+ },
+ "body-and-friends.problem": {
+  "text": "problem",
+  "voice": "khan"
+ },
+ "body-and-friends.of-course": {
+  "text": "of course",
+  "voice": "ruby"
+ },
+ "body-and-friends.to-call-back": {
+  "text": "to call back",
+  "voice": "rose"
+ },
+ "body-and-friends.s13": {
+  "text": "Could you help me, please?",
+  "voice": "ruby"
+ },
+ "body-and-friends.s14": {
+  "text": "Could you speak up, please?",
+  "voice": "rose"
+ },
+ "body-and-friends.s15": {
+  "text": "Could you wait a minute?",
+  "voice": "khan"
+ },
+ "body-and-friends.s16": {
+  "text": "Of course I can help you.",
+  "voice": "ben"
+ },
+ "body-and-friends.s17": {
+  "text": "What's the problem?",
+  "voice": "ruby"
+ },
+ "body-and-friends.s18": {
+  "text": "Could you call back later?",
+  "voice": "rose"
+ },
+ "body-and-friends.to-start-a-fight": {
+  "text": "to start a fight",
+  "voice": "ruby"
+ },
+ "body-and-friends.to-shout-at": {
+  "text": "to shout at",
+  "voice": "ruby"
+ },
+ "body-and-friends.angry": {
+  "text": "angry",
+  "voice": "ruby"
+ },
+ "body-and-friends.sad": {
+  "text": "sad",
+  "voice": "rose"
+ },
+ "body-and-friends.to-push": {
+  "text": "to push",
+  "voice": "ben"
+ },
+ "body-and-friends.s19": {
+  "text": "Who started the fight?",
+  "voice": "khan"
+ },
+ "body-and-friends.s20": {
+  "text": "Who did you see?",
+  "voice": "ruby"
+ },
+ "body-and-friends.s21": {
+  "text": "Why are you so sad?",
+  "voice": "rose"
+ },
+ "body-and-friends.s22": {
+  "text": "Who pushed you?",
+  "voice": "khan"
+ },
+ "body-and-friends.s23": {
+  "text": "He shouted at me.",
+  "voice": "ben"
+ },
+ "body-and-friends.s24": {
+  "text": "My friend was very angry.",
+  "voice": "ruby"
+ },
+ "body-and-friends.friendship": {
+  "text": "friendship",
+  "voice": "ben"
+ },
+ "body-and-friends.to-talk": {
+  "text": "to talk",
+  "voice": "rose"
+ },
+ "body-and-friends.to-listen-to": {
+  "text": "to listen to",
+  "voice": "ruby"
+ },
+ "body-and-friends.important": {
+  "text": "important",
+  "voice": "rose"
+ },
+ "body-and-friends.kind": {
+  "text": "kind",
+  "voice": "rose"
+ },
+ "body-and-friends.s25": {
+  "text": "Good friends help each other.",
+  "voice": "rose"
+ },
+ "body-and-friends.s26": {
+  "text": "We talk to each other every day.",
+  "voice": "khan"
+ },
+ "body-and-friends.s27": {
+  "text": "Please listen to me.",
+  "voice": "ben"
+ },
+ "body-and-friends.s28": {
+  "text": "They don't like each other.",
+  "voice": "ruby"
+ },
+ "body-and-friends.s29": {
+  "text": "She is always kind to me.",
+  "voice": "rose"
+ },
+ "body-and-friends.s30": {
+  "text": "Friendship is very important.",
+  "voice": "ben"
+ },
+ "body-and-friends.silly": {
+  "text": "silly",
+  "voice": "khan"
+ },
+ "body-and-friends.bully": {
+  "text": "bully",
+  "voice": "rose"
+ },
+ "body-and-friends.to-be-afraid": {
+  "text": "to be afraid",
+  "voice": "ruby"
+ },
+ "body-and-friends.nickname": {
+  "text": "nickname",
+  "voice": "ben"
+ },
+ "body-and-friends.corner": {
+  "text": "corner",
+  "voice": "khan"
+ },
+ "body-and-friends.courage": {
+  "text": "courage",
+  "voice": "rose"
+ },
+ "body-and-friends.to-stand-up": {
+  "text": "to stand up",
+  "voice": "ben"
+ },
+ "body-and-friends.together": {
+  "text": "together",
+  "voice": "ben"
+ },
+ "body-and-friends.to-nod": {
+  "text": "to nod",
+  "voice": "khan"
+ },
+ "body-and-friends.to-smile": {
+  "text": "to smile",
+  "voice": "ben"
+ },
+ "body-and-friends.dialog-1": {
+  "text": "Oh, hi. You can sit down.",
+  "voice": "ruby"
+ },
+ "body-and-friends.dialog-2": {
+  "text": "What's the problem? Are you sad?",
+  "voice": "ben"
+ },
+ "body-and-friends.dialog-3": {
+  "text": "Ben shouted at me, and I shouted at him.",
+  "voice": "ruby"
+ },
+ "body-and-friends.dialog-4": {
+  "text": "Who started the fight?",
+  "voice": "ben"
+ },
+ "body-and-friends.dialog-5": {
+  "text": "I don't know. I broke his ruler, but it was an accident!",
+  "voice": "ruby"
+ },
+ "body-and-friends.dialog-6": {
+  "text": "Did you say sorry?",
+  "voice": "ben"
+ },
+ "body-and-friends.dialog-7": {
+  "text": "No, I didn't. He was so angry.",
+  "voice": "ruby"
+ },
+ "body-and-friends.dialog-8": {
+  "text": "Let's go to him. You can talk to each other.",
+  "voice": "ben"
+ },
+ "body-and-friends.dialog-9": {
+  "text": "OK. Could you come with me?",
+  "voice": "ruby"
+ },
+ "body-and-friends.dialog-10": {
+  "text": "Of course! Look, he's coming to us.",
+  "voice": "ben"
+ },
+ "body-and-friends.dialog-11": {
+  "text": "And he's got two ice creams. One is for me!",
+  "voice": "ruby"
+ },
+ "body-and-friends.story-1": {
+  "text": "Mr Khan went to the doctor on Monday morning.",
+  "voice": "rose"
+ },
+ "body-and-friends.story-2": {
+  "text": "My head hurts, my back hurts and my fingers hurt.",
+  "voice": "khan"
+ },
+ "body-and-friends.story-3": {
+  "text": "May I see your hands, please?",
+  "voice": "ruby"
+ },
+ "body-and-friends.story-4": {
+  "text": "The doctor looked at his red fingers.",
+  "voice": "rose"
+ },
+ "body-and-friends.story-5": {
+  "text": "What did you do at the weekend?",
+  "voice": "ruby"
+ },
+ "body-and-friends.story-6": {
+  "text": "I played the guitar for ten hours.",
+  "voice": "khan"
+ },
+ "body-and-friends.story-7": {
+  "text": "The doctor gave him a small box from the chemist's.",
+  "voice": "rose"
+ },
+ "body-and-friends.story-8": {
+  "text": "It wasn't medicine. It was for his neighbours' ears!",
+  "voice": "rose"
+ },
+ "body-and-friends.listening-1": {
+  "text": "Good morning! Could you help me, please?",
+  "voice": "khan"
+ },
+ "body-and-friends.listening-2": {
+  "text": "Of course. What's the problem?",
+  "voice": "rose"
+ },
+ "body-and-friends.listening-3": {
+  "text": "My son's stomach hurts, and he didn't sleep.",
+  "voice": "khan"
+ },
+ "body-and-friends.listening-4": {
+  "text": "Oh dear. What did he eat yesterday?",
+  "voice": "rose"
+ },
+ "body-and-friends.listening-5": {
+  "text": "He was at a party. He ate six pieces of cake!",
+  "voice": "khan"
+ },
+ "body-and-friends.listening-6": {
+  "text": "Then he must drink a lot of tea and stay in bed today.",
+  "voice": "rose"
+ },
+ "body-and-friends.listening-7": {
+  "text": "And no more cake, please!",
+  "voice": "rose"
+ },
+ "body-and-friends.reading-1": {
+  "text": "Sam was new at school, and he had no friends.",
+  "voice": "ben"
+ },
+ "body-and-friends.reading-2": {
+  "text": "He always sat in the corner, alone at lunch.",
+  "voice": "ben"
+ },
+ "body-and-friends.reading-3": {
+  "text": "Two bullies gave him a silly nickname.",
+  "voice": "ben"
+ },
+ "body-and-friends.reading-4": {
+  "text": "Many pupils saw it, but they were afraid.",
+  "voice": "ben"
+ },
+ "body-and-friends.reading-5": {
+  "text": "Then Ruby stood up and took her plate.",
+  "voice": "ben"
+ },
+ "body-and-friends.reading-6": {
+  "text": "May I sit here? she asked, and Sam nodded.",
+  "voice": "ben"
+ },
+ "body-and-friends.reading-7": {
+  "text": "Ben followed her, and soon twelve pupils sat together.",
+  "voice": "ben"
+ },
+ "body-and-friends.reading-8": {
+  "text": "The bullies went away, and Sam smiled for the first time.",
+  "voice": "ben"
+ },
+ "festivals-and-region.left": {
+  "text": "left",
+  "voice": "ruby"
+ },
+ "festivals-and-region.right": {
+  "text": "right",
+  "voice": "ben"
+ },
+ "festivals-and-region.straight-on": {
+  "text": "straight on",
+  "voice": "rose"
+ },
+ "festivals-and-region.station": {
+  "text": "station",
+  "voice": "ben"
+ },
+ "festivals-and-region.church": {
+  "text": "church",
+  "voice": "ruby"
+ },
+ "festivals-and-region.s01": {
+  "text": "Turn left at the church.",
+  "voice": "ben"
+ },
+ "festivals-and-region.s02": {
+  "text": "Go straight on to the bridge.",
+  "voice": "ruby"
+ },
+ "festivals-and-region.s03": {
+  "text": "Excuse me, how do I get to the station?",
+  "voice": "rose"
+ },
+ "festivals-and-region.s04": {
+  "text": "Take the second street on the right.",
+  "voice": "khan"
+ },
+ "festivals-and-region.s05": {
+  "text": "The museum is on your left.",
+  "voice": "ben"
+ },
+ "festivals-and-region.s06": {
+  "text": "Is it far from here?",
+  "voice": "ruby"
+ },
+ "festivals-and-region.festival": {
+  "text": "festival",
+  "voice": "rose"
+ },
+ "festivals-and-region.parade": {
+  "text": "parade",
+  "voice": "khan"
+ },
+ "festivals-and-region.firework": {
+  "text": "firework",
+  "voice": "ruby"
+ },
+ "festivals-and-region.loudly": {
+  "text": "loudly",
+  "voice": "ruby"
+ },
+ "festivals-and-region.happily": {
+  "text": "happily",
+  "voice": "ruby"
+ },
+ "festivals-and-region.s07": {
+  "text": "We danced happily in the street last night.",
+  "voice": "rose"
+ },
+ "festivals-and-region.s08": {
+  "text": "I saw a parade in London last summer.",
+  "voice": "khan"
+ },
+ "festivals-and-region.s09": {
+  "text": "The band played loudly in the park yesterday.",
+  "voice": "ben"
+ },
+ "festivals-and-region.s10": {
+  "text": "The fireworks start at midnight.",
+  "voice": "rose"
+ },
+ "festivals-and-region.s11": {
+  "text": "We always go to the festival by train.",
+  "voice": "khan"
+ },
+ "festivals-and-region.s12": {
+  "text": "The children sang quietly in the church.",
+  "voice": "ben"
+ },
+ "festivals-and-region.region": {
+  "text": "region",
+  "voice": "rose"
+ },
+ "festivals-and-region.hill": {
+  "text": "hill",
+  "voice": "khan"
+ },
+ "festivals-and-region.popular": {
+  "text": "popular",
+  "voice": "ruby"
+ },
+ "festivals-and-region.modern": {
+  "text": "modern",
+  "voice": "ruby"
+ },
+ "festivals-and-region.factory": {
+  "text": "factory",
+  "voice": "rose"
+ },
+ "festivals-and-region.s13": {
+  "text": "My town is as old as Edinburgh.",
+  "voice": "ruby"
+ },
+ "festivals-and-region.s14": {
+  "text": "Our river isn't as long as the Thames.",
+  "voice": "rose"
+ },
+ "festivals-and-region.s15": {
+  "text": "The hills here are higher than in England.",
+  "voice": "khan"
+ },
+ "festivals-and-region.s16": {
+  "text": "Our region is popular with tourists.",
+  "voice": "ben"
+ },
+ "festivals-and-region.s17": {
+  "text": "The old factory is now a modern museum.",
+  "voice": "ruby"
+ },
+ "festivals-and-region.s18": {
+  "text": "Football is as popular as music.",
+  "voice": "rose"
+ },
+ "festivals-and-region.during": {
+  "text": "during",
+  "voice": "khan"
+ },
+ "festivals-and-region.christmas": {
+  "text": "Christmas",
+  "voice": "rose"
+ },
+ "festivals-and-region.easter": {
+  "text": "Easter",
+  "voice": "ben"
+ },
+ "festivals-and-region.holidays": {
+  "text": "holidays",
+  "voice": "ruby"
+ },
+ "festivals-and-region.to-decorate": {
+  "text": "to decorate",
+  "voice": "khan"
+ },
+ "festivals-and-region.s19": {
+  "text": "We visit my aunt during the holidays.",
+  "voice": "khan"
+ },
+ "festivals-and-region.s20": {
+  "text": "The shop is open from nine to five.",
+  "voice": "ruby"
+ },
+ "festivals-and-region.s21": {
+  "text": "We decorate the tree at Christmas.",
+  "voice": "rose"
+ },
+ "festivals-and-region.s22": {
+  "text": "At Easter we look for eggs in the garden.",
+  "voice": "khan"
+ },
+ "festivals-and-region.s23": {
+  "text": "I fell asleep during the film.",
+  "voice": "ben"
+ },
+ "festivals-and-region.s24": {
+  "text": "The holidays start on Friday.",
+  "voice": "ruby"
+ },
+ "festivals-and-region.people": {
+  "text": "people",
+  "voice": "ruby"
+ },
+ "festivals-and-region.costume": {
+  "text": "costume",
+  "voice": "ben"
+ },
+ "festivals-and-region.tradition": {
+  "text": "tradition",
+  "voice": "ben"
+ },
+ "festivals-and-region.king": {
+  "text": "king",
+  "voice": "ruby"
+ },
+ "festivals-and-region.queen": {
+  "text": "queen",
+  "voice": "rose"
+ },
+ "festivals-and-region.s25": {
+  "text": "There was a big party in the castle.",
+  "voice": "rose"
+ },
+ "festivals-and-region.s26": {
+  "text": "There were hundreds of people.",
+  "voice": "khan"
+ },
+ "festivals-and-region.s27": {
+  "text": "There will be a parade tomorrow.",
+  "voice": "ben"
+ },
+ "festivals-and-region.s28": {
+  "text": "The king lived here with his queen.",
+  "voice": "ruby"
+ },
+ "festivals-and-region.s29": {
+  "text": "It's an old tradition in our town.",
+  "voice": "rose"
+ },
+ "festivals-and-region.s30": {
+  "text": "Were there any costumes?",
+  "voice": "ben"
+ },
+ "festivals-and-region.bonfire": {
+  "text": "bonfire",
+  "voice": "khan"
+ },
+ "festivals-and-region.parliament": {
+  "text": "parliament",
+  "voice": "khan"
+ },
+ "festivals-and-region.to-blow-up": {
+  "text": "to blow up",
+  "voice": "rose"
+ },
+ "festivals-and-region.soldier": {
+  "text": "soldier",
+  "voice": "rose"
+ },
+ "festivals-and-region.plan": {
+  "text": "plan",
+  "voice": "khan"
+ },
+ "festivals-and-region.november": {
+  "text": "November",
+  "voice": "ben"
+ },
+ "festivals-and-region.to-light": {
+  "text": "to light",
+  "voice": "rose"
+ },
+ "festivals-and-region.toffee-apple": {
+  "text": "toffee apple",
+  "voice": "rose"
+ },
+ "festivals-and-region.sky": {
+  "text": "sky",
+  "voice": "ruby"
+ },
+ "festivals-and-region.still": {
+  "text": "still",
+  "voice": "ben"
+ },
+ "festivals-and-region.dialog-1": {
+  "text": "Hello, dear! Can I help you?",
+  "voice": "rose"
+ },
+ "festivals-and-region.dialog-2": {
+  "text": "Yes, please. How do I get to the castle?",
+  "voice": "ruby"
+ },
+ "festivals-and-region.dialog-3": {
+  "text": "Go straight on and turn left at the church.",
+  "voice": "rose"
+ },
+ "festivals-and-region.dialog-4": {
+  "text": "Thank you. Is it far from here?",
+  "voice": "ruby"
+ },
+ "festivals-and-region.dialog-5": {
+  "text": "Only ten minutes. But there will be a lot of people today.",
+  "voice": "rose"
+ },
+ "festivals-and-region.dialog-6": {
+  "text": "Why? Is there a festival?",
+  "voice": "ruby"
+ },
+ "festivals-and-region.dialog-7": {
+  "text": "Yes! There's a parade from two to four.",
+  "voice": "rose"
+ },
+ "festivals-and-region.dialog-8": {
+  "text": "Great! We have festivals in my town too.",
+  "voice": "ruby"
+ },
+ "festivals-and-region.dialog-9": {
+  "text": "How lovely! Are they as loud as ours?",
+  "voice": "rose"
+ },
+ "festivals-and-region.dialog-10": {
+  "text": "No, they aren't as loud as yours.",
+  "voice": "ruby"
+ },
+ "festivals-and-region.dialog-11": {
+  "text": "Here, take these. They're for your ears, dear!",
+  "voice": "rose"
+ },
+ "festivals-and-region.story-1": {
+  "text": "During the holidays Ben and Rose camped at Loch Ness.",
+  "voice": "rose"
+ },
+ "festivals-and-region.story-2": {
+  "text": "There was a big moon, and the water was as black as the night.",
+  "voice": "rose"
+ },
+ "festivals-and-region.story-3": {
+  "text": "Grandma, there's something in the water!",
+  "voice": "ben"
+ },
+ "festivals-and-region.story-4": {
+  "text": "Something long and dark was moving slowly to the beach.",
+  "voice": "rose"
+ },
+ "festivals-and-region.story-5": {
+  "text": "It's as big as a bus! It's Nessie!",
+  "voice": "ben"
+ },
+ "festivals-and-region.story-6": {
+  "text": "Rose took her torch and walked quietly to the water.",
+  "voice": "rose"
+ },
+ "festivals-and-region.story-7": {
+  "text": "There were twelve people in a long boat.",
+  "voice": "rose"
+ },
+ "festivals-and-region.story-8": {
+  "text": "Excuse me, how do we get to the hotel?",
+  "voice": "khan"
+ },
+ "festivals-and-region.listening-1": {
+  "text": "Welcome to our town, ladies and gentlemen!",
+  "voice": "khan"
+ },
+ "festivals-and-region.listening-2": {
+  "text": "On your left you can see the old church.",
+  "voice": "khan"
+ },
+ "festivals-and-region.listening-3": {
+  "text": "There was a big fire here in 1870.",
+  "voice": "khan"
+ },
+ "festivals-and-region.listening-4": {
+  "text": "The tower is as high as ten houses.",
+  "voice": "khan"
+ },
+ "festivals-and-region.listening-5": {
+  "text": "Now we turn right and go to the harbour.",
+  "voice": "khan"
+ },
+ "festivals-and-region.listening-6": {
+  "text": "Tonight there will be fireworks over the water.",
+  "voice": "khan"
+ },
+ "festivals-and-region.listening-7": {
+  "text": "The bus stops here from three to half past three.",
+  "voice": "khan"
+ },
+ "festivals-and-region.reading-1": {
+  "text": "In 1605 a group of men had a dangerous plan.",
+  "voice": "ben"
+ },
+ "festivals-and-region.reading-2": {
+  "text": "They wanted to blow up the parliament in London.",
+  "voice": "ben"
+ },
+ "festivals-and-region.reading-3": {
+  "text": "One of them was Guy Fawkes.",
+  "voice": "ben"
+ },
+ "festivals-and-region.reading-4": {
+  "text": "But soldiers found him during the night.",
+  "voice": "ben"
+ },
+ "festivals-and-region.reading-5": {
+  "text": "The king was safe, and the people lit bonfires.",
+  "voice": "ben"
+ },
+ "festivals-and-region.reading-6": {
+  "text": "Today there are still bonfires on the fifth of November.",
+  "voice": "ben"
+ },
+ "festivals-and-region.reading-7": {
+  "text": "Families watch the fireworks in the sky and eat toffee apples.",
+  "voice": "ben"
+ },
+ "festivals-and-region.reading-8": {
+  "text": "Ben says it's as good as Christmas.",
+  "voice": "ben"
+ },
+ "media-and-environment.message": {
+  "text": "message",
+  "voice": "ruby"
+ },
+ "media-and-environment.to-speak-to": {
+  "text": "to speak to",
+  "voice": "rose"
+ },
+ "media-and-environment.number": {
+  "text": "number",
+  "voice": "ruby"
+ },
+ "media-and-environment.later": {
+  "text": "later",
+  "voice": "rose"
+ },
+ "media-and-environment.wrong": {
+  "text": "wrong",
+  "voice": "khan"
+ },
+ "media-and-environment.s01": {
+  "text": "Hello, this is Ben.",
+  "voice": "rose"
+ },
+ "media-and-environment.s02": {
+  "text": "May I speak to Ruby, please?",
+  "voice": "khan"
+ },
+ "media-and-environment.s03": {
+  "text": "Can I leave a message?",
+  "voice": "ben"
+ },
+ "media-and-environment.s04": {
+  "text": "I'll call again later.",
+  "voice": "ruby"
+ },
+ "media-and-environment.s05": {
+  "text": "Sorry, you have the wrong number.",
+  "voice": "rose"
+ },
+ "media-and-environment.s06": {
+  "text": "She isn't at home at the moment.",
+  "voice": "khan"
+ },
+ "media-and-environment.job": {
+  "text": "job",
+  "voice": "khan"
+ },
+ "media-and-environment.engineer": {
+  "text": "engineer",
+  "voice": "khan"
+ },
+ "media-and-environment.firefighter": {
+  "text": "firefighter",
+  "voice": "ruby"
+ },
+ "media-and-environment.hospital": {
+  "text": "hospital",
+  "voice": "rose"
+ },
+ "media-and-environment.office": {
+  "text": "office",
+  "voice": "ben"
+ },
+ "media-and-environment.s07": {
+  "text": "My mum is an engineer.",
+  "voice": "ben"
+ },
+ "media-and-environment.s08": {
+  "text": "He wants to be a firefighter.",
+  "voice": "ruby"
+ },
+ "media-and-environment.s09": {
+  "text": "What's your job?",
+  "voice": "rose"
+ },
+ "media-and-environment.s10": {
+  "text": "She works in a big hospital.",
+  "voice": "ben"
+ },
+ "media-and-environment.s11": {
+  "text": "My uncle works in an office.",
+  "voice": "ruby"
+ },
+ "media-and-environment.s12": {
+  "text": "Is your dad a cook?",
+  "voice": "rose"
+ },
+ "media-and-environment.housework": {
+  "text": "housework",
+  "voice": "khan"
+ },
+ "media-and-environment.to-do-the-shopping": {
+  "text": "to do the shopping",
+  "voice": "ben"
+ },
+ "media-and-environment.washing": {
+  "text": "washing",
+  "voice": "ruby"
+ },
+ "media-and-environment.dishwasher": {
+  "text": "dishwasher",
+  "voice": "rose"
+ },
+ "media-and-environment.to-empty": {
+  "text": "to empty",
+  "voice": "khan"
+ },
+ "media-and-environment.s13": {
+  "text": "I make breakfast on Sundays.",
+  "voice": "khan"
+ },
+ "media-and-environment.s14": {
+  "text": "Dad does the shopping.",
+  "voice": "ben"
+ },
+ "media-and-environment.s15": {
+  "text": "Who does the housework at home?",
+  "voice": "ruby"
+ },
+ "media-and-environment.s16": {
+  "text": "Could you empty the dishwasher, please?",
+  "voice": "rose"
+ },
+ "media-and-environment.s17": {
+  "text": "He made three mistakes.",
+  "voice": "khan"
+ },
+ "media-and-environment.s18": {
+  "text": "My brother never does the washing.",
+  "voice": "ben"
+ },
+ "media-and-environment.computer": {
+  "text": "computer",
+  "voice": "khan"
+ },
+ "media-and-environment.file": {
+  "text": "file",
+  "voice": "ben"
+ },
+ "media-and-environment.to-print": {
+  "text": "to print",
+  "voice": "khan"
+ },
+ "media-and-environment.rubbish": {
+  "text": "rubbish",
+  "voice": "ruby"
+ },
+ "media-and-environment.energy": {
+  "text": "energy",
+  "voice": "ben"
+ },
+ "media-and-environment.s19": {
+  "text": "Click here to print the file.",
+  "voice": "ruby"
+ },
+ "media-and-environment.s20": {
+  "text": "I use my computer every day.",
+  "voice": "khan"
+ },
+ "media-and-environment.s21": {
+  "text": "We turn off the lights to save energy.",
+  "voice": "ben"
+ },
+ "media-and-environment.s22": {
+  "text": "They went to the beach to collect rubbish.",
+  "voice": "ruby"
+ },
+ "media-and-environment.s23": {
+  "text": "There is too much rubbish in the sea.",
+  "voice": "rose"
+ },
+ "media-and-environment.s24": {
+  "text": "I called him to say thank you.",
+  "voice": "khan"
+ },
+ "media-and-environment.next": {
+  "text": "next",
+  "voice": "khan"
+ },
+ "media-and-environment.finally": {
+  "text": "finally",
+  "voice": "ruby"
+ },
+ "media-and-environment.paper": {
+  "text": "paper",
+  "voice": "rose"
+ },
+ "media-and-environment.glue": {
+  "text": "glue",
+  "voice": "ruby"
+ },
+ "media-and-environment.to-recycle": {
+  "text": "to recycle",
+  "voice": "ruby"
+ },
+ "media-and-environment.s25": {
+  "text": "First, find some old paper.",
+  "voice": "ben"
+ },
+ "media-and-environment.s26": {
+  "text": "Next, cut the bottle carefully.",
+  "voice": "ruby"
+ },
+ "media-and-environment.s27": {
+  "text": "Then we use the glue.",
+  "voice": "rose"
+ },
+ "media-and-environment.s28": {
+  "text": "After that, wait for ten minutes.",
+  "voice": "khan"
+ },
+ "media-and-environment.s29": {
+  "text": "Finally, paint it green.",
+  "voice": "ben"
+ },
+ "media-and-environment.s30": {
+  "text": "We always recycle our bottles.",
+  "voice": "rose"
+ },
+ "media-and-environment.whale": {
+  "text": "whale",
+  "voice": "khan"
+ },
+ "media-and-environment.plastic": {
+  "text": "plastic",
+  "voice": "rose"
+ },
+ "media-and-environment.artist": {
+  "text": "artist",
+  "voice": "khan"
+ },
+ "media-and-environment.metre": {
+  "text": "metre",
+  "voice": "ruby"
+ },
+ "media-and-environment.to-stand": {
+  "text": "to stand",
+  "voice": "ben"
+ },
+ "media-and-environment.to-throw": {
+  "text": "to throw",
+  "voice": "ben"
+ },
+ "media-and-environment.sand": {
+  "text": "sand",
+  "voice": "ben"
+ },
+ "media-and-environment.bin": {
+  "text": "bin",
+  "voice": "ruby"
+ },
+ "media-and-environment.reporter": {
+  "text": "reporter",
+  "voice": "ruby"
+ },
+ "media-and-environment.clever": {
+  "text": "clever",
+  "voice": "khan"
+ },
+ "media-and-environment.dialog-1": {
+  "text": "Hello? Who's calling, please?",
+  "voice": "rose"
+ },
+ "media-and-environment.dialog-2": {
+  "text": "Hello, this is Ben's classmate.",
+  "voice": "ruby"
+ },
+ "media-and-environment.dialog-3": {
+  "text": "Hello, dear! What can I do for you?",
+  "voice": "rose"
+ },
+ "media-and-environment.dialog-4": {
+  "text": "May I speak to Ben, please?",
+  "voice": "ruby"
+ },
+ "media-and-environment.dialog-5": {
+  "text": "He isn't here. He's doing the shopping.",
+  "voice": "rose"
+ },
+ "media-and-environment.dialog-6": {
+  "text": "Can I leave a message?",
+  "voice": "ruby"
+ },
+ "media-and-environment.dialog-7": {
+  "text": "Of course. First, I need a pen. OK, go on!",
+  "voice": "rose"
+ },
+ "media-and-environment.dialog-8": {
+  "text": "We're meeting at the river to collect rubbish.",
+  "voice": "ruby"
+ },
+ "media-and-environment.dialog-9": {
+  "text": "What a good idea! When?",
+  "voice": "rose"
+ },
+ "media-and-environment.dialog-10": {
+  "text": "On Saturday from ten to twelve.",
+  "voice": "ruby"
+ },
+ "media-and-environment.dialog-11": {
+  "text": "I'll tell him. And I'm coming too, with my big gloves!",
+  "voice": "rose"
+ },
+ "media-and-environment.story-1": {
+  "text": "Ruby hated housework, so she built a robot.",
+  "voice": "rose"
+ },
+ "media-and-environment.story-2": {
+  "text": "First, empty the dishwasher. Then do the washing!",
+  "voice": "ruby"
+ },
+ "media-and-environment.story-3": {
+  "text": "The robot worked quickly and quietly all day.",
+  "voice": "rose"
+ },
+ "media-and-environment.story-4": {
+  "text": "But it put the plates in the washing machine.",
+  "voice": "rose"
+ },
+ "media-and-environment.story-5": {
+  "text": "Then it put the socks in the dishwasher.",
+  "voice": "rose"
+ },
+ "media-and-environment.story-6": {
+  "text": "Oh no! You made a big mistake!",
+  "voice": "ruby"
+ },
+ "media-and-environment.story-7": {
+  "text": "The robot wrote a message on its screen.",
+  "voice": "rose"
+ },
+ "media-and-environment.story-8": {
+  "text": "Turn me off to save energy, and do it yourself!",
+  "voice": "khan"
+ },
+ "media-and-environment.listening-1": {
+  "text": "Hello, this is Ben on School Radio!",
+  "voice": "ben"
+ },
+ "media-and-environment.listening-2": {
+  "text": "Today I've got three ideas to help the environment.",
+  "voice": "ben"
+ },
+ "media-and-environment.listening-3": {
+  "text": "First, turn off your computer after school.",
+  "voice": "ben"
+ },
+ "media-and-environment.listening-4": {
+  "text": "Next, bring your own bottle and don't buy plastic.",
+  "voice": "ben"
+ },
+ "media-and-environment.listening-5": {
+  "text": "Finally, come to school by bike and not by car.",
+  "voice": "ben"
+ },
+ "media-and-environment.listening-6": {
+  "text": "My mum is an engineer, and she cycles to work every day.",
+  "voice": "ben"
+ },
+ "media-and-environment.listening-7": {
+  "text": "Do you have more ideas? Send me a message!",
+  "voice": "ben"
+ },
+ "media-and-environment.reading-1": {
+  "text": "A big whale was standing on the beach in Brighton.",
+  "voice": "rose"
+ },
+ "media-and-environment.reading-2": {
+  "text": "It was six metres long, but it wasn't real.",
+  "voice": "rose"
+ },
+ "media-and-environment.reading-3": {
+  "text": "An artist made it to show a problem.",
+  "voice": "rose"
+ },
+ "media-and-environment.reading-4": {
+  "text": "First, she collected plastic in the sand.",
+  "voice": "rose"
+ },
+ "media-and-environment.reading-5": {
+  "text": "Then she used two thousand bottles to build the whale.",
+  "voice": "rose"
+ },
+ "media-and-environment.reading-6": {
+  "text": "A reporter asked: Why is its mouth open?",
+  "voice": "rose"
+ },
+ "media-and-environment.reading-7": {
+  "text": "It's a bin, the artist said. Please throw your bottles in!",
+  "voice": "rose"
+ },
+ "media-and-environment.reading-8": {
+  "text": "What a clever whale! After a week it was full.",
+  "voice": "rose"
+ },
  "exam-1.listening-1": {
   "text": "Hi, it's Ruby! Are you at home on Saturday?",
   "voice": "ruby"
@@ -2498,6 +9862,138 @@
  "exam-2.speaking-3": {
   "text": "Can I have the bill, please? How much is it?",
   "voice": "ben"
+ },
+ "exam-3.listening-1": {
+  "text": "Hey, it's Ben! We've been in the desert since this morning.",
+  "voice": "ben"
+ },
+ "exam-3.listening-2": {
+  "text": "Our bus has broken down, and it's so hot that nobody can sleep.",
+  "voice": "ben"
+ },
+ "exam-3.listening-3": {
+  "text": "Mr Khan has tried to repair the engine himself.",
+  "voice": "ben"
+ },
+ "exam-3.listening-4": {
+  "text": "Now he's got a headache, and his shirt isn't white any more.",
+  "voice": "ben"
+ },
+ "exam-3.listening-5": {
+  "text": "A woman who lives near here has just brought us a few melons.",
+  "voice": "ben"
+ },
+ "exam-3.listening-6": {
+  "text": "She used to be a mechanic, so she's looking at the bus now.",
+  "voice": "ben"
+ },
+ "exam-3.listening-7": {
+  "text": "You should see Ruby. She enjoys throwing melon at me!",
+  "voice": "ben"
+ },
+ "exam-3.writing-1": {
+  "text": "I have been to America twice.",
+  "voice": "rose"
+ },
+ "exam-3.writing-2": {
+  "text": "Three years ago we rented a car and drove through the desert.",
+  "voice": "rose"
+ },
+ "exam-3.writing-3": {
+  "text": "I enjoyed the trip, although it was too hot.",
+  "voice": "rose"
+ },
+ "exam-3.writing-4": {
+  "text": "We met a man who used to be a cowboy.",
+  "voice": "rose"
+ },
+ "exam-3.writing-5": {
+  "text": "I want to go back because I haven't seen San Francisco yet.",
+  "voice": "rose"
+ },
+ "exam-3.speaking-1": {
+  "text": "You look pale. How long have you felt ill?",
+  "voice": "ruby"
+ },
+ "exam-3.speaking-2": {
+  "text": "You should lie down and drink a cup of tea.",
+  "voice": "ruby"
+ },
+ "exam-3.speaking-3": {
+  "text": "You shouldn't go to school because you've got a cough.",
+  "voice": "ruby"
+ },
+ "exam-3.speaking-4": {
+  "text": "If you don't feel better tomorrow, you should make an appointment.",
+  "voice": "ruby"
+ },
+ "exam-4.listening-1": {
+  "text": "You won't believe this! I took the wrong suitcase at the airport.",
+  "voice": "ruby"
+ },
+ "exam-4.listening-2": {
+  "text": "When I opened it at home, I realised that it was full of plastic spiders.",
+  "voice": "ruby"
+ },
+ "exam-4.listening-3": {
+  "text": "If I had looked at the name, I would have noticed it.",
+  "voice": "ruby"
+ },
+ "exam-4.listening-4": {
+  "text": "The owner must be an actor, because there were three theatre tickets inside.",
+  "voice": "ruby"
+ },
+ "exam-4.listening-5": {
+  "text": "I called the airport, and they told me to bring it back by Friday.",
+  "voice": "ruby"
+ },
+ "exam-4.listening-6": {
+  "text": "So I'm meeting him tomorrow at noon, under the big clock.",
+  "voice": "ruby"
+ },
+ "exam-4.listening-7": {
+  "text": "I'd rather keep the spiders, though. My brother has been screaming all day!",
+  "voice": "ruby"
+ },
+ "exam-4.writing-1": {
+  "text": "In my opinion, every pupil should spend some time abroad.",
+  "voice": "khan"
+ },
+ "exam-4.writing-2": {
+  "text": "The biggest advantage is that you learn the language much faster.",
+  "voice": "khan"
+ },
+ "exam-4.writing-3": {
+  "text": "Besides, you meet people whose lives are different from yours.",
+  "voice": "khan"
+ },
+ "exam-4.writing-4": {
+  "text": "On the other hand, a year is long, and it's expensive.",
+  "voice": "khan"
+ },
+ "exam-4.writing-5": {
+  "text": "My cousin told me that she had missed her friends a lot.",
+  "voice": "khan"
+ },
+ "exam-4.writing-6": {
+  "text": "However, if I had the chance, I would go tomorrow.",
+  "voice": "khan"
+ },
+ "exam-4.speaking-1": {
+  "text": "Thank you for everything. You let me stay in your home, and you made me laugh every day.",
+  "voice": "rose"
+ },
+ "exam-4.speaking-2": {
+  "text": "I'll never forget the evening when the kangaroo came into the kitchen.",
+  "voice": "rose"
+ },
+ "exam-4.speaking-3": {
+  "text": "If I hadn't come here, I would never have learnt so much.",
+  "voice": "rose"
+ },
+ "exam-4.speaking-4": {
+  "text": "I'm looking forward to seeing you in Germany next summer!",
+  "voice": "rose"
  },
  "figure.ruby": {
   "text": "Hi, I'm Ruby! I live in London and I love football.",
