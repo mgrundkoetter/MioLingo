@@ -4,7 +4,7 @@ import type { Day } from '../core/dates'
 import { belongsTo, emptyProgress, parseProgress, type Progress } from '../core/progress'
 import { exportProgress } from '../platform/storage'
 import { BackLink } from './controls'
-import { isInstalled } from '../platform/install'
+import { browserUrl, isInstalled } from '../platform/install'
 import { MicrophoneSettings } from './MicrophoneSettings'
 import { PronunciationSettings } from './PronunciationSettings'
 import { language, otherApps } from '../language'
@@ -12,19 +12,26 @@ import { appVersion, reportUrl } from './report'
 
 type Props = { progress: Progress; today: Day; onReplace: (progress: Progress) => void }
 
+/** Hinweise zum Backup stehen oben, die zum Löschen unter ihrem Knopf. */
+type Place = 'backup' | 'reset'
+
 type Pending = { progress: Progress; question: string; action: string }
+
+const showUp = (element: HTMLElement | null) => element?.scrollIntoView({ block: 'center' })
 
 export function SettingsView({ progress, today, onReplace }: Props) {
   const [pending, setPending] = useState<Pending>()
   const [message, setMessage] = useState('')
+  const [place, setPlace] = useState<Place>('backup')
 
   const read = async (file: File | undefined) => {
     if (!file) return
+    setPlace('backup')
+    setPending(undefined)
     setMessage('')
     try {
       const loaded = parseProgress(await file.text())
       if (!belongsTo(units, loaded)) {
-        setPending(undefined)
         return setMessage('Dieses Backup gehört zu einer anderen Sprache.')
       }
       setPending({
@@ -33,13 +40,40 @@ export function SettingsView({ progress, today, onReplace }: Props) {
         action: 'Backup übernehmen',
       })
     } catch {
-      setPending(undefined)
       setMessage('Diese Datei ist kein Backup dieser App.')
     }
   }
 
-  const save = () =>
-    exportProgress(progress, `${language.storage}-${today}.json`).catch(() => setMessage('Das Backup ließ sich nicht sichern.'))
+  const save = () => {
+    setPlace('backup')
+    setPending(undefined)
+    setMessage('')
+    return exportProgress(progress, `${language.storage}-${today}.json`).catch(() => setMessage('Das Backup ließ sich nicht sichern.'))
+  }
+
+  const notice = (at: Place) => (
+    <div aria-live="polite" className="notice">
+      {at === place && message && <p ref={showUp}>{message}</p>}
+      {at === place && pending && (
+        <section className="note confirm" ref={showUp}>
+          <p className="strong">{pending.question}</p>
+          <button
+            className="btn primary"
+            onClick={() => {
+              onReplace(pending.progress)
+              setPending(undefined)
+              setMessage('Erledigt.')
+            }}
+          >
+            {pending.action}
+          </button>
+          <button className="btn" onClick={() => setPending(undefined)}>
+            Abbrechen
+          </button>
+        </section>
+      )}
+    </div>
+  )
 
   return (
     <main className="page">
@@ -47,6 +81,7 @@ export function SettingsView({ progress, today, onReplace }: Props) {
         <BackLink />
         <h1>Einstellungen</h1>
       </header>
+      {notice('backup')}
 
       <section className="note">
         <h2>Backup</h2>
@@ -97,7 +132,9 @@ export function SettingsView({ progress, today, onReplace }: Props) {
         <section key={app.code} className="note">
           <h2>{app.name}</h2>
           <p>Die gleiche App für {app.language}, mit eigenem Lernstand. Öffne in Safari diese Adresse und leg sie auf den Home-Bildschirm:</p>
-          <p className="strong">{location.host + app.path}</p>
+          <a className="link address" href={browserUrl(app.path)}>
+            {location.host + app.path}
+          </a>
           {!isInstalled() && (
             <a className="btn" href={app.path}>
               {app.name} öffnen
@@ -111,35 +148,17 @@ export function SettingsView({ progress, today, onReplace }: Props) {
         <p>Löscht Serie, Lektionen und Wiederholungen.</p>
         <button
           className="btn"
-          onClick={() =>
+          onClick={() => {
+            setPlace('reset')
+            setMessage('')
             setPending({ progress: emptyProgress(), question: 'Dein ganzer Lernstand wird gelöscht.', action: 'Endgültig löschen' })
-          }
+          }}
         >
           Lernstand löschen
         </button>
       </section>
 
-      <div aria-live="polite">
-        {message && <p>{message}</p>}
-        {pending && (
-          <section className="note confirm">
-            <p className="strong">{pending.question}</p>
-            <button
-              className="btn primary"
-              onClick={() => {
-                onReplace(pending.progress)
-                setPending(undefined)
-                setMessage('Erledigt.')
-              }}
-            >
-              {pending.action}
-            </button>
-            <button className="btn" onClick={() => setPending(undefined)}>
-              Abbrechen
-            </button>
-          </section>
-        )}
-      </div>
+      {notice('reset')}
     </main>
   )
 }
