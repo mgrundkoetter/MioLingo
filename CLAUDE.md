@@ -26,7 +26,8 @@ A session flows through three modules. `session.ts` turns content and progress i
 
 ## Constraints
 
-- All apps share one origin, so everything stored in the browser carries the prefix from `app.json`. The Italian service worker must leave the addresses below its own alone.
+- All apps share one origin, so everything stored in the browser carries the prefix from `app.json`. The Italian service worker must leave the addresses below its own alone. Device settings (`setting.ts`) use the shared prefix `lingo.`.
+- iOS gives every installed app its own storage. The installed Italian app covers the addresses of the others and switches language in place (`switch.ts`), so the pronunciation model is stored once. The other installed apps cannot leave their scope and open Safari.
 - English short and long forms count as the same answer (`unify`), a missing apostrophe is only a hint.
 - French spelling is strict (`strictSpelling`): an answer without its accent, apostrophe or hyphen comes back, because schools count it. French puts a narrow no-break space (U+202F) before `?`, `!` and `;`, so the word counts of `literal` still match. French nouns starting with a vowel are taught with *un* or *une*, because *l'* hides the gender. In `literal`, the *pas* of *ne … pas* is written `(nicht)`.
 - Each lesson teaches exactly one grammar rule in plain German, short enough to read in about 20 seconds, and rules build on each other. Sentences may only link to rules already taught; the content test enforces this. Every gap needs a `why`.

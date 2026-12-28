@@ -80,13 +80,46 @@ test('Im Französischen kommt ein Wort ohne Akzent noch einmal', async ({ page }
   await expect(page.getByRole('heading', { name: 'Richtig', exact: true })).toBeVisible()
 })
 
-test('In der installierten App führen die Adressen der anderen Sprachen zu Safari', async ({ page }) => {
-  await page.addInitScript(() => {
-    const original = window.matchMedia.bind(window)
-    window.matchMedia = (query) => (query.includes('standalone') ? ({ ...original(query), matches: true } as MediaQueryList) : original(query))
+test.describe('Installiert', () => {
+  test.beforeEach(({ page }) =>
+    page.addInitScript(() => {
+      const original = window.matchMedia.bind(window)
+      window.matchMedia = (query) => (query.includes('standalone') ? ({ ...original(query), matches: true } as MediaQueryList) : original(query))
+    }),
+  )
+
+  test('MioLingo wechselt die Sprache selbst und merkt sie sich', async ({ page }) => {
+    const { app, path } = PACKS[0]!
+    await page.goto(`${ITALIAN}#/einstellungen`)
+    await page.getByRole('link', { name: app }).click()
+    await expect(page).toHaveTitle(app)
+    await page.goto(ITALIAN)
+    await expect(page).toHaveURL(new RegExp(`${path}$`))
+    await expect(page).toHaveTitle(app)
+
+    await page.goto(`${path}#/einstellungen`)
+    await page.reload()
+    await page.getByRole('link', { name: 'MioLingo' }).click()
+    await expect(page).toHaveTitle('MioLingo')
+    await page.goto(ITALIAN)
+    await expect(page).toHaveTitle('MioLingo')
   })
+
+  test('Eine einzeln installierte App führt zu Safari', async ({ page }) => {
+    await page.goto(`${PACKS[0]!.path}#/einstellungen`)
+    await expect(page.getByRole('link', { name: 'MioLingo' })).toHaveAttribute('href', `x-safari-http://localhost:4173${ITALIAN}`)
+  })
+})
+
+test('Einstellungen für das Gerät gelten in allen Sprachen', async ({ page }) => {
+  await page.goto(ITALIAN)
+  await page.evaluate(() => localStorage.setItem('miolingo.antworten', 'bestätigen'))
   await page.goto(`${ITALIAN}#/einstellungen`)
-  for (const { app, path } of PACKS) {
-    await expect(page.getByRole('link', { name: app })).toHaveAttribute('href', `x-safari-http://localhost:4173${path}`)
-  }
+  await page.reload()
+  const box = page.getByRole('checkbox', { name: /Prüfen|bestätigen/i })
+  await expect(box).toBeChecked()
+  await box.uncheck()
+  await box.check()
+  await page.goto(`${PACKS[0]!.path}#/einstellungen`)
+  await expect(box).toBeChecked()
 })

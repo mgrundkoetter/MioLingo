@@ -1,5 +1,5 @@
-import { language } from '../language'
 import { isSilent, type SpokenWord } from '../core/pronunciation'
+import { isSet, set } from './setting'
 import type { Request, Response } from './pronunciation.worker'
 
 type Job = { resolve: (words: SpokenWord[]) => void; reject: (error: Error) => void; onProgress?: (percent: number) => void }
@@ -45,18 +45,16 @@ export async function scorePronunciation(url: string, text: string): Promise<Spo
   return isSilent(audio) ? [] : ask({ type: 'score', audio, text })
 }
 
-const KEY = `${language.storage}.aussprache`
-
-export const isPronunciationOn = () => localStorage.getItem(KEY) === 'an'
+export const isPronunciationOn = () => isSet('aussprache', 'an')
 
 export async function turnPronunciationOn(onProgress: (percent: number) => void) {
   await loadPronunciation(onProgress)
-  localStorage.setItem(KEY, 'an')
+  set('aussprache', 'an')
 }
 
 /** Gibt auch den Speicherplatz des Modells wieder frei. */
 export async function turnPronunciationOff() {
-  localStorage.removeItem(KEY)
+  set('aussprache', 'aus')
   releasePronunciation()
   await caches.delete('transformers-cache')
 }
