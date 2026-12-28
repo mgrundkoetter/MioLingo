@@ -43,6 +43,7 @@ Tippe auf „Sitzung starten“, den Rest stellt die App zusammen. Zuerst kommen
 - **Rollenspiel:** Einige Tage nach einem Dialog sprichst du deine Rolle darin selbst.
 - **Hörmodus:** Geschichten und Dialoge, die du schon kennst, laufen am Stück, zum Beispiel beim Spazieren. Beim Mitlesen kannst du dir jedes Wort einzeln übersetzen lassen.
 - **Stufentest:** Am Ende jeder Stufe prüfst du, was beim Hören, Schreiben und Sprechen sitzt.
+- **Einstufung:** Du fängst nicht bei null an? Ein Test von etwa fünf Minuten schlägt dir die passende Einheit vor.
 - **Paare-Sprint:** Für zwischendurch findest du in 90 Sekunden so viele Wortpaare wie möglich und jagst deinen eigenen Rekord. Auf dem Weg nach oben warten Bronze, Silber, Gold und Platin.
 
 ## Deine Bilder

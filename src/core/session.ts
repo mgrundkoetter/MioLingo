@@ -73,6 +73,12 @@ export function unitsToKeep(units: Unit[], progress: Progress): Unit[] {
   return units.filter((u) => isStarted(u) || next.includes(u))
 }
 
+/** Position der ersten Einheit, in der noch Lektionen offen sind. Sind alle geschafft, die Zahl der Einheiten. */
+export function firstOpenUnit(units: Unit[], progress: Progress) {
+  const at = units.findIndex((u) => !u.lessons.every((l) => progress.lessons[l.id]))
+  return at < 0 ? units.length : at
+}
+
 export const nextLesson = (units: Unit[], progress: Progress): Lesson | undefined =>
   units.flatMap((u) => u.lessons).find((l) => !progress.lessons[l.id])
 
@@ -213,6 +219,18 @@ function testSteps(unit: Unit, rng: Rng): Step[] {
       if (i % 3 === 0 && item.gap) return { type: 'gap', item, options: shuffle(item.gap, rng) }
       return { type: 'tiles', item, tiles: tilesFor(item, unit, rng), prompt: i % 3 === 1 ? 'audio' : 'text' }
     }),
+  ]
+}
+
+/** Eine Runde der Einstufung: bauen, Lücke, hören. Ohne Ton wird auch der letzte Satz übersetzt. */
+export function placementSteps(unit: Unit, sound: boolean, rng: Rng): Extract<Step, { type: 'tiles' | 'gap' }>[] {
+  const sentences = shuffle(unit.lessons.flatMap((l) => l.sentences), rng)
+  const gap = sentences.find((s) => s.gap)!
+  const [built, heard] = sentences.filter((s) => s !== gap)
+  return [
+    { type: 'tiles', item: built!, tiles: tilesFor(built!, unit, rng), prompt: 'text' },
+    { type: 'gap', item: gap, options: shuffle(gap.gap!, rng) },
+    { type: 'tiles', item: heard!, tiles: tilesFor(heard!, unit, rng), prompt: sound ? 'audio' : 'text' },
   ]
 }
 
