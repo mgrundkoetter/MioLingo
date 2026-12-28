@@ -5,11 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host",
-    "build": "vite build && SPRACHE=en vite build",
+    "build": "vite build && SPRACHE=en vite build && SPRACHE=fr vite build",
     "preview": "vite preview",
     "lint": "oxlint --deny-warnings",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run && SPRACHE=en vitest run src/content sprachen/en",
+    "test": "vitest run && SPRACHE=en vitest run src/content sprachen/en && SPRACHE=fr vitest run src/content sprachen/fr",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "audio": "uv run tools/audio/generate.py",
@@ -18,6 +18,7 @@
   "dependencies": {
     "@fontsource-variable/bodoni-moda": "^6.0.0",
     "@fontsource-variable/cabin": "^6.0.1",
+    "@fontsource-variable/jost": "^6.0.0",
     "@fontsource-variable/manrope": "^6.0.0",
     "@huggingface/transformers": "^4.3.2",
     "react": "^19.3.1",

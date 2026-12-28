@@ -1,0 +1,4 @@
+- { voice: lea, name: Léa, fr: "Salut, je suis Léa ! J'habite à Paris et j'adore les chats.", de: "Hallo, ich bin Léa! Ich wohne in Paris und liebe Katzen." }
+- { voice: malik, name: Malik, fr: "Salut, moi, c'est Malik ! J'aime le foot et je cherche toujours mon téléphone.", de: "Hallo, ich bin Malik! Ich mag Fußball und suche ständig mein Handy." }
+- { voice: laurent, name: Madame Laurent, fr: "Bonjour, je suis madame Laurent. Je suis professeure et j'adore le chocolat.", de: "Guten Tag, ich bin Frau Laurent. Ich bin Lehrerin und liebe Schokolade." }
+- { voice: henri, name: Papi Henri, fr: "Bonjour ! Je suis Henri, le grand-père de Léa. J'habite près de la mer.", de: "Guten Tag! Ich bin Henri, der Großvater von Léa. Ich wohne in der Nähe vom Meer." }

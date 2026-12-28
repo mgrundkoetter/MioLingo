@@ -45,7 +45,8 @@ def encode(wav: Path, mp3: Path) -> None:
 
 def record(model, clip: dict, mp3: Path) -> None:
     # Der Punkt gibt Einzelwörtern ein sauberes Ende.
-    text = clip["text"] if clip["text"][-1] in ".!?" else f"{clip['text']}."
+    text = clip["text"].replace("\u202f", "")
+    text = text if text[-1] in ".!?" else f"{text}."
     chunks = model.generate(
         text=text, lang_code=APP["speech"], max_tokens=400,
         ref_audio=str(PACK / f"voices/{clip['voice']}.wav"), ref_text=VOICES[clip["voice"]])

@@ -18,6 +18,9 @@ export type Language = typeof app & {
   /** Hinweis, wenn eine Antwort bis auf Zeichen wie Akzente stimmt */
   nearly: string
 
+  /** Akzente zählen als Rechtschreibung. Fehlt einer, kommt die Aufgabe wieder. */
+  strictSpelling: boolean
+
   /** Wörter mit Artikel werden auch mit Artikel abgefragt. */
   hasArticle: (word: string) => boolean
 

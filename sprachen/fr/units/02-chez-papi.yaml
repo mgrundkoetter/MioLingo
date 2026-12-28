@@ -1,0 +1,364 @@
+id: chez-papi
+title: Ferien bei Papi
+subtitle: Über Familie, Essen und Pläne sprechen
+stage: 1
+picture: { fr: Le Mont-Saint-Michel, de: Der Mont-Saint-Michel in der Normandie }
+lessons:
+  - rule:
+      id: possessiv
+      title: "Mein, dein, sein: mon, ma, mes"
+      text:
+        - "„Mein“ richtet sich nach dem Wort dahinter: männlich *mon*, weiblich *ma*, Mehrzahl *mes*. „Dein“ geht genauso: *ton*, *ta*, *tes*."
+        - "*Son*, *sa* und *ses* heißen „sein“ und „ihr“. Wem etwas gehört, spielt keine Rolle: *son père* ist sein oder ihr Vater."
+      examples:
+        - { fr: "mon frère", de: "mein Bruder" }
+        - { fr: "ma sœur", de: "meine Schwester" }
+        - { fr: "mes copains", de: "meine Freunde" }
+        - { fr: "son chien", de: "sein Hund, ihr Hund" }
+      note: "Vor einem Vokal steht auch bei weiblichen Wörtern *mon*, *ton* oder *son*: *mon amie*. Das spricht sich leichter."
+    discover:
+      sentences: [ s05 ]
+      q: "Léa ist ein Mädchen. Warum steht trotzdem „son“ und nicht „sa“?"
+      options:
+        - "Großvater ist männlich, nur das zählt."
+        - "Léa ist hier ein Jungenname."
+        - "„Sa“ gibt es nur in der Mehrzahl."
+    words:
+      - { id: la-famille, fr: "la famille", de: "die Familie" }
+      - { id: les-parents, fr: "les parents", de: "die Eltern" }
+      - { id: la-mere, fr: "la mère", de: "die Mutter" }
+      - { id: le-pere, fr: "le père", de: "der Vater" }
+      - { id: le-grand-pere, fr: "le grand-père", de: "der Großvater" }
+    sentences:
+      - { id: s01, fr: "C'est ma famille.", de: "Das ist meine Familie.", alt: [ "Voilà ma famille.", "Voici ma famille." ], gap: [ ma, mon, mes ], why: "*Famille* ist weiblich, also *ma*.", rule: possessiv }
+      - { id: s02, fr: "Mon père s'appelle Marc.", de: "Mein Vater heißt Marc.", gap: [ Mon, Ma, Mes ], why: "*Père* ist männlich, also *mon*.", rule: possessiv }
+      - { id: s03, fr: "Ta mère parle allemand ?", de: "Spricht deine Mutter Deutsch?", alt: [ "Est-ce que ta mère parle allemand ?", "Ta mère parle-t-elle allemand ?" ] }
+      - { id: s04, fr: "Ses parents habitent en Normandie.", de: "Seine Eltern wohnen in der Normandie.", alt: [ "Ses parents vivent en Normandie." ], gap: [ Ses, Son, Sa ], why: "*Parents* steht in der Mehrzahl, also *ses*.", rule: possessiv }
+      - { id: s05, fr: "Léa aime son grand-père.", de: "Léa liebt ihren Großvater.", gap: [ son, sa, ses ], why: "*Grand-père* ist männlich, also *son*. Dass Léa ein Mädchen ist, ändert nichts.", rule: possessiv }
+      - { id: s06, fr: "C'est mon amie Emma.", de: "Das ist meine Freundin Emma.", alt: [ "C'est ma copine Emma.", "Voici mon amie Emma." ], gap: [ mon, ma, mes ], why: "*Amie* ist weiblich, beginnt aber mit einem Vokal. Deshalb steht *mon*.", rule: possessiv }
+  - rule:
+      id: aller
+      title: "Gehen und fahren: aller"
+      text:
+        - "*Aller* endet auf -er, ist aber unregelmäßig. Es heißt „gehen“ und auch „fahren“."
+        - "Wohin du gehst, steht mit *à*. Aus *à* und *le* wird *au*: *au cinéma*, aber *à la plage*."
+      examples:
+        - { fr: "je vais", de: "ich gehe" }
+        - { fr: "tu vas", de: "du gehst" }
+        - { fr: "il va, elle va", de: "er geht, sie geht" }
+        - { fr: "nous allons", de: "wir gehen" }
+        - { fr: "vous allez", de: "ihr geht, Sie gehen" }
+        - { fr: "ils vont, elles vont", de: "sie gehen" }
+      note: "Auch nach dem Befinden fragt man mit *aller*: *Ça va ?* heißt „Wie geht's?“"
+    discover:
+      sentences: [ s07, s09 ]
+      q: "Einmal steht „à la“, einmal „au“. Woran liegt das wohl?"
+      options:
+        - "Strand ist weiblich, Kino ist männlich."
+        - "„Au“ steht nur in der Stadt."
+        - "„Au“ steht nur bei „wir“."
+    words:
+      - { id: la-plage, fr: "la plage", de: "der Strand" }
+      - { id: la-mer, fr: "la mer", de: "das Meer" }
+      - { id: le-cinema, fr: "le cinéma", de: "das Kino" }
+      - { id: la-piscine, fr: "la piscine", de: "das Schwimmbad" }
+      - { id: a-pied, fr: "à pied", de: "zu Fuß" }
+    sentences:
+      - { id: s07, fr: "Je vais à la plage.", de: "Ich gehe an den Strand.", gap: [ vais, vas, va ], why: "Zu *je* gehört *vais*.", rule: aller }
+      - { id: s08, fr: "Tu vas où ?", de: "Wohin gehst du?", alt: [ "Où vas-tu ?", "Où est-ce que tu vas ?", "Où tu vas ?" ] }
+      - { id: s09, fr: "Nous allons au cinéma.", de: "Wir gehen ins Kino.", alt: [ "On va au cinéma." ], gap: [ au, "à le", "à la" ], why: "*Cinéma* ist männlich. Aus *à* und *le* wird *au*.", rule: aller }
+      - { id: s10, fr: "Papi va à pied à la mer.", de: "Papi geht zu Fuß ans Meer.", alt: [ "Papi va à la mer à pied." ], gap: [ va, vas, vont ], why: "Papi ist ein *il*, also *va*.", rule: aller }
+      - { id: s11, fr: "Vous allez à la piscine ?", de: "Geht ihr ins Schwimmbad?", alt: [ "Allez-vous à la piscine ?", "Est-ce que vous allez à la piscine ?" ], gap: [ allez, allons, vont ], why: "Zu *vous* gehört *allez*.", rule: aller }
+      - { id: s12, fr: "Comment ça va ?", de: "Wie geht es dir?", alt: [ "Ça va ?", "Comment vas-tu ?", "Tu vas bien ?", "Comment tu vas ?" ] }
+  - rule:
+      id: teilungsartikel
+      title: "Etwas Brot: du, de la, des"
+      text:
+        - "Im Deutschen sagst du „ich esse Brot“. Im Französischen steht vor so einer Menge immer etwas: *du* bei männlichen, *de la* bei weiblichen Wörtern, *des* in der Mehrzahl."
+        - "Vor einem Vokal heißt es *de l'*: *de l'eau*. Nach „kein“ bleibt nur *de*: *pas de lait*."
+      examples:
+        - { fr: "du fromage", de: "Käse" }
+        - { fr: "de la salade", de: "Salat" }
+        - { fr: "de l'eau", de: "Wasser" }
+        - { fr: "des fraises", de: "Erdbeeren" }
+      note: "Nach *aimer* und *adorer* steht *le*, *la* oder *les*, weil du alles davon magst: *J'aime le fromage.*"
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Was steht vor Brot und Marmelade, das es im Deutschen nicht gibt?"
+      options:
+        - "Ein kleines Wort wie „du“ oder „de la“"
+        - "Eine genaue Zahl"
+        - "Ein Wort für „lecker“"
+    words:
+      - { id: le-petit-dejeuner, fr: "le petit-déjeuner", de: "das Frühstück" }
+      - { id: le-lait, fr: "le lait", de: "die Milch" }
+      - { id: le-beurre, fr: "le beurre", de: "die Butter" }
+      - { id: la-confiture, fr: "la confiture", de: "die Marmelade" }
+      - { id: un-oeuf, fr: "un œuf", de: "ein Ei" }
+    sentences:
+      - { id: s13, fr: "Je mange du pain.", de: "Ich esse Brot.", gap: [ du, "de la", des ], why: "*Pain* ist männlich, also *du*.", rule: teilungsartikel }
+      - { id: s14, fr: "Il y a de la confiture ?", de: "Gibt es Marmelade?", alt: [ "Est-ce qu'il y a de la confiture ?", "Y a-t-il de la confiture ?" ] }
+      - { id: s15, fr: "Papi achète du lait et des œufs.", de: "Papi kauft Milch und Eier.", alt: [ "Papi achète des œufs et du lait." ], gap: [ des, "de la", "de l'" ], why: "*Œufs* steht in der Mehrzahl, also *des*.", rule: teilungsartikel }
+      - { id: s16, fr: "Elle boit de l'eau.", de: "Sie trinkt Wasser." }
+      - { id: s17, fr: "Il n'y a pas de beurre.", de: "Es gibt keine Butter.", alt: [ "Il y a pas de beurre." ], gap: [ de, du, des ], why: "Nach *pas* bleibt nur *de*.", rule: teilungsartikel }
+      - { id: s18, fr: "J'adore les crêpes.", de: "Ich liebe Crêpes.", alt: [ "J'aime les crêpes." ], gap: [ les, des, du ], why: "Nach *adorer* steht *le*, *la* oder *les*.", rule: teilungsartikel }
+  - rule:
+      id: adjektive
+      title: "Eigenschaften anpassen"
+      text:
+        - "Eigenschaften richten sich nach dem Wort, zu dem sie gehören. Weiblich bekommt meist ein -e, die Mehrzahl ein -s."
+        - "Oft hört man den Unterschied: Das d in *grand* ist stumm, in *grande* klingt es mit."
+      examples:
+        - { fr: "Le jardin est grand.", de: "Der Garten ist groß." }
+        - { fr: "La plage est grande.", de: "Der Strand ist groß." }
+        - { fr: "les petits chiens", de: "die kleinen Hunde" }
+        - { fr: "un pull bleu", de: "ein blauer Pullover" }
+      note: "Die meisten Eigenschaften stehen hinter dem Wort, Farben immer. Kurze, häufige wie *petit*, *grand* und *joli* stehen davor."
+    discover:
+      sentences: [ s19, s21 ]
+      q: "„Grande“ endet auf -e, „joli“ nicht. Was ist wohl der Grund?"
+      options:
+        - "Haus ist weiblich, Garten ist männlich."
+        - "Das Haus ist größer als der Garten."
+        - "Nur am Satzende steht ein -e."
+    words:
+      - { id: la-maison, fr: "la maison", de: "das Haus" }
+      - { id: le-jardin, fr: "le jardin", de: "der Garten" }
+      - { id: le-bateau, fr: "le bateau", de: "das Boot" }
+      - { id: joli, fr: "joli", de: "hübsch" }
+      - { id: froid, fr: "froid", de: "kalt" }
+    sentences:
+      - { id: s19, fr: "La maison est grande.", de: "Das Haus ist groß.", gap: [ grande, grand, grands ], why: "*Maison* ist weiblich, also mit -e.", rule: adjektive }
+      - { id: s20, fr: "L'eau est froide.", de: "Das Wasser ist kalt.", gap: [ froide, froid, froids ], why: "*Eau* ist weiblich, also mit -e.", rule: adjektive }
+      - { id: s21, fr: "C'est un joli jardin.", de: "Das ist ein hübscher Garten.", gap: [ joli, jolie, jolis ], why: "*Jardin* ist männlich, also ohne -e.", rule: adjektive }
+      - { id: s22, fr: "Papi a deux petits bateaux.", de: "Papi hat zwei kleine Boote.", gap: [ petits, petit, petites ], why: "*Bateaux* ist männlich und steht in der Mehrzahl, also mit -s.", rule: adjektive }
+      - { id: s23, fr: "Je cherche mon pull bleu.", de: "Ich suche meinen blauen Pullover." }
+      - { id: s24, fr: "Les chats noirs sont gentils.", de: "Die schwarzen Katzen sind lieb." }
+  - rule:
+      id: futur-proche
+      title: "Pläne: aller und ein Verb"
+      text:
+        - "Was du vorhast, sagst du mit *aller* und einem zweiten Verb in der Grundform: *Je vais dormir.*"
+        - "Nur *aller* verändert sich. *Ne* und *pas* stehen um *aller* herum: *Je ne vais pas dormir.*"
+      examples:
+        - { fr: "Je vais manger.", de: "Ich werde essen." }
+        - { fr: "Tu vas jouer ?", de: "Wirst du spielen?" }
+        - { fr: "Elle va chanter.", de: "Sie wird singen." }
+        - { fr: "Nous allons parler.", de: "Wir werden sprechen." }
+      note: "Im Deutschen reicht oft die Gegenwart: *Je vais appeler demain* heißt „Ich rufe morgen an“."
+    discover:
+      sentences: [ s26, s28 ]
+      q: "Beide Sätze handeln von der Zukunft. Welches Verb zeigt das an?"
+      options:
+        - "„Aller“, also „vais“ und „va“"
+        - "„Être“, also „suis“ und „est“"
+        - "„Avoir“, also „ai“ und „a“"
+    words:
+      - { id: demain, fr: "demain", de: "morgen" }
+      - { id: ce-soir, fr: "ce soir", de: "heute Abend" }
+      - { id: dormir, fr: "dormir", de: "schlafen" }
+      - { id: visiter, fr: "visiter", de: "besichtigen" }
+      - { id: arriver, fr: "arriver", de: "ankommen" }
+    sentences:
+      - { id: s25, fr: "Demain, nous allons visiter le Mont-Saint-Michel.", de: "Morgen werden wir den Mont-Saint-Michel besichtigen.", alt: [ "Nous allons visiter le Mont-Saint-Michel demain.", "Demain, on va visiter le Mont-Saint-Michel." ], gap: [ visiter, visitons, visitez ], why: "Nach *allons* steht die Grundform.", rule: futur-proche }
+      - { id: s26, fr: "Je vais dormir chez Papi.", de: "Ich werde bei Papi schlafen.", gap: [ dormir, dors, dort ], why: "Nach *vais* steht die Grundform.", rule: futur-proche }
+      - { id: s27, fr: "Tu vas faire quoi ce soir ?", de: "Was wirst du heute Abend machen?", alt: [ "Qu'est-ce que tu vas faire ce soir ?", "Que vas-tu faire ce soir ?", "Ce soir, tu vas faire quoi ?" ] }
+      - { id: s28, fr: "Il va pleuvoir.", de: "Es wird regnen.", gap: [ va, vas, est ], why: "Die Zukunft steht mit *aller*. Zu *il* gehört *va*.", rule: futur-proche }
+      - { id: s29, fr: "Nous n'allons pas acheter de glace.", de: "Wir werden kein Eis kaufen.", alt: [ "On ne va pas acheter de glace." ] }
+      - { id: s30, fr: "Ils vont arriver demain.", de: "Sie werden morgen ankommen.", alt: [ "Elles vont arriver demain.", "Demain, ils vont arriver." ], gap: [ vont, allons, va ], why: "Zu *ils* und *elles* gehört *vont*.", rule: futur-proche }
+
+dialog:
+  title: Frühstück bei Papi
+  setting: Du besuchst mit Léa ihren Großvater in der Normandie. Am Morgen steht Papi Henri schon in der Küche.
+  partner: henri
+  turns:
+    - fr: Bonjour ! Tu as faim ?
+      de: Guten Morgen! Hast du Hunger?
+    - options:
+        - Oui, j'ai très faim.
+        - Oui, je suis très grand.
+        - Oui, il va pleuvoir.
+      de: Ja, ich habe großen Hunger.
+      why: "Hunger „hat“ man auch im Französischen: *j'ai faim*."
+    - fr: Il y a du pain, du beurre et de la confiture.
+      de: Es gibt Brot, Butter und Marmelade.
+    - options:
+        - Super ! Il y a aussi du lait ?
+        - Super ! Il y a aussi du bateau ?
+        - Super ! Il y a aussi mon père ?
+      de: Super! Gibt es auch Milch?
+      why: "Beim Frühstück passt *du lait*, also Milch."
+    - fr: Bien sûr. Tu vas faire quoi aujourd'hui ?
+      de: Na klar. Was machst du heute?
+    - options:
+        - Je vais aller à la plage.
+        - Je vais manger la plage.
+        - Je vais de la plage.
+      de: Ich gehe an den Strand.
+      why: "Er fragt nach deinen Plänen. *Je vais aller* heißt „ich werde gehen“."
+    - fr: Attention, la mer est très froide !
+      de: Achtung, das Meer ist sehr kalt!
+    - options:
+        - Ce n'est pas grave, j'aime l'eau froide.
+        - Ce n'est pas grave, j'aime le lait chaud.
+        - Ce n'est pas grave, j'ai deux sœurs.
+      de: Das macht nichts, ich mag kaltes Wasser.
+      why: "*L'eau froide* ist kaltes Wasser, wie im Meer."
+    - fr: Alors, je vais préparer des crêpes pour ce soir.
+      de: Dann mache ich Crêpes für heute Abend.
+    - options:
+        - Miam ! J'adore les crêpes.
+        - Miam ! Je suis une crêpe.
+        - Miam ! Où est la gare ?
+      de: Lecker! Ich liebe Crêpes.
+      why: "Nach *adorer* steht *les*."
+    - fr: Mais attention, le chat adore les crêpes aussi !
+      de: Aber Achtung, die Katze liebt Crêpes auch!
+
+story:
+  title: Les chaussures de Malik
+  lines:
+    - { fr: "Léa et Malik vont au Mont-Saint-Michel avec Papi.", de: "Léa und Malik fahren mit Papi zum Mont-Saint-Michel." }
+    - { fr: "La plage est grande et la mer est loin.", de: "Der Strand ist groß und das Meer ist weit weg." }
+    - { fr: "Malik pose ses chaussures sur le sable.", de: "Malik stellt seine Schuhe in den Sand." }
+    - { fr: "Regarde, Léa ! Un petit crabe !", de: "Schau, Léa! Eine kleine Krabbe!", voice: malik }
+    - { fr: "Ils jouent dans l'eau et cherchent des coquillages.", de: "Sie spielen im Wasser und suchen Muscheln." }
+    - { fr: "Vite, les enfants ! La mer arrive !", de: "Schnell, Kinder! Das Meer kommt!" }
+    - { fr: "Léa et Malik sont rapides, mais les chaussures nagent.", de: "Léa und Malik sind schnell, aber die Schuhe schwimmen." }
+    - { fr: "Mes chaussures vont en Angleterre !", de: "Meine Schuhe fahren nach England!", voice: malik }
+  questions:
+    - q: Wo lässt Malik seine Schuhe?
+      options:
+        - Im Sand
+        - Im Auto
+        - Bei Papi zu Hause
+    - q: Was suchen Léa und Malik im Wasser?
+      options:
+        - Muscheln
+        - Fische
+        - Ein Boot
+    - q: Warum ruft Papi die Kinder?
+      options:
+        - Das Meer kommt zurück.
+        - Es fängt an zu regnen.
+        - Das Essen ist fertig.
+
+listening:
+  title: "Eine Nachricht von Léa"
+  setting: "Léa ist in den Ferien bei ihrem Großvater und schickt dir eine Sprachnachricht."
+  figure: lea
+  lines:
+    - { fr: "Salut, c'est Léa ! Je suis chez mon grand-père.", de: "Hallo, hier ist Léa! Ich bin bei meinem Großvater.", voice: lea }
+    - { fr: "Il a une petite maison et un grand jardin.", de: "Er hat ein kleines Haus und einen großen Garten.", voice: lea }
+    - { fr: "Aujourd'hui, il pleut et il fait froid.", de: "Heute regnet es und es ist kalt.", voice: lea }
+    - { fr: "Cet après-midi, nous allons au cinéma.", de: "Heute Nachmittag gehen wir ins Kino.", voice: lea }
+    - { fr: "Demain, mon frère va arriver avec son chien.", de: "Morgen kommt mein Bruder mit seinem Hund.", voice: lea }
+    - { fr: "Papi va préparer des crêpes pour tout le monde.", de: "Papi macht Crêpes für alle.", voice: lea }
+    - { fr: "Et toi ? Tu vas à la piscine ?", de: "Und du? Gehst du ins Schwimmbad?", voice: lea }
+  gist:
+    q: "Was erzählt Léa?"
+    options:
+      - "Wie ihre Ferien beim Großvater sind"
+      - "Warum sie nicht zur Schule geht"
+      - "Was sie zum Geburtstag bekommt"
+  details:
+    - q: "Wie ist heute das Wetter?"
+      options:
+        - "Es regnet und ist kalt."
+        - "Die Sonne scheint."
+        - "Es ist windig und warm."
+    - q: "Was macht Léa am Nachmittag?"
+      options:
+        - "Sie geht ins Kino."
+        - "Sie geht an den Strand."
+        - "Sie geht ins Schwimmbad."
+    - q: "Wen bringt ihr Bruder mit?"
+      options:
+        - "Seinen Hund"
+        - "Seine Freundin"
+        - "Seine Katze"
+  points:
+    - "Léa ist bei ihrem Großvater."
+    - "Er hat ein kleines Haus und einen großen Garten."
+    - "Es regnet, deshalb geht es ins Kino."
+    - "Morgen kommt ihr Bruder mit seinem Hund."
+    - "Es gibt Crêpes für alle."
+
+reading:
+  title: "Le poisson de Papi"
+  words:
+    - { id: le-panier, fr: "le panier", de: "der Korb" }
+    - { id: tot, fr: "tôt", de: "früh" }
+    - { id: le-poisson, fr: "le poisson", de: "der Fisch" }
+    - { id: frais, fr: "frais", de: "frisch" }
+    - { id: la-crevette, fr: "la crevette", de: "die Garnele" }
+    - { id: cher, fr: "cher", de: "teuer" }
+    - { id: la-pomme, fr: "la pomme", de: "der Apfel" }
+    - { id: lourd, fr: "lourd", de: "schwer" }
+    - { id: la-cle, fr: "la clé", de: "der Schlüssel" }
+    - { id: la-bouche, fr: "la bouche", de: "der Mund" }
+  lines:
+    - { fr: "Le samedi, Papi va au marché avec son panier.", de: "Samstags geht Papi mit seinem Korb auf den Markt." }
+    - { fr: "Il va tôt, parce que le poisson est très frais.", de: "Er geht früh hin, weil der Fisch dann ganz frisch ist." }
+    - { fr: "Les crevettes sont trop chères.", de: "Die Garnelen sind zu teuer." }
+    - { fr: "Il achète des pommes et un grand poisson.", de: "Er kauft Äpfel und einen großen Fisch." }
+    - { fr: "Le panier est lourd et Papi est fatigué.", de: "Der Korb ist schwer und Papi ist müde." }
+    - { fr: "À la maison, il cherche ses clés.", de: "Zu Hause sucht er seine Schlüssel." }
+    - { fr: "Elles ne sont pas dans son sac.", de: "Sie sind nicht in seiner Tasche." }
+    - { fr: "Le poisson a les clés dans la bouche !", de: "Der Fisch hat die Schlüssel im Maul!" }
+  questions:
+    - q: "Warum geht Papi so früh auf den Markt?"
+      options:
+        - "Weil der Fisch dann frisch ist"
+        - "Weil es dann nicht regnet"
+        - "Weil Léa noch schläft"
+    - q: "Was kauft er nicht?"
+      options:
+        - "Garnelen"
+        - "Äpfel"
+        - "Fisch"
+    - q: "Wo sind die Schlüssel?"
+      options:
+        - "Im Maul des Fischs"
+        - "In der Tasche"
+        - "Auf dem Markt"
+
+literal:
+  dialog:
+    - "Guten-Tag! Du hast Hunger?"
+    - "Ja, ich-habe sehr Hunger."
+    - "Es dort hat vom Brot, von-der Butter und von der Marmelade."
+    - "Super! Es dort hat auch von-der Milch?"
+    - "Gut sicher. Du gehst machen was heute?"
+    - "Ich gehe gehen an den Strand."
+    - "Achtung, das Meer ist sehr kalt!"
+    - "Das nicht-ist (nicht) schlimm, ich-mag das-Wasser kalt."
+    - "Also, ich gehe zubereiten welche Crêpes für diesen Abend."
+    - "Lecker! Ich-liebe die Crêpes."
+    - "Aber Achtung, die Katze liebt die Crêpes auch!"
+  story:
+    - "Léa und Malik gehen zum Mont-Saint-Michel mit Papi."
+    - "Der Strand ist groß und das Meer ist weit."
+    - "Malik stellt seine Schuhe auf den Sand."
+    - "Schau, Léa! Eine kleine Krabbe!"
+    - "Sie spielen in dem-Wasser und suchen welche Muscheln."
+    - "Schnell, die Kinder! Das Meer kommt-an!"
+    - "Léa und Malik sind schnell, aber die Schuhe schwimmen."
+    - "Meine Schuhe gehen nach England!"
+  listening:
+    - "Hallo, das-ist Léa! Ich bin bei meinem Großvater."
+    - "Er hat ein kleines Haus und einen großen Garten."
+    - "Heute, es regnet und es macht kalt."
+    - "Diesen Nachmittag, wir gehen ins Kino."
+    - "Morgen, mein Bruder geht ankommen mit seinem Hund."
+    - "Papi geht zubereiten welche Crêpes für ganz die Welt."
+    - "Und du? Du gehst in das Schwimmbad?"
+  reading:
+    - "Den Samstag, Papi geht zum Markt mit seinem Korb."
+    - "Er geht früh, weil dass der Fisch ist sehr frisch."
+    - "Die Garnelen sind zu teuer."
+    - "Er kauft welche Äpfel und einen großen Fisch."
+    - "Der Korb ist schwer und Papi ist müde."
+    - "In dem Haus, er sucht seine Schlüssel."
+    - "Sie nicht sind (nicht) in seiner Tasche."
+    - "Der Fisch hat die Schlüssel in dem Mund!"

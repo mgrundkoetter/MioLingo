@@ -17,15 +17,17 @@ ITALIAN = dict(enumerate(
 ITALIAN |= {30: "trenta", 40: "quaranta", 50: "cinquanta", 80: "ottanta", 100: "cento"}
 ENGLISH = dict(enumerate(
     "one two three four five six seven eight nine ten eleven twelve".split(), start=1)) | {20: "twenty"}
-NUMBERS = {"it": ITALIAN, "en": ENGLISH}[LANGUAGE]
+FRENCH = dict(enumerate(
+    "un deux trois quatre cinq six sept huit neuf dix onze douze".split(), start=1)) | {20: "vingt"}
+NUMBERS = {"it": ITALIAN, "en": ENGLISH, "fr": FRENCH}[LANGUAGE]
 
-# Britische Schreibung und Titel, die das Modell anders notiert
-SAME = {"en": {"favorite": "favourite", "mister": "mr"}}.get(LANGUAGE, {})
+# Schreibungen und Titel, die das Modell anders notiert
+SAME = {"en": {"favorite": "favourite", "mister": "mr"}, "fr": {"mme": "madame", "papy": "papi"}}.get(LANGUAGE, {})
 
 
 def plain(text: str) -> str:
     """Ignores accents, the silent h and whether numbers are spelled out."""
-    text = unicodedata.normalize("NFD", text.lower())
+    text = unicodedata.normalize("NFD", text.lower()).replace("œ", "oe")
     text = re.sub(r"\w+", lambda m: SAME.get(m[0], m[0]), text)
     text = re.sub(r"\b\d+\b", lambda m: NUMBERS.get(int(m[0]), m[0]), text)
     return re.sub(r"[^a-gi-z0-9]", "", text)

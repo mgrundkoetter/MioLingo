@@ -25,6 +25,7 @@ export const language: Language = {
   stages: ['Großbritannien', 'Irland', 'USA', 'Australien'],
   retell: 'I heard that …',
   nearly: 'Richtig, achte auf den Apostroph',
+  strictSpelling: false,
   hasArticle: () => false,
   pronouns: ['i', 'you', 'he', 'she', 'it', 'we', 'they'],
   capitals: ['I', "I'm", "I've", "I'll"],
