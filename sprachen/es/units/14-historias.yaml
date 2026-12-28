@@ -1,0 +1,299 @@
+id: historias
+title: "Geschichten erzählen"
+subtitle: "Hintergrund und Ereignis verbinden und spannend erzählen"
+stage: 4
+picture:
+  es: "Las cataratas de Iguazú"
+  de: "Die Wasserfälle von Iguazú"
+  about: "Iguazú besteht aus rund 275 einzelnen Wasserfällen an der Grenze zwischen Argentinien und Brasilien. Der höchste misst etwa 80 Meter, mehr als die Niagarafälle. Der Name kommt aus dem Guaraní und bedeutet „großes Wasser“."
+lessons:
+  - rule:
+      id: imperfekt-indefinido
+      title: "Hintergrund und Ereignis"
+      text:
+        - "Eine Geschichte braucht beide Zeiten. *Hablaba* malt den Hintergrund: wie es war und was gerade lief."
+        - "*Habló* bringt die Handlung voran: Was ist dann passiert?"
+      examples:
+        - { es: "Llovía, y entré en un bar.", de: "Es regnete, und ich ging in eine Bar." }
+        - { es: "Estaba en casa cuando llamaste.", de: "Ich war zu Hause, als du anriefst." }
+        - { es: "Era tarde y no había nadie.", de: "Es war spät, und niemand war da." }
+      note: "Frag dich: Könnte „und dann“ davorstehen? Dann nimm *habló*. Passt „die ganze Zeit“, nimm *hablaba*."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "In jedem Satz stehen zwei Zeiten. Welche erzählt das plötzliche Ereignis?"
+      options: [ "„Oí“ und „salimos“", "„Dormía“ und „hacía“", "Beide gleich" ]
+    words:
+      - { id: oir, es: "oír", de: "hören" }
+      - { id: la-catarata, es: "la catarata", de: "der Wasserfall" }
+      - { id: el-bosque, es: "el bosque", de: "der Wald" }
+      - { id: asustarse, es: "asustarse", de: "erschrecken" }
+      - { id: la-sorpresa, es: "la sorpresa", de: "die Überraschung" }
+    sentences:
+      - { id: s01, es: "Dormía cuando oí un ruido.", de: "Ich schlief, als ich ein Geräusch hörte.", alt: [ "Estaba durmiendo cuando oí un ruido.", "Cuando oí un ruido, dormía.", "Yo dormía cuando oí un ruido." ], gap: [ "oí", "oía", "oigo" ], why: "Das Geräusch kam plötzlich, also die Zeit für Ereignisse: *oí*.", rule: imperfekt-indefinido }
+      - { id: s02, es: "Hacía sol y salimos al bosque.", de: "Die Sonne schien, und wir gingen in den Wald hinaus.", alt: [ "Hacía sol y fuimos al bosque.", "Hacía sol y nos fuimos al bosque." ], gap: [ "Hacía", "Era", "Estaba" ], why: "Beim Wetter sagt man *hacer*, als Hintergrund also *hacía*.", rule: imperfekt-indefinido }
+      - { id: s03, es: "Javier se asustó y empezó a correr.", de: "Javier erschrak und fing an zu rennen.", alt: [ "Javier se asustó y echó a correr.", "Javier se ha asustado y ha empezado a correr." ], gap: [ "asustó", "asustaba", "asusté" ], why: "Das ist ein plötzliches Ereignis, und Javier ist ein „er“: *asustó*.", rule: imperfekt-indefinido }
+      - { id: s04, es: "Había mucha gente en la catarata.", de: "Am Wasserfall waren viele Leute.", alt: [ "En la catarata había mucha gente.", "Había muchas personas en la catarata." ], gap: [ "Había", "Habían", "Tenía" ], why: "So war es dort die ganze Zeit, also *había*.", rule: habia }
+      - { id: s05, es: "Fue una sorpresa muy bonita.", de: "Das war eine sehr schöne Überraschung.", alt: [ "Ha sido una sorpresa muy bonita." ], gap: [ "Fue", "Fui", "Estuvo" ], why: "Die Überraschung passierte einmal und ist eine „sie“, also *fue*.", rule: imperfekt-indefinido }
+      - { id: s06, es: "Era tarde y volvimos al hotel.", de: "Es war spät, und wir gingen ins Hotel zurück.", alt: [ "Era tarde y regresamos al hotel.", "Era tarde y nosotros volvimos al hotel." ], gap: [ "volvimos", "volvieron", "volvemos" ], why: "„Und dann gingen wir zurück“ ist ein Ereignis, also *volvimos*.", rule: imperfekt-indefinido }
+  - rule:
+      id: estaba-gerundio
+      title: "Ich war gerade dabei: estaba comiendo"
+      text:
+        - "Was in einem Moment von damals gerade lief, sagst du mit *estaba* und der Form auf -ndo: *Estaba comiendo*, „ich aß gerade“."
+        - "Oft unterbricht es ein Ereignis: *Estaba comiendo cuando llamaste.*"
+      examples:
+        - { es: "estaba leyendo", de: "ich las gerade" }
+        - { es: "estabas durmiendo", de: "du schliefst gerade" }
+        - { es: "estábamos hablando", de: "wir sprachen gerade" }
+        - { es: "estaban jugando", de: "sie spielten gerade" }
+      note: "*Dormir* heißt hier *durmiendo*, *decir* *diciendo*: Aus o wird u, aus e wird i."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Welcher Teil erzählt, was gerade lief, als etwas anderes passierte?"
+      options: [ "Der Teil mit „estaba“ und -ndo", "Der Teil nach „cuando“", "Beide Teile" ]
+    words:
+      - { id: sonar, es: "sonar", de: "klingeln, klingen" }
+      - { id: conducir, es: "conducir", de: "Auto fahren" }
+      - { id: llorar, es: "llorar", de: "weinen" }
+      - { id: la-linterna, es: "la linterna", de: "die Taschenlampe" }
+      - { id: la-tienda-de-campana, es: "la tienda de campaña", de: "das Zelt" }
+    sentences:
+      - { id: s07, es: "Estaba conduciendo cuando sonó el móvil.", de: "Ich fuhr gerade Auto, als das Handy klingelte.", alt: [ "Cuando sonó el móvil, estaba conduciendo.", "Conducía cuando sonó el móvil.", "Yo estaba conduciendo cuando sonó el móvil." ], gap: [ "conduciendo", "conducido", "conducir" ], why: "Nach *estaba* steht die Form auf *-iendo*.", rule: estaba-gerundio }
+      - { id: s08, es: "Estábamos cenando cuando se apagó la luz.", de: "Wir aßen gerade zu Abend, als das Licht ausging.", alt: [ "Cuando se apagó la luz, estábamos cenando.", "Cenábamos cuando se apagó la luz.", "Estábamos cenando cuando se fue la luz." ], gap: [ "Estábamos", "Estuvimos", "Éramos" ], why: "Es lief gerade, also *estábamos*.", rule: estaba-gerundio }
+      - { id: s09, es: "¿Por qué estabas llorando?", de: "Warum hast du gerade geweint?", alt: [ "¿Por qué llorabas?", "¿Por qué estabas tú llorando?" ], gap: [ "estabas", "eras", "estaba" ], why: "„Du warst dabei“ heißt *estabas*.", rule: estaba-gerundio }
+      - { id: s10, es: "Los niños estaban durmiendo en la tienda de campaña.", de: "Die Kinder schliefen gerade im Zelt.", alt: [ "En la tienda de campaña estaban durmiendo los niños.", "Los niños dormían en la tienda de campaña.", "Los niños estaban durmiendo en la tienda." ], gap: [ "durmiendo", "dormiendo", "dormido" ], why: "Bei *dormir* wird aus o ein u: *durmiendo*.", rule: estaba-gerundio }
+      - { id: s11, es: "Necesitas una linterna para entrar.", de: "Du brauchst eine Taschenlampe, um hineinzugehen.", alt: [ "Para entrar necesitas una linterna.", "Tú necesitas una linterna para entrar.", "Tú para entrar necesitas una linterna." ], gap: [ "para", "por", "de" ], why: "Du nennst ein Ziel, also *para*.", rule: por-para }
+      - { id: s12, es: "Nadie conocía el camino.", de: "Niemand kannte den Weg.", alt: [ "No conocía el camino nadie." ], gap: [ "conocía", "conocer", "conocían" ], why: "Einen Weg kennt man, und *nadie* ist Einzahl, also *conocía*.", rule: saber-conocer }
+  - rule:
+      id: cuando-mientras
+      title: "Als und während: cuando, mientras"
+      text:
+        - "*Cuando* heißt „als“ oder „wenn“, *mientras* „während“."
+        - "*Mientras* mit zweimal *-aba* oder *-ía*: Zwei Dinge laufen nebeneinander. *Cuando* bringt meist das Ereignis."
+      examples:
+        - { es: "cuando llegué", de: "als ich ankam" }
+        - { es: "mientras comía", de: "während ich aß" }
+        - { es: "cuando era niño", de: "als ich ein Kind war" }
+        - { es: "mientras llovía", de: "während es regnete" }
+      note: "*Cuando* im Satz hat keinen Akzent, die Frage *¿Cuándo?* schon."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "In einem Satz laufen zwei Dinge gleichzeitig. Welches Wort verbindet sie?"
+      options: [ "„Mientras“", "„Cuando“", "„Porque“" ]
+    words:
+      - { id: mientras, es: "mientras", de: "während" }
+      - { id: reirse, es: "reírse", de: "lachen" }
+      - { id: la-tormenta, es: "la tormenta", de: "das Gewitter, der Sturm" }
+      - { id: resbalar, es: "resbalar", de: "ausrutschen" }
+      - { id: la-roca, es: "la roca", de: "der Felsen" }
+    sentences:
+      - { id: s13, es: "Mientras yo cocinaba, Lucía leía.", de: "Während ich kochte, las Lucía.", alt: [ "Lucía leía mientras yo cocinaba.", "Mientras cocinaba, Lucía leía.", "Mientras yo cocinaba, Lucía estaba leyendo." ], gap: [ "Mientras", "Cuándo", "Porque" ], why: "Zwei Dinge liefen gleichzeitig, also *mientras*.", rule: cuando-mientras }
+      - { id: s14, es: "Cuando llegamos, ya no llovía.", de: "Als wir ankamen, regnete es nicht mehr.", alt: [ "Ya no llovía cuando llegamos.", "Cuando nosotros llegamos, ya no llovía.", "Cuando llegamos ya no llovía." ], gap: [ "llegamos", "llegaremos", "llegar" ], why: "Das Ankommen ist ein Ereignis, also *llegamos*.", rule: cuando-mientras }
+      - { id: s15, es: "Mateo resbaló en una roca.", de: "Mateo ist auf einem Felsen ausgerutscht.", alt: [ "Mateo se resbaló en una roca.", "Mateo ha resbalado en una roca." ], gap: [ "resbaló", "resbalaba", "resbalé" ], why: "Das passierte einmal, und Mateo ist ein „er“: *resbaló*.", rule: imperfekt-indefinido }
+      - { id: s16, es: "Todos se rieron mucho.", de: "Alle haben sehr gelacht.", alt: [ "Todos se han reído mucho." ], gap: [ "se", "nos", "les" ], why: "„Sie alle“ lachen, also *se*.", rule: reflexiv }
+      - { id: s17, es: "Empezó la tormenta cuando estábamos en el barco.", de: "Das Gewitter begann, als wir auf dem Schiff waren.", alt: [ "La tormenta empezó cuando estábamos en el barco.", "Cuando estábamos en el barco, empezó la tormenta.", "Cuando estábamos en el barco empezó la tormenta." ], gap: [ "estábamos", "estuvimos", "éramos" ], why: "Ihr wart schon dort: Das ist der Hintergrund, also *estábamos*.", rule: cuando-mientras }
+      - { id: s18, es: "De niño me gustaban las tormentas.", de: "Als Kind mochte ich Gewitter.", alt: [ "Me gustaban las tormentas de niño.", "De niña me gustaban las tormentas.", "Cuando era niño, me gustaban las tormentas.", "Cuando era niña, me gustaban las tormentas." ], gap: [ "gustaban", "gustaba", "gustan" ], why: "Es sind mehrere Gewitter, und es war eine Vorliebe von früher: *gustaban*.", rule: gustar }
+  - rule:
+      id: plusquamperfekt
+      title: "Vorher schon passiert: había comido"
+      text:
+        - "Was noch vor einem anderen Ereignis geschah, sagst du mit *había* und dem Partizip: *Ya había comido*, „ich hatte schon gegessen“."
+        - "Es funktioniert genau wie *he comido*, nur einen Schritt weiter zurück."
+      examples:
+        - { es: "había comido", de: "ich hatte gegessen, er hatte gegessen" }
+        - { es: "habías llegado", de: "du warst angekommen" }
+        - { es: "habíamos visto", de: "wir hatten gesehen" }
+        - { es: "habían salido", de: "sie waren hinausgegangen" }
+      note: "Auch hier bleibt das Partizip immer gleich, und *no* steht vor *había*: *No había dormido.*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Was passierte zuerst?"
+      options: [ "Das, was mit „había“ und Partizip steht", "Das, was nach „cuando“ steht", "Beides gleichzeitig" ]
+    words:
+      - { id: la-camara, es: "la cámara", de: "die Kamera" }
+      - { id: desaparecer, es: "desaparecer", de: "verschwinden" }
+      - { id: darse-cuenta, es: "darse cuenta", de: "merken" }
+      - { id: la-policia, es: "la policía", de: "die Polizei" }
+      - { id: el-ladron, es: "el ladrón", de: "der Dieb" }
+    sentences:
+      - { id: s19, es: "Cuando llegué, el tren ya había salido.", de: "Als ich ankam, war der Zug schon abgefahren.", alt: [ "El tren ya había salido cuando llegué.", "Cuando llegué, ya había salido el tren.", "Cuando yo llegué, el tren ya había salido." ], gap: [ "había", "ha", "era" ], why: "Der Zug fuhr vorher ab, also *había salido*.", rule: plusquamperfekt }
+      - { id: s20, es: "La cámara había desaparecido.", de: "Die Kamera war verschwunden.", alt: [ "Había desaparecido la cámara." ], gap: [ "desaparecido", "desaparecida", "desaparecía" ], why: "Nach *había* bleibt das Partizip immer gleich.", rule: plusquamperfekt }
+      - { id: s21, es: "Nunca habíamos visto una catarata.", de: "Wir hatten noch nie einen Wasserfall gesehen.", alt: [ "Nosotros nunca habíamos visto una catarata.", "Nosotras nunca habíamos visto una catarata.", "No habíamos visto nunca una catarata." ], gap: [ "visto", "vido", "viendo" ], why: "Das Partizip von *ver* heißt *visto*.", rule: perfekt-unregelmaessig }
+      - { id: s22, es: "Me di cuenta demasiado tarde.", de: "Ich habe es zu spät gemerkt.", alt: [ "Me he dado cuenta demasiado tarde.", "Yo me di cuenta demasiado tarde." ], gap: [ "Me", "Mi", "Se" ], why: "„Mir“ heißt hier *me*.", rule: reflexiv }
+      - { id: s23, es: "La policía buscaba al ladrón.", de: "Die Polizei suchte den Dieb.", alt: [ "La policía estaba buscando al ladrón." ], gap: [ "al", "el", "a" ], why: "Vor Menschen steht *a*. Aus *a* und *el* wird *al*.", rule: saber-conocer }
+      - { id: s24, es: "¿Habías estado antes en Argentina?", de: "Warst du vorher schon einmal in Argentinien gewesen?", alt: [ "¿Ya habías estado en Argentina?", "¿Habías estado en Argentina antes?", "¿Habías estado ya en Argentina?", "¿Tú habías estado antes en Argentina?", "¿Tú ya habías estado en Argentina?", "¿Tú habías estado en Argentina antes?", "¿Tú habías estado ya en Argentina?" ], gap: [ "Habías", "Eras", "Has" ], why: "„Du warst gewesen“ heißt *habías estado*.", rule: plusquamperfekt }
+  - rule:
+      id: erzaehlen
+      title: "Die Geschichte ordnen: entonces, por eso"
+      text:
+        - "Kleine Wörter führen durch die Geschichte: *entonces* (da, dann), *por eso* (deshalb), *por suerte* (zum Glück), *al final* (am Ende)."
+        - "Sie stehen meist am Satzanfang. Das Verb bleibt, wo es ist: *Al final Mateo llegó.*"
+      examples:
+        - { es: "Entonces vi la luz.", de: "Da sah ich das Licht." }
+        - { es: "Por eso volví.", de: "Deshalb kam ich zurück." }
+        - { es: "Por suerte no llovía.", de: "Zum Glück regnete es nicht." }
+        - { es: "Al final todo salió bien.", de: "Am Ende ging alles gut." }
+      note: "*Por eso* nennt die Folge, *porque* den Grund: *Llovía, por eso entré. Entré porque llovía.*"
+    discover:
+      sentences: [ s26, s28 ]
+      q: "„Por eso“ und „por suerte“ beginnen gleich. Welcher Ausdruck zeigt eine Folge?"
+      options: [ "„Por eso“", "„Por suerte“", "Beide" ]
+    words:
+      - { id: entonces, es: "entonces", de: "dann, da" }
+      - { id: por-eso, es: "por eso", de: "deshalb" }
+      - { id: por-suerte, es: "por suerte", de: "zum Glück" }
+      - { id: al-final, es: "al final", de: "am Ende" }
+      - { id: el-mono, es: "el mono", de: "der Affe" }
+    sentences:
+      - { id: s25, es: "Entonces vimos un mono.", de: "Da sahen wir einen Affen.", alt: [ "Entonces nosotros vimos un mono.", "Entonces nosotras vimos un mono.", "Vimos entonces un mono." ], gap: [ "vimos", "veíamos", "vemos" ], why: "„Da“ bringt ein Ereignis, also *vimos*.", rule: erzaehlen }
+      - { id: s26, es: "Tenía miedo, por eso no entré.", de: "Ich hatte Angst, deshalb ging ich nicht hinein.", alt: [ "Tenía miedo y por eso no entré.", "Tenía miedo, así que no entré.", "Yo tenía miedo, por eso no entré." ], gap: [ "por", "para", "porque" ], why: "„Deshalb“ heißt *por eso*.", rule: erzaehlen }
+      - { id: s27, es: "Al final encontramos el camino.", de: "Am Ende fanden wir den Weg.", alt: [ "Encontramos el camino al final.", "Al final hemos encontrado el camino." ], gap: [ "Al", "El", "En" ], why: "„Am Ende“ heißt *al final*.", rule: erzaehlen }
+      - { id: s28, es: "Por suerte alguien nos había visto.", de: "Zum Glück hatte uns jemand gesehen.", alt: [ "Por suerte nos había visto alguien." ], gap: [ "alguien", "algo", "algún" ], why: "Es war ein Mensch, also *alguien*.", rule: alguno-ninguno }
+      - { id: s29, es: "El mono se había comido mi bocadillo.", de: "Der Affe hatte mein Brötchen gefressen.", alt: [ "El mono había comido mi bocadillo." ], gap: [ "había", "estaba", "era" ], why: "Es war schon vorher passiert, also *había comido*.", rule: plusquamperfekt }
+      - { id: s30, es: "La historia es más larga que el libro.", de: "Die Geschichte ist länger als das Buch.", gap: [ "larga", "largo", "largas" ], why: "*Historia* ist weiblich, also *larga*.", rule: vergleich }
+
+dialog:
+  title: "Die verschwundene Kamera"
+  setting: "Am Wasserfall ist Lucías Kamera verschwunden. Lucía fragt alle aus, auch dich."
+  partner: lucia
+  turns:
+    - { es: "Mi cámara ha desaparecido. ¿Dónde estabas a las tres?", de: "Meine Kamera ist verschwunden. Wo warst du um drei?" }
+    - options: [ "Estaba comiendo con Mateo.", "Estuve comido con Mateo.", "Era comiendo con Mateo." ]
+      de: "Ich war gerade mit Mateo essen."
+      why: "Was gerade lief, steht mit *estaba* und *-iendo*."
+    - { es: "¿Y qué hacía Javier mientras comíais?", de: "Und was machte Javier, während ihr gegessen habt?" }
+    - options: [ "Dormía en la tienda de campaña.", "Durmió en la tienda de campañas.", "Dormían en la tienda de campaña." ]
+      de: "Er schlief im Zelt."
+      why: "Das lief die ganze Zeit, also *dormía*."
+    - { es: "Mmm. ¿Habéis oído algo raro?", de: "Hm. Habt ihr etwas Seltsames gehört?" }
+    - options: [ "Sí, de repente oímos un ruido en el bosque.", "Sí, de repente oíamos un ruido en el bosque.", "Sí, de repente oyeron un ruido en el bosque." ]
+      de: "Ja, plötzlich hörten wir ein Geräusch im Wald."
+      why: "„Plötzlich“ bringt ein Ereignis, also *oímos*."
+    - { es: "¿Y no salisteis a mirar?", de: "Und ihr habt nicht nachgesehen?" }
+    - options: [ "No, porque había empezado la tormenta.", "No, porque ha empezaba la tormenta.", "No, por eso había empezado la tormenta." ]
+      de: "Nein, weil das Gewitter angefangen hatte."
+      why: "Das Gewitter kam vorher, also *había empezado*."
+    - { es: "Entonces ya sé quién es el ladrón. ¡Mira ese árbol!", de: "Dann weiß ich schon, wer der Dieb ist. Schau mal, der Baum da!" }
+    - options: [ "¡Un mono está haciendo fotos!", "¡Un mono es haciendo fotos!", "¡Un mono está hecho fotos!" ]
+      de: "Ein Affe macht gerade Fotos!"
+      why: "„Gerade jetzt“ steht mit *estar* und *-iendo*."
+    - { es: "Y son mejores que las mías. ¡Qué vergüenza!", de: "Und sie sind besser als meine. Wie peinlich!" }
+
+story:
+  title: "La historia de Javier"
+  lines:
+    - { es: "Era de noche y llovía. Todos estaban en la tienda.", de: "Es war Nacht und regnete. Alle waren im Zelt." }
+    - { es: "Javier contaba una historia de miedo.", de: "Javier erzählte eine Gruselgeschichte." }
+    - { es: "El hombre caminaba solo por el bosque. De repente oyó algo.", de: "Der Mann ging allein durch den Wald. Plötzlich hörte er etwas.", voice: javier }
+    - { es: "En ese momento algo tocó la tienda.", de: "In diesem Moment berührte etwas das Zelt." }
+    - { es: "Javier, ¿has sido tú?", de: "Javier, warst du das?", voice: mateo }
+    - { es: "Nadie respiraba. Entonces se abrió la puerta de la tienda.", de: "Niemand atmete. Da öffnete sich der Eingang vom Zelt." }
+    - { es: "Javier gritó más fuerte que todos los otros.", de: "Javier schrie lauter als alle anderen." }
+    - { es: "¡Soy yo! Había salido a buscar las galletas.", de: "Ich bin es! Ich war hinausgegangen, um die Kekse zu holen.", voice: carmen }
+  questions:
+    - { q: "Was machte Javier gerade?", options: [ "Er erzählte eine Gruselgeschichte.", "Er schlief.", "Er suchte Kekse." ] }
+    - { q: "Wer schrie am lautesten?", options: [ "Javier", "Mateo", "Carmen" ] }
+    - { q: "Wer war draußen?", options: [ "Carmen", "Ein Affe", "Ein Dieb" ] }
+
+listening:
+  title: "Zeugin im Hotel"
+  setting: "Im Hotel wurde etwas gestohlen. Du hörst, was eine Frau der Polizei erzählt."
+  lines:
+    - { es: "Yo estaba leyendo en el jardín cuando pasó todo.", de: "Ich las gerade im Garten, als das alles passierte.", voice: lucia }
+    - { es: "Eran las cinco y no había mucha gente.", de: "Es war fünf, und es waren nicht viele Leute da.", voice: lucia }
+    - { es: "Un hombre alto entró en el hotel. Llevaba un sombrero negro.", de: "Ein großer Mann ging ins Hotel. Er trug einen schwarzen Hut.", voice: lucia }
+    - { es: "Mientras hablaba con el camarero, yo oí un ruido arriba.", de: "Während er mit dem Kellner sprach, hörte ich oben ein Geräusch.", voice: lucia }
+    - { es: "Por eso subí, pero la ventana ya estaba abierta.", de: "Deshalb ging ich hinauf, aber das Fenster war schon offen.", voice: lucia }
+    - { es: "El dinero había desaparecido, y también las galletas.", de: "Das Geld war verschwunden und die Kekse auch.", voice: lucia }
+    - { es: "En el suelo había pelos marrones y una cáscara de plátano.", de: "Auf dem Boden lagen braune Haare und eine Bananenschale.", voice: lucia }
+  gist: { q: "Worum geht es?", options: [ "Um einen Diebstahl im Hotel", "Um einen verlorenen Hut", "Um einen Streit mit dem Kellner" ] }
+  details:
+    - { q: "Was machte die Frau, als es passierte?", options: [ "Sie las im Garten.", "Sie sprach mit dem Kellner.", "Sie schlief oben." ] }
+    - { q: "Was fehlt?", options: [ "Geld und Kekse", "Ein Hut", "Ein Koffer" ] }
+    - { q: "Wer war es wahrscheinlich?", options: [ "Ein Affe", "Der Kellner", "Der Mann mit dem Hut" ] }
+  points:
+    - "Die Frau las um fünf Uhr im Garten."
+    - "Ein großer Mann mit schwarzem Hut kam ins Hotel."
+    - "Sie hörte oben ein Geräusch und ging hinauf."
+    - "Das Fenster stand offen, Geld und Kekse waren weg."
+    - "Auf dem Boden lagen braune Haare und eine Bananenschale."
+
+tell:
+  title: "Eine kleine Schreckgeschichte"
+  task: "Erzähl von einem Moment, in dem du dich erschreckt hast."
+  voice: javier
+  cues:
+    - { de: "Wie war die Lage?", es: "Era de noche, llovía, yo estaba …" }
+    - { de: "Was ist passiert?", es: "De repente …, entonces …" }
+    - { de: "Wie ging es aus?", es: "Por suerte …, al final …" }
+  lines:
+    - { es: "Era de noche y yo estaba durmiendo en casa.", de: "Es war Nacht, und ich schlief gerade zu Hause." }
+    - { es: "De repente oí un ruido en la cocina y me asusté mucho.", de: "Plötzlich hörte ich ein Geräusch in der Küche und erschrak sehr." }
+    - { es: "Al final era mi hermano, que había llegado sin llamar.", de: "Am Ende war es mein Bruder, der gekommen war, ohne anzurufen." }
+
+reading:
+  title: "El guardián del agua"
+  words:
+    - { id: el-arbol, es: "el árbol", de: "der Baum" }
+    - { id: la-mariposa, es: "la mariposa", de: "der Schmetterling" }
+    - { id: el-barro, es: "el barro", de: "der Schlamm" }
+    - { id: la-garra, es: "la garra", de: "die Kralle" }
+    - { id: el-sendero, es: "el sendero", de: "der Pfad" }
+    - { id: el-rugido, es: "el rugido", de: "das Brüllen" }
+    - { id: humedo, es: "húmedo", de: "feucht" }
+    - { id: el-jaguar, es: "el jaguar", de: "der Jaguar" }
+    - { id: la-hoja, es: "la hoja", de: "das Blatt" }
+    - { id: temblar, es: "temblar", de: "zittern" }
+  lines:
+    - { es: "Mateo caminaba solo por un sendero húmedo.", de: "Mateo ging allein auf einem feuchten Pfad." }
+    - { es: "Había mariposas en los árboles y barro en el suelo.", de: "In den Bäumen waren Schmetterlinge und auf dem Boden Schlamm." }
+    - { es: "De repente oyó un rugido y vio huellas de garras en el barro.", de: "Plötzlich hörte er ein Brüllen und sah Krallenspuren im Schlamm." }
+    - { es: "¡Un jaguar! ¡Lo había leído en el folleto!", de: "Ein Jaguar! Das hatte ich im Prospekt gelesen!", voice: mateo }
+    - { es: "Las hojas se movían, y Mateo temblaba.", de: "Die Blätter bewegten sich, und Mateo zitterte." }
+    - { es: "Entonces salió Javier con un altavoz.", de: "Da kam Javier mit einem Lautsprecher heraus." }
+    - { es: "¿Te gusta mi disco? Son animales de la selva.", de: "Gefällt dir meine Platte? Das sind Tiere aus dem Urwald.", voice: javier }
+    - { es: "Mateo no dijo nada. Detrás de Javier había dos ojos amarillos.", de: "Mateo sagte nichts. Hinter Javier waren zwei gelbe Augen." }
+  questions:
+    - { q: "Was sah Mateo im Schlamm?", options: [ "Krallenspuren", "Einen Schmetterling", "Einen Prospekt" ] }
+    - { q: "Woher kam das Brüllen angeblich?", options: [ "Von Javiers Platte", "Von einem Affen", "Vom Wasserfall" ] }
+    - { q: "Was ist am Ende hinter Javier?", options: [ "Wahrscheinlich ein echter Jaguar", "Ein Reiseführer", "Ein gelbes Zelt" ] }
+
+literal:
+  dialog:
+    - "Meine Kamera hat verschwunden. Wo warst um die drei?"
+    - "Ich-war essend mit Mateo."
+    - "Und was machte Javier während ihr-aßt?"
+    - "Er-schlief in dem Zelt von Feld."
+    - "Hm. Habt-ihr gehört etwas seltsam?"
+    - "Ja, von plötzlich wir-hörten ein Geräusch in dem Wald."
+    - "Und nicht ihr-gingt-hinaus zu schauen?"
+    - "Nein, weil hatte begonnen das Gewitter."
+    - "Dann schon ich-weiß wer ist der Dieb. Schau jenen Baum!"
+    - "Ein Affe ist machend Fotos!"
+    - "Und sie-sind besser als die meinen. Welche Scham!"
+  story:
+    - "Es-war von Nacht und regnete. Alle waren in dem Zelt."
+    - "Javier erzählte eine Geschichte von Angst."
+    - "Der Mann ging allein durch den Wald. Von plötzlich er-hörte etwas."
+    - "In diesem Moment etwas berührte das Zelt."
+    - "Javier, hast gewesen du?"
+    - "Niemand atmete. Dann sich öffnete die Tür von dem Zelt."
+    - "Javier schrie mehr stark als alle die anderen."
+    - "Ich-bin ich! Ich-hatte hinausgegangen zu suchen die Kekse."
+  listening:
+    - "Ich war lesend in dem Garten als passierte alles."
+    - "Es-waren die fünf und nicht es-gab viele Leute."
+    - "Ein Mann groß ging-hinein in das Hotel. Er-trug einen Hut schwarz."
+    - "Während er-sprach mit dem Kellner, ich hörte ein Geräusch oben."
+    - "Durch das ich-ging-hinauf, aber das Fenster schon war geöffnet."
+    - "Das Geld hatte verschwunden, und auch die Kekse."
+    - "Auf dem Boden es-gab Haare braun und eine Schale von Banane."
+  reading:
+    - "Mateo ging allein durch einen Pfad feucht."
+    - "Es-gab Schmetterlinge in den Bäumen und Schlamm auf dem Boden."
+    - "Von plötzlich er-hörte ein Brüllen und er-sah Spuren von Krallen in dem Schlamm."
+    - "Ein Jaguar! Es ich-hatte gelesen in dem Prospekt!"
+    - "Die Blätter sich bewegten, und Mateo zitterte."
+    - "Dann kam-heraus Javier mit einem Lautsprecher."
+    - "Dir gefällt meine Platte? Sie-sind Tiere von dem Urwald."
+    - "Mateo nicht sagte nichts. Hinter von Javier es-gab zwei Augen gelb."

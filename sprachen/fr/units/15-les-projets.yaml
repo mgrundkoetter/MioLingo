@@ -1,0 +1,320 @@
+id: les-projets
+title: Pläne
+subtitle: "Über morgen, nächstes Jahr und Träume sprechen"
+stage: 4
+picture:
+  fr: "Les chutes du Niagara"
+  de: "Die Niagarafälle"
+  about: "Die Niagarafälle liegen zwischen Kanada und den USA. Am größten Fall stürzt das Wasser rund 50 Meter tief. 1901 ließ sich die Lehrerin Annie Taylor in einem Fass hinuntertreiben, an ihrem 63. Geburtstag, und überlebte."
+lessons:
+  - rule:
+      id: futur
+      title: "Die Zukunft: je parlerai"
+      text:
+        - "Neben *je vais parler* gibt es eine Zukunft aus einem Wort: *je parlerai*. Sie passt zu Plänen, die weiter weg sind, und zu Versprechen."
+        - "Nimm die Grundform und häng die Endungen an: *-ai, -as, -a, -ons, -ez, -ont*. Sie klingen wie *avoir*. Endet das Verb auf *-re*, fällt das e weg: *je prendrai*."
+      examples:
+        - { fr: "je parlerai, tu parleras, il parlera", de: "ich werde sprechen, du wirst sprechen, er wird sprechen" }
+        - { fr: "nous parlerons, vous parlerez, ils parleront", de: "wir werden sprechen, ihr werdet sprechen, sie werden sprechen" }
+        - { fr: "je finirai", de: "ich werde beenden" }
+        - { fr: "je prendrai", de: "ich werde nehmen" }
+      note: "Vor der Endung hörst du immer ein r. Daran erkennst du diese Zukunft."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Welcher Buchstabe steht vor jeder Endung?"
+      options:
+        - "Ein r"
+        - "Ein t"
+        - "Ein s"
+    words:
+      - { id: un-avenir, fr: "un avenir", de: "eine Zukunft" }
+      - { id: reussir, fr: "réussir", de: "schaffen, Erfolg haben" }
+      - { id: le-monde, fr: "le monde", de: "die Welt" }
+      - { id: devenir, fr: "devenir", de: "werden" }
+      - { id: esperer, fr: "espérer", de: "hoffen" }
+    sentences:
+      - { id: s01, fr: "Un jour, je parlerai cinq langues.", de: "Eines Tages werde ich fünf Sprachen sprechen.", alt: [ "Je parlerai cinq langues un jour." ], gap: [ "parlerai", "parlera", "parlais" ], why: "Bei *je* endet die Zukunft auf -ai.", rule: futur }
+      - { id: s02, fr: "Tu réussiras !", de: "Du wirst es schaffen!", alt: [ "Tu vas réussir !" ], gap: [ "réussiras", "réussira", "réussirez" ], why: "Bei *tu* endet die Zukunft auf -as.", rule: futur }
+      - { id: s03, fr: "Léa visitera le monde.", de: "Léa wird die Welt bereisen.", alt: [ "Léa va visiter le monde." ], gap: [ "visitera", "visiteras", "visiterai" ], why: "Léa ist eine *elle*, also die Endung -a.", rule: futur }
+      - { id: s04, fr: "Malik veut devenir chanteur.", de: "Malik will Sänger werden.", gap: [ "chanteur", "un chanteur", "chanteuse" ], why: "Der Beruf steht nach *devenir* ohne Artikel.", rule: berufe }
+      - { id: s05, fr: "Nous prendrons le train de nuit.", de: "Wir werden den Nachtzug nehmen.", alt: [ "On prendra le train de nuit.", "Nous allons prendre le train de nuit." ], gap: [ "prendrons", "prendrez", "prenons" ], why: "Bei *nous* endet die Zukunft auf -ons.", rule: futur }
+      - { id: s06, fr: "J'espère te voir demain.", de: "Ich hoffe, dich morgen zu sehen.", alt: [ "J'espère que je te verrai demain." ] }
+  - rule:
+      id: futur-unregelmaessig
+      title: "Kurze Formen: serai, aurai, irai"
+      text:
+        - "Einige häufige Verben haben in der Zukunft einen eigenen Stamm: *être* wird zu *ser-*, *avoir* zu *aur-*, *aller* zu *ir-*, *faire* zu *fer-*."
+        - "Die Endungen sind immer die gleichen."
+      examples:
+        - { fr: "je serai, tu seras, il sera", de: "ich werde sein, du wirst sein, er wird sein" }
+        - { fr: "j'aurai, nous aurons", de: "ich werde haben, wir werden haben" }
+        - { fr: "j'irai, vous irez", de: "ich werde gehen, ihr werdet gehen" }
+        - { fr: "il fera beau", de: "es wird schön sein" }
+        - { fr: "je viendrai, je verrai, je pourrai", de: "ich werde kommen, sehen, können" }
+      note: "*Venir* wird zu *viendr-*, *voir* zu *verr-*, *pouvoir* zu *pourr-*, *envoyer* zu *enverr-*, *il y a* zu *il y aura*."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Zu welchen Verben gehören „serai“ und „aurons“?"
+      options:
+        - "„Être“ und „avoir“"
+        - "„Savoir“ und „aller“"
+        - "„Faire“ und „voir“"
+    words:
+      - { id: envoyer, fr: "envoyer", de: "schicken" }
+      - { id: bientot, fr: "bientôt", de: "bald" }
+      - { id: une-chute, fr: "une chute", de: "ein Wasserfall, ein Sturz" }
+      - { id: la-tente, fr: "la tente", de: "das Zelt" }
+      - { id: un-projet, fr: "un projet", de: "ein Plan, ein Vorhaben" }
+    sentences:
+      - { id: s07, fr: "Demain, je serai au Canada.", de: "Morgen werde ich in Kanada sein.", alt: [ "Je serai au Canada demain." ], gap: [ "serai", "aurai", "sera" ], why: "„Ich werde sein“ heißt *je serai*.", rule: futur-unregelmaessig }
+      - { id: s08, fr: "Nous aurons une grande tente.", de: "Wir werden ein großes Zelt haben.", alt: [ "On aura une grande tente." ], gap: [ "aurons", "serons", "avons" ], why: "„Wir werden haben“ heißt *nous aurons*.", rule: futur-unregelmaessig }
+      - { id: s09, fr: "Il fera beau samedi.", de: "Am Samstag wird schönes Wetter sein.", alt: [ "Samedi, il fera beau.", "Il va faire beau samedi.", "Samedi, il va faire beau." ], gap: [ "fera", "sera", "fait" ], why: "Beim Wetter steht *faire*, in der Zukunft *il fera*.", rule: futur-unregelmaessig }
+      - { id: s10, fr: "Je t'enverrai une photo des chutes.", de: "Ich werde dir ein Foto von den Wasserfällen schicken.", alt: [ "Je vais t'envoyer une photo des chutes." ], gap: [ "t'enverrai", "t'enverra", "t'envoyer" ], why: "*Envoyer* wird zu *enverr-*. Bei *je* folgt -ai.", rule: futur-unregelmaessig }
+      - { id: s11, fr: "Vous irez à pied ou en bus ?", de: "Werdet ihr zu Fuß gehen oder mit dem Bus fahren?", alt: [ "Est-ce que vous irez à pied ou en bus ?", "Irez-vous à pied ou en bus ?", "Vous allez y aller à pied ou en bus ?" ], gap: [ "irez", "allez", "iront" ], why: "*Aller* wird zu *ir-*. Bei *vous* folgt -ez.", rule: futur-unregelmaessig }
+      - { id: s12, fr: "C'est un beau projet !", de: "Das ist ein schöner Plan!" }
+  - rule:
+      id: dans-pendant
+      title: "In zwei Tagen, zwei Tage lang"
+      text:
+        - "„In zwei Tagen“ heißt *dans deux jours*: Von jetzt an dauert es noch zwei Tage."
+        - "*Pendant* sagt, wie lange etwas dauert. *En* sagt, wie schnell man etwas schafft: *en deux heures*, innerhalb von zwei Stunden."
+      examples:
+        - { fr: "dans une semaine", de: "in einer Woche" }
+        - { fr: "pendant une semaine", de: "eine Woche lang" }
+        - { fr: "en une semaine", de: "innerhalb einer Woche" }
+        - { fr: "l'année prochaine", de: "nächstes Jahr" }
+      note: "Drei kleine Wörter rund um jetzt: *il y a* (vor), *depuis* (seit) und *dans* (in)."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "„Dans“ und „pendant“: Was sagt „dans“?"
+      options:
+        - "Wie lange es noch dauert, bis etwas passiert"
+        - "Wie lange etwas dauert"
+        - "Wie lange etwas her ist"
+    words:
+      - { id: le-vol, fr: "le vol", de: "der Flug" }
+      - { id: un-aeroport, fr: "un aéroport", de: "ein Flughafen" }
+      - { id: durer, fr: "durer", de: "dauern" }
+      - { id: la-frontiere, fr: "la frontière", de: "die Grenze" }
+      - { id: le-passeport, fr: "le passeport", de: "der Reisepass" }
+    sentences:
+      - { id: s13, fr: "Notre vol part dans deux heures.", de: "Unser Flug geht in zwei Stunden.", alt: [ "Dans deux heures, notre vol part." ], gap: [ "dans", "pendant", "depuis" ], why: "Von jetzt an gerechnet heißt „in“ *dans*.", rule: dans-pendant }
+      - { id: s14, fr: "Nous resterons pendant dix jours.", de: "Wir werden zehn Tage lang bleiben.", alt: [ "Nous resterons dix jours.", "On restera pendant dix jours.", "On restera dix jours.", "Nous allons rester dix jours.", "Nous allons rester pendant dix jours." ], gap: [ "pendant", "dans", "il y a" ], why: "Eine Dauer steht mit *pendant*.", rule: zeitangaben }
+      - { id: s15, fr: "Le film dure deux heures.", de: "Der Film dauert zwei Stunden.", gap: [ "dure", "dur", "durent" ], why: "*Le film* ist ein *il*, also -e.", rule: verben-er }
+      - { id: s16, fr: "J'ai perdu mon passeport à l'aéroport.", de: "Ich habe am Flughafen meinen Pass verloren.", alt: [ "À l'aéroport, j'ai perdu mon passeport." ] }
+      - { id: s17, fr: "La frontière est à dix kilomètres.", de: "Die Grenze ist zehn Kilometer entfernt.", gap: [ "à", "dans", "en" ], why: "Eine Entfernung steht mit *à*.", rule: dans-pendant }
+      - { id: s18, fr: "Dans un mois, je serai en vacances.", de: "In einem Monat werde ich Ferien haben.", alt: [ "Je serai en vacances dans un mois." ], gap: [ "Dans", "Pendant", "Il y a" ], why: "„In“ heißt hier *dans*, weil du von heute an zählst.", rule: dans-pendant }
+  - rule:
+      id: si-praesens
+      title: "Wenn ich Zeit habe, …"
+      text:
+        - "Nach *si* (wenn, falls) steht die Gegenwart, im anderen Teil die Zukunft: *Si j'ai le temps, je viendrai.*"
+        - "Das geht für alles, was gut möglich ist."
+      examples:
+        - { fr: "Si tu veux, nous partirons demain.", de: "Wenn du willst, fahren wir morgen los." }
+        - { fr: "S'il pleut, je resterai ici.", de: "Wenn es regnet, bleibe ich hier." }
+        - { fr: "Je t'aiderai si tu veux.", de: "Ich helfe dir, wenn du willst." }
+      note: "Vor *il* und *ils* wird *si* zu *s'*: *s'il pleut*. Vor *elle* bleibt es: *si elle vient*."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Welche Zeit steht direkt nach „si“?"
+      options:
+        - "Die Gegenwart"
+        - "Die Zukunft"
+        - "Die Vergangenheit"
+    words:
+      - { id: louer, fr: "louer", de: "mieten" }
+      - { id: le-permis, fr: "le permis", de: "der Führerschein, die Erlaubnis" }
+      - { id: pleuvoir, fr: "pleuvoir", de: "regnen" }
+      - { id: un-impermeable, fr: "un imperméable", de: "ein Regenmantel" }
+      - { id: le-temps, fr: "le temps", de: "die Zeit, das Wetter" }
+    sentences:
+      - { id: s19, fr: "Si j'ai le temps, je viendrai.", de: "Wenn ich Zeit habe, komme ich.", alt: [ "Je viendrai si j'ai le temps.", "Si j'ai le temps, je vais venir.", "Si j'ai le temps, je viens.", "Je viens si j'ai le temps." ], gap: [ "j'ai", "j'aurai", "j'avais" ], why: "Nach *si* steht die Gegenwart, nicht die Zukunft.", rule: si-praesens }
+      - { id: s20, fr: "S'il pleut, nous mettrons nos imperméables.", de: "Wenn es regnet, ziehen wir unsere Regenmäntel an.", alt: [ "Nous mettrons nos imperméables s'il pleut.", "S'il pleut, on mettra nos imperméables.", "S'il pleut, nous mettons nos imperméables.", "S'il pleut, on met nos imperméables." ], gap: [ "pleut", "pleuvra", "pleuvait" ], why: "Nach *si* steht die Gegenwart: *il pleut*.", rule: si-praesens }
+      - { id: s21, fr: "Si vous voulez, nous louerons une voiture.", de: "Wenn ihr wollt, mieten wir ein Auto.", alt: [ "Nous louerons une voiture si vous voulez.", "Si vous voulez, on louera une voiture.", "Si vous voulez, nous louons une voiture.", "Si vous voulez, on loue une voiture." ], gap: [ "louerons", "louerez", "louions" ], why: "Die Folge steht in der Zukunft: *nous louerons*.", rule: si-praesens }
+      - { id: s22, fr: "Si elle n'a pas de permis, je conduirai.", de: "Wenn sie keinen Führerschein hat, fahre ich.", alt: [ "Je conduirai si elle n'a pas de permis.", "Si elle n'a pas le permis, je conduirai.", "Je conduirai si elle n'a pas le permis.", "Si elle a pas de permis, je conduirai." ], gap: [ "conduirai", "conduisais", "conduira" ], why: "Zu *je* gehört die Endung -ai. Das e von *conduire* fällt weg.", rule: si-praesens }
+      - { id: s23, fr: "Il va pleuvoir toute la semaine.", de: "Es wird die ganze Woche regnen.", alt: [ "Toute la semaine, il va pleuvoir.", "Il pleuvra toute la semaine." ], gap: [ "toute", "tout", "toutes" ], why: "*Semaine* ist weiblich, also *toute*.", rule: tout-chaque }
+      - { id: s24, fr: "Je t'aiderai si tu veux.", de: "Ich helfe dir, wenn du willst.", alt: [ "Si tu veux, je t'aiderai.", "Si tu veux, je vais t'aider.", "Je t'aide si tu veux.", "Si tu veux, je t'aide." ], gap: [ "veux", "voudras", "voulais" ], why: "Nach *si* steht die Gegenwart.", rule: si-praesens }
+  - rule:
+      id: quand-futur
+      title: "Wenn es so weit ist: quand"
+      text:
+        - "*Quand* heißt „wenn“, sobald etwas sicher kommt. Anders als nach *si* steht hier in beiden Teilen die Zukunft."
+        - "*Quand je serai grand* heißt wörtlich „wenn ich groß sein werde“."
+      examples:
+        - { fr: "Quand tu arriveras, je serai là.", de: "Wenn du ankommst, bin ich da." }
+        - { fr: "Quand elle aura vingt ans, …", de: "Wenn sie zwanzig ist, …" }
+        - { fr: "Appelle-moi quand tu seras prêt !", de: "Ruf mich an, wenn du fertig bist!" }
+      note: "*Si* heißt „falls“, *quand* „sobald“. *Si elle vient* ist unsicher, *quand elle viendra* ist sicher."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Nach „si“ steht die Gegenwart. Und nach „quand“ in diesen Sätzen?"
+      options:
+        - "Die Zukunft"
+        - "Auch die Gegenwart"
+        - "Die Vergangenheit"
+    words:
+      - { id: une-universite, fr: "une université", de: "eine Universität" }
+      - { id: etudier, fr: "étudier", de: "studieren, lernen" }
+      - { id: la-retraite, fr: "la retraite", de: "die Rente" }
+      - { id: le-mariage, fr: "le mariage", de: "die Hochzeit" }
+      - { id: prochain, fr: "prochain", de: "nächster" }
+    sentences:
+      - { id: s25, fr: "Quand je serai grande, j'aurai trois chiens.", de: "Wenn ich groß bin, habe ich drei Hunde.", alt: [ "Quand je serai grand, j'aurai trois chiens.", "J'aurai trois chiens quand je serai grande.", "J'aurai trois chiens quand je serai grand." ], gap: [ "serai", "suis", "étais" ], why: "Nach *quand* steht hier die Zukunft: *je serai*.", rule: quand-futur }
+      - { id: s26, fr: "Quand il arrivera, nous mangerons.", de: "Wenn er kommt, essen wir.", alt: [ "Nous mangerons quand il arrivera.", "Quand il arrivera, on mangera.", "On mangera quand il arrivera." ], gap: [ "arrivera", "arrive", "arrivait" ], why: "Er kommt sicher noch, deshalb steht nach *quand* die Zukunft.", rule: quand-futur }
+      - { id: s27, fr: "Léa étudiera à l'université de Montréal.", de: "Léa wird an der Universität in Montréal studieren.", alt: [ "Léa va étudier à l'université de Montréal." ], gap: [ "étudiera", "étudierai", "étudieras" ], why: "Léa ist eine *elle*, also -a.", rule: futur }
+      - { id: s28, fr: "L'année prochaine, nous irons au mariage de ma sœur.", de: "Nächstes Jahr gehen wir auf die Hochzeit meiner Schwester.", alt: [ "Nous irons au mariage de ma sœur l'année prochaine.", "L'année prochaine, on ira au mariage de ma sœur.", "L'année prochaine, nous allons au mariage de ma sœur." ], gap: [ "prochaine", "prochain", "prochaines" ], why: "*Année* ist weiblich, also *prochaine*.", rule: adjektive }
+      - { id: s29, fr: "Madame Laurent n'est pas encore à la retraite.", de: "Madame Laurent ist noch nicht in Rente.", alt: [ "Madame Laurent est pas encore à la retraite." ] }
+      - { id: s30, fr: "Appelle-moi quand tu seras à l'aéroport !", de: "Ruf mich an, wenn du am Flughafen bist!", alt: [ "Quand tu seras à l'aéroport, appelle-moi !", "Téléphone-moi quand tu seras à l'aéroport !" ], gap: [ "seras", "sera", "étais" ], why: "Das kommt erst noch, also Zukunft nach *quand*. Zu *tu* gehört *seras*.", rule: quand-futur }
+
+dialog:
+  title: "Pläne am Wasserfall"
+  setting: "Ihr steht an den Niagarafällen und schaut ins Wasser. Malik träumt von der Zukunft."
+  partner: malik
+  turns:
+    - { fr: "Un jour, je serai un grand chanteur ! Et toi ?", de: "Eines Tages werde ich ein großer Sänger sein! Und du?" }
+    - options: [ "Moi, je visiterai le monde.", "Moi, je visitera le monde.", "Moi, j'ai visité le monde demain." ]
+      de: "Ich werde die Welt bereisen."
+      why: "Bei *je* endet die Zukunft auf -ai."
+    - { fr: "Super ! Quand je serai riche, je t'achèterai un billet d'avion.", de: "Super! Wenn ich reich bin, kaufe ich dir ein Flugticket." }
+    - options: [ "Et si tu n'es jamais riche ?", "Et si tu ne seras jamais riche ?", "Et si tu n'as jamais riche ?" ]
+      de: "Und wenn du nie reich wirst?"
+      why: "Nach *si* steht die Gegenwart."
+    - { fr: "Alors, nous irons à vélo. Le voyage durera deux ans !", de: "Dann fahren wir mit dem Rad. Die Reise dauert dann zwei Jahre!" }
+    - options: [ "D'accord. On part quand ?", "D'accord. On part combien ?", "D'accord. On partait quand ?" ]
+      de: "Gut. Wann fahren wir los?"
+      why: "Nach der Zeit fragst du mit *quand*."
+    - { fr: "Dans dix minutes. J'ai déjà deux sandwichs.", de: "In zehn Minuten. Ich habe schon zwei Sandwiches." }
+    - options: [ "S'il pleut, je resterai dans la tente.", "S'il pleuvra, je resterai dans la tente.", "S'il pleut, je restais dans la tente." ]
+      de: "Wenn es regnet, bleibe ich im Zelt."
+      why: "Nach *si* die Gegenwart, danach die Zukunft."
+    - { fr: "Il ne pleut pas, c'est l'eau des chutes ! Tu auras besoin d'un imperméable tout le temps !", de: "Es regnet nicht, das ist das Wasser von den Fällen! Du wirst die ganze Zeit einen Regenmantel brauchen!" }
+
+story:
+  title: "La voyante de Niagara"
+  lines:
+    - { fr: "À Niagara, une vieille dame dit l'avenir pour cinq dollars.", de: "In Niagara sagt eine alte Dame für fünf Dollar die Zukunft voraus." }
+    - { fr: "Donne-moi ta main. Ah, je vois un grand voyage !", de: "Gib mir deine Hand. Ah, ich sehe eine große Reise!", voice: laurent }
+    - { fr: "Tu rencontreras un homme avec un chapeau, et il te donnera quelque chose.", de: "Du wirst einen Mann mit Hut treffen, und er wird dir etwas geben.", voice: laurent }
+    - { fr: "Quand ?", de: "Wann?", voice: lea }
+    - { fr: "Dans deux minutes.", de: "In zwei Minuten.", voice: laurent }
+    - { fr: "Dehors, Léa voit son grand-père. Il porte un nouveau chapeau.", de: "Draußen sieht Léa ihren Großvater. Er trägt einen neuen Hut." }
+    - { fr: "Tiens, Léa, voici ton imperméable. Nous partons en bateau !", de: "Hier, Léa, dein Regenmantel. Wir fahren mit dem Boot!", voice: henri }
+    - { fr: "La dame sourit. Elle est aussi la vendeuse du magasin de chapeaux.", de: "Die Dame lächelt. Sie ist auch die Verkäuferin im Hutladen." }
+  questions:
+    - q: "Was sagt die Dame voraus?"
+      options: [ "Léa trifft einen Mann mit Hut.", "Léa gewinnt viel Geld.", "Es wird regnen." ]
+    - q: "Was gibt Papi Léa?"
+      options: [ "Einen Regenmantel", "Einen Hut", "Fünf Dollar" ]
+    - q: "Woher wusste die Dame das?"
+      options: [ "Sie hatte Papi den Hut verkauft.", "Sie kennt Léa seit Jahren.", "Papi hatte sie bezahlt." ]
+
+listening:
+  title: "Durchsage am Flughafen"
+  setting: "Am Flughafen von Toronto wartest du auf deinen Flug. Es kommt eine Durchsage."
+  lines:
+    - { fr: "Bonjour, voici un message pour les voyageurs du vol pour Québec.", de: "Guten Tag, hier ist eine Nachricht für die Reisenden des Flugs nach Québec.", voice: laurent }
+    - { fr: "Votre avion ne partira pas à midi.", de: "Ihr Flugzeug startet nicht um zwölf.", voice: laurent }
+    - { fr: "Il y a beaucoup de neige à Québec.", de: "In Québec liegt viel Schnee.", voice: laurent }
+    - { fr: "Si la neige s'arrête, vous partirez dans deux heures.", de: "Wenn der Schnee aufhört, fliegen Sie in zwei Stunden.", voice: laurent }
+    - { fr: "Vous aurez un repas au restaurant du premier étage.", de: "Sie bekommen im Restaurant im ersten Stock eine Mahlzeit.", voice: laurent }
+    - { fr: "Quand l'avion sera prêt, nous vous appellerons.", de: "Wenn das Flugzeug bereit ist, rufen wir Sie auf.", voice: laurent }
+    - { fr: "Gardez votre passeport avec vous. Merci !", de: "Behalten Sie Ihren Pass bei sich. Danke!", voice: laurent }
+  gist:
+    q: "Was ist das Problem?"
+    options: [ "Der Flug hat Verspätung.", "Ein Pass wurde gefunden.", "Das Restaurant ist geschlossen." ]
+  details:
+    - q: "Warum startet das Flugzeug nicht?"
+      options: [ "In Québec liegt viel Schnee.", "Das Flugzeug ist kaputt.", "Ein Reisender fehlt." ]
+    - q: "Was bekommen die Reisenden?"
+      options: [ "Eine Mahlzeit", "Ein Hotelzimmer", "Ein neues Ticket" ]
+    - q: "Wann geht es weiter, wenn es aufhört zu schneien?"
+      options: [ "In zwei Stunden", "Um zwei Uhr", "Morgen früh" ]
+  points:
+    - "Der Flug nach Québec startet nicht um zwölf."
+    - "In Québec liegt viel Schnee."
+    - "Wenn der Schnee aufhört, geht es in zwei Stunden los."
+    - "Es gibt eine Mahlzeit im Restaurant im ersten Stock."
+    - "Den Pass soll man bei sich behalten."
+
+tell:
+  title: "Meine Pläne"
+  task: "Erzähl, was du nächstes Jahr oder später einmal machen wirst."
+  voice: lea
+  cues:
+    - { de: "Was hast du bald vor?", fr: "Dans un mois, je …" }
+    - { de: "Was machst du nächstes Jahr?", fr: "L'année prochaine, j'irai …" }
+    - { de: "Und wenn etwas dazwischenkommt?", fr: "Si …, je …" }
+  lines:
+    - { fr: "Dans deux semaines, je serai en vacances.", de: "In zwei Wochen habe ich Ferien." }
+    - { fr: "J'irai chez Papi, et nous ferons du bateau.", de: "Ich fahre zu Papi, und wir werden Boot fahren." }
+    - { fr: "S'il pleut, nous jouerons aux cartes.", de: "Wenn es regnet, spielen wir Karten." }
+    - { fr: "Et quand je serai grande, j'étudierai au Canada.", de: "Und wenn ich groß bin, studiere ich in Kanada." }
+
+reading:
+  title: "Malik dans l'espace"
+  words:
+    - { id: la-fusee, fr: "la fusée", de: "die Rakete" }
+    - { id: un-espace, fr: "un espace", de: "ein Weltraum, ein Platz" }
+    - { id: la-planete, fr: "la planète", de: "der Planet" }
+    - { id: flotter, fr: "flotter", de: "schweben" }
+    - { id: la-terre, fr: "la Terre", de: "die Erde" }
+    - { id: le-siecle, fr: "le siècle", de: "das Jahrhundert" }
+    - { id: inventer, fr: "inventer", de: "erfinden" }
+    - { id: un-extraterrestre, fr: "un extraterrestre", de: "ein Außerirdischer" }
+    - { id: vert, fr: "vert", de: "grün" }
+    - { id: le-reve, fr: "le rêve", de: "der Traum" }
+  lines:
+    - { fr: "Dans un siècle, les gens iront en vacances dans l'espace.", de: "In hundert Jahren machen die Leute im Weltraum Ferien." }
+    - { fr: "Malik prendra une fusée et il flottera dans sa chambre.", de: "Malik nimmt dann eine Rakete und schwebt in seinem Zimmer." }
+    - { fr: "Il verra la Terre, toute petite et toute bleue.", de: "Er wird die Erde sehen, ganz klein und ganz blau." }
+    - { fr: "Sur une planète verte, il rencontrera un extraterrestre.", de: "Auf einem grünen Planeten trifft er einen Außerirdischen." }
+    - { fr: "Ils inventeront une nouvelle pizza ensemble.", de: "Zusammen erfinden sie eine neue Pizza." }
+    - { fr: "Malik ! Quelle est la réponse ?", de: "Malik! Wie lautet die Antwort?", voice: laurent }
+    - { fr: "Euh… Avec beaucoup de fromage, madame !", de: "Äh … Mit viel Käse, bitte!", voice: malik }
+    - { fr: "Ce n'était qu'un rêve, et le cours de maths n'est pas encore fini.", de: "Es war nur ein Traum, und die Mathestunde ist noch nicht vorbei." }
+  questions:
+    - q: "Wohin reist Malik?"
+      options: [ "In den Weltraum", "Nach Kanada", "Ans Meer" ]
+    - q: "Was erfindet er mit dem Außerirdischen?"
+      options: [ "Eine Pizza", "Eine Rakete", "Ein Spiel" ]
+    - q: "Wo ist Malik in Wirklichkeit?"
+      options: [ "In der Schule", "Im Bett", "Im Flugzeug" ]
+
+literal:
+  dialog:
+    - "Einen Tag, ich werde-sein ein großer Sänger! Und du?"
+    - "Ich, ich werde-besichtigen die Welt."
+    - "Super! Wenn ich werde-sein reich, ich dir-werde-kaufen ein Ticket von-Flugzeug."
+    - "Und wenn du nicht-bist nie reich?"
+    - "Also, wir werden-gehen mit Fahrrad. Die Reise wird-dauern zwei Jahre!"
+    - "Einverstanden. Man fährt-los wann?"
+    - "In zehn Minuten. Ich-habe schon zwei Sandwiches."
+    - "Wenn-es regnet, ich werde-bleiben in dem Zelt."
+    - "Es nicht regnet (nicht), das-ist das-Wasser von-den Fällen! Du wirst-haben Bedarf von-einem Regenmantel all die Zeit!"
+  story:
+    - "In Niagara, eine alte Dame sagt die-Zukunft für fünf Dollars."
+    - "Gib-mir deine Hand. Ah, ich sehe eine große Reise!"
+    - "Du wirst-treffen einen Mann mit einem Hut, und er dir wird-geben irgendein Ding."
+    - "Wann?"
+    - "In zwei Minuten."
+    - "Draußen, Léa sieht ihren Großvater. Er trägt einen neuen Hut."
+    - "Halte, Léa, hier-ist dein Regenmantel. Wir fahren-los in Boot!"
+    - "Die Dame lächelt. Sie ist auch die Verkäuferin vom Geschäft von Hüten."
+  listening:
+    - "Guten-Tag, hier-ist eine Nachricht für die Reisenden vom Flug nach Québec."
+    - "Ihr Flugzeug nicht wird-losfliegen (nicht) um Mittag."
+    - "Es dort hat viel von Schnee in Québec."
+    - "Wenn der Schnee sich-anhält, Sie werden-losfliegen in zwei Stunden."
+    - "Sie werden-haben eine Mahlzeit in-dem Restaurant vom ersten Stockwerk."
+    - "Wenn das-Flugzeug wird-sein bereit, wir Sie werden-rufen."
+    - "Behalten-Sie Ihren Pass mit Ihnen. Danke!"
+  reading:
+    - "In einem Jahrhundert, die Leute werden-gehen in Ferien in den-Weltraum."
+    - "Malik wird-nehmen eine Rakete und er wird-schweben in seinem Zimmer."
+    - "Er wird-sehen die Erde, ganz klein und ganz blau."
+    - "Auf einem Planeten grünen, er wird-treffen einen Außerirdischen."
+    - "Sie werden-erfinden eine neue Pizza zusammen."
+    - "Malik! Welche ist die Antwort?"
+    - "Äh… Mit viel von Käse, Dame!"
+    - "Das nicht-war als-ein Traum, und der Unterricht von Mathe nicht-ist (nicht) noch beendet."

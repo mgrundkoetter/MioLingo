@@ -2,7 +2,10 @@ id: vacanze
 title: Von Reisen erzählen
 subtitle: Urlaub, Erlebnisse und Eindrücke
 stage: 3
-picture: { it: La Sicilia, de: Sizilien mit dem Ätna }
+picture:
+  it: "La Sicilia"
+  de: "Sizilien mit dem Ätna"
+  about: "Sizilien ist die größte Insel im Mittelmeer. Der Ätna ist über 3.300 Meter hoch und einer der aktivsten Vulkane der Welt. Der Tempel im Bild erinnert daran, dass hier vor mehr als 2.500 Jahren Griechen siedelten."
 
 lessons:
   - rule:

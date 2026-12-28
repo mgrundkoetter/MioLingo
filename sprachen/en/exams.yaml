@@ -86,3 +86,94 @@
       - { en: "Hello! I'd like some soup and an apple juice, please.", de: "Hallo! Ich hätte gern eine Suppe und einen Apfelsaft, bitte." }
       - { en: "Have you got any chocolate cake?", de: "Haben Sie Schokoladenkuchen?" }
       - { en: "Can I have the bill, please? How much is it?", de: "Kann ich bitte die Rechnung haben? Was kostet das?" }
+
+- stage: 3
+  listening:
+    title: The broken bus
+    setting: Ben schickt dir eine Sprachnachricht von der Klassenfahrt.
+    figure: ben
+    voice: ben
+    lines:
+      - { en: "Hey, it's Ben! We've been in the desert since this morning.", de: "Hey, hier ist Ben! Wir sind seit heute Morgen in der Wüste." }
+      - { en: "Our bus has broken down, and it's so hot that nobody can sleep.", de: "Unser Bus hat eine Panne, und es ist so heiß, dass niemand schlafen kann." }
+      - { en: "Mr Khan has tried to repair the engine himself.", de: "Herr Khan hat versucht, den Motor selbst zu reparieren." }
+      - { en: "Now he's got a headache, and his shirt isn't white any more.", de: "Jetzt hat er Kopfschmerzen, und sein Hemd ist nicht mehr weiß." }
+      - { en: "A woman who lives near here has just brought us a few melons.", de: "Eine Frau, die hier in der Nähe wohnt, hat uns gerade ein paar Melonen gebracht." }
+      - { en: "She used to be a mechanic, so she's looking at the bus now.", de: "Sie war früher Mechanikerin, also schaut sie sich jetzt den Bus an." }
+      - { en: "You should see Ruby. She enjoys throwing melon at me!", de: "Du solltest Ruby sehen. Es macht ihr Spaß, mich mit Melone zu bewerfen!" }
+    questions:
+      - { q: "Seit wann ist die Klasse in der Wüste?", options: [ Seit heute Morgen, Seit gestern, Seit zwei Stunden ] }
+      - { q: "Was hat Mr Khan versucht?", options: [ Den Motor zu reparieren, Hilfe zu holen, Melonen zu kaufen ] }
+      - { q: "Was hat die Frau mitgebracht?", options: [ Ein paar Melonen, Ein weißes Hemd, Kopfschmerztabletten ] }
+      - { q: "Was hat die Frau früher gemacht?", options: [ Sie war Mechanikerin., Sie war Lehrerin., Sie war Busfahrerin. ] }
+  writing:
+    task: Schreib über etwas, das du schon einmal erlebt hast, zum Beispiel eine Reise. Fünf oder sechs Sätze genügen.
+    voice: rose
+    points:
+      - "Ich habe mit *I have* und der dritten Form gesagt, was ich erlebt habe."
+      - "Ich habe gesagt, wann es war, und dafür die einfache Vergangenheit benutzt."
+      - "Ich habe etwas mit *because*, *although*, *who* oder *which* verbunden."
+    lines:
+      - { en: "I have been to America twice.", de: "Ich war schon zweimal in Amerika." }
+      - { en: "Three years ago we rented a car and drove through the desert.", de: "Vor drei Jahren haben wir ein Auto gemietet und sind durch die Wüste gefahren." }
+      - { en: "I enjoyed the trip, although it was too hot.", de: "Die Reise war schön, obwohl es zu heiß war." }
+      - { en: "We met a man who used to be a cowboy.", de: "Wir haben einen Mann getroffen, der früher Cowboy war." }
+      - { en: "I want to go back because I haven't seen San Francisco yet.", de: "Ich will noch einmal hin, weil ich San Francisco noch nicht gesehen habe." }
+  speaking:
+    task: Ein Freund fühlt sich krank. Frag, was los ist, und gib ihm drei Ratschläge.
+    voice: ruby
+    points:
+      - "Ich habe gefragt, wie es ihm geht oder was passiert ist."
+      - "Ich habe mit *should* oder *shouldn't* Rat gegeben."
+      - "Ich habe einen Rat begründet, zum Beispiel mit *because*."
+    lines:
+      - { en: "You look pale. How long have you felt ill?", de: "Du siehst blass aus. Wie lange fühlst du dich schon krank?" }
+      - { en: "You should lie down and drink a cup of tea.", de: "Du solltest dich hinlegen und eine Tasse Tee trinken." }
+      - { en: "You shouldn't go to school because you've got a cough.", de: "Du solltest nicht zur Schule gehen, weil du Husten hast." }
+      - { en: "If you don't feel better tomorrow, you should make an appointment.", de: "Wenn es dir morgen nicht besser geht, solltest du einen Termin machen." }
+
+- stage: 4
+  listening:
+    title: The wrong suitcase
+    setting: Ruby erzählt dir am Telefon, was nach der Landung in London passiert ist.
+    figure: ruby
+    voice: ruby
+    lines:
+      - { en: "You won't believe this! I took the wrong suitcase at the airport.", de: "Du wirst es nicht glauben! Ich habe am Flughafen den falschen Koffer genommen." }
+      - { en: "When I opened it at home, I realised that it was full of plastic spiders.", de: "Als ich ihn zu Hause aufmachte, merkte ich, dass er voller Plastikspinnen war." }
+      - { en: "If I had looked at the name, I would have noticed it.", de: "Wenn ich auf den Namen geschaut hätte, hätte ich es bemerkt." }
+      - { en: "The owner must be an actor, because there were three theatre tickets inside.", de: "Der Besitzer ist bestimmt Schauspieler, denn es waren drei Theaterkarten darin." }
+      - { en: "I called the airport, and they told me to bring it back by Friday.", de: "Ich habe am Flughafen angerufen, und sie sagten mir, ich soll ihn bis Freitag zurückbringen." }
+      - { en: "So I'm meeting him tomorrow at noon, under the big clock.", de: "Also treffe ich ihn morgen Mittag unter der großen Uhr." }
+      - { en: "I'd rather keep the spiders, though. My brother has been screaming all day!", de: "Die Spinnen würde ich aber lieber behalten. Mein Bruder schreit schon den ganzen Tag!" }
+    questions:
+      - { q: "Was war in dem Koffer?", options: [ Plastikspinnen, Schauspielkostüme, Rubys Kleidung ] }
+      - { q: "Was vermutet Ruby über den Besitzer?", options: [ Er ist Schauspieler., Er arbeitet am Flughafen., Er sammelt Uhren. ] }
+      - { q: "Bis wann soll sie den Koffer zurückbringen?", options: [ Bis Freitag, Bis morgen früh, Bis Montag ] }
+      - { q: "Was würde Ruby am liebsten tun?", options: [ Die Spinnen behalten, Den Koffer wegwerfen, Ins Theater gehen ] }
+  writing:
+    task: "Schreib deine Meinung: Sollten Schüler ein Jahr im Ausland verbringen? Sechs oder sieben Sätze genügen."
+    voice: khan
+    points:
+      - "Ich habe meine Meinung gesagt, zum Beispiel mit *in my opinion* oder *I think*."
+      - "Ich habe beide Seiten gezeigt, zum Beispiel mit *however* oder *on the other hand*."
+      - "Ich habe mir mit *if* und *would* etwas vorgestellt."
+    lines:
+      - { en: "In my opinion, every pupil should spend some time abroad.", de: "Meiner Meinung nach sollte jeder Schüler einige Zeit im Ausland verbringen." }
+      - { en: "The biggest advantage is that you learn the language much faster.", de: "Der größte Vorteil ist, dass man die Sprache viel schneller lernt." }
+      - { en: "Besides, you meet people whose lives are different from yours.", de: "Außerdem lernt man Menschen kennen, deren Leben anders ist als das eigene." }
+      - { en: "On the other hand, a year is long, and it's expensive.", de: "Andererseits ist ein Jahr lang, und es ist teuer." }
+      - { en: "My cousin told me that she had missed her friends a lot.", de: "Meine Cousine erzählte mir, dass sie ihre Freunde sehr vermisst hatte." }
+      - { en: "However, if I had the chance, I would go tomorrow.", de: "Trotzdem würde ich morgen losfahren, wenn ich die Möglichkeit hätte." }
+  speaking:
+    task: Du nimmst Abschied von deiner Gastfamilie. Bedank dich, erzähl von einer Erinnerung und sag, worauf du dich freust.
+    voice: rose
+    points:
+      - "Ich habe mich bedankt und gesagt, was die Familie für mich getan hat."
+      - "Ich habe von etwas erzählt, das passiert ist."
+      - "Ich habe mit *looking forward to* gesagt, worauf ich mich freue."
+    lines:
+      - { en: "Thank you for everything. You let me stay in your home, and you made me laugh every day.", de: "Danke für alles. Ihr habt mich bei euch wohnen lassen und mich jeden Tag zum Lachen gebracht." }
+      - { en: "I'll never forget the evening when the kangaroo came into the kitchen.", de: "Ich werde nie den Abend vergessen, als das Känguru in die Küche kam." }
+      - { en: "If I hadn't come here, I would never have learnt so much.", de: "Wenn ich nicht hergekommen wäre, hätte ich nie so viel gelernt." }
+      - { en: "I'm looking forward to seeing you in Germany next summer!", de: "Ich freue mich darauf, euch nächsten Sommer in Deutschland zu sehen!" }

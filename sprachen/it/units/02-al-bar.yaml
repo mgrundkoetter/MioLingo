@@ -2,7 +2,10 @@ id: al-bar
 title: In der Bar
 subtitle: Bestellen, bezahlen, höflich bleiben
 stage: 1
-picture: { it: Il caffè, de: Kaffee aus der Moka }
+picture:
+  it: "Il caffè"
+  de: "Kaffee aus der Moka"
+  about: "Die Moka steht in fast jeder italienischen Küche. Alfonso Bialetti brachte die achteckige Kanne 1933 heraus. Unten wird das Wasser heiß, der Druck presst es durch das Kaffeepulver, und oben kommt der fertige Kaffee an."
 lessons:
   - rule:
       id: vorrei

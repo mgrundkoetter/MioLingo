@@ -2,7 +2,10 @@ id: a-bruges
 title: Ein Tag in Brügge
 subtitle: Erzählen, was du gemacht hast
 stage: 2
-picture: { fr: Les canaux de Bruges, de: Die Kanäle von Brügge }
+picture:
+  fr: "Les canaux de Bruges"
+  de: "Die Kanäle von Brügge"
+  about: "Brügge war im Mittelalter eine der reichsten Handelsstädte Europas. Dann versandete der Zugang zum Meer, und die Schiffe blieben aus. Viele der alten Häuser stehen bis heute."
 lessons:
   - rule:
       id: passe-compose

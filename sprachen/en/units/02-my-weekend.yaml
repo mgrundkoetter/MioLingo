@@ -2,7 +2,10 @@ id: my-weekend
 title: Mein Wochenende
 subtitle: Erzählen, was gestern und am Wochenende war
 stage: 1
-picture: { en: The White Cliffs of Dover, de: Die Kreidefelsen von Dover }
+picture:
+  en: "The White Cliffs of Dover"
+  de: "Die Kreidefelsen von Dover"
+  about: "Die Klippen sind bis zu 110 Meter hoch und bestehen aus Kreide. Sie entstand aus den Schalen winziger Meerestiere und Algen. An klaren Tagen sieht man von hier bis nach Frankreich, denn es ist nur gut 30 Kilometer entfernt."
 lessons:
   - rule:
       id: was-were

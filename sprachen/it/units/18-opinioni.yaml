@@ -2,7 +2,10 @@ id: opinioni
 title: Meinungen
 subtitle: Höflich zustimmen, widersprechen und vorschlagen
 stage: 4
-picture: { it: Le Tre Cime di Lavaredo, de: Die Drei Zinnen }
+picture:
+  it: "Le Tre Cime di Lavaredo"
+  de: "Die Drei Zinnen"
+  about: "Die Drei Zinnen stehen in den Dolomiten, die höchste misst 2.999 Meter. Das Gestein entstand vor über 200 Millionen Jahren in einem warmen Meer. Abends leuchten die Felsen oft rosa und rot."
 
 lessons:
   - rule:

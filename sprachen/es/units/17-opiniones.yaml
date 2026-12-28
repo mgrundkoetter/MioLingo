@@ -1,0 +1,299 @@
+id: opiniones
+title: "Meinungen"
+subtitle: "Sagen, was du denkst, bezweifelst und wichtig findest"
+stage: 4
+picture:
+  es: "El faro del fin del mundo"
+  de: "Der Leuchtturm bei Ushuaia"
+  about: "Der Leuchtturm steht auf einer kleinen Felseninsel im Beagle-Kanal, ganz im Süden Argentiniens. Viele halten ihn für den Leuchtturm am Ende der Welt aus dem Roman von Jules Verne. Der stand aber weiter östlich auf der Staateninsel."
+lessons:
+  - rule:
+      id: creo-que
+      title: "Meinung sagen: creo que"
+      text:
+        - "Deine Meinung beginnst du mit *creo que*, *me parece que* oder *para mí*. Das *que* darf nie fehlen: *Creo que es tarde.*"
+        - "„Einverstanden sein“ heißt *estar de acuerdo*, „recht haben“ *tener razón*."
+      examples:
+        - { es: "Creo que sí.", de: "Ich glaube schon." }
+        - { es: "Creo que no.", de: "Ich glaube nicht." }
+        - { es: "Me parece caro.", de: "Ich finde es teuer." }
+        - { es: "No estoy de acuerdo contigo.", de: "Ich bin nicht deiner Meinung." }
+      note: "*Me parece* funktioniert wie *me gusta*: *Me parecen caros* bei mehreren Dingen."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Im Deutschen kann „dass“ wegfallen: „Ich glaube, er kommt.“ Geht das im Spanischen?"
+      options: [ "Nein, „que“ steht immer da.", "Ja, „que“ kann wegfallen.", "Ja, aber nur nach „creo“" ]
+    words:
+      - { id: la-opinion, es: "la opinión", de: "die Meinung" }
+      - { id: parecer, es: "parecer", de: "scheinen, finden" }
+      - { id: de-acuerdo, es: "de acuerdo", de: "einverstanden" }
+      - { id: la-razon, es: "la razón", de: "der Grund, die Vernunft" }
+      - { id: el-faro, es: "el faro", de: "der Leuchtturm" }
+    sentences:
+      - { id: s01, es: "Creo que el faro es muy antiguo.", de: "Ich glaube, der Leuchtturm ist sehr alt.", alt: [ "Creo que el faro es muy viejo.", "Yo creo que el faro es muy antiguo.", "Me parece que el faro es muy antiguo." ], gap: [ "que", "de", "si" ], why: "Nach *creo* steht immer *que*.", rule: creo-que }
+      - { id: s02, es: "Me parece que tienes razón.", de: "Ich finde, du hast recht.", alt: [ "A mí me parece que tienes razón.", "Creo que tienes razón.", "Me parece que tú tienes razón." ], gap: [ "razón", "razones", "verdad" ], why: "„Recht haben“ heißt *tener razón*.", rule: creo-que }
+      - { id: s03, es: "No estoy de acuerdo con Javier.", de: "Ich bin nicht einverstanden mit Javier.", alt: [ "Yo no estoy de acuerdo con Javier." ], gap: [ "estoy", "soy", "tengo" ], why: "„Einverstanden sein“ heißt *estar de acuerdo*.", rule: creo-que }
+      - { id: s04, es: "¿Cuál es tu opinión?", de: "Was ist deine Meinung?", alt: [ "¿Qué opinas?", "¿Qué opinas tú?", "¿Tú qué opinas?" ], gap: [ "Cuál", "Qué", "Quién" ], why: "Vor *es* und einer Auswahl steht *cuál*.", rule: cual-que }
+      - { id: s05, es: "Estas fotos me parecen muy bonitas.", de: "Ich finde diese Fotos sehr schön.", alt: [ "Me parecen muy bonitas estas fotos.", "A mí me parecen muy bonitas estas fotos.", "A mí estas fotos me parecen muy bonitas." ], gap: [ "parecen", "parece", "parezco" ], why: "Es sind mehrere Fotos, also *parecen*.", rule: creo-que }
+      - { id: s06, es: "Para mí, es el mejor lugar del mundo.", de: "Für mich ist es der beste Ort der Welt.", alt: [ "Para mí es el mejor lugar del mundo.", "Es el mejor lugar del mundo para mí." ], gap: [ "mí", "mi", "yo" ], why: "Nach *para* steht *mí*, mit Akzent.", rule: superlativ }
+  - rule:
+      id: subjuntivo
+      title: "Eine Form für Unsicheres: quizás hable"
+      text:
+        - "Spanisch hat eine eigene Form für alles, was unsicher, gewünscht oder nur gedacht ist. Sie steht zum Beispiel nach *quizás* (vielleicht)."
+        - "Die Vokale tauschen: Aus -ar wird *-e*, aus -er und -ir wird *-a*. *Habla* wird *hable*, *come* wird *coma*."
+      examples:
+        - { es: "hable, hables, hablemos, habléis, hablen", de: "spreche, sprichst, sprechen, sprecht, sprechen" }
+        - { es: "coma, comas, comamos, comáis, coman", de: "esse, isst, essen, esst, essen" }
+        - { es: "viva, vivas, vivamos, viváis, vivan", de: "wohne, wohnst, wohnen, wohnt, wohnen" }
+      note: "„Ich“ und „er“ haben dieselbe Form: *quizás hable* heißt „vielleicht spreche ich“ oder „vielleicht spricht er“."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "„Llegar“ und „nadar“ enden auf -ar. Welcher Vokal steht hier in der Endung?"
+      options: [ "Ein e", "Ein a", "Ein o" ]
+    words:
+      - { id: quizas, es: "quizás", de: "vielleicht" }
+      - { id: la-ballena, es: "la ballena", de: "der Wal" }
+      - { id: el-pinguino, es: "el pingüino", de: "der Pinguin" }
+      - { id: bajar, es: "bajar", de: "hinuntergehen, aussteigen" }
+      - { id: cambiarse, es: "cambiarse", de: "sich umziehen" }
+    sentences:
+      - { id: s07, es: "Quizás el barco llegue tarde.", de: "Vielleicht kommt das Schiff zu spät.", alt: [ "Quizás llegue tarde el barco.", "Quizá el barco llegue tarde.", "Quizás el barco llega tarde.", "Tal vez el barco llegue tarde." ], gap: [ "llegue", "llegues", "llego" ], why: "Das Schiff ist ein „es“. Aus -ar wird *-e*, und damit das g hart bleibt, schreibt man *gu*.", rule: subjuntivo }
+      - { id: s08, es: "Quizás las ballenas naden cerca de aquí.", de: "Vielleicht schwimmen die Wale hier in der Nähe.", alt: [ "Quizás naden cerca de aquí las ballenas.", "Quizá las ballenas naden cerca de aquí.", "Quizás las ballenas nadan cerca de aquí.", "Tal vez las ballenas naden cerca de aquí." ], gap: [ "naden", "nade", "nadar" ], why: "Es sind mehrere Wale, und aus -ar wird *-e*: *naden*.", rule: subjuntivo }
+      - { id: s09, es: "Quizás Mateo coma con nosotros.", de: "Vielleicht isst Mateo mit uns.", alt: [ "Quizá Mateo coma con nosotros.", "Quizás coma Mateo con nosotros.", "Quizás Mateo come con nosotros.", "Tal vez Mateo coma con nosotros.", "Quizás Mateo coma con nosotras." ], gap: [ "coma", "como", "comas" ], why: "Aus -er wird *-a*, und Mateo ist ein „er“: *coma*.", rule: subjuntivo }
+      - { id: s10, es: "Los pingüinos están bajando al agua.", de: "Die Pinguine gehen gerade zum Wasser hinunter.", alt: [ "Los pingüinos bajan al agua.", "Los pingüinos están bajando hacia el agua." ], gap: [ "bajando", "bajado", "bajan" ], why: "„Gerade jetzt“ heißt *están* und *-ando*.", rule: estar-gerundio }
+      - { id: s11, es: "Tengo que cambiarme de ropa.", de: "Ich muss mich umziehen.", alt: [ "Me tengo que cambiar de ropa.", "Tengo que cambiarme.", "Me tengo que cambiar." ], gap: [ "cambiarme", "cambiarse", "cambio" ], why: "Du sprichst von dir, also *-me* an der Grundform.", rule: tener-que }
+      - { id: s12, es: "Quizás vivamos aquí algún día.", de: "Vielleicht wohnen wir eines Tages hier.", alt: [ "Quizá vivamos aquí algún día.", "Quizás algún día vivamos aquí.", "Quizás viviremos aquí algún día.", "Tal vez vivamos aquí algún día.", "Algún día quizás vivamos aquí." ], gap: [ "vivamos", "vivíamos", "vivemos" ], why: "Aus -ir wird *-a*, und „wir“ endet auf *-amos*.", rule: subjuntivo }
+  - rule:
+      id: subjuntivo-unregelmaessig
+      title: "Sea, tenga, haga, vaya"
+      text:
+        - "Viele unregelmäßige Verben bauen die Form aus „ich“: *tengo* wird *tenga*, *hago* wird *haga*, *digo* wird *diga*."
+        - "Ganz eigene Formen haben *ser* (*sea*), *ir* (*vaya*), *estar* (*esté*), *haber* (*haya*) und *saber* (*sepa*)."
+        - "Die neue Form steht auch nach *es posible que*, „es kann sein, dass“."
+      examples:
+        - { es: "tenga, tengas, tengamos, tengan", de: "habe, hast, haben, haben" }
+        - { es: "venga, salga, pueda, quiera", de: "komme, gehe hinaus, kann, will" }
+        - { es: "sea, vaya, esté, haya", de: "sei, gehe, sei, gebe es" }
+      note: "*Haya* ist die Form zu *hay*: *Es posible que haya nieve.*"
+    discover:
+      sentences: [ s13, s15 ]
+      q: "„Tengamos“ kommt von „tener“, „haga“ von „hacer“. Welcher bekannten Form ähneln sie?"
+      options: [ "Der Form von „ich“: tengo, hago", "Der Grundform", "Der Vergangenheit: tuve, hice" ]
+    words:
+      - { id: posible, es: "posible", de: "möglich" }
+      - { id: el-abrigo, es: "el abrigo", de: "der Mantel" }
+      - { id: congelado, es: "congelado", de: "gefroren" }
+      - { id: la-salida, es: "la salida", de: "der Ausgang, die Abfahrt" }
+      - { id: el-retrato, es: "el retrato", de: "das Porträt" }
+    sentences:
+      - { id: s13, es: "Es posible que haga mucho frío.", de: "Es kann sein, dass es sehr kalt ist.", alt: [ "Puede que haga mucho frío.", "Quizás haga mucho frío.", "Puede ser que haga mucho frío." ], gap: [ "haga", "hago", "hace" ], why: "Beim Wetter sagt man *hacer*: Aus *hago* wird *haga*.", rule: subjuntivo-unregelmaessig }
+      - { id: s14, es: "Quizás sea demasiado tarde.", de: "Vielleicht ist es zu spät.", alt: [ "Quizá sea demasiado tarde.", "Quizás es demasiado tarde.", "Tal vez sea demasiado tarde." ], gap: [ "sea", "sepa", "esté" ], why: "Bei der Uhrzeit steht *ser*, und die Form heißt *sea*.", rule: subjuntivo-unregelmaessig }
+      - { id: s15, es: "Es posible que tengamos que esperar.", de: "Es kann sein, dass wir warten müssen.", alt: [ "Puede que tengamos que esperar.", "Quizás tengamos que esperar.", "Puede ser que tengamos que esperar." ], gap: [ "tengamos", "tengan", "teníamos" ], why: "Aus *tengo* wird *tenga*, und „wir“ endet auf *-amos*.", rule: subjuntivo-unregelmaessig }
+      - { id: s16, es: "Llévate el abrigo, por favor.", de: "Nimm bitte den Mantel mit.", alt: [ "Llévate el abrigo.", "Por favor, llévate el abrigo.", "Lleva el abrigo, por favor." ], gap: [ "Llévate", "Llévase", "Llévame" ], why: "Du sprichst mit „du“ und hängst *-te* an.", rule: aufforderung-pronomen }
+      - { id: s17, es: "El lago estaba completamente congelado.", de: "Der See war ganz gefroren.", alt: [ "El lago estaba totalmente congelado.", "El lago estaba congelado del todo." ], gap: [ "estaba", "hacía", "era" ], why: "Ein Zustand steht mit *estar*.", rule: ser-estar }
+      - { id: s18, es: "Quizás vayamos mañana al faro.", de: "Vielleicht gehen wir morgen zum Leuchtturm.", alt: [ "Quizá vayamos mañana al faro.", "Quizás vayamos al faro mañana.", "Quizás mañana vayamos al faro.", "Quizás vamos mañana al faro.", "Tal vez vayamos mañana al faro.", "Mañana quizás vayamos al faro." ], gap: [ "vayamos", "vayan", "íbamos" ], why: "Aus *ir* wird *vaya*, für „wir“ *vayamos*.", rule: subjuntivo-unregelmaessig }
+  - rule:
+      id: no-creo-que
+      title: "Ich glaube nicht, dass: no creo que sea"
+      text:
+        - "*Creo que* klingt sicher: *Creo que es verdad.* Danach steht das normale Verb."
+        - "*No creo que* und *dudo que* zeigen Zweifel. Danach steht die neue Form: *No creo que sea verdad.*"
+      examples:
+        - { es: "Creo que viene.", de: "Ich glaube, er kommt." }
+        - { es: "No creo que venga.", de: "Ich glaube nicht, dass er kommt." }
+        - { es: "Dudo que tenga tiempo.", de: "Ich bezweifle, dass er Zeit hat." }
+        - { es: "No me parece que sea caro.", de: "Ich finde nicht, dass es teuer ist." }
+      note: "Auch *No es verdad que …* zweifelt: *No es verdad que sea fácil.*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Was steht nach „creo que“, was nach „no creo que“?"
+      options: [ "Einmal „es“, einmal „sea“", "Beide Male „es“", "Beide Male „sea“" ]
+    words:
+      - { id: dudar, es: "dudar", de: "zweifeln" }
+      - { id: la-mentira, es: "la mentira", de: "die Lüge" }
+      - { id: exagerar, es: "exagerar", de: "übertreiben" }
+      - { id: cierto, es: "cierto", de: "wahr, sicher" }
+      - { id: el-periodista, es: "el periodista", de: "der Journalist" }
+    sentences:
+      - { id: s19, es: "Creo que la historia es cierta.", de: "Ich glaube, dass die Geschichte wahr ist.", alt: [ "Creo que la historia es verdad.", "Yo creo que la historia es cierta.", "Me parece que la historia es cierta." ], gap: [ "es", "sea", "está" ], why: "*Creo que* klingt sicher, danach steht das normale *es*.", rule: no-creo-que }
+      - { id: s20, es: "No creo que sea una mentira.", de: "Ich glaube nicht, dass es eine Lüge ist.", alt: [ "Yo no creo que sea una mentira.", "No creo que sea mentira.", "No me parece que sea una mentira." ], gap: [ "sea", "es", "será" ], why: "*No creo que* zeigt Zweifel, danach steht *sea*.", rule: no-creo-que }
+      - { id: s21, es: "Dudo que Javier diga la verdad.", de: "Ich bezweifle, dass Javier die Wahrheit sagt.", alt: [ "Yo dudo que Javier diga la verdad.", "No creo que Javier diga la verdad." ], gap: [ "diga", "dice", "dirá" ], why: "Nach *dudo que* steht die neue Form: Aus *digo* wird *diga*.", rule: no-creo-que }
+      - { id: s22, es: "Siempre exageras un poco.", de: "Du übertreibst immer ein bisschen.", alt: [ "Tú siempre exageras un poco.", "Exageras siempre un poco.", "Siempre estás exagerando un poco." ], gap: [ "exageras", "exagera", "exageres" ], why: "Du bist sicher, also das normale Verb, und „du“ endet auf *-as*.", rule: verben-ar }
+      - { id: s23, es: "La periodista no cree que haya fantasmas.", de: "Die Journalistin glaubt nicht, dass es Gespenster gibt.", gap: [ "haya", "hay", "había" ], why: "Nach *no cree que* wird aus *hay* die Form *haya*.", rule: no-creo-que }
+      - { id: s24, es: "No creo que podamos salir hoy.", de: "Ich glaube nicht, dass wir heute hinausgehen können.", alt: [ "Yo no creo que podamos salir hoy.", "No creo que hoy podamos salir.", "Dudo que podamos salir hoy." ], gap: [ "podamos", "podemos", "podremos" ], why: "Nach *no creo que* steht die neue Form: *podamos*.", rule: no-creo-que }
+  - rule:
+      id: es-importante-que
+      title: "Es ist wichtig, dass"
+      text:
+        - "Wertest du etwas mit *es importante que*, *es necesario que* oder *es mejor que*, folgt auch die neue Form: *Es importante que vengas.*"
+        - "Ist niemand Bestimmtes gemeint, reicht die Grundform ohne *que*: *Es importante dormir.*"
+      examples:
+        - { es: "Es necesario que hables.", de: "Es ist nötig, dass du sprichst." }
+        - { es: "Es mejor que te quedes.", de: "Es ist besser, wenn du bleibst." }
+        - { es: "Es normal que tengas miedo.", de: "Es ist normal, dass du Angst hast." }
+        - { es: "Es mejor esperar.", de: "Es ist besser zu warten." }
+      note: "Nur wenn etwas sicher ist, bleibt das normale Verb: *Es verdad que es caro.*"
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Einmal steht „que“, einmal nicht. Was folgt, wenn „que“ fehlt?"
+      options: [ "Die Grundform", "Die neue Form", "Die Zukunft" ]
+    words:
+      - { id: importante, es: "importante", de: "wichtig" }
+      - { id: necesario, es: "necesario", de: "nötig, notwendig" }
+      - { id: proteger, es: "proteger", de: "schützen" }
+      - { id: la-naturaleza, es: "la naturaleza", de: "die Natur" }
+      - { id: el-planeta, es: "el planeta", de: "der Planet" }
+    sentences:
+      - { id: s25, es: "Es importante que escuches.", de: "Es ist wichtig, dass du zuhörst.", gap: [ "escuches", "escuchas", "escuchar" ], why: "Nach *es importante que* steht die neue Form: Aus -ar wird *-e*.", rule: es-importante-que }
+      - { id: s26, es: "Es importante proteger la naturaleza.", de: "Es ist wichtig, die Natur zu schützen.", gap: [ "proteger", "proteja", "protegemos" ], why: "Ohne *que* steht die Grundform.", rule: es-importante-que }
+      - { id: s27, es: "Es necesario que todos ayudemos.", de: "Es ist nötig, dass wir alle helfen.", alt: [ "Es necesario que ayudemos todos.", "Hace falta que todos ayudemos.", "Es necesario que todas ayudemos." ], gap: [ "ayudemos", "ayudamos", "ayuden" ], why: "„Wir alle“, und nach *es necesario que* wird aus -a ein *-e*: *ayudemos*.", rule: es-importante-que }
+      - { id: s28, es: "Solo tenemos un planeta.", de: "Wir haben nur einen Planeten.", alt: [ "Tenemos solo un planeta.", "Nosotros solo tenemos un planeta." ], gap: [ "un", "una", "uno" ], why: "*Planeta* endet auf -a, ist aber männlich: *un planeta*.", rule: artikel }
+      - { id: s29, es: "Es mejor que salgamos ahora.", de: "Es ist besser, wenn wir jetzt losgehen.", alt: [ "Es mejor que salgamos ya.", "Es mejor que nos vayamos ahora." ], gap: [ "salgamos", "salimos", "saldremos" ], why: "Aus *salgo* wird *salga*, für „wir“ *salgamos*.", rule: es-importante-que }
+      - { id: s30, es: "Es normal que estés cansado.", de: "Es ist normal, dass du müde bist.", alt: [ "Es normal que estés cansada.", "Es normal que tú estés cansado.", "Es normal que tú estés cansada." ], gap: [ "estés", "estás", "seas" ], why: "Müde sein steht mit *estar*, nach *es normal que* heißt es *estés*.", rule: es-importante-que }
+
+dialog:
+  title: "Eine Umfrage am Ende der Welt"
+  setting: "Am Hafen von Ushuaia fragt Carmen aus Spaß wie eine Reporterin. Das Mikrofon ist ein Löffel."
+  partner: carmen
+  turns:
+    - { es: "Buenos días. ¿Qué le parece el fin del mundo?", de: "Guten Tag. Wie finden Sie das Ende der Welt?" }
+    - options: [ "Creo que es precioso, pero hace frío.", "Creo que sea precioso, pero hace frío.", "Creo es precioso, pero hace frío." ]
+      de: "Ich glaube, es ist wunderschön, aber es ist kalt."
+      why: "*Creo que* klingt sicher, danach steht *es*."
+    - { es: "Dicen que en el faro vive un fantasma. ¿Usted lo cree?", de: "Man sagt, im Leuchtturm wohnt ein Gespenst. Glauben Sie das?" }
+    - options: [ "No, no creo que sea verdad.", "No, no creo que es verdad.", "No, no creo que soy verdad." ]
+      de: "Nein, ich glaube nicht, dass das wahr ist."
+      why: "Nach *no creo que* steht *sea*."
+    - { es: "Mi amigo Javier lo ha visto. Llevaba un abrigo blanco.", de: "Mein Freund Javier hat es gesehen. Es trug einen weißen Mantel." }
+    - options: [ "Me parece que Javier exagera.", "Me parezco que Javier exagera.", "Me parece Javier que exagera." ]
+      de: "Ich finde, Javier übertreibt."
+      why: "„Ich finde“ heißt *me parece que*."
+    - { es: "Estoy de acuerdo. ¿Y qué es importante para usted aquí?", de: "Da stimme ich zu. Und was ist Ihnen hier wichtig?" }
+    - options: [ "Es importante que protejamos la naturaleza.", "Es importante que protegemos la naturaleza.", "Es importante que proteger la naturaleza." ]
+      de: "Es ist wichtig, dass wir die Natur schützen."
+      why: "Nach *es importante que* steht die neue Form: *protejamos*."
+    - { es: "Muy bien dicho. ¿Cree que veremos ballenas?", de: "Sehr gut gesagt. Glauben Sie, dass wir Wale sehen werden?" }
+    - options: [ "Quizás lleguen esta tarde.", "Quizás llegue ellas esta tarde.", "Quizás llegar esta tarde." ]
+      de: "Vielleicht kommen sie heute Nachmittag."
+      why: "Es sind mehrere, und nach *quizás* steht hier *lleguen*."
+    - { es: "Gracias. Y ahora necesito mi micrófono para la sopa.", de: "Danke. Und jetzt brauche ich mein Mikrofon für die Suppe." }
+
+story:
+  title: "El fantasma del faro"
+  lines:
+    - { es: "Javier jura que ha visto un fantasma en el faro.", de: "Javier schwört, dass er im Leuchtturm ein Gespenst gesehen hat." }
+    - { es: "No creo que existan los fantasmas, Javier.", de: "Ich glaube nicht, dass es Gespenster gibt, Javier.", voice: lucia }
+    - { es: "¡Era blanco y me miraba! Es importante que me creáis.", de: "Es war weiß und sah mich an! Es ist wichtig, dass ihr mir glaubt.", voice: javier }
+    - { es: "Por la noche suben todos al faro con una linterna.", de: "Am Abend steigen alle mit einer Taschenlampe auf den Leuchtturm." }
+    - { es: "Hace viento, y algo blanco se mueve detrás de la puerta.", de: "Es ist windig, und etwas Weißes bewegt sich hinter der Tür." }
+    - { es: "Quizás tengas razón, Javier…", de: "Vielleicht hast du recht, Javier …", voice: mateo }
+    - { es: "Carmen abre la puerta y encuentra un pingüino muy enfadado.", de: "Carmen öffnet die Tür und findet einen sehr verärgerten Pinguin." }
+    - { es: "Creo que el fantasma quiere su cena.", de: "Ich glaube, das Gespenst will sein Abendessen.", voice: carmen }
+  questions:
+    - { q: "Was will Javier gesehen haben?", options: [ "Ein Gespenst", "Einen Wal", "Einen Dieb" ] }
+    - { q: "Womit gehen sie auf den Leuchtturm?", options: [ "Mit einer Taschenlampe", "Mit einer Kamera", "Mit einer Kerze" ] }
+    - { q: "Was ist hinter der Tür?", options: [ "Ein Pinguin", "Ein weißer Mantel", "Mateo" ] }
+
+listening:
+  title: "Zwei Meinungen"
+  setting: "Im Radio streiten Lucía und Javier darüber, ob mehr Schiffe nach Ushuaia fahren sollen."
+  lines:
+    - { es: "Creo que es bueno que vengan más barcos.", de: "Ich glaube, es ist gut, wenn mehr Schiffe kommen.", voice: javier }
+    - { es: "Los turistas compran, comen y toman taxis.", de: "Die Touristen kaufen ein, essen und nehmen Taxis.", voice: javier }
+    - { es: "No estoy de acuerdo. Es necesario que protejamos a las ballenas.", de: "Ich bin nicht einverstanden. Es ist nötig, dass wir die Wale schützen.", voice: lucia }
+    - { es: "Los barcos hacen mucho ruido y dejan basura.", de: "Die Schiffe machen viel Lärm und lassen Müll zurück.", voice: lucia }
+    - { es: "No creo que diez barcos sean un problema.", de: "Ich glaube nicht, dass zehn Schiffe ein Problem sind.", voice: javier }
+    - { es: "Este año han venido más de cuatrocientos.", de: "Dieses Jahr sind mehr als vierhundert gekommen.", voice: lucia }
+    - { es: "Mmm. Quizás tengas razón. Yo iría en bici.", de: "Hm. Vielleicht hast du recht. Ich würde mit dem Rad fahren.", voice: javier }
+  gist: { q: "Worüber streiten die beiden?", options: [ "Über mehr Schiffe und Touristen", "Über den besten Taxifahrer", "Über eine Reise zu den Walen" ] }
+  details:
+    - { q: "Warum findet Javier Schiffe gut?", options: [ "Die Touristen geben Geld aus.", "Er fährt gern Schiff.", "Sie sind leise." ] }
+    - { q: "Was stört Lucía?", options: [ "Lärm und Müll", "Die Preise", "Das Wetter" ] }
+    - { q: "Was sagt Javier am Ende?", options: [ "Lucía hat vielleicht recht.", "Zehn Schiffe reichen nicht.", "Er fährt nach Hause." ] }
+  points:
+    - "Javier findet mehr Schiffe gut, weil die Touristen Geld ausgeben."
+    - "Lucía ist nicht einverstanden und will die Wale schützen."
+    - "Die Schiffe machen Lärm und hinterlassen Müll."
+    - "Dieses Jahr sind über vierhundert Schiffe gekommen."
+    - "Am Ende sagt Javier, dass Lucía vielleicht recht hat."
+
+tell:
+  title: "Stadt oder Natur?"
+  task: "Sag deine Meinung: Wo lebt man besser, in der Stadt oder auf dem Land?"
+  voice: lucia
+  cues:
+    - { de: "Was denkst du?", es: "Creo que …, para mí …" }
+    - { de: "Was glaubst du nicht?", es: "No creo que … sea …" }
+    - { de: "Was ist dir wichtig?", es: "Es importante que …" }
+  lines:
+    - { es: "Creo que la vida en el campo es más tranquila.", de: "Ich glaube, das Leben auf dem Land ist ruhiger." }
+    - { es: "No creo que la ciudad sea mala, pero hay demasiado ruido.", de: "Ich glaube nicht, dass die Stadt schlecht ist, aber es gibt zu viel Lärm." }
+    - { es: "Para mí es importante que mis amigos vivan cerca.", de: "Für mich ist es wichtig, dass meine Freunde in der Nähe wohnen." }
+
+reading:
+  title: "La carta del farero"
+  words:
+    - { id: el-farero, es: "el farero", de: "der Leuchtturmwärter" }
+    - { id: la-costa, es: "la costa", de: "die Küste" }
+    - { id: solo, es: "solo", de: "allein" }
+    - { id: el-invento, es: "el invento", de: "die Erfindung" }
+    - { id: la-tinta, es: "la tinta", de: "die Tinte" }
+    - { id: naufragar, es: "naufragar", de: "Schiffbruch erleiden" }
+    - { id: el-capitan, es: "el capitán", de: "der Kapitän" }
+    - { id: aburrido, es: "aburrido", de: "langweilig" }
+    - { id: el-ancla, es: "el ancla", de: "der Anker" }
+    - { id: la-senal, es: "la señal", de: "das Signal, das Zeichen" }
+  lines:
+    - { es: "El farero vivía solo en la costa.", de: "Der Leuchtturmwärter lebte allein an der Küste." }
+    - { es: "Muchos pensaban que su vida era aburrida.", de: "Viele dachten, dass sein Leben langweilig war." }
+    - { es: "Pero cada noche hablaba con los barcos con señales de luz.", de: "Aber jede Nacht sprach er durch Lichtsignale mit den Schiffen." }
+    - { es: "Una noche un barco perdió el ancla y casi naufragó.", de: "Eines Nachts verlor ein Schiff den Anker und erlitt fast Schiffbruch." }
+    - { es: "El farero vio al capitán y encendió todas las luces.", de: "Der Leuchtturmwärter sah den Kapitän und machte alle Lichter an." }
+    - { es: "Años después recibió una carta con tinta azul.", de: "Jahre später bekam er einen Brief mit blauer Tinte." }
+    - { es: "Dicen que el teléfono es un gran invento. Para mí, el mejor es su luz.", de: "Man sagt, das Telefon sei eine große Erfindung. Für mich ist Ihr Licht die beste.", voice: mateo }
+    - { es: "La carta está todavía hoy en la pared del faro.", de: "Der Brief hängt noch heute an der Wand des Leuchtturms." }
+  questions:
+    - { q: "Wie sprach der Wärter mit den Schiffen?", options: [ "Mit Lichtsignalen", "Mit dem Telefon", "Mit Briefen" ] }
+    - { q: "Was passierte dem Schiff?", options: [ "Es verlor den Anker.", "Es fuhr nach Hause.", "Es verlor den Kapitän." ] }
+    - { q: "Was hält der Kapitän für die beste Erfindung?", options: [ "Das Licht des Leuchtturms", "Das Telefon", "Die Tinte" ] }
+
+literal:
+  dialog:
+    - "Gute Tage. Was Ihnen scheint das Ende von-der Welt?"
+    - "Ich-glaube dass es-ist wunderschön, aber es-macht Kälte."
+    - "Sie-sagen dass in dem Leuchtturm wohnt ein Gespenst. Sie es glauben?"
+    - "Nein, nicht ich-glaube dass sei Wahrheit."
+    - "Mein Freund Javier es hat gesehen. Es-trug einen Mantel weiß."
+    - "Mir scheint dass Javier übertreibt."
+    - "Ich-bin von Einverständnis. Und was ist wichtig für Sie hier?"
+    - "Es-ist wichtig dass wir-schützen die Natur."
+    - "Sehr gut gesagt. Glauben-Sie dass wir-werden-sehen Wale?"
+    - "Vielleicht sie-kommen diesen Nachmittag."
+    - "Danke. Und jetzt ich-brauche mein Mikrofon für die Suppe."
+  story:
+    - "Javier schwört dass er-hat gesehen ein Gespenst in dem Leuchtturm."
+    - "Nicht ich-glaube dass existieren die Gespenster, Javier."
+    - "Es-war weiß und mich schaute! Es-ist wichtig dass mir ihr-glaubt."
+    - "Durch die Nacht steigen alle zum Leuchtturm mit einer Taschenlampe."
+    - "Es-macht Wind, und etwas weiß sich bewegt hinter von der Tür."
+    - "Vielleicht habest Recht, Javier…"
+    - "Carmen öffnet die Tür und findet einen Pinguin sehr verärgert."
+    - "Ich-glaube dass das Gespenst will sein Abendessen."
+  listening:
+    - "Ich-glaube dass es-ist gut dass kommen mehr Schiffe."
+    - "Die Touristen kaufen, essen und nehmen Taxis."
+    - "Nicht ich-bin von Einverständnis. Es-ist nötig dass wir-schützen zu den Walen."
+    - "Die Schiffe machen viel Lärm und lassen Müll."
+    - "Nicht ich-glaube dass zehn Schiffe seien ein Problem."
+    - "Dieses Jahr sie-haben gekommen mehr als vierhundert."
+    - "Hm. Vielleicht habest Recht. Ich würde-fahren in Rad."
+  reading:
+    - "Der Leuchtturmwärter lebte allein an der Küste."
+    - "Viele dachten dass sein Leben war langweilig."
+    - "Aber jede Nacht er-sprach mit den Schiffen mit Signalen von Licht."
+    - "Eine Nacht ein Schiff verlor den Anker und fast erlitt-Schiffbruch."
+    - "Der Leuchtturmwärter sah zu-dem Kapitän und zündete-an alle die Lichter."
+    - "Jahre danach er-erhielt einen Brief mit Tinte blau."
+    - "Sie-sagen dass das Telefon ist eine große Erfindung. Für mich, die beste ist Ihr Licht."
+    - "Der Brief ist noch heute an der Wand von-dem Leuchtturm."

@@ -2,7 +2,10 @@ id: conoscersi
 title: Kennenlernen
 subtitle: Begrüßen, vorstellen, nach dem Befinden fragen
 stage: 1
-picture: { it: Il Colosseo, de: Das Kolosseum in Rom }
+picture:
+  it: "Il Colosseo"
+  de: "Das Kolosseum in Rom"
+  about: "Das Kolosseum ist fast 2.000 Jahre alt und war das größte Amphitheater der Römer. Rund 50.000 Menschen konnten hier Gladiatorenkämpfe sehen. An heißen Tagen spannten Seeleute riesige Sonnensegel über die Ränge."
 lessons:
   - rule:
       id: essere

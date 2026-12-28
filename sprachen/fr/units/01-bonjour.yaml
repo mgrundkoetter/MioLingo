@@ -2,7 +2,10 @@ id: bonjour
 title: Erste Begegnung
 subtitle: Begrüßen, dich vorstellen und Fragen stellen
 stage: 1
-picture: { fr: La tour Eiffel, de: Der Eiffelturm in Paris }
+picture:
+  fr: "La tour Eiffel"
+  de: "Der Eiffelturm in Paris"
+  about: "Der Eiffelturm wurde 1889 für die Weltausstellung gebaut und sollte nach zwanzig Jahren wieder weg. Gerettet hat ihn, dass er als Funkturm nützlich war. Bei Hitze dehnt sich das Eisen aus, dann ist er ein kleines Stück höher."
 lessons:
   - rule:
       id: etre

@@ -1,0 +1,302 @@
+id: cooking
+title: "Essen und Kochen"
+subtitle: "Mengen nennen, Rezepte verstehen und zusammen kochen"
+stage: 3
+picture:
+  en: "A steamboat on the Mississippi"
+  de: "Ein Raddampfer auf dem Mississippi in New Orleans"
+  about: "Im 19. Jahrhundert brachten Raddampfer Baumwolle und Reisende über den Mississippi. Der Schriftsteller Mark Twain war hier Lotse. Sein Künstlername war ein Ruf der Schiffer und bedeutete, dass das Wasser tief genug ist. New Orleans gilt außerdem als Geburtsort des Jazz."
+lessons:
+  - rule:
+      id: a-cup-of
+      title: "Eine Tasse Tee: a cup of tea"
+      text:
+        - "Zwischen Wörtern wie *cup* oder *slice* und der Sache steht im Englischen *of*: *a cup of tea*."
+        - "Das hilft bei allem, was man nicht zählen kann, zum Beispiel Brot, Käse oder Wasser: *two slices of bread*."
+      examples:
+        - { en: "a glass of milk", de: "ein Glas Milch" }
+        - { en: "a piece of cake", de: "ein Stück Kuchen" }
+        - { en: "three bottles of water", de: "drei Flaschen Wasser" }
+        - { en: "a kilo of apples", de: "ein Kilo Äpfel" }
+      note: "Vorsicht: *a cup of tea* ist eine Tasse mit Tee darin. *A teacup* ist nur die Tasse."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Im Deutschen sagst du „eine Tasse Tee“. Welches Wort kommt im Englischen dazu?"
+      options: [ "of", "a", "please" ]
+    words:
+      - { id: cup, en: "cup", de: "Tasse" }
+      - { id: glass, en: "glass", de: "Glas" }
+      - { id: slice, en: "slice", de: "Scheibe" }
+      - { id: piece, en: "piece", de: "Stück" }
+      - { id: cheese, en: "cheese", de: "Käse" }
+    sentences:
+      - { id: s01, en: "Would you like a cup of tea?", de: "Möchtest du eine Tasse Tee?", alt: [ "Do you want a cup of tea?" ], gap: [ "of", "with", "from" ], why: "Zwischen Menge und Sache steht *of*.", rule: a-cup-of }
+      - { id: s02, en: "I'd like two slices of cheese, please.", de: "Ich hätte gern zwei Scheiben Käse, bitte.", alt: [ "Two slices of cheese, please.", "Please, I'd like two slices of cheese.", "I'd like two slices of cheese." ], gap: [ "slices", "slice", "slicing" ], why: "Es sind zwei, also *slices*.", rule: a-cup-of }
+      - { id: s03, en: "Can I have a glass of water?", de: "Kann ich ein Glas Wasser haben?", alt: [ "Could I have a glass of water?", "May I have a glass of water?" ], gap: [ "of", "for", "the" ], why: "Zwischen Menge und Sache steht *of*.", rule: a-cup-of }
+      - { id: s04, en: "He has eaten three pieces of cake.", de: "Er hat drei Stück Kuchen gegessen.", alt: [ "He ate three pieces of cake.", "He's eaten three pieces of cake.", "He has had three pieces of cake." ], gap: [ "eaten", "ate", "eat" ], why: "Nach *has* steht die dritte Form: *eat, ate, eaten*.", rule: participles }
+      - { id: s05, en: "There isn't any cheese.", de: "Es gibt keinen Käse.", alt: [ "There's no cheese.", "There is no cheese." ], gap: [ "any", "some", "many" ], why: "Nach „nicht“ steht *any*.", rule: some-any }
+      - { id: s06, en: "Your cup is on the table.", de: "Deine Tasse steht auf dem Tisch.", alt: [ "Your cup's on the table." ] }
+  - rule:
+      id: a-few-a-little
+      title: "Ein paar, ein bisschen"
+      text:
+        - "Kannst du es zählen, sagst du *a few* für „ein paar“: *a few eggs*."
+        - "Kannst du es nicht zählen, sagst du *a little* für „ein bisschen“: *a little sugar*."
+      examples:
+        - { en: "a few friends", de: "ein paar Freunde" }
+        - { en: "a few minutes", de: "ein paar Minuten" }
+        - { en: "a little milk", de: "ein bisschen Milch" }
+        - { en: "a little time", de: "ein bisschen Zeit" }
+      note: "Es ist wie bei *many* und *much*: *many eggs, a few eggs* und *much sugar, a little sugar*."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Einmal steht „a few“, einmal „a little“. Woran liegt das?"
+      options: [ "Eier kann man zählen, Zucker nicht.", "Eier sind größer als Zucker.", "Zucker ist süß." ]
+    words:
+      - { id: flour, en: "flour", de: "Mehl" }
+      - { id: egg, en: "egg", de: "Ei" }
+      - { id: sugar, en: "sugar", de: "Zucker" }
+      - { id: guest, en: "guest", de: "Gast" }
+      - { id: spoon, en: "spoon", de: "Löffel" }
+    sentences:
+      - { id: s07, en: "We need a few eggs.", de: "Wir brauchen ein paar Eier.", alt: [ "We need some eggs." ], gap: [ "few", "little", "much" ], why: "Eier kann man zählen, also *a few*.", rule: a-few-a-little }
+      - { id: s08, en: "Add a little sugar.", de: "Gib ein bisschen Zucker dazu.", alt: [ "Add some sugar.", "Add a bit of sugar.", "Put in a little sugar." ], gap: [ "little", "few", "many" ], why: "Zucker kann man nicht zählen, also *a little*.", rule: a-few-a-little }
+      - { id: s09, en: "How much flour do we need?", de: "Wie viel Mehl brauchen wir?", gap: [ "much", "many", "few" ], why: "Mehl kann man nicht zählen, also *how much*.", rule: much-many }
+      - { id: s10, en: "A few guests are already here.", de: "Ein paar Gäste sind schon hier.", alt: [ "Some guests are already here.", "There are already a few guests here.", "A few guests are here already." ], gap: [ "few", "little", "much" ], why: "Gäste kann man zählen, also *a few*.", rule: a-few-a-little }
+      - { id: s11, en: "How many spoons are there?", de: "Wie viele Löffel gibt es?", alt: [ "How many spoons have we got?" ], gap: [ "many", "much", "little" ], why: "Löffel kann man zählen, also *how many*.", rule: much-many }
+      - { id: s12, en: "I've got a little time now.", de: "Ich habe jetzt ein bisschen Zeit.", alt: [ "I have a little time now.", "Now I've got a little time.", "I've got some time now.", "I've got a bit of time now.", "I have some time now." ], gap: [ "little", "few", "many" ], why: "Zeit kann man nicht zählen, also *a little*.", rule: a-few-a-little }
+  - rule:
+      id: too-enough
+      title: "Zu und genug: too, enough"
+      text:
+        - "„Zu“ vor einer Eigenschaft heißt *too*: *too hot*. *Enough* (genug) steht dahinter: *hot enough*."
+        - "Bei Dingen steht *enough* davor: *enough water*. „Zu viel“ heißt *too much*, „zu viele“ *too many*."
+      examples:
+        - { en: "It's too cold.", de: "Es ist zu kalt." }
+        - { en: "It isn't warm enough.", de: "Es ist nicht warm genug." }
+        - { en: "We've got enough bread.", de: "Wir haben genug Brot." }
+        - { en: "There are too many people.", de: "Da sind zu viele Leute." }
+      note: "*Too* am Ende eines Satzes heißt „auch“: *I like cheese too.*"
+    discover:
+      sentences: [ s13, s15 ]
+      q: "„Enough“ heißt „genug“. Wo steht es?"
+      options: [ "Einmal hinter der Eigenschaft, einmal vor der Sache", "Immer ganz am Ende", "Immer direkt nach dem Verb" ]
+    words:
+      - { id: enough, en: "enough", de: "genug" }
+      - { id: spicy, en: "spicy", de: "scharf" }
+      - { id: salt, en: "salt", de: "Salz" }
+      - { id: sour, en: "sour", de: "sauer" }
+      - { id: pan, en: "pan", de: "Pfanne" }
+    sentences:
+      - { id: s13, en: "The pan isn't hot enough.", de: "Die Pfanne ist nicht heiß genug.", gap: [ "enough", "too", "much" ], why: "„Genug“ steht hinter der Eigenschaft: *hot enough*.", rule: too-enough }
+      - { id: s14, en: "This soup is too spicy for me.", de: "Diese Suppe ist mir zu scharf.", alt: [ "This soup's too spicy for me.", "This soup is too hot for me.", "The soup is too spicy for me." ], gap: [ "too", "enough", "much" ], why: "„Zu scharf“ heißt *too spicy*.", rule: too-enough }
+      - { id: s15, en: "Have we got enough salt?", de: "Haben wir genug Salz?", alt: [ "Do we have enough salt?", "Is there enough salt?" ], gap: [ "enough", "too", "many" ], why: "„Genug“ steht vor der Sache: *enough salt*.", rule: too-enough }
+      - { id: s16, en: "There are too many cooks in the kitchen.", de: "In der Küche sind zu viele Köche.", alt: [ "In the kitchen there are too many cooks.", "There are too many chefs in the kitchen." ], gap: [ "many", "much", "little" ], why: "Köche kann man zählen, also *too many*.", rule: too-enough }
+      - { id: s17, en: "The milk is sour.", de: "Die Milch ist sauer.", alt: [ "The milk has gone sour.", "The milk's gone off.", "The milk's sour." ] }
+      - { id: s18, en: "You've used too much sugar.", de: "Du hast zu viel Zucker genommen.", alt: [ "You used too much sugar.", "You've taken too much sugar.", "You took too much sugar." ], gap: [ "much", "many", "few" ], why: "Zucker kann man nicht zählen, also *too much*.", rule: too-enough }
+  - rule:
+      id: imperative
+      title: "Rezepte lesen: Cut! Don't stir!"
+      text:
+        - "Anweisungen beginnen mit der Grundform des Verbs: *Cut the bread.* Das gilt für eine Person genauso wie für viele."
+        - "Soll jemand etwas nicht tun, stellst du *don't* davor: *Don't open the oven!*"
+      examples:
+        - { en: "Wash your hands.", de: "Wasch dir die Hände." }
+        - { en: "Don't forget the salt.", de: "Vergiss das Salz nicht." }
+        - { en: "Be quick!", de: "Sei schnell!" }
+        - { en: "Don't be late!", de: "Komm nicht zu spät!" }
+      note: "Mit *please* klingt es freundlicher. Die Reihenfolge zeigst du mit *first* (zuerst), *then* (dann) und *finally* (zum Schluss)."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Beide Sätze sagen, was zu tun ist. Womit fangen sie an?"
+      options: [ "Mit der Grundform oder mit „Don't“", "Mit „You“", "Mit „Please do“" ]
+    words:
+      - { id: to-cut, en: "to cut", de: "schneiden" }
+      - { id: to-stir, en: "to stir", de: "umrühren" }
+      - { id: to-add, en: "to add", de: "hinzufügen" }
+      - { id: onion, en: "onion", de: "Zwiebel" }
+      - { id: knife, en: "knife", de: "Messer" }
+    sentences:
+      - { id: s19, en: "First cut the onions.", de: "Schneide zuerst die Zwiebeln.", alt: [ "Cut the onions first." ], gap: [ "cut", "cuts", "cutting" ], why: "Eine Anweisung steht in der Grundform.", rule: imperative }
+      - { id: s20, en: "Don't stir the rice.", de: "Rühr den Reis nicht um.", alt: [ "Do not stir the rice." ], gap: [ "Don't", "Not", "Aren't" ], why: "„Nicht“ heißt bei Anweisungen *don't*.", rule: imperative }
+      - { id: s21, en: "Be careful with the knife!", de: "Sei vorsichtig mit dem Messer!", alt: [ "Careful with the knife!" ], gap: [ "Be", "Are", "Is" ], why: "Die Grundform von *am, are, is* heißt *be*.", rule: imperative }
+      - { id: s22, en: "Then add the tomatoes.", de: "Gib dann die Tomaten dazu.", alt: [ "Then put in the tomatoes.", "Then add tomatoes." ], gap: [ "add", "adds", "adding" ], why: "Eine Anweisung steht in der Grundform.", rule: imperative }
+      - { id: s23, en: "Has she cut the bread yet?", de: "Hat sie das Brot schon geschnitten?", alt: [ "Has she already cut the bread?", "Did she cut the bread yet?", "Has she sliced the bread yet?" ], gap: [ "yet", "never", "ago" ], why: "Am Ende einer Frage heißt „schon“ *yet*.", rule: just-already-yet }
+      - { id: s24, en: "This knife is sharper than the other one.", de: "Dieses Messer ist schärfer als das andere.", alt: [ "This knife is sharper than the other." ], gap: [ "sharper", "sharp", "sharpest" ], why: "Beim Vergleichen kommt -er dazu.", rule: comparative }
+  - rule:
+      id: something-anything
+      title: "Etwas, jemand, nichts, niemand"
+      text:
+        - "*Some* und *any* gibt es auch zusammengesetzt: *something, somebody* in normalen Sätzen, *anything, anybody* in Fragen und nach „nicht“."
+        - "„Nichts“ heißt *nothing* und „niemand“ *nobody*. Dann steht kein *not* mehr im Satz."
+      examples:
+        - { en: "I can smell something.", de: "Ich rieche etwas." }
+        - { en: "I can't see anything.", de: "Ich sehe nichts." }
+        - { en: "Is anybody here?", de: "Ist jemand hier?" }
+        - { en: "Nobody knows.", de: "Niemand weiß es." }
+      note: "Zweimal „nein“ geht nicht. Sag entweder *I know nothing* oder *I don't know anything*."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Beide Sätze sagen, dass nichts da ist. Warum steht einmal „nothing“ und einmal „anything“?"
+      options: [ "Bei „anything“ steckt das „nicht“ schon in „haven't“.", "„Anything“ steht nur bei Essen.", "„Nothing“ ist die Mehrzahl." ]
+    words:
+      - { id: something, en: "something", de: "etwas" }
+      - { id: nothing, en: "nothing", de: "nichts" }
+      - { id: nobody, en: "nobody", de: "niemand" }
+      - { id: fridge, en: "fridge", de: "Kühlschrank" }
+      - { id: empty, en: "empty", de: "leer" }
+    sentences:
+      - { id: s25, en: "There's nothing in the fridge.", de: "Im Kühlschrank ist nichts.", alt: [ "There isn't anything in the fridge.", "In the fridge there's nothing.", "Nothing is in the fridge." ], gap: [ "nothing", "anything", "nobody" ], why: "„Nichts“ ohne *not* heißt *nothing*.", rule: something-anything }
+      - { id: s26, en: "I haven't eaten anything today.", de: "Ich habe heute nichts gegessen.", alt: [ "Today I haven't eaten anything.", "I've eaten nothing today.", "I haven't had anything to eat today." ], gap: [ "anything", "nothing", "something" ], why: "Das „nicht“ steckt schon in *haven't*, also *anything*.", rule: something-anything }
+      - { id: s27, en: "Would you like something to drink?", de: "Möchtest du etwas zu trinken?", alt: [ "Do you want something to drink?" ], gap: [ "something", "nothing", "somebody" ], why: "Wenn du etwas anbietest, steht *some-* auch in der Frage.", rule: something-anything }
+      - { id: s28, en: "Nobody likes this soup.", de: "Niemand mag diese Suppe.", alt: [ "No one likes this soup." ], gap: [ "Nobody", "Anybody", "Nothing" ], why: "„Niemand“ am Satzanfang heißt *nobody*.", rule: something-anything }
+      - { id: s29, en: "The bottle is already empty.", de: "Die Flasche ist schon leer.", alt: [ "The bottle's empty already.", "The bottle is empty already." ], gap: [ "already", "yet", "ago" ], why: "„Schon“ in einem normalen Satz heißt *already*.", rule: just-already-yet }
+      - { id: s30, en: "Somebody has eaten my sandwich!", de: "Jemand hat mein Sandwich gegessen!", alt: [ "Someone has eaten my sandwich!", "Somebody ate my sandwich!", "Someone ate my sandwich!", "Somebody's eaten my sandwich!", "Someone's eaten my sandwich!" ], gap: [ "Somebody", "Something", "Anybody" ], why: "„Jemand“ heißt *somebody*.", rule: something-anything }
+
+dialog:
+  title: "Kochen mit Mr Khan"
+  setting: "In New Orleans macht deine Klasse einen Kochkurs. Du arbeitest mit Mr Khan an einem Herd."
+  partner: khan
+  turns:
+    - { en: "Right, let's start. First cut the onions, please.", de: "Also, fangen wir an. Schneide bitte zuerst die Zwiebeln." }
+    - options: [ "How many onions do we need?", "How much onions do we need?", "How long onions do we need?" ]
+      de: "Wie viele Zwiebeln brauchen wir?"
+      why: "Zwiebeln kann man zählen, also *how many*."
+    - { en: "Three. Have we got enough rice?", de: "Drei. Haben wir genug Reis?" }
+    - options: [ "Yes, but there aren't any eggs.", "Yes, but there aren't some eggs.", "Yes, but there isn't any eggs." ]
+      de: "Ja, aber es gibt keine Eier."
+      why: "Nach „nicht“ steht *any*, und Eier sind mehrere: *there aren't any*."
+    - { en: "We don't need any. Now add a little salt.", de: "Wir brauchen keine. Gib jetzt ein bisschen Salz dazu." }
+    - options: [ "Oh no, that was too much!", "Oh no, that was too many!", "Oh no, that was too few!" ]
+      de: "Oh nein, das war zu viel!"
+      why: "Salz kann man nicht zählen, also *too much*."
+    - { en: "Don't worry. Add a cup of water and stir slowly.", de: "Keine Sorge. Gib eine Tasse Wasser dazu und rühr langsam um." }
+    - options: [ "Have you ever cooked this before?", "Have you never yet cooked before?", "Did you ever cooking this before?" ]
+      de: "Haben Sie das schon einmal gekocht?"
+      why: "Nach Erlebnissen fragst du mit *Have you ever …?*"
+    - { en: "Never. My wife cooks at home. I only wash the dishes!", de: "Noch nie. Bei uns kocht meine Frau. Ich spüle nur!" }
+    - options: [ "Hm. Can you smell something strange?", "Hm. Can you smell somebody spoon?", "Hm. Can you smell nothing hungry?" ]
+      de: "Hm. Riecht hier etwas komisch?"
+      why: "„Etwas“ heißt *something*."
+    - { en: "The rice! Quick, take it off the cooker!", de: "Der Reis! Schnell, nimm ihn vom Herd!" }
+
+story:
+  title: "Grandma's secret soup"
+  lines:
+    - { en: "Every Sunday I cook a big pan of soup for my family.", de: "Jeden Sonntag koche ich für meine Familie einen großen Topf Suppe." }
+    - { en: "Everybody loves it, but nobody knows what's in it.", de: "Alle lieben sie, aber niemand weiß, was drin ist." }
+    - { en: "Last week Ben stood next to me with a pen.", de: "Letzte Woche stand Ben mit einem Stift neben mir." }
+    - { en: "How many onions, Grandma? How much salt?", de: "Wie viele Zwiebeln, Oma? Wie viel Salz?", voice: ben }
+    - { en: "Oh, a few of these and a little of that!", de: "Ach, ein paar hiervon und ein bisschen davon!", voice: rose }
+    - { en: "Then he opened the cupboard and found ten empty packets.", de: "Dann öffnete er den Schrank und fand zehn leere Packungen." }
+    - { en: "Grandma! The soup comes from the supermarket!", de: "Oma! Die Suppe kommt aus dem Supermarkt!", voice: ben }
+    - { en: "Sssh! Now you're the only person in the world with my recipe.", de: "Pst! Jetzt bist du der einzige Mensch auf der Welt mit meinem Rezept." }
+  questions:
+    - { q: "Was wollte Ben wissen?", options: [ "Was in der Suppe ist", "Wann es Essen gibt", "Wer zum Essen kommt" ] }
+    - { q: "Was fand er im Schrank?", options: [ "Leere Packungen", "Ein altes Kochbuch", "Zehn Zwiebeln" ] }
+    - { q: "Was ist das Geheimnis der Suppe?", options: [ "Sie kommt aus dem Supermarkt.", "Sie ist sehr scharf.", "Ben hat sie gekocht." ] }
+
+listening:
+  title: "Radiokoch"
+  setting: "Im Radio erklärt eine Köchin, wie man Pfannkuchen macht."
+  lines:
+    - { en: "Hello, everybody! Today we're making American pancakes.", de: "Hallo zusammen! Heute machen wir amerikanische Pfannkuchen.", voice: rose }
+    - { en: "You need two cups of flour, two eggs and a little sugar.", de: "Ihr braucht zwei Tassen Mehl, zwei Eier und ein bisschen Zucker.", voice: rose }
+    - { en: "Add a glass of milk and stir everything well.", de: "Gebt ein Glas Milch dazu und verrührt alles gut.", voice: rose }
+    - { en: "Don't use too much milk!", de: "Nehmt nicht zu viel Milch!", voice: rose }
+    - { en: "Wait ten minutes. Then put a little butter in the pan.", de: "Wartet zehn Minuten. Gebt dann ein bisschen Butter in die Pfanne.", voice: rose }
+    - { en: "The pancakes are ready when they're golden.", de: "Die Pfannkuchen sind fertig, wenn sie goldgelb sind.", voice: rose }
+    - { en: "Eat them with a few strawberries. Enjoy!", de: "Esst sie mit ein paar Erdbeeren. Guten Appetit!", voice: rose }
+  gist: { q: "Was erklärt die Köchin?", options: [ "Wie man Pfannkuchen macht", "Wie man einen Kuchen verziert", "Wo man gut frühstücken kann" ] }
+  details:
+    - { q: "Wie viel Mehl braucht man?", options: [ "Zwei Tassen", "Zwei Löffel", "Ein Glas" ] }
+    - { q: "Wie lange soll man warten?", options: [ "Zehn Minuten", "Zwei Minuten", "Eine Stunde" ] }
+    - { q: "Was isst man dazu?", options: [ "Erdbeeren", "Äpfel", "Käse" ] }
+  points:
+    - "Es gibt amerikanische Pfannkuchen."
+    - "Man braucht zwei Tassen Mehl, zwei Eier, etwas Zucker und ein Glas Milch."
+    - "Man soll nicht zu viel Milch nehmen."
+    - "Nach zehn Minuten kommt Butter in die Pfanne."
+    - "Dazu isst man ein paar Erdbeeren."
+
+tell:
+  title: "Mein Rezept"
+  task: "Erklär, wie man dein Lieblingsessen macht."
+  voice: khan
+  cues:
+    - { de: "Was brauchst du?", en: "You need a few …, a little …" }
+    - { de: "Was tust du zuerst, was dann?", en: "First cut … Then add …" }
+    - { de: "Worauf muss man achten?", en: "Don't use too much …" }
+  lines:
+    - { en: "My favourite food is tomato soup. You need six tomatoes, an onion and a little salt.", de: "Mein Lieblingsessen ist Tomatensuppe. Man braucht sechs Tomaten, eine Zwiebel und ein bisschen Salz." }
+    - { en: "First cut the onion and the tomatoes. Then add two cups of water and cook everything for twenty minutes.", de: "Zuerst schneidet man die Zwiebel und die Tomaten. Dann gibt man zwei Tassen Wasser dazu und kocht alles zwanzig Minuten." }
+    - { en: "Don't use too much salt, and eat it with a slice of bread.", de: "Nimm nicht zu viel Salz und iss eine Scheibe Brot dazu." }
+
+reading:
+  title: "The hottest pot in New Orleans"
+  words:
+    - { id: recipe, en: "recipe", de: "Rezept" }
+    - { id: bowl, en: "bowl", de: "Schüssel" }
+    - { id: smoke, en: "smoke", de: "Rauch" }
+    - { id: to-burn, en: "to burn", de: "verbrennen" }
+    - { id: oven, en: "oven", de: "Ofen" }
+    - { id: pepper, en: "pepper", de: "Pfeffer" }
+    - { id: to-taste, en: "to taste", de: "probieren, schmecken" }
+    - { id: cook, en: "cook", de: "Koch, Köchin" }
+    - { id: delicious, en: "delicious", de: "köstlich" }
+    - { id: prawn, en: "prawn", de: "Garnele" }
+  lines:
+    - { en: "New Orleans is famous for its food.", de: "New Orleans ist für sein Essen berühmt." }
+    - { en: "Our cook, Louis, has given us his mother's recipe.", de: "Unser Koch Louis hat uns das Rezept seiner Mutter gegeben." }
+    - { en: "You need rice, onions, a bowl of prawns and a little pepper.", de: "Man braucht Reis, Zwiebeln, eine Schüssel Garnelen und ein bisschen Pfeffer." }
+    - { en: "Ruby cut the onions, and Ben added the pepper.", de: "Ruby schnitt die Zwiebeln, und Ben gab den Pfeffer dazu." }
+    - { en: "Suddenly there was smoke in the kitchen. Ben's bread was burning in the oven!", de: "Plötzlich war Rauch in der Küche. Bens Brot verbrannte gerade im Ofen!" }
+    - { en: "Then Louis tasted the prawns, and his face went red.", de: "Dann probierte Louis die Garnelen und wurde rot im Gesicht." }
+    - { en: "Ben, how much pepper did you use?", de: "Ben, wie viel Pfeffer hast du genommen?" }
+    - { en: "All of it. Isn't that enough?", de: "Den ganzen. Reicht das nicht?", voice: ben }
+    - { en: "Louis drank six glasses of milk. But the rice was delicious!", de: "Louis trank sechs Gläser Milch. Aber der Reis war köstlich!" }
+  questions:
+    - { q: "Von wem ist das Rezept?", options: [ "Von der Mutter des Kochs", "Von Bens Oma", "Aus einem Buch" ] }
+    - { q: "Woher kam der Rauch?", options: [ "Vom Brot im Ofen", "Von den Garnelen", "Von einem Feuer im Hof" ] }
+    - { q: "Was hat Ben falsch gemacht?", options: [ "Er nahm viel zu viel Pfeffer.", "Er vergaß das Salz.", "Er aß alle Garnelen auf." ] }
+
+literal:
+  dialog:
+    - "Richtig, lass-uns anfangen. Zuerst schneide die Zwiebeln, bitte."
+    - "Wie viele Zwiebeln tun wir brauchen?"
+    - "Drei. Haben wir bekommen genug Reis?"
+    - "Ja, aber dort sind-nicht irgendwelche Eier."
+    - "Wir tun-nicht brauchen welche. Nun hinzufüge ein bisschen Salz."
+    - "Oh nein, das war zu viel!"
+    - "Tu-nicht sorgen. Hinzufüge eine Tasse von Wasser und rühre langsam."
+    - "Haben Sie jemals gekocht dies vorher?"
+    - "Nie. Meine Frau kocht an Zuhause. Ich nur spüle das Geschirr!"
+    - "Hm. Kannst du riechen etwas Seltsames?"
+    - "Der Reis! Schnell, nimm ihn ab dem Herd!"
+  story:
+    - "Jeden Sonntag ich koche einen großen Topf von Suppe für meine Familie."
+    - "Jeder liebt sie, aber niemand weiß was-ist in ihr."
+    - "Letzte Woche Ben stand nächst zu mir mit einem Stift."
+    - "Wie viele Zwiebeln, Oma? Wie viel Salz?"
+    - "Oh, ein paar von diesen und ein bisschen von jenem!"
+    - "Dann er öffnete den Schrank und fand zehn leere Packungen."
+    - "Oma! Die Suppe kommt von dem Supermarkt!"
+    - "Pst! Nun du-bist die einzige Person in der Welt mit meinem Rezept."
+  listening:
+    - "Hallo, jeder! Heute wir-sind machend amerikanische Pfannkuchen."
+    - "Du brauchst zwei Tassen von Mehl, zwei Eier und ein bisschen Zucker."
+    - "Hinzufüge ein Glas von Milch und rühre alles gut."
+    - "Tu-nicht benutzen zu viel Milch!"
+    - "Warte zehn Minuten. Dann gib ein bisschen Butter in die Pfanne."
+    - "Die Pfannkuchen sind fertig wenn sie-sind golden."
+    - "Iss sie mit ein paar Erdbeeren. Genieße!"
+  reading:
+    - "New Orleans ist berühmt für sein Essen."
+    - "Unser Koch, Louis, hat gegeben uns seiner Mutter Rezept."
+    - "Du brauchst Reis, Zwiebeln, eine Schüssel von Garnelen und ein bisschen Pfeffer."
+    - "Ruby schnitt die Zwiebeln, und Ben hinzufügte den Pfeffer."
+    - "Plötzlich dort war Rauch in der Küche. Bens Brot war brennend in dem Ofen!"
+    - "Dann Louis probierte die Garnelen, und sein Gesicht wurde rot."
+    - "Ben, wie viel Pfeffer tatest du benutzen?"
+    - "Alles von ihm. Ist-nicht das genug?"
+    - "Louis trank sechs Gläser von Milch. Aber der Reis war köstlich!"

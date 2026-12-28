@@ -1,0 +1,302 @@
+id: recuerdos
+title: "Erinnerungen"
+subtitle: "Erzählen, wie es früher war"
+stage: 4
+picture:
+  es: "El barrio de La Boca"
+  de: "Das Viertel La Boca in Buenos Aires"
+  about: "In La Boca lebten viele Einwanderer aus Italien. Für ihre Häuser aus Blech nahmen sie, was im Hafen an Schiffsfarbe übrig war, deshalb ist alles so bunt. Auf der Straße wird Tango getanzt."
+lessons:
+  - rule:
+      id: imperfekt-ar
+      title: "Wie es früher war: hablaba"
+      text:
+        - "Wie etwas früher war oder was man immer wieder tat, erzählst du mit einer eigenen Zeit. Bei -ar hängst du *-aba* an: *hablaba*, „ich sprach“."
+        - "„Ich“ und „er“ haben dieselbe Form. Wer gemeint ist, zeigt der Satz."
+      examples:
+        - { es: "hablaba", de: "ich sprach, er sprach, sie sprach" }
+        - { es: "hablabas", de: "du sprachst" }
+        - { es: "hablábamos", de: "wir sprachen" }
+        - { es: "hablabais", de: "ihr spracht" }
+        - { es: "hablaban", de: "sie sprachen" }
+      note: "Einen Akzent gibt es nur bei „wir“: *hablábamos*."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Beide Sätze erzählen von früher. Woran erkennst du diese Zeit bei Verben auf -ar?"
+      options: [ "An der Silbe -aba", "An „ha“ vor dem Verb", "Am Akzent auf dem letzten Buchstaben" ]
+    words:
+      - { id: la-infancia, es: "la infancia", de: "die Kindheit" }
+      - { id: la-escuela, es: "la escuela", de: "die Schule" }
+      - { id: el-barrio, es: "el barrio", de: "das Viertel" }
+      - { id: contar, es: "contar", de: "erzählen, zählen" }
+      - { id: recordar, es: "recordar", de: "sich erinnern" }
+    sentences:
+      - { id: s01, es: "Carmen cantaba siempre en la cocina.", de: "Carmen sang immer in der Küche.", alt: [ "Carmen siempre cantaba en la cocina.", "Siempre cantaba Carmen en la cocina.", "En la cocina Carmen siempre cantaba." ], gap: [ "cantaba", "cantabas", "cantaban" ], why: "Sie tat es immer wieder, und Carmen ist eine „sie“, also *cantaba*.", rule: imperfekt-ar }
+      - { id: s02, es: "Mi abuelo me contaba historias.", de: "Mein Großvater erzählte mir Geschichten.", alt: [ "Mi abuelo me contaba cuentos." ], gap: [ "contaba", "contaban", "contabas" ], why: "Der Großvater ist ein „er“, also *contaba*.", rule: imperfekt-ar }
+      - { id: s03, es: "Jugábamos en la calle.", de: "Wir spielten auf der Straße.", alt: [ "En la calle jugábamos.", "Nosotros jugábamos en la calle.", "Nosotras jugábamos en la calle.", "Nosotros en la calle jugábamos.", "Nosotras en la calle jugábamos." ], gap: [ "Jugábamos", "Jugaba", "Jugaban" ], why: "„Wir“ endet hier auf *-ábamos*.", rule: imperfekt-ar }
+      - { id: s04, es: "¿Recuerdas tu escuela?", de: "Erinnerst du dich an deine Schule?", alt: [ "¿Te acuerdas de tu escuela?", "¿Te acuerdas de la escuela?", "¿Recuerdas la escuela?", "¿Recuerdas tu colegio?", "¿Tú recuerdas tu escuela?", "¿Tú te acuerdas de tu escuela?", "¿Tú te acuerdas de la escuela?", "¿Tú recuerdas la escuela?", "¿Tú recuerdas tu colegio?" ], gap: [ "Recuerdas", "Recordas", "Recuerdo" ], why: "„Du“ endet auf -as, und aus o wird ue: *recuerdas*.", rule: stammwechsel }
+      - { id: s05, es: "Mis padres trabajaban todos los días.", de: "Meine Eltern arbeiteten jeden Tag.", alt: [ "Todos los días trabajaban mis padres.", "Mis padres trabajaban cada día.", "Todos los días mis padres trabajaban." ], gap: [ "trabajaban", "trabajaba", "trabajan" ], why: "Die Eltern sind mehrere, und es war früher: *trabajaban*.", rule: imperfekt-ar }
+      - { id: s06, es: "Recuerdo muy bien mi infancia.", de: "Ich erinnere mich sehr gut an meine Kindheit.", alt: [ "Me acuerdo muy bien de mi infancia.", "Recuerdo mi infancia muy bien.", "Yo recuerdo muy bien mi infancia." ], gap: [ "Recuerdo", "Recordo", "Recuerda" ], why: "Aus o wird bei „ich“ ue: *recuerdo*.", rule: stammwechsel }
+  - rule:
+      id: imperfekt-er-ir
+      title: "Wie es früher war: comía, vivía"
+      text:
+        - "Verben auf -er und -ir haben beide *-ía*: *comía*, *vivía*. Das í trägt immer einen Akzent."
+        - "Auch *tener*, *hacer* und *querer* sind hier ganz regelmäßig: *tenía*, *hacía*, *quería*."
+      examples:
+        - { es: "vivía", de: "ich wohnte, er wohnte, sie wohnte" }
+        - { es: "vivías", de: "du wohntest" }
+        - { es: "vivíamos", de: "wir wohnten" }
+        - { es: "vivíais", de: "ihr wohntet" }
+        - { es: "vivían", de: "sie wohnten" }
+      note: "Beim Alter und beim Wetter von damals steht immer diese Zeit: *Tenía diez años*, *Hacía frío*."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "„Vivir“ endet auf -ir, „tener“ auf -er. Haben sie hier verschiedene Endungen?"
+      options: [ "Nein, beide haben -ía.", "Ja, -ía und -aba.", "Ja, nur „vivir“ hat einen Akzent." ]
+    words:
+      - { id: la-carta, es: "la carta", de: "der Brief" }
+      - { id: feliz, es: "feliz", de: "glücklich" }
+      - { id: pobre, es: "pobre", de: "arm" }
+      - { id: el-rio, es: "el río", de: "der Fluss" }
+      - { id: saludar, es: "saludar", de: "grüßen" }
+    sentences:
+      - { id: s07, es: "Vivíamos cerca del río.", de: "Wir wohnten in der Nähe des Flusses.", alt: [ "Nosotros vivíamos cerca del río.", "Nosotras vivíamos cerca del río." ], gap: [ "Vivíamos", "Vivía", "Vivían" ], why: "„Wir“ endet hier auf *-íamos*.", rule: imperfekt-er-ir }
+      - { id: s08, es: "Carmen tenía diez años.", de: "Carmen war zehn Jahre alt.", gap: [ "tenía", "tuvo", "tenían" ], why: "Das Alter von damals steht mit *tenía*.", rule: imperfekt-er-ir }
+      - { id: s09, es: "Una familia pobre, pero feliz, vivía aquí.", de: "Eine arme, aber glückliche Familie wohnte hier.", alt: [ "Aquí vivía una familia pobre, pero feliz.", "Una familia pobre pero feliz vivía aquí.", "Aquí vivía una familia pobre pero feliz." ], gap: [ "vivía", "vivían", "vivíamos" ], why: "Die Familie ist im Spanischen Einzahl, also *vivía*.", rule: imperfekt-er-ir }
+      - { id: s10, es: "Mi hermana escribía muchas cartas.", de: "Meine Schwester schrieb viele Briefe.", gap: [ "escribía", "escribían", "escribaba" ], why: "Die Schwester ist eine „sie“, und bei -ir endet die Form auf *-ía*.", rule: imperfekt-er-ir }
+      - { id: s11, es: "¿Dónde vivías antes?", de: "Wo hast du früher gewohnt?", alt: [ "¿Antes dónde vivías?", "¿Dónde vivías tú antes?" ], gap: [ "vivías", "vivía", "vives" ], why: "„Du“ endet hier auf *-ías*.", rule: imperfekt-er-ir }
+      - { id: s12, es: "Los vecinos nos saludaban siempre.", de: "Die Nachbarn grüßten uns immer.", alt: [ "Los vecinos siempre nos saludaban.", "Siempre nos saludaban los vecinos." ], gap: [ "saludaban", "saludaba", "saludabais" ], why: "Die Nachbarn sind mehrere, also *saludaban*.", rule: imperfekt-ar }
+  - rule:
+      id: era-iba-veia
+      title: "Nur drei Ausnahmen: era, iba, veía"
+      text:
+        - "In dieser Zeit sind nur drei Verben unregelmäßig: *ser* wird zu *era*, *ir* zu *iba*, *ver* zu *veía*."
+        - "*Era* beschreibt, wie etwas war. *Fue* sagt, dass es einmal geschah oder vorbei ist."
+      examples:
+        - { es: "era, eras, éramos, eran", de: "ich war, du warst, wir waren, sie waren" }
+        - { es: "iba, ibas, íbamos, iban", de: "ich ging, du gingst, wir gingen, sie gingen" }
+        - { es: "veía, veías, veíamos, veían", de: "ich sah, du sahst, wir sahen, sie sahen" }
+      note: "*Eran las tres*: Uhrzeiten von damals stehen mit *era* oder *eran*."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "„Era“ und „íbamos“: Zu welchen Verben gehören sie?"
+      options: [ "Zu „ser“ und „ir“", "Zu „estar“ und „ver“", "Zu „hacer“ und „ir“" ]
+    words:
+      - { id: timido, es: "tímido", de: "schüchtern" }
+      - { id: travieso, es: "travieso", de: "frech" }
+      - { id: el-maestro, es: "el maestro", de: "der Lehrer" }
+      - { id: la-epoca, es: "la época", de: "die Zeit, die Epoche" }
+      - { id: delgado, es: "delgado", de: "schlank, dünn" }
+    sentences:
+      - { id: s13, es: "Javier era un niño muy travieso.", de: "Javier war ein sehr freches Kind.", alt: [ "De niño Javier era muy travieso.", "Javier era un chico muy travieso.", "Javier era muy travieso de niño." ], gap: [ "era", "estaba", "fui" ], why: "Du beschreibst, wie er war, also *ser*: *era*.", rule: era-iba-veia }
+      - { id: s14, es: "Íbamos a la escuela a pie.", de: "Wir gingen zu Fuß zur Schule.", alt: [ "Íbamos a pie a la escuela.", "Íbamos andando a la escuela.", "Íbamos a la escuela andando.", "Íbamos caminando a la escuela.", "Nosotros íbamos a la escuela a pie.", "Nosotras íbamos a la escuela a pie.", "Nosotros íbamos a pie a la escuela.", "Nosotras íbamos a pie a la escuela.", "Nosotros íbamos andando a la escuela.", "Nosotras íbamos andando a la escuela.", "Nosotros íbamos a la escuela andando.", "Nosotras íbamos a la escuela andando.", "Nosotros íbamos caminando a la escuela.", "Nosotras íbamos caminando a la escuela." ], gap: [ "Íbamos", "Iban", "Iba" ], why: "„Wir gingen“ heißt *íbamos*.", rule: era-iba-veia }
+      - { id: s15, es: "El maestro era alto y delgado.", de: "Der Lehrer war groß und schlank.", alt: [ "El maestro era delgado y alto." ], gap: [ "delgado", "delgada", "delgados" ], why: "*Maestro* ist männlich, also *delgado*.", rule: adjektive }
+      - { id: s16, es: "De niña, Lucía era tímida.", de: "Als Kind war Lucía schüchtern.", alt: [ "Lucía de niña era tímida.", "Lucía era tímida de niña.", "Cuando era niña, Lucía era tímida." ], gap: [ "tímida", "tímido", "tímidas" ], why: "Lucía ist weiblich, also *tímida*.", rule: adjektive }
+      - { id: s17, es: "Veía a mis primos cada verano.", de: "Ich sah meine Cousins jeden Sommer.", alt: [ "Cada verano veía a mis primos.", "Veía a mis primos todos los veranos.", "Todos los veranos veía a mis primos.", "Yo veía a mis primos cada verano.", "Yo cada verano veía a mis primos.", "Yo veía a mis primos todos los veranos.", "Yo todos los veranos veía a mis primos." ], gap: [ "Veía", "Vía", "Veían" ], why: "*Ver* behält hier sein e: *veía*.", rule: era-iba-veia }
+      - { id: s18, es: "En esa época no teníamos coche.", de: "Damals hatten wir kein Auto.", alt: [ "No teníamos coche en esa época.", "En aquella época no teníamos coche.", "Entonces no teníamos coche." ], gap: [ "esa", "ese", "eso" ], why: "*Época* ist weiblich, also *esa*.", rule: este-ese }
+  - rule:
+      id: habia
+      title: "Es gab früher: había"
+      text:
+        - "„Es gab“ heißt *había*. Es bleibt immer gleich, für eins und für viele: *Había un cine. Había tres cines.*"
+        - "Auch *estaba* gehört hierher: *La casa estaba al lado*, „das Haus war nebenan“."
+      examples:
+        - { es: "Había mucha gente.", de: "Es waren viele Leute da." }
+        - { es: "No había móviles.", de: "Es gab keine Handys." }
+        - { es: "¿Dónde estaba la escuela?", de: "Wo war die Schule?" }
+      note: "Erzählst du von einem plötzlichen Ereignis, heißt es *hubo*: *De repente hubo un ruido.*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Einmal ist es ein Theater, einmal sind es viele Kinder. Ändert sich „había“?"
+      options: [ "Nein, es bleibt immer gleich.", "Ja, bei mehreren heißt es „habían“.", "Ja, bei Kindern heißt es „estaba“." ]
+    words:
+      - { id: la-fabrica, es: "la fábrica", de: "die Fabrik" }
+      - { id: el-teatro, es: "el teatro", de: "das Theater" }
+      - { id: la-radio, es: "la radio", de: "das Radio" }
+      - { id: el-edificio, es: "el edificio", de: "das Gebäude" }
+      - { id: moderno, es: "moderno", de: "modern" }
+    sentences:
+      - { id: s19, es: "Antes había un teatro aquí.", de: "Früher gab es hier ein Theater.", alt: [ "Aquí antes había un teatro.", "Antes aquí había un teatro.", "Aquí había antes un teatro." ], gap: [ "había", "habían", "estaba" ], why: "„Es gab“ heißt *había*.", rule: habia }
+      - { id: s20, es: "Había muchos niños en el barrio.", de: "Es gab viele Kinder im Viertel.", alt: [ "En el barrio había muchos niños." ], gap: [ "Había", "Habían", "Habías" ], why: "*Había* bleibt auch bei vielen Kindern gleich.", rule: habia }
+      - { id: s21, es: "La fábrica estaba al lado del río.", de: "Die Fabrik war neben dem Fluss.", alt: [ "Al lado del río estaba la fábrica.", "La fábrica estaba junto al río." ], gap: [ "estaba", "era", "había" ], why: "Wo etwas war, steht mit *estar*.", rule: habia }
+      - { id: s22, es: "Este edificio es más moderno que los otros.", de: "Dieses Gebäude ist moderner als die anderen.", gap: [ "más", "muy", "tan" ], why: "„Moderner als“ heißt *más moderno que*.", rule: vergleich }
+      - { id: s23, es: "Por la noche escuchábamos la radio.", de: "Abends hörten wir Radio.", alt: [ "Escuchábamos la radio por la noche.", "Por las noches escuchábamos la radio.", "Por la noche nosotros escuchábamos la radio." ], gap: [ "escuchábamos", "escuchaba", "escuchaban" ], why: "„Wir“ endet hier auf *-ábamos*.", rule: imperfekt-ar }
+      - { id: s24, es: "No había nada en la nevera.", de: "Es war nichts im Kühlschrank.", alt: [ "En la nevera no había nada." ], gap: [ "nada", "nadie", "nunca" ], why: "„Nichts“ heißt *no … nada*.", rule: nada-nunca }
+  - rule:
+      id: gewohnheit
+      title: "Früher immer: antes, de niño, soler"
+      text:
+        - "Mit *antes* (früher), *de niño* oder *de niña* (als Kind) und *siempre* erzählst du von Gewohnheiten."
+        - "„Etwas gewöhnlich tun“ heißt *soler* und die Grundform: *Suelo comer aquí*, „ich esse meistens hier“. Für früher heißt es *solía*."
+      examples:
+        - { es: "de niño", de: "als Kind (Junge)" }
+        - { es: "de joven", de: "in der Jugend" }
+        - { es: "suelo dormir bien", de: "ich schlafe meistens gut" }
+        - { es: "solía llegar tarde", de: "er kam gewöhnlich zu spät" }
+      note: "*Antes de* mit *de* heißt „vor“: *antes de la cena*. Allein heißt *antes* „früher“."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "„Solíamos“ und „suele“ gehören zu „soler“. Was drücken sie aus?"
+      options: [ "Dass etwas eine Gewohnheit ist oder war", "Dass etwas verboten ist", "Dass etwas nur einmal passiert ist" ]
+    words:
+      - { id: antes, es: "antes", de: "früher, vorher" }
+      - { id: soler, es: "soler", de: "gewöhnlich tun" }
+      - { id: casi, es: "casi", de: "fast" }
+      - { id: la-costumbre, es: "la costumbre", de: "die Gewohnheit, der Brauch" }
+      - { id: el-abrazo, es: "el abrazo", de: "die Umarmung" }
+    sentences:
+      - { id: s25, es: "Solíamos comer juntos los domingos.", de: "Wir aßen sonntags gewöhnlich zusammen.", alt: [ "Los domingos solíamos comer juntos.", "Solíamos comer juntas los domingos.", "Nosotros solíamos comer juntos los domingos.", "Nosotras solíamos comer juntos los domingos.", "Nosotros los domingos solíamos comer juntos.", "Nosotras los domingos solíamos comer juntos.", "Nosotros solíamos comer juntas los domingos.", "Nosotras solíamos comer juntas los domingos." ], gap: [ "comer", "comíamos", "comido" ], why: "Nach *soler* steht die Grundform.", rule: gewohnheit }
+      - { id: s26, es: "Mateo suele cenar tarde.", de: "Mateo isst gewöhnlich spät zu Abend.", alt: [ "Mateo cena normalmente tarde.", "Normalmente Mateo cena tarde." ], gap: [ "suele", "sole", "suelen" ], why: "Mateo ist ein „er“, und aus o wird ue: *suele*.", rule: gewohnheit }
+      - { id: s27, es: "Antes fumaba, pero ya no.", de: "Früher habe ich geraucht, aber jetzt nicht mehr.", alt: [ "Antes yo fumaba, pero ya no.", "Yo antes fumaba, pero ya no." ], gap: [ "ya", "todavía", "nunca" ], why: "„Nicht mehr“ heißt *ya no*.", rule: ya-todavia }
+      - { id: s28, es: "Casi nadie tenía teléfono.", de: "Fast niemand hatte ein Telefon.", alt: [ "No tenía teléfono casi nadie." ], gap: [ "nadie", "nada", "nunca" ], why: "„Niemand“ heißt *nadie*.", rule: nada-nunca }
+      - { id: s29, es: "Es una costumbre muy antigua.", de: "Das ist ein sehr alter Brauch.", alt: [ "Es una costumbre muy vieja." ], gap: [ "antigua", "antiguo", "antiguas" ], why: "*Costumbre* ist weiblich, also *antigua*.", rule: adjektive }
+      - { id: s30, es: "Mi abuela me daba un abrazo cada mañana.", de: "Meine Großmutter umarmte mich jeden Morgen.", alt: [ "Cada mañana mi abuela me daba un abrazo.", "Mi abuela me abrazaba cada mañana.", "Todas las mañanas mi abuela me daba un abrazo.", "Mi abuela me daba un abrazo todas las mañanas." ], gap: [ "me", "mi", "yo" ], why: "„Mich, mir“ heißt *me*.", rule: me-lo }
+
+dialog:
+  title: "Carmen sucht das Haus"
+  setting: "Carmens beste Freundin Elena ist als Mädchen nach Buenos Aires ausgewandert. In La Boca sucht Carmen mit dir das Haus aus Elenas alten Briefen."
+  partner: carmen
+  turns:
+    - { es: "Mira esta carta. Elena vivía en una casa azul.", de: "Schau dir diesen Brief an. Elena wohnte in einem blauen Haus." }
+    - options: [ "¡Aquí todas las casas son de colores! ¿Cómo era Elena?", "¡Aquí todas las casas son de colores! ¿Cómo tenía Elena?", "¡Aquí todas las casas son de colores! ¿Cómo iba Elena?" ]
+      de: "Hier sind alle Häuser bunt! Wie war Elena?"
+      why: "Du fragst, wie sie als Mensch war, also *era*."
+    - { es: "Era delgada y muy traviesa. Siempre estábamos juntas.", de: "Sie war dünn und sehr frech. Wir waren immer zusammen." }
+    - options: [ "¿Qué hacíais juntas?", "¿Qué hacíamos juntas?", "¿Qué habéis juntas?" ]
+      de: "Was habt ihr zusammen gemacht?"
+      why: "„Ihr“ endet hier auf *-íais*."
+    - { es: "Íbamos al río y cantábamos. No teníamos dinero.", de: "Wir gingen an den Fluss und sangen. Wir hatten kein Geld." }
+    - options: [ "Pero erais felices, ¿verdad?", "Pero erais feliz, ¿verdad?", "Pero estaban felices, ¿verdad?" ]
+      de: "Aber ihr wart glücklich, oder?"
+      why: "„Ihr“ seid zwei, also *erais* und *felices*."
+    - { es: "Muy felices. Un día su familia se fue en barco.", de: "Sehr glücklich. Eines Tages ging ihre Familie mit dem Schiff fort." }
+    - options: [ "¿Cuántos años tenía Elena?", "¿Cuántos años era Elena?", "¿Cuántos años tenían Elena?" ]
+      de: "Wie alt war Elena?"
+      why: "Das Alter steht mit *tener*, damals also *tenía*."
+    - { es: "Doce, como yo. Mira, allí hay una casa azul.", de: "Zwölf, wie ich. Schau, dort ist ein blaues Haus." }
+    - options: [ "¡Y en la puerta hay una señora que canta!", "¡Y en la puerta hay una señora quien canta!", "¡Y en la puerta es una señora que canta!" ]
+      de: "Und in der Tür steht eine Frau, die singt!"
+      why: "„Die“ heißt hier *que*."
+    - { es: "Esa canción… ¡La cantábamos en el río!", de: "Dieses Lied … Das haben wir am Fluss gesungen!" }
+
+story:
+  title: "Carmen y Elena"
+  lines:
+    - { es: "Carmen y Elena eran vecinas en Sevilla.", de: "Carmen und Elena waren Nachbarinnen in Sevilla." }
+    - { es: "Vivían en la misma calle e iban a la misma escuela.", de: "Sie wohnten in derselben Straße und gingen in dieselbe Schule." }
+    - { es: "Todas las tardes jugaban al lado del río.", de: "Jeden Nachmittag spielten sie am Fluss." }
+    - { es: "Un día Elena se fue a Argentina con sus padres.", de: "Eines Tages ging Elena mit ihren Eltern nach Argentinien." }
+    - { es: "Hoy Carmen está en La Boca, delante de una casa azul.", de: "Heute steht Carmen in La Boca vor einem blauen Haus." }
+    - { es: "¿Elena? ¿Eres tú?", de: "Elena? Bist du es?", voice: carmen }
+    - { es: "Abuela, la señora está llorando.", de: "Oma, die Frau weint.", voice: lucia }
+    - { es: "Las dos se dan un abrazo muy largo y hablan a la vez.", de: "Die beiden umarmen sich lange und reden gleichzeitig." }
+    - { es: "¡Siempre tenías los pies fríos! ¡Entra, que hace frío!", de: "Du hattest immer kalte Füße! Geh rein, es ist kalt!", voice: carmen }
+  questions:
+    - { q: "Woher kennen sich Carmen und Elena?", options: [ "Sie waren Nachbarinnen.", "Sie sind Schwestern.", "Sie haben zusammen gearbeitet." ] }
+    - { q: "Wo spielten sie jeden Nachmittag?", options: [ "Am Fluss", "Am Strand", "Im Theater" ] }
+    - { q: "Was passiert vor dem blauen Haus?", options: [ "Carmen findet Elena wieder.", "Carmen verläuft sich.", "Lucía verliert einen Brief." ] }
+
+listening:
+  title: "Elena erzählt"
+  setting: "Elena hat einem Radiosender in Buenos Aires ein Interview gegeben."
+  lines:
+    - { es: "Llegué a Buenos Aires con doce años.", de: "Ich kam mit zwölf Jahren nach Buenos Aires.", voice: carmen }
+    - { es: "Vivíamos seis personas en una habitación.", de: "Wir wohnten zu sechst in einem Zimmer.", voice: carmen }
+    - { es: "Mi padre trabajaba en el puerto y mi madre, en una fábrica.", de: "Mein Vater arbeitete im Hafen und meine Mutter in einer Fabrik.", voice: carmen }
+    - { es: "Las casas eran de colores, porque usaban la pintura de los barcos.", de: "Die Häuser waren bunt, weil man die Farbe von den Schiffen benutzte.", voice: carmen }
+    - { es: "Por la noche había música en la calle, y todos bailaban.", de: "Abends gab es Musik auf der Straße, und alle tanzten.", voice: carmen }
+    - { es: "Yo era muy tímida y casi nunca hablaba.", de: "Ich war sehr schüchtern und sprach fast nie.", voice: carmen }
+    - { es: "Pero solía escribir a una amiga de Sevilla.", de: "Aber ich schrieb regelmäßig einer Freundin in Sevilla.", voice: carmen }
+  gist: { q: "Worüber spricht Elena?", options: [ "Über ihre ersten Jahre in Buenos Aires", "Über eine Reise nach Sevilla", "Über ihre Arbeit im Hafen" ] }
+  details:
+    - { q: "Wo arbeitete die Mutter?", options: [ "In einer Fabrik", "Im Hafen", "In einer Schule" ] }
+    - { q: "Warum waren die Häuser bunt?", options: [ "Man nahm die Farbe von den Schiffen.", "Die Stadt hat es bezahlt.", "Es war ein Fest." ] }
+    - { q: "Wie war Elena als Kind?", options: [ "Schüchtern", "Frech", "Laut" ] }
+  points:
+    - "Elena kam mit zwölf nach Buenos Aires."
+    - "Die Familie wohnte zu sechst in einem Zimmer."
+    - "Der Vater arbeitete im Hafen, die Mutter in einer Fabrik."
+    - "Die Häuser waren mit Schiffsfarbe gestrichen, und abends tanzte man auf der Straße."
+    - "Sie war schüchtern und schrieb einer Freundin in Sevilla."
+
+tell:
+  title: "Als ich zehn war"
+  task: "Erzähl von deiner Kindheit."
+  voice: carmen
+  cues:
+    - { de: "Wo hast du gewohnt?", es: "Vivía en …, mi casa era …" }
+    - { de: "Wie warst du als Kind?", es: "De niño / niña era …" }
+    - { de: "Was hast du immer gemacht?", es: "Siempre iba …, jugaba …, solía …" }
+  lines:
+    - { es: "De niña vivía en Sevilla, en una casa pequeña cerca del río.", de: "Als Kind wohnte ich in Sevilla, in einem kleinen Haus in der Nähe des Flusses." }
+    - { es: "Era bastante tímida, pero tenía una amiga muy traviesa.", de: "Ich war ziemlich schüchtern, aber ich hatte eine sehr freche Freundin." }
+    - { es: "Todos los veranos íbamos a la playa y solíamos volver muy tarde.", de: "Jeden Sommer fuhren wir an den Strand und kamen gewöhnlich sehr spät zurück." }
+
+reading:
+  title: "El café de la esquina"
+  words:
+    - { id: la-esquina, es: "la esquina", de: "die Ecke" }
+    - { id: el-puerto, es: "el puerto", de: "der Hafen" }
+    - { id: el-marinero, es: "el marinero", de: "der Seemann" }
+    - { id: el-bandoneon, es: "el bandoneón", de: "das Bandoneon" }
+    - { id: la-pintura, es: "la pintura", de: "die Farbe, das Gemälde" }
+    - { id: el-tango, es: "el tango", de: "der Tango" }
+    - { id: triste, es: "triste", de: "traurig" }
+    - { id: el-dueno, es: "el dueño", de: "der Besitzer" }
+    - { id: la-cancion, es: "la canción", de: "das Lied" }
+    - { id: la-barba, es: "la barba", de: "der Bart" }
+  lines:
+    - { es: "En la esquina había un café pequeño, cerca del puerto.", de: "An der Ecke gab es ein kleines Café in der Nähe des Hafens." }
+    - { es: "El dueño, un hombre de barba blanca, conocía a todos.", de: "Der Besitzer, ein Mann mit weißem Bart, kannte alle." }
+    - { es: "Cada noche venía un marinero que nunca hablaba.", de: "Jeden Abend kam ein Seemann, der nie sprach." }
+    - { es: "Tomaba un café y miraba una pintura en la pared.", de: "Er trank einen Kaffee und sah ein Gemälde an der Wand an." }
+    - { es: "Elena tocaba el bandoneón, siempre tangos tristes.", de: "Elena spielte Bandoneon, immer traurige Tangos." }
+    - { es: "Una noche tocó una canción de Sevilla.", de: "Eines Abends spielte sie ein Lied aus Sevilla." }
+    - { es: "El marinero empezó a cantar, y todo el café lo miró.", de: "Der Seemann fing an zu singen, und das ganze Café sah ihn an." }
+    - { es: "Un año después Elena y él vivían encima del café.", de: "Ein Jahr später wohnten Elena und er über dem Café." }
+  questions:
+    - { q: "Wo war das Café?", options: [ "An der Ecke, nah am Hafen", "Am Strand", "Neben einer Schule" ] }
+    - { q: "Was machte der Seemann jeden Abend?", options: [ "Er trank Kaffee und schwieg.", "Er tanzte Tango.", "Er malte ein Bild." ] }
+    - { q: "Womit hat Elena ihn zum Singen gebracht?", options: [ "Mit einem Lied aus Sevilla", "Mit einer Geschichte", "Mit einem Gemälde" ] }
+
+literal:
+  dialog:
+    - "Schau diesen Brief. Elena wohnte in einem Haus blau."
+    - "Hier alle die Häuser sind von Farben! Wie war Elena?"
+    - "Sie-war dünn und sehr frech. Immer wir-waren zusammen."
+    - "Was machtet-ihr zusammen?"
+    - "Wir-gingen zum Fluss und wir-sangen. Nicht wir-hatten Geld."
+    - "Aber ihr-wart glücklich, Wahrheit?"
+    - "Sehr glücklich. Einen Tag ihre Familie sich ging in Schiff."
+    - "Wie-viele Jahre hatte Elena?"
+    - "Zwölf, wie ich. Schau, dort es-gibt ein Haus blau."
+    - "Und in der Tür es-gibt eine Dame die singt!"
+    - "Dieses Lied… Es wir-sangen an dem Fluss!"
+  story:
+    - "Carmen und Elena waren Nachbarinnen in Sevilla."
+    - "Sie-wohnten in der selben Straße und sie-gingen zu der selben Schule."
+    - "Alle die Nachmittage sie-spielten an-der Seite von-dem Fluss."
+    - "Einen Tag Elena sich ging nach Argentinien mit ihren Eltern."
+    - "Heute Carmen ist in La Boca, vor von einem Haus blau."
+    - "Elena? Bist du?"
+    - "Oma, die Dame ist weinend."
+    - "Die zwei sich geben eine Umarmung sehr lang und sprechen an dem Mal."
+    - "Immer hattest die Füße kalt! Geh-hinein, dass es-macht Kälte!"
+  listening:
+    - "Ich-kam-an zu Buenos Aires mit zwölf Jahren."
+    - "Wir-wohnten sechs Personen in einem Zimmer."
+    - "Mein Vater arbeitete in dem Hafen und meine Mutter, in einer Fabrik."
+    - "Die Häuser waren von Farben, weil sie-benutzten die Farbe von den Schiffen."
+    - "Durch die Nacht es-gab Musik auf der Straße, und alle tanzten."
+    - "Ich war sehr schüchtern und fast nie sprach."
+    - "Aber ich-pflegte schreiben zu einer Freundin von Sevilla."
+  reading:
+    - "An der Ecke es-gab ein Café klein, nah von-dem Hafen."
+    - "Der Besitzer, ein Mann von Bart weiß, kannte zu allen."
+    - "Jede Nacht kam ein Seemann der nie sprach."
+    - "Er-trank einen Kaffee und er-schaute ein Gemälde an der Wand."
+    - "Elena spielte das Bandoneon, immer Tangos traurig."
+    - "Eine Nacht sie-spielte ein Lied von Sevilla."
+    - "Der Seemann begann zu singen, und ganzes das Café ihn schaute."
+    - "Ein Jahr danach Elena und er wohnten über von-dem Café."

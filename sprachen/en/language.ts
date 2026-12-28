@@ -1,6 +1,9 @@
 import type { Language } from '../../src/language'
 import app from './app.json'
 
+/** Vor einem Partizip steht 'd für had. Mehrdeutige wie come oder put bleiben bei would. */
+const HAD = /'d (?=(?:(?:already|always|just|never|only) )?(?!(?:need|feed|speed|proceed|succeed)\b)(?:[a-z]+ed|been|broken|caught|done|eaten|fallen|flown|forgotten|found|given|gone|had|heard|known|learnt|left|lost|made|met|seen|slept|spent|stolen|taken|thought|told|written)\b)/g
+
 /** Kurzformen und ihre langen Formen gelten als gleich. */
 const LONG_FORMS: [RegExp, string][] = [
   [/\bcan't\b/g, 'can not'],
@@ -11,6 +14,7 @@ const LONG_FORMS: [RegExp, string][] = [
   [/'re\b/g, ' are'],
   [/'ve\b/g, ' have'],
   [/'ll\b/g, ' will'],
+  [HAD, ' had '],
   [/'d\b/g, ' would'],
   [/'s got\b/g, ' has got'],
   [/\b(he|she|it|that|there|here|what|where|who|how|when|why|name)'s\b/g, '$1 is'],

@@ -2,7 +2,10 @@ id: de-tapas
 title: In der Tapasbar
 subtitle: Bestellen, bezahlen und sagen, was dir schmeckt
 stage: 1
-picture: { es: "Una calle de Granada con la Alhambra", de: "Granada mit der Alhambra" }
+picture:
+  es: "Una calle de Granada con la Alhambra"
+  de: "Granada mit der Alhambra"
+  about: "Die Alhambra war Palast und Festung der letzten muslimischen Herrscher in Spanien. Ihr Name kommt aus dem Arabischen und bedeutet „die Rote“. 1492 übergaben sie die Stadt an die spanischen Könige."
 lessons:
   - rule:
       id: mehrzahl

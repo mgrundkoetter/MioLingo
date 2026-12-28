@@ -27,6 +27,9 @@ import { language } from '../language'
 
 type Props = {
   session: Session
+
+  /** Fehlende Apostrophe zählen als Fehler. */
+  strict?: boolean
   onGrade: (itemId: string, correct: boolean) => void
 
   /** Vor einem Dialog am Ende, damit ein Abbruch dort nichts verwirft. */
@@ -41,7 +44,7 @@ const HINTS: Record<Verdict, string> = {
   wrong: 'Noch nicht ganz',
 }
 
-export function SessionView({ session, onGrade, onExercisesDone, onQuit, onFinish }: Props) {
+export function SessionView({ session, strict, onGrade, onExercisesDone, onQuit, onFinish }: Props) {
   const [run, setRun] = useState(() => startRun(session.steps, !session.test && !session.exam))
   const [turn, setTurn] = useState(0)
   const [verdict, setVerdict] = useState<Verdict>()
@@ -115,7 +118,7 @@ export function SessionView({ session, onGrade, onExercisesDone, onQuit, onFinis
     }
   }
 
-  const accepted = !!verdict && isAccepted(verdict)
+  const accepted = !!verdict && isAccepted(verdict, strict || undefined)
   const listening = (step.type === 'type' || step.type === 'tiles') && step.prompt === 'audio'
 
   return (
@@ -142,7 +145,7 @@ export function SessionView({ session, onGrade, onExercisesDone, onQuit, onFinis
               {language.praise[turn % language.praise.length]}
             </p>
           )}
-          <h2>{HINTS[verdict]}</h2>
+          <h2>{verdict === 'accent' && !accepted ? language.nearly.replace('Richtig', 'Fast') : HINTS[verdict]}</h2>
           <p className="phrase foreign" lang={language.code}>
             {step.item.text}
           </p>

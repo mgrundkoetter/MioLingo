@@ -2,7 +2,10 @@ id: ristorante
 title: Einkaufen und Restaurant
 subtitle: Bestellen, bezahlen und reklamieren
 stage: 2
-picture: { it: Il gelato, de: Das Eis }
+picture:
+  it: "Il gelato"
+  de: "Das Eis"
+  about: "*Gelato* heißt einfach „gefroren“. Es enthält meist weniger Sahne und weniger Luft als anderes Eis und schmeckt deshalb besonders kräftig. Auf Sizilien isst man es auch zum Frühstück, in einem weichen Brötchen."
 
 lessons:
   - rule:

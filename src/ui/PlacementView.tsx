@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { units } from '../content'
+import type { Unit } from '../content'
 import { isAccepted } from '../core/answer'
 import { entryUnit, isPlaced, place, placementShare, startPlacement, testedUnit, type Placement } from '../core/placement'
 import type { Progress } from '../core/progress'
@@ -13,6 +13,8 @@ import { GapStep } from './steps/GapStep'
 import { TilesStep } from './steps/TilesStep'
 
 type Props = {
+  units: Unit[]
+  strict: boolean
   progress: Progress
 
   /** `entry` ist die Einheit, mit der es weitergeht. */
@@ -20,12 +22,12 @@ type Props = {
   onClose: () => void
 }
 
-const stepsFor = (placement: Placement, sound: boolean) => placementSteps(units[testedUnit(placement)]!, sound, seeded(Date.now()))
+const stepsFor = (units: Unit[], placement: Placement, sound: boolean) => placementSteps(units[testedUnit(placement)]!, sound, seeded(Date.now()))
 
-export function PlacementView({ progress, onPlace, onClose }: Props) {
+export function PlacementView({ units, strict, progress, onPlace, onClose }: Props) {
   const [placement, setPlacement] = useState(() => startPlacement(units.length, firstOpenUnit(units, progress)))
   const [sound, setSound] = useState(() => navigator.onLine)
-  const [steps, setSteps] = useState(() => stepsFor(placement, sound))
+  const [steps, setSteps] = useState(() => stepsFor(units, placement, sound))
   const step = steps[placement.round.length]!
 
   useEffect(() => {
@@ -37,11 +39,11 @@ export function PlacementView({ progress, onPlace, onClose }: Props) {
     stopAudio()
     const after = place(placement, step.item.id, correct)
     setPlacement(after)
-    if (!after.round.length && !isPlaced(after)) setSteps(stepsFor(after, sound))
+    if (!after.round.length && !isPlaced(after)) setSteps(stepsFor(units, after, sound))
     window.scrollTo(0, 0)
   }
 
-  if (isPlaced(placement)) return <Suggestion placement={placement} progress={progress} onPlace={onPlace} onClose={onClose} />
+  if (isPlaced(placement)) return <Suggestion units={units} placement={placement} progress={progress} onPlace={onPlace} onClose={onClose} />
 
   const listening = step.type === 'tiles' && step.prompt === 'audio'
 
@@ -54,9 +56,9 @@ export function PlacementView({ progress, onPlace, onClose }: Props) {
 
       <div className="step" key={`${step.item.id}-${listening}`}>
         {step.type === 'gap' ? (
-          <GapStep step={step} checked={false} onCheck={(v) => answer(isAccepted(v))} />
+          <GapStep step={step} checked={false} onCheck={(v) => answer(isAccepted(v, strict || undefined))} />
         ) : (
-          <TilesStep step={step} checked={false} onCheck={(v) => answer(isAccepted(v))} />
+          <TilesStep step={step} checked={false} onCheck={(v) => answer(isAccepted(v, strict || undefined))} />
         )}
       </div>
 
@@ -79,9 +81,9 @@ export function PlacementView({ progress, onPlace, onClose }: Props) {
   )
 }
 
-type SuggestionProps = Props & { placement: Placement }
+type SuggestionProps = Omit<Props, 'strict'> & { placement: Placement }
 
-function Suggestion({ placement, progress, onPlace, onClose }: SuggestionProps) {
+function Suggestion({ units, placement, progress, onPlace, onClose }: SuggestionProps) {
   const [entry, setEntry] = useState(() => entryUnit(placement))
   const unit = units[entry]!
   const words = unit.lessons[0]!.words

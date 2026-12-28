@@ -1,0 +1,322 @@
+id: la-montagne
+title: Von Reisen erzählen
+subtitle: "Berichten, was du unterwegs erlebt hast"
+stage: 3
+picture:
+  fr: "Le Cervin"
+  de: "Das Matterhorn"
+  about: "Das Matterhorn ist 4.478 Meter hoch, über den Gipfel läuft die Grenze zwischen der Schweiz und Italien. 1865 standen zum ersten Mal Menschen oben. Beim Abstieg riss ein Seil, vier der sieben Bergsteiger starben."
+lessons:
+  - rule:
+      id: reflexiv-vergangenheit
+      title: "Sich amüsiert haben"
+      text:
+        - "Verben mit *se* bilden die Vergangenheit immer mit *être*: *Je me suis levé.* Auf Deutsch heißt es „ich habe mich …“ oder „ich bin …“."
+        - "Das kleine Wort steht vor *être*, und das Partizip passt sich meist an: *elle s'est levée*, *ils se sont levés*."
+      examples:
+        - { fr: "je me suis amusé", de: "ich habe mich amüsiert, ein Junge spricht" }
+        - { fr: "je me suis amusée", de: "ich habe mich amüsiert, ein Mädchen spricht" }
+        - { fr: "il s'est perdu", de: "er hat sich verlaufen" }
+        - { fr: "nous nous sommes reposés", de: "wir haben uns ausgeruht" }
+        - { fr: "elle ne s'est pas lavée", de: "sie hat sich nicht gewaschen" }
+      note: "*Ne* steht vor dem kleinen Wort, *pas* nach *être*: *Je ne me suis pas perdu.*"
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Im Deutschen steht hier „haben“. Und im Französischen?"
+      options:
+        - "Eine Form von „être“"
+        - "Eine Form von „avoir“"
+        - "Gar kein zweites Verb"
+    words:
+      - { id: s-amuser, fr: "s'amuser", de: "Spaß haben" }
+      - { id: se-perdre, fr: "se perdre", de: "sich verlaufen" }
+      - { id: se-reposer, fr: "se reposer", de: "sich ausruhen" }
+      - { id: la-montagne, fr: "la montagne", de: "der Berg" }
+      - { id: le-chemin, fr: "le chemin", de: "der Weg" }
+    sentences:
+      - { id: s01, fr: "Léa s'est perdue.", de: "Léa hat sich verlaufen.", gap: [ "perdue", "perdu", "perdre" ], why: "Léa ist eine *elle*, also mit -e.", rule: reflexiv-vergangenheit }
+      - { id: s02, fr: "Nous nous sommes bien amusés.", de: "Wir haben viel Spaß gehabt.", alt: [ "Nous nous sommes bien amusées.", "On s'est bien amusés.", "On s'est bien amusées.", "On s'est bien amusé." ], gap: [ "sommes", "avons", "êtes" ], why: "Verben mit *se* stehen mit *être*. Zu *nous* gehört *sommes*.", rule: reflexiv-vergangenheit }
+      - { id: s03, fr: "Malik s'est levé à cinq heures.", de: "Malik ist um fünf Uhr aufgestanden.", alt: [ "À cinq heures, Malik s'est levé." ], gap: [ "s'est", "s'a", "se a" ], why: "Verben mit *se* stehen mit *être*, also *s'est*.", rule: reflexiv-vergangenheit }
+      - { id: s04, fr: "Tu t'es reposé un peu ?", de: "Hast du dich ein bisschen ausgeruht?", alt: [ "Tu t'es reposée un peu ?", "Est-ce que tu t'es reposé un peu ?", "Est-ce que tu t'es reposée un peu ?", "Tu t'es un peu reposé ?", "Tu t'es un peu reposée ?", "T'es-tu reposé un peu ?", "T'es-tu reposée un peu ?" ] }
+      - { id: s05, fr: "Ils se sont couchés très tard.", de: "Sie sind sehr spät ins Bett gegangen.", alt: [ "Elles se sont couchées très tard.", "Ils sont allés au lit très tard.", "Elles sont allées au lit très tard." ], gap: [ "couchés", "couché", "couchée" ], why: "*Ils* ist Mehrzahl, also mit -s.", rule: reflexiv-vergangenheit }
+      - { id: s06, fr: "Le chemin est très beau.", de: "Der Weg ist sehr schön.", alt: [ "Ce chemin est très beau." ], gap: [ "beau", "belle", "beaux" ], why: "*Chemin* ist männlich, also *beau*.", rule: adjektive }
+  - rule:
+      id: superlativ
+      title: "Am höchsten: le plus haut"
+      text:
+        - "Für „der größte“ setzt du *le*, *la* oder *les* vor *plus*: *le plus grand*, *la plus grande*. „Am wenigsten“ geht mit *moins*."
+        - "Steht die Eigenschaft hinter dem Ding, kommt der Artikel zweimal: *le chemin le plus long*."
+      examples:
+        - { fr: "la plus belle photo", de: "das schönste Foto" }
+        - { fr: "le sac le moins cher", de: "die billigste Tasche" }
+        - { fr: "les plus petits villages", de: "die kleinsten Dörfer" }
+        - { fr: "le meilleur chocolat du monde", de: "die beste Schokolade der Welt" }
+      note: "„In der Welt“ oder „in der Klasse“ steht danach mit *de*: *la plus grande de la classe*."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "„Der höchste“ und „das teuerste“: Was macht im Französischen den Unterschied zu „höher“ und „teurer“?"
+      options:
+        - "Vor „plus“ steht noch „la“ oder „le“."
+        - "„Plus“ steht zweimal."
+        - "Das Wort bekommt eine Endung wie im Deutschen."
+    words:
+      - { id: haut, fr: "haut", de: "hoch" }
+      - { id: le-glacier, fr: "le glacier", de: "der Gletscher" }
+      - { id: la-vue, fr: "la vue", de: "die Aussicht" }
+      - { id: dangereux, fr: "dangereux", de: "gefährlich" }
+      - { id: le-village, fr: "le village", de: "das Dorf" }
+    sentences:
+      - { id: s07, fr: "C'est la plus haute montagne du pays.", de: "Das ist der höchste Berg des Landes.", alt: [ "C'est la montagne la plus haute du pays." ], gap: [ "haute", "haut", "hauts" ], why: "*Montagne* ist weiblich, also *la plus haute*.", rule: superlativ }
+      - { id: s08, fr: "Cet hôtel est le plus cher du village.", de: "Dieses Hotel ist das teuerste im Dorf.", alt: [ "Cet hôtel est l'hôtel le plus cher du village." ], gap: [ "le", "la", "les" ], why: "*Hôtel* ist männlich, also *le plus cher*.", rule: superlativ }
+      - { id: s09, fr: "La vue est magnifique !", de: "Die Aussicht ist herrlich!", alt: [ "La vue est superbe !" ] }
+      - { id: s10, fr: "Malik est le plus rapide de la classe.", de: "Malik ist der Schnellste in der Klasse.", gap: [ "de", "dans", "à" ], why: "Nach dem Superlativ steht *de*, auch wenn wir „in“ sagen.", rule: superlativ }
+      - { id: s11, fr: "C'est le chemin le moins dangereux.", de: "Das ist der ungefährlichste Weg.", alt: [ "C'est le chemin le plus sûr." ], gap: [ "moins", "plus", "mieux" ], why: "„Am wenigsten gefährlich“ heißt *le moins dangereux*.", rule: superlativ }
+      - { id: s12, fr: "J'ai mangé la meilleure glace du monde.", de: "Ich habe das beste Eis der Welt gegessen.", gap: [ "meilleure", "meilleur", "bonne" ], why: "*Glace* ist weiblich, also *la meilleure*.", rule: vergleich }
+  - rule:
+      id: deja-pas-encore
+      title: "Schon, noch nicht, noch nie"
+      text:
+        - "*Déjà* heißt „schon“, *pas encore* „noch nicht“. In der Vergangenheit stehen sie zwischen *avoir* oder *être* und dem Partizip."
+        - "In einer Frage heißt *déjà* oft „schon einmal“: *Tu as déjà fait du ski ?*"
+      examples:
+        - { fr: "J'ai déjà mangé.", de: "Ich habe schon gegessen." }
+        - { fr: "Elle n'est pas encore arrivée.", de: "Sie ist noch nicht angekommen." }
+        - { fr: "Je n'ai jamais vu de glacier.", de: "Ich habe noch nie einen Gletscher gesehen." }
+      note: "*Encore* allein heißt „noch“ oder „noch einmal“: *encore un peu*, *encore une fois*."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Wo stehen „déjà“ und „pas encore“?"
+      options:
+        - "Direkt vor dem Partizip"
+        - "Am Ende des Satzes"
+        - "Vor „avoir“"
+    words:
+      - { id: deja, fr: "déjà", de: "schon" }
+      - { id: une-fois, fr: "une fois", de: "einmal" }
+      - { id: la-cabane, fr: "la cabane", de: "die Hütte" }
+      - { id: monter, fr: "monter", de: "hochsteigen, hochfahren" }
+      - { id: la-vache, fr: "la vache", de: "die Kuh" }
+    sentences:
+      - { id: s13, fr: "Tu as déjà vu un glacier ?", de: "Hast du schon einmal einen Gletscher gesehen?", alt: [ "Est-ce que tu as déjà vu un glacier ?", "As-tu déjà vu un glacier ?" ], gap: [ "déjà", "encore", "jamais" ], why: "„Schon einmal“ heißt *déjà*.", rule: deja-pas-encore }
+      - { id: s14, fr: "Nous n'avons pas encore mangé.", de: "Wir haben noch nicht gegessen.", alt: [ "On n'a pas encore mangé.", "On a pas encore mangé." ], gap: [ "encore", "déjà", "jamais" ], why: "„Noch nicht“ heißt *pas encore*.", rule: deja-pas-encore }
+      - { id: s15, fr: "Je suis monté à la cabane une fois.", de: "Ich bin einmal zur Hütte hochgestiegen.", alt: [ "Je suis montée à la cabane une fois.", "Une fois, je suis monté à la cabane.", "Une fois, je suis montée à la cabane." ], gap: [ "suis", "ai", "es" ], why: "*Monter* steht mit *être*, wenn man selbst irgendwo hochgeht.", rule: passe-compose-etre }
+      - { id: s16, fr: "Papi a déjà réservé.", de: "Papi hat schon reserviert.", gap: [ "réservé", "réserver", "réserve" ], why: "Nach *a* steht das Partizip auf -é.", rule: passe-compose }
+      - { id: s17, fr: "Les vaches sont devant la cabane.", de: "Die Kühe sind vor der Hütte.", alt: [ "Les vaches sont devant le chalet." ], gap: [ "devant", "avant", "derrière" ], why: "„Vor“ heißt bei einem Ort *devant*.", rule: ortsangaben }
+      - { id: s18, fr: "Elle n'a jamais fait de ski.", de: "Sie ist noch nie Ski gefahren.", alt: [ "Elle a jamais fait de ski." ], gap: [ "jamais", "déjà", "rien" ], why: "„Noch nie“ heißt *ne … jamais*.", rule: verneinung-vergangenheit }
+  - rule:
+      id: pronomen-vergangenheit
+      title: "Ich habe ihn gesehen"
+      text:
+        - "In der Vergangenheit stehen *le*, *la* und *les* vor *avoir*: *Je l'ai vu.* Vor einem Vokal wird aus *le* und *la* immer *l'*."
+        - "Das Partizip richtet sich dann nach dem Ding: *la carte*, *je l'ai perdue*, *les photos*, *je les ai prises*."
+      examples:
+        - { fr: "Le film ? Je l'ai vu.", de: "Den Film? Ich habe ihn gesehen." }
+        - { fr: "La vache ? Je l'ai vue.", de: "Die Kuh? Ich habe sie gesehen." }
+        - { fr: "Mes clés ? Je les ai trouvées.", de: "Meine Schlüssel? Ich habe sie gefunden." }
+        - { fr: "Je ne l'ai pas acheté.", de: "Ich habe es nicht gekauft." }
+      note: "Meistens hört man die Endung nicht. Bei *prise* und *mise* schon, dort klingt das s."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Warum endet „perdue“ auf -e und „trouvé“ nicht?"
+      options:
+        - "„La carte“ ist weiblich, „le sac“ männlich."
+        - "Eine Karte ist kleiner als ein Rucksack."
+        - "Einmal spricht ein Mädchen."
+    words:
+      - { id: le-sac-a-dos, fr: "le sac à dos", de: "der Rucksack" }
+      - { id: la-carte, fr: "la carte", de: "die Landkarte" }
+      - { id: la-gourde, fr: "la gourde", de: "die Trinkflasche" }
+      - { id: descendre, fr: "descendre", de: "hinuntergehen, aussteigen" }
+      - { id: rencontrer, fr: "rencontrer", de: "treffen" }
+    sentences:
+      - { id: s19, fr: "La carte ? Malik l'a perdue.", de: "Die Karte? Malik hat sie verloren.", gap: [ "perdue", "perdu", "perdus" ], why: "*La carte* ist weiblich, also mit -e.", rule: pronomen-vergangenheit }
+      - { id: s20, fr: "Le sac à dos ? Je l'ai trouvé.", de: "Der Rucksack? Ich habe ihn gefunden.", gap: [ "trouvé", "trouvée", "trouvés" ], why: "*Le sac* ist männlich, also ohne -e.", rule: pronomen-vergangenheit }
+      - { id: s21, fr: "Où sont les photos ? Je les ai prises hier.", de: "Wo sind die Fotos? Ich habe sie gestern gemacht.", alt: [ "Où sont les photos ? Hier, je les ai prises.", "Les photos sont où ? Je les ai prises hier." ], gap: [ "prises", "pris", "prise" ], why: "*Les photos* ist weiblich und Mehrzahl, also *prises*.", rule: pronomen-vergangenheit }
+      - { id: s22, fr: "Nous sommes descendus à pied.", de: "Wir sind zu Fuß hinuntergegangen.", alt: [ "Nous sommes descendues à pied.", "On est descendus à pied.", "On est descendues à pied.", "On est descendu à pied." ], gap: [ "sommes", "avons", "êtes" ], why: "*Descendre* steht mit *être*.", rule: passe-compose-etre }
+      - { id: s23, fr: "J'ai rencontré mes voisins.", de: "Ich habe meine Nachbarn getroffen.", alt: [ "J'ai rencontré mes voisines." ] }
+      - { id: s24, fr: "Ta gourde ? Je ne l'ai pas vue.", de: "Deine Trinkflasche? Ich habe sie nicht gesehen.", alt: [ "Ta gourde ? Je l'ai pas vue." ], gap: [ "vue", "vu", "voir" ], why: "*Gourde* ist weiblich, also *vue*.", rule: pronomen-vergangenheit }
+  - rule:
+      id: venir-de
+      title: "Gerade eben: venir de"
+      text:
+        - "Was eben erst passiert ist, sagst du mit *venir de* und der Grundform: *Je viens d'arriver*, ich bin gerade angekommen."
+        - "*Venir* steht dabei in der Gegenwart, obwohl es schon vorbei ist."
+      examples:
+        - { fr: "Je viens de manger.", de: "Ich habe gerade gegessen." }
+        - { fr: "Tu viens de partir ?", de: "Bist du gerade losgefahren?" }
+        - { fr: "Le bus vient d'arriver.", de: "Der Bus ist gerade angekommen." }
+        - { fr: "Nous venons de rentrer.", de: "Wir sind gerade zurückgekommen." }
+      note: "*Venir de* schaut zurück, *aller* schaut nach vorn: *Je viens de manger*, *je vais manger*."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Ist das hier schon passiert?"
+      options:
+        - "Ja, vor ganz kurzer Zeit"
+        - "Nein, es passiert gleich"
+        - "Nein, es passiert jeden Tag"
+    words:
+      - { id: rentrer, fr: "rentrer", de: "zurückkommen" }
+      - { id: le-retour, fr: "le retour", de: "die Rückfahrt" }
+      - { id: reserver, fr: "réserver", de: "reservieren" }
+      - { id: pret, fr: "prêt", de: "bereit, fertig" }
+      - { id: fatigue, fr: "fatigué", de: "müde" }
+    sentences:
+      - { id: s25, fr: "Le train vient de partir.", de: "Der Zug ist gerade abgefahren.", gap: [ "vient", "va", "vont" ], why: "„Gerade eben“ heißt *venir de*.", rule: venir-de }
+      - { id: s26, fr: "Nous venons de rentrer.", de: "Wir sind gerade zurückgekommen.", alt: [ "On vient de rentrer." ], gap: [ "rentrer", "rentrés", "rentrons" ], why: "Nach *venir de* steht die Grundform.", rule: venir-de }
+      - { id: s27, fr: "Je viens de réserver une chambre.", de: "Ich habe gerade ein Zimmer reserviert.", gap: [ "viens", "vais", "vient" ], why: "Zu *je* gehört *viens*. *Je vais réserver* heißt „ich werde reservieren“.", rule: venir-de }
+      - { id: s28, fr: "Vous êtes prêts pour le retour ?", de: "Seid ihr bereit für die Rückfahrt?", alt: [ "Vous êtes prêtes pour le retour ?", "Est-ce que vous êtes prêts pour le retour ?", "Est-ce que vous êtes prêtes pour le retour ?", "Êtes-vous prêts pour le retour ?", "Êtes-vous prêtes pour le retour ?" ] }
+      - { id: s29, fr: "Léa est fatiguée après la montagne.", de: "Léa ist nach dem Berg müde.", alt: [ "Après la montagne, Léa est fatiguée." ], gap: [ "fatiguée", "fatigué", "fatigués" ], why: "Léa ist eine *elle*, also mit -e.", rule: adjektive }
+      - { id: s30, fr: "Ils viennent de voir une vache.", de: "Sie haben gerade eine Kuh gesehen.", alt: [ "Elles viennent de voir une vache." ], gap: [ "viennent", "venons", "vient" ], why: "Zu *ils* gehört *viennent*.", rule: venir-de }
+
+dialog:
+  title: "Zurück vom Berg"
+  setting: "Du bist mit Malik auf den Berg gestiegen. Papi Henri hat im Dorf auf euch gewartet."
+  partner: henri
+  turns:
+    - { fr: "Enfin ! Vous venez d'arriver ?", de: "Na endlich! Seid ihr gerade angekommen?" }
+    - options: [ "Oui, nous nous sommes perdus.", "Oui, nous nous avons perdus.", "Oui, nous allons nous perdre." ]
+      de: "Ja, wir haben uns verlaufen."
+      why: "Verben mit *se* stehen mit *être*."
+    - { fr: "Et la carte ? Je l'ai donnée à Malik !", de: "Und die Karte? Ich habe sie Malik gegeben!" }
+    - options: [ "Une vache l'a mangée.", "Une vache l'a mangé.", "Une vache a mangée." ]
+      de: "Eine Kuh hat sie gefressen."
+      why: "*La carte* ist weiblich, also *mangée*."
+    - { fr: "Quoi ? Vous avez déjà mangé, vous aussi ?", de: "Was? Habt ihr auch schon gegessen?" }
+    - options: [ "Non, pas encore.", "Non, encore pas.", "Non, déjà." ]
+      de: "Nein, noch nicht."
+      why: "„Noch nicht“ heißt *pas encore*."
+    - { fr: "Et la vue ? Elle est belle ?", de: "Und die Aussicht? Ist sie schön?" }
+    - options: [ "C'est la plus belle vue du monde !", "C'est la plus belle vue au monde de la fondue !", "C'est le plus beau vue du monde !" ]
+      de: "Es ist die schönste Aussicht der Welt!"
+      why: "*Vue* ist weiblich, also *la plus belle*."
+    - { fr: "Alors, venez ! Je viens de commander trois fondues.", de: "Dann kommt! Ich habe gerade drei Fondues bestellt." }
+
+story:
+  title: "Un selfie avec une vache"
+  lines:
+    - { fr: "Hier, Léa et Malik sont montés à une cabane.", de: "Gestern sind Léa und Malik zu einer Hütte hochgestiegen." }
+    - { fr: "Ils ont rencontré une grosse vache blanche.", de: "Sie haben eine dicke weiße Kuh getroffen." }
+    - { fr: "Elle est trop belle ! Je veux une photo avec elle !", de: "Sie ist so schön! Ich will ein Foto mit ihr!", voice: malik }
+    - { fr: "La vache s'est approchée, et elle a regardé le téléphone.", de: "Die Kuh ist näher gekommen und hat das Handy angeschaut." }
+    - { fr: "Et elle l'a léché !", de: "Und sie hat es abgeleckt!" }
+    - { fr: "Beurk ! Je viens de le nettoyer !", de: "Igitt! Ich habe es gerade geputzt!", voice: malik }
+    - { fr: "Le soir, Léa a regardé les photos de Malik.", de: "Am Abend hat Léa Maliks Fotos angeschaut." }
+    - { fr: "Vingt photos de la langue d'une vache. C'est ton meilleur selfie !", de: "Zwanzig Fotos von der Zunge einer Kuh. Das ist dein bestes Selfie!", voice: lea }
+  questions:
+    - q: "Wen treffen Léa und Malik?"
+      options: [ "Eine Kuh", "Papi", "Einen Wanderer" ]
+    - q: "Was passiert mit dem Handy?"
+      options: [ "Es wird abgeleckt.", "Es fällt in den See.", "Es geht verloren." ]
+    - q: "Was ist auf den Fotos?"
+      options: [ "Eine Zunge", "Das Matterhorn", "Léas Schuhe" ]
+
+listening:
+  title: "Post vom Matterhorn"
+  setting: "Madame Laurent war in den Bergen und schickt der Klasse eine Sprachnachricht."
+  figure: laurent
+  lines:
+    - { fr: "Bonjour, la classe ! Je viens de rentrer à l'hôtel.", de: "Hallo, liebe Klasse! Ich bin gerade ins Hotel zurückgekommen.", voice: laurent }
+    - { fr: "Ce matin, je me suis levée à quatre heures.", de: "Heute Morgen bin ich um vier Uhr aufgestanden.", voice: laurent }
+    - { fr: "J'ai pris le premier train et je suis montée au glacier.", de: "Ich habe den ersten Zug genommen und bin zum Gletscher hinaufgefahren.", voice: laurent }
+    - { fr: "J'ai vu le Cervin. C'est la plus belle montagne de Suisse !", de: "Ich habe das Matterhorn gesehen. Es ist der schönste Berg der Schweiz!", voice: laurent }
+    - { fr: "Mon bonnet ? Le vent l'a pris.", de: "Meine Mütze? Der Wind hat sie mitgenommen.", voice: laurent }
+    - { fr: "Alors, j'en ai acheté un autre, avec une petite vache.", de: "Also habe ich eine andere gekauft, mit einer kleinen Kuh.", voice: laurent }
+    - { fr: "Et vous ? Vous avez déjà fait vos devoirs ?", de: "Und ihr? Habt ihr eure Hausaufgaben schon gemacht?", voice: laurent }
+  gist:
+    q: "Was erzählt Madame Laurent?"
+    options: [ "Von ihrem Tag in den Bergen", "Von einer Klassenfahrt", "Von einem Unfall im Schnee" ]
+  details:
+    - q: "Wann ist sie aufgestanden?"
+      options: [ "Um vier", "Um sechs", "Um sieben" ]
+    - q: "Was hat sie verloren?"
+      options: [ "Ihre Mütze", "Ihre Fahrkarte", "Ihre Trinkflasche" ]
+    - q: "Was will sie von der Klasse wissen?"
+      options: [ "Ob die Hausaufgaben fertig sind", "Ob alle ausgeschlafen haben", "Ob es zu Hause schneit" ]
+  points:
+    - "Sie ist gerade ins Hotel zurückgekommen."
+    - "Sie ist um vier aufgestanden und mit dem ersten Zug hinaufgefahren."
+    - "Sie hat das Matterhorn gesehen."
+    - "Der Wind hat ihre Mütze mitgenommen, und sie hat eine neue gekauft."
+    - "Sie fragt nach den Hausaufgaben."
+
+tell:
+  title: "Eine Reise"
+  task: "Erzähl von einer Reise oder einem Ausflug."
+  voice: lea
+  cues:
+    - { de: "Wohin bist du gefahren?", fr: "Je suis allé / allée à …" }
+    - { de: "Was hast du gemacht?", fr: "J'ai visité …, je me suis …" }
+    - { de: "Was war am schönsten?", fr: "Le plus beau …, c'est …" }
+  lines:
+    - { fr: "L'été dernier, je suis allée en Suisse avec Papi.", de: "Letzten Sommer bin ich mit Papi in die Schweiz gefahren." }
+    - { fr: "Nous sommes montés à une cabane et nous nous sommes reposés.", de: "Wir sind zu einer Hütte hochgestiegen und haben uns ausgeruht." }
+    - { fr: "J'ai pris cent photos, mais je les ai perdues.", de: "Ich habe hundert Fotos gemacht, aber ich habe sie verloren." }
+    - { fr: "C'est le plus beau voyage de l'année !", de: "Es ist die schönste Reise des Jahres!" }
+
+reading:
+  title: "La marmotte et le sandwich"
+  words:
+    - { id: la-marmotte, fr: "la marmotte", de: "das Murmeltier" }
+    - { id: siffler, fr: "siffler", de: "pfeifen" }
+    - { id: la-pierre, fr: "la pierre", de: "der Stein" }
+    - { id: un-aigle, fr: "un aigle", de: "ein Adler" }
+    - { id: voler, fr: "voler", de: "stehlen" }
+    - { id: le-pique-nique, fr: "le pique-nique", de: "das Picknick" }
+    - { id: la-botte, fr: "la botte", de: "der Stiefel" }
+    - { id: un-panneau, fr: "un panneau", de: "ein Schild" }
+    - { id: entrer, fr: "entrer", de: "hineingehen" }
+    - { id: affame, fr: "affamé", de: "hungrig" }
+  lines:
+    - { fr: "Malik s'est assis sur une pierre pour le pique-nique.", de: "Malik hat sich zum Picknick auf einen Stein gesetzt." }
+    - { fr: "Il a enlevé ses bottes et il a posé son sandwich à côté.", de: "Er hat seine Stiefel ausgezogen und sein Sandwich danebengelegt." }
+    - { fr: "Un aigle est passé dans le ciel.", de: "Ein Adler ist am Himmel vorbeigeflogen." }
+    - { fr: "Une marmotte a sifflé, et toutes sont entrées dans leurs trous.", de: "Ein Murmeltier hat gepfiffen, und alle sind in ihre Löcher geschlüpft." }
+    - { fr: "Une seule est restée. Elle a volé le sandwich !", de: "Nur eines ist geblieben. Es hat das Sandwich gestohlen!" }
+    - { fr: "Malik a vu un panneau trop tard.", de: "Malik hat ein Schild zu spät gesehen." }
+    - { fr: "Attention, marmottes affamées !", de: "Vorsicht, hungrige Murmeltiere!" }
+    - { fr: "Maintenant, Malik mange les bananes de Léa.", de: "Jetzt isst Malik Léas Bananen." }
+  questions:
+    - q: "Warum pfeift ein Murmeltier?"
+      options: [ "Ein Adler kommt vorbei.", "Es hat Hunger.", "Malik ist zu laut." ]
+    - q: "Was wird gestohlen?"
+      options: [ "Das Sandwich", "Ein Stiefel", "Die Bananen" ]
+    - q: "Was hat Malik zu spät gesehen?"
+      options: [ "Ein Schild", "Den Adler", "Den Weg" ]
+
+literal:
+  dialog:
+    - "Endlich! Ihr kommt von-ankommen?"
+    - "Ja, wir uns sind verloren."
+    - "Und die Karte? Ich sie-habe gegeben zu Malik!"
+    - "Eine Kuh sie-hat gegessen."
+    - "Was? Ihr habt schon gegessen, ihr auch?"
+    - "Nein, nicht noch."
+    - "Und die Aussicht? Sie ist schön?"
+    - "Das-ist die mehr schöne Aussicht der Welt!"
+    - "Also, kommt! Ich komme von bestellen drei Fondues."
+  story:
+    - "Gestern, Léa und Malik sind gestiegen zu einer Hütte."
+    - "Sie haben getroffen eine dicke Kuh weiße."
+    - "Sie ist zu schön! Ich will ein Foto mit ihr!"
+    - "Die Kuh sich-ist genähert, und sie hat angeschaut das Telefon."
+    - "Und sie es-hat geleckt!"
+    - "Igitt! Ich komme von es putzen!"
+    - "Den Abend, Léa hat angeschaut die Fotos von Malik."
+    - "Zwanzig Fotos von der Zunge von-einer Kuh. Das-ist dein bestes Selfie!"
+  listening:
+    - "Guten-Tag, die Klasse! Ich komme von zurückkommen zu dem-Hotel."
+    - "Diesen Morgen, ich mich bin erhoben um vier Uhr."
+    - "Ich-habe genommen den ersten Zug und ich bin hochgefahren zum Gletscher."
+    - "Ich-habe gesehen das Matterhorn. Das-ist der mehr schöne Berg von Schweiz!"
+    - "Meine Mütze? Der Wind sie-hat genommen."
+    - "Also, ich-davon habe gekauft eine andere, mit einer kleinen Kuh."
+    - "Und ihr? Ihr habt schon gemacht eure Hausaufgaben?"
+  reading:
+    - "Malik sich-ist gesetzt auf einen Stein für das Picknick."
+    - "Er hat ausgezogen seine Stiefel und er hat gelegt sein Sandwich an Seite."
+    - "Ein Adler ist vorbeigekommen in dem Himmel."
+    - "Ein Murmeltier hat gepfiffen, und alle sind hineingegangen in ihre Löcher."
+    - "Ein einziges ist geblieben. Es hat gestohlen das Sandwich!"
+    - "Malik hat gesehen ein Schild zu spät."
+    - "Achtung, Murmeltiere hungrige!"
+    - "Jetzt, Malik isst die Bananen von Léa."

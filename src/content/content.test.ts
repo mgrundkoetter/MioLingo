@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest'
 import audio from '#sprache/audio.json'
 import { packDir } from '../../tools/pack.mjs'
 import { tokens } from '../core/tokens'
-import { examAudio, exams, figures, sceneLines, sources, unitAudio, unitItems, units, unitScenes, unitWords } from './index'
+import { examAudio, exams, figures, paths, sceneLines, sources, unitAudio, unitItems, units, unitScenes, unitWords } from './index'
 
 const manifest: Record<string, { text: string } | undefined> = audio
 const items = units.flatMap(unitItems)
@@ -31,7 +31,7 @@ describe('Inhalte', () => {
   })
 
   it('zeichnen fremde Wörter in Erklärungen paarig mit * aus', () => {
-    const texts = [...items.map((i) => i.why ?? ''), ...units.flatMap((u) => u.dialog.turns).map((t) => t.why ?? ''), ...units.flatMap((u) => u.lessons).flatMap(({ rule }) => [...rule.text, rule.note ?? ''])]
+    const texts = [...units.map((u) => u.picture.about), ...items.map((i) => i.why ?? ''), ...units.flatMap((u) => u.dialog.turns).map((t) => t.why ?? ''), ...units.flatMap((u) => u.lessons).flatMap(({ rule }) => [...rule.text, rule.note ?? ''])]
     expect(texts.filter((t) => t.split('*').length % 2 === 0)).toEqual([])
   })
 
@@ -63,7 +63,7 @@ describe('Inhalte', () => {
   })
 
   it('haben je Stufe einen Test', () => {
-    expect(exams.map((e) => e.stage)).toEqual([...new Set(units.map((u) => u.stage))])
+    expect(exams.map((e) => e.stage)).toEqual([...new Set(units.filter((u) => !u.schoolOnly).map((u) => u.stage))])
   })
 
   it('haben je ein Bild', () => {
@@ -75,11 +75,25 @@ describe('Inhalte', () => {
   })
 
   it('verweisen nur auf Regeln, die schon erklärt wurden', () => {
-    const known = new Set<string>()
-    for (const { rule, sentences } of sources.flatMap((u) => u.lessons)) {
-      expect(known, 'doppelte Regel').not.toContain(rule.id)
-      known.add(rule.id)
-      for (const s of sentences) if (s.rule) expect(known, s.text).toContain(s.rule)
+    const rules = sources.flatMap((u) => u.lessons).map(({ rule }) => rule.id)
+    expect(new Set(rules).size, 'doppelte Regel').toBe(rules.length)
+    for (const path of paths) {
+      const known = new Set<string>()
+      for (const { rule, sentences } of path.units.flatMap((u) => u.lessons)) {
+        known.add(rule.id)
+        for (const s of sentences) if (s.rule) expect(known, `${path.id}: ${s.text}`).toContain(s.rule.id)
+      }
+    }
+  })
+
+  it('gehören zu einem Lernpfad, und jede Lektion der Schule steht im Verzeichnis der Themen', () => {
+    expect(units.filter((u) => !paths.some((p) => p.units.includes(u))).map((u) => u.id)).toEqual([])
+    for (const { topics, units } of paths.filter((p) => p.id === 'school')) {
+      const all = [...topics.grammar, ...topics.themes]
+      const listed = new Set(all.flatMap((t) => t.lessons))
+      expect(new Set(all.map((t) => t.id)).size).toBe(all.length)
+      expect(all.filter((t) => !t.lessons.length).map((t) => t.id)).toEqual([])
+      expect(units.flatMap((u) => u.lessons).filter((l) => !listed.has(l)).map((l) => l.id)).toEqual([])
     }
   })
 

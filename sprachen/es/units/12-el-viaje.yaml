@@ -1,0 +1,305 @@
+id: el-viaje
+title: "Von Reisen erzählen"
+subtitle: "Erlebnisse, Pannen und Eindrücke schildern"
+stage: 3
+picture:
+  es: "Machu Picchu"
+  de: "Machu Picchu"
+  about: "Die Inka bauten Machu Picchu im 15. Jahrhundert auf einem Bergrücken, ohne Räder und ohne Werkzeug aus Eisen. Rund hundert Jahre später verließen sie es wieder. Die spanischen Eroberer haben die Stadt wohl nie gefunden."
+lessons:
+  - rule:
+      id: unregelmaessig-2
+      title: "Neue Formen: tuve, pude, vine, dije"
+      text:
+        - "Einige Verben haben in der Vergangenheit einen eigenen Stamm: *tener* wird zu *tuve*, *poder* zu *pude*, *venir* zu *vine*, *decir* zu *dije*."
+        - "Alle haben dieselben Endungen wie *hice* und *estuve*, und keine trägt einen Akzent."
+      examples:
+        - { es: "tuve, tuviste, tuvo", de: "ich hatte, du hattest, er hatte" }
+        - { es: "tuvimos, tuvisteis, tuvieron", de: "wir hatten, ihr hattet, sie hatten" }
+        - { es: "pude, pudo", de: "ich konnte, er konnte" }
+        - { es: "vine, vino", de: "ich kam, er kam" }
+        - { es: "dije, dijo, dijeron", de: "ich sagte, er sagte, sie sagten" }
+        - { es: "puse, puso", de: "ich stellte, er stellte" }
+      note: "*Hubo* gehört zu *hay*: *Hubo un problema*, „es gab ein Problem“."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "„Tuve“ und „pudo“ gehören zu „tener“ und „poder“. Worin gleichen sie „hice“ und „hizo“?"
+      options: [ "Kein Akzent, und „ich“ endet auf -e, „er“ auf -o.", "Sie haben beide einen Akzent am Ende.", "Sie sind für alle Personen gleich." ]
+    words:
+      - { id: perderse, es: "perderse", de: "sich verlaufen, sich verirren" }
+      - { id: venir, es: "venir", de: "kommen" }
+      - { id: la-montana, es: "la montaña", de: "der Berg" }
+      - { id: el-equipaje, es: "el equipaje", de: "das Gepäck" }
+      - { id: de-repente, es: "de repente", de: "plötzlich" }
+    sentences:
+      - { id: s01, es: "Ayer tuve mucha suerte.", de: "Gestern hatte ich viel Glück.", alt: [ "Tuve mucha suerte ayer.", "Ayer yo tuve mucha suerte." ], gap: [ "tuve", "tuvo", "tengo" ], why: "„Ich hatte“ heißt *tuve*.", rule: unregelmaessig-2 }
+      - { id: s02, es: "Mateo no pudo dormir.", de: "Mateo konnte nicht schlafen.", alt: [ "Mateo no ha podido dormir." ], gap: [ "pudo", "pude", "podió" ], why: "„Er konnte“ heißt *pudo*, ohne Akzent.", rule: unregelmaessig-2 }
+      - { id: s03, es: "¿Qué dijo el guía?", de: "Was hat der Reiseführer gesagt?", alt: [ "¿Qué ha dicho el guía?", "¿El guía qué dijo?" ], gap: [ "dijo", "dije", "dició" ], why: "„Er hat gesagt“ heißt *dijo*.", rule: unregelmaessig-2 }
+      - { id: s04, es: "De repente vino un perro.", de: "Plötzlich kam ein Hund.", alt: [ "Un perro vino de repente.", "Vino un perro de repente.", "De repente llegó un perro." ], gap: [ "vino", "vine", "viene" ], why: "„Er kam“ heißt *vino*.", rule: unregelmaessig-2 }
+      - { id: s05, es: "Nos perdimos en la montaña.", de: "Wir haben uns in den Bergen verlaufen.", alt: [ "En la montaña nos perdimos.", "Nos hemos perdido en la montaña.", "Nos perdimos en las montañas." ], gap: [ "Nos", "Os", "Se" ], why: "„Uns“ heißt *nos*.", rule: reflexiv }
+      - { id: s06, es: "Pusieron el equipaje en el tren.", de: "Sie haben das Gepäck in den Zug gestellt.", alt: [ "Han puesto el equipaje en el tren.", "Ellos pusieron el equipaje en el tren.", "Metieron el equipaje en el tren." ], gap: [ "Pusieron", "Puse", "Puso" ], why: "„Sie haben gestellt“ heißt *pusieron*.", rule: unregelmaessig-2 }
+  - rule:
+      id: he-ido-fui
+      title: "Heute oder gestern: he ido, fui"
+      text:
+        - "Beide Zeiten erzählen von früher. *He ido* nimmst du, wenn die Zeit noch läuft: *hoy*, *esta semana*, *este año*."
+        - "*Fui* nimmst du, wenn die Zeit vorbei ist: *ayer*, *la semana pasada*, *en 2020*."
+      examples:
+        - { es: "Hoy he visto una llama.", de: "Heute habe ich ein Lama gesehen." }
+        - { es: "Ayer vi una llama.", de: "Gestern habe ich ein Lama gesehen." }
+        - { es: "¿Has estado en Perú?", de: "Warst du schon einmal in Peru?" }
+        - { es: "Sí, estuve en 2019.", de: "Ja, ich war 2019 dort." }
+      note: "Ohne Zeitangabe fragt *¿Has estado …?*, ob jemand überhaupt schon einmal da war. In Lateinamerika hörst du fast immer *fui*."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Einmal „hemos caminado“, einmal „caminamos“. Was entscheidet?"
+      options: [ "Ob der Zeitraum noch läuft", "Wie lange man gegangen ist", "Wer gegangen ist" ]
+    words:
+      - { id: caminar, es: "caminar", de: "gehen, wandern" }
+      - { id: el-ano-pasado, es: "el año pasado", de: "letztes Jahr" }
+      - { id: una-vez, es: "una vez", de: "einmal" }
+      - { id: el-tren, es: "el tren", de: "der Zug" }
+      - { id: quejarse, es: "quejarse", de: "sich beschweren" }
+    sentences:
+      - { id: s07, es: "Hoy hemos caminado cinco horas.", de: "Heute sind wir fünf Stunden gewandert.", alt: [ "Hemos caminado cinco horas hoy.", "Hoy nosotros hemos caminado cinco horas.", "Hoy hemos andado cinco horas.", "Hoy caminamos cinco horas." ], gap: [ "hemos", "somos", "estamos" ], why: "„Heute“ läuft noch, also *hemos* mit Partizip.", rule: he-ido-fui }
+      - { id: s08, es: "Ayer caminamos hasta el lago.", de: "Gestern sind wir bis zum See gewandert.", alt: [ "Caminamos hasta el lago ayer.", "Ayer anduvimos hasta el lago.", "Ayer fuimos andando hasta el lago.", "Ayer fuimos caminando hasta el lago." ], gap: [ "caminamos", "caminado", "caminan" ], why: "„Gestern“ ist vorbei, also ein Wort: *caminamos*.", rule: he-ido-fui }
+      - { id: s09, es: "¿Has estado alguna vez en Perú?", de: "Warst du schon einmal in Peru?", alt: [ "¿Has estado en Perú alguna vez?", "¿Alguna vez has estado en Perú?", "¿Has estado ya en Perú?", "¿Estuviste alguna vez en Perú?" ], gap: [ "estado", "estuviste", "estás" ], why: "Nach *has* steht das Partizip: *estado*.", rule: he-ido-fui }
+      - { id: s10, es: "El año pasado fui a Lima en avión.", de: "Letztes Jahr bin ich nach Lima geflogen.", alt: [ "Fui a Lima en avión el año pasado.", "El año pasado volé a Lima.", "El año pasado yo fui a Lima en avión.", "Volé a Lima el año pasado." ], gap: [ "fui", "fue", "voy" ], why: "„Letztes Jahr“ ist vorbei. „Ich ging, ich fuhr“ heißt *fui*.", rule: he-ido-fui }
+      - { id: s11, es: "El tren salió con retraso.", de: "Der Zug ist mit Verspätung abgefahren.", alt: [ "El tren ha salido con retraso." ], gap: [ "salió", "salí", "salieron" ], why: "Der Zug ist ein „er“, also die Endung *-ió*.", rule: vergangenheit-er-ir }
+      - { id: s12, es: "Carmen no se ha quejado nunca.", de: "Carmen hat sich nie beschwert.", alt: [ "Carmen nunca se ha quejado.", "Carmen nunca se quejó.", "Carmen no se quejó nunca." ], gap: [ "se", "le", "me" ], why: "Carmen beschwert „sich“, also *se*.", rule: reflexiv }
+  - rule:
+      id: superlativ
+      title: "Am schönsten: el más bonito"
+      text:
+        - "„Der schönste“ heißt *el más bonito*, wörtlich „der mehr schöne“. Meist steht das Ding dazwischen: *la montaña más alta*."
+        - "„Von“ oder „in“ heißt danach *de*: *el lago más grande de Perú*."
+      examples:
+        - { es: "el hotel más caro", de: "das teuerste Hotel" }
+        - { es: "la ciudad menos turística", de: "die am wenigsten touristische Stadt" }
+        - { es: "mi mejor amigo", de: "mein bester Freund" }
+        - { es: "el peor día", de: "der schlimmste Tag" }
+      note: "*Mejor* und *peor* brauchen kein *más*. Sie stehen meist vor dem Wort: *el mejor viaje*."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "„Más alta“ heißt „höher“. Was macht daraus „die höchste“?"
+      options: [ "Der Artikel davor", "Die Endung -a", "Das Wort „es“" ]
+    words:
+      - { id: alto, es: "alto", de: "hoch, groß" }
+      - { id: la-vista, es: "la vista", de: "die Aussicht" }
+      - { id: el-pueblo, es: "el pueblo", de: "das Dorf" }
+      - { id: el-camino, es: "el camino", de: "der Weg" }
+      - { id: peruano, es: "peruano", de: "peruanisch" }
+    sentences:
+      - { id: s13, es: "Es la montaña más alta de Perú.", de: "Das ist der höchste Berg von Peru.", alt: [ "Es la montaña más alta del Perú.", "Esta es la montaña más alta de Perú." ], gap: [ "más", "muy", "tan" ], why: "„Am höchsten“ heißt mit Artikel *más alta*.", rule: superlativ }
+      - { id: s14, es: "Esta es la mejor vista del viaje.", de: "Das ist die beste Aussicht der Reise.", alt: [ "Es la mejor vista del viaje." ], gap: [ "mejor", "más", "bien" ], why: "„Die beste“ heißt *la mejor*, ohne *más*.", rule: superlativ }
+      - { id: s15, es: "Tomamos el camino más corto.", de: "Wir haben den kürzesten Weg genommen.", alt: [ "Hemos tomado el camino más corto.", "Cogimos el camino más corto.", "Hemos cogido el camino más corto.", "Nosotros tomamos el camino más corto.", "Nosotras tomamos el camino más corto.", "Nosotros hemos tomado el camino más corto.", "Nosotras hemos tomado el camino más corto.", "Nosotros cogimos el camino más corto.", "Nosotras cogimos el camino más corto.", "Nosotros hemos cogido el camino más corto.", "Nosotras hemos cogido el camino más corto." ], gap: [ "corto", "corta", "cortos" ], why: "*Camino* ist männlich, also *corto*.", rule: adjektive }
+      - { id: s16, es: "El pueblo más bonito está cerca del lago.", de: "Das schönste Dorf liegt in der Nähe des Sees.", gap: [ "del", "de la", "al" ], why: "*Lago* ist männlich. Aus *de* und *el* wird *del*.", rule: ortsangaben }
+      - { id: s17, es: "Fue el peor día de mi vida.", de: "Das war der schlimmste Tag meines Lebens.", alt: [ "Ha sido el peor día de mi vida." ], gap: [ "peor", "malo", "mal" ], why: "„Der schlimmste“ heißt *el peor*.", rule: superlativ }
+      - { id: s18, es: "La cocina peruana me gusta mucho.", de: "Die peruanische Küche mag ich sehr.", alt: [ "Me gusta mucho la cocina peruana." ], gap: [ "gusta", "gustan", "gusto" ], why: "*Cocina* ist Einzahl, also *gusta*.", rule: gustar }
+  - rule:
+      id: isimo
+      title: "Wunderschön: bonitísimo"
+      text:
+        - "Mit *-ísimo* machst du ein Wort ganz stark: *caro* wird *carísimo*, „superteuer“."
+        - "Der letzte Vokal fällt weg, und das Wort passt sich an: *una vista bonitísima*."
+      examples:
+        - { es: "muchísimo", de: "sehr, sehr viel" }
+        - { es: "facilísimo", de: "kinderleicht" }
+        - { es: "buenísimo", de: "supergut" }
+        - { es: "riquísimo", de: "superlecker" }
+      note: "Aus c wird dabei qu, damit es gleich klingt: *poco*, *poquísimo*. Vor *-ísimo* steht nie *muy*."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "„Cansadísima“ und „riquísimo“ haben eine lange Endung. Was drückt sie aus?"
+      options: [ "Dass etwas besonders stark ist", "Dass etwas klein ist", "Dass etwas vorbei ist" ]
+    words:
+      - { id: rico, es: "rico", de: "lecker, reich" }
+      - { id: el-paisaje, es: "el paisaje", de: "die Landschaft" }
+      - { id: alquilar, es: "alquilar", de: "mieten" }
+      - { id: la-bici, es: "la bici", de: "das Rad" }
+      - { id: el-aeropuerto, es: "el aeropuerto", de: "der Flughafen" }
+    sentences:
+      - { id: s19, es: "Carmen está cansadísima.", de: "Carmen ist todmüde.", alt: [ "Carmen está muy cansada.", "Carmen está agotada." ], gap: [ "está", "es", "ha" ], why: "Müde ist sie gerade, also *estar*.", rule: ser-estar }
+      - { id: s20, es: "Este postre está riquísimo.", de: "Dieser Nachtisch ist superlecker.", alt: [ "Este postre está muy rico.", "Este postre está buenísimo." ], gap: [ "riquísimo", "riquísima", "riquísimos" ], why: "*Postre* ist männlich, also *-ísimo*.", rule: isimo }
+      - { id: s21, es: "El paisaje es bonitísimo.", de: "Die Landschaft ist wunderschön.", alt: [ "El paisaje es precioso.", "El paisaje es muy bonito." ], gap: [ "bonitísimo", "bonitísima", "bonitísimos" ], why: "*Paisaje* ist im Spanischen männlich, also *-ísimo*.", rule: isimo }
+      - { id: s22, es: "Hemos alquilado dos bicis.", de: "Wir haben zwei Räder gemietet.", alt: [ "Alquilamos dos bicis.", "Hemos alquilado dos bicicletas.", "Nosotros hemos alquilado dos bicis.", "Nosotras hemos alquilado dos bicis.", "Nosotros alquilamos dos bicis.", "Nosotras alquilamos dos bicis.", "Nosotros hemos alquilado dos bicicletas.", "Nosotras hemos alquilado dos bicicletas." ], gap: [ "alquilado", "alquilando", "alquilar" ], why: "Nach *hemos* steht das Partizip.", rule: perfekt }
+      - { id: s23, es: "El taxi al aeropuerto fue carísimo.", de: "Das Taxi zum Flughafen war superteuer.", alt: [ "El taxi al aeropuerto fue muy caro.", "El taxi al aeropuerto ha sido carísimo.", "El taxi hasta el aeropuerto fue carísimo." ], gap: [ "fue", "fui", "fuiste" ], why: "Das Taxi ist ein „es“, also *fue*.", rule: fui-hice }
+      - { id: s24, es: "Te lo he dicho muchísimas veces.", de: "Ich habe es dir schon unzählige Male gesagt.", alt: [ "Ya te lo he dicho muchísimas veces.", "Te lo he dicho mil veces." ], gap: [ "Te", "Tú", "Ti" ], why: "„Dir“ heißt *te* und steht vor *lo*.", rule: me-lo }
+  - rule:
+      id: alguno-ninguno
+      title: "Irgendein und kein einziger"
+      text:
+        - "*Alguno* heißt „irgendeiner, mancher“, *ninguno* „kein einziger“. Vor männlichen Wörtern werden sie kurz: *algún día*, *ningún problema*."
+        - "Für Menschen allein gibt es *alguien* und *nadie*, für Dinge *algo* und *nada*."
+      examples:
+        - { es: "¿Tienes alguna pregunta?", de: "Hast du irgendeine Frage?" }
+        - { es: "algunos amigos", de: "einige Freunde" }
+        - { es: "No hay ningún hotel.", de: "Es gibt kein einziges Hotel." }
+        - { es: "ninguna idea", de: "keine Ahnung" }
+      note: "Steht *ningún* hinter dem Verb, braucht der Satz vorne *no*, genau wie bei *nada*."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "„Alguna“ und „ningún“: Welches Wort steht für „kein einziger“?"
+      options: [ "„Ningún“", "„Alguna“", "Beide, je nach Satz" ]
+    words:
+      - { id: alguien, es: "alguien", de: "jemand" }
+      - { id: algo, es: "algo", de: "etwas" }
+      - { id: la-idea, es: "la idea", de: "die Idee" }
+      - { id: el-recuerdo, es: "el recuerdo", de: "das Andenken, die Erinnerung" }
+      - { id: la-frontera, es: "la frontera", de: "die Grenze" }
+    sentences:
+      - { id: s25, es: "¿Tienes alguna idea?", de: "Hast du irgendeine Idee?", alt: [ "¿Se te ocurre algo?", "¿Tienes una idea?", "¿Tú tienes alguna idea?", "¿A ti se te ocurre algo?", "¿Tú tienes una idea?" ], gap: [ "alguna", "algún", "algunos" ], why: "*Idea* ist weiblich, also *alguna*.", rule: alguno-ninguno }
+      - { id: s26, es: "No tenemos ningún problema.", de: "Wir haben kein einziges Problem.", alt: [ "Nosotros no tenemos ningún problema.", "Nosotras no tenemos ningún problema." ], gap: [ "ningún", "ninguna", "ninguno" ], why: "Vor einem männlichen Wort heißt es *ningún*.", rule: alguno-ninguno }
+      - { id: s27, es: "Alguien ha llamado a la puerta.", de: "Jemand hat an die Tür geklopft.", alt: [ "Alguien llamó a la puerta.", "Han llamado a la puerta." ], gap: [ "Alguien", "Algo", "Algún" ], why: "Es war ein Mensch, also *alguien*.", rule: alguno-ninguno }
+      - { id: s28, es: "Quiero comprar algo para mi madre.", de: "Ich will etwas für meine Mutter kaufen.", alt: [ "Quiero comprarle algo a mi madre.", "Yo quiero comprar algo para mi madre." ], gap: [ "algo", "alguien", "algún" ], why: "Es ist ein Ding, also *algo*.", rule: alguno-ninguno }
+      - { id: s29, es: "Estos recuerdos son de algunos amigos.", de: "Diese Andenken sind von einigen Freunden.", gap: [ "algunos", "alguno", "alguna" ], why: "Es sind mehrere Freunde, also *algunos*.", rule: alguno-ninguno }
+      - { id: s30, es: "Cruzamos la frontera a pie.", de: "Wir haben die Grenze zu Fuß überquert.", alt: [ "Hemos cruzado la frontera a pie.", "A pie cruzamos la frontera.", "Nosotros cruzamos la frontera a pie.", "Nosotras cruzamos la frontera a pie.", "Nosotros hemos cruzado la frontera a pie.", "Nosotras hemos cruzado la frontera a pie.", "Nosotros a pie cruzamos la frontera.", "Nosotras a pie cruzamos la frontera." ], gap: [ "Cruzamos", "Cruzaron", "Cruzasteis" ], why: "„Wir“ hat bei -ar die Endung *-amos*.", rule: vergangenheit-ar }
+
+dialog:
+  title: "Zurück aus Machu Picchu"
+  setting: "Mateo war gestern in Machu Picchu, du warst heute dort. Am Abend sitzt ihr im Hotel zusammen."
+  partner: mateo
+  turns:
+    - { es: "¿Qué tal en Machu Picchu? ¿Te ha gustado?", de: "Wie war es in Machu Picchu? Hat es dir gefallen?" }
+    - options: [ "Sí, ha sido el mejor día del viaje.", "Sí, ha sido el más bueno día del viaje.", "Sí, ha estado el mejor día del viaje." ]
+      de: "Ja, das war der beste Tag der Reise."
+      why: "„Der beste“ heißt *el mejor*, ohne *más*."
+    - { es: "¿A que la vista es increíble? ¿Has subido a la montaña?", de: "Die Aussicht ist unglaublich, oder? Bist du auf den Berg gestiegen?" }
+    - options: [ "No, hoy no hemos tenido tiempo.", "No, hoy no somos tenido tiempo.", "No, ayer no hemos tener tiempo." ]
+      de: "Nein, heute hatten wir keine Zeit."
+      why: "„Heute“ läuft noch, also *hemos tenido*."
+    - { es: "Yo sí subí ayer. Y me perdí.", de: "Ich bin gestern hinaufgestiegen. Und ich habe mich verlaufen." }
+    - options: [ "¿Y qué hiciste?", "¿Y qué hizo?", "¿Y qué haces mañana?" ]
+      de: "Und was hast du gemacht?"
+      why: "„Du hast gemacht“ heißt gestern *hiciste*."
+    - { es: "No vi a nadie. Pero de repente vino una llama.", de: "Ich habe niemanden gesehen. Aber plötzlich kam ein Lama." }
+    - options: [ "¿Y tuviste miedo?", "¿Y tuve miedo?", "¿Y tuviste montaña?" ]
+      de: "Und hattest du Angst?"
+      why: "Du fragst Mateo, also *tuviste*."
+    - { es: "¡Muchísimo! Pero la seguí y llegué al hotel.", de: "Und wie! Aber ich bin ihm gefolgt und im Hotel angekommen." }
+    - options: [ "¡Qué suerte! ¿Hiciste alguna foto?", "¡Qué suerte! ¿Hiciste algún foto?", "¡Qué suerte! ¿Hiciste alguien foto?" ]
+      de: "Was für ein Glück! Hast du ein Foto gemacht?"
+      why: "*Foto* ist weiblich, also *alguna*."
+    - { es: "Solo una. Pero la llama se comió mi móvil.", de: "Nur eins. Aber das Lama hat mein Handy gefressen." }
+
+story:
+  title: "El tren de las seis"
+  lines:
+    - { es: "El año pasado Carmen y Javier viajaron a Perú.", de: "Letztes Jahr sind Carmen und Javier nach Peru gereist." }
+    - { es: "Un día quisieron ir a Machu Picchu en el primer tren.", de: "Eines Tages wollten sie mit dem ersten Zug nach Machu Picchu fahren." }
+    - { es: "Javier, el tren sale a las seis. ¡Sé puntual!", de: "Javier, der Zug fährt um sechs ab. Sei pünktlich!", voice: carmen }
+    - { es: "Carmen llegó a las cinco y media, pero Javier no vino.", de: "Carmen kam um halb sechs an, aber Javier kam nicht." }
+    - { es: "El tren salió, y Carmen se quedó en la estación.", de: "Der Zug fuhr ab, und Carmen blieb am Bahnhof." }
+    - { es: "De repente alguien la llamó por teléfono.", de: "Plötzlich rief sie jemand an." }
+    - { es: "Carmen, ¿dónde estás? ¡Yo estoy en el tren!", de: "Carmen, wo bist du? Ich bin im Zug!", voice: javier }
+    - { es: "¡Pero tú siempre llegas tarde!", de: "Aber du kommst immer zu spät!", voice: carmen }
+    - { es: "Sí, pero hoy he tenido una idea buenísima: dormir en el tren.", de: "Ja, aber heute hatte ich eine supergute Idee: im Zug schlafen.", voice: javier }
+  questions:
+    - { q: "Wann fährt der Zug?", options: [ "Um sechs", "Um halb sechs", "Um sieben" ] }
+    - { q: "Warum bleibt Carmen am Bahnhof?", options: [ "Sie wartet auf Javier.", "Sie hat keine Fahrkarte.", "Sie ist zu spät gekommen." ] }
+    - { q: "Wo ist Javier?", options: [ "Im Zug", "Im Hotel", "Am Flughafen" ] }
+
+listening:
+  title: "Carmens Reisebericht"
+  setting: "Carmen ist wieder in Sevilla und schickt dir eine lange Sprachnachricht über Peru."
+  figure: carmen
+  lines:
+    - { es: "¡Hola, cariño! Llegamos a Sevilla hace dos días.", de: "Hallo, mein Schatz! Wir sind vor zwei Tagen in Sevilla angekommen.", voice: carmen }
+    - { es: "Perú me gustó muchísimo, sobre todo las montañas.", de: "Peru hat mir unglaublich gut gefallen, vor allem die Berge.", voice: carmen }
+    - { es: "El peor momento fue en el aeropuerto de Lima.", de: "Der schlimmste Moment war am Flughafen von Lima.", voice: carmen }
+    - { es: "Perdieron mi equipaje y tuve que esperar tres horas.", de: "Sie haben mein Gepäck verloren, und ich musste drei Stunden warten.", voice: carmen }
+    - { es: "Una chica muy simpática me ayudó y me trajo un té.", de: "Eine sehr nette junge Frau hat mir geholfen und mir einen Tee gebracht.", voice: carmen }
+    - { es: "Hoy ha llegado la maleta, pero no es la mía.", de: "Heute ist der Koffer angekommen, aber es ist nicht meiner.", voice: carmen }
+    - { es: "Dentro hay ropa de hombre y una guitarra pequeñísima.", de: "Darin sind Männerkleidung und eine winzige Gitarre.", voice: carmen }
+  gist: { q: "Worüber spricht Carmen?", options: [ "Über die Reise und ihr verlorenes Gepäck", "Über ihren neuen Koffer", "Über ein Konzert in Lima" ] }
+  details:
+    - { q: "Was hat ihr am besten gefallen?", options: [ "Die Berge", "Das Essen", "Der Flughafen" ] }
+    - { q: "Wie lange musste sie warten?", options: [ "Drei Stunden", "Zwei Tage", "Eine Stunde" ] }
+    - { q: "Was stimmt mit dem Koffer nicht?", options: [ "Er gehört jemand anderem.", "Er ist kaputt.", "Er ist leer." ] }
+  points:
+    - "Carmen ist seit zwei Tagen wieder in Sevilla."
+    - "Peru hat ihr sehr gefallen, vor allem die Berge."
+    - "Am Flughafen von Lima ging ihr Gepäck verloren."
+    - "Eine junge Frau hat ihr geholfen."
+    - "Heute kam ein fremder Koffer mit Männerkleidung und einer Gitarre."
+
+tell:
+  title: "Meine schönste Reise"
+  task: "Erzähl von einer Reise, die dir besonders gefallen hat."
+  voice: carmen
+  cues:
+    - { de: "Wann und wohin?", es: "El año pasado fui a …" }
+    - { de: "Was ist passiert?", es: "Un día …, de repente …" }
+    - { de: "Was war das Beste?", es: "Lo mejor fue …, la ciudad más …" }
+  lines:
+    - { es: "El año pasado fui a Perú con mi nieta.", de: "Letztes Jahr bin ich mit meiner Enkelin nach Peru gefahren." }
+    - { es: "Un día nos perdimos, pero alguien nos ayudó.", de: "Eines Tages haben wir uns verlaufen, aber jemand hat uns geholfen." }
+    - { es: "La mejor vista fue la de Machu Picchu, y la comida, riquísima.", de: "Die beste Aussicht war die von Machu Picchu, und das Essen war superlecker." }
+
+reading:
+  title: "La ciudad en las nubes"
+  words:
+    - { id: la-nube, es: "la nube", de: "die Wolke" }
+    - { id: el-muro, es: "el muro", de: "die Mauer" }
+    - { id: antiguo, es: "antiguo", de: "alt, antik" }
+    - { id: la-ladera, es: "la ladera", de: "der Hang" }
+    - { id: el-templo, es: "el templo", de: "der Tempel" }
+    - { id: el-rey, es: "el rey", de: "der König" }
+    - { id: esconder, es: "esconder", de: "verstecken" }
+    - { id: el-arcoiris, es: "el arcoíris", de: "der Regenbogen" }
+    - { id: descubrir, es: "descubrir", de: "entdecken" }
+    - { id: el-escalofrio, es: "el escalofrío", de: "der Schauer, die Gänsehaut" }
+  lines:
+    - { es: "Lucía llegó a Machu Picchu a las siete de la mañana.", de: "Lucía kam um sieben Uhr morgens in Machu Picchu an." }
+    - { es: "No pudo ver nada: solo nubes y un muro antiguo.", de: "Sie konnte nichts sehen, nur Wolken und eine alte Mauer." }
+    - { es: "El guía les contó la historia de un rey.", de: "Der Führer erzählte ihnen die Geschichte von einem König." }
+    - { es: "El rey escondió algo en el templo, y nadie lo ha descubierto.", de: "Der König versteckte etwas im Tempel, und niemand hat es entdeckt." }
+    - { es: "De repente salió el sol, y las nubes se abrieron.", de: "Plötzlich kam die Sonne heraus, und die Wolken öffneten sich." }
+    - { es: "Lucía vio las laderas verdes y un arcoíris.", de: "Lucía sah die grünen Hänge und einen Regenbogen." }
+    - { es: "Sintió un escalofrío y no dijo nada.", de: "Sie bekam eine Gänsehaut und sagte nichts." }
+    - { es: "Ahora sé qué escondió el rey.", de: "Jetzt weiß ich, was der König versteckt hat.", voice: lucia }
+  questions:
+    - { q: "Was sah Lucía am Anfang?", options: [ "Nur Wolken und eine Mauer", "Einen Regenbogen", "Den König" ] }
+    - { q: "Was erzählte der Führer?", options: [ "Eine Geschichte über einen König", "Einen Witz über Lamas", "Seinen Lebenslauf" ] }
+    - { q: "Was meint Lucía am Ende wohl?", options: [ "Der Schatz ist die Aussicht.", "Der Schatz ist aus Gold.", "Der König ist noch da." ] }
+
+literal:
+  dialog:
+    - "Was so in Machu Picchu? Dir hat gefallen?"
+    - "Ja, er-ist gewesen der beste Tag von-der Reise."
+    - "Zu dass die Aussicht ist unglaublich? Bist gestiegen zu dem Berg?"
+    - "Nein, heute nicht wir-haben gehabt Zeit."
+    - "Ich ja bestieg gestern. Und mich ich-verlor."
+    - "Und was machtest?"
+    - "Nicht ich-sah zu niemandem. Aber von plötzlich kam ein Lama."
+    - "Und hattest Angst?"
+    - "Sehr-viel! Aber sie ich-folgte und ich-kam-an zum Hotel."
+    - "Welches Glück! Machtest irgendein Foto?"
+    - "Nur eins. Aber das Lama sich fraß mein Handy."
+  story:
+    - "Das Jahr vergangen Carmen und Javier reisten nach Peru."
+    - "Einen Tag sie-wollten gehen nach Machu Picchu in dem ersten Zug."
+    - "Javier, der Zug fährt-ab um die sechs. Sei pünktlich!"
+    - "Carmen kam-an um die fünf und halb, aber Javier nicht kam."
+    - "Der Zug fuhr-ab, und Carmen sich blieb an dem Bahnhof."
+    - "Von plötzlich jemand sie rief durch Telefon."
+    - "Carmen, wo bist? Ich bin in dem Zug!"
+    - "Aber du immer ankommst spät!"
+    - "Ja, aber heute ich-habe gehabt eine Idee supergut: schlafen in dem Zug."
+  listening:
+    - "Hallo, Schatz! Wir-kamen-an zu Sevilla es-macht zwei Tage."
+    - "Peru mir gefiel sehr-viel, über alles die Berge."
+    - "Der schlimmste Moment war in dem Flughafen von Lima."
+    - "Sie-verloren mein Gepäck und ich-hatte zu warten drei Stunden."
+    - "Ein Mädchen sehr nett mir half und mir brachte einen Tee."
+    - "Heute ist angekommen der Koffer, aber nicht er-ist der meine."
+    - "Drinnen es-gibt Kleidung von Mann und eine Gitarre winzig."
+  reading:
+    - "Lucía kam-an zu Machu Picchu um die sieben von dem Morgen."
+    - "Nicht sie-konnte sehen nichts: nur Wolken und eine Mauer alt."
+    - "Der Führer ihnen erzählte die Geschichte von einem König."
+    - "Der König versteckte etwas in dem Tempel, und niemand es hat entdeckt."
+    - "Von plötzlich kam-heraus die Sonne, und die Wolken sich öffneten."
+    - "Lucía sah die Hänge grün und einen Regenbogen."
+    - "Sie-fühlte einen Schauer und nicht sagte nichts."
+    - "Jetzt ich-weiß was versteckte der König."

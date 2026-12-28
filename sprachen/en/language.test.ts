@@ -13,6 +13,10 @@ describe('Englische Antworten', () => {
     ["She hasn't got a ruler.", 'She has not got a ruler'],
     ['Ben has got two rulers.', "Ben's got two rulers"],
     ["What's happening?", 'What is happening?'],
+    ['She had already left.', "She'd already left"],
+    ['We had stayed at home.', "We'd stayed at home"],
+    ['I would need help.', "I'd need help"],
+    ['I would stay at home.', "I'd stay at home"],
   ])('%s: %s', (expected, given) => {
     expect(checkAnswer(given, [expected])).toBe('correct')
   })
@@ -23,6 +27,7 @@ describe('Englische Antworten', () => {
   })
 
   it('lassen andere Formen nicht gelten', () => {
+    expect(checkAnswer("I'd stay at home", ['I had stayed at home.'])).toBe('wrong')
     expect(checkAnswer('She are my classmate', ['She is my classmate.'])).toBe('wrong')
     expect(checkAnswer("Ben helped he is dad", ['Ben helped his dad.'])).toBe('wrong')
   })

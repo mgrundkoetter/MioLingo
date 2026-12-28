@@ -85,3 +85,94 @@
       - { es: "Buenos días. ¿Cuánto cuesta esta camisa?", de: "Guten Tag. Wie viel kostet dieses Hemd?" }
       - { es: "La azul es más barata que la roja.", de: "Das blaue ist billiger als das rote." }
       - { es: "Muy bien, la compro. ¿Puedo pagar con tarjeta?", de: "Sehr gut, ich kaufe es. Kann ich mit Karte bezahlen?" }
+
+- stage: 3
+  listening:
+    title: Mateo sucht einen Koch
+    setting: Mateo ist in Cusco und hat dir eine Sprachnachricht geschickt.
+    figure: mateo
+    voice: mateo
+    lines:
+      - { es: "¡Hola! Acabo de volver al hotel y estoy muy cansado.", de: "Hallo! Ich bin gerade ins Hotel zurückgekommen und sehr müde." }
+      - { es: "Esta mañana he quedado con un cocinero que conoce a mi jefe.", de: "Heute Morgen war ich mit einem Koch verabredet, der meinen Chef kennt." }
+      - { es: "¡Qué viento! Hoy hace muchísimo frío aquí.", de: "Was für ein Wind! Heute ist es hier sehr, sehr kalt." }
+      - { es: "Me he perdido, porque no hay ningún mapa de ese pueblo.", de: "Ich habe mich verlaufen, weil es von diesem Dorf keinen einzigen Plan gibt." }
+      - { es: "De repente ha empezado a llover, y he entrado en la primera casa.", de: "Plötzlich hat es angefangen zu regnen, und ich bin in das erste Haus gegangen." }
+      - { es: "Y allí vive el cocinero. ¡Hemos hecho una sopa riquísima!", de: "Und dort wohnt der Koch. Wir haben eine superleckere Suppe gemacht!" }
+      - { es: "Ahora me duelen los pies, así que me quedo en la cama.", de: "Jetzt tun mir die Füße weh, also bleibe ich im Bett." }
+      - { es: "La receta te la envío mañana, después de desayunar.", de: "Das Rezept schicke ich dir morgen nach dem Frühstück." }
+    questions:
+      - { q: "Mit wem war Mateo verabredet?", options: [ "Mit einem Koch", "Mit seinem Chef", "Mit Lucía" ] }
+      - { q: "Warum hat er sich verlaufen?", options: [ "Es gab keinen Plan vom Dorf.", "Es war zu neblig.", "Er hat den falschen Bus genommen." ] }
+      - { q: "Warum ging er in das erste Haus?", options: [ "Es hat geregnet.", "Er hatte Hunger.", "Jemand hat ihn gerufen." ] }
+      - { q: "Was tut ihm weh?", options: [ "Die Füße", "Der Kopf", "Der Rücken" ] }
+  writing:
+    task: "Erzähl von einer Reise, auf der etwas schiefging. Fünf oder sechs Sätze genügen."
+    voice: javier
+    points:
+      - "Ich habe geschrieben, wann und wo das war."
+      - "Ich habe mindestens vier Verben in der Vergangenheit benutzt."
+      - "Ich habe mit *porque*, *así que* oder *aunque* zwei Sätze verbunden."
+    lines:
+      - { es: "El año pasado fui a Lima con mi hermano.", de: "Letztes Jahr bin ich mit meinem Bruder nach Lima gefahren." }
+      - { es: "En el aeropuerto perdieron mi equipaje, así que tuve que comprar ropa.", de: "Am Flughafen haben sie mein Gepäck verloren, also musste ich Kleidung kaufen." }
+      - { es: "La camisa más barata me costó veinte euros.", de: "Das billigste Hemd hat mich zwanzig Euro gekostet." }
+      - { es: "El segundo día llovió, y nos quedamos en el hotel.", de: "Am zweiten Tag hat es geregnet, und wir sind im Hotel geblieben." }
+      - { es: "Aunque hubo problemas, me gustó muchísimo.", de: "Obwohl es Probleme gab, hat es mir sehr gut gefallen." }
+  speaking:
+    task: "Du bist krank und rufst einen Freund an, mit dem du verabredet bist. Sag, was dir wehtut und seit wann, und schlag einen neuen Termin vor."
+    voice: lucia
+    points:
+      - "Ich habe mit *me duele* oder *me duelen* gesagt, was wehtut."
+      - "Ich habe mit *desde* oder *desde hace* gesagt, seit wann."
+      - "Ich habe einen neuen Termin vorgeschlagen."
+    lines:
+      - { es: "Hola, soy Lucía. Hoy no puedo ir, porque estoy enferma.", de: "Hallo, hier ist Lucía. Heute kann ich nicht kommen, weil ich krank bin." }
+      - { es: "Me duele la garganta y tengo fiebre desde hace dos días.", de: "Mir tut der Hals weh, und ich habe seit zwei Tagen Fieber." }
+      - { es: "¿Quedamos el viernes a las seis? Llámame, por favor.", de: "Treffen wir uns am Freitag um sechs? Ruf mich bitte an." }
+
+- stage: 4
+  listening:
+    title: Ein Leben am Steuer
+    setting: Javiers Vater erzählt in einem Café in Buenos Aires aus seinem Leben.
+    voice: javier
+    lines:
+      - { es: "Cuando era joven, vivía en un pueblo muy pequeño.", de: "Als ich jung war, wohnte ich in einem sehr kleinen Dorf." }
+      - { es: "Había una escuela y un solo coche, el del médico.", de: "Es gab eine Schule und nur ein einziges Auto, das vom Arzt." }
+      - { es: "Un día el médico me preguntó: «¿Te gustaría conducir?»", de: "Eines Tages fragte mich der Arzt: „Würdest du gern fahren?“" }
+      - { es: "Yo nunca había conducido, pero dije que sí.", de: "Ich war noch nie gefahren, aber ich sagte ja." }
+      - { es: "Así empecé, y he sido taxista cuarenta años.", de: "So habe ich angefangen, und ich war vierzig Jahre lang Taxifahrer." }
+      - { es: "Mi hijo cree que debería quedarme en Sevilla.", de: "Mein Sohn glaubt, dass ich in Sevilla bleiben sollte." }
+      - { es: "Pero el año que viene, si estoy bien de salud, volveré al pueblo.", de: "Aber nächstes Jahr kehre ich ins Dorf zurück, wenn ich gesund bin." }
+      - { es: "Ojalá haya todavía un médico con coche.", de: "Hoffentlich gibt es dort noch einen Arzt mit Auto." }
+    questions:
+      - { q: "Wem gehörte das einzige Auto im Dorf?", options: [ "Dem Arzt", "Dem Lehrer", "Seinem Vater" ] }
+      - { q: "Was war besonders, als er das erste Mal fahren sollte?", options: [ "Er war noch nie gefahren.", "Er wollte nicht.", "Das Auto war kaputt." ] }
+      - { q: "Was meint sein Sohn?", options: [ "Er sollte in Sevilla bleiben.", "Er sollte wieder Taxi fahren.", "Er sollte ins Dorf ziehen." ] }
+      - { q: "Wann will er zurückkehren?", options: [ "Nächstes Jahr, wenn er gesund ist", "In vierzig Jahren", "Sobald er ein Auto hat" ] }
+  writing:
+    task: "Erzähl, wie du früher gelebt hast, was sich geändert hat und was du dir für die Zukunft wünschst. Sechs oder sieben Sätze genügen."
+    voice: carmen
+    points:
+      - "Ich habe mit Formen wie *era*, *tenía* oder *vivía* beschrieben, wie es früher war."
+      - "Ich habe ein einzelnes Ereignis in der Vergangenheit erzählt."
+      - "Ich habe mit *ojalá*, *espero que* oder *quiero que* einen Wunsch geschrieben."
+    lines:
+      - { es: "De niña vivía en Sevilla y tenía dos perros.", de: "Als Kind lebte ich in Sevilla und hatte zwei Hunde." }
+      - { es: "Mi abuelo me contaba historias cada noche.", de: "Mein Großvater erzählte mir jeden Abend Geschichten." }
+      - { es: "Con dieciocho años me mudé a Madrid para trabajar.", de: "Mit achtzehn zog ich nach Madrid, um zu arbeiten." }
+      - { es: "Al principio echaba de menos a mi familia.", de: "Am Anfang vermisste ich meine Familie." }
+      - { es: "Ahora creo que fue una buena idea.", de: "Heute glaube ich, dass es eine gute Idee war." }
+      - { es: "Cuando tenga tiempo, volveré a Madrid.", de: "Wenn ich Zeit habe, werde ich wieder nach Madrid fahren." }
+      - { es: "Ojalá mis nietos vengan conmigo.", de: "Hoffentlich kommen meine Enkel mit." }
+  speaking:
+    task: "Ein Freund streitet sich mit seinem Chef und will kündigen. Gib ihm einen Rat, sag deine Meinung und schlag etwas vor."
+    voice: mateo
+    points:
+      - "Ich habe mit *deberías* oder *yo en tu lugar* einen Rat gegeben."
+      - "Ich habe mit *creo que* oder *no creo que* meine Meinung gesagt."
+      - "Ich habe mit *¿Y si …?* oder *¿Qué tal si …?* etwas vorgeschlagen."
+    lines:
+      - { es: "No te preocupes. Yo en tu lugar hablaría con él.", de: "Mach dir keine Sorgen. Ich an deiner Stelle würde mit ihm reden." }
+      - { es: "No creo que sea malo, pero es importante que te escuche.", de: "Ich glaube nicht, dass er böse ist, aber es ist wichtig, dass er dir zuhört." }
+      - { es: "¿Y si cenamos juntos y lo preparamos?", de: "Wie wäre es, wenn wir zusammen essen und es vorbereiten?" }

@@ -2371,6 +2371,4942 @@
   "text": "¡Mi móvil!",
   "voice": "mateo"
  },
+ "la-cocina.el-limon": {
+  "text": "el limón",
+  "voice": "mateo"
+ },
+ "la-cocina.el-arroz": {
+  "text": "el arroz",
+  "voice": "lucia"
+ },
+ "la-cocina.probar": {
+  "text": "probar",
+  "voice": "lucia"
+ },
+ "la-cocina.el-curso": {
+  "text": "el curso",
+  "voice": "lucia"
+ },
+ "la-cocina.el-restaurante": {
+  "text": "el restaurante",
+  "voice": "lucia"
+ },
+ "la-cocina.s01": {
+  "text": "Hoy he comprado arroz.",
+  "voice": "carmen"
+ },
+ "la-cocina.s02": {
+  "text": "¿Has probado el pescado?",
+  "voice": "mateo"
+ },
+ "la-cocina.s03": {
+  "text": "Mateo ha salido del restaurante.",
+  "voice": "lucia"
+ },
+ "la-cocina.s04": {
+  "text": "Hemos comido demasiado.",
+  "voice": "javier"
+ },
+ "la-cocina.s05": {
+  "text": "El curso ha sido muy bonito.",
+  "voice": "carmen"
+ },
+ "la-cocina.s06": {
+  "text": "Necesito un limón para el arroz.",
+  "voice": "mateo"
+ },
+ "la-cocina.poner": {
+  "text": "poner",
+  "voice": "carmen"
+ },
+ "la-cocina.decir": {
+  "text": "decir",
+  "voice": "javier"
+ },
+ "la-cocina.romper": {
+  "text": "romper",
+  "voice": "mateo"
+ },
+ "la-cocina.la-sarten": {
+  "text": "la sartén",
+  "voice": "mateo"
+ },
+ "la-cocina.el-horno": {
+  "text": "el horno",
+  "voice": "lucia"
+ },
+ "la-cocina.s07": {
+  "text": "¿Qué has hecho hoy?",
+  "voice": "lucia"
+ },
+ "la-cocina.s08": {
+  "text": "He puesto la carne en el horno.",
+  "voice": "javier"
+ },
+ "la-cocina.s09": {
+  "text": "Javier ha roto dos platos.",
+  "voice": "carmen"
+ },
+ "la-cocina.s10": {
+  "text": "¿Habéis visto la sartén?",
+  "voice": "lucia"
+ },
+ "la-cocina.s11": {
+  "text": "Carmen no ha dicho nada.",
+  "voice": "javier"
+ },
+ "la-cocina.s12": {
+  "text": "Hemos abierto la ventana de la cocina.",
+  "voice": "carmen"
+ },
+ "la-cocina.listo": {
+  "text": "listo",
+  "voice": "mateo"
+ },
+ "la-cocina.el-ajo": {
+  "text": "el ajo",
+  "voice": "carmen"
+ },
+ "la-cocina.lavar": {
+  "text": "lavar",
+  "voice": "lucia"
+ },
+ "la-cocina.desayunar": {
+  "text": "desayunar",
+  "voice": "carmen"
+ },
+ "la-cocina.el-postre": {
+  "text": "el postre",
+  "voice": "mateo"
+ },
+ "la-cocina.s13": {
+  "text": "Ya he desayunado.",
+  "voice": "mateo"
+ },
+ "la-cocina.s14": {
+  "text": "Lucía todavía no ha lavado los platos.",
+  "voice": "lucia"
+ },
+ "la-cocina.s15": {
+  "text": "¿Ya habéis comido el postre?",
+  "voice": "javier"
+ },
+ "la-cocina.s16": {
+  "text": "La cena ya está lista.",
+  "voice": "carmen"
+ },
+ "la-cocina.s17": {
+  "text": "Todavía no hemos cortado el ajo.",
+  "voice": "mateo"
+ },
+ "la-cocina.s18": {
+  "text": "Mateo ya no trabaja en ese bar.",
+  "voice": "lucia"
+ },
+ "la-cocina.dar": {
+  "text": "dar",
+  "voice": "mateo"
+ },
+ "la-cocina.explicar": {
+  "text": "explicar",
+  "voice": "lucia"
+ },
+ "la-cocina.preguntar": {
+  "text": "preguntar",
+  "voice": "carmen"
+ },
+ "la-cocina.el-consejo": {
+  "text": "el consejo",
+  "voice": "javier"
+ },
+ "la-cocina.el-cuchillo": {
+  "text": "el cuchillo",
+  "voice": "javier"
+ },
+ "la-cocina.s19": {
+  "text": "Le doy el cuchillo a Carmen.",
+  "voice": "javier"
+ },
+ "la-cocina.s20": {
+  "text": "¿Le has preguntado al camarero?",
+  "voice": "mateo"
+ },
+ "la-cocina.s21": {
+  "text": "Mateo les explica la receta a sus amigos.",
+  "voice": "lucia"
+ },
+ "la-cocina.s22": {
+  "text": "Le he dado un consejo.",
+  "voice": "javier"
+ },
+ "la-cocina.s23": {
+  "text": "Mi abuela me ha dado su receta.",
+  "voice": "carmen"
+ },
+ "la-cocina.s24": {
+  "text": "¿Este cuchillo? Lo necesito.",
+  "voice": "mateo"
+ },
+ "la-cocina.normalmente": {
+  "text": "normalmente",
+  "voice": "carmen"
+ },
+ "la-cocina.crudo": {
+  "text": "crudo",
+  "voice": "mateo"
+ },
+ "la-cocina.el-tenedor": {
+  "text": "el tenedor",
+  "voice": "mateo"
+ },
+ "la-cocina.la-cuchara": {
+  "text": "la cuchara",
+  "voice": "mateo"
+ },
+ "la-cocina.asi": {
+  "text": "así",
+  "voice": "javier"
+ },
+ "la-cocina.s25": {
+  "text": "En Lima se come mucho pescado.",
+  "voice": "lucia"
+ },
+ "la-cocina.s26": {
+  "text": "Se necesitan tres limones.",
+  "voice": "javier"
+ },
+ "la-cocina.s27": {
+  "text": "¿Cómo se dice esto en español?",
+  "voice": "carmen"
+ },
+ "la-cocina.s28": {
+  "text": "Normalmente se come con tenedor.",
+  "voice": "mateo"
+ },
+ "la-cocina.s29": {
+  "text": "El pescado no está crudo.",
+  "voice": "lucia"
+ },
+ "la-cocina.s30": {
+  "text": "La cebolla se corta así.",
+  "voice": "carmen"
+ },
+ "la-cocina.la-gaviota": {
+  "text": "la gaviota",
+  "voice": "javier"
+ },
+ "la-cocina.el-tejado": {
+  "text": "el tejado",
+  "voice": "mateo"
+ },
+ "la-cocina.el-platano": {
+  "text": "el plátano",
+  "voice": "mateo"
+ },
+ "la-cocina.el-azucar": {
+  "text": "el azúcar",
+  "voice": "lucia"
+ },
+ "la-cocina.la-cola": {
+  "text": "la cola",
+  "voice": "mateo"
+ },
+ "la-cocina.robar": {
+  "text": "robar",
+  "voice": "lucia"
+ },
+ "la-cocina.la-escalera": {
+  "text": "la escalera",
+  "voice": "carmen"
+ },
+ "la-cocina.el-suelo": {
+  "text": "el suelo",
+  "voice": "carmen"
+ },
+ "la-cocina.el-pastel": {
+  "text": "el pastel",
+  "voice": "javier"
+ },
+ "la-cocina.tranquilo": {
+  "text": "tranquilo",
+  "voice": "mateo"
+ },
+ "la-cocina.dialog-1": {
+  "text": "¡Hola! ¿Has comprado los limones?",
+  "voice": "mateo"
+ },
+ "la-cocina.dialog-2": {
+  "text": "Sí, ya los he comprado.",
+  "voice": "lucia"
+ },
+ "la-cocina.dialog-3": {
+  "text": "Perfecto. ¿Y dónde has puesto el pescado?",
+  "voice": "mateo"
+ },
+ "la-cocina.dialog-4": {
+  "text": "Lo he puesto en la mesa.",
+  "voice": "lucia"
+ },
+ "la-cocina.dialog-5": {
+  "text": "Muy bien. El ceviche se hace con pescado crudo.",
+  "voice": "mateo"
+ },
+ "la-cocina.dialog-6": {
+  "text": "¿Crudo? ¿No se pone en el horno?",
+  "voice": "lucia"
+ },
+ "la-cocina.dialog-7": {
+  "text": "No, solo necesita mucho limón. ¿Lo has probado ya?",
+  "voice": "mateo"
+ },
+ "la-cocina.dialog-8": {
+  "text": "No, todavía no lo he probado.",
+  "voice": "lucia"
+ },
+ "la-cocina.dialog-9": {
+  "text": "Pues hoy es el día. ¿Le has dado una cuchara a Javier?",
+  "voice": "mateo"
+ },
+ "la-cocina.dialog-10": {
+  "text": "Sí, y ya ha comido la mitad.",
+  "voice": "lucia"
+ },
+ "la-cocina.dialog-11": {
+  "text": "¡Javier! ¡Ese plato es para el profesor!",
+  "voice": "mateo"
+ },
+ "la-cocina.story-1": {
+  "text": "Hoy Mateo ha cocinado para diez personas.",
+  "voice": "carmen"
+ },
+ "la-cocina.story-2": {
+  "text": "Carmen ha puesto la mesa y Lucía ha comprado flores.",
+  "voice": "carmen"
+ },
+ "la-cocina.story-3": {
+  "text": "He hecho ceviche. Es una receta de Lima.",
+  "voice": "mateo"
+ },
+ "la-cocina.story-4": {
+  "text": "Todos comen, pero nadie dice nada.",
+  "voice": "carmen"
+ },
+ "la-cocina.story-5": {
+  "text": "¿Qué pasa? ¿No os gusta?",
+  "voice": "mateo"
+ },
+ "la-cocina.story-6": {
+  "text": "Hijo, ¿qué le has puesto?",
+  "voice": "carmen"
+ },
+ "la-cocina.story-7": {
+  "text": "Mateo prueba el ceviche y abre los ojos.",
+  "voice": "carmen"
+ },
+ "la-cocina.story-8": {
+  "text": "¡Ay! No he puesto sal. ¡He puesto azúcar!",
+  "voice": "mateo"
+ },
+ "la-cocina.story-9": {
+  "text": "Pues a mí me gusta. ¿Hay más?",
+  "voice": "javier"
+ },
+ "la-cocina.listening-1": {
+  "text": "¡Hola, cariño! Hoy he cocinado con una vecina de Lima.",
+  "voice": "carmen"
+ },
+ "la-cocina.listening-2": {
+  "text": "Se llama Rosa y me ha dado una receta con patatas.",
+  "voice": "carmen"
+ },
+ "la-cocina.listening-3": {
+  "text": "Aquí hay patatas rojas, amarillas y azules.",
+  "voice": "carmen"
+ },
+ "la-cocina.listening-4": {
+  "text": "Le he explicado a Rosa la tortilla española.",
+  "voice": "carmen"
+ },
+ "la-cocina.listening-5": {
+  "text": "Todavía no la hemos probado, porque Javier ha roto la sartén.",
+  "voice": "carmen"
+ },
+ "la-cocina.listening-6": {
+  "text": "Mañana voy a comprar una sartén y diez huevos.",
+  "voice": "carmen"
+ },
+ "la-cocina.listening-7": {
+  "text": "¿Quieres comer con nosotras?",
+  "voice": "carmen"
+ },
+ "la-cocina.reading-1": {
+  "text": "Hoy Lucía ha hecho un pastel con plátanos y azúcar.",
+  "voice": "carmen"
+ },
+ "la-cocina.reading-2": {
+  "text": "Mateo ha puesto el pescado en la mesa y ha salido.",
+  "voice": "carmen"
+ },
+ "la-cocina.reading-3": {
+  "text": "Ahora el pescado no está.",
+  "voice": "carmen"
+ },
+ "la-cocina.reading-4": {
+  "text": "En el suelo hay agua, y también en la escalera.",
+  "voice": "carmen"
+ },
+ "la-cocina.reading-5": {
+  "text": "¡El gato ha robado mi pescado!",
+  "voice": "mateo"
+ },
+ "la-cocina.reading-6": {
+  "text": "Pero el gato está muy tranquilo en su silla.",
+  "voice": "carmen"
+ },
+ "la-cocina.reading-7": {
+  "text": "Solo mira por la ventana y mueve la cola.",
+  "voice": "carmen"
+ },
+ "la-cocina.reading-8": {
+  "text": "En el tejado, una gaviota muy grande come pescado.",
+  "voice": "carmen"
+ },
+ "la-cocina.reading-9": {
+  "text": "No hay problema. ¡Hoy se come pastel!",
+  "voice": "lucia"
+ },
+ "la-cocina.tell-1": {
+  "text": "Hoy he desayunado pan con aceite y un café.",
+  "voice": "mateo"
+ },
+ "la-cocina.tell-2": {
+  "text": "Después he hecho arroz con pescado para mis amigos.",
+  "voice": "mateo"
+ },
+ "la-cocina.tell-3": {
+  "text": "Todavía no he probado el postre, pero ya está listo.",
+  "voice": "mateo"
+ },
+ "el-tiempo.el-calor": {
+  "text": "el calor",
+  "voice": "lucia"
+ },
+ "el-tiempo.el-frio": {
+  "text": "el frío",
+  "voice": "mateo"
+ },
+ "el-tiempo.la-niebla": {
+  "text": "la niebla",
+  "voice": "lucia"
+ },
+ "el-tiempo.el-viento": {
+  "text": "el viento",
+  "voice": "lucia"
+ },
+ "el-tiempo.llover": {
+  "text": "llover",
+  "voice": "javier"
+ },
+ "el-tiempo.s01": {
+  "text": "Hoy hace mucho calor.",
+  "voice": "mateo"
+ },
+ "el-tiempo.s02": {
+  "text": "Tengo frío.",
+  "voice": "lucia"
+ },
+ "el-tiempo.s03": {
+  "text": "En Lima hay mucha niebla.",
+  "voice": "javier"
+ },
+ "el-tiempo.s04": {
+  "text": "¿Qué tiempo hace en Sevilla?",
+  "voice": "carmen"
+ },
+ "el-tiempo.s05": {
+  "text": "Hoy ha llovido mucho.",
+  "voice": "mateo"
+ },
+ "el-tiempo.s06": {
+  "text": "El viento es más fuerte que ayer.",
+  "voice": "lucia"
+ },
+ "el-tiempo.el-desierto": {
+  "text": "el desierto",
+  "voice": "lucia"
+ },
+ "el-tiempo.mirar": {
+  "text": "mirar",
+  "voice": "carmen"
+ },
+ "el-tiempo.el-cielo": {
+  "text": "el cielo",
+  "voice": "javier"
+ },
+ "el-tiempo.descansar": {
+  "text": "descansar",
+  "voice": "javier"
+ },
+ "el-tiempo.la-chaqueta": {
+  "text": "la chaqueta",
+  "voice": "javier"
+ },
+ "el-tiempo.s07": {
+  "text": "¿Qué estás haciendo?",
+  "voice": "javier"
+ },
+ "el-tiempo.s08": {
+  "text": "Lucía está mirando el cielo.",
+  "voice": "carmen"
+ },
+ "el-tiempo.s09": {
+  "text": "Mis padres están comiendo.",
+  "voice": "mateo"
+ },
+ "el-tiempo.s10": {
+  "text": "Estamos descansando en el hotel.",
+  "voice": "javier"
+ },
+ "el-tiempo.s11": {
+  "text": "Por la noche hace frío en el desierto.",
+  "voice": "carmen"
+ },
+ "el-tiempo.s12": {
+  "text": "¿Le has dado tu chaqueta a Carmen?",
+  "voice": "mateo"
+ },
+ "el-tiempo.la-primavera": {
+  "text": "la primavera",
+  "voice": "carmen"
+ },
+ "el-tiempo.el-verano": {
+  "text": "el verano",
+  "voice": "lucia"
+ },
+ "el-tiempo.el-otono": {
+  "text": "el otoño",
+  "voice": "carmen"
+ },
+ "el-tiempo.el-invierno": {
+  "text": "el invierno",
+  "voice": "mateo"
+ },
+ "el-tiempo.la-fiesta": {
+  "text": "la fiesta",
+  "voice": "javier"
+ },
+ "el-tiempo.s13": {
+  "text": "En invierno hace frío.",
+  "voice": "lucia"
+ },
+ "el-tiempo.s14": {
+  "text": "En julio es invierno en Perú.",
+  "voice": "javier"
+ },
+ "el-tiempo.s15": {
+  "text": "La fiesta es el tres de mayo.",
+  "voice": "carmen"
+ },
+ "el-tiempo.s16": {
+  "text": "Mi cumpleaños es en otoño.",
+  "voice": "mateo"
+ },
+ "el-tiempo.s17": {
+  "text": "La primavera en Sevilla es muy bonita.",
+  "voice": "lucia"
+ },
+ "el-tiempo.s18": {
+  "text": "En verano nos levantamos más tarde.",
+  "voice": "javier"
+ },
+ "el-tiempo.la-tienda": {
+  "text": "la tienda",
+  "voice": "carmen"
+ },
+ "el-tiempo.el-lunes": {
+  "text": "el lunes",
+  "voice": "carmen"
+ },
+ "el-tiempo.el-viernes": {
+  "text": "el viernes",
+  "voice": "mateo"
+ },
+ "el-tiempo.la-manana": {
+  "text": "la mañana",
+  "voice": "javier"
+ },
+ "el-tiempo.cerrado": {
+  "text": "cerrado",
+  "voice": "javier"
+ },
+ "el-tiempo.s19": {
+  "text": "La tienda está abierta hasta las ocho.",
+  "voice": "carmen"
+ },
+ "el-tiempo.s20": {
+  "text": "El museo está cerrado los lunes.",
+  "voice": "lucia"
+ },
+ "el-tiempo.s21": {
+  "text": "Trabajo desde las nueve hasta las dos.",
+  "voice": "javier"
+ },
+ "el-tiempo.s22": {
+  "text": "Nos quedamos hasta el viernes.",
+  "voice": "carmen"
+ },
+ "el-tiempo.s23": {
+  "text": "Ha llovido toda la mañana.",
+  "voice": "mateo"
+ },
+ "el-tiempo.s24": {
+  "text": "El hotel está abierto desde marzo hasta octubre.",
+  "voice": "lucia"
+ },
+ "el-tiempo.llegar": {
+  "text": "llegar",
+  "voice": "lucia"
+ },
+ "el-tiempo.llamar": {
+  "text": "llamar",
+  "voice": "carmen"
+ },
+ "el-tiempo.terminar": {
+  "text": "terminar",
+  "voice": "mateo"
+ },
+ "el-tiempo.el-paraguas": {
+  "text": "el paraguas",
+  "voice": "javier"
+ },
+ "el-tiempo.mojado": {
+  "text": "mojado",
+  "voice": "javier"
+ },
+ "el-tiempo.s25": {
+  "text": "Acabo de llegar.",
+  "voice": "javier"
+ },
+ "el-tiempo.s26": {
+  "text": "Javier acaba de llamar.",
+  "voice": "carmen"
+ },
+ "el-tiempo.s27": {
+  "text": "Acabamos de terminar el trabajo.",
+  "voice": "mateo"
+ },
+ "el-tiempo.s28": {
+  "text": "Mi chaqueta está mojada.",
+  "voice": "lucia"
+ },
+ "el-tiempo.s29": {
+  "text": "¿Has visto mi paraguas?",
+  "voice": "javier"
+ },
+ "el-tiempo.s30": {
+  "text": "Está lloviendo otra vez.",
+  "voice": "mateo"
+ },
+ "el-tiempo.la-duna": {
+  "text": "la duna",
+  "voice": "mateo"
+ },
+ "el-tiempo.el-lago": {
+  "text": "el lago",
+  "voice": "carmen"
+ },
+ "el-tiempo.la-palmera": {
+  "text": "la palmera",
+  "voice": "mateo"
+ },
+ "el-tiempo.el-silencio": {
+  "text": "el silencio",
+  "voice": "mateo"
+ },
+ "el-tiempo.oscuro": {
+  "text": "oscuro",
+  "voice": "lucia"
+ },
+ "el-tiempo.la-luna": {
+  "text": "la luna",
+  "voice": "mateo"
+ },
+ "el-tiempo.la-manta": {
+  "text": "la manta",
+  "voice": "lucia"
+ },
+ "el-tiempo.el-fuego": {
+  "text": "el fuego",
+  "voice": "javier"
+ },
+ "el-tiempo.brillar": {
+  "text": "brillar",
+  "voice": "javier"
+ },
+ "el-tiempo.el-zorro": {
+  "text": "el zorro",
+  "voice": "javier"
+ },
+ "el-tiempo.dialog-1": {
+  "text": "¡Hola! ¿Qué estás haciendo?",
+  "voice": "lucia"
+ },
+ "el-tiempo.dialog-2": {
+  "text": "Acabo de desayunar.",
+  "voice": "mateo"
+ },
+ "el-tiempo.dialog-3": {
+  "text": "¡Qué bien! Yo estoy en el desierto. ¿Qué tiempo hace en Sevilla?",
+  "voice": "lucia"
+ },
+ "el-tiempo.dialog-4": {
+  "text": "Hace mucho calor, es verano.",
+  "voice": "mateo"
+ },
+ "el-tiempo.dialog-5": {
+  "text": "Claro. ¡Aquí es invierno! Por la noche hace mucho frío.",
+  "voice": "lucia"
+ },
+ "el-tiempo.dialog-6": {
+  "text": "¿Tienes una chaqueta?",
+  "voice": "mateo"
+ },
+ "el-tiempo.dialog-7": {
+  "text": "No, pero Mateo me ha dado su chaqueta roja.",
+  "voice": "lucia"
+ },
+ "el-tiempo.dialog-8": {
+  "text": "¿Y qué está haciendo Mateo?",
+  "voice": "mateo"
+ },
+ "el-tiempo.dialog-9": {
+  "text": "Está corriendo por el hotel. ¡Dice que tiene frío!",
+  "voice": "lucia"
+ },
+ "el-tiempo.dialog-10": {
+  "text": "¿Hasta cuándo os quedáis allí?",
+  "voice": "mateo"
+ },
+ "el-tiempo.dialog-11": {
+  "text": "Hasta el viernes. ¡Pero Mateo quiere su chaqueta hoy!",
+  "voice": "lucia"
+ },
+ "el-tiempo.story-1": {
+  "text": "Es julio y Javier está en el desierto de Perú.",
+  "voice": "carmen"
+ },
+ "el-tiempo.story-2": {
+  "text": "He traído mi paraguas. ¡Nunca se sabe!",
+  "voice": "javier"
+ },
+ "el-tiempo.story-3": {
+  "text": "Javier, aquí no llueve nunca.",
+  "voice": "lucia"
+ },
+ "el-tiempo.story-4": {
+  "text": "El cielo está azul y hace mucho sol.",
+  "voice": "carmen"
+ },
+ "el-tiempo.story-5": {
+  "text": "No hay sombra y todos tienen calor.",
+  "voice": "carmen"
+ },
+ "el-tiempo.story-6": {
+  "text": "Javier abre su paraguas y camina tranquilo.",
+  "voice": "carmen"
+ },
+ "el-tiempo.story-7": {
+  "text": "Javier, ¿hay sitio para dos?",
+  "voice": "carmen"
+ },
+ "el-tiempo.story-8": {
+  "text": "Ahora hay cuatro personas y un gato a la sombra del paraguas.",
+  "voice": "carmen"
+ },
+ "el-tiempo.story-9": {
+  "text": "¿Quién se está riendo ahora?",
+  "voice": "javier"
+ },
+ "el-tiempo.listening-1": {
+  "text": "Buenos días. Hoy es lunes, cinco de julio.",
+  "voice": "mateo"
+ },
+ "el-tiempo.listening-2": {
+  "text": "En Lima hay niebla y hace un poco de frío.",
+  "voice": "mateo"
+ },
+ "el-tiempo.listening-3": {
+  "text": "En el desierto hace sol, pero hay mucho viento.",
+  "voice": "mateo"
+ },
+ "el-tiempo.listening-4": {
+  "text": "En la selva está lloviendo desde ayer.",
+  "voice": "mateo"
+ },
+ "el-tiempo.listening-5": {
+  "text": "La carretera está cerrada hasta el viernes.",
+  "voice": "mateo"
+ },
+ "el-tiempo.listening-6": {
+  "text": "¿Vais a la playa? El agua está muy fría.",
+  "voice": "mateo"
+ },
+ "el-tiempo.listening-7": {
+  "text": "Mañana va a hacer más calor. ¡Buen viaje!",
+  "voice": "mateo"
+ },
+ "el-tiempo.reading-1": {
+  "text": "En el desierto hay un lago pequeño con palmeras.",
+  "voice": "mateo"
+ },
+ "el-tiempo.reading-2": {
+  "text": "Lucía y Carmen han subido a una duna muy alta.",
+  "voice": "mateo"
+ },
+ "el-tiempo.reading-3": {
+  "text": "Ya son las ocho y está oscuro.",
+  "voice": "mateo"
+ },
+ "el-tiempo.reading-4": {
+  "text": "Mateo ha hecho un fuego y Javier está cantando.",
+  "voice": "mateo"
+ },
+ "el-tiempo.reading-5": {
+  "text": "Javier, por favor. Quiero escuchar el silencio.",
+  "voice": "carmen"
+ },
+ "el-tiempo.reading-6": {
+  "text": "La luna brilla y se ven muchas estrellas.",
+  "voice": "mateo"
+ },
+ "el-tiempo.reading-7": {
+  "text": "Hace frío, y Lucía busca su manta.",
+  "voice": "mateo"
+ },
+ "el-tiempo.reading-8": {
+  "text": "Pero un zorro pequeño está durmiendo en la manta.",
+  "voice": "mateo"
+ },
+ "el-tiempo.reading-9": {
+  "text": "Bueno, él también tiene frío.",
+  "voice": "lucia"
+ },
+ "el-tiempo.tell-1": {
+  "text": "Hoy hace frío y hay mucha niebla.",
+  "voice": "lucia"
+ },
+ "el-tiempo.tell-2": {
+  "text": "Acabo de llegar a casa y estoy bebiendo un café caliente.",
+  "voice": "lucia"
+ },
+ "el-tiempo.tell-3": {
+  "text": "Me gusta la primavera, porque hay muchas flores.",
+  "voice": "lucia"
+ },
+ "un-dia-normal.dormir": {
+  "text": "dormir",
+  "voice": "carmen"
+ },
+ "un-dia-normal.volver": {
+  "text": "volver",
+  "voice": "mateo"
+ },
+ "un-dia-normal.empezar": {
+  "text": "empezar",
+  "voice": "mateo"
+ },
+ "un-dia-normal.jugar": {
+  "text": "jugar",
+  "voice": "carmen"
+ },
+ "un-dia-normal.cerrar": {
+  "text": "cerrar",
+  "voice": "carmen"
+ },
+ "un-dia-normal.s01": {
+  "text": "Duermo ocho horas.",
+  "voice": "javier"
+ },
+ "un-dia-normal.s02": {
+  "text": "¿A qué hora empieza la película?",
+  "voice": "carmen"
+ },
+ "un-dia-normal.s03": {
+  "text": "Volvemos a casa a las seis.",
+  "voice": "mateo"
+ },
+ "un-dia-normal.s04": {
+  "text": "Los niños juegan en la calle.",
+  "voice": "lucia"
+ },
+ "un-dia-normal.s05": {
+  "text": "La tienda cierra a las dos.",
+  "voice": "javier"
+ },
+ "un-dia-normal.s06": {
+  "text": "Javier todavía está durmiendo.",
+  "voice": "carmen"
+ },
+ "un-dia-normal.la-comida": {
+  "text": "la comida",
+  "voice": "carmen"
+ },
+ "un-dia-normal.tomar": {
+  "text": "tomar",
+  "voice": "lucia"
+ },
+ "un-dia-normal.vestirse": {
+  "text": "vestirse",
+  "voice": "carmen"
+ },
+ "un-dia-normal.acostarse": {
+  "text": "acostarse",
+  "voice": "carmen"
+ },
+ "un-dia-normal.el-periodico": {
+  "text": "el periódico",
+  "voice": "javier"
+ },
+ "un-dia-normal.s07": {
+  "text": "Antes de salir tomo un café.",
+  "voice": "mateo"
+ },
+ "un-dia-normal.s08": {
+  "text": "Después de comer leemos el periódico.",
+  "voice": "lucia"
+ },
+ "un-dia-normal.s09": {
+  "text": "Me ducho antes de la cena.",
+  "voice": "javier"
+ },
+ "un-dia-normal.s10": {
+  "text": "Me acuesto a las once.",
+  "voice": "mateo"
+ },
+ "un-dia-normal.s11": {
+  "text": "¿Qué haces después del trabajo?",
+  "voice": "lucia"
+ },
+ "un-dia-normal.s12": {
+  "text": "Lucía se viste en el baño.",
+  "voice": "javier"
+ },
+ "un-dia-normal.el-piso": {
+  "text": "el piso",
+  "voice": "lucia"
+ },
+ "un-dia-normal.limpiar": {
+  "text": "limpiar",
+  "voice": "mateo"
+ },
+ "un-dia-normal.la-basura": {
+  "text": "la basura",
+  "voice": "javier"
+ },
+ "un-dia-normal.a-veces": {
+  "text": "a veces",
+  "voice": "mateo"
+ },
+ "un-dia-normal.la-planta": {
+  "text": "la planta",
+  "voice": "mateo"
+ },
+ "un-dia-normal.s13": {
+  "text": "Javier duerme todo el día.",
+  "voice": "carmen"
+ },
+ "un-dia-normal.s14": {
+  "text": "Carmen limpia el piso todos los sábados.",
+  "voice": "mateo"
+ },
+ "un-dia-normal.s15": {
+  "text": "Cada mañana tomo un café.",
+  "voice": "lucia"
+ },
+ "un-dia-normal.s16": {
+  "text": "A veces cenamos en la terraza.",
+  "voice": "javier"
+ },
+ "un-dia-normal.s17": {
+  "text": "He limpiado todas las habitaciones.",
+  "voice": "carmen"
+ },
+ "un-dia-normal.s18": {
+  "text": "¿Quién ha sacado la basura?",
+  "voice": "mateo"
+ },
+ "un-dia-normal.el-sofa": {
+  "text": "el sofá",
+  "voice": "carmen"
+ },
+ "un-dia-normal.el-armario": {
+  "text": "el armario",
+  "voice": "lucia"
+ },
+ "un-dia-normal.la-almohada": {
+  "text": "la almohada",
+  "voice": "lucia"
+ },
+ "un-dia-normal.el-espejo": {
+  "text": "el espejo",
+  "voice": "mateo"
+ },
+ "un-dia-normal.comodo": {
+  "text": "cómodo",
+  "voice": "lucia"
+ },
+ "un-dia-normal.s19": {
+  "text": "¿De quién es esta almohada?",
+  "voice": "lucia"
+ },
+ "un-dia-normal.s20": {
+  "text": "Tu piso es más grande que el mío.",
+  "voice": "carmen"
+ },
+ "un-dia-normal.s21": {
+  "text": "Esta habitación es la mía.",
+  "voice": "mateo"
+ },
+ "un-dia-normal.s22": {
+  "text": "El sofá es más cómodo que la silla.",
+  "voice": "lucia"
+ },
+ "un-dia-normal.s23": {
+  "text": "¿Este armario es tuyo?",
+  "voice": "javier"
+ },
+ "un-dia-normal.s24": {
+  "text": "Un amigo mío vive en Arequipa.",
+  "voice": "carmen"
+ },
+ "un-dia-normal.apagar": {
+  "text": "apagar",
+  "voice": "javier"
+ },
+ "un-dia-normal.encender": {
+  "text": "encender",
+  "voice": "javier"
+ },
+ "un-dia-normal.la-luz": {
+  "text": "la luz",
+  "voice": "lucia"
+ },
+ "un-dia-normal.la-lavadora": {
+  "text": "la lavadora",
+  "voice": "mateo"
+ },
+ "un-dia-normal.el-ascensor": {
+  "text": "el ascensor",
+  "voice": "mateo"
+ },
+ "un-dia-normal.s25": {
+  "text": "Vuelvo a llamar mañana.",
+  "voice": "mateo"
+ },
+ "un-dia-normal.s26": {
+  "text": "El ascensor ha vuelto a parar.",
+  "voice": "lucia"
+ },
+ "un-dia-normal.s27": {
+  "text": "¿Puedes apagar la luz?",
+  "voice": "javier"
+ },
+ "un-dia-normal.s28": {
+  "text": "Enciendo la lavadora antes de salir.",
+  "voice": "carmen"
+ },
+ "un-dia-normal.s29": {
+  "text": "Los vecinos vuelven a cantar.",
+  "voice": "mateo"
+ },
+ "un-dia-normal.s30": {
+  "text": "La luz de la cocina está encendida.",
+  "voice": "javier"
+ },
+ "un-dia-normal.el-volcan": {
+  "text": "el volcán",
+  "voice": "lucia"
+ },
+ "un-dia-normal.el-convento": {
+  "text": "el convento",
+  "voice": "mateo"
+ },
+ "un-dia-normal.blanco": {
+  "text": "blanco",
+  "voice": "carmen"
+ },
+ "un-dia-normal.el-balcon": {
+  "text": "el balcón",
+  "voice": "lucia"
+ },
+ "un-dia-normal.la-alfombra": {
+  "text": "la alfombra",
+  "voice": "javier"
+ },
+ "un-dia-normal.el-dibujo": {
+  "text": "el dibujo",
+  "voice": "lucia"
+ },
+ "un-dia-normal.tocar": {
+  "text": "tocar",
+  "voice": "carmen"
+ },
+ "un-dia-normal.el-humo": {
+  "text": "el humo",
+  "voice": "carmen"
+ },
+ "un-dia-normal.el-fantasma": {
+  "text": "el fantasma",
+  "voice": "carmen"
+ },
+ "un-dia-normal.el-timbre": {
+  "text": "el timbre",
+  "voice": "lucia"
+ },
+ "un-dia-normal.dialog-1": {
+  "text": "¡Hola, pasa! Esta habitación es la tuya.",
+  "voice": "javier"
+ },
+ "un-dia-normal.dialog-2": {
+  "text": "¡Qué bien! ¿Y cuál es la tuya?",
+  "voice": "lucia"
+ },
+ "un-dia-normal.dialog-3": {
+  "text": "La pequeña, al lado de la cocina. ¿A qué hora te levantas?",
+  "voice": "javier"
+ },
+ "un-dia-normal.dialog-4": {
+  "text": "Todos los días a las siete.",
+  "voice": "lucia"
+ },
+ "un-dia-normal.dialog-5": {
+  "text": "¿A las siete? Yo duermo hasta las diez.",
+  "voice": "javier"
+ },
+ "un-dia-normal.dialog-6": {
+  "text": "¿Y a qué hora empiezas a trabajar?",
+  "voice": "lucia"
+ },
+ "un-dia-normal.dialog-7": {
+  "text": "Después de comer. Y antes de comer tomo tres cafés.",
+  "voice": "javier"
+ },
+ "un-dia-normal.dialog-8": {
+  "text": "¿Quién limpia el piso?",
+  "voice": "lucia"
+ },
+ "un-dia-normal.dialog-9": {
+  "text": "Buena pregunta. Hay un plan en la nevera.",
+  "voice": "javier"
+ },
+ "un-dia-normal.dialog-10": {
+  "text": "Javier, aquí solo está mi nombre.",
+  "voice": "lucia"
+ },
+ "un-dia-normal.dialog-11": {
+  "text": "¿De verdad? Entonces ya está todo perfecto.",
+  "voice": "javier"
+ },
+ "un-dia-normal.story-1": {
+  "text": "Todas las noches Carmen lee antes de dormir.",
+  "voice": "carmen"
+ },
+ "un-dia-normal.story-2": {
+  "text": "Hoy la luz se ha apagado en todo el piso.",
+  "voice": "carmen"
+ },
+ "un-dia-normal.story-3": {
+  "text": "¡Lucía! ¿Has apagado la luz?",
+  "voice": "carmen"
+ },
+ "un-dia-normal.story-4": {
+  "text": "No, abuela. Toda la calle está oscura.",
+  "voice": "lucia"
+ },
+ "un-dia-normal.story-5": {
+  "text": "Los vecinos salen a la escalera con sus móviles.",
+  "voice": "carmen"
+ },
+ "un-dia-normal.story-6": {
+  "text": "Una señora trae pan y un señor empieza a cantar.",
+  "voice": "carmen"
+ },
+ "un-dia-normal.story-7": {
+  "text": "A las once vuelve la luz, pero nadie vuelve a casa.",
+  "voice": "carmen"
+ },
+ "un-dia-normal.story-8": {
+  "text": "Por favor, ¿podéis apagar la luz otra vez?",
+  "voice": "carmen"
+ },
+ "un-dia-normal.listening-1": {
+  "text": "¡Hola! Vivo en un piso pequeño con un amigo mío.",
+  "voice": "mateo"
+ },
+ "un-dia-normal.listening-2": {
+  "text": "Me levanto cada día a las seis y me ducho.",
+  "voice": "mateo"
+ },
+ "un-dia-normal.listening-3": {
+  "text": "Antes de salir tomo un café y leo el periódico.",
+  "voice": "mateo"
+ },
+ "un-dia-normal.listening-4": {
+  "text": "Empiezo a trabajar a las ocho y vuelvo a las cinco.",
+  "voice": "mateo"
+ },
+ "un-dia-normal.listening-5": {
+  "text": "El ascensor no funciona, y vivimos en el quinto piso.",
+  "voice": "mateo"
+ },
+ "un-dia-normal.listening-6": {
+  "text": "A veces juego al fútbol con los vecinos.",
+  "voice": "mateo"
+ },
+ "un-dia-normal.listening-7": {
+  "text": "Me acuesto a las once y duermo muy bien.",
+  "voice": "mateo"
+ },
+ "un-dia-normal.reading-1": {
+  "text": "Lucía vive este mes en una casa vieja y blanca.",
+  "voice": "javier"
+ },
+ "un-dia-normal.reading-2": {
+  "text": "Desde el balcón se ven un convento y el volcán.",
+  "voice": "javier"
+ },
+ "un-dia-normal.reading-3": {
+  "text": "En la pared hay un dibujo de un hombre triste.",
+  "voice": "javier"
+ },
+ "un-dia-normal.reading-4": {
+  "text": "Todas las noches, a las doce, alguien toca el timbre.",
+  "voice": "javier"
+ },
+ "un-dia-normal.reading-5": {
+  "text": "Lucía abre la puerta, pero no hay nadie.",
+  "voice": "javier"
+ },
+ "un-dia-normal.reading-6": {
+  "text": "Mateo, ¡hay un fantasma! Es como humo blanco.",
+  "voice": "lucia"
+ },
+ "un-dia-normal.reading-7": {
+  "text": "Hoy Mateo se ha quedado con ella hasta las doce.",
+  "voice": "javier"
+ },
+ "un-dia-normal.reading-8": {
+  "text": "El timbre vuelve a sonar. Mateo mira debajo de la alfombra.",
+  "voice": "javier"
+ },
+ "un-dia-normal.reading-9": {
+  "text": "Allí está el cable, y el gato duerme encima.",
+  "voice": "javier"
+ },
+ "un-dia-normal.reading-10": {
+  "text": "Tu fantasma tiene cuatro patas. No es humo, ¡es pelo!",
+  "voice": "mateo"
+ },
+ "un-dia-normal.tell-1": {
+  "text": "Todos los días me levanto tarde y tomo dos cafés.",
+  "voice": "javier"
+ },
+ "un-dia-normal.tell-2": {
+  "text": "Después de comer empiezo a trabajar y vuelvo a casa a las nueve.",
+  "voice": "javier"
+ },
+ "un-dia-normal.tell-3": {
+  "text": "Antes de dormir leo un poco o hablo con mi hermano.",
+  "voice": "javier"
+ },
+ "el-trabajo.saber": {
+  "text": "saber",
+  "voice": "javier"
+ },
+ "el-trabajo.conocer": {
+  "text": "conocer",
+  "voice": "mateo"
+ },
+ "el-trabajo.el-jefe": {
+  "text": "el jefe",
+  "voice": "lucia"
+ },
+ "el-trabajo.la-empresa": {
+  "text": "la empresa",
+  "voice": "javier"
+ },
+ "el-trabajo.el-companero": {
+  "text": "el compañero",
+  "voice": "lucia"
+ },
+ "el-trabajo.s01": {
+  "text": "No sé dónde está la oficina.",
+  "voice": "lucia"
+ },
+ "el-trabajo.s02": {
+  "text": "¿Conoces al jefe de Lucía?",
+  "voice": "javier"
+ },
+ "el-trabajo.s03": {
+  "text": "Mis compañeros saben inglés.",
+  "voice": "carmen"
+ },
+ "el-trabajo.s04": {
+  "text": "Conozco bien esta empresa.",
+  "voice": "mateo"
+ },
+ "el-trabajo.s05": {
+  "text": "Mateo no sabe nadar.",
+  "voice": "lucia"
+ },
+ "el-trabajo.s06": {
+  "text": "El jefe acaba de salir.",
+  "voice": "javier"
+ },
+ "el-trabajo.la-reunion": {
+  "text": "la reunión",
+  "voice": "lucia"
+ },
+ "el-trabajo.el-ordenador": {
+  "text": "el ordenador",
+  "voice": "carmen"
+ },
+ "el-trabajo.la-oficina": {
+  "text": "la oficina",
+  "voice": "mateo"
+ },
+ "el-trabajo.el-correo": {
+  "text": "el correo",
+  "voice": "lucia"
+ },
+ "el-trabajo.el-cliente": {
+  "text": "el cliente",
+  "voice": "lucia"
+ },
+ "el-trabajo.s07": {
+  "text": "La mujer que está hablando es mi jefa.",
+  "voice": "carmen"
+ },
+ "el-trabajo.s08": {
+  "text": "Busco el correo que has escrito.",
+  "voice": "mateo"
+ },
+ "el-trabajo.s09": {
+  "text": "El ordenador que tengo es muy viejo.",
+  "voice": "lucia"
+ },
+ "el-trabajo.s10": {
+  "text": "Esta es la oficina donde trabajo.",
+  "voice": "carmen"
+ },
+ "el-trabajo.s11": {
+  "text": "La reunión empieza a las diez.",
+  "voice": "mateo"
+ },
+ "el-trabajo.s12": {
+  "text": "¿Conoces al cliente que ha llamado?",
+  "voice": "lucia"
+ },
+ "el-trabajo.aunque": {
+  "text": "aunque",
+  "voice": "mateo"
+ },
+ "el-trabajo.asi-que": {
+  "text": "así que",
+  "voice": "mateo"
+ },
+ "el-trabajo.ocupado": {
+  "text": "ocupado",
+  "voice": "javier"
+ },
+ "el-trabajo.el-horario": {
+  "text": "el horario",
+  "voice": "lucia"
+ },
+ "el-trabajo.ganar": {
+  "text": "ganar",
+  "voice": "javier"
+ },
+ "el-trabajo.s13": {
+  "text": "No puedo ir porque tengo que trabajar.",
+  "voice": "javier"
+ },
+ "el-trabajo.s14": {
+  "text": "Estoy enfermo, así que me quedo en casa.",
+  "voice": "carmen"
+ },
+ "el-trabajo.s15": {
+  "text": "Lucía trabaja mucho, aunque gana poco.",
+  "voice": "mateo"
+ },
+ "el-trabajo.s16": {
+  "text": "El jefe está muy ocupado hoy.",
+  "voice": "lucia"
+ },
+ "el-trabajo.s17": {
+  "text": "Me gusta mi horario, porque salgo a las tres.",
+  "voice": "javier"
+ },
+ "el-trabajo.s18": {
+  "text": "¿Por qué has llegado tan tarde?",
+  "voice": "carmen"
+ },
+ "el-trabajo.enviar": {
+  "text": "enviar",
+  "voice": "javier"
+ },
+ "el-trabajo.el-documento": {
+  "text": "el documento",
+  "voice": "carmen"
+ },
+ "el-trabajo.prestar": {
+  "text": "prestar",
+  "voice": "javier"
+ },
+ "el-trabajo.devolver": {
+  "text": "devolver",
+  "voice": "javier"
+ },
+ "el-trabajo.el-boligrafo": {
+  "text": "el bolígrafo",
+  "voice": "mateo"
+ },
+ "el-trabajo.s19": {
+  "text": "¿El documento? Te lo envío hoy.",
+  "voice": "mateo"
+ },
+ "el-trabajo.s20": {
+  "text": "¿Me prestas un bolígrafo?",
+  "voice": "javier"
+ },
+ "el-trabajo.s21": {
+  "text": "¿La llave? Ya se la he devuelto a Carmen.",
+  "voice": "carmen"
+ },
+ "el-trabajo.s22": {
+  "text": "Javier me ha enviado las fotos.",
+  "voice": "mateo"
+ },
+ "el-trabajo.s23": {
+  "text": "¿Tus gafas? Mateo te las trae mañana.",
+  "voice": "lucia"
+ },
+ "el-trabajo.s24": {
+  "text": "¿El informe? Se lo doy al jefe.",
+  "voice": "javier"
+ },
+ "el-trabajo.quedar": {
+  "text": "quedar",
+  "voice": "lucia"
+ },
+ "el-trabajo.la-cita": {
+  "text": "la cita",
+  "voice": "mateo"
+ },
+ "el-trabajo.puntual": {
+  "text": "puntual",
+  "voice": "javier"
+ },
+ "el-trabajo.la-agenda": {
+  "text": "la agenda",
+  "voice": "lucia"
+ },
+ "el-trabajo.el-retraso": {
+  "text": "el retraso",
+  "voice": "carmen"
+ },
+ "el-trabajo.s25": {
+  "text": "He quedado con Lucía a las ocho.",
+  "voice": "carmen"
+ },
+ "el-trabajo.s26": {
+  "text": "Quedan dos sillas libres.",
+  "voice": "mateo"
+ },
+ "el-trabajo.s27": {
+  "text": "¿Quedamos después de la reunión?",
+  "voice": "lucia"
+ },
+ "el-trabajo.s28": {
+  "text": "Tengo una cita el viernes a las once.",
+  "voice": "javier"
+ },
+ "el-trabajo.s29": {
+  "text": "Mateo nunca es puntual.",
+  "voice": "carmen"
+ },
+ "el-trabajo.s30": {
+  "text": "El tren tiene un retraso de una hora.",
+  "voice": "lucia"
+ },
+ "el-trabajo.la-corbata": {
+  "text": "la corbata",
+  "voice": "carmen"
+ },
+ "el-trabajo.el-pasaporte": {
+  "text": "el pasaporte",
+  "voice": "mateo"
+ },
+ "el-trabajo.el-turista": {
+  "text": "el turista",
+  "voice": "carmen"
+ },
+ "el-trabajo.la-llama": {
+  "text": "la llama",
+  "voice": "javier"
+ },
+ "el-trabajo.el-traje": {
+  "text": "el traje",
+  "voice": "lucia"
+ },
+ "el-trabajo.el-folleto": {
+  "text": "el folleto",
+  "voice": "javier"
+ },
+ "el-trabajo.peligroso": {
+  "text": "peligroso",
+  "voice": "carmen"
+ },
+ "el-trabajo.el-sueldo": {
+  "text": "el sueldo",
+  "voice": "carmen"
+ },
+ "el-trabajo.el-grupo": {
+  "text": "el grupo",
+  "voice": "mateo"
+ },
+ "el-trabajo.seguir": {
+  "text": "seguir",
+  "voice": "javier"
+ },
+ "el-trabajo.dialog-1": {
+  "text": "¡Hola! Estoy muy ocupada. ¿Es importante?",
+  "voice": "lucia"
+ },
+ "el-trabajo.dialog-2": {
+  "text": "No, solo quiero quedar contigo.",
+  "voice": "mateo"
+ },
+ "el-trabajo.dialog-3": {
+  "text": "Vale. Hoy no puedo, porque tengo una reunión.",
+  "voice": "lucia"
+ },
+ "el-trabajo.dialog-4": {
+  "text": "¿Y mañana? ¿Queda tiempo en tu agenda?",
+  "voice": "mateo"
+ },
+ "el-trabajo.dialog-5": {
+  "text": "Mañana viene el jefe. ¿Lo conoces?",
+  "voice": "lucia"
+ },
+ "el-trabajo.dialog-6": {
+  "text": "No, pero sé cómo se llama.",
+  "voice": "mateo"
+ },
+ "el-trabajo.dialog-7": {
+  "text": "Quiere el documento que he escrito, y no está listo.",
+  "voice": "lucia"
+ },
+ "el-trabajo.dialog-8": {
+  "text": "Te ayudo, así que mañana se lo das.",
+  "voice": "mateo"
+ },
+ "el-trabajo.dialog-9": {
+  "text": "¡Eres un sol! Entonces, ¿quedamos el viernes a las siete?",
+  "voice": "lucia"
+ },
+ "el-trabajo.dialog-10": {
+  "text": "Perfecto. ¿En la plaza que tiene la fuente?",
+  "voice": "mateo"
+ },
+ "el-trabajo.dialog-11": {
+  "text": "Sí. ¡Y esta vez, puntual, por favor!",
+  "voice": "lucia"
+ },
+ "el-trabajo.story-1": {
+  "text": "Lucía trabaja en un museo que está en el centro de Cusco.",
+  "voice": "carmen"
+ },
+ "el-trabajo.story-2": {
+  "text": "Hoy es la primera en llegar, pero la puerta está cerrada.",
+  "voice": "carmen"
+ },
+ "el-trabajo.story-3": {
+  "text": "¿Quién tiene la llave?",
+  "voice": "lucia"
+ },
+ "el-trabajo.story-4": {
+  "text": "Un compañero dice que se la ha dado al jefe.",
+  "voice": "carmen"
+ },
+ "el-trabajo.story-5": {
+  "text": "El jefe dice que se la ha prestado a Lucía.",
+  "voice": "carmen"
+ },
+ "el-trabajo.story-6": {
+  "text": "¿A mí? ¡Imposible!",
+  "voice": "lucia"
+ },
+ "el-trabajo.story-7": {
+  "text": "Llueve, y diez clientes esperan en la calle.",
+  "voice": "carmen"
+ },
+ "el-trabajo.story-8": {
+  "text": "Lucía busca un pañuelo en su chaqueta y encuentra algo frío.",
+  "voice": "carmen"
+ },
+ "el-trabajo.story-9": {
+  "text": "Buenos días a todos. El museo está abierto.",
+  "voice": "lucia"
+ },
+ "el-trabajo.listening-1": {
+  "text": "Buenos días. Soy el jefe del museo.",
+  "voice": "javier"
+ },
+ "el-trabajo.listening-2": {
+  "text": "Mi avión tiene retraso, así que llego por la tarde.",
+  "voice": "javier"
+ },
+ "el-trabajo.listening-3": {
+  "text": "La reunión empieza a las cuatro, no a las once.",
+  "voice": "javier"
+ },
+ "el-trabajo.listening-4": {
+  "text": "El documento que necesitas está en mi ordenador.",
+  "voice": "javier"
+ },
+ "el-trabajo.listening-5": {
+  "text": "Lucía sabe abrirlo y te lo puede enviar.",
+  "voice": "javier"
+ },
+ "el-trabajo.listening-6": {
+  "text": "También viene una clienta que conoce a mi mujer.",
+  "voice": "javier"
+ },
+ "el-trabajo.listening-7": {
+  "text": "Se llama Ana Torres y siempre es muy puntual.",
+  "voice": "javier"
+ },
+ "el-trabajo.reading-1": {
+  "text": "Javier ha encontrado un trabajo en Cusco.",
+  "voice": "lucia"
+ },
+ "el-trabajo.reading-2": {
+  "text": "Es guía para turistas, aunque no conoce la ciudad.",
+  "voice": "lucia"
+ },
+ "el-trabajo.reading-3": {
+  "text": "El sueldo es bajo, pero le dan un traje y una corbata.",
+  "voice": "lucia"
+ },
+ "el-trabajo.reading-4": {
+  "text": "Hoy va con un grupo de diez personas y lleva un folleto.",
+  "voice": "lucia"
+ },
+ "el-trabajo.reading-5": {
+  "text": "En una calle hay una llama que no quiere moverse.",
+  "voice": "lucia"
+ },
+ "el-trabajo.reading-6": {
+  "text": "No es peligrosa. Solo quiere mi folleto.",
+  "voice": "javier"
+ },
+ "el-trabajo.reading-7": {
+  "text": "La llama se come el folleto y después un pasaporte.",
+  "voice": "lucia"
+ },
+ "el-trabajo.reading-8": {
+  "text": "Ahora la llama camina y el grupo la sigue.",
+  "voice": "lucia"
+ },
+ "el-trabajo.reading-9": {
+  "text": "¡Muy bien! Ella sí conoce la ciudad.",
+  "voice": "javier"
+ },
+ "el-trabajo.tell-1": {
+  "text": "Trabajo en un museo que está en el centro.",
+  "voice": "lucia"
+ },
+ "el-trabajo.tell-2": {
+  "text": "Me gusta mi trabajo, porque conozco a mucha gente.",
+  "voice": "lucia"
+ },
+ "el-trabajo.tell-3": {
+  "text": "Aunque a veces tengo demasiadas reuniones, mis compañeros son muy simpáticos.",
+  "voice": "lucia"
+ },
+ "la-salud.doler": {
+  "text": "doler",
+  "voice": "carmen"
+ },
+ "la-salud.la-cabeza": {
+  "text": "la cabeza",
+  "voice": "lucia"
+ },
+ "la-salud.el-estomago": {
+  "text": "el estómago",
+  "voice": "mateo"
+ },
+ "la-salud.la-garganta": {
+  "text": "la garganta",
+  "voice": "javier"
+ },
+ "la-salud.la-espalda": {
+  "text": "la espalda",
+  "voice": "carmen"
+ },
+ "la-salud.s01": {
+  "text": "Me duele la cabeza.",
+  "voice": "lucia"
+ },
+ "la-salud.s02": {
+  "text": "Me duelen los pies.",
+  "voice": "javier"
+ },
+ "la-salud.s03": {
+  "text": "A Carmen le duele la espalda.",
+  "voice": "carmen"
+ },
+ "la-salud.s04": {
+  "text": "¿Te duele la garganta?",
+  "voice": "mateo"
+ },
+ "la-salud.s05": {
+  "text": "He comido demasiado y me duele el estómago.",
+  "voice": "lucia"
+ },
+ "la-salud.s06": {
+  "text": "¿Qué te pasa?",
+  "voice": "javier"
+ },
+ "la-salud.la-farmacia": {
+  "text": "la farmacia",
+  "voice": "lucia"
+ },
+ "la-salud.la-pastilla": {
+  "text": "la pastilla",
+  "voice": "carmen"
+ },
+ "la-salud.respirar": {
+  "text": "respirar",
+  "voice": "carmen"
+ },
+ "la-salud.la-pausa": {
+  "text": "la pausa",
+  "voice": "carmen"
+ },
+ "la-salud.la-altura": {
+  "text": "la altura",
+  "voice": "mateo"
+ },
+ "la-salud.s07": {
+  "text": "¡Haz una pausa!",
+  "voice": "carmen"
+ },
+ "la-salud.s08": {
+  "text": "Ven conmigo a la farmacia.",
+  "voice": "mateo"
+ },
+ "la-salud.s09": {
+  "text": "¡Ten cuidado con la altura!",
+  "voice": "lucia"
+ },
+ "la-salud.s10": {
+  "text": "Di dónde te duele.",
+  "voice": "carmen"
+ },
+ "la-salud.s11": {
+  "text": "Respira despacio, por favor.",
+  "voice": "mateo"
+ },
+ "la-salud.s12": {
+  "text": "Esta pastilla se toma con agua.",
+  "voice": "lucia"
+ },
+ "la-salud.sentarse": {
+  "text": "sentarse",
+  "voice": "mateo"
+ },
+ "la-salud.relajarse": {
+  "text": "relajarse",
+  "voice": "javier"
+ },
+ "la-salud.el-te": {
+  "text": "el té",
+  "voice": "mateo"
+ },
+ "la-salud.el-seguro": {
+  "text": "el seguro",
+  "voice": "mateo"
+ },
+ "la-salud.el-hombro": {
+  "text": "el hombro",
+  "voice": "mateo"
+ },
+ "la-salud.s13": {
+  "text": "Siéntate, por favor.",
+  "voice": "javier"
+ },
+ "la-salud.s14": {
+  "text": "¿La pastilla? Tómala después de comer.",
+  "voice": "carmen"
+ },
+ "la-salud.s15": {
+  "text": "Llámame si necesitas algo.",
+  "voice": "mateo"
+ },
+ "la-salud.s16": {
+  "text": "Quédate en la cama hasta mañana.",
+  "voice": "lucia"
+ },
+ "la-salud.s17": {
+  "text": "Me duele el hombro desde ayer.",
+  "voice": "javier"
+ },
+ "la-salud.s18": {
+  "text": "Bebe este té y relájate.",
+  "voice": "carmen"
+ },
+ "la-salud.el-medico": {
+  "text": "el médico",
+  "voice": "mateo"
+ },
+ "la-salud.sano": {
+  "text": "sano",
+  "voice": "mateo"
+ },
+ "la-salud.peor": {
+  "text": "peor",
+  "voice": "lucia"
+ },
+ "la-salud.malo": {
+  "text": "malo",
+  "voice": "mateo"
+ },
+ "la-salud.la-rodilla": {
+  "text": "la rodilla",
+  "voice": "mateo"
+ },
+ "la-salud.s19": {
+  "text": "Hoy me siento mejor.",
+  "voice": "mateo"
+ },
+ "la-salud.s20": {
+  "text": "Conozco a un buen médico.",
+  "voice": "javier"
+ },
+ "la-salud.s21": {
+  "text": "La rodilla está peor que ayer.",
+  "voice": "carmen"
+ },
+ "la-salud.s22": {
+  "text": "He dormido muy bien.",
+  "voice": "mateo"
+ },
+ "la-salud.s23": {
+  "text": "La fruta es buena para el estómago.",
+  "voice": "lucia"
+ },
+ "la-salud.s24": {
+  "text": "Todos mis hijos están sanos.",
+  "voice": "javier"
+ },
+ "la-salud.la-fiebre": {
+  "text": "la fiebre",
+  "voice": "mateo"
+ },
+ "la-salud.la-tos": {
+  "text": "la tos",
+  "voice": "lucia"
+ },
+ "la-salud.resfriado": {
+  "text": "resfriado",
+  "voice": "mateo"
+ },
+ "la-salud.el-dentista": {
+  "text": "el dentista",
+  "voice": "lucia"
+ },
+ "la-salud.el-dolor": {
+  "text": "el dolor",
+  "voice": "carmen"
+ },
+ "la-salud.s25": {
+  "text": "Tengo tos desde el lunes.",
+  "voice": "carmen"
+ },
+ "la-salud.s26": {
+  "text": "Lucía tiene fiebre desde hace tres días.",
+  "voice": "mateo"
+ },
+ "la-salud.s27": {
+  "text": "¿Desde cuándo tienes este dolor?",
+  "voice": "lucia"
+ },
+ "la-salud.s28": {
+  "text": "Mateo está resfriado otra vez.",
+  "voice": "javier"
+ },
+ "la-salud.s29": {
+  "text": "Tengo que ir al dentista.",
+  "voice": "carmen"
+ },
+ "la-salud.s30": {
+  "text": "Hace una semana fui al médico.",
+  "voice": "lucia"
+ },
+ "la-salud.la-isla": {
+  "text": "la isla",
+  "voice": "mateo"
+ },
+ "la-salud.la-cana": {
+  "text": "la caña",
+  "voice": "javier"
+ },
+ "la-salud.el-hospital": {
+  "text": "el hospital",
+  "voice": "lucia"
+ },
+ "la-salud.la-enfermera": {
+  "text": "la enfermera",
+  "voice": "javier"
+ },
+ "la-salud.la-venda": {
+  "text": "la venda",
+  "voice": "lucia"
+ },
+ "la-salud.la-barca": {
+  "text": "la barca",
+  "voice": "javier"
+ },
+ "la-salud.flotar": {
+  "text": "flotar",
+  "voice": "lucia"
+ },
+ "la-salud.profundo": {
+  "text": "profundo",
+  "voice": "javier"
+ },
+ "la-salud.caerse": {
+  "text": "caerse",
+  "voice": "javier"
+ },
+ "la-salud.la-rana": {
+  "text": "la rana",
+  "voice": "carmen"
+ },
+ "la-salud.dialog-1": {
+  "text": "¡Ay! Me siento muy mal.",
+  "voice": "carmen"
+ },
+ "la-salud.dialog-2": {
+  "text": "¿Qué te duele, Carmen?",
+  "voice": "lucia"
+ },
+ "la-salud.dialog-3": {
+  "text": "La cabeza. Y no puedo respirar bien.",
+  "voice": "carmen"
+ },
+ "la-salud.dialog-4": {
+  "text": "¿Desde cuándo?",
+  "voice": "lucia"
+ },
+ "la-salud.dialog-5": {
+  "text": "Desde esta mañana. Pero no necesito un médico.",
+  "voice": "carmen"
+ },
+ "la-salud.dialog-6": {
+  "text": "Es la altura. Siéntate y bebe agua.",
+  "voice": "lucia"
+ },
+ "la-salud.dialog-7": {
+  "text": "Cariño, llevo una hora sentada.",
+  "voice": "carmen"
+ },
+ "la-salud.dialog-8": {
+  "text": "Entonces toma este té. Es bueno para el dolor.",
+  "voice": "lucia"
+ },
+ "la-salud.dialog-9": {
+  "text": "Mmm. Ya estoy un poco mejor.",
+  "voice": "carmen"
+ },
+ "la-salud.dialog-10": {
+  "text": "¡Qué bien! Quédate aquí con Javier.",
+  "voice": "lucia"
+ },
+ "la-salud.dialog-11": {
+  "text": "¿Con Javier? ¡Entonces me vuelve a doler la cabeza!",
+  "voice": "carmen"
+ },
+ "la-salud.story-1": {
+  "text": "Javier está en la cama y dice que está muy enfermo.",
+  "voice": "carmen"
+ },
+ "la-salud.story-2": {
+  "text": "Me duele todo: la cabeza, la espalda, los pies y el pelo.",
+  "voice": "javier"
+ },
+ "la-salud.story-3": {
+  "text": "¿El pelo? Javier, ve al médico.",
+  "voice": "lucia"
+ },
+ "la-salud.story-4": {
+  "text": "El médico le mira la garganta y los ojos.",
+  "voice": "carmen"
+ },
+ "la-salud.story-5": {
+  "text": "Respira. Muy bien. ¿Desde cuándo te duele?",
+  "voice": "mateo"
+ },
+ "la-salud.story-6": {
+  "text": "Desde hace una hora. Hoy tenemos que subir una montaña.",
+  "voice": "javier"
+ },
+ "la-salud.story-7": {
+  "text": "Ah, ya entiendo. Tengo el remedio perfecto.",
+  "voice": "mateo"
+ },
+ "la-salud.story-8": {
+  "text": "El médico escribe algo y Javier lo lee: subir una montaña.",
+  "voice": "carmen"
+ },
+ "la-salud.listening-1": {
+  "text": "Buenos días, doctor. Soy Lucía Moreno.",
+  "voice": "lucia"
+ },
+ "la-salud.listening-2": {
+  "text": "Tengo fiebre desde hace dos días y mucha tos.",
+  "voice": "lucia"
+ },
+ "la-salud.listening-3": {
+  "text": "También me duele la garganta, sobre todo por la noche.",
+  "voice": "lucia"
+ },
+ "la-salud.listening-4": {
+  "text": "He tomado una pastilla, pero no estoy mejor.",
+  "voice": "lucia"
+ },
+ "la-salud.listening-5": {
+  "text": "Hoy no puedo ir, porque estoy muy cansada.",
+  "voice": "lucia"
+ },
+ "la-salud.listening-6": {
+  "text": "¿Tiene una cita libre mañana antes de las doce?",
+  "voice": "lucia"
+ },
+ "la-salud.listening-7": {
+  "text": "Mi número es el seis, uno, dos, cuatro, cero, tres.",
+  "voice": "lucia"
+ },
+ "la-salud.reading-1": {
+  "text": "En el lago Titicaca hay islas de caña que flotan.",
+  "voice": "lucia"
+ },
+ "la-salud.reading-2": {
+  "text": "Mateo está allí desde hace dos días.",
+  "voice": "lucia"
+ },
+ "la-salud.reading-3": {
+  "text": "Esta mañana ha visto una rana muy grande.",
+  "voice": "lucia"
+ },
+ "la-salud.reading-4": {
+  "text": "La ha seguido y se ha caído al agua.",
+  "voice": "lucia"
+ },
+ "la-salud.reading-5": {
+  "text": "¡Ayuda! ¡No sé nadar!",
+  "voice": "mateo"
+ },
+ "la-salud.reading-6": {
+  "text": "Una mujer llega en una barca y se ríe.",
+  "voice": "lucia"
+ },
+ "la-salud.reading-7": {
+  "text": "Es enfermera y trabaja en el hospital de la ciudad.",
+  "voice": "lucia"
+ },
+ "la-salud.reading-8": {
+  "text": "Le pone una venda en la rodilla y le da un té.",
+  "voice": "lucia"
+ },
+ "la-salud.reading-9": {
+  "text": "Levántate, Mateo. Aquí el agua no es profunda.",
+  "voice": "lucia"
+ },
+ "la-salud.tell-1": {
+  "text": "Buenos días, doctor. Me duelen la rodilla y la espalda.",
+  "voice": "carmen"
+ },
+ "la-salud.tell-2": {
+  "text": "Me duelen desde hace una semana, y por la noche estoy peor.",
+  "voice": "carmen"
+ },
+ "la-salud.tell-3": {
+  "text": "He tomado té y he dormido mucho, pero todavía no estoy bien.",
+  "voice": "carmen"
+ },
+ "el-viaje.perderse": {
+  "text": "perderse",
+  "voice": "lucia"
+ },
+ "el-viaje.venir": {
+  "text": "venir",
+  "voice": "carmen"
+ },
+ "el-viaje.la-montana": {
+  "text": "la montaña",
+  "voice": "carmen"
+ },
+ "el-viaje.el-equipaje": {
+  "text": "el equipaje",
+  "voice": "lucia"
+ },
+ "el-viaje.de-repente": {
+  "text": "de repente",
+  "voice": "javier"
+ },
+ "el-viaje.s01": {
+  "text": "Ayer tuve mucha suerte.",
+  "voice": "carmen"
+ },
+ "el-viaje.s02": {
+  "text": "Mateo no pudo dormir.",
+  "voice": "mateo"
+ },
+ "el-viaje.s03": {
+  "text": "¿Qué dijo el guía?",
+  "voice": "lucia"
+ },
+ "el-viaje.s04": {
+  "text": "De repente vino un perro.",
+  "voice": "javier"
+ },
+ "el-viaje.s05": {
+  "text": "Nos perdimos en la montaña.",
+  "voice": "carmen"
+ },
+ "el-viaje.s06": {
+  "text": "Pusieron el equipaje en el tren.",
+  "voice": "mateo"
+ },
+ "el-viaje.caminar": {
+  "text": "caminar",
+  "voice": "mateo"
+ },
+ "el-viaje.el-ano-pasado": {
+  "text": "el año pasado",
+  "voice": "javier"
+ },
+ "el-viaje.una-vez": {
+  "text": "una vez",
+  "voice": "lucia"
+ },
+ "el-viaje.el-tren": {
+  "text": "el tren",
+  "voice": "mateo"
+ },
+ "el-viaje.quejarse": {
+  "text": "quejarse",
+  "voice": "carmen"
+ },
+ "el-viaje.s07": {
+  "text": "Hoy hemos caminado cinco horas.",
+  "voice": "lucia"
+ },
+ "el-viaje.s08": {
+  "text": "Ayer caminamos hasta el lago.",
+  "voice": "javier"
+ },
+ "el-viaje.s09": {
+  "text": "¿Has estado alguna vez en Perú?",
+  "voice": "carmen"
+ },
+ "el-viaje.s10": {
+  "text": "El año pasado fui a Lima en avión.",
+  "voice": "lucia"
+ },
+ "el-viaje.s11": {
+  "text": "El tren salió con retraso.",
+  "voice": "javier"
+ },
+ "el-viaje.s12": {
+  "text": "Carmen no se ha quejado nunca.",
+  "voice": "carmen"
+ },
+ "el-viaje.alto": {
+  "text": "alto",
+  "voice": "lucia"
+ },
+ "el-viaje.la-vista": {
+  "text": "la vista",
+  "voice": "mateo"
+ },
+ "el-viaje.el-pueblo": {
+  "text": "el pueblo",
+  "voice": "javier"
+ },
+ "el-viaje.el-camino": {
+  "text": "el camino",
+  "voice": "mateo"
+ },
+ "el-viaje.peruano": {
+  "text": "peruano",
+  "voice": "lucia"
+ },
+ "el-viaje.s13": {
+  "text": "Es la montaña más alta de Perú.",
+  "voice": "mateo"
+ },
+ "el-viaje.s14": {
+  "text": "Esta es la mejor vista del viaje.",
+  "voice": "lucia"
+ },
+ "el-viaje.s15": {
+  "text": "Tomamos el camino más corto.",
+  "voice": "javier"
+ },
+ "el-viaje.s16": {
+  "text": "El pueblo más bonito está cerca del lago.",
+  "voice": "carmen"
+ },
+ "el-viaje.s17": {
+  "text": "Fue el peor día de mi vida.",
+  "voice": "mateo"
+ },
+ "el-viaje.s18": {
+  "text": "La cocina peruana me gusta mucho.",
+  "voice": "lucia"
+ },
+ "el-viaje.rico": {
+  "text": "rico",
+  "voice": "javier"
+ },
+ "el-viaje.el-paisaje": {
+  "text": "el paisaje",
+  "voice": "javier"
+ },
+ "el-viaje.alquilar": {
+  "text": "alquilar",
+  "voice": "javier"
+ },
+ "el-viaje.la-bici": {
+  "text": "la bici",
+  "voice": "mateo"
+ },
+ "el-viaje.el-aeropuerto": {
+  "text": "el aeropuerto",
+  "voice": "carmen"
+ },
+ "el-viaje.s19": {
+  "text": "Carmen está cansadísima.",
+  "voice": "javier"
+ },
+ "el-viaje.s20": {
+  "text": "Este postre está riquísimo.",
+  "voice": "mateo"
+ },
+ "el-viaje.s21": {
+  "text": "El paisaje es bonitísimo.",
+  "voice": "lucia"
+ },
+ "el-viaje.s22": {
+  "text": "Hemos alquilado dos bicis.",
+  "voice": "javier"
+ },
+ "el-viaje.s23": {
+  "text": "El taxi al aeropuerto fue carísimo.",
+  "voice": "carmen"
+ },
+ "el-viaje.s24": {
+  "text": "Te lo he dicho muchísimas veces.",
+  "voice": "mateo"
+ },
+ "el-viaje.alguien": {
+  "text": "alguien",
+  "voice": "mateo"
+ },
+ "el-viaje.algo": {
+  "text": "algo",
+  "voice": "javier"
+ },
+ "el-viaje.la-idea": {
+  "text": "la idea",
+  "voice": "javier"
+ },
+ "el-viaje.el-recuerdo": {
+  "text": "el recuerdo",
+  "voice": "javier"
+ },
+ "el-viaje.la-frontera": {
+  "text": "la frontera",
+  "voice": "javier"
+ },
+ "el-viaje.s25": {
+  "text": "¿Tienes alguna idea?",
+  "voice": "lucia"
+ },
+ "el-viaje.s26": {
+  "text": "No tenemos ningún problema.",
+  "voice": "javier"
+ },
+ "el-viaje.s27": {
+  "text": "Alguien ha llamado a la puerta.",
+  "voice": "carmen"
+ },
+ "el-viaje.s28": {
+  "text": "Quiero comprar algo para mi madre.",
+  "voice": "mateo"
+ },
+ "el-viaje.s29": {
+  "text": "Estos recuerdos son de algunos amigos.",
+  "voice": "lucia"
+ },
+ "el-viaje.s30": {
+  "text": "Cruzamos la frontera a pie.",
+  "voice": "carmen"
+ },
+ "el-viaje.la-nube": {
+  "text": "la nube",
+  "voice": "lucia"
+ },
+ "el-viaje.el-muro": {
+  "text": "el muro",
+  "voice": "javier"
+ },
+ "el-viaje.antiguo": {
+  "text": "antiguo",
+  "voice": "javier"
+ },
+ "el-viaje.la-ladera": {
+  "text": "la ladera",
+  "voice": "mateo"
+ },
+ "el-viaje.el-templo": {
+  "text": "el templo",
+  "voice": "mateo"
+ },
+ "el-viaje.el-rey": {
+  "text": "el rey",
+  "voice": "carmen"
+ },
+ "el-viaje.esconder": {
+  "text": "esconder",
+  "voice": "mateo"
+ },
+ "el-viaje.el-arcoiris": {
+  "text": "el arcoíris",
+  "voice": "lucia"
+ },
+ "el-viaje.descubrir": {
+  "text": "descubrir",
+  "voice": "mateo"
+ },
+ "el-viaje.el-escalofrio": {
+  "text": "el escalofrío",
+  "voice": "javier"
+ },
+ "el-viaje.dialog-1": {
+  "text": "¿Qué tal en Machu Picchu? ¿Te ha gustado?",
+  "voice": "mateo"
+ },
+ "el-viaje.dialog-2": {
+  "text": "Sí, ha sido el mejor día del viaje.",
+  "voice": "lucia"
+ },
+ "el-viaje.dialog-3": {
+  "text": "¿A que la vista es increíble? ¿Has subido a la montaña?",
+  "voice": "mateo"
+ },
+ "el-viaje.dialog-4": {
+  "text": "No, hoy no hemos tenido tiempo.",
+  "voice": "lucia"
+ },
+ "el-viaje.dialog-5": {
+  "text": "Yo sí subí ayer. Y me perdí.",
+  "voice": "mateo"
+ },
+ "el-viaje.dialog-6": {
+  "text": "¿Y qué hiciste?",
+  "voice": "lucia"
+ },
+ "el-viaje.dialog-7": {
+  "text": "No vi a nadie. Pero de repente vino una llama.",
+  "voice": "mateo"
+ },
+ "el-viaje.dialog-8": {
+  "text": "¿Y tuviste miedo?",
+  "voice": "lucia"
+ },
+ "el-viaje.dialog-9": {
+  "text": "¡Muchísimo! Pero la seguí y llegué al hotel.",
+  "voice": "mateo"
+ },
+ "el-viaje.dialog-10": {
+  "text": "¡Qué suerte! ¿Hiciste alguna foto?",
+  "voice": "lucia"
+ },
+ "el-viaje.dialog-11": {
+  "text": "Solo una. Pero la llama se comió mi móvil.",
+  "voice": "mateo"
+ },
+ "el-viaje.story-1": {
+  "text": "El año pasado Carmen y Javier viajaron a Perú.",
+  "voice": "carmen"
+ },
+ "el-viaje.story-2": {
+  "text": "Un día quisieron ir a Machu Picchu en el primer tren.",
+  "voice": "carmen"
+ },
+ "el-viaje.story-3": {
+  "text": "Javier, el tren sale a las seis. ¡Sé puntual!",
+  "voice": "carmen"
+ },
+ "el-viaje.story-4": {
+  "text": "Carmen llegó a las cinco y media, pero Javier no vino.",
+  "voice": "carmen"
+ },
+ "el-viaje.story-5": {
+  "text": "El tren salió, y Carmen se quedó en la estación.",
+  "voice": "carmen"
+ },
+ "el-viaje.story-6": {
+  "text": "De repente alguien la llamó por teléfono.",
+  "voice": "carmen"
+ },
+ "el-viaje.story-7": {
+  "text": "Carmen, ¿dónde estás? ¡Yo estoy en el tren!",
+  "voice": "javier"
+ },
+ "el-viaje.story-8": {
+  "text": "¡Pero tú siempre llegas tarde!",
+  "voice": "carmen"
+ },
+ "el-viaje.story-9": {
+  "text": "Sí, pero hoy he tenido una idea buenísima: dormir en el tren.",
+  "voice": "javier"
+ },
+ "el-viaje.listening-1": {
+  "text": "¡Hola, cariño! Llegamos a Sevilla hace dos días.",
+  "voice": "carmen"
+ },
+ "el-viaje.listening-2": {
+  "text": "Perú me gustó muchísimo, sobre todo las montañas.",
+  "voice": "carmen"
+ },
+ "el-viaje.listening-3": {
+  "text": "El peor momento fue en el aeropuerto de Lima.",
+  "voice": "carmen"
+ },
+ "el-viaje.listening-4": {
+  "text": "Perdieron mi equipaje y tuve que esperar tres horas.",
+  "voice": "carmen"
+ },
+ "el-viaje.listening-5": {
+  "text": "Una chica muy simpática me ayudó y me trajo un té.",
+  "voice": "carmen"
+ },
+ "el-viaje.listening-6": {
+  "text": "Hoy ha llegado la maleta, pero no es la mía.",
+  "voice": "carmen"
+ },
+ "el-viaje.listening-7": {
+  "text": "Dentro hay ropa de hombre y una guitarra pequeñísima.",
+  "voice": "carmen"
+ },
+ "el-viaje.reading-1": {
+  "text": "Lucía llegó a Machu Picchu a las siete de la mañana.",
+  "voice": "carmen"
+ },
+ "el-viaje.reading-2": {
+  "text": "No pudo ver nada: solo nubes y un muro antiguo.",
+  "voice": "carmen"
+ },
+ "el-viaje.reading-3": {
+  "text": "El guía les contó la historia de un rey.",
+  "voice": "carmen"
+ },
+ "el-viaje.reading-4": {
+  "text": "El rey escondió algo en el templo, y nadie lo ha descubierto.",
+  "voice": "carmen"
+ },
+ "el-viaje.reading-5": {
+  "text": "De repente salió el sol, y las nubes se abrieron.",
+  "voice": "carmen"
+ },
+ "el-viaje.reading-6": {
+  "text": "Lucía vio las laderas verdes y un arcoíris.",
+  "voice": "carmen"
+ },
+ "el-viaje.reading-7": {
+  "text": "Sintió un escalofrío y no dijo nada.",
+  "voice": "carmen"
+ },
+ "el-viaje.reading-8": {
+  "text": "Ahora sé qué escondió el rey.",
+  "voice": "lucia"
+ },
+ "el-viaje.tell-1": {
+  "text": "El año pasado fui a Perú con mi nieta.",
+  "voice": "carmen"
+ },
+ "el-viaje.tell-2": {
+  "text": "Un día nos perdimos, pero alguien nos ayudó.",
+  "voice": "carmen"
+ },
+ "el-viaje.tell-3": {
+  "text": "La mejor vista fue la de Machu Picchu, y la comida, riquísima.",
+  "voice": "carmen"
+ },
+ "recuerdos.la-infancia": {
+  "text": "la infancia",
+  "voice": "lucia"
+ },
+ "recuerdos.la-escuela": {
+  "text": "la escuela",
+  "voice": "mateo"
+ },
+ "recuerdos.el-barrio": {
+  "text": "el barrio",
+  "voice": "carmen"
+ },
+ "recuerdos.contar": {
+  "text": "contar",
+  "voice": "lucia"
+ },
+ "recuerdos.recordar": {
+  "text": "recordar",
+  "voice": "mateo"
+ },
+ "recuerdos.s01": {
+  "text": "Carmen cantaba siempre en la cocina.",
+  "voice": "mateo"
+ },
+ "recuerdos.s02": {
+  "text": "Mi abuelo me contaba historias.",
+  "voice": "lucia"
+ },
+ "recuerdos.s03": {
+  "text": "Jugábamos en la calle.",
+  "voice": "javier"
+ },
+ "recuerdos.s04": {
+  "text": "¿Recuerdas tu escuela?",
+  "voice": "carmen"
+ },
+ "recuerdos.s05": {
+  "text": "Mis padres trabajaban todos los días.",
+  "voice": "mateo"
+ },
+ "recuerdos.s06": {
+  "text": "Recuerdo muy bien mi infancia.",
+  "voice": "lucia"
+ },
+ "recuerdos.la-carta": {
+  "text": "la carta",
+  "voice": "carmen"
+ },
+ "recuerdos.feliz": {
+  "text": "feliz",
+  "voice": "javier"
+ },
+ "recuerdos.pobre": {
+  "text": "pobre",
+  "voice": "javier"
+ },
+ "recuerdos.el-rio": {
+  "text": "el río",
+  "voice": "mateo"
+ },
+ "recuerdos.saludar": {
+  "text": "saludar",
+  "voice": "javier"
+ },
+ "recuerdos.s07": {
+  "text": "Vivíamos cerca del río.",
+  "voice": "javier"
+ },
+ "recuerdos.s08": {
+  "text": "Carmen tenía diez años.",
+  "voice": "carmen"
+ },
+ "recuerdos.s09": {
+  "text": "Una familia pobre, pero feliz, vivía aquí.",
+  "voice": "mateo"
+ },
+ "recuerdos.s10": {
+  "text": "Mi hermana escribía muchas cartas.",
+  "voice": "javier"
+ },
+ "recuerdos.s11": {
+  "text": "¿Dónde vivías antes?",
+  "voice": "carmen"
+ },
+ "recuerdos.s12": {
+  "text": "Los vecinos nos saludaban siempre.",
+  "voice": "mateo"
+ },
+ "recuerdos.timido": {
+  "text": "tímido",
+  "voice": "javier"
+ },
+ "recuerdos.travieso": {
+  "text": "travieso",
+  "voice": "lucia"
+ },
+ "recuerdos.el-maestro": {
+  "text": "el maestro",
+  "voice": "carmen"
+ },
+ "recuerdos.la-epoca": {
+  "text": "la época",
+  "voice": "mateo"
+ },
+ "recuerdos.delgado": {
+  "text": "delgado",
+  "voice": "mateo"
+ },
+ "recuerdos.s13": {
+  "text": "Javier era un niño muy travieso.",
+  "voice": "lucia"
+ },
+ "recuerdos.s14": {
+  "text": "Íbamos a la escuela a pie.",
+  "voice": "javier"
+ },
+ "recuerdos.s15": {
+  "text": "El maestro era alto y delgado.",
+  "voice": "carmen"
+ },
+ "recuerdos.s16": {
+  "text": "De niña, Lucía era tímida.",
+  "voice": "mateo"
+ },
+ "recuerdos.s17": {
+  "text": "Veía a mis primos cada verano.",
+  "voice": "lucia"
+ },
+ "recuerdos.s18": {
+  "text": "En esa época no teníamos coche.",
+  "voice": "javier"
+ },
+ "recuerdos.la-fabrica": {
+  "text": "la fábrica",
+  "voice": "javier"
+ },
+ "recuerdos.el-teatro": {
+  "text": "el teatro",
+  "voice": "carmen"
+ },
+ "recuerdos.la-radio": {
+  "text": "la radio",
+  "voice": "lucia"
+ },
+ "recuerdos.el-edificio": {
+  "text": "el edificio",
+  "voice": "javier"
+ },
+ "recuerdos.moderno": {
+  "text": "moderno",
+  "voice": "mateo"
+ },
+ "recuerdos.s19": {
+  "text": "Antes había un teatro aquí.",
+  "voice": "carmen"
+ },
+ "recuerdos.s20": {
+  "text": "Había muchos niños en el barrio.",
+  "voice": "lucia"
+ },
+ "recuerdos.s21": {
+  "text": "La fábrica estaba al lado del río.",
+  "voice": "javier"
+ },
+ "recuerdos.s22": {
+  "text": "Este edificio es más moderno que los otros.",
+  "voice": "carmen"
+ },
+ "recuerdos.s23": {
+  "text": "Por la noche escuchábamos la radio.",
+  "voice": "mateo"
+ },
+ "recuerdos.s24": {
+  "text": "No había nada en la nevera.",
+  "voice": "lucia"
+ },
+ "recuerdos.antes": {
+  "text": "antes",
+  "voice": "lucia"
+ },
+ "recuerdos.soler": {
+  "text": "soler",
+  "voice": "lucia"
+ },
+ "recuerdos.casi": {
+  "text": "casi",
+  "voice": "javier"
+ },
+ "recuerdos.la-costumbre": {
+  "text": "la costumbre",
+  "voice": "javier"
+ },
+ "recuerdos.el-abrazo": {
+  "text": "el abrazo",
+  "voice": "carmen"
+ },
+ "recuerdos.s25": {
+  "text": "Solíamos comer juntos los domingos.",
+  "voice": "javier"
+ },
+ "recuerdos.s26": {
+  "text": "Mateo suele cenar tarde.",
+  "voice": "carmen"
+ },
+ "recuerdos.s27": {
+  "text": "Antes fumaba, pero ya no.",
+  "voice": "mateo"
+ },
+ "recuerdos.s28": {
+  "text": "Casi nadie tenía teléfono.",
+  "voice": "lucia"
+ },
+ "recuerdos.s29": {
+  "text": "Es una costumbre muy antigua.",
+  "voice": "javier"
+ },
+ "recuerdos.s30": {
+  "text": "Mi abuela me daba un abrazo cada mañana.",
+  "voice": "mateo"
+ },
+ "recuerdos.la-esquina": {
+  "text": "la esquina",
+  "voice": "mateo"
+ },
+ "recuerdos.el-puerto": {
+  "text": "el puerto",
+  "voice": "carmen"
+ },
+ "recuerdos.el-marinero": {
+  "text": "el marinero",
+  "voice": "lucia"
+ },
+ "recuerdos.el-bandoneon": {
+  "text": "el bandoneón",
+  "voice": "mateo"
+ },
+ "recuerdos.la-pintura": {
+  "text": "la pintura",
+  "voice": "carmen"
+ },
+ "recuerdos.el-tango": {
+  "text": "el tango",
+  "voice": "lucia"
+ },
+ "recuerdos.triste": {
+  "text": "triste",
+  "voice": "carmen"
+ },
+ "recuerdos.el-dueno": {
+  "text": "el dueño",
+  "voice": "lucia"
+ },
+ "recuerdos.la-cancion": {
+  "text": "la canción",
+  "voice": "carmen"
+ },
+ "recuerdos.la-barba": {
+  "text": "la barba",
+  "voice": "mateo"
+ },
+ "recuerdos.dialog-1": {
+  "text": "Mira esta carta. Elena vivía en una casa azul.",
+  "voice": "carmen"
+ },
+ "recuerdos.dialog-2": {
+  "text": "¡Aquí todas las casas son de colores! ¿Cómo era Elena?",
+  "voice": "lucia"
+ },
+ "recuerdos.dialog-3": {
+  "text": "Era delgada y muy traviesa. Siempre estábamos juntas.",
+  "voice": "carmen"
+ },
+ "recuerdos.dialog-4": {
+  "text": "¿Qué hacíais juntas?",
+  "voice": "lucia"
+ },
+ "recuerdos.dialog-5": {
+  "text": "Íbamos al río y cantábamos. No teníamos dinero.",
+  "voice": "carmen"
+ },
+ "recuerdos.dialog-6": {
+  "text": "Pero erais felices, ¿verdad?",
+  "voice": "lucia"
+ },
+ "recuerdos.dialog-7": {
+  "text": "Muy felices. Un día su familia se fue en barco.",
+  "voice": "carmen"
+ },
+ "recuerdos.dialog-8": {
+  "text": "¿Cuántos años tenía Elena?",
+  "voice": "lucia"
+ },
+ "recuerdos.dialog-9": {
+  "text": "Doce, como yo. Mira, allí hay una casa azul.",
+  "voice": "carmen"
+ },
+ "recuerdos.dialog-10": {
+  "text": "¡Y en la puerta hay una señora que canta!",
+  "voice": "lucia"
+ },
+ "recuerdos.dialog-11": {
+  "text": "Esa canción… ¡La cantábamos en el río!",
+  "voice": "carmen"
+ },
+ "recuerdos.story-1": {
+  "text": "Carmen y Elena eran vecinas en Sevilla.",
+  "voice": "carmen"
+ },
+ "recuerdos.story-2": {
+  "text": "Vivían en la misma calle e iban a la misma escuela.",
+  "voice": "carmen"
+ },
+ "recuerdos.story-3": {
+  "text": "Todas las tardes jugaban al lado del río.",
+  "voice": "carmen"
+ },
+ "recuerdos.story-4": {
+  "text": "Un día Elena se fue a Argentina con sus padres.",
+  "voice": "carmen"
+ },
+ "recuerdos.story-5": {
+  "text": "Hoy Carmen está en La Boca, delante de una casa azul.",
+  "voice": "carmen"
+ },
+ "recuerdos.story-6": {
+  "text": "¿Elena? ¿Eres tú?",
+  "voice": "carmen"
+ },
+ "recuerdos.story-7": {
+  "text": "Abuela, la señora está llorando.",
+  "voice": "lucia"
+ },
+ "recuerdos.story-8": {
+  "text": "Las dos se dan un abrazo muy largo y hablan a la vez.",
+  "voice": "carmen"
+ },
+ "recuerdos.story-9": {
+  "text": "¡Siempre tenías los pies fríos! ¡Entra, que hace frío!",
+  "voice": "carmen"
+ },
+ "recuerdos.listening-1": {
+  "text": "Llegué a Buenos Aires con doce años.",
+  "voice": "carmen"
+ },
+ "recuerdos.listening-2": {
+  "text": "Vivíamos seis personas en una habitación.",
+  "voice": "carmen"
+ },
+ "recuerdos.listening-3": {
+  "text": "Mi padre trabajaba en el puerto y mi madre, en una fábrica.",
+  "voice": "carmen"
+ },
+ "recuerdos.listening-4": {
+  "text": "Las casas eran de colores, porque usaban la pintura de los barcos.",
+  "voice": "carmen"
+ },
+ "recuerdos.listening-5": {
+  "text": "Por la noche había música en la calle, y todos bailaban.",
+  "voice": "carmen"
+ },
+ "recuerdos.listening-6": {
+  "text": "Yo era muy tímida y casi nunca hablaba.",
+  "voice": "carmen"
+ },
+ "recuerdos.listening-7": {
+  "text": "Pero solía escribir a una amiga de Sevilla.",
+  "voice": "carmen"
+ },
+ "recuerdos.reading-1": {
+  "text": "En la esquina había un café pequeño, cerca del puerto.",
+  "voice": "mateo"
+ },
+ "recuerdos.reading-2": {
+  "text": "El dueño, un hombre de barba blanca, conocía a todos.",
+  "voice": "mateo"
+ },
+ "recuerdos.reading-3": {
+  "text": "Cada noche venía un marinero que nunca hablaba.",
+  "voice": "mateo"
+ },
+ "recuerdos.reading-4": {
+  "text": "Tomaba un café y miraba una pintura en la pared.",
+  "voice": "mateo"
+ },
+ "recuerdos.reading-5": {
+  "text": "Elena tocaba el bandoneón, siempre tangos tristes.",
+  "voice": "mateo"
+ },
+ "recuerdos.reading-6": {
+  "text": "Una noche tocó una canción de Sevilla.",
+  "voice": "mateo"
+ },
+ "recuerdos.reading-7": {
+  "text": "El marinero empezó a cantar, y todo el café lo miró.",
+  "voice": "mateo"
+ },
+ "recuerdos.reading-8": {
+  "text": "Un año después Elena y él vivían encima del café.",
+  "voice": "mateo"
+ },
+ "recuerdos.tell-1": {
+  "text": "De niña vivía en Sevilla, en una casa pequeña cerca del río.",
+  "voice": "carmen"
+ },
+ "recuerdos.tell-2": {
+  "text": "Era bastante tímida, pero tenía una amiga muy traviesa.",
+  "voice": "carmen"
+ },
+ "recuerdos.tell-3": {
+  "text": "Todos los veranos íbamos a la playa y solíamos volver muy tarde.",
+  "voice": "carmen"
+ },
+ "historias.oir": {
+  "text": "oír",
+  "voice": "mateo"
+ },
+ "historias.la-catarata": {
+  "text": "la catarata",
+  "voice": "carmen"
+ },
+ "historias.el-bosque": {
+  "text": "el bosque",
+  "voice": "lucia"
+ },
+ "historias.asustarse": {
+  "text": "asustarse",
+  "voice": "carmen"
+ },
+ "historias.la-sorpresa": {
+  "text": "la sorpresa",
+  "voice": "carmen"
+ },
+ "historias.s01": {
+  "text": "Dormía cuando oí un ruido.",
+  "voice": "mateo"
+ },
+ "historias.s02": {
+  "text": "Hacía sol y salimos al bosque.",
+  "voice": "lucia"
+ },
+ "historias.s03": {
+  "text": "Javier se asustó y empezó a correr.",
+  "voice": "javier"
+ },
+ "historias.s04": {
+  "text": "Había mucha gente en la catarata.",
+  "voice": "carmen"
+ },
+ "historias.s05": {
+  "text": "Fue una sorpresa muy bonita.",
+  "voice": "mateo"
+ },
+ "historias.s06": {
+  "text": "Era tarde y volvimos al hotel.",
+  "voice": "lucia"
+ },
+ "historias.sonar": {
+  "text": "sonar",
+  "voice": "carmen"
+ },
+ "historias.conducir": {
+  "text": "conducir",
+  "voice": "carmen"
+ },
+ "historias.llorar": {
+  "text": "llorar",
+  "voice": "javier"
+ },
+ "historias.la-linterna": {
+  "text": "la linterna",
+  "voice": "carmen"
+ },
+ "historias.la-tienda-de-campana": {
+  "text": "la tienda de campaña",
+  "voice": "carmen"
+ },
+ "historias.s07": {
+  "text": "Estaba conduciendo cuando sonó el móvil.",
+  "voice": "javier"
+ },
+ "historias.s08": {
+  "text": "Estábamos cenando cuando se apagó la luz.",
+  "voice": "carmen"
+ },
+ "historias.s09": {
+  "text": "¿Por qué estabas llorando?",
+  "voice": "mateo"
+ },
+ "historias.s10": {
+  "text": "Los niños estaban durmiendo en la tienda de campaña.",
+  "voice": "javier"
+ },
+ "historias.s11": {
+  "text": "Necesitas una linterna para entrar.",
+  "voice": "carmen"
+ },
+ "historias.s12": {
+  "text": "Nadie conocía el camino.",
+  "voice": "mateo"
+ },
+ "historias.mientras": {
+  "text": "mientras",
+  "voice": "carmen"
+ },
+ "historias.reirse": {
+  "text": "reírse",
+  "voice": "mateo"
+ },
+ "historias.la-tormenta": {
+  "text": "la tormenta",
+  "voice": "mateo"
+ },
+ "historias.resbalar": {
+  "text": "resbalar",
+  "voice": "mateo"
+ },
+ "historias.la-roca": {
+  "text": "la roca",
+  "voice": "carmen"
+ },
+ "historias.s13": {
+  "text": "Mientras yo cocinaba, Lucía leía.",
+  "voice": "lucia"
+ },
+ "historias.s14": {
+  "text": "Cuando llegamos, ya no llovía.",
+  "voice": "javier"
+ },
+ "historias.s15": {
+  "text": "Mateo resbaló en una roca.",
+  "voice": "carmen"
+ },
+ "historias.s16": {
+  "text": "Todos se rieron mucho.",
+  "voice": "mateo"
+ },
+ "historias.s17": {
+  "text": "Empezó la tormenta cuando estábamos en el barco.",
+  "voice": "lucia"
+ },
+ "historias.s18": {
+  "text": "De niño me gustaban las tormentas.",
+  "voice": "javier"
+ },
+ "historias.la-camara": {
+  "text": "la cámara",
+  "voice": "lucia"
+ },
+ "historias.desaparecer": {
+  "text": "desaparecer",
+  "voice": "lucia"
+ },
+ "historias.darse-cuenta": {
+  "text": "darse cuenta",
+  "voice": "mateo"
+ },
+ "historias.la-policia": {
+  "text": "la policía",
+  "voice": "lucia"
+ },
+ "historias.el-ladron": {
+  "text": "el ladrón",
+  "voice": "mateo"
+ },
+ "historias.s19": {
+  "text": "Cuando llegué, el tren ya había salido.",
+  "voice": "carmen"
+ },
+ "historias.s20": {
+  "text": "La cámara había desaparecido.",
+  "voice": "lucia"
+ },
+ "historias.s21": {
+  "text": "Nunca habíamos visto una catarata.",
+  "voice": "javier"
+ },
+ "historias.s22": {
+  "text": "Me di cuenta demasiado tarde.",
+  "voice": "carmen"
+ },
+ "historias.s23": {
+  "text": "La policía buscaba al ladrón.",
+  "voice": "mateo"
+ },
+ "historias.s24": {
+  "text": "¿Habías estado antes en Argentina?",
+  "voice": "lucia"
+ },
+ "historias.entonces": {
+  "text": "entonces",
+  "voice": "lucia"
+ },
+ "historias.por-eso": {
+  "text": "por eso",
+  "voice": "carmen"
+ },
+ "historias.por-suerte": {
+  "text": "por suerte",
+  "voice": "mateo"
+ },
+ "historias.al-final": {
+  "text": "al final",
+  "voice": "javier"
+ },
+ "historias.el-mono": {
+  "text": "el mono",
+  "voice": "lucia"
+ },
+ "historias.s25": {
+  "text": "Entonces vimos un mono.",
+  "voice": "javier"
+ },
+ "historias.s26": {
+  "text": "Tenía miedo, por eso no entré.",
+  "voice": "carmen"
+ },
+ "historias.s27": {
+  "text": "Al final encontramos el camino.",
+  "voice": "mateo"
+ },
+ "historias.s28": {
+  "text": "Por suerte alguien nos había visto.",
+  "voice": "lucia"
+ },
+ "historias.s29": {
+  "text": "El mono se había comido mi bocadillo.",
+  "voice": "javier"
+ },
+ "historias.s30": {
+  "text": "La historia es más larga que el libro.",
+  "voice": "mateo"
+ },
+ "historias.el-arbol": {
+  "text": "el árbol",
+  "voice": "javier"
+ },
+ "historias.la-mariposa": {
+  "text": "la mariposa",
+  "voice": "mateo"
+ },
+ "historias.el-barro": {
+  "text": "el barro",
+  "voice": "mateo"
+ },
+ "historias.la-garra": {
+  "text": "la garra",
+  "voice": "lucia"
+ },
+ "historias.el-sendero": {
+  "text": "el sendero",
+  "voice": "javier"
+ },
+ "historias.el-rugido": {
+  "text": "el rugido",
+  "voice": "javier"
+ },
+ "historias.humedo": {
+  "text": "húmedo",
+  "voice": "javier"
+ },
+ "historias.el-jaguar": {
+  "text": "el jaguar",
+  "voice": "mateo"
+ },
+ "historias.la-hoja": {
+  "text": "la hoja",
+  "voice": "javier"
+ },
+ "historias.temblar": {
+  "text": "temblar",
+  "voice": "carmen"
+ },
+ "historias.dialog-1": {
+  "text": "Mi cámara ha desaparecido. ¿Dónde estabas a las tres?",
+  "voice": "lucia"
+ },
+ "historias.dialog-2": {
+  "text": "Estaba comiendo con Mateo.",
+  "voice": "mateo"
+ },
+ "historias.dialog-3": {
+  "text": "¿Y qué hacía Javier mientras comíais?",
+  "voice": "lucia"
+ },
+ "historias.dialog-4": {
+  "text": "Dormía en la tienda de campaña.",
+  "voice": "mateo"
+ },
+ "historias.dialog-5": {
+  "text": "Mmm. ¿Habéis oído algo raro?",
+  "voice": "lucia"
+ },
+ "historias.dialog-6": {
+  "text": "Sí, de repente oímos un ruido en el bosque.",
+  "voice": "mateo"
+ },
+ "historias.dialog-7": {
+  "text": "¿Y no salisteis a mirar?",
+  "voice": "lucia"
+ },
+ "historias.dialog-8": {
+  "text": "No, porque había empezado la tormenta.",
+  "voice": "mateo"
+ },
+ "historias.dialog-9": {
+  "text": "Entonces ya sé quién es el ladrón. ¡Mira ese árbol!",
+  "voice": "lucia"
+ },
+ "historias.dialog-10": {
+  "text": "¡Un mono está haciendo fotos!",
+  "voice": "mateo"
+ },
+ "historias.dialog-11": {
+  "text": "Y son mejores que las mías. ¡Qué vergüenza!",
+  "voice": "lucia"
+ },
+ "historias.story-1": {
+  "text": "Era de noche y llovía. Todos estaban en la tienda.",
+  "voice": "carmen"
+ },
+ "historias.story-2": {
+  "text": "Javier contaba una historia de miedo.",
+  "voice": "carmen"
+ },
+ "historias.story-3": {
+  "text": "El hombre caminaba solo por el bosque. De repente oyó algo.",
+  "voice": "javier"
+ },
+ "historias.story-4": {
+  "text": "En ese momento algo tocó la tienda.",
+  "voice": "carmen"
+ },
+ "historias.story-5": {
+  "text": "Javier, ¿has sido tú?",
+  "voice": "mateo"
+ },
+ "historias.story-6": {
+  "text": "Nadie respiraba. Entonces se abrió la puerta de la tienda.",
+  "voice": "carmen"
+ },
+ "historias.story-7": {
+  "text": "Javier gritó más fuerte que todos los otros.",
+  "voice": "carmen"
+ },
+ "historias.story-8": {
+  "text": "¡Soy yo! Había salido a buscar las galletas.",
+  "voice": "carmen"
+ },
+ "historias.listening-1": {
+  "text": "Yo estaba leyendo en el jardín cuando pasó todo.",
+  "voice": "lucia"
+ },
+ "historias.listening-2": {
+  "text": "Eran las cinco y no había mucha gente.",
+  "voice": "lucia"
+ },
+ "historias.listening-3": {
+  "text": "Un hombre alto entró en el hotel. Llevaba un sombrero negro.",
+  "voice": "lucia"
+ },
+ "historias.listening-4": {
+  "text": "Mientras hablaba con el camarero, yo oí un ruido arriba.",
+  "voice": "lucia"
+ },
+ "historias.listening-5": {
+  "text": "Por eso subí, pero la ventana ya estaba abierta.",
+  "voice": "lucia"
+ },
+ "historias.listening-6": {
+  "text": "El dinero había desaparecido, y también las galletas.",
+  "voice": "lucia"
+ },
+ "historias.listening-7": {
+  "text": "En el suelo había pelos marrones y una cáscara de plátano.",
+  "voice": "lucia"
+ },
+ "historias.reading-1": {
+  "text": "Mateo caminaba solo por un sendero húmedo.",
+  "voice": "mateo"
+ },
+ "historias.reading-2": {
+  "text": "Había mariposas en los árboles y barro en el suelo.",
+  "voice": "mateo"
+ },
+ "historias.reading-3": {
+  "text": "De repente oyó un rugido y vio huellas de garras en el barro.",
+  "voice": "mateo"
+ },
+ "historias.reading-4": {
+  "text": "¡Un jaguar! ¡Lo había leído en el folleto!",
+  "voice": "mateo"
+ },
+ "historias.reading-5": {
+  "text": "Las hojas se movían, y Mateo temblaba.",
+  "voice": "mateo"
+ },
+ "historias.reading-6": {
+  "text": "Entonces salió Javier con un altavoz.",
+  "voice": "mateo"
+ },
+ "historias.reading-7": {
+  "text": "¿Te gusta mi disco? Son animales de la selva.",
+  "voice": "javier"
+ },
+ "historias.reading-8": {
+  "text": "Mateo no dijo nada. Detrás de Javier había dos ojos amarillos.",
+  "voice": "mateo"
+ },
+ "historias.tell-1": {
+  "text": "Era de noche y yo estaba durmiendo en casa.",
+  "voice": "javier"
+ },
+ "historias.tell-2": {
+  "text": "De repente oí un ruido en la cocina y me asusté mucho.",
+  "voice": "javier"
+ },
+ "historias.tell-3": {
+  "text": "Al final era mi hermano, que había llegado sin llamar.",
+  "voice": "javier"
+ },
+ "planes.el-futuro": {
+  "text": "el futuro",
+  "voice": "javier"
+ },
+ "planes.mudarse": {
+  "text": "mudarse",
+  "voice": "javier"
+ },
+ "planes.viajar": {
+  "text": "viajar",
+  "voice": "mateo"
+ },
+ "planes.aprender": {
+  "text": "aprender",
+  "voice": "mateo"
+ },
+ "planes.el-idioma": {
+  "text": "el idioma",
+  "voice": "javier"
+ },
+ "planes.s01": {
+  "text": "Aprenderé otro idioma.",
+  "voice": "carmen"
+ },
+ "planes.s02": {
+  "text": "Lucía se mudará a Madrid.",
+  "voice": "mateo"
+ },
+ "planes.s03": {
+  "text": "¿Viajaréis en avión o en tren?",
+  "voice": "lucia"
+ },
+ "planes.s04": {
+  "text": "En el futuro viviremos más tranquilos.",
+  "voice": "javier"
+ },
+ "planes.s05": {
+  "text": "No olvidaré nunca este viaje.",
+  "voice": "carmen"
+ },
+ "planes.s06": {
+  "text": "Antes viajaba mucho por trabajo.",
+  "voice": "mateo"
+ },
+ "planes.la-nieve": {
+  "text": "la nieve",
+  "voice": "mateo"
+ },
+ "planes.el-hielo": {
+  "text": "el hielo",
+  "voice": "mateo"
+ },
+ "planes.el-glaciar": {
+  "text": "el glaciar",
+  "voice": "mateo"
+ },
+ "planes.seguramente": {
+  "text": "seguramente",
+  "voice": "carmen"
+ },
+ "planes.el-ano-que-viene": {
+  "text": "el año que viene",
+  "voice": "carmen"
+ },
+ "planes.s07": {
+  "text": "Mañana tendremos más tiempo.",
+  "voice": "lucia"
+ },
+ "planes.s08": {
+  "text": "El año que viene haré un viaje largo.",
+  "voice": "javier"
+ },
+ "planes.s09": {
+  "text": "Seguramente hará frío en el glaciar.",
+  "voice": "carmen"
+ },
+ "planes.s10": {
+  "text": "¿Podrás venir a la fiesta?",
+  "voice": "lucia"
+ },
+ "planes.s11": {
+  "text": "Habrá mucha nieve en la montaña.",
+  "voice": "javier"
+ },
+ "planes.s12": {
+  "text": "El hielo es azul como el cielo.",
+  "voice": "carmen"
+ },
+ "planes.pronto": {
+  "text": "pronto",
+  "voice": "carmen"
+ },
+ "planes.la-boda": {
+  "text": "la boda",
+  "voice": "lucia"
+ },
+ "planes.casarse": {
+  "text": "casarse",
+  "voice": "carmen"
+ },
+ "planes.la-noticia": {
+  "text": "la noticia",
+  "voice": "mateo"
+ },
+ "planes.el-mes-que-viene": {
+  "text": "el mes que viene",
+  "voice": "mateo"
+ },
+ "planes.s13": {
+  "text": "La boda será dentro de dos meses.",
+  "voice": "mateo"
+ },
+ "planes.s14": {
+  "text": "Tengo una buena noticia.",
+  "voice": "lucia"
+ },
+ "planes.s15": {
+  "text": "Mi hermano se casará dentro de poco.",
+  "voice": "javier"
+ },
+ "planes.s16": {
+  "text": "Hace dos meses me mudé a Sevilla.",
+  "voice": "carmen"
+ },
+ "planes.s17": {
+  "text": "Volveremos pronto.",
+  "voice": "mateo"
+ },
+ "planes.s18": {
+  "text": "He leído el libro en dos días.",
+  "voice": "lucia"
+ },
+ "planes.si": {
+  "text": "si",
+  "voice": "lucia"
+ },
+ "planes.el-examen": {
+  "text": "el examen",
+  "voice": "lucia"
+ },
+ "planes.aprobar": {
+  "text": "aprobar",
+  "voice": "javier"
+ },
+ "planes.ahorrar": {
+  "text": "ahorrar",
+  "voice": "mateo"
+ },
+ "planes.la-suerte": {
+  "text": "la suerte",
+  "voice": "carmen"
+ },
+ "planes.s19": {
+  "text": "Si tengo tiempo, te llamaré.",
+  "voice": "javier"
+ },
+ "planes.s20": {
+  "text": "Si ahorramos, podremos viajar.",
+  "voice": "mateo"
+ },
+ "planes.s21": {
+  "text": "Si llueve, iremos al museo.",
+  "voice": "lucia"
+ },
+ "planes.s22": {
+  "text": "Mateo ha aprobado el examen.",
+  "voice": "javier"
+ },
+ "planes.s23": {
+  "text": "No sé si Javier vendrá.",
+  "voice": "carmen"
+ },
+ "planes.s24": {
+  "text": "Con un poco de suerte veremos pingüinos.",
+  "voice": "mateo"
+ },
+ "planes.pensar": {
+  "text": "pensar",
+  "voice": "javier"
+ },
+ "planes.las-ganas": {
+  "text": "las ganas",
+  "voice": "javier"
+ },
+ "planes.el-plan": {
+  "text": "el plan",
+  "voice": "javier"
+ },
+ "planes.reservar": {
+  "text": "reservar",
+  "voice": "lucia"
+ },
+ "planes.el-sueno": {
+  "text": "el sueño",
+  "voice": "lucia"
+ },
+ "planes.s25": {
+  "text": "Pienso reservar una mesa.",
+  "voice": "lucia"
+ },
+ "planes.s26": {
+  "text": "No tengo ganas de cocinar.",
+  "voice": "javier"
+ },
+ "planes.s27": {
+  "text": "¿Qué piensas hacer en verano?",
+  "voice": "carmen"
+ },
+ "planes.s28": {
+  "text": "Es el sueño de mi vida.",
+  "voice": "mateo"
+ },
+ "planes.s29": {
+  "text": "Nuestro plan ha cambiado otra vez.",
+  "voice": "lucia"
+ },
+ "planes.s30": {
+  "text": "Carmen tiene ganas de volver a casa.",
+  "voice": "carmen"
+ },
+ "planes.la-madera": {
+  "text": "la madera",
+  "voice": "carmen"
+ },
+ "planes.el-guante": {
+  "text": "el guante",
+  "voice": "lucia"
+ },
+ "planes.la-bufanda": {
+  "text": "la bufanda",
+  "voice": "mateo"
+ },
+ "planes.el-cientifico": {
+  "text": "el científico",
+  "voice": "mateo"
+ },
+ "planes.medir": {
+  "text": "medir",
+  "voice": "mateo"
+ },
+ "planes.el-metro": {
+  "text": "el metro",
+  "voice": "javier"
+ },
+ "planes.crecer": {
+  "text": "crecer",
+  "voice": "lucia"
+ },
+ "planes.la-grieta": {
+  "text": "la grieta",
+  "voice": "carmen"
+ },
+ "planes.derretirse": {
+  "text": "derretirse",
+  "voice": "javier"
+ },
+ "planes.el-siglo": {
+  "text": "el siglo",
+  "voice": "lucia"
+ },
+ "planes.dialog-1": {
+  "text": "Tengo una noticia. Dentro de dos meses abriré un restaurante.",
+  "voice": "mateo"
+ },
+ "planes.dialog-2": {
+  "text": "¿De verdad? ¿Dónde estará?",
+  "voice": "lucia"
+ },
+ "planes.dialog-3": {
+  "text": "En Sevilla, al lado del río. Será pequeño, con diez mesas.",
+  "voice": "mateo"
+ },
+ "planes.dialog-4": {
+  "text": "¿Y qué platos harás?",
+  "voice": "lucia"
+ },
+ "planes.dialog-5": {
+  "text": "Tapas, ceviche y tacos. ¡Todo lo que he aprendido!",
+  "voice": "mateo"
+ },
+ "planes.dialog-6": {
+  "text": "Si me invitas, iré el primer día.",
+  "voice": "lucia"
+ },
+ "planes.dialog-7": {
+  "text": "Claro, tendrás la mejor mesa. Pero tengo un poco de miedo.",
+  "voice": "mateo"
+ },
+ "planes.dialog-8": {
+  "text": "¡Todo saldrá bien! ¿Quién trabajará contigo?",
+  "voice": "lucia"
+ },
+ "planes.dialog-9": {
+  "text": "Javier quiere ser el camarero.",
+  "voice": "mateo"
+ },
+ "planes.dialog-10": {
+  "text": "Entonces necesitarás muchos platos.",
+  "voice": "lucia"
+ },
+ "planes.dialog-11": {
+  "text": "Ya he comprado cien. De plástico.",
+  "voice": "mateo"
+ },
+ "planes.story-1": {
+  "text": "En la calle, una mujer lee el futuro por cinco pesos.",
+  "voice": "carmen"
+ },
+ "planes.story-2": {
+  "text": "Lucía, ¡será divertido! ¡Siéntate!",
+  "voice": "javier"
+ },
+ "planes.story-3": {
+  "text": "Harás un viaje muy largo, y perderás algo.",
+  "voice": "carmen"
+ },
+ "planes.story-4": {
+  "text": "¿Seré rico? ¿Tendré una casa con jardín?",
+  "voice": "javier"
+ },
+ "planes.story-5": {
+  "text": "Si trabajas mucho, tendrás una casa. Si no, tendrás un perro.",
+  "voice": "carmen"
+ },
+ "planes.story-6": {
+  "text": "Javier está contento y busca su dinero.",
+  "voice": "carmen"
+ },
+ "planes.story-7": {
+  "text": "¡Oh, no! He perdido mis cinco pesos.",
+  "voice": "javier"
+ },
+ "planes.story-8": {
+  "text": "¡Qué buena es! Ya ha acertado la mitad.",
+  "voice": "lucia"
+ },
+ "planes.listening-1": {
+  "text": "Buenos días. Dentro de una hora estaremos en el glaciar.",
+  "voice": "mateo"
+ },
+ "planes.listening-2": {
+  "text": "Primero caminaremos por un puente de madera.",
+  "voice": "mateo"
+ },
+ "planes.listening-3": {
+  "text": "Si hace buen tiempo, subiremos también al barco.",
+  "voice": "mateo"
+ },
+ "planes.listening-4": {
+  "text": "Con un poco de suerte veréis caer el hielo.",
+  "voice": "mateo"
+ },
+ "planes.listening-5": {
+  "text": "Oiréis un ruido muy fuerte, como una tormenta.",
+  "voice": "mateo"
+ },
+ "planes.listening-6": {
+  "text": "A la una comeremos, y habrá sopa caliente para todos.",
+  "voice": "mateo"
+ },
+ "planes.listening-7": {
+  "text": "Volveremos a la ciudad a las cinco y media.",
+  "voice": "mateo"
+ },
+ "planes.reading-1": {
+  "text": "Rosa es científica y mide el hielo del glaciar.",
+  "voice": "carmen"
+ },
+ "planes.reading-2": {
+  "text": "Lleva guantes, una bufanda y una caja de madera.",
+  "voice": "carmen"
+ },
+ "planes.reading-3": {
+  "text": "Cada día el glaciar crece casi dos metros.",
+  "voice": "carmen"
+ },
+ "planes.reading-4": {
+  "text": "¿Estará aquí todavía dentro de un siglo?",
+  "voice": "lucia"
+ },
+ "planes.reading-5": {
+  "text": "No lo sé. Si hace más calor, se derretirá.",
+  "voice": "carmen"
+ },
+ "planes.reading-6": {
+  "text": "Rosa abre la caja y pone una carta en una grieta.",
+  "voice": "carmen"
+ },
+ "planes.reading-7": {
+  "text": "Alguien la encontrará dentro de cien años.",
+  "voice": "carmen"
+ },
+ "planes.reading-8": {
+  "text": "¿Y qué has escrito?",
+  "voice": "lucia"
+ },
+ "planes.reading-9": {
+  "text": "Una pregunta: ¿Todavía hace frío?",
+  "voice": "carmen"
+ },
+ "planes.tell-1": {
+  "text": "Dentro de cinco años viviré en una casa cerca del mar.",
+  "voice": "mateo"
+ },
+ "planes.tell-2": {
+  "text": "Tendré dos restaurantes y trabajaré menos que ahora.",
+  "voice": "mateo"
+ },
+ "planes.tell-3": {
+  "text": "Si ahorro mucho, haré un viaje largo cada año.",
+  "voice": "mateo"
+ },
+ "la-fiesta.invitar": {
+  "text": "invitar",
+  "voice": "lucia"
+ },
+ "la-fiesta.traer": {
+  "text": "traer",
+  "voice": "mateo"
+ },
+ "la-fiesta.el-vino": {
+  "text": "el vino",
+  "voice": "javier"
+ },
+ "la-fiesta.la-uva": {
+  "text": "la uva",
+  "voice": "javier"
+ },
+ "la-fiesta.repetir": {
+  "text": "repetir",
+  "voice": "lucia"
+ },
+ "la-fiesta.s01": {
+  "text": "¿Podrías traer el vino?",
+  "voice": "mateo"
+ },
+ "la-fiesta.s02": {
+  "text": "Me gustaría invitarte a mi fiesta.",
+  "voice": "lucia"
+ },
+ "la-fiesta.s03": {
+  "text": "¿Podría repetir su nombre?",
+  "voice": "javier"
+ },
+ "la-fiesta.s04": {
+  "text": "Estas uvas son para el vino tinto.",
+  "voice": "carmen"
+ },
+ "la-fiesta.s05": {
+  "text": "¿Te gustaría bailar conmigo?",
+  "voice": "mateo"
+ },
+ "la-fiesta.s06": {
+  "text": "Carmen ha traído un postre.",
+  "voice": "lucia"
+ },
+ "la-fiesta.imaginar": {
+  "text": "imaginar",
+  "voice": "javier"
+ },
+ "la-fiesta.encantar": {
+  "text": "encantar",
+  "voice": "mateo"
+ },
+ "la-fiesta.celebrar": {
+  "text": "celebrar",
+  "voice": "javier"
+ },
+ "la-fiesta.la-orquesta": {
+  "text": "la orquesta",
+  "voice": "javier"
+ },
+ "la-fiesta.el-mundo": {
+  "text": "el mundo",
+  "voice": "lucia"
+ },
+ "la-fiesta.s07": {
+  "text": "Yo viviría en el campo.",
+  "voice": "javier"
+ },
+ "la-fiesta.s08": {
+  "text": "Nos encantaría celebrar aquí.",
+  "voice": "carmen"
+ },
+ "la-fiesta.s09": {
+  "text": "¿Qué harías tú?",
+  "voice": "mateo"
+ },
+ "la-fiesta.s10": {
+  "text": "Mateo cocinaría para todo el mundo.",
+  "voice": "javier"
+ },
+ "la-fiesta.s11": {
+  "text": "La orquesta tocó hasta las tres.",
+  "voice": "carmen"
+ },
+ "la-fiesta.s12": {
+  "text": "Con más tiempo viajaríamos por todo el mundo.",
+  "voice": "mateo"
+ },
+ "la-fiesta.disculparse": {
+  "text": "disculparse",
+  "voice": "carmen"
+ },
+ "la-fiesta.enfadado": {
+  "text": "enfadado",
+  "voice": "javier"
+ },
+ "la-fiesta.discutir": {
+  "text": "discutir",
+  "voice": "carmen"
+ },
+ "la-fiesta.la-verdad": {
+  "text": "la verdad",
+  "voice": "mateo"
+ },
+ "la-fiesta.el-lugar": {
+  "text": "el lugar",
+  "voice": "carmen"
+ },
+ "la-fiesta.s13": {
+  "text": "Deberías decir la verdad.",
+  "voice": "lucia"
+ },
+ "la-fiesta.s14": {
+  "text": "Yo en tu lugar me disculparía.",
+  "voice": "javier"
+ },
+ "la-fiesta.s15": {
+  "text": "Lucía está enfadada con Javier.",
+  "voice": "carmen"
+ },
+ "la-fiesta.s16": {
+  "text": "Ayer discutieron por una canción.",
+  "voice": "mateo"
+ },
+ "la-fiesta.s17": {
+  "text": "No deberíamos llegar tarde.",
+  "voice": "lucia"
+ },
+ "la-fiesta.s18": {
+  "text": "Este es el mejor lugar para la fiesta.",
+  "voice": "javier"
+ },
+ "la-fiesta.el-globo": {
+  "text": "el globo",
+  "voice": "carmen"
+ },
+ "la-fiesta.la-vela": {
+  "text": "la vela",
+  "voice": "mateo"
+ },
+ "la-fiesta.el-asado": {
+  "text": "el asado",
+  "voice": "javier"
+ },
+ "la-fiesta.preparar": {
+  "text": "preparar",
+  "voice": "lucia"
+ },
+ "la-fiesta.fuera": {
+  "text": "fuera",
+  "voice": "lucia"
+ },
+ "la-fiesta.s19": {
+  "text": "¿Y si comemos fuera?",
+  "voice": "carmen"
+ },
+ "la-fiesta.s20": {
+  "text": "¿Por qué no hacemos un asado?",
+  "voice": "lucia"
+ },
+ "la-fiesta.s21": {
+  "text": "Ya hemos preparado los globos.",
+  "voice": "javier"
+ },
+ "la-fiesta.s22": {
+  "text": "Las velas están encima de la tarta.",
+  "voice": "carmen"
+ },
+ "la-fiesta.s23": {
+  "text": "¿Qué tal si se lo preguntamos a Carmen?",
+  "voice": "mateo"
+ },
+ "la-fiesta.s24": {
+  "text": "Lo siento, no puedo quedarme.",
+  "voice": "lucia"
+ },
+ "la-fiesta.elegir": {
+  "text": "elegir",
+  "voice": "mateo"
+ },
+ "la-fiesta.el-zapato": {
+  "text": "el zapato",
+  "voice": "lucia"
+ },
+ "la-fiesta.el-color": {
+  "text": "el color",
+  "voice": "carmen"
+ },
+ "la-fiesta.favorito": {
+  "text": "favorito",
+  "voice": "mateo"
+ },
+ "la-fiesta.la-musica": {
+  "text": "la música",
+  "voice": "mateo"
+ },
+ "la-fiesta.s25": {
+  "text": "¿Qué música te gusta?",
+  "voice": "javier"
+ },
+ "la-fiesta.s26": {
+  "text": "¿Cuál es tu color favorito?",
+  "voice": "carmen"
+ },
+ "la-fiesta.s27": {
+  "text": "He elegido los zapatos rojos.",
+  "voice": "mateo"
+ },
+ "la-fiesta.s28": {
+  "text": "De estas canciones, ¿cuáles conoces?",
+  "voice": "lucia"
+ },
+ "la-fiesta.s29": {
+  "text": "Mi vestido favorito ya no me queda bien.",
+  "voice": "javier"
+ },
+ "la-fiesta.s30": {
+  "text": "¿Qué regalo le has comprado a tu madre?",
+  "voice": "mateo"
+ },
+ "la-fiesta.la-bodega": {
+  "text": "la bodega",
+  "voice": "mateo"
+ },
+ "la-fiesta.vacio": {
+  "text": "vacío",
+  "voice": "javier"
+ },
+ "la-fiesta.el-corcho": {
+  "text": "el corcho",
+  "voice": "javier"
+ },
+ "la-fiesta.la-etiqueta": {
+  "text": "la etiqueta",
+  "voice": "mateo"
+ },
+ "la-fiesta.el-barril": {
+  "text": "el barril",
+  "voice": "mateo"
+ },
+ "la-fiesta.el-nieto": {
+  "text": "el nieto",
+  "voice": "lucia"
+ },
+ "la-fiesta.la-cosecha": {
+  "text": "la cosecha",
+  "voice": "mateo"
+ },
+ "la-fiesta.el-invitado": {
+  "text": "el invitado",
+  "voice": "javier"
+ },
+ "la-fiesta.el-polvo": {
+  "text": "el polvo",
+  "voice": "javier"
+ },
+ "la-fiesta.brindar": {
+  "text": "brindar",
+  "voice": "mateo"
+ },
+ "la-fiesta.dialog-1": {
+  "text": "Carmen no sabe nada. ¿Podrías ayudarme con la fiesta?",
+  "voice": "javier"
+ },
+ "la-fiesta.dialog-2": {
+  "text": "¡Claro! ¿Y si la celebramos fuera?",
+  "voice": "lucia"
+ },
+ "la-fiesta.dialog-3": {
+  "text": "Buena idea. Me gustaría cantar una canción para ella.",
+  "voice": "javier"
+ },
+ "la-fiesta.dialog-4": {
+  "text": "Mmm. Yo en tu lugar llamaría a una orquesta.",
+  "voice": "lucia"
+ },
+ "la-fiesta.dialog-5": {
+  "text": "¿Tan mal canto? Bueno. ¿Qué comida preparamos?",
+  "voice": "javier"
+ },
+ "la-fiesta.dialog-6": {
+  "text": "Deberíamos hacer un asado.",
+  "voice": "lucia"
+ },
+ "la-fiesta.dialog-7": {
+  "text": "Perfecto. ¿Y cuál es su color favorito? Compraré globos.",
+  "voice": "javier"
+ },
+ "la-fiesta.dialog-8": {
+  "text": "El azul. ¿Cuántas velas necesitamos?",
+  "voice": "lucia"
+ },
+ "la-fiesta.dialog-9": {
+  "text": "¡Setenta! Deberíamos llamar también a los bomberos.",
+  "voice": "javier"
+ },
+ "la-fiesta.story-1": {
+  "text": "Hoy Carmen cumple setenta años, y nadie la ha felicitado.",
+  "voice": "carmen"
+ },
+ "la-fiesta.story-2": {
+  "text": "Lucía, ¿qué día es hoy?",
+  "voice": "carmen"
+ },
+ "la-fiesta.story-3": {
+  "text": "Jueves, creo. Abuela, ¿podrías traer una botella de vino?",
+  "voice": "lucia"
+ },
+ "la-fiesta.story-4": {
+  "text": "Carmen está un poco enfadada y camina entre las uvas.",
+  "voice": "carmen"
+ },
+ "la-fiesta.story-5": {
+  "text": "Deberían recordarlo. ¡Yo nunca olvido un cumpleaños!",
+  "voice": "carmen"
+ },
+ "la-fiesta.story-6": {
+  "text": "De repente empieza la música, y suben cien globos azules.",
+  "voice": "carmen"
+ },
+ "la-fiesta.story-7": {
+  "text": "¡Felicidades, Carmen! ¿Te gustaría bailar conmigo?",
+  "voice": "javier"
+ },
+ "la-fiesta.story-8": {
+  "text": "Me encantaría. Pero, Javier… ¡hoy no cantas tú!",
+  "voice": "carmen"
+ },
+ "la-fiesta.listening-1": {
+  "text": "¡Hola! Me gustaría invitarte a la boda de mi prima.",
+  "voice": "lucia"
+ },
+ "la-fiesta.listening-2": {
+  "text": "Es dentro de dos semanas, el sábado a las doce.",
+  "voice": "lucia"
+ },
+ "la-fiesta.listening-3": {
+  "text": "Será en el campo, así que deberías llevar zapatos cómodos.",
+  "voice": "lucia"
+ },
+ "la-fiesta.listening-4": {
+  "text": "¿Podrías hacer las fotos? Las tuyas siempre son bonitas.",
+  "voice": "lucia"
+ },
+ "la-fiesta.listening-5": {
+  "text": "¿Y si vamos con Javier en su coche?",
+  "voice": "lucia"
+ },
+ "la-fiesta.listening-6": {
+  "text": "Todavía no sé qué regalo comprar. ¿Tienes alguna idea?",
+  "voice": "lucia"
+ },
+ "la-fiesta.listening-7": {
+  "text": "Yo les compraría una planta, pero mi prima tiene tres gatos.",
+  "voice": "lucia"
+ },
+ "la-fiesta.reading-1": {
+  "text": "En la bodega de don Luis hay barriles de cien años.",
+  "voice": "mateo"
+ },
+ "la-fiesta.reading-2": {
+  "text": "Los invitados quieren probar la mejor cosecha.",
+  "voice": "mateo"
+ },
+ "la-fiesta.reading-3": {
+  "text": "Don Luis trae una botella con mucho polvo y sin etiqueta.",
+  "voice": "mateo"
+ },
+ "la-fiesta.reading-4": {
+  "text": "¡Qué maravilla! ¿Podría abrirla yo?",
+  "voice": "javier"
+ },
+ "la-fiesta.reading-5": {
+  "text": "Javier saca el corcho, pero la botella está vacía.",
+  "voice": "mateo"
+ },
+ "la-fiesta.reading-6": {
+  "text": "Dentro solo hay un papel: Lo siento, abuelo. Estaba riquísimo.",
+  "voice": "mateo"
+ },
+ "la-fiesta.reading-7": {
+  "text": "Don Luis mira a su nieto, que ya tiene cuarenta años.",
+  "voice": "mateo"
+ },
+ "la-fiesta.reading-8": {
+  "text": "¿Y si brindamos con agua?",
+  "voice": "mateo"
+ },
+ "la-fiesta.tell-1": {
+  "text": "Me gustaría celebrar mi cumpleaños en la playa.",
+  "voice": "javier"
+ },
+ "la-fiesta.tell-2": {
+  "text": "Invitaría a todos mis amigos y haríamos un asado.",
+  "voice": "javier"
+ },
+ "la-fiesta.tell-3": {
+  "text": "Habría música toda la noche, y yo cantaría tres canciones.",
+  "voice": "javier"
+ },
+ "opiniones.la-opinion": {
+  "text": "la opinión",
+  "voice": "javier"
+ },
+ "opiniones.parecer": {
+  "text": "parecer",
+  "voice": "javier"
+ },
+ "opiniones.de-acuerdo": {
+  "text": "de acuerdo",
+  "voice": "carmen"
+ },
+ "opiniones.la-razon": {
+  "text": "la razón",
+  "voice": "javier"
+ },
+ "opiniones.el-faro": {
+  "text": "el faro",
+  "voice": "mateo"
+ },
+ "opiniones.s01": {
+  "text": "Creo que el faro es muy antiguo.",
+  "voice": "javier"
+ },
+ "opiniones.s02": {
+  "text": "Me parece que tienes razón.",
+  "voice": "carmen"
+ },
+ "opiniones.s03": {
+  "text": "No estoy de acuerdo con Javier.",
+  "voice": "mateo"
+ },
+ "opiniones.s04": {
+  "text": "¿Cuál es tu opinión?",
+  "voice": "lucia"
+ },
+ "opiniones.s05": {
+  "text": "Estas fotos me parecen muy bonitas.",
+  "voice": "javier"
+ },
+ "opiniones.s06": {
+  "text": "Para mí, es el mejor lugar del mundo.",
+  "voice": "carmen"
+ },
+ "opiniones.quizas": {
+  "text": "quizás",
+  "voice": "carmen"
+ },
+ "opiniones.la-ballena": {
+  "text": "la ballena",
+  "voice": "lucia"
+ },
+ "opiniones.el-pinguino": {
+  "text": "el pingüino",
+  "voice": "carmen"
+ },
+ "opiniones.bajar": {
+  "text": "bajar",
+  "voice": "javier"
+ },
+ "opiniones.cambiarse": {
+  "text": "cambiarse",
+  "voice": "carmen"
+ },
+ "opiniones.s07": {
+  "text": "Quizás el barco llegue tarde.",
+  "voice": "mateo"
+ },
+ "opiniones.s08": {
+  "text": "Quizás las ballenas naden cerca de aquí.",
+  "voice": "lucia"
+ },
+ "opiniones.s09": {
+  "text": "Quizás Mateo coma con nosotros.",
+  "voice": "javier"
+ },
+ "opiniones.s10": {
+  "text": "Los pingüinos están bajando al agua.",
+  "voice": "mateo"
+ },
+ "opiniones.s11": {
+  "text": "Tengo que cambiarme de ropa.",
+  "voice": "lucia"
+ },
+ "opiniones.s12": {
+  "text": "Quizás vivamos aquí algún día.",
+  "voice": "javier"
+ },
+ "opiniones.posible": {
+  "text": "posible",
+  "voice": "mateo"
+ },
+ "opiniones.el-abrigo": {
+  "text": "el abrigo",
+  "voice": "mateo"
+ },
+ "opiniones.congelado": {
+  "text": "congelado",
+  "voice": "javier"
+ },
+ "opiniones.la-salida": {
+  "text": "la salida",
+  "voice": "javier"
+ },
+ "opiniones.el-retrato": {
+  "text": "el retrato",
+  "voice": "lucia"
+ },
+ "opiniones.s13": {
+  "text": "Es posible que haga mucho frío.",
+  "voice": "carmen"
+ },
+ "opiniones.s14": {
+  "text": "Quizás sea demasiado tarde.",
+  "voice": "mateo"
+ },
+ "opiniones.s15": {
+  "text": "Es posible que tengamos que esperar.",
+  "voice": "lucia"
+ },
+ "opiniones.s16": {
+  "text": "Llévate el abrigo, por favor.",
+  "voice": "javier"
+ },
+ "opiniones.s17": {
+  "text": "El lago estaba completamente congelado.",
+  "voice": "carmen"
+ },
+ "opiniones.s18": {
+  "text": "Quizás vayamos mañana al faro.",
+  "voice": "mateo"
+ },
+ "opiniones.dudar": {
+  "text": "dudar",
+  "voice": "javier"
+ },
+ "opiniones.la-mentira": {
+  "text": "la mentira",
+  "voice": "javier"
+ },
+ "opiniones.exagerar": {
+  "text": "exagerar",
+  "voice": "carmen"
+ },
+ "opiniones.cierto": {
+  "text": "cierto",
+  "voice": "javier"
+ },
+ "opiniones.el-periodista": {
+  "text": "el periodista",
+  "voice": "mateo"
+ },
+ "opiniones.s19": {
+  "text": "Creo que la historia es cierta.",
+  "voice": "lucia"
+ },
+ "opiniones.s20": {
+  "text": "No creo que sea una mentira.",
+  "voice": "carmen"
+ },
+ "opiniones.s21": {
+  "text": "Dudo que Javier diga la verdad.",
+  "voice": "mateo"
+ },
+ "opiniones.s22": {
+  "text": "Siempre exageras un poco.",
+  "voice": "lucia"
+ },
+ "opiniones.s23": {
+  "text": "La periodista no cree que haya fantasmas.",
+  "voice": "javier"
+ },
+ "opiniones.s24": {
+  "text": "No creo que podamos salir hoy.",
+  "voice": "carmen"
+ },
+ "opiniones.importante": {
+  "text": "importante",
+  "voice": "carmen"
+ },
+ "opiniones.necesario": {
+  "text": "necesario",
+  "voice": "carmen"
+ },
+ "opiniones.proteger": {
+  "text": "proteger",
+  "voice": "javier"
+ },
+ "opiniones.la-naturaleza": {
+  "text": "la naturaleza",
+  "voice": "lucia"
+ },
+ "opiniones.el-planeta": {
+  "text": "el planeta",
+  "voice": "carmen"
+ },
+ "opiniones.s25": {
+  "text": "Es importante que escuches.",
+  "voice": "mateo"
+ },
+ "opiniones.s26": {
+  "text": "Es importante proteger la naturaleza.",
+  "voice": "lucia"
+ },
+ "opiniones.s27": {
+  "text": "Es necesario que todos ayudemos.",
+  "voice": "javier"
+ },
+ "opiniones.s28": {
+  "text": "Solo tenemos un planeta.",
+  "voice": "carmen"
+ },
+ "opiniones.s29": {
+  "text": "Es mejor que salgamos ahora.",
+  "voice": "mateo"
+ },
+ "opiniones.s30": {
+  "text": "Es normal que estés cansado.",
+  "voice": "javier"
+ },
+ "opiniones.el-farero": {
+  "text": "el farero",
+  "voice": "carmen"
+ },
+ "opiniones.la-costa": {
+  "text": "la costa",
+  "voice": "mateo"
+ },
+ "opiniones.solo": {
+  "text": "solo",
+  "voice": "carmen"
+ },
+ "opiniones.el-invento": {
+  "text": "el invento",
+  "voice": "carmen"
+ },
+ "opiniones.la-tinta": {
+  "text": "la tinta",
+  "voice": "javier"
+ },
+ "opiniones.naufragar": {
+  "text": "naufragar",
+  "voice": "carmen"
+ },
+ "opiniones.el-capitan": {
+  "text": "el capitán",
+  "voice": "mateo"
+ },
+ "opiniones.aburrido": {
+  "text": "aburrido",
+  "voice": "mateo"
+ },
+ "opiniones.el-ancla": {
+  "text": "el ancla",
+  "voice": "lucia"
+ },
+ "opiniones.la-senal": {
+  "text": "la señal",
+  "voice": "carmen"
+ },
+ "opiniones.dialog-1": {
+  "text": "Buenos días. ¿Qué le parece el fin del mundo?",
+  "voice": "carmen"
+ },
+ "opiniones.dialog-2": {
+  "text": "Creo que es precioso, pero hace frío.",
+  "voice": "lucia"
+ },
+ "opiniones.dialog-3": {
+  "text": "Dicen que en el faro vive un fantasma. ¿Usted lo cree?",
+  "voice": "carmen"
+ },
+ "opiniones.dialog-4": {
+  "text": "No, no creo que sea verdad.",
+  "voice": "lucia"
+ },
+ "opiniones.dialog-5": {
+  "text": "Mi amigo Javier lo ha visto. Llevaba un abrigo blanco.",
+  "voice": "carmen"
+ },
+ "opiniones.dialog-6": {
+  "text": "Me parece que Javier exagera.",
+  "voice": "lucia"
+ },
+ "opiniones.dialog-7": {
+  "text": "Estoy de acuerdo. ¿Y qué es importante para usted aquí?",
+  "voice": "carmen"
+ },
+ "opiniones.dialog-8": {
+  "text": "Es importante que protejamos la naturaleza.",
+  "voice": "lucia"
+ },
+ "opiniones.dialog-9": {
+  "text": "Muy bien dicho. ¿Cree que veremos ballenas?",
+  "voice": "carmen"
+ },
+ "opiniones.dialog-10": {
+  "text": "Quizás lleguen esta tarde.",
+  "voice": "lucia"
+ },
+ "opiniones.dialog-11": {
+  "text": "Gracias. Y ahora necesito mi micrófono para la sopa.",
+  "voice": "carmen"
+ },
+ "opiniones.story-1": {
+  "text": "Javier jura que ha visto un fantasma en el faro.",
+  "voice": "carmen"
+ },
+ "opiniones.story-2": {
+  "text": "No creo que existan los fantasmas, Javier.",
+  "voice": "lucia"
+ },
+ "opiniones.story-3": {
+  "text": "¡Era blanco y me miraba! Es importante que me creáis.",
+  "voice": "javier"
+ },
+ "opiniones.story-4": {
+  "text": "Por la noche suben todos al faro con una linterna.",
+  "voice": "carmen"
+ },
+ "opiniones.story-5": {
+  "text": "Hace viento, y algo blanco se mueve detrás de la puerta.",
+  "voice": "carmen"
+ },
+ "opiniones.story-6": {
+  "text": "Quizás tengas razón, Javier…",
+  "voice": "mateo"
+ },
+ "opiniones.story-7": {
+  "text": "Carmen abre la puerta y encuentra un pingüino muy enfadado.",
+  "voice": "carmen"
+ },
+ "opiniones.story-8": {
+  "text": "Creo que el fantasma quiere su cena.",
+  "voice": "carmen"
+ },
+ "opiniones.listening-1": {
+  "text": "Creo que es bueno que vengan más barcos.",
+  "voice": "javier"
+ },
+ "opiniones.listening-2": {
+  "text": "Los turistas compran, comen y toman taxis.",
+  "voice": "javier"
+ },
+ "opiniones.listening-3": {
+  "text": "No estoy de acuerdo. Es necesario que protejamos a las ballenas.",
+  "voice": "lucia"
+ },
+ "opiniones.listening-4": {
+  "text": "Los barcos hacen mucho ruido y dejan basura.",
+  "voice": "lucia"
+ },
+ "opiniones.listening-5": {
+  "text": "No creo que diez barcos sean un problema.",
+  "voice": "javier"
+ },
+ "opiniones.listening-6": {
+  "text": "Este año han venido más de cuatrocientos.",
+  "voice": "lucia"
+ },
+ "opiniones.listening-7": {
+  "text": "Mmm. Quizás tengas razón. Yo iría en bici.",
+  "voice": "javier"
+ },
+ "opiniones.reading-1": {
+  "text": "El farero vivía solo en la costa.",
+  "voice": "javier"
+ },
+ "opiniones.reading-2": {
+  "text": "Muchos pensaban que su vida era aburrida.",
+  "voice": "javier"
+ },
+ "opiniones.reading-3": {
+  "text": "Pero cada noche hablaba con los barcos con señales de luz.",
+  "voice": "javier"
+ },
+ "opiniones.reading-4": {
+  "text": "Una noche un barco perdió el ancla y casi naufragó.",
+  "voice": "javier"
+ },
+ "opiniones.reading-5": {
+  "text": "El farero vio al capitán y encendió todas las luces.",
+  "voice": "javier"
+ },
+ "opiniones.reading-6": {
+  "text": "Años después recibió una carta con tinta azul.",
+  "voice": "javier"
+ },
+ "opiniones.reading-7": {
+  "text": "Dicen que el teléfono es un gran invento. Para mí, el mejor es su luz.",
+  "voice": "mateo"
+ },
+ "opiniones.reading-8": {
+  "text": "La carta está todavía hoy en la pared del faro.",
+  "voice": "javier"
+ },
+ "opiniones.tell-1": {
+  "text": "Creo que la vida en el campo es más tranquila.",
+  "voice": "lucia"
+ },
+ "opiniones.tell-2": {
+  "text": "No creo que la ciudad sea mala, pero hay demasiado ruido.",
+  "voice": "lucia"
+ },
+ "opiniones.tell-3": {
+  "text": "Para mí es importante que mis amigos vivan cerca.",
+  "voice": "lucia"
+ },
+ "deseos.desear": {
+  "text": "desear",
+  "voice": "carmen"
+ },
+ "deseos.pedir": {
+  "text": "pedir",
+  "voice": "carmen"
+ },
+ "deseos.cuidar": {
+  "text": "cuidar",
+  "voice": "lucia"
+ },
+ "deseos.la-promesa": {
+  "text": "la promesa",
+  "voice": "javier"
+ },
+ "deseos.despedirse": {
+  "text": "despedirse",
+  "voice": "carmen"
+ },
+ "deseos.s01": {
+  "text": "Quiero despedirme de todos.",
+  "voice": "carmen"
+ },
+ "deseos.s02": {
+  "text": "Quiero que vengas conmigo.",
+  "voice": "mateo"
+ },
+ "deseos.s03": {
+  "text": "Carmen quiere que cuidemos las plantas.",
+  "voice": "lucia"
+ },
+ "deseos.s04": {
+  "text": "Os deseo un buen viaje.",
+  "voice": "javier"
+ },
+ "deseos.s05": {
+  "text": "Es una promesa muy importante.",
+  "voice": "carmen"
+ },
+ "deseos.s06": {
+  "text": "Te pido que me escribas.",
+  "voice": "mateo"
+ },
+ "deseos.ojala": {
+  "text": "ojalá",
+  "voice": "javier"
+ },
+ "deseos.la-salud": {
+  "text": "la salud",
+  "voice": "mateo"
+ },
+ "deseos.el-exito": {
+  "text": "el éxito",
+  "voice": "javier"
+ },
+ "deseos.cumplirse": {
+  "text": "cumplirse",
+  "voice": "lucia"
+ },
+ "deseos.el-deseo": {
+  "text": "el deseo",
+  "voice": "lucia"
+ },
+ "deseos.s07": {
+  "text": "Ojalá volvamos pronto.",
+  "voice": "lucia"
+ },
+ "deseos.s08": {
+  "text": "Espero que tengas mucho éxito.",
+  "voice": "javier"
+ },
+ "deseos.s09": {
+  "text": "Ojalá se cumpla tu deseo.",
+  "voice": "carmen"
+ },
+ "deseos.s10": {
+  "text": "Lo más importante es la salud.",
+  "voice": "lucia"
+ },
+ "deseos.s11": {
+  "text": "¡Que tengáis un buen día!",
+  "voice": "javier"
+ },
+ "deseos.s12": {
+  "text": "Espero aprobar el examen.",
+  "voice": "carmen"
+ },
+ "deseos.en-cuanto": {
+  "text": "en cuanto",
+  "voice": "lucia"
+ },
+ "deseos.jubilarse": {
+  "text": "jubilarse",
+  "voice": "mateo"
+ },
+ "deseos.mayor": {
+  "text": "mayor",
+  "voice": "carmen"
+ },
+ "deseos.el-nacimiento": {
+  "text": "el nacimiento",
+  "voice": "javier"
+ },
+ "deseos.echar-de-menos": {
+  "text": "echar de menos",
+  "voice": "carmen"
+ },
+ "deseos.s13": {
+  "text": "Cuando llegue a casa, te llamaré.",
+  "voice": "mateo"
+ },
+ "deseos.s14": {
+  "text": "Cuando Mateo llega a casa, siempre cocina.",
+  "voice": "lucia"
+ },
+ "deseos.s15": {
+  "text": "Te escribiré en cuanto pueda.",
+  "voice": "javier"
+ },
+ "deseos.s16": {
+  "text": "Os voy a echar de menos.",
+  "voice": "carmen"
+ },
+ "deseos.s17": {
+  "text": "Cuando sea mayor, seré piloto.",
+  "voice": "mateo"
+ },
+ "deseos.s18": {
+  "text": "Mi jefa se jubiló el año pasado.",
+  "voice": "lucia"
+ },
+ "deseos.preocuparse": {
+  "text": "preocuparse",
+  "voice": "mateo"
+ },
+ "deseos.tirar": {
+  "text": "tirar",
+  "voice": "lucia"
+ },
+ "deseos.la-cuerda": {
+  "text": "la cuerda",
+  "voice": "carmen"
+ },
+ "deseos.soltar": {
+  "text": "soltar",
+  "voice": "mateo"
+ },
+ "deseos.el-riesgo": {
+  "text": "el riesgo",
+  "voice": "javier"
+ },
+ "deseos.s19": {
+  "text": "¡No te preocupes!",
+  "voice": "javier"
+ },
+ "deseos.s20": {
+  "text": "¡No sueltes la cuerda!",
+  "voice": "mateo"
+ },
+ "deseos.s21": {
+  "text": "No lo tires a la basura.",
+  "voice": "lucia"
+ },
+ "deseos.s22": {
+  "text": "No vayáis solos, es un riesgo.",
+  "voice": "javier"
+ },
+ "deseos.s23": {
+  "text": "Dame la mano y no mires abajo.",
+  "voice": "carmen"
+ },
+ "deseos.s24": {
+  "text": "¡No me digas!",
+  "voice": "mateo"
+ },
+ "deseos.para-que": {
+  "text": "para que",
+  "voice": "carmen"
+ },
+ "deseos.el-mensaje": {
+  "text": "el mensaje",
+  "voice": "mateo"
+ },
+ "deseos.el-corazon": {
+  "text": "el corazón",
+  "voice": "carmen"
+ },
+ "deseos.la-lagrima": {
+  "text": "la lágrima",
+  "voice": "mateo"
+ },
+ "deseos.la-cima": {
+  "text": "la cima",
+  "voice": "lucia"
+ },
+ "deseos.s25": {
+  "text": "Te doy la llave para que entres.",
+  "voice": "lucia"
+ },
+ "deseos.s26": {
+  "text": "Subimos a la cima para ver el sol.",
+  "voice": "javier"
+ },
+ "deseos.s27": {
+  "text": "Te dejo un mensaje para que no te olvides.",
+  "voice": "carmen"
+ },
+ "deseos.s28": {
+  "text": "Carmen tenía lágrimas en los ojos.",
+  "voice": "mateo"
+ },
+ "deseos.s29": {
+  "text": "Gracias de todo corazón.",
+  "voice": "lucia"
+ },
+ "deseos.s30": {
+  "text": "Lo hago para que seas feliz.",
+  "voice": "carmen"
+ },
+ "deseos.la-cometa": {
+  "text": "la cometa",
+  "voice": "mateo"
+ },
+ "deseos.el-papel": {
+  "text": "el papel",
+  "voice": "carmen"
+ },
+ "deseos.el-hilo": {
+  "text": "el hilo",
+  "voice": "lucia"
+ },
+ "deseos.atar": {
+  "text": "atar",
+  "voice": "carmen"
+ },
+ "deseos.volar": {
+  "text": "volar",
+  "voice": "carmen"
+ },
+ "deseos.el-valle": {
+  "text": "el valle",
+  "voice": "carmen"
+ },
+ "deseos.la-pluma": {
+  "text": "la pluma",
+  "voice": "mateo"
+ },
+ "deseos.susurrar": {
+  "text": "susurrar",
+  "voice": "mateo"
+ },
+ "deseos.el-condor": {
+  "text": "el cóndor",
+  "voice": "javier"
+ },
+ "deseos.la-despedida": {
+  "text": "la despedida",
+  "voice": "mateo"
+ },
+ "deseos.dialog-1": {
+  "text": "No quiero que termine este viaje.",
+  "voice": "lucia"
+ },
+ "deseos.dialog-2": {
+  "text": "No llores. ¡Volveremos!",
+  "voice": "mateo"
+ },
+ "deseos.dialog-3": {
+  "text": "¿Qué harás cuando llegues a casa?",
+  "voice": "lucia"
+ },
+ "deseos.dialog-4": {
+  "text": "Cuando llegue, dormiré tres días.",
+  "voice": "mateo"
+ },
+ "deseos.dialog-5": {
+  "text": "Yo también. Mira, he escrito un deseo para cada uno.",
+  "voice": "lucia"
+ },
+ "deseos.dialog-6": {
+  "text": "¿Y qué me deseas a mí?",
+  "voice": "mateo"
+ },
+ "deseos.dialog-7": {
+  "text": "Que hables español siempre y que no tengas miedo.",
+  "voice": "lucia"
+ },
+ "deseos.dialog-8": {
+  "text": "Y yo espero que seas muy feliz.",
+  "voice": "mateo"
+ },
+ "deseos.dialog-9": {
+  "text": "Gracias. ¿Vendrás a verme a Sevilla?",
+  "voice": "lucia"
+ },
+ "deseos.dialog-10": {
+  "text": "Claro, en cuanto tenga vacaciones.",
+  "voice": "mateo"
+ },
+ "deseos.dialog-11": {
+  "text": "Perfecto. Churro ya te está preparando la cama. ¡La suya!",
+  "voice": "lucia"
+ },
+ "deseos.story-1": {
+  "text": "Es la última noche, y los cuatro cenan al lado del fuego.",
+  "voice": "carmen"
+ },
+ "deseos.story-2": {
+  "text": "Quiero que cada uno pida un deseo.",
+  "voice": "carmen"
+ },
+ "deseos.story-3": {
+  "text": "Ojalá mi restaurante esté siempre lleno.",
+  "voice": "mateo"
+ },
+ "deseos.story-4": {
+  "text": "Yo quiero que volvamos a viajar juntos.",
+  "voice": "lucia"
+ },
+ "deseos.story-5": {
+  "text": "Javier mira el fuego y no dice nada. Es muy raro.",
+  "voice": "carmen"
+ },
+ "deseos.story-6": {
+  "text": "No te preocupes, Javier. Dilo.",
+  "voice": "carmen"
+ },
+ "deseos.story-7": {
+  "text": "Cuando lleguemos a Sevilla, os llevaré a casa en mi taxi.",
+  "voice": "javier"
+ },
+ "deseos.story-8": {
+  "text": "Y quiero que cantéis conmigo. ¡Todo el camino!",
+  "voice": "javier"
+ },
+ "deseos.listening-1": {
+  "text": "Buenos días. Quiero que me escuchéis bien.",
+  "voice": "lucia"
+ },
+ "deseos.listening-2": {
+  "text": "Es posible que haga mucho viento arriba.",
+  "voice": "lucia"
+ },
+ "deseos.listening-3": {
+  "text": "No caminéis solos y no salgáis del camino.",
+  "voice": "lucia"
+ },
+ "deseos.listening-4": {
+  "text": "Tenéis que beber agua, para que no os duela la cabeza.",
+  "voice": "lucia"
+ },
+ "deseos.listening-5": {
+  "text": "Cuando lleguemos al lago, comeremos algo.",
+  "voice": "lucia"
+ },
+ "deseos.listening-6": {
+  "text": "No tiréis nada al suelo, tampoco la fruta.",
+  "voice": "lucia"
+ },
+ "deseos.listening-7": {
+  "text": "Y ojalá veamos un cóndor. ¡Vamos!",
+  "voice": "lucia"
+ },
+ "deseos.reading-1": {
+  "text": "Para la despedida, Mateo ha hecho una cometa de papel.",
+  "voice": "carmen"
+ },
+ "deseos.reading-2": {
+  "text": "Quiero que escribáis vuestros deseos y los atéis al hilo.",
+  "voice": "mateo"
+ },
+ "deseos.reading-3": {
+  "text": "Hay mucho viento, y la cometa vuela sobre el valle.",
+  "voice": "carmen"
+ },
+ "deseos.reading-4": {
+  "text": "Cuando llegue muy arriba, soltaremos el hilo.",
+  "voice": "carmen"
+ },
+ "deseos.reading-5": {
+  "text": "De repente viene un cóndor y vuela a su lado.",
+  "voice": "carmen"
+ },
+ "deseos.reading-6": {
+  "text": "«No habléis, para que no se vaya», susurra Lucía.",
+  "voice": "carmen"
+ },
+ "deseos.reading-7": {
+  "text": "La cometa desaparece en el cielo, y cae una pluma negra.",
+  "voice": "carmen"
+ },
+ "deseos.reading-8": {
+  "text": "Carmen la guarda en su libro. Hoy está en Sevilla.",
+  "voice": "carmen"
+ },
+ "deseos.tell-1": {
+  "text": "Ojalá pueda viajar otra vez con mis amigos.",
+  "voice": "carmen"
+ },
+ "deseos.tell-2": {
+  "text": "Quiero que mi nieta sea feliz y que me llame mucho.",
+  "voice": "carmen"
+ },
+ "deseos.tell-3": {
+  "text": "Cuando tenga ochenta años, aprenderé a tocar la guitarra.",
+  "voice": "carmen"
+ },
  "exam-1.listening-1": {
   "text": "¡Hola, soy Lucía! ¿Tienes tiempo mañana?",
   "voice": "lucia"
@@ -2481,6 +7417,142 @@
  },
  "exam-2.speaking-3": {
   "text": "Muy bien, la compro. ¿Puedo pagar con tarjeta?",
+  "voice": "mateo"
+ },
+ "exam-3.listening-1": {
+  "text": "¡Hola! Acabo de volver al hotel y estoy muy cansado.",
+  "voice": "mateo"
+ },
+ "exam-3.listening-2": {
+  "text": "Esta mañana he quedado con un cocinero que conoce a mi jefe.",
+  "voice": "mateo"
+ },
+ "exam-3.listening-3": {
+  "text": "¡Qué viento! Hoy hace muchísimo frío aquí.",
+  "voice": "mateo"
+ },
+ "exam-3.listening-4": {
+  "text": "Me he perdido, porque no hay ningún mapa de ese pueblo.",
+  "voice": "mateo"
+ },
+ "exam-3.listening-5": {
+  "text": "De repente ha empezado a llover, y he entrado en la primera casa.",
+  "voice": "mateo"
+ },
+ "exam-3.listening-6": {
+  "text": "Y allí vive el cocinero. ¡Hemos hecho una sopa riquísima!",
+  "voice": "mateo"
+ },
+ "exam-3.listening-7": {
+  "text": "Ahora me duelen los pies, así que me quedo en la cama.",
+  "voice": "mateo"
+ },
+ "exam-3.listening-8": {
+  "text": "La receta te la envío mañana, después de desayunar.",
+  "voice": "mateo"
+ },
+ "exam-3.writing-1": {
+  "text": "El año pasado fui a Lima con mi hermano.",
+  "voice": "javier"
+ },
+ "exam-3.writing-2": {
+  "text": "En el aeropuerto perdieron mi equipaje, así que tuve que comprar ropa.",
+  "voice": "javier"
+ },
+ "exam-3.writing-3": {
+  "text": "La camisa más barata me costó veinte euros.",
+  "voice": "javier"
+ },
+ "exam-3.writing-4": {
+  "text": "El segundo día llovió, y nos quedamos en el hotel.",
+  "voice": "javier"
+ },
+ "exam-3.writing-5": {
+  "text": "Aunque hubo problemas, me gustó muchísimo.",
+  "voice": "javier"
+ },
+ "exam-3.speaking-1": {
+  "text": "Hola, soy Lucía. Hoy no puedo ir, porque estoy enferma.",
+  "voice": "lucia"
+ },
+ "exam-3.speaking-2": {
+  "text": "Me duele la garganta y tengo fiebre desde hace dos días.",
+  "voice": "lucia"
+ },
+ "exam-3.speaking-3": {
+  "text": "¿Quedamos el viernes a las seis? Llámame, por favor.",
+  "voice": "lucia"
+ },
+ "exam-4.listening-1": {
+  "text": "Cuando era joven, vivía en un pueblo muy pequeño.",
+  "voice": "javier"
+ },
+ "exam-4.listening-2": {
+  "text": "Había una escuela y un solo coche, el del médico.",
+  "voice": "javier"
+ },
+ "exam-4.listening-3": {
+  "text": "Un día el médico me preguntó: «¿Te gustaría conducir?»",
+  "voice": "javier"
+ },
+ "exam-4.listening-4": {
+  "text": "Yo nunca había conducido, pero dije que sí.",
+  "voice": "javier"
+ },
+ "exam-4.listening-5": {
+  "text": "Así empecé, y he sido taxista cuarenta años.",
+  "voice": "javier"
+ },
+ "exam-4.listening-6": {
+  "text": "Mi hijo cree que debería quedarme en Sevilla.",
+  "voice": "javier"
+ },
+ "exam-4.listening-7": {
+  "text": "Pero el año que viene, si estoy bien de salud, volveré al pueblo.",
+  "voice": "javier"
+ },
+ "exam-4.listening-8": {
+  "text": "Ojalá haya todavía un médico con coche.",
+  "voice": "javier"
+ },
+ "exam-4.writing-1": {
+  "text": "De niña vivía en Sevilla y tenía dos perros.",
+  "voice": "carmen"
+ },
+ "exam-4.writing-2": {
+  "text": "Mi abuelo me contaba historias cada noche.",
+  "voice": "carmen"
+ },
+ "exam-4.writing-3": {
+  "text": "Con dieciocho años me mudé a Madrid para trabajar.",
+  "voice": "carmen"
+ },
+ "exam-4.writing-4": {
+  "text": "Al principio echaba de menos a mi familia.",
+  "voice": "carmen"
+ },
+ "exam-4.writing-5": {
+  "text": "Ahora creo que fue una buena idea.",
+  "voice": "carmen"
+ },
+ "exam-4.writing-6": {
+  "text": "Cuando tenga tiempo, volveré a Madrid.",
+  "voice": "carmen"
+ },
+ "exam-4.writing-7": {
+  "text": "Ojalá mis nietos vengan conmigo.",
+  "voice": "carmen"
+ },
+ "exam-4.speaking-1": {
+  "text": "No te preocupes. Yo en tu lugar hablaría con él.",
+  "voice": "mateo"
+ },
+ "exam-4.speaking-2": {
+  "text": "No creo que sea malo, pero es importante que te escuche.",
+  "voice": "mateo"
+ },
+ "exam-4.speaking-3": {
+  "text": "¿Y si cenamos juntos y lo preparamos?",
   "voice": "mateo"
  },
  "figure.lucia": {
