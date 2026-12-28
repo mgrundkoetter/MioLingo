@@ -1,0 +1,287 @@
+id: el-mercado
+title: Auf dem Markt
+subtitle: Einkaufen, vergleichen und vom Alltag erzählen
+stage: 2
+picture: { es: "Las calles de Guanajuato", de: "Die bunten Häuser von Guanajuato" }
+lessons:
+  - rule:
+      id: este-ese
+      title: "Dieser und der da: este, ese"
+      text:
+        - "*Este* zeigt auf etwas nah bei dir, *ese* auf etwas weiter weg. Beide richten sich nach dem spanischen Wort dahinter."
+        - "Männlich heißt es *este* und *estos*, weiblich *esta* und *estas*. Genauso gehen *ese*, *esos*, *esa*, *esas*."
+      examples:
+        - { es: "este bar", de: "diese Bar" }
+        - { es: "esta silla", de: "dieser Stuhl" }
+        - { es: "esos perros", de: "die Hunde da" }
+        - { es: "esas casas", de: "die Häuser da" }
+      note: "Achtung, männlich endet die Einzahl auf -e, die Mehrzahl aber auf -os: *este plato*, *estos platos*. Nach dem Preis fragst du so: *¿Cuánto cuesta este vestido?*, bei mehreren Dingen *¿Cuánto cuestan estos platos?*"
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Im Deutschen steht beide Male „dieses“. Warum hier „este“ und „esta“?"
+      options: [ "„Vestido“ ist männlich, „camisa“ weiblich.", "Das Hemd ist weiter weg als das Kleid.", "Hemden sind immer Mehrzahl." ]
+    words:
+      - { id: el-mercado, es: "el mercado", de: "der Markt" }
+      - { id: la-camisa, es: "la camisa", de: "das Hemd" }
+      - { id: el-vestido, es: "el vestido", de: "das Kleid" }
+      - { id: rojo, es: "rojo", de: "rot" }
+      - { id: azul, es: "azul", de: "blau" }
+    sentences:
+      - { id: s01, es: "Este vestido es bonito.", de: "Dieses Kleid ist schön.", alt: [ "Este vestido es precioso.", "Este vestido es hermoso.", "Ese vestido es bonito." ], gap: [ Este, Esta, Estos ], why: "*Vestido* ist männlich und Einzahl, also *este*.", rule: este-ese }
+      - { id: s02, es: "Quiero esta camisa azul.", de: "Ich will dieses blaue Hemd.", alt: [ "Yo quiero esta camisa azul.", "Quiero esa camisa azul.", "Yo quiero esa camisa azul." ], gap: [ esta, este, estas ], why: "*Camisa* ist weiblich und Einzahl, also *esta*.", rule: este-ese }
+      - { id: s03, es: "Esa camisa roja es de Mateo.", de: "Das rote Hemd da ist von Mateo.", alt: [ "Aquella camisa roja es de Mateo." ], gap: [ Esa, Ese, Esos ], why: "*Camisa* ist weiblich und Einzahl, also *esa*.", rule: este-ese }
+      - { id: s04, es: "Estas casas son azules.", de: "Diese Häuser sind blau.", alt: [ "Esas casas son azules." ], gap: [ Estas, Estos, Esta ], why: "*Casas* ist weiblich und Mehrzahl, also *estas*.", rule: este-ese }
+      - { id: s05, es: "Estos platos son de México.", de: "Diese Teller sind aus Mexiko.", alt: [ "Estos platos vienen de México.", "Esos platos son de México." ], gap: [ Estos, Estas, Este ], why: "*Platos* ist männlich und Mehrzahl, also *estos*.", rule: este-ese }
+      - { id: s06, es: "El mercado abre a las ocho.", de: "Der Markt öffnet um acht Uhr.", alt: [ "A las ocho abre el mercado." ] }
+  - rule:
+      id: lo-la
+      title: "Ihn, sie, es: lo, la, los, las"
+      text:
+        - "Damit du ein Wort nicht wiederholen musst, nimmst du *lo*, *la*, *los* oder *las*. Es zählt das spanische Wort."
+        - "Das Pronomen steht vor dem Verb: *Lo compro.* An eine Grundform kannst du es anhängen: *Voy a comprarlo.*"
+      examples:
+        - { es: "¿El pan? Lo compro.", de: "Das Brot? Ich kaufe es." }
+        - { es: "¿La cuenta? La pago.", de: "Die Rechnung? Ich bezahle sie." }
+        - { es: "¿Los platos? Los necesito.", de: "Die Teller? Ich brauche sie." }
+        - { es: "No la quiero.", de: "Ich will sie nicht." }
+      note: "*Lo voy a comprar* und *Voy a comprarlo* bedeuten genau das Gleiche."
+    discover:
+      sentences: [ s07 ]
+      q: "Wofür steht hier „lo“?"
+      options: [ "Für das Kleid", "Für die Person, die kauft", "Für den Preis" ]
+    words:
+      - { id: buscar, es: "buscar", de: "suchen" }
+      - { id: comprar, es: "comprar", de: "kaufen" }
+      - { id: llevar, es: "llevar", de: "mitnehmen, tragen" }
+      - { id: el-regalo, es: "el regalo", de: "das Geschenk" }
+      - { id: la-talla, es: "la talla", de: "die Kleidergröße" }
+    sentences:
+      - { id: s07, es: "Este vestido es bonito, lo compro.", de: "Dieses Kleid ist schön, ich kaufe es.", alt: [ "Este vestido es bonito, me lo compro.", "Este vestido es bonito, yo lo compro." ], gap: [ lo, la, los ], why: "*Vestido* ist männlich und Einzahl, also *lo*.", rule: lo-la }
+      - { id: s08, es: "Busco mi maleta. ¿La tienes?", de: "Ich suche meinen Koffer. Hast du ihn?", alt: [ "Yo busco mi maleta. ¿La tienes?", "Busco mi maleta. ¿Tú la tienes?", "Busco mi maleta. ¿La tienes tú?", "Estoy buscando mi maleta. ¿La tienes?" ], gap: [ La, Lo, Las ], why: "*Maleta* ist weiblich, also *la*. Dass „Koffer“ im Deutschen männlich ist, spielt keine Rolle.", rule: lo-la }
+      - { id: s09, es: "¿Estas aceitunas? No las quiero.", de: "Diese Oliven? Ich will sie nicht.", alt: [ "¿Estas aceitunas? Yo no las quiero.", "¿Esas aceitunas? No las quiero." ], gap: [ las, la, los ], why: "*Aceitunas* ist weiblich und Mehrzahl, also *las*.", rule: lo-la }
+      - { id: s10, es: "El regalo es para Carmen.", de: "Das Geschenk ist für Carmen.", gap: [ para, por, con ], why: "Das Geschenk ist für jemanden bestimmt, also *para*.", rule: por-para }
+      - { id: s11, es: "¿Este coche? Voy a comprarlo.", de: "Dieses Auto? Ich werde es kaufen.", alt: [ "¿Este coche? Lo voy a comprar.", "¿Este coche? Yo voy a comprarlo.", "¿Este coche? Yo lo voy a comprar." ] }
+      - { id: s12, es: "Esa no es mi talla.", de: "Das ist nicht meine Größe.", alt: [ "No es mi talla.", "Esta no es mi talla.", "Eso no es mi talla." ], gap: [ mi, mis, me ], why: "*Talla* ist Einzahl, also *mi*.", rule: mi-tu-su }
+  - rule:
+      id: vergleich
+      title: "Vergleichen: más, menos, tan"
+      text:
+        - "*Más* heißt „mehr“, *menos* „weniger“. Dahinter steht die Eigenschaft, und den Vergleich schließt *que* an: *más grande que*."
+        - "Ist etwas gleich, sagst du *tan … como*: *tan grande como*, „so groß wie“."
+      examples:
+        - { es: "más pequeño que", de: "kleiner als" }
+        - { es: "menos picante que", de: "weniger scharf als" }
+        - { es: "tan viejo como", de: "so alt wie" }
+        - { es: "mejor que", de: "besser als" }
+      note: "„Besser“ ist eine Ausnahme und heißt *mejor*, „schlechter“ heißt *peor*. Das Wort selbst kannst du weglassen: *la camisa roja*, *la roja* (das rote)."
+    discover:
+      sentences: [ s13, s15 ]
+      q: "Einmal steht „que“, einmal „como“. Wovon hängt das ab?"
+      options: [ "Davon, ob etwas verschieden oder gleich ist", "Davon, ob es um ein Flugzeug geht", "Davon, ob das Wort männlich ist" ]
+    words:
+      - { id: caro, es: "caro", de: "teuer" }
+      - { id: barato, es: "barato", de: "billig" }
+      - { id: mejor, es: "mejor", de: "besser" }
+      - { id: rapido, es: "rápido", de: "schnell" }
+      - { id: largo, es: "largo", de: "lang" }
+    sentences:
+      - { id: s13, es: "El avión es más rápido que el autobús.", de: "Das Flugzeug ist schneller als der Bus.", gap: [ que, como, de ], why: "Nach *más* heißt „als“ *que*.", rule: vergleich }
+      - { id: s14, es: "Este vestido es más barato.", de: "Dieses Kleid ist billiger.", alt: [ "Este vestido es menos caro.", "Ese vestido es más barato." ], gap: [ más, menos, tan ], why: "„Billiger“ heißt wörtlich „mehr billig“, also *más barato*.", rule: vergleich }
+      - { id: s15, es: "Mi coche es tan viejo como tu coche.", de: "Mein Auto ist so alt wie dein Auto.", alt: [ "Mi coche es tan viejo como el tuyo." ], gap: [ como, que, de ], why: "Nach *tan* heißt „wie“ *como*.", rule: vergleich }
+      - { id: s16, es: "Este hotel es mejor.", de: "Dieses Hotel ist besser.", alt: [ "Ese hotel es mejor." ], gap: [ mejor, mejores, bien ], why: "„Besser“ heißt *mejor*. Es ist nur ein Hotel, also ohne -es.", rule: vergleich }
+      - { id: s17, es: "La camisa azul es más larga que la roja.", de: "Das blaue Hemd ist länger als das rote.", alt: [ "La camisa azul es más larga que la camisa roja." ], gap: [ larga, largo, largas ], why: "*Camisa* ist weiblich und Einzahl, also *larga*.", rule: adjektive }
+      - { id: s18, es: "Las entradas son muy caras.", de: "Die Eintrittskarten sind sehr teuer.", gap: [ caras, caros, cara ], why: "*Entradas* ist weiblich und Mehrzahl, also -as.", rule: adjektive }
+  - rule:
+      id: mucho-poco
+      title: "Viel und wenig: mucho, poco"
+      text:
+        - "Vor einem Ding passen sich *mucho*, *poco* und *demasiado* an: *mucha carne*, *pocos platos*. Beim Verb bleiben sie gleich: *Trabajo mucho.*"
+        - "Nach einer Menge steht *de*: *un vaso de agua*, *un kilo de naranjas*."
+      examples:
+        - { es: "mucho tiempo", de: "viel Zeit" }
+        - { es: "muchas mesas", de: "viele Tische" }
+        - { es: "poca sal", de: "wenig Salz" }
+        - { es: "demasiados coches", de: "zu viele Autos" }
+      note: "Vor einer Eigenschaft heißt „sehr“ *muy* und „zu“ *demasiado*. Beide bleiben gleich: *muy caras*, *demasiado caras*."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "„Muchas“ endet auf -as, „poco“ auf -o. Woran liegt das?"
+      options: [ "An dem Wort, das dahinter steht", "Daran, wer spricht", "„Viel“ ist immer weiblich." ]
+    words:
+      - { id: mucho, es: "mucho", de: "viel" }
+      - { id: poco, es: "poco", de: "wenig" }
+      - { id: demasiado, es: "demasiado", de: "zu viel" }
+      - { id: la-botella, es: "la botella", de: "die Flasche" }
+      - { id: la-naranja, es: "la naranja", de: "die Orange" }
+    sentences:
+      - { id: s19, es: "Hay muchas naranjas.", de: "Es gibt viele Orangen.", gap: [ muchas, muchos, mucho ], why: "*Naranjas* ist weiblich und Mehrzahl, also *muchas*.", rule: mucho-poco }
+      - { id: s20, es: "Tengo poco tiempo.", de: "Ich habe wenig Zeit.", alt: [ "Yo tengo poco tiempo." ], gap: [ poco, poca, pocos ], why: "*Tiempo* ist männlich und Einzahl, also *poco*.", rule: mucho-poco }
+      - { id: s21, es: "Una botella de agua, por favor.", de: "Eine Flasche Wasser, bitte.", alt: [ "Por favor, una botella de agua." ], gap: [ de, del, por ], why: "Nach einer Menge steht nur *de*.", rule: mucho-poco }
+      - { id: s22, es: "Comemos demasiado.", de: "Wir essen zu viel.", alt: [ "Nosotros comemos demasiado.", "Nosotras comemos demasiado." ] }
+      - { id: s23, es: "Quisiera dos kilos de naranjas.", de: "Ich hätte gern zwei Kilo Orangen.", alt: [ "Yo quisiera dos kilos de naranjas.", "Querría dos kilos de naranjas.", "Yo querría dos kilos de naranjas.", "Quiero dos kilos de naranjas.", "Yo quiero dos kilos de naranjas.", "Me gustaría dos kilos de naranjas." ], gap: [ de, en, por ], why: "Nach einer Menge steht *de*.", rule: mucho-poco }
+      - { id: s24, es: "A Javier le gusta mucho el mercado.", de: "Javier mag den Markt sehr.", alt: [ "A Javier le encanta el mercado.", "A Javier le gusta el mercado mucho." ], gap: [ mucho, mucha, muy ], why: "Beim Verb bleibt *mucho* unverändert.", rule: mucho-poco }
+  - rule:
+      id: reflexiv
+      title: "Sich: me, te, se"
+      text:
+        - "Manche Verben tragen im Spanischen ein „sich“, das im Deutschen fehlt: *levantarse* heißt „aufstehen“, *ducharse* „duschen“."
+        - "Das Pronomen steht vor dem Verb und passt zur Person: *me levanto*, *te levantas*, *se levanta*."
+      examples:
+        - { es: "me levanto", de: "ich stehe auf" }
+        - { es: "te levantas", de: "du stehst auf" }
+        - { es: "se levanta", de: "er steht auf, sie steht auf" }
+        - { es: "nos levantamos", de: "wir stehen auf" }
+        - { es: "os levantáis", de: "ihr steht auf" }
+        - { es: "se levantan", de: "sie stehen auf" }
+      note: "Das kennst du schon: *Me llamo Alex* heißt wörtlich „ich nenne mich Alex“."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Einmal steht „me“, einmal „te“ vor dem Verb. Was sagt dieses kleine Wort?"
+      options: [ "Es passt zur Person, die aufsteht.", "Es sagt, wie spät es ist.", "Es macht aus dem Satz eine Frage." ]
+    words:
+      - { id: levantarse, es: "levantarse", de: "aufstehen" }
+      - { id: ducharse, es: "ducharse", de: "duschen" }
+      - { id: quedarse, es: "quedarse", de: "bleiben" }
+      - { id: siempre, es: "siempre", de: "immer" }
+      - { id: la-ropa, es: "la ropa", de: "die Kleidung" }
+    sentences:
+      - { id: s25, es: "Me levanto a las siete.", de: "Ich stehe um sieben Uhr auf.", alt: [ "Yo me levanto a las siete.", "A las siete me levanto." ], gap: [ Me, Se, Te ], why: "Du sprichst von dir, also *me*.", rule: reflexiv }
+      - { id: s26, es: "¿A qué hora te levantas?", de: "Um wie viel Uhr stehst du auf?", alt: [ "¿A qué hora te levantas tú?", "¿Tú a qué hora te levantas?" ], gap: [ te, me, se ], why: "Zu *levantas* gehört *te*.", rule: reflexiv }
+      - { id: s27, es: "Mateo se ducha por la noche.", de: "Mateo duscht abends.", alt: [ "Por la noche, Mateo se ducha.", "Mateo se ducha por las noches." ], gap: [ se, te, me ], why: "Mateo ist ein „er“, also *se*.", rule: reflexiv }
+      - { id: s28, es: "Nos quedamos en el hotel.", de: "Wir bleiben im Hotel.", alt: [ "Nosotros nos quedamos en el hotel.", "Nosotras nos quedamos en el hotel." ], gap: [ Nos, Os, Se ], why: "Zu *quedamos* gehört *nos*.", rule: reflexiv }
+      - { id: s29, es: "Carmen siempre se levanta temprano.", de: "Carmen steht immer früh auf.", alt: [ "Carmen se levanta siempre temprano.", "Carmen se levanta temprano siempre.", "Carmen siempre se levanta pronto." ], gap: [ levanta, levantas, levanto ], why: "Carmen ist eine „sie“, also *levanta*.", rule: reflexiv }
+      - { id: s30, es: "¿Dónde está mi ropa?", de: "Wo ist meine Kleidung?", alt: [ "¿Mi ropa dónde está?" ], gap: [ mi, mis, tu ], why: "*Ropa* ist im Spanischen Einzahl, also *mi*.", rule: mi-tu-su }
+
+dialog:
+  title: Ein Geschenk für Lucía
+  setting: Carmen sucht auf dem Markt von Guanajuato ein Geschenk für ihre Enkelin. Du hilfst ihr.
+  partner: carmen
+  turns:
+    - { es: "¡Qué mercado! Busco un regalo para Lucía.", de: "Was für ein Markt! Ich suche ein Geschenk für Lucía." }
+    - options: [ "Este vestido rojo es bonito.", "Esta vestido rojo es bonito.", "Este vestido rojo tiene hambre." ]
+      de: "Dieses rote Kleid ist schön."
+      why: "*Vestido* ist männlich, also *este*."
+    - { es: "Sí, pero cuesta mil pesos.", de: "Ja, aber es kostet tausend Pesos." }
+    - options: [ "Es demasiado caro.", "Es demasiado tarde.", "Es demasiado rápido." ]
+      de: "Das ist zu teuer."
+      why: "Tausend Pesos sind viel Geld, also *caro*."
+    - { es: "¿Y esa camisa azul? Es más barata.", de: "Und das blaue Hemd da? Es ist billiger." }
+    - options: [ "Me gusta. ¿La compramos?", "Me gusta. ¿Lo compramos?", "Me gusta. ¿Los compramos?" ]
+      de: "Das gefällt mir. Kaufen wir es?"
+      why: "*Camisa* ist weiblich, also *la*."
+    - { es: "Sí. A Lucía le gusta mucho el azul.", de: "Ja. Lucía mag Blau sehr." }
+    - options: [ "¿Qué talla tiene?", "¿Qué hora tiene?", "¿Qué queso tiene?" ]
+      de: "Welche Größe hat sie?"
+      why: "Bei Kleidung heißt „die Größe“ *la talla*."
+    - { es: "Una talla pequeña, como yo.", de: "Eine kleine Größe, wie ich." }
+    - options: [ "Entonces, esta es perfecta.", "Entonces, este es perfecto.", "Entonces, estas son perfectos." ]
+      de: "Dann ist dieses hier perfekt."
+      why: "Es geht um *la camisa*, also *esta* und *perfecta*."
+    - { es: "¡Muy bien! Y si no le gusta, me la quedo yo.", de: "Sehr gut! Und wenn es ihr nicht gefällt, behalte ich es." }
+
+story:
+  title: "El sombrero de Javier"
+  lines:
+    - { es: "Javier busca un sombrero en el mercado.", de: "Javier sucht auf dem Markt einen Hut." }
+    - { es: "Este es demasiado grande y ese es demasiado pequeño.", de: "Dieser ist zu groß, und der da ist zu klein.", voice: javier }
+    - { es: "¿Y este? Es el mejor.", de: "Und der hier? Das ist der beste.", voice: mateo }
+    - { es: "El sombrero cuesta doscientos pesos.", de: "Der Hut kostet zweihundert Pesos." }
+    - { es: "¡Es muy caro! No lo compro.", de: "Der ist sehr teuer! Ich kaufe ihn nicht.", voice: javier }
+    - { es: "Pero hay mucho sol, y Javier lo compra.", de: "Aber die Sonne brennt, und Javier kauft ihn doch." }
+    - { es: "Javier, ¡ahora tienes dos sombreros!", de: "Javier, jetzt hast du zwei Hüte!", voice: lucia }
+    - { es: "¿Dos? ¡Ah, sí! Siempre llevo uno en la maleta.", de: "Zwei? Ach ja! Einen habe ich immer im Koffer dabei.", voice: javier }
+  questions:
+    - { q: "Was sucht Javier?", options: [ "Einen Hut", "Ein Hemd", "Einen Koffer" ] }
+    - { q: "Warum will er ihn zuerst nicht kaufen?", options: [ "Er ist zu teuer.", "Er ist zu klein.", "Er ist nicht schön." ] }
+    - { q: "Wo ist sein anderer Hut?", options: [ "Im Koffer", "Im Taxi", "Auf dem Markt" ] }
+
+listening:
+  title: "Mateo kocht in Mexiko"
+  setting: "Mateo hilft ein paar Tage in einer Küche in Guanajuato und schickt dir eine Sprachnachricht."
+  figure: mateo
+  lines:
+    - { es: "¡Hola! Estoy en Guanajuato y cocino con una amiga.", de: "Hallo! Ich bin in Guanajuato und koche mit einer Freundin.", voice: mateo }
+    - { es: "Nos levantamos a las cinco y media.", de: "Wir stehen um halb sechs auf.", voice: mateo }
+    - { es: "Vamos temprano al mercado, porque es mejor.", de: "Wir gehen früh auf den Markt, weil das besser ist.", voice: mateo }
+    - { es: "Compramos muchos tomates y poca carne.", de: "Wir kaufen viele Tomaten und wenig Fleisch.", voice: mateo }
+    - { es: "Estos tomates son más grandes que en España.", de: "Diese Tomaten sind größer als in Spanien.", voice: mateo }
+    - { es: "Después cocinamos para veinte personas.", de: "Danach kochen wir für zwanzig Personen.", voice: mateo }
+    - { es: "Por la tarde me ducho y me quedo en casa.", de: "Am Nachmittag dusche ich und bleibe zu Hause.", voice: mateo }
+  gist: { q: "Was erzählt Mateo?", options: [ "Wie sein Tag in Mexiko abläuft", "Warum er kein Fleisch mag", "Wann er nach Spanien zurückfliegt" ] }
+  details:
+    - { q: "Wann steht er auf?", options: [ "Um halb sechs", "Um halb fünf", "Um fünf" ] }
+    - { q: "Wovon kauft er viel?", options: [ "Tomaten", "Fleisch", "Orangen" ] }
+    - { q: "Für wie viele Personen kocht er?", options: [ "Für zwanzig", "Für zwölf", "Für fünf" ] }
+  points:
+    - "Mateo ist in Guanajuato und kocht mit einer Freundin."
+    - "Er steht um halb sechs auf und geht früh auf den Markt."
+    - "Er kauft viele Tomaten und wenig Fleisch."
+    - "Die Tomaten sind größer als in Spanien."
+    - "Er kocht für zwanzig Personen und bleibt nachmittags zu Hause."
+
+reading:
+  title: "El loro del mercado"
+  words:
+    - { id: el-puesto, es: "el puesto", de: "der Marktstand" }
+    - { id: la-fruta, es: "la fruta", de: "das Obst" }
+    - { id: la-senora, es: "la señora", de: "die Dame" }
+    - { id: vender, es: "vender", de: "verkaufen" }
+    - { id: la-jaula, es: "la jaula", de: "der Käfig" }
+    - { id: el-loro, es: "el loro", de: "der Papagei" }
+    - { id: amarillo, es: "amarillo", de: "gelb" }
+    - { id: gritar, es: "gritar", de: "schreien" }
+    - { id: la-bolsa, es: "la bolsa", de: "die Tüte" }
+    - { id: el-dinero, es: "el dinero", de: "das Geld" }
+  lines:
+    - { es: "En el mercado hay un puesto de fruta.", de: "Auf dem Markt gibt es einen Obststand." }
+    - { es: "Una señora vende naranjas muy buenas.", de: "Eine Dame verkauft sehr gute Orangen." }
+    - { es: "Al lado, en una jaula, hay un loro amarillo.", de: "Daneben sitzt in einem Käfig ein gelber Papagei." }
+    - { es: "El loro grita: ¡Muy caro, muy caro!", de: "Der Papagei schreit: Sehr teuer, sehr teuer!" }
+    - { es: "Las personas lo escuchan y no compran.", de: "Die Leute hören ihn und kaufen nicht." }
+    - { es: "Mateo compra una bolsa de naranjas y comparte una con el loro.", de: "Mateo kauft eine Tüte Orangen und teilt eine mit dem Papagei." }
+    - { es: "Ahora el loro grita: ¡Muy barato, muy barato!", de: "Jetzt schreit der Papagei: Sehr billig, sehr billig!" }
+    - { es: "Y la señora tiene mucho dinero.", de: "Und die Dame hat viel Geld." }
+  questions:
+    - { q: "Warum kaufen die Leute zuerst nichts?", options: [ "Der Papagei schreit „sehr teuer“.", "Die Orangen sind schlecht.", "Der Stand ist geschlossen." ] }
+    - { q: "Was bekommt der Papagei von Mateo?", options: [ "Eine Orange", "Brot", "Einen neuen Käfig" ] }
+    - { q: "Was schreit der Papagei am Ende?", options: [ "„Sehr billig!“", "„Sehr teuer!“", "„Guten Morgen!“" ] }
+
+literal:
+  dialog:
+    - "Welch Markt! Ich-suche ein Geschenk für Lucía."
+    - "Dieses Kleid rot ist schön."
+    - "Ja, aber es-kostet tausend Pesos."
+    - "Es-ist zu teuer."
+    - "Und dieses-da Hemd blau? Es-ist mehr billig."
+    - "Mir es-gefällt. Es wir-kaufen?"
+    - "Ja. Zu Lucía ihr gefällt sehr das Blau."
+    - "Welche Größe sie-hat?"
+    - "Eine Größe klein, wie ich."
+    - "Dann, dieses ist perfekt."
+    - "Sehr gut! Und wenn nicht ihr es-gefällt, mir es behalte ich."
+  story:
+    - "Javier sucht einen Hut auf dem Markt."
+    - "Dieser ist zu groß und der-da ist zu klein."
+    - "Und dieser? Er-ist der beste."
+    - "Der Hut kostet zweihundert Pesos."
+    - "Er-ist sehr teuer! Nicht ihn ich-kaufe."
+    - "Aber es-gibt viel Sonne, und Javier ihn kauft."
+    - "Javier, jetzt du-hast zwei Hüte!"
+    - "Zwei? Ach, ja! Immer ich-trage einen in dem Koffer."
+  listening:
+    - "Hallo! Ich-bin in Guanajuato und ich-koche mit einer Freundin."
+    - "Uns wir-erheben um die fünf und halbe."
+    - "Wir-gehen früh zum Markt, weil es-ist besser."
+    - "Wir-kaufen viele Tomaten und wenig Fleisch."
+    - "Diese Tomaten sind mehr groß als in Spanien."
+    - "Danach wir-kochen für zwanzig Personen."
+    - "Durch den Nachmittag mich ich-dusche und mich ich-bleibe in Haus."
+  reading:
+    - "Auf dem Markt es-gibt einen Stand von Obst."
+    - "Eine Dame verkauft Orangen sehr gute."
+    - "An-der Seite, in einem Käfig, es-gibt einen Papagei gelb."
+    - "Der Papagei schreit: Sehr teuer, sehr teuer!"
+    - "Die Personen ihn hören und nicht kaufen."
+    - "Mateo kauft eine Tüte von Orangen und teilt eine mit dem Papagei."
+    - "Jetzt der Papagei schreit: Sehr billig, sehr billig!"
+    - "Und die Dame hat viel Geld."

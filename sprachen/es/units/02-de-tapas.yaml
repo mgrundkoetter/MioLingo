@@ -1,0 +1,287 @@
+id: de-tapas
+title: In der Tapasbar
+subtitle: Bestellen, bezahlen und sagen, was dir schmeckt
+stage: 1
+picture: { es: "Una calle de Granada con la Alhambra", de: "Granada mit der Alhambra" }
+lessons:
+  - rule:
+      id: mehrzahl
+      title: "Mehrzahl mit -s und -es"
+      text:
+        - "Endet ein Wort auf einen Vokal, hängst du -s an: *mesa*, *mesas*. Nach einem Konsonanten steht -es: *bar*, *bares*."
+        - "Der Artikel geht mit: Aus *el* wird *los*, aus *la* wird *las*."
+      examples:
+        - { es: "el vaso, los vasos", de: "das Glas, die Gläser" }
+        - { es: "la calle, las calles", de: "die Straße, die Straßen" }
+        - { es: "la ciudad, las ciudades", de: "die Stadt, die Städte" }
+      note: "*Unos* und *unas* heißen „ein paar“: *unas aceitunas*, ein paar Oliven."
+    discover:
+      sentences: [ s02, s04 ]
+      q: "Aus „silla“ wird „sillas“, aus „bar“ wird „bares“. Woran liegt das wohl?"
+      options: [ "„Silla“ endet auf einen Vokal, „bar“ nicht.", "Eine Bar ist größer als ein Stuhl.", "Stühle kann man zählen, Bars nicht." ]
+    words:
+      - { id: la-mesa, es: "la mesa", de: "der Tisch" }
+      - { id: la-silla, es: "la silla", de: "der Stuhl" }
+      - { id: el-plato, es: "el plato", de: "der Teller" }
+      - { id: el-vaso, es: "el vaso", de: "das Glas" }
+      - { id: la-aceituna, es: "la aceituna", de: "die Olive" }
+    sentences:
+      - { id: s01, es: "Tenemos dos mesas.", de: "Wir haben zwei Tische.", alt: [ "Nosotros tenemos dos mesas.", "Nosotras tenemos dos mesas." ], gap: [ mesas, mesa, mesaes ], why: "*Mesa* endet auf einen Vokal, also mit -s.", rule: mehrzahl }
+      - { id: s02, es: "Necesitamos tres sillas.", de: "Wir brauchen drei Stühle.", alt: [ "Nosotros necesitamos tres sillas.", "Nosotras necesitamos tres sillas." ], gap: [ sillas, silla, sillaes ], why: "*Silla* endet auf einen Vokal, also mit -s.", rule: mehrzahl }
+      - { id: s03, es: "Los platos son de Carmen.", de: "Die Teller sind von Carmen.", gap: [ Los, Las, El ], why: "*Platos* ist männlich und Mehrzahl, also *los*.", rule: mehrzahl }
+      - { id: s04, es: "Los amigos trabajan en dos bares.", de: "Die Freunde arbeiten in zwei Bars.", gap: [ bares, bars, bar ], why: "*Bar* endet auf einen Konsonanten, also mit -es.", rule: mehrzahl }
+      - { id: s05, es: "Las aceitunas son de España.", de: "Die Oliven sind aus Spanien.", alt: [ "Las aceitunas vienen de España." ], gap: [ Las, Los, La ], why: "*Aceitunas* ist weiblich und Mehrzahl, also *las*.", rule: mehrzahl }
+      - { id: s06, es: "Mateo tiene cuatro vasos.", de: "Mateo hat vier Gläser." }
+  - rule:
+      id: querer
+      title: "Wollen und bestellen: querer"
+      text:
+        - "*Querer* heißt „wollen“. Wie bei *tener* wird aus dem e oft ein ie: *quiero*, aber *queremos*."
+        - "Höflicher ist *quisiera*, „ich hätte gern“. Ein zweites Verb steht in der Grundform: *Quiero comer.*"
+      examples:
+        - { es: "quiero", de: "ich will" }
+        - { es: "quieres", de: "du willst" }
+        - { es: "quiere", de: "er will, sie will" }
+        - { es: "queremos", de: "wir wollen" }
+        - { es: "queréis", de: "ihr wollt" }
+        - { es: "quieren", de: "sie wollen" }
+      note: "Für „Sie“ nimmst du die Form von „er“, bei mehreren Personen die von „sie“: *¿Quiere pan?*, „Möchten Sie Brot?“. *El agua* ist trotz *el* weiblich: *mucha agua*."
+    discover:
+      sentences: [ s08, s09 ]
+      q: "Vergleiche „quieres“ und „queremos“. Was passiert mit dem ie bei „wir“?"
+      options: [ "Dort steht nur ein e.", "Dort steht nur ein i.", "Es bleibt, wie es ist." ]
+    words:
+      - { id: la-cuenta, es: "la cuenta", de: "die Rechnung" }
+      - { id: la-cerveza, es: "la cerveza", de: "das Bier" }
+      - { id: el-agua, es: "el agua", de: "das Wasser" }
+      - { id: el-pan, es: "el pan", de: "das Brot" }
+      - { id: por-favor, es: "por favor", de: "bitte" }
+    sentences:
+      - { id: s07, es: "Quisiera una cerveza, por favor.", de: "Ich hätte gern ein Bier, bitte.", alt: [ "Yo quisiera una cerveza, por favor.", "Por favor, quisiera una cerveza.", "Querría una cerveza, por favor.", "Yo querría una cerveza, por favor.", "Me gustaría una cerveza, por favor.", "Quiero una cerveza, por favor.", "Yo quiero una cerveza, por favor." ], gap: [ Quisiera, Quieres, Queremos ], why: "„Ich hätte gern“ heißt *quisiera*.", rule: querer }
+      - { id: s08, es: "¿Quieres agua?", de: "Willst du Wasser?", alt: [ "¿Tú quieres agua?", "¿Quieres un agua?", "¿Quieres tú agua?" ] }
+      - { id: s09, es: "Queremos pan y aceitunas.", de: "Wir wollen Brot und Oliven.", alt: [ "Nosotros queremos pan y aceitunas.", "Nosotras queremos pan y aceitunas.", "Queremos aceitunas y pan.", "Nosotros queremos aceitunas y pan.", "Nosotras queremos aceitunas y pan." ], gap: [ Queremos, Queréis, Quieren ], why: "„Wir wollen“ heißt *queremos*.", rule: querer }
+      - { id: s10, es: "¿Qué queréis?", de: "Was wollt ihr?", alt: [ "¿Qué queréis vosotros?", "¿Qué queréis vosotras?", "¿Vosotros qué queréis?", "¿Vosotras qué queréis?" ], gap: [ queréis, queremos, quieres ], why: "„Ihr“ hat die Endung -éis.", rule: querer }
+      - { id: s11, es: "La cuenta, por favor.", de: "Die Rechnung, bitte.", alt: [ "Por favor, la cuenta." ] }
+      - { id: s12, es: "Lucía quiere hablar con Mateo.", de: "Lucía will mit Mateo sprechen.", gap: [ hablar, habla, hablo ], why: "Nach *quiere* steht die Grundform.", rule: querer }
+  - rule:
+      id: gustar
+      title: "Mögen: me gusta"
+      text:
+        - "„Ich mag Käse“ heißt wörtlich „mir gefällt der Käse“: *Me gusta el queso.* Magst du mehrere Dinge, steht *gustan*."
+        - "Wem etwas gefällt, sagen *me* (mir), *te* (dir), *le* (ihm, ihr), *nos* (uns), *os* (euch) und *les* (ihnen)."
+      examples:
+        - { es: "Me gusta el pan.", de: "Ich mag Brot." }
+        - { es: "¿Te gustan las tapas?", de: "Magst du Tapas?" }
+        - { es: "Nos gusta bailar.", de: "Wir tanzen gern." }
+        - { es: "A Mateo le gusta el queso.", de: "Mateo mag Käse." }
+      note: "Nennst du die Person, steht *a* davor, und *le* bleibt: *A Lucía le gusta el jamón.* Vor Dingen wie Käse oder Fleisch steht der Artikel: *Me gusta el queso.* Tust du etwas gern, folgt die Grundform."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Einmal steht „gusta“, einmal „gustan“. Woran liegt das?"
+      options: [ "Käse ist Einzahl, Oliven sind Mehrzahl.", "Käse schmeckt besser als Oliven.", "Es sprechen zwei verschiedene Personen." ]
+    words:
+      - { id: el-queso, es: "el queso", de: "der Käse" }
+      - { id: el-pescado, es: "el pescado", de: "der Fisch" }
+      - { id: la-carne, es: "la carne", de: "das Fleisch" }
+      - { id: el-jamon, es: "el jamón", de: "der Schinken" }
+      - { id: picante, es: "picante", de: "scharf" }
+    sentences:
+      - { id: s13, es: "Me gusta el queso.", de: "Ich mag Käse.", alt: [ "A mí me gusta el queso." ], gap: [ gusta, gustan, gusto ], why: "Käse ist Einzahl, also *gusta*.", rule: gustar }
+      - { id: s14, es: "Me gustan las aceitunas.", de: "Ich mag Oliven.", alt: [ "A mí me gustan las aceitunas." ], gap: [ gustan, gusta, gustas ], why: "Oliven sind Mehrzahl, also *gustan*.", rule: gustar }
+      - { id: s15, es: "¿Te gusta el pescado?", de: "Magst du Fisch?", alt: [ "¿A ti te gusta el pescado?" ], gap: [ gusta, gustan, gustas ], why: "Fisch ist Einzahl, also *gusta*. Dass du gemeint bist, sagt *te*.", rule: gustar }
+      - { id: s16, es: "No me gusta la carne.", de: "Ich mag kein Fleisch.", alt: [ "A mí no me gusta la carne." ], gap: [ me, yo, te ], why: "„Mir“ heißt *me*.", rule: gustar }
+      - { id: s17, es: "Nos gusta cocinar.", de: "Wir kochen gern.", alt: [ "A nosotros nos gusta cocinar.", "A nosotras nos gusta cocinar." ], gap: [ Nos, Nosotros, Os ], why: "„Uns“ heißt *nos*.", rule: gustar }
+      - { id: s18, es: "A Lucía le gusta el jamón.", de: "Lucía mag Schinken.", alt: [ "Le gusta el jamón a Lucía." ], gap: [ le, la, me ], why: "„Ihr“ heißt hier *le*, bei Männern und Frauen gleich.", rule: gustar }
+  - rule:
+      id: verben-er-ir
+      title: "Verben auf -er und -ir"
+      text:
+        - "Beide Gruppen haben fast die gleichen Endungen: *como*, *comes*, *come* und *vivo*, *vives*, *vive*."
+        - "Nur bei „wir“ und „ihr“ hört man den Unterschied: *comemos*, *coméis*, aber *vivimos*, *vivís*."
+      examples:
+        - { es: "como, vivo", de: "ich esse, ich wohne" }
+        - { es: "comes, vives", de: "du isst, du wohnst" }
+        - { es: "come, vive", de: "er isst, sie wohnt" }
+        - { es: "comemos, vivimos", de: "wir essen, wir wohnen" }
+        - { es: "coméis, vivís", de: "ihr esst, ihr wohnt" }
+        - { es: "comen, viven", de: "sie essen, sie wohnen" }
+      note: "Bei „ich“ endet jedes regelmäßige Verb auf -o, egal aus welcher Gruppe."
+    discover:
+      sentences: [ s21, s23 ]
+      q: "Beide Sätze handeln von „wir“. Warum endet das eine Verb auf -emos und das andere auf -imos?"
+      options: [ "Die Grundformen enden auf -er und auf -ir.", "Der eine Satz ist eine Frage.", "Tapas sind Mehrzahl, Fisch ist Einzahl." ]
+    words:
+      - { id: comer, es: "comer", de: "essen" }
+      - { id: beber, es: "beber", de: "trinken" }
+      - { id: vivir, es: "vivir", de: "wohnen, leben" }
+      - { id: compartir, es: "compartir", de: "teilen" }
+      - { id: leer, es: "leer", de: "lesen" }
+    sentences:
+      - { id: s19, es: "Vivo en Alemania.", de: "Ich wohne in Deutschland.", alt: [ "Yo vivo en Alemania." ], gap: [ Vivo, Vive, Vives ], why: "„Ich“ hat die Endung -o.", rule: verben-er-ir }
+      - { id: s20, es: "¿Dónde vives?", de: "Wo wohnst du?", alt: [ "¿Dónde vives tú?", "¿Tú dónde vives?" ], gap: [ vives, vive, vivo ], why: "„Du“ hat die Endung -es.", rule: verben-er-ir }
+      - { id: s21, es: "Comemos pescado.", de: "Wir essen Fisch.", alt: [ "Nosotros comemos pescado.", "Nosotras comemos pescado." ], gap: [ Comemos, Comen, Coméis ], why: "„Wir“ hat bei *comer* die Endung -emos.", rule: verben-er-ir }
+      - { id: s22, es: "Javier bebe agua.", de: "Javier trinkt Wasser.", gap: [ bebe, bebes, bebo ], why: "Javier ist ein „er“, also die Endung -e.", rule: verben-er-ir }
+      - { id: s23, es: "¿Compartimos las tapas?", de: "Teilen wir die Tapas?", alt: [ "¿Nosotros compartimos las tapas?", "¿Nosotras compartimos las tapas?", "¿Compartimos nosotros las tapas?" ], gap: [ las, los, el ], why: "*Tapas* ist weiblich und Mehrzahl, also *las*.", rule: mehrzahl }
+      - { id: s24, es: "Los amigos viven en Granada.", de: "Die Freunde wohnen in Granada.", gap: [ viven, vive, vivimos ], why: "Es sind mehrere, also die Endung -en.", rule: verben-er-ir }
+  - rule:
+      id: hay
+      title: "Es gibt: hay"
+      text:
+        - "*Hay* heißt „es gibt“ oder „da ist, da sind“. Es bleibt immer gleich, ob eins oder viele."
+        - "Danach steht *un*, *una*, eine Zahl oder gar nichts, aber nie *el* oder *la*: *Hay una mesa.*"
+      examples:
+        - { es: "Hay un bar.", de: "Es gibt eine Bar." }
+        - { es: "Hay dos sillas.", de: "Da sind zwei Stühle." }
+        - { es: "No hay queso.", de: "Es gibt keinen Käse." }
+      note: "Das h ist stumm. *Hay* klingt wie „ei“."
+    discover:
+      sentences: [ s25, s27 ]
+      q: "Einmal ist es ein Tisch, einmal sind es drei Bars. Was passiert mit „hay“?"
+      options: [ "Es bleibt gleich.", "Es bekommt in der Mehrzahl ein -s.", "Es fällt in der Mehrzahl weg." ]
+    words:
+      - { id: el-bano, es: "el baño", de: "die Toilette, das Bad" }
+      - { id: el-camarero, es: "el camarero", de: "der Kellner" }
+      - { id: la-terraza, es: "la terraza", de: "die Terrasse" }
+      - { id: aqui, es: "aquí", de: "hier" }
+      - { id: libre, es: "libre", de: "frei" }
+    sentences:
+      - { id: s25, es: "Hay una mesa libre.", de: "Es gibt einen freien Tisch.", gap: [ Hay, Es, Tiene ], why: "„Es gibt“ heißt *hay*.", rule: hay }
+      - { id: s26, es: "¿Hay un baño aquí?", de: "Gibt es hier eine Toilette?", alt: [ "¿Hay un servicio aquí?", "¿Hay servicios aquí?", "¿Hay algún baño aquí?", "¿Aquí hay un baño?", "¿Hay aquí un baño?", "¿Hay baño aquí?", "¿Hay un aseo aquí?", "¿Hay aquí un aseo?" ], gap: [ un, una, el ], why: "Nach *hay* steht nie *el*. *Baño* ist männlich, also *un*.", rule: hay }
+      - { id: s27, es: "En la calle hay tres bares.", de: "In der Straße gibt es drei Bars.", alt: [ "Hay tres bares en la calle." ], gap: [ hay, es, son ], why: "„Es gibt“ heißt *hay*, auch bei mehreren Dingen.", rule: hay }
+      - { id: s28, es: "No hay pan.", de: "Es gibt kein Brot.", gap: [ hay, es, tiene ], why: "„Es gibt“ heißt *hay*, mit *no* davor „es gibt kein“.", rule: hay }
+      - { id: s29, es: "El camarero trabaja en la terraza.", de: "Der Kellner arbeitet auf der Terrasse.", gap: [ trabaja, trabajo, trabajan ], why: "Der Kellner ist ein „er“, also die Endung -a.", rule: verben-ar }
+      - { id: s30, es: "¿Qué hay hoy?", de: "Was gibt es heute?", alt: [ "¿Hoy qué hay?" ] }
+
+dialog:
+  title: Bei Mateo in der Bar
+  setting: Du kommst in die Bar in Sevilla, in der Mateo arbeitet. Heute bedient er auch.
+  partner: mateo
+  turns:
+    - { es: "¡Hola! ¿Quieres una mesa?", de: "Hallo! Möchtest du einen Tisch?" }
+    - options: [ "Sí, para dos personas, por favor.", "Sí, para dos mesas, por favor.", "Sí, somos dos sillas." ]
+      de: "Ja, für zwei Personen, bitte."
+      why: "Einen Tisch bestellt man für Personen: *para dos personas*."
+    - { es: "Hay una mesa libre en la terraza. ¿Qué quieres beber?", de: "Auf der Terrasse ist ein Tisch frei. Was willst du trinken?" }
+    - options: [ "Quisiera un agua, por favor.", "Quisiera una silla, por favor.", "Soy un agua, por favor." ]
+      de: "Ich hätte gern ein Wasser, bitte."
+      why: "Er fragt, was du trinken willst. Höflich bestellst du mit *quisiera*."
+    - { es: "Muy bien. ¿Te gusta el pescado?", de: "Sehr gut. Magst du Fisch?" }
+    - options: [ "Sí, me gusta mucho.", "Sí, me gustan mucho.", "Sí, te gusta mucho." ]
+      de: "Ja, ich mag ihn sehr."
+      why: "Fisch ist Einzahl, also *gusta*. Du sprichst von dir, also *me*."
+    - { es: "Hoy hay gambas y calamares.", de: "Heute gibt es Garnelen und Tintenfisch." }
+    - options: [ "¿Son picantes las gambas?", "¿Son camareros las gambas?", "¿Beben las gambas?" ]
+      de: "Sind die Garnelen scharf?"
+      why: "*Picante* heißt „scharf“, in der Mehrzahl *picantes*."
+    - { es: "Un poco. ¡Pero son muy buenas!", de: "Ein bisschen. Aber sie sind sehr gut!" }
+    - options: [ "Perfecto, quiero las gambas.", "Perfecto, quiere las gambas.", "Perfecto, no como gambas." ]
+      de: "Perfekt, ich nehme die Garnelen."
+      why: "Du sprichst von dir, also *quiero*."
+    - { es: "¡Muy bien! Pero cuidado, el gato también quiere las gambas.", de: "Sehr gut! Aber Vorsicht, die Katze will die Garnelen auch." }
+
+story:
+  title: "Javier y las tapas"
+  lines:
+    - { es: "Lucía, Mateo y Javier comen en un bar de Granada.", de: "Lucía, Mateo und Javier essen in einer Bar in Granada." }
+    - { es: "Aquí la tapa es gratis con la bebida.", de: "Hier ist die Tapa beim Getränk umsonst dabei." }
+    - { es: "Mateo bebe una cerveza y come jamón.", de: "Mateo trinkt ein Bier und isst Schinken." }
+    - { es: "¿La tapa es gratis? ¡Un agua, por favor!", de: "Die Tapa ist umsonst? Ein Wasser, bitte!", voice: javier }
+    - { es: "Javier bebe cinco vasos de agua.", de: "Javier trinkt fünf Gläser Wasser." }
+    - { es: "¡Cinco aguas y cinco tapas! ¡Me gusta Granada!", de: "Fünfmal Wasser und fünf Tapas! Granada gefällt mir!", voice: javier }
+    - { es: "Pero ahora hay un problema.", de: "Aber jetzt gibt es ein Problem." }
+    - { es: "¡Camarero, por favor! ¿Hay un baño?", de: "Herr Ober, bitte! Gibt es eine Toilette?", voice: javier }
+  questions:
+    - { q: "Was bekommt man hier zum Getränk?", options: [ "Eine Tapa", "Ein Brot", "Einen Kaffee" ] }
+    - { q: "Wie viele Gläser trinkt Javier?", options: [ "Fünf", "Zwei", "Drei" ] }
+    - { q: "Was braucht Javier am Ende?", options: [ "Die Toilette", "Die Rechnung", "Noch ein Wasser" ] }
+
+listening:
+  title: "Lucía hat Hunger"
+  setting: "Du bist mit Lucía in Granada unterwegs. Sie schickt dir eine Sprachnachricht."
+  figure: lucia
+  lines:
+    - { es: "¡Hola! Soy Lucía. ¿Te gustan las tapas?", de: "Hallo! Hier ist Lucía. Magst du Tapas?", voice: lucia }
+    - { es: "Hay un bar muy bueno en la calle Elvira.", de: "In der Calle Elvira gibt es eine sehr gute Bar.", voice: lucia }
+    - { es: "Tienen pescado, queso y jamón.", de: "Sie haben Fisch, Käse und Schinken.", voice: lucia }
+    - { es: "La terraza es pequeña, solo hay cuatro mesas.", de: "Die Terrasse ist klein, es gibt nur vier Tische.", voice: lucia }
+    - { es: "A Mateo le gusta mucho la carne de aquí.", de: "Mateo mag das Fleisch hier sehr.", voice: lucia }
+    - { es: "Comemos a las dos.", de: "Wir essen um zwei Uhr.", voice: lucia }
+    - { es: "¿Quieres comer con nosotros?", de: "Willst du mit uns essen?", voice: lucia }
+  gist: { q: "Was möchte Lucía?", options: [ "Sie lädt dich zum Essen ein.", "Sie sucht ihren Hund.", "Sie will zusammen kochen." ] }
+  details:
+    - { q: "Was gibt es in der Bar?", options: [ "Fisch, Käse und Schinken", "Nur Oliven und Brot", "Nur Getränke" ] }
+    - { q: "Wie viele Tische hat die Terrasse?", options: [ "Vier", "Zwei", "Fünf" ] }
+    - { q: "Wer mag das Fleisch dort?", options: [ "Mateo", "Javier", "Carmen" ] }
+  points:
+    - "Die Bar ist in der Calle Elvira."
+    - "Es gibt Fisch, Käse und Schinken."
+    - "Auf der Terrasse stehen nur vier Tische."
+    - "Mateo mag das Fleisch dort."
+    - "Gegessen wird um zwei, und du bist eingeladen."
+
+reading:
+  title: "La tortilla de Mateo"
+  words:
+    - { id: la-receta, es: "la receta", de: "das Rezept" }
+    - { id: el-secreto, es: "el secreto", de: "das Geheimnis" }
+    - { id: el-huevo, es: "el huevo", de: "das Ei" }
+    - { id: la-patata, es: "la patata", de: "die Kartoffel" }
+    - { id: el-aceite, es: "el aceite", de: "das Öl" }
+    - { id: la-sal, es: "la sal", de: "das Salz" }
+    - { id: la-cocina, es: "la cocina", de: "die Küche" }
+    - { id: cortar, es: "cortar", de: "schneiden" }
+    - { id: la-cebolla, es: "la cebolla", de: "die Zwiebel" }
+    - { id: caliente, es: "caliente", de: "heiß" }
+  lines:
+    - { es: "Mateo cocina una tortilla. La receta tiene un secreto.", de: "Mateo macht eine Tortilla. Das Rezept hat ein Geheimnis." }
+    - { es: "Necesita huevos, patatas, aceite y sal.", de: "Er braucht Eier, Kartoffeln, Öl und Salz." }
+    - { es: "Lucía también trabaja en la cocina.", de: "Lucía arbeitet auch in der Küche." }
+    - { es: "¿Corto la cebolla?", de: "Soll ich die Zwiebel schneiden?", voice: lucia }
+    - { es: "¡No! ¡La tortilla no tiene cebolla!", de: "Nein! In die Tortilla kommt keine Zwiebel!", voice: mateo }
+    - { es: "Pero a Lucía le gusta la cebolla.", de: "Aber Lucía mag Zwiebeln." }
+    - { es: "Mateo come la tortilla caliente y dice que es perfecta.", de: "Mateo isst die heiße Tortilla und sagt, dass sie perfekt ist." }
+    - { es: "Ahora la receta tiene dos secretos.", de: "Jetzt hat das Rezept zwei Geheimnisse." }
+  questions:
+    - { q: "Was will Mateo nicht in der Tortilla?", options: [ "Zwiebeln", "Kartoffeln", "Salz" ] }
+    - { q: "Wie findet Mateo die Tortilla?", options: [ "Perfekt", "Zu scharf", "Zu salzig" ] }
+    - { q: "Was ist wohl das zweite Geheimnis?", options: [ "Lucía hat doch Zwiebeln hineingetan.", "Lucía hat die Tortilla gekauft.", "Mateo hat die Eier vergessen." ] }
+
+literal:
+  dialog:
+    - "Hallo! Willst-du einen Tisch?"
+    - "Ja, für zwei Personen, für Gefallen."
+    - "Es-gibt einen Tisch frei auf der Terrasse. Was willst-du trinken?"
+    - "Ich-hätte-gern ein Wasser, für Gefallen."
+    - "Sehr gut. Dir gefällt der Fisch?"
+    - "Ja, mir gefällt sehr."
+    - "Heute es-gibt Garnelen und Tintenfische."
+    - "Sind scharf die Garnelen?"
+    - "Ein bisschen. Aber sie-sind sehr gut!"
+    - "Perfekt, ich-will die Garnelen."
+    - "Sehr gut! Aber Vorsicht, die Katze auch will die Garnelen."
+  story:
+    - "Lucía, Mateo und Javier essen in einer Bar von Granada."
+    - "Hier die Tapa ist gratis mit dem Getränk."
+    - "Mateo trinkt ein Bier und isst Schinken."
+    - "Die Tapa ist gratis? Ein Wasser, für Gefallen!"
+    - "Javier trinkt fünf Gläser von Wasser."
+    - "Fünf Wasser und fünf Tapas! Mir gefällt Granada!"
+    - "Aber jetzt es-gibt ein Problem."
+    - "Kellner, für Gefallen! Es-gibt eine Toilette?"
+  listening:
+    - "Hallo! Ich-bin Lucía. Dir gefallen die Tapas?"
+    - "Es-gibt eine Bar sehr gut in der Straße Elvira."
+    - "Sie-haben Fisch, Käse und Schinken."
+    - "Die Terrasse ist klein, nur es-gibt vier Tische."
+    - "Zu Mateo ihm gefällt sehr das Fleisch von hier."
+    - "Wir-essen um die zwei."
+    - "Willst-du essen mit uns?"
+  reading:
+    - "Mateo kocht eine Tortilla. Das Rezept hat ein Geheimnis."
+    - "Er-braucht Eier, Kartoffeln, Öl und Salz."
+    - "Lucía auch arbeitet in der Küche."
+    - "Schneide-ich die Zwiebel?"
+    - "Nein! Die Tortilla nicht hat Zwiebel!"
+    - "Aber zu Lucía ihr gefällt die Zwiebel."
+    - "Mateo isst die Tortilla heiß und sagt dass sie-ist perfekt."
+    - "Jetzt das Rezept hat zwei Geheimnisse."

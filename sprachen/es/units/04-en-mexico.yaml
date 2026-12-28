@@ -1,0 +1,283 @@
+id: en-mexico
+title: Unterwegs in Mexiko
+subtitle: Nach dem Weg fragen, Karten kaufen und ankommen
+stage: 2
+picture: { es: "La pirámide de Chichén Itzá", de: "Die Pyramide von Chichén Itzá" }
+lessons:
+  - rule:
+      id: ortsangaben
+      title: "Neben, gegenüber, hinter"
+      text:
+        - "Viele Ortsangaben enden auf *de*: *al lado de* (neben), *enfrente de* (gegenüber von), *cerca de* (in der Nähe von), *detrás de* (hinter)."
+        - "Aus *de* und *el* wird *del*: *al lado del bar*, aber *al lado de la casa*."
+      examples:
+        - { es: "cerca del cine", de: "in der Nähe des Kinos" }
+        - { es: "lejos de la playa", de: "weit weg vom Strand" }
+        - { es: "detrás de la casa", de: "hinter dem Haus" }
+        - { es: "enfrente del bar", de: "gegenüber der Bar" }
+      note: "Wo etwas Bestimmtes ist, steht mit *estar*. *Hay* nimmst du, wenn du sagst, dass es etwas gibt: *Hay un hotel. El hotel está aquí.*"
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Einmal steht „del“, einmal „de la“. Woran liegt das?"
+      options: [ "Das Wort dahinter ist einmal männlich, einmal weiblich.", "Das Museum ist näher als der Bahnhof.", "„Del“ steht nur bei Hotels." ]
+    words:
+      - { id: la-estacion, es: "la estación", de: "der Bahnhof" }
+      - { id: el-puente, es: "el puente", de: "die Brücke" }
+      - { id: el-museo, es: "el museo", de: "das Museum" }
+      - { id: al-lado, es: "al lado", de: "nebenan" }
+      - { id: enfrente, es: "enfrente", de: "gegenüber" }
+    sentences:
+      - { id: s01, es: "El hotel está al lado del museo.", de: "Das Hotel ist neben dem Museum.", alt: [ "El hotel está junto al museo." ], gap: [ del, "de el", "de la" ], why: "*Museo* ist männlich. Aus *de* und *el* wird *del*.", rule: ortsangaben }
+      - { id: s02, es: "El museo está enfrente de la estación.", de: "Das Museum ist gegenüber vom Bahnhof.", alt: [ "El museo está frente a la estación." ], gap: [ la, el, un ], why: "*Estación* ist weiblich, also *de la*.", rule: ortsangaben }
+      - { id: s03, es: "¿Dónde está la estación?", de: "Wo ist der Bahnhof?", alt: [ "¿La estación dónde está?", "¿Dónde queda la estación?" ], gap: [ está, es, hay ], why: "Wo etwas Bestimmtes ist, steht mit *estar*.", rule: ser-estar }
+      - { id: s04, es: "Estamos cerca del puente.", de: "Wir sind in der Nähe der Brücke.", alt: [ "Nosotros estamos cerca del puente.", "Nosotras estamos cerca del puente." ], gap: [ del, "de la", al ], why: "Nach *cerca* steht *de*. *Puente* ist männlich, also *del*.", rule: ortsangaben }
+      - { id: s05, es: "Detrás de la estación hay un bar.", de: "Hinter dem Bahnhof gibt es eine Bar.", alt: [ "Hay un bar detrás de la estación." ], gap: [ hay, está, es ], why: "„Es gibt“ heißt *hay*.", rule: hay }
+      - { id: s06, es: "La playa está lejos de aquí.", de: "Der Strand ist weit weg von hier.", gap: [ está, es, hay ], why: "Wo etwas ist, steht mit *estar*.", rule: ser-estar }
+  - rule:
+      id: poder
+      title: "Können und dürfen: poder"
+      text:
+        - "*Poder* heißt „können“ und „dürfen“. Aus dem o wird ein ue, außer bei „wir“ und „ihr“: *puedo*, aber *podemos*."
+        - "Danach steht ein Verb in der Grundform: *¿Puedo entrar?*"
+      examples:
+        - { es: "puedo", de: "ich kann" }
+        - { es: "puedes", de: "du kannst" }
+        - { es: "puede", de: "er kann, sie kann" }
+        - { es: "podemos", de: "wir können" }
+        - { es: "podéis", de: "ihr könnt" }
+        - { es: "pueden", de: "sie können" }
+      note: "Trifft eine Handlung einen Menschen, steht davor ein *a*: *Ayudo a mi hermano*, „ich helfe meinem Bruder“."
+    discover:
+      sentences: [ s07, s09 ]
+      q: "Vergleiche „puedo“ und „podemos“. Welche Form behält das o der Grundform „poder“?"
+      options: [ "Die Form für „wir“", "Die Form für „ich“", "Keine von beiden" ]
+    words:
+      - { id: ayudar, es: "ayudar", de: "helfen" }
+      - { id: pagar, es: "pagar", de: "bezahlen" }
+      - { id: entrar, es: "entrar", de: "hineingehen" }
+      - { id: la-tarjeta, es: "la tarjeta", de: "die Karte (zum Bezahlen)" }
+      - { id: la-entrada, es: "la entrada", de: "die Eintrittskarte" }
+    sentences:
+      - { id: s07, es: "¿Puedo pagar con tarjeta?", de: "Kann ich mit Karte bezahlen?", alt: [ "¿Yo puedo pagar con tarjeta?", "¿Se puede pagar con tarjeta?", "¿Puedo pagar con la tarjeta?" ], gap: [ pagar, pago, paga ], why: "Nach *puedo* steht die Grundform.", rule: poder }
+      - { id: s08, es: "¿Puedes ayudar a mi abuela?", de: "Kannst du meiner Großmutter helfen?", alt: [ "¿Tú puedes ayudar a mi abuela?", "¿Puedes ayudarle a mi abuela?" ], gap: [ ayudar, ayudas, ayuda ], why: "Nach *puedes* steht die Grundform.", rule: poder }
+      - { id: s09, es: "No podemos entrar.", de: "Wir können nicht hineingehen.", alt: [ "Nosotros no podemos entrar.", "Nosotras no podemos entrar.", "No podemos pasar.", "Nosotros no podemos pasar.", "Nosotras no podemos pasar." ], gap: [ podemos, podéis, pueden ], why: "„Wir können“ heißt *podemos*, mit o.", rule: poder }
+      - { id: s10, es: "Mateo puede cocinar hoy.", de: "Mateo kann heute kochen.", alt: [ "Hoy Mateo puede cocinar.", "Mateo hoy puede cocinar.", "Hoy puede cocinar Mateo." ], gap: [ puede, puedo, pueden ], why: "Mateo ist ein „er“, also *puede*.", rule: poder }
+      - { id: s11, es: "¿Podéis hablar con el camarero?", de: "Könnt ihr mit dem Kellner sprechen?", alt: [ "¿Vosotros podéis hablar con el camarero?", "¿Vosotras podéis hablar con el camarero?" ] }
+      - { id: s12, es: "Las entradas están en la mesa.", de: "Die Eintrittskarten liegen auf dem Tisch.", alt: [ "Las entradas están sobre la mesa.", "Las entradas están encima de la mesa." ], gap: [ están, son, está ], why: "Wo etwas ist, steht mit *estar*. Es sind mehrere, also *están*.", rule: ser-estar }
+  - rule:
+      id: tener-que
+      title: "Müssen: tener que, hay que"
+      text:
+        - "„Ich muss“ heißt *tengo que*. Danach steht die Grundform: *Tengo que trabajar.*"
+        - "Gilt etwas für alle, sagst du *hay que*, „man muss“. Diese Form bleibt immer gleich."
+      examples:
+        - { es: "Tienes que leer.", de: "Du musst lesen." }
+        - { es: "Tenéis que pagar.", de: "Ihr müsst bezahlen." }
+        - { es: "Hay que esperar.", de: "Man muss warten." }
+      note: "Das kleine *que* darf nicht fehlen. *Tengo un perro* heißt „ich habe einen Hund“, *tengo que comer* „ich muss essen“."
+    discover:
+      sentences: [ s14, s15 ]
+      q: "Ein Satz nennt keine bestimmte Person. Welcher Anfang heißt „man muss“?"
+      options: [ "„Hay que“", "„Tengo que“", "Beide" ]
+    words:
+      - { id: esperar, es: "esperar", de: "warten" }
+      - { id: cambiar, es: "cambiar", de: "umsteigen, wechseln, umtauschen" }
+      - { id: el-billete, es: "el billete", de: "die Fahrkarte" }
+      - { id: el-autobus, es: "el autobús", de: "der Bus" }
+      - { id: la-maleta, es: "la maleta", de: "der Koffer" }
+    sentences:
+      - { id: s13, es: "Tenemos que esperar el autobús.", de: "Wir müssen auf den Bus warten.", alt: [ "Nosotros tenemos que esperar el autobús.", "Nosotras tenemos que esperar el autobús.", "Tenemos que esperar al autobús.", "Nosotros tenemos que esperar al autobús.", "Nosotras tenemos que esperar al autobús.", "Debemos esperar el autobús.", "Nosotros debemos esperar el autobús.", "Nosotras debemos esperar el autobús." ], gap: [ esperar, esperamos, espera ], why: "Nach *tenemos que* steht die Grundform.", rule: tener-que }
+      - { id: s14, es: "Tengo que pagar el billete.", de: "Ich muss die Fahrkarte bezahlen.", alt: [ "Yo tengo que pagar el billete.", "Debo pagar el billete.", "Yo debo pagar el billete." ], gap: [ que, de, a ], why: "„Müssen“ heißt *tener que*.", rule: tener-que }
+      - { id: s15, es: "Hay que cambiar en Mérida.", de: "Man muss in Mérida umsteigen.", alt: [ "Hay que cambiar de autobús en Mérida.", "Se tiene que cambiar en Mérida.", "En Mérida hay que cambiar.", "Hay que hacer transbordo en Mérida." ], gap: [ Hay, Tengo, Es ], why: "„Man muss“ heißt *hay que*.", rule: tener-que }
+      - { id: s16, es: "¿Tienes que trabajar hoy?", de: "Musst du heute arbeiten?", alt: [ "¿Debes trabajar hoy?", "¿Tú tienes que trabajar hoy?", "¿Hoy tienes que trabajar?", "¿Hoy tú tienes que trabajar?" ] }
+      - { id: s17, es: "Carmen tiene que cambiar el billete.", de: "Carmen muss die Fahrkarte umtauschen.", alt: [ "Carmen debe cambiar el billete.", "Carmen tiene que cambiar su billete." ], gap: [ tiene, tienes, tienen ], why: "Carmen ist eine „sie“, also *tiene*.", rule: tener-que }
+      - { id: s18, es: "Tu maleta es muy grande.", de: "Dein Koffer ist sehr groß.", gap: [ Tu, Tus, Te ], why: "Es ist nur ein Koffer, also *tu*.", rule: mi-tu-su }
+  - rule:
+      id: aufforderung
+      title: "Sagen, was zu tun ist"
+      text:
+        - "Sprichst du jemanden mit „du“ an, nimmst du einfach die Form von „er“: *Mateo espera*, *¡Espera!*"
+        - "Ein paar häufige Verben sind kurz und unregelmäßig: *ve* (geh), *ven* (komm), *haz* (mach), *pon* (stell)."
+      examples:
+        - { es: "¡Espera!", de: "Warte!" }
+        - { es: "¡Lee esto!", de: "Lies das!" }
+        - { es: "¡Abre la puerta!", de: "Öffne die Tür!" }
+        - { es: "¡Ven aquí!", de: "Komm her!" }
+      note: "Mit „nicht“ ändert sich die Endung: *¡No esperes!* Diese Formen musst du jetzt nur erkennen."
+    discover:
+      sentences: [ s22 ]
+      q: "„Du wartest“ heißt „esperas“. Was ist bei der Aufforderung anders?"
+      options: [ "Das -s am Ende fehlt.", "Am Ende steht ein -r.", "Vorne steht „tú“." ]
+    words:
+      - { id: girar, es: "girar", de: "abbiegen" }
+      - { id: cruzar, es: "cruzar", de: "überqueren" }
+      - { id: a-la-derecha, es: "a la derecha", de: "rechts" }
+      - { id: a-la-izquierda, es: "a la izquierda", de: "links" }
+      - { id: todo-recto, es: "todo recto", de: "geradeaus" }
+    sentences:
+      - { id: s19, es: "¡Gira a la derecha!", de: "Bieg rechts ab!", alt: [ "¡Dobla a la derecha!", "¡Tuerce a la derecha!" ], gap: [ Gira, Giras, Girar ], why: "Für die Aufforderung nimmst du die Form ohne -s.", rule: aufforderung }
+      - { id: s20, es: "¡Cruza la calle!", de: "Überquere die Straße!", gap: [ Cruza, Cruzas, Cruzo ], why: "Für die Aufforderung nimmst du die Form ohne -s.", rule: aufforderung }
+      - { id: s21, es: "¡Ve todo recto!", de: "Geh geradeaus!", alt: [ "¡Ve recto!", "¡Sigue todo recto!", "¡Sigue recto!", "¡Camina todo recto!" ], gap: [ Ve, Vas, Voy ], why: "*Ir* ist unregelmäßig: „Geh!“ heißt *ve*.", rule: aufforderung }
+      - { id: s22, es: "Espera aquí, por favor.", de: "Warte hier, bitte.", alt: [ "Por favor, espera aquí." ], gap: [ Espera, Esperas, Esperar ], why: "Für die Aufforderung nimmst du die Form ohne -s.", rule: aufforderung }
+      - { id: s23, es: "El museo está a la izquierda.", de: "Das Museum ist links.", alt: [ "A la izquierda está el museo." ] }
+      - { id: s24, es: "¡Come un taco!", de: "Iss einen Taco!", alt: [ "¡Cómete un taco!" ], gap: [ Come, Comes, Comer ], why: "Für die Aufforderung nimmst du die Form ohne -s.", rule: aufforderung }
+  - rule:
+      id: por-para
+      title: "Zweimal für: por und para"
+      text:
+        - "*Para* zeigt auf ein Ziel: für wen etwas ist, wozu oder wohin. *El regalo es para ti.*"
+        - "*Por* nennt den Grund oder die Tageszeit: *Gracias por la cena*, *por la noche*."
+      examples:
+        - { es: "para mi madre", de: "für meine Mutter" }
+        - { es: "el tren para Madrid", de: "der Zug nach Madrid" }
+        - { es: "gracias por todo", de: "danke für alles" }
+        - { es: "por la noche", de: "nachts, abends" }
+      note: "Merkhilfe: *Para* schaut nach vorn auf das Ziel, *por* zurück auf den Grund."
+    discover:
+      sentences: [ s25, s28 ]
+      q: "Beide Male steht im Deutschen „für“. Wann heißt es „para“?"
+      options: [ "Wenn etwas für jemanden bestimmt ist", "Wenn man sich bedankt", "Wenn es ums Essen geht" ]
+    words:
+      - { id: el-viaje, es: "el viaje", de: "die Reise" }
+      - { id: el-avion, es: "el avión", de: "das Flugzeug" }
+      - { id: el-mapa, es: "el mapa", de: "der Stadtplan" }
+      - { id: la-tarde, es: "la tarde", de: "der Nachmittag" }
+      - { id: salir, es: "salir", de: "abfahren, hinausgehen" }
+    sentences:
+      - { id: s25, es: "El mapa es para ti.", de: "Der Stadtplan ist für dich.", gap: [ para, por, a ], why: "Der Plan ist für jemanden bestimmt, also *para*.", rule: por-para }
+      - { id: s26, es: "El autobús sale por la tarde.", de: "Der Bus fährt am Nachmittag ab.", alt: [ "Por la tarde sale el autobús.", "Por la tarde el autobús sale." ], gap: [ por, para, de ], why: "Tageszeiten stehen mit *por*.", rule: por-para }
+      - { id: s27, es: "Necesitamos dos billetes para Mérida.", de: "Wir brauchen zwei Fahrkarten nach Mérida.", alt: [ "Nosotros necesitamos dos billetes para Mérida.", "Nosotras necesitamos dos billetes para Mérida.", "Necesitamos dos billetes a Mérida.", "Nosotros necesitamos dos billetes a Mérida.", "Nosotras necesitamos dos billetes a Mérida." ], gap: [ para, por, en ], why: "Mérida ist das Ziel, also *para*.", rule: por-para }
+      - { id: s28, es: "Gracias por la cena.", de: "Danke für das Abendessen.", gap: [ por, para, a ], why: "Das Essen ist der Grund für den Dank, also *por*.", rule: por-para }
+      - { id: s29, es: "El avión sale a las ocho.", de: "Das Flugzeug startet um acht Uhr.", alt: [ "El avión despega a las ocho.", "A las ocho despega el avión.", "A las ocho sale el avión." ], gap: [ sale, sales, salen ], why: "Das Flugzeug ist Einzahl, also *sale*.", rule: verben-er-ir }
+      - { id: s30, es: "El viaje es muy bonito.", de: "Die Reise ist sehr schön.", gap: [ bonito, bonita, bonitos ], why: "*Viaje* ist im Spanischen männlich, also -o.", rule: adjektive }
+
+dialog:
+  title: Wo bleibt Javier?
+  setting: Du wartest in Mérida am Bus zur Pyramide. Javier ruft dich an, er findet die Haltestelle nicht.
+  partner: javier
+  turns:
+    - { es: "¡Hola! Estoy en el hotel. ¿Dónde está el autobús?", de: "Hallo! Ich bin im Hotel. Wo ist der Bus?" }
+    - options: [ "Está al lado del museo.", "Es al lado del museo.", "Hay al lado del museo." ]
+      de: "Er ist neben dem Museum."
+      why: "Wo etwas Bestimmtes ist, steht mit *estar*."
+    - { es: "¿Y cómo voy al museo?", de: "Und wie komme ich zum Museum?" }
+    - options: [ "Ve todo recto y gira a la izquierda.", "Ve todo recto y come a la izquierda.", "Ve al cine y espera a la noche." ]
+      de: "Geh geradeaus und bieg links ab."
+      why: "*Gira* heißt „bieg ab“."
+    - { es: "Vale. ¿Tengo que comprar un billete?", de: "Okay. Muss ich eine Fahrkarte kaufen?" }
+    - options: [ "No, tengo un billete para ti.", "No, tengo un billete por ti.", "No, tengo una maleta para ti." ]
+      de: "Nein, ich habe eine Fahrkarte für dich."
+      why: "Die Fahrkarte ist für jemanden bestimmt, also *para*."
+    - { es: "¡Gracias! ¿A qué hora sale el autobús?", de: "Danke! Um wie viel Uhr fährt der Bus ab?" }
+    - options: [ "Sale a las nueve menos cuarto.", "Sale en nueve menos cuarto.", "Sale para las nueve maletas." ]
+      de: "Er fährt um Viertel vor neun ab."
+      why: "„Um“ heißt bei Uhrzeiten *a las*."
+    - { es: "¡Pero ya son las nueve menos veinte!", de: "Aber es ist schon zwanzig vor neun!" }
+    - options: [ "¡Tienes que correr!", "¡Tienes que dormir!", "¡Tienes que cocinar!" ]
+      de: "Du musst rennen!"
+      why: "Es sind nur noch fünf Minuten. *Correr* heißt „rennen“."
+    - { es: "¿Correr? ¡Imposible! ¡Voy en taxi!", de: "Rennen? Unmöglich! Ich nehme ein Taxi!" }
+
+story:
+  title: "El mapa de Mateo"
+  lines:
+    - { es: "Lucía, Mateo y Carmen están en Mérida, en México.", de: "Lucía, Mateo und Carmen sind in Mérida in Mexiko." }
+    - { es: "Quieren ir al hotel. Mateo tiene un mapa.", de: "Sie wollen zum Hotel. Mateo hat einen Stadtplan." }
+    - { es: "Todo recto, y ahora a la derecha.", de: "Geradeaus, und jetzt nach rechts.", voice: mateo }
+    - { es: "Mateo, otra vez estamos en la estación.", de: "Mateo, wir sind schon wieder am Bahnhof.", voice: lucia }
+    - { es: "Carmen está cansada y la maleta es grande.", de: "Carmen ist müde, und der Koffer ist groß." }
+    - { es: "No puedo más. Lee el nombre del mapa, por favor.", de: "Ich kann nicht mehr. Lies bitte den Namen des Stadtplans.", voice: carmen }
+    - { es: "A ver… ¡Oh! Es el mapa de Sevilla.", de: "Mal sehen … Oh! Das ist der Stadtplan von Sevilla.", voice: mateo }
+  questions:
+    - { q: "Wohin wollen die drei?", options: [ "Zum Hotel", "Zum Bahnhof", "Zum Museum" ] }
+    - { q: "Wo landen sie immer wieder?", options: [ "Am Bahnhof", "Am Hotel", "An der Brücke" ] }
+    - { q: "Was stimmt mit dem Plan nicht?", options: [ "Er zeigt eine andere Stadt.", "Er ist zu klein.", "Er ist zu alt." ] }
+
+listening:
+  title: "Durchsage am Busbahnhof"
+  setting: "Du wartest in Mexiko am Busbahnhof und hörst eine Durchsage."
+  lines:
+    - { es: "Buenas tardes, señoras y señores.", de: "Guten Tag, meine Damen und Herren.", voice: carmen }
+    - { es: "El autobús para Mérida sale a las cuatro y cuarto.", de: "Der Bus nach Mérida fährt um Viertel nach vier ab.", voice: carmen }
+    - { es: "Tienen que esperar en la puerta siete.", de: "Sie müssen an Tür sieben warten.", voice: carmen }
+    - { es: "Las maletas grandes van en otro autobús.", de: "Die großen Koffer fahren in einem anderen Bus.", voice: carmen }
+    - { es: "¿No tienen billete? Pueden pagar con tarjeta.", de: "Sie haben keine Fahrkarte? Sie können mit Karte bezahlen.", voice: carmen }
+    - { es: "El viaje es de cuatro horas.", de: "Die Fahrt dauert vier Stunden.", voice: carmen }
+    - { es: "Gracias por esperar y buen viaje.", de: "Danke fürs Warten und gute Reise.", voice: carmen }
+  gist: { q: "Worum geht es?", options: [ "Um die Abfahrt eines Busses", "Um einen verlorenen Koffer", "Um eine Stadtrundfahrt" ] }
+  details:
+    - { q: "Wann fährt der Bus ab?", options: [ "Um Viertel nach vier", "Um Viertel vor vier", "Um halb vier" ] }
+    - { q: "Wo soll man warten?", options: [ "An Tür sieben", "An Tür vier", "Hinter dem Bahnhof" ] }
+    - { q: "Wie lange dauert die Fahrt?", options: [ "Vier Stunden", "Sieben Stunden", "Eine Stunde" ] }
+  points:
+    - "Der Bus fährt nach Mérida."
+    - "Abfahrt ist um Viertel nach vier an Tür sieben."
+    - "Große Koffer fahren in einem anderen Bus."
+    - "Fahrkarten kann man mit Karte bezahlen."
+    - "Die Fahrt dauert vier Stunden."
+
+reading:
+  title: "La serpiente"
+  words:
+    - { id: la-piramide, es: "la pirámide", de: "die Pyramide" }
+    - { id: la-piedra, es: "la piedra", de: "der Stein" }
+    - { id: subir, es: "subir", de: "hinaufsteigen" }
+    - { id: el-guia, es: "el guía", de: "der Reiseführer" }
+    - { id: el-sombrero, es: "el sombrero", de: "der Hut" }
+    - { id: el-sol, es: "el sol", de: "die Sonne" }
+    - { id: la-sombra, es: "la sombra", de: "der Schatten" }
+    - { id: el-pajaro, es: "el pájaro", de: "der Vogel" }
+    - { id: la-serpiente, es: "la serpiente", de: "die Schlange" }
+    - { id: el-escalon, es: "el escalón", de: "die Stufe" }
+  lines:
+    - { es: "En Chichén Itzá hay una pirámide de piedra.", de: "In Chichén Itzá gibt es eine Pyramide aus Stein." }
+    - { es: "Javier quiere subir, pero el guía dice que no.", de: "Javier will hinaufsteigen, aber der Reiseführer sagt nein." }
+    - { es: "Carmen no tiene sombrero y hay mucho sol.", de: "Carmen hat keinen Hut, und die Sonne scheint stark." }
+    - { es: "No hay sombra. Los pájaros no cantan.", de: "Es gibt keinen Schatten. Die Vögel singen nicht." }
+    - { es: "¡Una serpiente en el escalón!", de: "Eine Schlange auf der Stufe!", voice: lucia }
+    - { es: "Javier corre al autobús.", de: "Javier rennt zum Bus." }
+    - { es: "Pero la serpiente también es de piedra.", de: "Aber die Schlange ist auch aus Stein." }
+    - { es: "Ahora Javier está a la sombra, y Carmen también.", de: "Jetzt sitzt Javier im Schatten, und Carmen auch." }
+  questions:
+    - { q: "Was darf Javier nicht?", options: [ "Auf die Pyramide steigen", "In den Bus steigen", "Fotos machen" ] }
+    - { q: "Was fehlt Carmen?", options: [ "Ein Hut", "Eine Eintrittskarte", "Ein Koffer" ] }
+    - { q: "Warum ist die Schlange nicht gefährlich?", options: [ "Sie ist aus Stein.", "Sie ist zu klein.", "Sie schläft." ] }
+
+literal:
+  dialog:
+    - "Hallo! Ich-bin in dem Hotel. Wo ist der Bus?"
+    - "Er-ist an-der Seite vom Museum."
+    - "Und wie ich-gehe zum Museum?"
+    - "Geh ganz gerade und bieg-ab zu der Linken."
+    - "Okay. Ich-habe zu kaufen eine Fahrkarte?"
+    - "Nein, ich-habe eine Fahrkarte für dich."
+    - "Danke! Um welche Stunde fährt-ab der Bus?"
+    - "Er-fährt-ab um die neun weniger Viertel."
+    - "Aber schon es-sind die neun weniger zwanzig!"
+    - "Du-hast zu rennen!"
+    - "Rennen? Unmöglich! Ich-fahre in Taxi!"
+  story:
+    - "Lucía, Mateo und Carmen sind in Mérida, in Mexiko."
+    - "Sie-wollen gehen zum Hotel. Mateo hat einen Stadtplan."
+    - "Ganz gerade, und jetzt zu der Rechten."
+    - "Mateo, anderes Mal wir-sind an dem Bahnhof."
+    - "Carmen ist müde und der Koffer ist groß."
+    - "Nicht ich-kann mehr. Lies den Namen vom Stadtplan, für Gefallen."
+    - "Zu sehen… Oh! Es-ist der Stadtplan von Sevilla."
+  listening:
+    - "Gute Nachmittage, Damen und Herren."
+    - "Der Bus nach Mérida fährt-ab um die vier und Viertel."
+    - "Sie-haben zu warten an der Tür sieben."
+    - "Die Koffer groß fahren in anderem Bus."
+    - "Nicht Sie-haben Fahrkarte? Sie-können bezahlen mit Karte."
+    - "Die Reise ist von vier Stunden."
+    - "Danke für warten und gute Reise."
+  reading:
+    - "In Chichén Itzá es-gibt eine Pyramide aus Stein."
+    - "Javier will hinaufsteigen, aber der Reiseführer sagt dass nein."
+    - "Carmen nicht hat Hut und es-gibt viel Sonne."
+    - "Nicht es-gibt Schatten. Die Vögel nicht singen."
+    - "Eine Schlange auf der Stufe!"
+    - "Javier rennt zum Bus."
+    - "Aber die Schlange auch ist aus Stein."
+    - "Jetzt Javier ist an dem Schatten, und Carmen auch."

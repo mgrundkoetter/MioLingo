@@ -1,0 +1,290 @@
+id: ayer
+title: Was gestern war
+subtitle: Erzählen, was du im Urlaub erlebt hast
+stage: 2
+picture: { es: "La playa de Tulum", de: "Der Strand von Tulum" }
+lessons:
+  - rule:
+      id: vergangenheit-ar
+      title: "Vergangenheit auf -ar"
+      text:
+        - "„Ich habe gekauft“ ist im Spanischen ein einziges Wort: *compré*. Du streichst -ar und hängst neue Endungen an."
+        - "Diese Zeit nimmst du, wenn etwas zu einem bestimmten Zeitpunkt passiert und abgeschlossen ist, etwa *ayer* (gestern)."
+      examples:
+        - { es: "compré", de: "ich habe gekauft" }
+        - { es: "compraste", de: "du hast gekauft" }
+        - { es: "compró", de: "er hat gekauft, sie hat gekauft" }
+        - { es: "compramos", de: "wir haben gekauft" }
+        - { es: "comprasteis", de: "ihr habt gekauft" }
+        - { es: "compraron", de: "sie haben gekauft" }
+      note: "Die Betonung macht den Unterschied: *compro* heißt „ich kaufe“, *compró* „er hat gekauft“."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Beide Sätze erzählen von gestern. Aus wie vielen Wörtern besteht das Verb?"
+      options: [ "Aus einem, die Endung zeigt die Vergangenheit", "Aus zweien, wie im Deutschen", "Es gibt gar kein Verb." ]
+    words:
+      - { id: ayer, es: "ayer", de: "gestern" }
+      - { id: nadar, es: "nadar", de: "schwimmen" }
+      - { id: visitar, es: "visitar", de: "besuchen, besichtigen" }
+      - { id: encontrar, es: "encontrar", de: "finden" }
+      - { id: la-arena, es: "la arena", de: "der Sand" }
+    sentences:
+      - { id: s01, es: "Ayer visité el museo.", de: "Gestern habe ich das Museum besucht.", alt: [ "Visité ayer el museo.", "Visité el museo ayer.", "Ayer yo visité el museo.", "Yo visité el museo ayer." ], gap: [ visité, visito, visitó ], why: "Bei „ich“ endet die Vergangenheit auf -é.", rule: vergangenheit-ar }
+      - { id: s02, es: "Ayer Lucía nadó mucho.", de: "Gestern ist Lucía viel geschwommen.", alt: [ "Lucía nadó mucho ayer.", "Ayer nadó mucho Lucía.", "Lucía ayer nadó mucho." ], gap: [ nadó, nada, nadé ], why: "Lucía ist eine „sie“, also die Endung -ó.", rule: vergangenheit-ar }
+      - { id: s03, es: "Ayer compramos un mapa.", de: "Gestern haben wir einen Stadtplan gekauft.", alt: [ "Compramos ayer un mapa.", "Compramos un mapa ayer.", "Ayer nosotros compramos un mapa.", "Ayer nosotras compramos un mapa.", "Nosotros compramos un mapa ayer.", "Nosotras compramos un mapa ayer." ], gap: [ compramos, compraron, comprasteis ], why: "Bei „wir“ endet die Vergangenheit auf -amos, genau wie die Gegenwart.", rule: vergangenheit-ar }
+      - { id: s04, es: "¿Encontraste el hotel?", de: "Hast du das Hotel gefunden?", alt: [ "¿Tú encontraste el hotel?", "¿Encontraste tú el hotel?", "¿Has encontrado el hotel?" ] }
+      - { id: s05, es: "Ayer mis padres trabajaron mucho.", de: "Gestern haben meine Eltern viel gearbeitet.", alt: [ "Mis padres trabajaron mucho ayer.", "Ayer trabajaron mucho mis padres.", "Mis padres ayer trabajaron mucho." ], gap: [ trabajaron, trabajan, trabajó ], why: "Die Eltern sind mehrere, also die Endung -aron.", rule: vergangenheit-ar }
+      - { id: s06, es: "La arena está muy caliente.", de: "Der Sand ist sehr heiß.", gap: [ está, es, hay ], why: "Der Sand ist nur gerade heiß, also *estar*.", rule: ser-estar }
+  - rule:
+      id: vergangenheit-er-ir
+      title: "Vergangenheit auf -er und -ir"
+      text:
+        - "Verben auf -er und -ir haben hier genau die gleichen Endungen: *comí* und *viví*."
+        - "Typisch sind das í bei „ich“ und das -ió bei „er“ und „sie“."
+      examples:
+        - { es: "comí", de: "ich habe gegessen" }
+        - { es: "comiste", de: "du hast gegessen" }
+        - { es: "comió", de: "er hat gegessen, sie hat gegessen" }
+        - { es: "comimos", de: "wir haben gegessen" }
+        - { es: "comisteis", de: "ihr habt gegessen" }
+        - { es: "comieron", de: "sie haben gegessen" }
+      note: "*Ver* (sehen) geht genauso, aber ohne Akzente: *vi*, *viste*, *vio*, *vimos*."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "„Comer“ endet auf -er, „escribir“ auf -ir. Woran erkennst du, wer es getan hat?"
+      options: [ "An der Endung: -í für „ich“, -ió für „sie“", "Nur am Wort „ayer“", "An der Zahl der Wörter" ]
+    words:
+      - { id: perder, es: "perder", de: "verlieren" }
+      - { id: ver, es: "ver", de: "sehen" }
+      - { id: escribir, es: "escribir", de: "schreiben" }
+      - { id: el-mar, es: "el mar", de: "das Meer" }
+      - { id: la-postal, es: "la postal", de: "die Postkarte" }
+    sentences:
+      - { id: s07, es: "Ayer comí demasiado.", de: "Gestern habe ich zu viel gegessen.", alt: [ "Comí demasiado ayer.", "Ayer yo comí demasiado.", "Yo comí demasiado ayer." ], gap: [ comí, como, comió ], why: "Bei „ich“ endet die Vergangenheit auf -í.", rule: vergangenheit-er-ir }
+      - { id: s08, es: "Ayer Carmen escribió una postal.", de: "Gestern hat Carmen eine Postkarte geschrieben.", alt: [ "Carmen escribió ayer una postal.", "Carmen escribió una postal ayer.", "Ayer escribió Carmen una postal.", "Carmen ayer escribió una postal." ], gap: [ escribió, escribe, escribí ], why: "Carmen ist eine „sie“, also die Endung -ió.", rule: vergangenheit-er-ir }
+      - { id: s09, es: "¿Qué comisteis ayer?", de: "Was habt ihr gestern gegessen?", alt: [ "¿Ayer qué comisteis?", "¿Qué comisteis vosotros ayer?", "¿Qué comisteis vosotras ayer?" ], gap: [ comisteis, comieron, coméis ], why: "„Ihr“ hat in der Vergangenheit die Endung -isteis.", rule: vergangenheit-er-ir }
+      - { id: s10, es: "Perdí mi tarjeta.", de: "Ich habe meine Karte verloren.", alt: [ "Yo perdí mi tarjeta.", "Perdí la tarjeta.", "Yo perdí la tarjeta.", "He perdido mi tarjeta.", "Yo he perdido mi tarjeta.", "He perdido la tarjeta.", "Yo he perdido la tarjeta." ], gap: [ Perdí, Perdió, Perder ], why: "Bei „ich“ endet die Vergangenheit auf -í.", rule: vergangenheit-er-ir }
+      - { id: s11, es: "Ayer vimos el mar.", de: "Gestern haben wir das Meer gesehen.", alt: [ "Vimos ayer el mar.", "Vimos el mar ayer.", "Ayer nosotros vimos el mar.", "Ayer nosotras vimos el mar.", "Nosotros vimos el mar ayer.", "Nosotras vimos el mar ayer." ], gap: [ vimos, vieron, vemos ], why: "„Wir haben gesehen“ heißt *vimos*.", rule: vergangenheit-er-ir }
+      - { id: s12, es: "Ayer Mateo bebió mucha agua.", de: "Gestern hat Mateo viel Wasser getrunken.", alt: [ "Mateo bebió ayer mucha agua.", "Mateo bebió mucha agua ayer.", "Ayer bebió Mateo mucha agua.", "Mateo ayer bebió mucha agua." ], gap: [ mucha, mucho, muchas ], why: "*Agua* ist weiblich, auch wenn es *el agua* heißt. Das *el* steht nur, weil es sich leichter spricht.", rule: mucho-poco }
+  - rule:
+      id: fui-hice
+      title: "Unregelmäßig: fui, hice, estuve"
+      text:
+        - "Die häufigsten Verben haben eigene Formen: *ir* wird zu *fui*, *hacer* zu *hice*, *estar* zu *estuve*."
+        - "*Fui* und *fue* gehören auch zu *ser*. Der Satz verrät, was gemeint ist: *Fui a casa* (ich ging), *Fue bonito* (es war schön)."
+      examples:
+        - { es: "fui, fuiste, fue", de: "ich ging, du gingst, er ging" }
+        - { es: "fuimos, fuisteis, fueron", de: "wir gingen, ihr gingt, sie gingen" }
+        - { es: "hice, hiciste, hizo", de: "ich machte, du machtest, er machte" }
+        - { es: "hicimos, hicisteis, hicieron", de: "wir machten, ihr machtet, sie machten" }
+        - { es: "estuve, estuviste, estuvo", de: "ich war, du warst, er war" }
+        - { es: "estuvimos, estuvisteis, estuvieron", de: "wir waren, ihr wart, sie waren" }
+      note: "Diese Formen haben keine Akzente: *hice*, *hizo*, *fue*, *estuvo*."
+    discover:
+      sentences: [ s13, s15 ]
+      q: "„Fuimos“ und „fue“ sehen ähnlich aus. Bedeuten sie hier das Gleiche?"
+      options: [ "Nein, einmal „gingen“, einmal „war“", "Ja, beide Male „gingen“", "Ja, beide Male „war“" ]
+    words:
+      - { id: la-excursion, es: "la excursión", de: "der Ausflug" }
+      - { id: el-barco, es: "el barco", de: "das Schiff, das Boot" }
+      - { id: hacer, es: "hacer", de: "machen" }
+      - { id: la-lluvia, es: "la lluvia", de: "der Regen" }
+      - { id: la-gente, es: "la gente", de: "die Leute" }
+    sentences:
+      - { id: s13, es: "Ayer fuimos a la playa.", de: "Gestern sind wir an den Strand gegangen.", alt: [ "Fuimos ayer a la playa.", "Fuimos a la playa ayer.", "Ayer nosotros fuimos a la playa.", "Ayer nosotras fuimos a la playa.", "Nosotros fuimos a la playa ayer.", "Nosotras fuimos a la playa ayer." ], gap: [ fuimos, fueron, vamos ], why: "„Wir gingen“ heißt *fuimos*.", rule: fui-hice }
+      - { id: s14, es: "¿Qué hiciste ayer?", de: "Was hast du gestern gemacht?", alt: [ "¿Ayer qué hiciste?", "¿Qué hiciste tú ayer?", "¿Tú qué hiciste ayer?" ], gap: [ hiciste, hizo, hicisteis ], why: "„Du hast gemacht“ heißt *hiciste*.", rule: fui-hice }
+      - { id: s15, es: "La excursión fue muy bonita.", de: "Der Ausflug war sehr schön.", alt: [ "La excursión ha sido muy bonita.", "La excursión estuvo muy bien." ], gap: [ fue, fui, fuiste ], why: "Der Ausflug ist ein „er“, also *fue*.", rule: fui-hice }
+      - { id: s16, es: "Ayer Javier estuvo en el hotel.", de: "Gestern war Javier im Hotel.", alt: [ "Javier estuvo ayer en el hotel.", "Javier estuvo en el hotel ayer.", "Ayer estuvo Javier en el hotel.", "Javier ayer estuvo en el hotel.", "Ayer Javier estaba en el hotel." ], gap: [ estuvo, estuve, está ], why: "Javier ist ein „er“, also *estuvo*.", rule: fui-hice }
+      - { id: s17, es: "Ayer hicimos muchas fotos.", de: "Gestern haben wir viele Fotos gemacht.", alt: [ "Hicimos ayer muchas fotos.", "Hicimos muchas fotos ayer.", "Ayer nosotros hicimos muchas fotos.", "Ayer nosotras hicimos muchas fotos.", "Nosotros hicimos muchas fotos ayer.", "Nosotras hicimos muchas fotos ayer.", "Ayer sacamos muchas fotos." ], gap: [ hicimos, hizo, hicieron ], why: "„Wir haben gemacht“ heißt *hicimos*.", rule: fui-hice }
+      - { id: s18, es: "Hay mucha gente en el barco.", de: "Auf dem Schiff sind viele Leute.", alt: [ "En el barco hay mucha gente.", "Hay muchas personas en el barco.", "En el barco hay muchas personas." ], gap: [ mucha, muchas, mucho ], why: "*Gente* ist im Spanischen weiblich und Einzahl, also *mucha*.", rule: mucho-poco }
+  - rule:
+      id: nada-nunca
+      title: "Nichts, nie, niemand"
+      text:
+        - "*Nada* (nichts), *nadie* (niemand) und *nunca* (nie) stehen meist hinter dem Verb. Dann braucht der Satz vorne noch *no*: *No veo nada.*"
+        - "Stehen *nunca* oder *nadie* vor dem Verb, fällt *no* weg: *Nunca trabajo.*"
+      examples:
+        - { es: "No quiero nada.", de: "Ich will nichts." }
+        - { es: "No hay nadie.", de: "Da ist niemand." }
+        - { es: "Nunca como queso.", de: "Ich esse nie Käse." }
+        - { es: "todavía no", de: "noch nicht" }
+      note: "Zweimal „nein“ hebt sich im Spanischen nicht auf. *No veo nada* heißt einfach „Ich sehe nichts“."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Einmal steht zusätzlich „no“ im Satz, einmal nicht. Woran liegt das?"
+      options: [ "„Nunca“ steht schon vor dem Verb.", "Fleisch braucht kein „no“.", "„No“ steht nur bei „gestern“." ]
+    words:
+      - { id: nada, es: "nada", de: "nichts" }
+      - { id: nunca, es: "nunca", de: "nie" }
+      - { id: nadie, es: "nadie", de: "niemand" }
+      - { id: todavia, es: "todavía", de: "noch" }
+      - { id: olvidar, es: "olvidar", de: "vergessen" }
+    sentences:
+      - { id: s19, es: "Ayer no compré nada.", de: "Gestern habe ich nichts gekauft.", alt: [ "No compré nada ayer.", "Ayer yo no compré nada.", "Yo no compré nada ayer.", "Yo ayer no compré nada." ], gap: [ nada, nunca, nadie ], why: "„Nichts“ heißt *no … nada*.", rule: nada-nunca }
+      - { id: s20, es: "Nunca como carne.", de: "Ich esse nie Fleisch.", alt: [ "Yo nunca como carne.", "No como nunca carne.", "Yo no como nunca carne.", "No como carne nunca.", "Yo no como carne nunca." ], gap: [ Nunca, Nada, Nadie ], why: "„Nie“ heißt *nunca*.", rule: nada-nunca }
+      - { id: s21, es: "No hay nadie en la playa.", de: "Am Strand ist niemand.", alt: [ "En la playa no hay nadie." ], gap: [ nadie, nada, nunca ], why: "„Niemand“ heißt *no … nadie*.", rule: nada-nunca }
+      - { id: s22, es: "El autobús todavía no está aquí.", de: "Der Bus ist noch nicht hier.", alt: [ "Todavía no está aquí el autobús.", "El autobús no está aquí todavía.", "El autobús aún no está aquí.", "El autobús no está todavía aquí." ], gap: [ está, es, estás ], why: "Wo etwas ist, steht mit *estar*.", rule: ser-estar }
+      - { id: s23, es: "Olvidé mi maleta en el hotel.", de: "Ich habe meinen Koffer im Hotel vergessen.", alt: [ "Me dejé la maleta en el hotel.", "Me he dejado la maleta en el hotel.", "Yo olvidé mi maleta en el hotel.", "Olvidé la maleta en el hotel.", "Yo olvidé la maleta en el hotel.", "He olvidado mi maleta en el hotel.", "Yo he olvidado mi maleta en el hotel.", "He olvidado la maleta en el hotel.", "Yo he olvidado la maleta en el hotel.", "Me olvidé la maleta en el hotel.", "Me he olvidado la maleta en el hotel." ], gap: [ Olvidé, Olvidó, Olvidar ], why: "Bei „ich“ endet die Vergangenheit auf -é.", rule: vergangenheit-ar }
+      - { id: s24, es: "¿No quieres comer nada?", de: "Willst du nichts essen?", alt: [ "¿Tú no quieres comer nada?", "¿No quieres nada de comer?" ], gap: [ nada, nadie, nunca ], why: "„Nichts“ heißt *no … nada*.", rule: nada-nunca }
+  - rule:
+      id: zeitangaben
+      title: "Vor zwei Tagen, letzte Woche"
+      text:
+        - "„Vor“ heißt bei der Zeit *hace*: *hace dos días*, vor zwei Tagen."
+        - "„Letzter“ heißt *pasado* und passt sich an: *el mes pasado*, *la semana pasada*."
+      examples:
+        - { es: "hace un año", de: "vor einem Jahr" }
+        - { es: "el sábado pasado", de: "letzten Samstag" }
+        - { es: "la semana pasada", de: "letzte Woche" }
+      note: "Mit *primero* (zuerst), *después* (danach) und *al final* (am Ende) bringst du deine Geschichte in eine Reihenfolge."
+    discover:
+      sentences: [ s26, s27 ]
+      q: "Einmal steht „pasada“, einmal „pasado“. Woran liegt das?"
+      options: [ "Woche ist im Spanischen weiblich, Monat männlich.", "Ein Monat ist länger als eine Woche.", "Einmal sprechen mehrere Personen." ]
+    words:
+      - { id: la-semana, es: "la semana", de: "die Woche" }
+      - { id: el-mes, es: "el mes", de: "der Monat" }
+      - { id: el-dia, es: "el día", de: "der Tag" }
+      - { id: primero, es: "primero", de: "zuerst" }
+      - { id: despues, es: "después", de: "danach" }
+    sentences:
+      - { id: s25, es: "Hace dos días visité a mi abuela.", de: "Vor zwei Tagen habe ich meine Großmutter besucht.", alt: [ "Visité a mi abuela hace dos días.", "Yo visité a mi abuela hace dos días.", "Hace dos días yo visité a mi abuela." ], gap: [ Hace, Hay, Son ], why: "„Vor“ heißt bei der Zeit *hace*.", rule: zeitangaben }
+      - { id: s26, es: "La semana pasada trabajé mucho.", de: "Letzte Woche habe ich viel gearbeitet.", alt: [ "Trabajé mucho la semana pasada.", "Yo trabajé mucho la semana pasada.", "La semana pasada yo trabajé mucho." ], gap: [ pasada, pasado, pasadas ], why: "*Semana* ist weiblich, also *pasada*.", rule: zeitangaben }
+      - { id: s27, es: "El mes pasado fuimos a México.", de: "Letzten Monat sind wir nach Mexiko gereist.", alt: [ "Viajamos a México el mes pasado.", "Volamos a México el mes pasado.", "Fuimos a México el mes pasado.", "Nosotros fuimos a México el mes pasado.", "Nosotras fuimos a México el mes pasado.", "El mes pasado nosotros fuimos a México.", "El mes pasado nosotras fuimos a México.", "El mes pasado volamos a México.", "El mes pasado viajamos a México." ], gap: [ pasado, pasada, pasados ], why: "*Mes* ist männlich, also *pasado*.", rule: zeitangaben }
+      - { id: s28, es: "Primero fuimos al mercado.", de: "Zuerst sind wir auf den Markt gegangen.", alt: [ "Fuimos primero al mercado.", "Primero nosotros fuimos al mercado.", "Primero nosotras fuimos al mercado.", "Primero hemos ido al mercado." ], gap: [ al, "a el", "a la" ], why: "*Mercado* ist männlich. Aus *a* und *el* wird *al*.", rule: ir }
+      - { id: s29, es: "Después comimos en la playa.", de: "Danach haben wir am Strand gegessen.", alt: [ "Luego comimos en la playa.", "Comimos en la playa después.", "Después nosotros comimos en la playa.", "Después nosotras comimos en la playa.", "Después hemos comido en la playa." ], gap: [ comimos, comieron, comisteis ], why: "Bei „wir“ endet die Vergangenheit auf -imos.", rule: vergangenheit-er-ir }
+      - { id: s30, es: "Hace un mes escribí esta postal.", de: "Vor einem Monat habe ich diese Postkarte geschrieben.", alt: [ "Escribí esta postal hace un mes.", "Yo escribí esta postal hace un mes.", "Hace un mes yo escribí esta postal." ], gap: [ esta, este, estos ], why: "*Postal* ist weiblich, also *esta*.", rule: este-ese }
+
+dialog:
+  title: Lucía will alles wissen
+  setting: Lucía war gestern den ganzen Tag im Hotel. Heute fragt sie dich, was ihr anderen gemacht habt.
+  partner: lucia
+  turns:
+    - { es: "¡Hola! ¿Dónde estuvisteis ayer?", de: "Hallo! Wo wart ihr gestern?" }
+    - options: [ "Fuimos a la playa de Tulum.", "Vamos a la playa mañana.", "Fueron a la playa de Tulum." ]
+      de: "Wir sind an den Strand von Tulum gefahren."
+      why: "Sie fragt nach gestern, und du warst dabei, also *fuimos*."
+    - { es: "¡Qué bien! ¿Nadasteis en el mar?", de: "Wie schön! Seid ihr im Meer geschwommen?" }
+    - options: [ "Sí, y después comimos pescado.", "Sí, y después comemos pescado.", "Sí, y después bebimos pescado." ]
+      de: "Ja, und danach haben wir Fisch gegessen."
+      why: "Ihr habt gegessen, das ist vorbei: *comimos*."
+    - { es: "¿Y Javier? ¿También nadó?", de: "Und Javier? Ist er auch geschwommen?" }
+    - options: [ "No, Javier no hizo nada.", "No, Javier no hizo nadie.", "No, Javier no hice nada." ]
+      de: "Nein, Javier hat nichts gemacht."
+      why: "„Nichts“ heißt *no … nada*, und zu Javier gehört *hizo*."
+    - { es: "¡Típico! ¿Hicisteis fotos?", de: "Typisch! Habt ihr Fotos gemacht?" }
+    - options: [ "Sí, pero Mateo perdió su móvil.", "Sí, pero Mateo perdí su móvil.", "Sí, pero Mateo comió su móvil." ]
+      de: "Ja, aber Mateo hat sein Handy verloren."
+      why: "Mateo ist ein „er“, also *perdió*."
+    - { es: "¡Qué mal! ¿Y encontró el móvil?", de: "Wie dumm! Und hat er das Handy gefunden?" }
+    - options: [ "Sí, lo encontró por la noche.", "Sí, la encontró por la noche.", "Sí, lo encontré mañana." ]
+      de: "Ja, er hat es in der Nacht gefunden."
+      why: "*El móvil* ist männlich, also *lo*."
+    - { es: "¿Por la noche? ¡Tienes que contarme esa historia!", de: "In der Nacht? Die Geschichte musst du mir erzählen!" }
+
+story:
+  title: "La postal de Carmen"
+  lines:
+    - { es: "Hace dos semanas Carmen escribió una postal en México.", de: "Vor zwei Wochen hat Carmen in Mexiko eine Postkarte geschrieben." }
+    - { es: "La escribió para Paco, su vecino de Sevilla.", de: "Sie hat sie für Paco geschrieben, ihren Nachbarn in Sevilla." }
+    - { es: "Hola, Paco. Ayer comí cinco tacos y vi el mar.", de: "Hallo, Paco. Gestern habe ich fünf Tacos gegessen und das Meer gesehen.", voice: carmen }
+    - { es: "Ahora Carmen está otra vez en casa.", de: "Jetzt ist Carmen wieder zu Hause." }
+    - { es: "Paco, ¿te gustó mi postal?", de: "Paco, hat dir meine Postkarte gefallen?", voice: carmen }
+    - { es: "Pero Paco nunca vio la postal.", de: "Aber Paco hat die Postkarte nie gesehen." }
+    - { es: "Carmen abrió la maleta y encontró la postal.", de: "Carmen hat den Koffer geöffnet und die Postkarte gefunden." }
+    - { es: "Bueno, Paco. ¡Así es más barato!", de: "Na ja, Paco. So ist es billiger!", voice: carmen }
+  questions:
+    - { q: "Für wen war die Postkarte?", options: [ "Für den Nachbarn", "Für Lucía", "Für ihren Sohn" ] }
+    - { q: "Was hat Carmen gegessen?", options: [ "Tacos", "Fisch", "Orangen" ] }
+    - { q: "Wo war die Postkarte die ganze Zeit?", options: [ "Im Koffer", "Im Hotel", "Bei Paco" ] }
+
+listening:
+  title: "Javiers letzter Tag"
+  setting: "Javier wartet auf den Rückflug und schickt dir eine Sprachnachricht."
+  figure: javier
+  lines:
+    - { es: "¡Hola! El viaje fue muy bonito.", de: "Hallo! Die Reise war sehr schön.", voice: javier }
+    - { es: "Primero estuvimos en Mérida y vimos la pirámide.", de: "Zuerst waren wir in Mérida und haben die Pyramide gesehen.", voice: javier }
+    - { es: "Después fuimos en autobús a la playa.", de: "Danach sind wir mit dem Bus an den Strand gefahren.", voice: javier }
+    - { es: "Hace tres días hicimos una excursión en barco.", de: "Vor drei Tagen haben wir einen Ausflug mit dem Boot gemacht.", voice: javier }
+    - { es: "Con la lluvia perdí mi sombrero.", de: "Im Regen habe ich meinen Hut verloren.", voice: javier }
+    - { es: "Pero ayer compré otro, más bonito.", de: "Aber gestern habe ich einen anderen gekauft, einen schöneren.", voice: javier }
+    - { es: "El avión sale a las siete y no quiero ir a casa.", de: "Das Flugzeug geht um sieben, und ich will nicht nach Hause.", voice: javier }
+  gist: { q: "Worüber spricht Javier?", options: [ "Über die Reise, die gerade zu Ende geht", "Über seine Pläne für nächstes Jahr", "Über einen Streit im Hotel" ] }
+  details:
+    - { q: "Was hat die Gruppe vor drei Tagen gemacht?", options: [ "Einen Bootsausflug", "Einen Museumsbesuch", "Einen Einkauf auf dem Markt" ] }
+    - { q: "Was hat Javier verloren?", options: [ "Seinen Hut", "Seinen Koffer", "Sein Handy" ] }
+    - { q: "Wann geht das Flugzeug?", options: [ "Um sieben", "Um drei", "Um sechs" ] }
+  points:
+    - "Die Reise hat Javier gefallen."
+    - "Zuerst waren sie in Mérida und haben die Pyramide gesehen."
+    - "Danach waren sie am Strand."
+    - "Im Regen hat er seinen Hut verloren und später einen neuen gekauft."
+    - "Das Flugzeug geht um sieben."
+
+reading:
+  title: "El móvil en la arena"
+  words:
+    - { id: la-mochila, es: "la mochila", de: "der Rucksack" }
+    - { id: la-toalla, es: "la toalla", de: "das Handtuch" }
+    - { id: la-ola, es: "la ola", de: "die Welle" }
+    - { id: el-agujero, es: "el agujero", de: "das Loch" }
+    - { id: la-concha, es: "la concha", de: "die Muschel" }
+    - { id: el-movil, es: "el móvil", de: "das Handy" }
+    - { id: correr, es: "correr", de: "rennen" }
+    - { id: el-pescador, es: "el pescador", de: "der Fischer" }
+    - { id: la-tortuga, es: "la tortuga", de: "die Schildkröte" }
+    - { id: la-estrella, es: "la estrella", de: "der Stern" }
+  lines:
+    - { es: "Ayer Mateo fue a la playa con una mochila y una toalla.", de: "Gestern ging Mateo mit einem Rucksack und einem Handtuch an den Strand." }
+    - { es: "Nadó en las olas y buscó conchas en la arena.", de: "Er schwamm in den Wellen und suchte Muscheln im Sand." }
+    - { es: "Después no encontró su móvil.", de: "Danach fand er sein Handy nicht." }
+    - { es: "Corrió por la playa y habló con un pescador.", de: "Er rannte über den Strand und sprach mit einem Fischer." }
+    - { es: "El pescador no vio nada.", de: "Der Fischer hatte nichts gesehen." }
+    - { es: "Por la noche salió una tortuga de un agujero.", de: "In der Nacht kam eine Schildkröte aus einem Loch." }
+    - { es: "En el agujero, Mateo vio una estrella pequeña.", de: "In dem Loch sah Mateo einen kleinen Stern." }
+    - { es: "¡Mi móvil!", de: "Mein Handy!", voice: mateo }
+  questions:
+    - { q: "Was suchte Mateo im Sand?", options: [ "Muscheln", "Schildkröten", "Seinen Schlüssel" ] }
+    - { q: "Mit wem sprach er?", options: [ "Mit einem Fischer", "Mit Lucía", "Mit einem Kellner" ] }
+    - { q: "Was war der kleine Stern in Wirklichkeit?", options: [ "Das Licht vom Handy", "Eine Muschel", "Ein Boot auf dem Meer" ] }
+
+literal:
+  dialog:
+    - "Hallo! Wo wart-ihr gestern?"
+    - "Wir-gingen zu dem Strand von Tulum."
+    - "Wie gut! Schwammt-ihr in dem Meer?"
+    - "Ja, und danach wir-aßen Fisch."
+    - "Und Javier? Auch er-schwamm?"
+    - "Nein, Javier nicht machte nichts."
+    - "Typisch! Machtet-ihr Fotos?"
+    - "Ja, aber Mateo verlor sein Handy."
+    - "Wie schlecht! Und er-fand das Handy?"
+    - "Ja, es er-fand durch die Nacht."
+    - "Durch die Nacht? Du-hast zu erzählen-mir diese Geschichte!"
+  story:
+    - "Es-macht zwei Wochen Carmen schrieb eine Postkarte in Mexiko."
+    - "Sie sie-schrieb für Paco, ihren Nachbarn von Sevilla."
+    - "Hallo, Paco. Gestern ich-aß fünf Tacos und ich-sah das Meer."
+    - "Jetzt Carmen ist anderes Mal in Haus."
+    - "Paco, dir gefiel meine Postkarte?"
+    - "Aber Paco nie sah die Postkarte."
+    - "Carmen öffnete den Koffer und fand die Postkarte."
+    - "Gut, Paco. So es-ist mehr billig!"
+  listening:
+    - "Hallo! Die Reise war sehr schön."
+    - "Zuerst wir-waren in Mérida und wir-sahen die Pyramide."
+    - "Danach wir-fuhren in Bus zu dem Strand."
+    - "Es-macht drei Tage wir-machten einen Ausflug in Boot."
+    - "Mit dem Regen ich-verlor meinen Hut."
+    - "Aber gestern ich-kaufte anderen, mehr schön."
+    - "Das Flugzeug geht um die sieben und nicht ich-will gehen zu Haus."
+  reading:
+    - "Gestern Mateo ging zu dem Strand mit einem Rucksack und einem Handtuch."
+    - "Er-schwamm in den Wellen und suchte Muscheln in dem Sand."
+    - "Danach nicht er-fand sein Handy."
+    - "Er-rannte durch den Strand und sprach mit einem Fischer."
+    - "Der Fischer nicht sah nichts."
+    - "Durch die Nacht kam-heraus eine Schildkröte aus einem Loch."
+    - "In dem Loch, Mateo sah einen Stern klein."
+    - "Mein Handy!"

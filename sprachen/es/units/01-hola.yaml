@@ -1,0 +1,290 @@
+id: hola
+title: Kennenlernen
+subtitle: Begrüßen, dich vorstellen und Fragen stellen
+stage: 1
+picture: { es: "La Plaza de España de Sevilla", de: "Die Plaza de España in Sevilla" }
+lessons:
+  - rule:
+      id: ser
+      title: "sein: ser"
+      text:
+        - "*Ser* ist unregelmäßig. Du sagst damit, wer jemand ist und woher er kommt: *Soy Lucía. Soy de Sevilla.*"
+        - "„Ich“ oder „du“ lässt man meistens weg, denn die Form verrät schon, wer gemeint ist."
+      examples:
+        - { es: "soy", de: "ich bin" }
+        - { es: "eres", de: "du bist" }
+        - { es: "es", de: "er ist, sie ist, es ist" }
+        - { es: "somos", de: "wir sind" }
+        - { es: "sois", de: "ihr seid" }
+        - { es: "son", de: "sie sind" }
+      note: "Fragen und Ausrufe beginnen mit einem umgedrehten Zeichen: *¿Eres Mateo?* und *¡Hola!* So weißt du beim Lesen von Anfang an, wie der Satz klingt."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Einmal steht „soy“, einmal „es“. Woran liegt das?"
+      options: [ "Es hängt davon ab, um wen es geht.", "„Soy“ ist die Vergangenheit.", "„Es“ steht nur in Fragen." ]
+    words:
+      - { id: hola, es: "hola", de: "hallo" }
+      - { id: buenos-dias, es: "buenos días", de: "guten Morgen, guten Tag" }
+      - { id: gracias, es: "gracias", de: "danke" }
+      - { id: adios, es: "adiós", de: "auf Wiedersehen" }
+      - { id: tambien, es: "también", de: "auch" }
+    sentences:
+      - { id: s01, es: "Hola, soy Lucía.", de: "Hallo, ich bin Lucía.", alt: [ "Hola, yo soy Lucía." ] }
+      - { id: s02, es: "¿Eres Mateo?", de: "Bist du Mateo?", alt: [ "¿Tú eres Mateo?", "¿Eres tú Mateo?" ] }
+      - { id: s03, es: "Javier es de Madrid.", de: "Javier kommt aus Madrid.", gap: [ es, eres, soy ], why: "Javier ist ein „er“, also *es*.", rule: ser }
+      - { id: s04, es: "Somos de Alemania.", de: "Wir kommen aus Deutschland.", alt: [ "Nosotros somos de Alemania.", "Nosotras somos de Alemania." ], gap: [ Somos, Sois, Son ], why: "„Wir“ steckt in *somos*.", rule: ser }
+      - { id: s05, es: "¿De dónde eres?", de: "Woher kommst du?", alt: [ "¿De dónde eres tú?", "¿Tú de dónde eres?" ], gap: [ eres, es, soy ], why: "„Du“ steckt in *eres*.", rule: ser }
+      - { id: s06, es: "Lucía y Carmen también son de Sevilla.", de: "Lucía und Carmen kommen auch aus Sevilla.", alt: [ "Lucía y Carmen son también de Sevilla.", "Lucía y Carmen son de Sevilla también.", "También Lucía y Carmen son de Sevilla." ], gap: [ son, sois, es ], why: "Lucía und Carmen sind zwei Personen, also *son*.", rule: ser }
+  - rule:
+      id: verben-ar
+      title: "Verben auf -ar"
+      text:
+        - "Die meisten Verben enden auf -ar. Du streichst -ar und hängst die Endung der Person an."
+        - "Weil jede Person eine eigene Endung hat, brauchst du *yo* (ich) oder *tú* (du) nur, wenn du sie betonen willst."
+      examples:
+        - { es: "hablo", de: "ich spreche" }
+        - { es: "hablas", de: "du sprichst" }
+        - { es: "habla", de: "er spricht, sie spricht" }
+        - { es: "hablamos", de: "wir sprechen" }
+        - { es: "habláis", de: "ihr sprecht" }
+        - { es: "hablan", de: "sie sprechen" }
+      note: "Das h am Anfang bleibt stumm: *hablo* klingt wie „ablo“."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Im Deutschen steht „ich“ und „du“. Woran erkennst du das im Spanischen?"
+      options: [ "An der Endung des Verbs", "An der Sprache, die genannt wird", "Nur am Fragezeichen" ]
+    words:
+      - { id: hablar, es: "hablar", de: "sprechen" }
+      - { id: trabajar, es: "trabajar", de: "arbeiten" }
+      - { id: estudiar, es: "estudiar", de: "studieren, lernen" }
+      - { id: cocinar, es: "cocinar", de: "kochen" }
+      - { id: un-poco, es: "un poco", de: "ein bisschen" }
+    sentences:
+      - { id: s07, es: "Hablo un poco de español.", de: "Ich spreche ein bisschen Spanisch.", alt: [ "Yo hablo un poco de español." ], gap: [ Hablo, Hablas, Habla ], why: "„Ich“ hat die Endung -o.", rule: verben-ar }
+      - { id: s08, es: "¿Hablas inglés?", de: "Sprichst du Englisch?", alt: [ "¿Tú hablas inglés?", "¿Hablas tú inglés?" ] }
+      - { id: s09, es: "Mateo trabaja en un bar.", de: "Mateo arbeitet in einer Bar.", gap: [ trabaja, trabajas, trabajo ], why: "Mateo ist ein „er“, also die Endung -a.", rule: verben-ar }
+      - { id: s10, es: "Lucía estudia en Sevilla.", de: "Lucía studiert in Sevilla.", gap: [ estudia, estudio, estudian ], why: "Lucía ist eine „sie“, also die Endung -a.", rule: verben-ar }
+      - { id: s11, es: "Cocinamos juntos.", de: "Wir kochen zusammen.", alt: [ "Cocinamos juntas.", "Nosotros cocinamos juntos.", "Nosotras cocinamos juntas." ], gap: [ Cocinamos, Cocináis, Cocinan ], why: "„Wir“ hat die Endung -amos.", rule: verben-ar }
+      - { id: s12, es: "¿Dónde trabajáis?", de: "Wo arbeitet ihr?", alt: [ "¿Dónde trabajáis vosotros?", "¿Dónde trabajáis vosotras?", "¿Vosotros dónde trabajáis?", "¿Vosotras dónde trabajáis?" ], gap: [ trabajáis, trabajan, trabajas ], why: "„Ihr“ hat die Endung -áis.", rule: verben-ar }
+  - rule:
+      id: artikel
+      title: "Der, die, das: el, la"
+      text:
+        - "Spanisch kennt nur männlich und weiblich. Vor männlichen Wörtern steht *el* oder *un*, vor weiblichen *la* oder *una*."
+        - "In der Mehrzahl heißt es *los* und *las*. Lerne den Artikel gleich mit, denn oft passt er nicht zum deutschen."
+      examples:
+        - { es: "el amigo, un amigo", de: "der Freund, ein Freund" }
+        - { es: "la calle, una calle", de: "die Straße, eine Straße" }
+        - { es: "los amigos", de: "die Freunde" }
+        - { es: "las amigas", de: "die Freundinnen" }
+      note: "Wörter auf -o sind fast immer männlich, Wörter auf -a fast immer weiblich. Eine bekannte Ausnahme ist *el problema*."
+    discover:
+      sentences: [ s14, s18 ]
+      q: "Warum steht einmal „un“ und einmal „una“?"
+      options: [ "„Amigo“ ist männlich, „amiga“ weiblich.", "„Una“ steht nur am Satzanfang.", "„Un“ steht nur vor Namen." ]
+    words:
+      - { id: el-amigo, es: "el amigo", de: "der Freund" }
+      - { id: la-amiga, es: "la amiga", de: "die Freundin" }
+      - { id: la-ciudad, es: "la ciudad", de: "die Stadt" }
+      - { id: la-calle, es: "la calle", de: "die Straße" }
+      - { id: el-coche, es: "el coche", de: "das Auto" }
+    sentences:
+      - { id: s13, es: "Sevilla es una ciudad bonita.", de: "Sevilla ist eine schöne Stadt.", alt: [ "Sevilla es una bonita ciudad.", "Sevilla es una ciudad hermosa.", "Sevilla es una ciudad preciosa." ], gap: [ una, un, el ], why: "*Ciudad* ist weiblich, also *una*.", rule: artikel }
+      - { id: s14, es: "Mateo es un amigo de Lucía.", de: "Mateo ist ein Freund von Lucía.", alt: [ "Mateo es amigo de Lucía." ], gap: [ un, una, la ], why: "*Amigo* ist männlich, also *un*.", rule: artikel }
+      - { id: s15, es: "El coche es de Javier.", de: "Das Auto ist von Javier.", gap: [ El, La, Una ], why: "*Coche* ist männlich, also *el*.", rule: artikel }
+      - { id: s16, es: "¿Cómo se llama la calle?", de: "Wie heißt die Straße?", alt: [ "¿La calle cómo se llama?" ], gap: [ la, el, un ], why: "*Calle* ist weiblich, also *la*.", rule: artikel }
+      - { id: s17, es: "Los amigos hablan español.", de: "Die Freunde sprechen Spanisch.", gap: [ Los, Las, El ], why: "*Amigos* ist männlich und Mehrzahl, also *los*.", rule: artikel }
+      - { id: s18, es: "Es una amiga de Carmen.", de: "Das ist eine Freundin von Carmen.", alt: [ "Es amiga de Carmen.", "Esa es una amiga de Carmen.", "Esta es una amiga de Carmen.", "Ella es una amiga de Carmen." ], gap: [ una, un, el ], why: "*Amiga* ist weiblich, also *una*.", rule: artikel }
+  - rule:
+      id: tener
+      title: "haben: tener"
+      text:
+        - "*Tener* heißt „haben“. „Ich habe“ heißt *tengo*. Bei „du“, „er“ und „sie“ wird aus dem e ein ie: *tienes*, *tiene*, *tienen*."
+        - "Auch das Alter sagst du damit, wörtlich „ich habe zwanzig Jahre“: *Tengo veinte años.*"
+      examples:
+        - { es: "tengo", de: "ich habe" }
+        - { es: "tienes", de: "du hast" }
+        - { es: "tiene", de: "er hat, sie hat" }
+        - { es: "tenemos", de: "wir haben" }
+        - { es: "tenéis", de: "ihr habt" }
+        - { es: "tienen", de: "sie haben" }
+      note: "*Hermanos* heißt „Brüder“, aber auch „Geschwister“. Sprich in *años* das ñ wie „nj“, denn *ano* ist etwas ganz anderes."
+    discover:
+      sentences: [ s19 ]
+      q: "„Tengo“ heißt „ich habe“. Wie sagt man auf Spanisch, wie alt man ist?"
+      options: [ "Man „hat“ seine Jahre.", "Man „ist“ seine Jahre.", "Man „wird“ seine Jahre." ]
+    words:
+      - { id: el-ano, es: "el año", de: "das Jahr" }
+      - { id: el-hermano, es: "el hermano", de: "der Bruder" }
+      - { id: la-hermana, es: "la hermana", de: "die Schwester" }
+      - { id: el-perro, es: "el perro", de: "der Hund" }
+      - { id: el-tiempo, es: "el tiempo", de: "die Zeit" }
+    sentences:
+      - { id: s19, es: "Tengo veinte años.", de: "Ich bin zwanzig Jahre alt.", alt: [ "Yo tengo veinte años." ], gap: [ Tengo, Soy, Tienes ], why: "Das Alter steht mit *tener*. „Ich habe“ heißt *tengo*.", rule: tener }
+      - { id: s20, es: "¿Tienes hermanos?", de: "Hast du Geschwister?", alt: [ "¿Tú tienes hermanos?", "¿Tienes tú hermanos?" ] }
+      - { id: s21, es: "Lucía tiene un perro.", de: "Lucía hat einen Hund.", gap: [ tiene, tienes, tienen ], why: "Lucía ist eine „sie“, also *tiene*.", rule: tener }
+      - { id: s22, es: "Tenemos una hermana.", de: "Wir haben eine Schwester.", alt: [ "Nosotros tenemos una hermana.", "Nosotras tenemos una hermana." ], gap: [ Tenemos, Tenéis, Tienen ], why: "„Wir haben“ heißt *tenemos*.", rule: tener }
+      - { id: s23, es: "¿Cuántos años tienes?", de: "Wie alt bist du?", alt: [ "¿Cuántos años tienes tú?", "¿Tú cuántos años tienes?", "¿Qué edad tienes?" ], gap: [ tienes, eres, tiene ], why: "Das Alter steht mit *tener*. „Du hast“ heißt *tienes*.", rule: tener }
+      - { id: s24, es: "Los amigos tienen tiempo.", de: "Die Freunde haben Zeit.", gap: [ tienen, tiene, tenemos ], why: "Es sind mehrere, also *tienen*.", rule: tener }
+  - rule:
+      id: nein
+      title: "Nicht und kein: no"
+      text:
+        - "*No* heißt „nein“, aber auch „nicht“ und „kein“. Es steht vor dem Verb: *No trabajo.*"
+        - "Soll beides hinein, sagst du es zweimal: *No, no trabajo.*"
+      examples:
+        - { es: "No soy de aquí.", de: "Ich bin nicht von hier." }
+        - { es: "No tengo tiempo.", de: "Ich habe keine Zeit." }
+        - { es: "No, no hablo inglés.", de: "Nein, ich spreche kein Englisch." }
+      note: "Ein eigenes Wort für „kein“ brauchst du nicht. *No tengo perro* heißt „Ich habe keinen Hund“. Sprachen bekommen am Satzanfang einen Artikel: *El español no es difícil.*"
+    discover:
+      sentences: [ s27, s28 ]
+      q: "Einmal steht im Deutschen „kein“, einmal „nicht“. Und im Spanischen?"
+      options: [ "Beide Male „no“ vor dem Verb", "Beide Male „no“ am Satzende", "Zwei verschiedene Wörter" ]
+    words:
+      - { id: el-bar, es: "el bar", de: "die Bar" }
+      - { id: dificil, es: "difícil", de: "schwierig" }
+      - { id: hoy, es: "hoy", de: "heute" }
+      - { id: necesitar, es: "necesitar", de: "brauchen" }
+      - { id: el-problema, es: "el problema", de: "das Problem" }
+    sentences:
+      - { id: s25, es: "No entiendo.", de: "Ich verstehe nicht.", alt: [ "Yo no entiendo.", "No comprendo.", "Yo no comprendo.", "No lo entiendo.", "Yo no lo entiendo." ] }
+      - { id: s26, es: "El español no es difícil.", de: "Spanisch ist nicht schwierig.", alt: [ "No es difícil el español." ], gap: [ no, ni, sin ], why: "„Nicht“ heißt *no* und steht vor dem Verb.", rule: nein }
+      - { id: s27, es: "No hablamos inglés.", de: "Wir sprechen kein Englisch.", alt: [ "Nosotros no hablamos inglés.", "Nosotras no hablamos inglés." ], gap: [ hablamos, habláis, hablan ], why: "„Wir“ hat die Endung -amos.", rule: verben-ar }
+      - { id: s28, es: "Hoy no trabajo.", de: "Heute arbeite ich nicht.", alt: [ "No trabajo hoy.", "Yo hoy no trabajo.", "Hoy yo no trabajo.", "Yo no trabajo hoy." ], gap: [ trabajo, trabaja, trabajas ], why: "„Ich“ hat die Endung -o.", rule: verben-ar }
+      - { id: s29, es: "No necesitamos el coche.", de: "Wir brauchen das Auto nicht.", alt: [ "Nosotros no necesitamos el coche.", "Nosotras no necesitamos el coche." ] }
+      - { id: s30, es: "No es un problema.", de: "Das ist kein Problem.", alt: [ "No es ningún problema.", "Eso no es un problema.", "Eso no es ningún problema.", "Esto no es un problema.", "Esto no es ningún problema." ], gap: [ un, una, la ], why: "*Problema* endet auf -a und ist trotzdem männlich.", rule: artikel }
+
+dialog:
+  title: Auf der Plaza de España
+  setting: Du sitzt auf der Plaza de España in Sevilla. Lucía setzt sich mit ihrem Hund neben dich.
+  partner: lucia
+  turns:
+    - { es: "¡Hola! ¿Hablas español?", de: "Hallo! Sprichst du Spanisch?" }
+    - options: [ "Sí, un poco.", "Sí, un coche.", "No, tengo dos perros." ]
+      de: "Ja, ein bisschen."
+      why: "Sie fragt nach deinem Spanisch. *Un poco* heißt „ein bisschen“."
+    - { es: "¡Qué bien! Soy Lucía. ¿Y tú?", de: "Wie schön! Ich bin Lucía. Und du?" }
+    - options: [ "Me llamo Alex.", "Te llamas Alex.", "Tengo Alex." ]
+      de: "Ich heiße Alex."
+      why: "*Me llamo* heißt „ich heiße“, *te llamas* „du heißt“."
+    - { es: "¿De dónde eres, Alex?", de: "Woher kommst du, Alex?" }
+    - options: [ "Soy de Alemania.", "Es de Alemania.", "Tengo Alemania." ]
+      de: "Ich komme aus Deutschland."
+      why: "Du sprichst von dir, also *soy*."
+    - { es: "Yo soy de Sevilla. ¿Tienes hermanos?", de: "Ich komme aus Sevilla. Hast du Geschwister?" }
+    - options: [ "Sí, tengo un hermano.", "Sí, soy un hermano.", "Sí, tengo un problema." ]
+      de: "Ja, ich habe einen Bruder."
+      why: "„Ich habe“ heißt *tengo*."
+    - { es: "Yo no, pero tengo un perro. Se llama Churro.", de: "Ich nicht, aber ich habe einen Hund. Er heißt Churro." }
+    - options: [ "¿Cuántos años tiene?", "¿Dónde trabaja?", "¿Cuántos años es?" ]
+      de: "Wie alt ist er?"
+      why: "Das Alter steht mit *tener*, also *tiene*."
+    - { es: "Tres. ¡Churro, no! ¡El bocadillo no es para ti!", de: "Drei. Churro, nein! Das belegte Brot ist nicht für dich!" }
+
+story:
+  title: "El taxi de Javier"
+  lines:
+    - { es: "Javier trabaja en Sevilla. Tiene un taxi.", de: "Javier arbeitet in Sevilla. Er hat ein Taxi." }
+    - { es: "Hoy Lucía necesita un taxi.", de: "Heute braucht Lucía ein Taxi." }
+    - { es: "Buenos días. A la calle Luna, por favor.", de: "Guten Morgen. In die Calle Luna, bitte.", voice: lucia }
+    - { es: "Javier habla y habla.", de: "Javier redet und redet." }
+    - { es: "Tengo un perro, dos amigos en Berlín y tres problemas.", de: "Ich habe einen Hund, zwei Freunde in Berlin und drei Probleme.", voice: javier }
+    - { es: "¡Javier! ¡Es aquí!", de: "Javier! Hier ist es!", voice: lucia }
+    - { es: "¿Aquí? Muy bien. Son cinco euros.", de: "Hier? Sehr gut. Das macht fünf Euro.", voice: javier }
+    - { es: "Lucía ya no escucha, pero Javier habla y habla.", de: "Lucía hört nicht mehr zu, aber Javier redet und redet." }
+  questions:
+    - { q: "Was braucht Lucía?", options: [ "Ein Taxi", "Einen Hund", "Ein Hotel" ] }
+    - { q: "Was macht Javier die ganze Zeit?", options: [ "Er redet.", "Er singt.", "Er telefoniert." ] }
+    - { q: "Was kostet die Fahrt?", options: [ "Fünf Euro", "Zwei Euro", "Drei Euro" ] }
+
+listening:
+  title: "Mateo stellt sich vor"
+  setting: "Du bist neu in einer Kochgruppe. Mateo schickt allen eine Sprachnachricht."
+  figure: mateo
+  lines:
+    - { es: "¡Hola a todos! Soy Mateo.", de: "Hallo zusammen! Ich bin Mateo.", voice: mateo }
+    - { es: "Soy de Valencia, pero trabajo en Sevilla.", de: "Ich komme aus Valencia, aber ich arbeite in Sevilla.", voice: mateo }
+    - { es: "Soy cocinero en un bar.", de: "Ich bin Koch in einer Bar.", voice: mateo }
+    - { es: "Tengo treinta años y una hermana.", de: "Ich bin dreißig und habe eine Schwester.", voice: mateo }
+    - { es: "Hablo español, inglés y un poco de alemán.", de: "Ich spreche Spanisch, Englisch und ein bisschen Deutsch.", voice: mateo }
+    - { es: "Hoy no trabajo y tengo tiempo.", de: "Heute arbeite ich nicht und habe Zeit.", voice: mateo }
+    - { es: "¿Cocinamos juntos?", de: "Kochen wir zusammen?", voice: mateo }
+  gist: { q: "Was macht Mateo in seiner Nachricht?", options: [ "Er stellt sich vor und schlägt etwas vor.", "Er sagt ein Treffen ab.", "Er erklärt ein Rezept." ] }
+  details:
+    - { q: "Woher kommt Mateo?", options: [ "Aus Valencia", "Aus Sevilla", "Aus Madrid" ] }
+    - { q: "Was ist er von Beruf?", options: [ "Koch", "Lehrer", "Taxifahrer" ] }
+    - { q: "Was schlägt er vor?", options: [ "Zusammen zu kochen", "Englisch zu lernen", "Nach Valencia zu fahren" ] }
+  points:
+    - "Mateo kommt aus Valencia und arbeitet in Sevilla."
+    - "Er ist Koch in einer Bar."
+    - "Er ist dreißig und hat eine Schwester."
+    - "Er spricht auch ein bisschen Deutsch."
+    - "Heute hat er Zeit und will zusammen kochen."
+
+reading:
+  title: "El vecino de Carmen"
+  words:
+    - { id: la-ventana, es: "la ventana", de: "das Fenster" }
+    - { id: la-flor, es: "la flor", de: "die Blume" }
+    - { id: el-gato, es: "el gato", de: "die Katze" }
+    - { id: el-vecino, es: "el vecino", de: "der Nachbar" }
+    - { id: la-guitarra, es: "la guitarra", de: "die Gitarre" }
+    - { id: la-noche, es: "la noche", de: "die Nacht" }
+    - { id: cantar, es: "cantar", de: "singen" }
+    - { id: el-ruido, es: "el ruido", de: "der Lärm" }
+    - { id: la-puerta, es: "la puerta", de: "die Tür" }
+    - { id: bailar, es: "bailar", de: "tanzen" }
+  lines:
+    - { es: "Carmen tiene una ventana con flores.", de: "Carmen hat ein Fenster mit Blumen." }
+    - { es: "También tiene un gato. Se llama Don Gato.", de: "Sie hat auch eine Katze. Sie heißt Don Gato." }
+    - { es: "El vecino de Carmen se llama Paco.", de: "Carmens Nachbar heißt Paco." }
+    - { es: "Paco tiene una guitarra y canta por la noche.", de: "Paco hat eine Gitarre und singt nachts." }
+    - { es: "¡Qué ruido! Carmen llama a la puerta de Paco.", de: "So ein Lärm! Carmen klopft an Pacos Tür." }
+    - { es: "Pero la música es muy buena.", de: "Aber die Musik ist sehr gut." }
+    - { es: "Ahora Paco canta y Carmen baila.", de: "Jetzt singt Paco, und Carmen tanzt." }
+    - { es: "Y Don Gato necesita otra casa.", de: "Und Don Gato braucht ein anderes Haus." }
+  questions:
+    - { q: "Was macht Paco nachts?", options: [ "Er singt.", "Er kocht.", "Er arbeitet." ] }
+    - { q: "Wohin geht Carmen?", options: [ "Zu Pacos Tür", "Zu einer Freundin", "In eine Bar" ] }
+    - { q: "Was macht Carmen am Ende?", options: [ "Sie tanzt.", "Sie schläft.", "Sie schimpft." ] }
+
+literal:
+  dialog:
+    - "Hallo! Sprichst-du Spanisch?"
+    - "Ja, ein bisschen."
+    - "Wie gut! Ich-bin Lucía. Und du?"
+    - "Mich ich-nenne Alex."
+    - "Von wo bist-du, Alex?"
+    - "Ich-bin aus Deutschland."
+    - "Ich bin aus Sevilla. Hast-du Geschwister?"
+    - "Ja, ich-habe einen Bruder."
+    - "Ich nicht, aber ich-habe einen Hund. Sich nennt Churro."
+    - "Wie-viele Jahre er-hat?"
+    - "Drei. Churro, nein! Das belegte-Brot nicht ist für dich!"
+  story:
+    - "Javier arbeitet in Sevilla. Er-hat ein Taxi."
+    - "Heute Lucía braucht ein Taxi."
+    - "Gute Tage. Zu der Straße Luna, für Gefallen."
+    - "Javier redet und redet."
+    - "Ich-habe einen Hund, zwei Freunde in Berlin und drei Probleme."
+    - "Javier! Es-ist hier!"
+    - "Hier? Sehr gut. Es-sind fünf Euros."
+    - "Lucía schon nicht hört-zu, aber Javier redet und redet."
+  listening:
+    - "Hallo an alle! Ich-bin Mateo."
+    - "Ich-bin aus Valencia, aber ich-arbeite in Sevilla."
+    - "Ich-bin Koch in einer Bar."
+    - "Ich-habe dreißig Jahre und eine Schwester."
+    - "Ich-spreche Spanisch, Englisch und ein bisschen von Deutsch."
+    - "Heute nicht ich-arbeite und ich-habe Zeit."
+    - "Kochen-wir zusammen?"
+  reading:
+    - "Carmen hat ein Fenster mit Blumen."
+    - "Auch sie-hat eine Katze. Sich nennt Don Gato."
+    - "Der Nachbar von Carmen sich nennt Paco."
+    - "Paco hat eine Gitarre und singt durch die Nacht."
+    - "Welch Lärm! Carmen ruft an die Tür von Paco."
+    - "Aber die Musik ist sehr gut."
+    - "Jetzt Paco singt und Carmen tanzt."
+    - "Und Don Gato braucht anderes Haus."

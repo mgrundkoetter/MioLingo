@@ -1,0 +1,288 @@
+id: la-familia
+title: Familie und Zuhause
+subtitle: Von der Familie erzählen und dich verabreden
+stage: 1
+picture: { es: "La Sagrada Familia de Barcelona", de: "Die Sagrada Família in Barcelona" }
+lessons:
+  - rule:
+      id: mi-tu-su
+      title: "Mein, dein, sein: mi, tu, su"
+      text:
+        - "*Mi* heißt „mein“, *tu* „dein“, *su* „sein“ und „ihr“. Männlich oder weiblich ist hier egal. Bei mehreren Dingen kommt ein -s dazu: *mis hermanos*."
+        - "„Unser“ und „euer“ passen sich ganz an: *nuestro hijo*, *nuestra casa*, *vuestros amigos*."
+      examples:
+        - { es: "mi hermano", de: "mein Bruder" }
+        - { es: "tus amigas", de: "deine Freundinnen" }
+        - { es: "su coche", de: "sein Auto, ihr Auto" }
+        - { es: "nuestra ciudad", de: "unsere Stadt" }
+      note: "*Los padres* heißt „die Väter“, meistens aber „die Eltern“. *Tú* mit Akzent heißt „du“, *tu* ohne Akzent „dein“."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Einmal steht „mi“, einmal „mis“. Woran liegt das?"
+      options: [ "Familie ist Einzahl, Eltern sind Mehrzahl.", "Familie ist weiblich, Eltern sind männlich.", "„Mis“ steht nur bei Städten." ]
+    words:
+      - { id: la-familia, es: "la familia", de: "die Familie" }
+      - { id: la-madre, es: "la madre", de: "die Mutter" }
+      - { id: el-padre, es: "el padre", de: "der Vater" }
+      - { id: el-hijo, es: "el hijo", de: "der Sohn" }
+      - { id: la-abuela, es: "la abuela", de: "die Großmutter" }
+    sentences:
+      - { id: s01, es: "Es mi familia.", de: "Das ist meine Familie.", alt: [ "Esta es mi familia.", "Esa es mi familia." ], gap: [ mi, mis, me ], why: "*Familia* ist Einzahl, also *mi*.", rule: mi-tu-su }
+      - { id: s02, es: "Mis padres viven en Sevilla.", de: "Meine Eltern wohnen in Sevilla.", gap: [ Mis, Mi, Tus ], why: "Eltern sind Mehrzahl, also *mis*.", rule: mi-tu-su }
+      - { id: s03, es: "¿Cómo se llama tu madre?", de: "Wie heißt deine Mutter?", alt: [ "¿Tu madre cómo se llama?" ], gap: [ tu, tus, su ], why: "Es ist nur eine Mutter, also *tu* ohne -s.", rule: mi-tu-su }
+      - { id: s04, es: "Su abuela es de Granada.", de: "Seine Großmutter kommt aus Granada.", gap: [ Su, Sus, Tu ], why: "„Sein“ heißt *su*. Es ist nur eine Großmutter, also ohne -s.", rule: mi-tu-su }
+      - { id: s05, es: "Nuestro hijo tiene seis años.", de: "Unser Sohn ist sechs Jahre alt.", gap: [ Nuestro, Nuestra, Nuestros ], why: "*Hijo* ist männlich und Einzahl, also *nuestro*.", rule: mi-tu-su }
+      - { id: s06, es: "Lucía vive con su abuela.", de: "Lucía wohnt bei ihrer Großmutter.", alt: [ "Lucía vive en casa de su abuela." ], gap: [ su, sus, mi ], why: "„Ihr“ heißt hier *su*, genau wie „sein“.", rule: mi-tu-su }
+  - rule:
+      id: adjektive
+      title: "Eigenschaften anpassen"
+      text:
+        - "Eigenschaften richten sich nach ihrem Wort: *un coche viejo*, *una casa vieja*. Die Mehrzahl bildest du wie sonst auch, mit -s oder -es: *viejos*, *difíciles*."
+        - "Endet eine Eigenschaft auf -e oder einen Konsonanten, ist sie meist für männlich und weiblich gleich: *grande*, *difícil*."
+      examples:
+        - { es: "un perro pequeño", de: "ein kleiner Hund" }
+        - { es: "una ciudad pequeña", de: "eine kleine Stadt" }
+        - { es: "los platos bonitos", de: "die schönen Teller" }
+        - { es: "las calles grandes", de: "die großen Straßen" }
+      note: "Die Eigenschaft steht fast immer hinter dem Wort, anders als im Deutschen."
+    discover:
+      sentences: [ s07, s11 ]
+      q: "Einmal steht „pequeña“, einmal „pequeños“. Warum endet das zweite auf -os?"
+      options: [ "„Perros“ ist männlich und Mehrzahl.", "Hunde sind kleiner als Häuser.", "Weil es am Satzende steht" ]
+    words:
+      - { id: la-casa, es: "la casa", de: "das Haus" }
+      - { id: grande, es: "grande", de: "groß" }
+      - { id: pequeno, es: "pequeño", de: "klein" }
+      - { id: bonito, es: "bonito", de: "schön, hübsch" }
+      - { id: viejo, es: "viejo", de: "alt" }
+    sentences:
+      - { id: s07, es: "La casa es pequeña.", de: "Das Haus ist klein.", gap: [ pequeña, pequeño, pequeñas ], why: "*Casa* ist weiblich und Einzahl, also -a.", rule: adjektive }
+      - { id: s08, es: "Tenemos un coche viejo.", de: "Wir haben ein altes Auto.", alt: [ "Nosotros tenemos un coche viejo.", "Nosotras tenemos un coche viejo.", "Tenemos un viejo coche.", "Nosotros tenemos un viejo coche.", "Nosotras tenemos un viejo coche.", "Tenemos un coche antiguo.", "Nosotros tenemos un coche antiguo.", "Nosotras tenemos un coche antiguo." ], gap: [ viejo, vieja, viejos ], why: "*Coche* ist männlich, also -o.", rule: adjektive }
+      - { id: s09, es: "Las calles son bonitas.", de: "Die Straßen sind schön.", alt: [ "Las calles son hermosas.", "Las calles son preciosas." ], gap: [ bonitas, bonitos, bonita ], why: "*Calles* ist weiblich und Mehrzahl, also -as.", rule: adjektive }
+      - { id: s10, es: "Es una casa grande.", de: "Das ist ein großes Haus.", alt: [ "Esta es una casa grande.", "Esa es una casa grande." ], gap: [ grande, granda, grandes ], why: "*Grande* endet auf -e und bleibt bei weiblichen Wörtern gleich.", rule: adjektive }
+      - { id: s11, es: "Los perros son pequeños.", de: "Die Hunde sind klein.", gap: [ pequeños, pequeñas, pequeño ], why: "*Perros* ist männlich und Mehrzahl, also -os.", rule: adjektive }
+      - { id: s12, es: "Quiero una casa vieja.", de: "Ich will ein altes Haus.", alt: [ "Yo quiero una casa vieja.", "Quiero una casa antigua.", "Yo quiero una casa antigua." ] }
+  - rule:
+      id: ser-estar
+      title: "Zweimal sein: ser und estar"
+      text:
+        - "Spanisch hat zwei Wörter für „sein“. *Ser* sagt, wer oder wie etwas grundsätzlich ist: *La casa es grande.*"
+        - "*Estar* sagt, wo etwas ist oder wie es jemandem gerade geht: *Estoy en casa. Estoy bien.*"
+      examples:
+        - { es: "estoy", de: "ich bin" }
+        - { es: "estás", de: "du bist" }
+        - { es: "está", de: "er ist, sie ist" }
+        - { es: "estamos", de: "wir sind" }
+        - { es: "estáis", de: "ihr seid" }
+        - { es: "están", de: "sie sind" }
+      note: "Eigenschaften passen sich auch hier an: Ein Mann sagt *Estoy cansado*, eine Frau *Estoy cansada*."
+    discover:
+      sentences: [ s14, s17 ]
+      q: "Beide Male geht es um „sein“. Warum steht einmal „estoy“ und einmal „es“?"
+      options: [ "Der erste Satz sagt, wo jemand gerade ist.", "Der erste Satz ist höflicher.", "Der erste Satz ist eine Frage." ]
+    words:
+      - { id: cansado, es: "cansado", de: "müde" }
+      - { id: enfermo, es: "enfermo", de: "krank" }
+      - { id: contento, es: "contento", de: "froh" }
+      - { id: la-habitacion, es: "la habitación", de: "das Zimmer" }
+      - { id: el-jardin, es: "el jardín", de: "der Garten" }
+    sentences:
+      - { id: s13, es: "¿Dónde estás?", de: "Wo bist du?", alt: [ "¿Dónde estás tú?", "¿Tú dónde estás?" ], gap: [ estás, eres, está ], why: "Wo jemand ist, steht mit *estar*. „Du“ steckt in *estás*.", rule: ser-estar }
+      - { id: s14, es: "Estoy en el jardín.", de: "Ich bin im Garten.", alt: [ "Yo estoy en el jardín." ], gap: [ Estoy, Soy, Está ], why: "Wo jemand ist, steht mit *estar*.", rule: ser-estar }
+      - { id: s15, es: "Mi madre está enferma.", de: "Meine Mutter ist krank.", gap: [ está, es, estás ], why: "Wie es jemandem gerade geht, steht mit *estar*.", rule: ser-estar }
+      - { id: s16, es: "Estoy cansado.", de: "Ich bin müde.", alt: [ "Yo estoy cansado.", "Estoy cansada.", "Yo estoy cansada.", "Tengo sueño.", "Yo tengo sueño." ] }
+      - { id: s17, es: "La habitación es grande.", de: "Das Zimmer ist groß.", gap: [ es, está, son ], why: "Die Größe gehört zum Zimmer und ändert sich nicht, also *ser*.", rule: ser-estar }
+      - { id: s18, es: "Estamos muy contentos.", de: "Wir sind sehr froh.", alt: [ "Estamos muy contentas.", "Nosotros estamos muy contentos.", "Nosotras estamos muy contentas.", "Estamos muy felices." ], gap: [ Estamos, Somos, Están ], why: "Wie es jemandem gerade geht, steht mit *estar*.", rule: ser-estar }
+  - rule:
+      id: ir
+      title: "Gehen und Pläne: ir"
+      text:
+        - "*Ir* heißt „gehen“ und „fahren“. Das Ziel steht mit *a*. Aus *a* und *el* wird *al*: *Voy al bar.*"
+        - "Pläne sagst du mit *ir a* und der Grundform: *Voy a comer*, „ich werde essen“."
+      examples:
+        - { es: "voy", de: "ich gehe" }
+        - { es: "vas", de: "du gehst" }
+        - { es: "va", de: "er geht, sie geht" }
+        - { es: "vamos", de: "wir gehen" }
+        - { es: "vais", de: "ihr geht" }
+        - { es: "van", de: "sie gehen" }
+      note: "*¡Vamos!* heißt auch „Los geht's!“. „Nach Hause“ heißt *a casa*, „mit dem Auto“ *en coche*. „Am Wochenende“ steht ohne „an“: *el fin de semana*."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Einmal steht „a la“, einmal „al“. Woran liegt das?"
+      options: [ "Strand ist im Spanischen weiblich, Kino männlich.", "Der zweite Satz ist eine Frage.", "Zum Kino ist es weiter." ]
+    words:
+      - { id: la-playa, es: "la playa", de: "der Strand" }
+      - { id: el-cine, es: "el cine", de: "das Kino" }
+      - { id: el-trabajo, es: "el trabajo", de: "die Arbeit" }
+      - { id: manana, es: "mañana", de: "morgen" }
+      - { id: el-fin-de-semana, es: "el fin de semana", de: "das Wochenende" }
+    sentences:
+      - { id: s19, es: "Voy a la playa.", de: "Ich gehe an den Strand.", alt: [ "Yo voy a la playa." ], gap: [ Voy, Va, Vas ], why: "„Ich gehe“ heißt *voy*.", rule: ir }
+      - { id: s20, es: "¿Vas al cine?", de: "Gehst du ins Kino?", alt: [ "¿Tú vas al cine?", "¿Vas tú al cine?" ], gap: [ al, "a el", "a la" ], why: "*Cine* ist männlich. Aus *a* und *el* wird *al*.", rule: ir }
+      - { id: s21, es: "Mañana vamos a cocinar.", de: "Morgen werden wir kochen.", alt: [ "Mañana cocinaremos.", "Vamos a cocinar mañana.", "Mañana nosotros vamos a cocinar.", "Mañana nosotras vamos a cocinar.", "Nosotros vamos a cocinar mañana.", "Nosotras vamos a cocinar mañana.", "Mañana cocinamos." ], gap: [ cocinar, cocinamos, cocina ], why: "Nach *vamos a* steht die Grundform.", rule: ir }
+      - { id: s22, es: "¿Vas a trabajar el fin de semana?", de: "Wirst du am Wochenende arbeiten?", alt: [ "¿Tú vas a trabajar el fin de semana?", "¿El fin de semana vas a trabajar?", "¿Vas a trabajar este fin de semana?", "¿Trabajas el fin de semana?" ], gap: [ trabajar, trabajas, trabaja ], why: "Nach *vas a* steht die Grundform.", rule: ir }
+      - { id: s23, es: "Lucía va a casa.", de: "Lucía geht nach Hause.", alt: [ "Lucía se va a casa." ], gap: [ va, vas, van ], why: "Lucía ist eine „sie“, also *va*.", rule: ir }
+      - { id: s24, es: "Mi padre va al trabajo en coche.", de: "Mein Vater fährt mit dem Auto zur Arbeit.", alt: [ "Mi padre va en coche al trabajo.", "Mi padre va a trabajar en coche." ] }
+  - rule:
+      id: uhrzeit
+      title: "Wie spät ist es?"
+      text:
+        - "Nur bei ein Uhr heißt es *es la una*, sonst *son las dos*, *son las tres*. „Um“ heißt *a*: *a las dos*."
+        - "Minuten kommen nach der Stunde: *y cuarto* (Viertel nach), *y media* (halb), *menos cuarto* (Viertel vor)."
+      examples:
+        - { es: "Es la una y cuarto.", de: "Es ist Viertel nach eins." }
+        - { es: "Son las siete y media.", de: "Es ist halb acht." }
+        - { es: "a las cinco menos cuarto", de: "um Viertel vor fünf" }
+      note: "Vorsicht bei „halb“: *Las siete y media* ist 7:30 Uhr, also halb acht. Im Spanischen zählt man die halbe Stunde dazu."
+    discover:
+      sentences: [ s26 ]
+      q: "Die Uhr zeigt 2:30. Was ist anders als im Deutschen?"
+      options: [ "Zu zwei Uhr kommt eine halbe Stunde dazu.", "Zuerst kommen die Minuten.", "Die Stunde wird nicht genannt." ]
+    words:
+      - { id: la-hora, es: "la hora", de: "die Stunde, die Uhrzeit" }
+      - { id: tarde, es: "tarde", de: "spät" }
+      - { id: temprano, es: "temprano", de: "früh" }
+      - { id: la-cena, es: "la cena", de: "das Abendessen" }
+      - { id: abrir, es: "abrir", de: "öffnen" }
+    sentences:
+      - { id: s25, es: "¿Qué hora es?", de: "Wie spät ist es?" }
+      - { id: s26, es: "Son las dos y media.", de: "Es ist halb drei.", alt: [ "Son las dos y treinta." ], gap: [ media, cuarto, menos ], why: "2:30 Uhr ist „die zwei und halbe“, also *y media*.", rule: uhrzeit }
+      - { id: s27, es: "Es la una.", de: "Es ist ein Uhr.", gap: [ Es, Son, Está ], why: "Ein Uhr ist die einzige Stunde in der Einzahl, also *es*.", rule: uhrzeit }
+      - { id: s28, es: "La cena es a las nueve.", de: "Das Abendessen ist um neun Uhr.", alt: [ "A las nueve es la cena." ], gap: [ a, en, de ], why: "„Um“ heißt bei Uhrzeiten *a*.", rule: uhrzeit }
+      - { id: s29, es: "El bar abre a las once menos cuarto.", de: "Die Bar öffnet um Viertel vor elf.", alt: [ "El bar abre a las diez y cuarenta y cinco." ], gap: [ menos, y, con ], why: "„Viertel vor“ heißt *menos cuarto*.", rule: uhrzeit }
+      - { id: s30, es: "Es muy tarde.", de: "Es ist sehr spät.", alt: [ "Ya es muy tarde." ] }
+
+dialog:
+  title: Abendessen bei Carmen
+  setting: Lucía hat dich zu ihrer Großmutter eingeladen. Carmen öffnet dir die Tür.
+  partner: carmen
+  turns:
+    - { es: "¡Hola, pasa! ¿Tienes hambre?", de: "Hallo, komm rein! Hast du Hunger?" }
+    - options: [ "Sí, tengo mucha hambre.", "Sí, estoy mucha hambre.", "Sí, soy mucha hambre." ]
+      de: "Ja, ich habe großen Hunger."
+      why: "Hunger „hat“ man auch im Spanischen, also *tengo*."
+    - { es: "La cena es a las nueve y media. ¿Te gusta mi casa?", de: "Abendessen gibt es um halb zehn. Gefällt dir mein Haus?" }
+    - options: [ "Sí, es muy bonita.", "Sí, es muy bonito.", "Sí, está muy cansada." ]
+      de: "Ja, es ist sehr schön."
+      why: "*Casa* ist weiblich, also *bonita*."
+    - { es: "Gracias. En la foto está mi hijo, el padre de Lucía.", de: "Danke. Auf dem Foto ist mein Sohn, Lucías Vater." }
+    - options: [ "¿Dónde vive?", "¿Qué hora es?", "¿Dónde vives?" ]
+      de: "Wo wohnt er?"
+      why: "Du fragst nach ihrem Sohn, also *vive*. *Vives* heißt „du wohnst“."
+    - { es: "En Barcelona, cerca de la Sagrada Familia.", de: "In Barcelona, in der Nähe der Sagrada Família." }
+    - options: [ "¿Vas a Barcelona el fin de semana?", "¿Eres a Barcelona el fin de semana?", "¿Vas de Barcelona el queso?" ]
+      de: "Fährst du am Wochenende nach Barcelona?"
+      why: "Das Ziel steht mit *ir* und *a*."
+    - { es: "Sí, voy con Lucía en tren.", de: "Ja, ich fahre mit Lucía im Zug." }
+    - options: [ "¡Qué bien! ¿A qué hora?", "¡Qué bien! ¿Qué hora es?", "¡Qué bien! ¿Cuántos años?" ]
+      de: "Wie schön! Um wie viel Uhr?"
+      why: "„Um“ heißt *a*, also *a qué hora*."
+    - { es: "Muy temprano. ¡Pero ahora vamos a cenar!", de: "Sehr früh. Aber jetzt essen wir zu Abend!" }
+
+story:
+  title: "¿Dónde está la abuela?"
+  lines:
+    - { es: "Carmen y Lucía están en Barcelona con la familia.", de: "Carmen und Lucía sind mit der Familie in Barcelona." }
+    - { es: "La Sagrada Familia es muy grande y hay muchas personas.", de: "Die Sagrada Família ist sehr groß, und es sind viele Leute da." }
+    - { es: "¡Abuela! ¿Dónde estás?", de: "Oma! Wo bist du?", voice: lucia }
+    - { es: "Lucía no ve a su abuela.", de: "Lucía sieht ihre Großmutter nicht." }
+    - { es: "Su padre va a la calle y Lucía va al jardín.", de: "Ihr Vater geht auf die Straße, und Lucía geht in den Garten." }
+    - { es: "¡Aquí! ¡Estoy en la terraza del bar!", de: "Hier! Ich bin auf der Terrasse der Bar!", voice: carmen }
+    - { es: "¡Abuela, son las cinco! ¡El tren es a las cinco y media!", de: "Oma, es ist fünf! Der Zug fährt um halb sechs!", voice: lucia }
+    - { es: "No hay problema. Un café y nos vamos.", de: "Kein Problem. Einen Kaffee, dann gehen wir.", voice: carmen }
+  questions:
+    - { q: "In welcher Stadt sind sie?", options: [ "In Barcelona", "In Sevilla", "In Granada" ] }
+    - { q: "Wo ist Carmen?", options: [ "Auf der Terrasse einer Bar", "Im Garten", "Im Zug" ] }
+    - { q: "Wann fährt der Zug?", options: [ "Um halb sechs", "Um fünf", "Um halb fünf" ] }
+
+listening:
+  title: "Javier fährt ans Meer"
+  setting: "Javier hat am Wochenende frei und schickt dir eine Sprachnachricht."
+  figure: javier
+  lines:
+    - { es: "Hola, soy Javier. Mañana es sábado y no trabajo.", de: "Hallo, hier ist Javier. Morgen ist Samstag, und ich arbeite nicht.", voice: javier }
+    - { es: "Voy a la playa con mi familia.", de: "Ich fahre mit meiner Familie an den Strand.", voice: javier }
+    - { es: "Mi hermano está enfermo y no va.", de: "Mein Bruder ist krank und kommt nicht mit.", voice: javier }
+    - { es: "Hay un sitio libre en el taxi.", de: "Im Taxi ist ein Platz frei.", voice: javier }
+    - { es: "Vamos temprano, a las ocho y media.", de: "Wir fahren früh, um halb neun.", voice: javier }
+    - { es: "Mi madre va a cocinar para todos.", de: "Meine Mutter wird für alle kochen.", voice: javier }
+    - { es: "¿Quieres ir con nosotros?", de: "Willst du mitkommen?", voice: javier }
+  gist: { q: "Was möchte Javier?", options: [ "Er bietet dir an mitzufahren.", "Er sagt eine Fahrt ab.", "Er sucht seinen Bruder." ] }
+  details:
+    - { q: "Wohin fährt die Familie?", options: [ "An den Strand", "Nach Barcelona", "Ins Kino" ] }
+    - { q: "Warum fährt der Bruder nicht mit?", options: [ "Er ist krank.", "Er muss arbeiten.", "Er ist müde." ] }
+    - { q: "Wann geht es los?", options: [ "Um halb neun", "Um halb acht", "Um acht" ] }
+  points:
+    - "Morgen ist Samstag, und Javier arbeitet nicht."
+    - "Er fährt mit der Familie an den Strand."
+    - "Sein Bruder ist krank, deshalb ist ein Platz frei."
+    - "Es geht um halb neun los."
+    - "Seine Mutter kocht für alle."
+
+reading:
+  title: "Un regalo para Carmen"
+  words:
+    - { id: el-cumpleanos, es: "el cumpleaños", de: "der Geburtstag" }
+    - { id: la-tarta, es: "la tarta", de: "die Torte" }
+    - { id: la-pared, es: "la pared", de: "die Wand" }
+    - { id: la-foto, es: "la foto", de: "das Foto" }
+    - { id: joven, es: "joven", de: "jung" }
+    - { id: el-abuelo, es: "el abuelo", de: "der Großvater" }
+    - { id: la-caja, es: "la caja", de: "die Schachtel" }
+    - { id: el-reloj, es: "el reloj", de: "die Uhr" }
+    - { id: la-llave, es: "la llave", de: "der Schlüssel" }
+    - { id: la-cama, es: "la cama", de: "das Bett" }
+  lines:
+    - { es: "Hoy es el cumpleaños de Carmen y hay una tarta.", de: "Heute hat Carmen Geburtstag, und es gibt eine Torte." }
+    - { es: "En la pared hay una foto vieja.", de: "An der Wand hängt ein altes Foto." }
+    - { es: "En la foto, Carmen es joven y está con el abuelo.", de: "Auf dem Foto ist Carmen jung und steht neben dem Großvater." }
+    - { es: "Lucía tiene una caja pequeña para su abuela.", de: "Lucía hat eine kleine Schachtel für ihre Großmutter." }
+    - { es: "Carmen abre la caja. No es un reloj, es una llave.", de: "Carmen öffnet die Schachtel. Es ist keine Uhr, es ist ein Schlüssel." }
+    - { es: "¿Es la llave de una casa en la playa?", de: "Ist das der Schlüssel von einem Haus am Strand?", voice: carmen }
+    - { es: "No, abuela. ¡Es la llave de tu casa!", de: "Nein, Oma. Das ist der Schlüssel von deinem Haus!", voice: lucia }
+    - { es: "Ahora hay dos: una para ti y una para tu cama.", de: "Jetzt gibt es zwei: einen für dich und einen für dein Bett.", voice: lucia }
+  questions:
+    - { q: "Wer ist mit Carmen auf dem Foto?", options: [ "Der Großvater", "Lucía", "Ihr Sohn" ] }
+    - { q: "Was ist in der Schachtel?", options: [ "Ein Schlüssel", "Eine Uhr", "Ein Foto" ] }
+    - { q: "Wo verliert Carmen ihren Schlüssel wohl immer?", options: [ "Im Bett", "Am Strand", "In der Torte" ] }
+
+literal:
+  dialog:
+    - "Hallo, komm-herein! Hast-du Hunger?"
+    - "Ja, ich-habe viel Hunger."
+    - "Das Abendessen ist um die neun und halbe. Dir gefällt mein Haus?"
+    - "Ja, es-ist sehr schön."
+    - "Danke. Auf dem Foto ist mein Sohn, der Vater von Lucía."
+    - "Wo er-wohnt?"
+    - "In Barcelona, nahe von der Sagrada Familia."
+    - "Du-fährst nach Barcelona das Ende von Woche?"
+    - "Ja, ich-fahre mit Lucía im Zug."
+    - "Wie gut! Um welche Stunde?"
+    - "Sehr früh. Aber jetzt wir-gehen zu abendessen!"
+  story:
+    - "Carmen und Lucía sind in Barcelona mit der Familie."
+    - "Die Sagrada Familia ist sehr groß und es-gibt viele Personen."
+    - "Großmutter! Wo bist-du?"
+    - "Lucía nicht sieht zu ihrer Großmutter."
+    - "Ihr Vater geht zu der Straße und Lucía geht zum Garten."
+    - "Hier! Ich-bin auf der Terrasse von-der Bar!"
+    - "Großmutter, es-sind die fünf! Der Zug ist um die fünf und halbe!"
+    - "Nicht es-gibt Problem. Ein Kaffee und uns wir-gehen."
+  listening:
+    - "Hallo, ich-bin Javier. Morgen ist Samstag und nicht ich-arbeite."
+    - "Ich-fahre zu dem Strand mit meiner Familie."
+    - "Mein Bruder ist krank und nicht fährt."
+    - "Es-gibt einen Platz frei in dem Taxi."
+    - "Wir-fahren früh, um die acht und halbe."
+    - "Meine Mutter geht zu kochen für alle."
+    - "Willst-du fahren mit uns?"
+  reading:
+    - "Heute ist der Geburtstag von Carmen und es-gibt eine Torte."
+    - "An der Wand es-gibt ein Foto alt."
+    - "Auf dem Foto, Carmen ist jung und ist mit dem Großvater."
+    - "Lucía hat eine Schachtel klein für ihre Großmutter."
+    - "Carmen öffnet die Schachtel. Nicht es-ist eine Uhr, es-ist ein Schlüssel."
+    - "Ist der Schlüssel von einem Haus an dem Strand?"
+    - "Nein, Großmutter. Es-ist der Schlüssel von deinem Haus!"
+    - "Jetzt es-gibt zwei: einen für dich und einen für dein Bett."
