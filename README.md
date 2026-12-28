@@ -1,10 +1,10 @@
 # MioLingo
 
-| [🇮🇹 Italienisch](https://mgrundkoetter.github.io/MioLingo/) | [🇬🇧 Englisch](https://mgrundkoetter.github.io/MioLingo/en/) | [🇫🇷 Französisch](https://mgrundkoetter.github.io/MioLingo/fr/) |
-|---|---|---|
-| **MioLingo** | **MyLingo** | **MonLingo** |
+| [🇮🇹 Italienisch](https://mgrundkoetter.github.io/MioLingo/) | [🇬🇧 Englisch](https://mgrundkoetter.github.io/MioLingo/en/) | [🇫🇷 Französisch](https://mgrundkoetter.github.io/MioLingo/fr/) | [🇪🇸 Spanisch](https://mgrundkoetter.github.io/MioLingo/es/) |
+|---|---|---|---|
+| **MioLingo** | **MyLingo** | **MonLingo** | **MiLingo** |
 
-MioLingo hilft dir, jeden Tag ein bisschen Italienisch zu üben. Dieselbe App gibt es auch für Englisch und Französisch. Sie ist für das iPhone gemacht und legt den Schwerpunkt auf Hören und Sprechen. Sie ist kostenlos, ohne Anmeldung und ohne Werbung.
+MioLingo hilft dir, jeden Tag ein bisschen Italienisch zu üben. Dieselbe App gibt es auch für Englisch, Französisch und Spanisch. Sie ist für das iPhone gemacht und legt den Schwerpunkt auf Hören und Sprechen. Sie ist kostenlos, ohne Anmeldung und ohne Werbung.
 
 <p>
   <img src="docs/start.png" width="24%" alt="Startseite mit der nächsten Lektion und dem Knopf „Sitzung starten“">
@@ -68,14 +68,14 @@ Wenn du mal einen Tag auslässt, geht deine Serie nicht verloren.
 
 Du kannst schon etwas Italienisch? Öffne eine Einheit und tippe auf „Kann ich schon“. Nach einem kurzen Test darfst du sie überspringen.
 
-## Englisch und Französisch
+## Weitere Sprachen
 
-MioLingo hat zwei Schwestern. Sie funktionieren genauso, haben aber eigene Figuren, eigene Bilder und einen eigenen Lernstand. Bisher sind es je sechs Einheiten in zwei Stufen, jede Stufe mit Test.
+MioLingo hat drei Schwestern. Sie funktionieren genauso, haben aber eigene Figuren, eigene Bilder und einen eigenen Lernstand. Bisher sind es je sechs Einheiten in zwei Stufen, jede Stufe mit Test.
 
-| Stufe | Englisch | Französisch |
-|---|---|---|
-| 1 | Meine Schule; Mein Wochenende; Unterwegs in der Stadt | Erste Begegnung; Ferien bei Papi; Eine Woche in der Schule |
-| 2 | Reise nach Dublin; Auf dem Land; Sturm an der Küste | Ausflug nach Brüssel; Ein Tag in Brügge; Geschenke und Geschäfte |
+| Stufe | Englisch | Französisch | Spanisch |
+|---|---|---|---|
+| 1 | Meine Schule; Mein Wochenende; Unterwegs in der Stadt | Erste Begegnung; Ferien bei Papi; Eine Woche in der Schule | Kennenlernen; In der Tapasbar; Familie und Zuhause |
+| 2 | Reise nach Dublin; Auf dem Land; Sturm an der Küste | Ausflug nach Brüssel; Ein Tag in Brügge; Geschenke und Geschäfte | Unterwegs in Mexiko; Auf dem Markt; Was gestern war |
 
 **[MyLingo](https://mgrundkoetter.github.io/MioLingo/en/)** ist für Englisch. Die Bilder führen durch Großbritannien und Irland.
 
@@ -91,6 +91,14 @@ MioLingo hat zwei Schwestern. Sie funktionieren genauso, haben aber eigene Figur
   <img src="docs/franzoesisch-start.png" width="24%" alt="Startseite von MonLingo in Weinrot mit der nächsten Lektion">
   <img src="docs/franzoesisch-dialog.png" width="24%" alt="Französischer Dialog mit Léa vor dem Eiffelturm">
   <img src="docs/franzoesisch-bild.png" width="24%" alt="Einheit „Erste Begegnung“ mit dem halb aufgedeckten Bild des Eiffelturms">
+</p>
+
+**[MiLingo](https://mgrundkoetter.github.io/MioLingo/es/)** ist für das Spanisch, das man in Spanien spricht, und beginnt ebenfalls ganz von vorn. Die Bilder führen durch Spanien und Mexiko.
+
+<p>
+  <img src="docs/spanisch-start.png" width="24%" alt="Startseite von MiLingo in Terrakotta mit der nächsten Lektion">
+  <img src="docs/spanisch-dialog.png" width="24%" alt="Spanischer Dialog mit Lucía auf der Plaza de España">
+  <img src="docs/spanisch-bild.png" width="24%" alt="Einheit „Kennenlernen“ mit dem halb aufgedeckten Bild der Plaza de España in Sevilla">
 </p>
 
 ## Auf dem iPhone einrichten
@@ -120,7 +128,7 @@ npm run dev
 | `npm run audio` | Fehlende oder geänderte Audiodateien erzeugen (Mac mit Apple Silicon, `uv` und `ffmpeg`) |
 | `npm run audio:check` | Alle Aufnahmen per Spracherkennung prüfen |
 
-Alle Befehle gelten für Italienisch. Mit `SPRACHE=en` davor, zum Beispiel `SPRACHE=en npm run dev`, gelten sie für Englisch, mit `SPRACHE=fr` für Französisch. `npm run build` und `npm test` nehmen alle drei Sprachen.
+Alle Befehle gelten für Italienisch. Mit `SPRACHE=en` davor, zum Beispiel `SPRACHE=en npm run dev`, gelten sie für Englisch, mit `SPRACHE=fr` für Französisch und mit `SPRACHE=es` für Spanisch. `npm run build` und `npm test` nehmen alle vier Sprachen.
 
 Jeder Push auf `main` wird nach grünen Tests veröffentlicht. Geplant wird über [Issues](https://github.com/mgrundkoetter/MioLingo/issues) und [Milestones](https://github.com/mgrundkoetter/MioLingo/milestones).
 
@@ -144,4 +152,4 @@ Am Ende der Datei stehen ein Dialog (`dialog`), eine Hörgeschichte (`story`), e
 
 ## Dank
 
-Die Stimmen gehören keinen echten Menschen. Sie sind mit [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) (Apache 2.0) entworfen und erzeugt. Die Schriften sind Bodoni Moda, Cabin, Jost und Manrope (OFL).
+Die Stimmen gehören keinen echten Menschen. Sie sind mit [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) (Apache 2.0) entworfen und erzeugt. Die Schriften sind Alegreya, Bodoni Moda, Cabin, Jost und Manrope (OFL).

@@ -1,0 +1,4 @@
+- { voice: lucia, name: Lucía, es: "¡Hola, soy Lucía! Estudio en Sevilla y tengo un perro, Churro.", de: "Hallo, ich bin Lucía! Ich studiere in Sevilla und habe einen Hund, Churro." }
+- { voice: mateo, name: Mateo, es: "¡Hola! Soy Mateo. Soy cocinero y me gusta mucho comer.", de: "Hallo! Ich bin Mateo. Ich bin Koch und esse sehr gern." }
+- { voice: carmen, name: Carmen, es: "Buenos días. Soy Carmen, la abuela de Lucía. Mi casa es tu casa.", de: "Guten Tag. Ich bin Carmen, Lucías Großmutter. Mein Haus ist auch dein Haus." }
+- { voice: javier, name: Javier, es: "¡Hola! Soy Javier. Tengo un taxi y hablo mucho.", de: "Hallo! Ich bin Javier. Ich habe ein Taxi und rede viel." }

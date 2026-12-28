@@ -1,4 +1,4 @@
-const PUNCTUATION = /[.,!?;:…"“”„«»]/g
+const PUNCTUATION = /[.,!?¡¿;:…"“”„«»]/g
 
 const clean = (text: string) => text.normalize('NFC').replace(/[’‘`´]/g, "'").replace(PUNCTUATION, ' ')
 

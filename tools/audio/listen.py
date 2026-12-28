@@ -19,7 +19,9 @@ ENGLISH = dict(enumerate(
     "one two three four five six seven eight nine ten eleven twelve".split(), start=1)) | {20: "twenty"}
 FRENCH = dict(enumerate(
     "un deux trois quatre cinq six sept huit neuf dix onze douze".split(), start=1)) | {20: "vingt"}
-NUMBERS = {"it": ITALIAN, "en": ENGLISH, "fr": FRENCH}[LANGUAGE]
+SPANISH = dict(enumerate(
+    "uno dos tres cuatro cinco seis siete ocho nueve diez once doce".split(), start=1)) | {20: "veinte", 30: "treinta"}
+NUMBERS = {"it": ITALIAN, "en": ENGLISH, "fr": FRENCH, "es": SPANISH}[LANGUAGE]
 
 # Schreibungen und Titel, die das Modell anders notiert
 SAME = {"en": {"favorite": "favourite", "mister": "mr"}, "fr": {"mme": "madame", "papy": "papi"}}.get(LANGUAGE, {})

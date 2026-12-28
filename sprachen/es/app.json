@@ -1,0 +1,11 @@
+{
+  "code": "es",
+  "name": "MiLingo",
+  "path": "/MioLingo/es/",
+  "storage": "milingo",
+  "language": "Spanisch",
+  "description": "Jeden Tag ein bisschen Spanisch",
+  "color": "#9c3a1d",
+  "speech": "Spanish",
+  "narrator": "carmen"
+}

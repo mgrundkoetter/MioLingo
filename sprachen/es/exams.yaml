@@ -1,0 +1,87 @@
+# Ein Test je Stufe. Der Hörtext kommt vorher nirgends vor und nutzt nur Grammatik bis zu dieser Stufe.
+
+- stage: 1
+  listening:
+    title: Una cena en casa
+    setting: Lucía hat dir eine Sprachnachricht geschickt.
+    figure: lucia
+    voice: lucia
+    lines:
+      - { es: "¡Hola, soy Lucía! ¿Tienes tiempo mañana?", de: "Hallo, hier ist Lucía! Hast du morgen Zeit?" }
+      - { es: "Vamos a cenar en casa de mi abuela.", de: "Wir essen bei meiner Großmutter zu Abend." }
+      - { es: "La cena es a las ocho y media.", de: "Das Abendessen ist um halb neun." }
+      - { es: "Mateo va a cocinar pescado y hay muchas tapas.", de: "Mateo kocht Fisch, und es gibt viele Tapas." }
+      - { es: "No tenemos pan. ¿Tienes pan en casa?", de: "Wir haben kein Brot. Hast du Brot zu Hause?" }
+      - { es: "Javier no va, porque está enfermo.", de: "Javier kommt nicht, weil er krank ist." }
+      - { es: "La casa es pequeña, pero el jardín es muy grande.", de: "Das Haus ist klein, aber der Garten ist sehr groß." }
+    questions:
+      - { q: "Wo findet das Essen statt?", options: [ "Bei Lucías Großmutter", "Bei Mateo", "In einer Bar" ] }
+      - { q: "Wann ist das Essen?", options: [ "Um halb neun", "Um halb acht", "Um acht" ] }
+      - { q: "Was fehlt noch?", options: [ "Brot", "Fisch", "Wasser" ] }
+      - { q: "Warum kommt Javier nicht?", options: [ "Er ist krank.", "Er muss arbeiten.", "Er ist in Madrid." ] }
+  writing:
+    task: Stell dich und deine Familie vor. Vier oder fünf Sätze genügen.
+    voice: mateo
+    points:
+      - "Ich habe geschrieben, wie ich heiße, wie alt ich bin und wo ich wohne."
+      - "Ich habe mindestens zwei Personen aus meiner Familie genannt."
+      - "Ich habe geschrieben, was ich mag."
+    lines:
+      - { es: "Hola, soy Mateo, tengo treinta años y vivo en Sevilla.", de: "Hallo, ich bin Mateo, bin dreißig und wohne in Sevilla." }
+      - { es: "Mi hermana es joven y estudia inglés.", de: "Meine Schwester ist jung und lernt Englisch." }
+      - { es: "Mis padres viven en Valencia y tienen una casa grande.", de: "Meine Eltern wohnen in Valencia und haben ein großes Haus." }
+      - { es: "Me gusta cocinar y me gustan los perros.", de: "Ich koche gern und mag Hunde." }
+  speaking:
+    task: "Du bist in einer Tapasbar. Bestell etwas zu trinken und zu essen und frag dann nach der Rechnung."
+    voice: lucia
+    points:
+      - "Ich habe gegrüßt und höflich bestellt."
+      - "Ich habe etwas zu trinken und etwas zu essen genannt."
+      - "Ich habe nach der Rechnung gefragt."
+    lines:
+      - { es: "¡Hola! Quisiera un agua y unas aceitunas, por favor.", de: "Hallo! Ich hätte gern ein Wasser und ein paar Oliven, bitte." }
+      - { es: "¿Hay queso o jamón?", de: "Gibt es Käse oder Schinken?" }
+      - { es: "Muy bien, gracias. La cuenta, por favor.", de: "Sehr gut, danke. Die Rechnung, bitte." }
+
+- stage: 2
+  listening:
+    title: Un día en Mérida
+    setting: Mateo ist einen Tag vor dir in Mérida angekommen. Er schickt dir eine Sprachnachricht.
+    figure: mateo
+    voice: mateo
+    lines:
+      - { es: "¡Hola! Ayer estuve todo el día en Mérida.", de: "Hallo! Gestern war ich den ganzen Tag in Mérida." }
+      - { es: "Primero visité el museo. No vi a nadie.", de: "Zuerst habe ich das Museum besucht. Ich habe niemanden gesehen." }
+      - { es: "Después perdí el mapa y no encontré el hotel.", de: "Danach habe ich den Stadtplan verloren und das Hotel nicht gefunden." }
+      - { es: "Una señora me ayudó. El hotel está detrás de la estación.", de: "Eine Dame hat mir geholfen. Das Hotel ist hinter dem Bahnhof." }
+      - { es: "Es más barato que el otro, pero la habitación es mejor.", de: "Es ist billiger als das andere, aber das Zimmer ist besser." }
+      - { es: "Mañana tienes que salir temprano. El autobús sale a las siete y cuarto.", de: "Morgen musst du früh los. Der Bus fährt um Viertel nach sieben ab." }
+      - { es: "Compra el billete hoy, porque mañana hay mucha gente.", de: "Kauf die Fahrkarte heute, denn morgen sind viele Leute unterwegs." }
+    questions:
+      - { q: "Was hat Mateo zuerst besucht?", options: [ "Das Museum", "Den Markt", "Den Strand" ] }
+      - { q: "Wo ist das Hotel?", options: [ "Hinter dem Bahnhof", "Neben dem Museum", "An der Brücke" ] }
+      - { q: "Wie ist das Hotel?", options: [ "Billiger, mit besserem Zimmer", "Teurer, mit größerem Zimmer", "So teuer wie das andere" ] }
+      - { q: "Was sollst du heute noch tun?", options: [ "Die Fahrkarte kaufen", "Einen Stadtplan kaufen", "Das Hotel bezahlen" ] }
+  writing:
+    task: Erzähl von einem Ausflug oder einer Reise. Vier oder fünf Sätze genügen.
+    voice: lucia
+    points:
+      - "Ich habe geschrieben, wann und wo das war."
+      - "Ich habe mindestens drei Verben in der Vergangenheit benutzt."
+      - "Ich habe *primero* oder *después* benutzt."
+    lines:
+      - { es: "La semana pasada fui a la playa con mi abuela.", de: "Letzte Woche bin ich mit meiner Großmutter an den Strand gefahren." }
+      - { es: "Primero nadamos en el mar.", de: "Zuerst sind wir im Meer geschwommen." }
+      - { es: "Después comimos pescado y bebimos mucha agua.", de: "Danach haben wir Fisch gegessen und viel Wasser getrunken." }
+      - { es: "No perdí nada y fue un día muy bonito.", de: "Ich habe nichts verloren, und es war ein sehr schöner Tag." }
+  speaking:
+    task: "Du bist auf einem Markt. Zeig auf ein Kleidungsstück, frag nach dem Preis, vergleich es mit einem anderen und entscheide dich."
+    voice: mateo
+    points:
+      - "Ich habe mit *este* oder *ese* auf etwas gezeigt und nach dem Preis gefragt."
+      - "Ich habe zwei Dinge mit *más* oder *menos* verglichen."
+      - "Ich habe gesagt, was ich nehme."
+    lines:
+      - { es: "Buenos días. ¿Cuánto cuesta esta camisa?", de: "Guten Tag. Wie viel kostet dieses Hemd?" }
+      - { es: "La azul es más barata que la roja.", de: "Das blaue ist billiger als das rote." }
+      - { es: "Muy bien, la compro. ¿Puedo pagar con tarjeta?", de: "Sehr gut, ich kaufe es. Kann ich mit Karte bezahlen?" }

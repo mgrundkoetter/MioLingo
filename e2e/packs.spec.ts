@@ -6,6 +6,7 @@ const ITALIAN = '/MioLingo/'
 const PACKS = [
   { code: 'en', app: 'MyLingo', path: '/MioLingo/en/', storage: 'mylingo', greeting: /Good (morning|evening)!/, done: 'Well done!', word: 'classmate', first: 'my-school', second: 'Meine Schule, Lektion 2' },
   { code: 'fr', app: 'MonLingo', path: '/MioLingo/fr/', storage: 'monlingo', greeting: /(Bonjour|Bonsoir)\s!/, done: /Bien joué\s!/, word: 'au revoir', first: 'bonjour', second: 'Erste Begegnung, Lektion 2' },
+  { code: 'es', app: 'MiLingo', path: '/MioLingo/es/', storage: 'milingo', greeting: /¡Buen[oa]s (días|tardes)!/, done: '¡Bien hecho!', word: 'buenos días', first: 'hola', second: 'Kennenlernen, Lektion 2' },
 ]
 
 for (const { code, app, path, storage, greeting, done, word, first, second } of PACKS) {

@@ -32,5 +32,5 @@ export function hint(words: SpokenWord[]): string {
   const weak = words.filter((w) => rate(w.score) !== 'clear')
   if (!weak.length) return 'Gut verstanden!'
   if (weak.length * 2 > words.length) return 'Das klang noch anders. Hör es dir noch einmal an.'
-  return `Achte noch auf: ${weak.map((w) => w.word.replace(/[.,!?]+$/, '')).join(', ')}`
+  return `Achte noch auf: ${weak.map((w) => w.word.replace(/^[¡¿]+|[.,!?]+$/g, '')).join(', ')}`
 }
