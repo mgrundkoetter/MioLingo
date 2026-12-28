@@ -99,19 +99,25 @@ export function DoneView({ result, progress, today, onClose }: Props) {
           </p>
         )}
       </section>
-      {result.session.exam && <ExamResult run={run} skills={result.session.exam.skills} />}
-      {painted.map((unit) => (
-        <section key={unit.id}>
-          <h2>{unit.title}</h2>
-          <Picture unit={unit} progress={progress} fresh={fresh} />
-          <p>{reward(unit, progress, fresh)}</p>
-          <PictureTitle unit={unit} progress={progress} />
-        </section>
-      ))}
-      <Week progress={progress} today={today} />
-      <button className="btn primary bottom" onClick={onClose}>
-        Fertig
-      </button>
+      <div className="sides">
+        <div>
+          {result.session.exam && <ExamResult run={run} skills={result.session.exam.skills} />}
+          {painted.map((unit) => (
+            <section key={unit.id}>
+              <h2>{unit.title}</h2>
+              <Picture unit={unit} progress={progress} fresh={fresh} />
+              <p>{reward(unit, progress, fresh)}</p>
+              <PictureTitle unit={unit} progress={progress} />
+            </section>
+          ))}
+        </div>
+        <div>
+          <Week progress={progress} today={today} />
+          <button className="btn primary bottom" onClick={onClose}>
+            Fertig
+          </button>
+        </div>
+      </div>
     </main>
   )
 }

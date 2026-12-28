@@ -13,36 +13,39 @@ export function SpeakStep({ item, recall, onDone }: Props) {
   const { recorder, recording, revealed, reveal, assessment, compare } = useSpeaking({ text: item.text, audioId: item.id, tolerance, open: !recall })
 
   return (
-    <>
-      <h1>{recall ? `Sag es auf ${language.language}` : 'Hör zu und sprich nach'}</h1>
-      <div className="prompt">
-        {revealed && <RatedPhrase text={item.text} assessment={assessment} />}
-        <p className={revealed ? undefined : 'phrase'}>{item.de}</p>
-        {!revealed && needsArticle(item) && <p className="small">Mit Artikel</p>}
-        {revealed && !recording && <Player itemId={item.id} autoPlay={!recorder.url} />}
-      </div>
-
-      <AssessmentStatus assessment={assessment} />
-      <Recorder recorder={recorder}>
-        <button className="btn" onClick={compare}>
-          Vergleichen
-        </button>
-      </Recorder>
-
-      {revealed ? (
-        <div className="bottom split">
-          <button className="btn" disabled={recording} onClick={() => onDone({ [item.id]: false })}>
-            Noch mal üben
-          </button>
-          <button className="btn primary" disabled={recording} onClick={() => onDone({ [item.id]: true })}>
-            Ging gut
-          </button>
+    <div className="sides">
+      <div>
+        <h1>{recall ? `Sag es auf ${language.language}` : 'Hör zu und sprich nach'}</h1>
+        <div className="prompt">
+          {revealed && <RatedPhrase text={item.text} assessment={assessment} />}
+          <p className={revealed ? undefined : 'phrase'}>{item.de}</p>
+          {!revealed && needsArticle(item) && <p className="small">Mit Artikel</p>}
+          {revealed && !recording && <Player itemId={item.id} autoPlay={!recorder.url} />}
         </div>
-      ) : (
-        <button className="btn bottom" disabled={recording} onClick={reveal}>
-          Lösung zeigen
-        </button>
-      )}
-    </>
+      </div>
+      <div>
+        <AssessmentStatus assessment={assessment} />
+        <Recorder recorder={recorder}>
+          <button className="btn" onClick={compare}>
+            Vergleichen
+          </button>
+        </Recorder>
+
+        {revealed ? (
+          <div className="bottom split">
+            <button className="btn" disabled={recording} onClick={() => onDone({ [item.id]: false })}>
+              Noch mal üben
+            </button>
+            <button className="btn primary" disabled={recording} onClick={() => onDone({ [item.id]: true })}>
+              Ging gut
+            </button>
+          </div>
+        ) : (
+          <button className="btn bottom" disabled={recording} onClick={reveal}>
+            Lösung zeigen
+          </button>
+        )}
+      </div>
+    </div>
   )
 }

@@ -195,56 +195,61 @@ export function HomeView({ progress, today, onStart, onSprint }: Props) {
       </section>
       <Frieze />
 
-      {needsInstall() && (
-        <section className="note">
-          <h2>Auf dem iPhone installieren</h2>
-          <p>
-            Tippe in Safari auf Teilen und dann auf „Zum Home-Bildschirm“. Mach das am besten vor der ersten Sitzung, denn die
-            installierte App hat einen eigenen Lernstand.
-          </p>
-        </section>
-      )}
+      <div className="sides gallery">
+        <div>
+          {needsInstall() && (
+            <section className="note">
+              <h2>Als App installieren</h2>
+              <p>
+                Tippe in Safari auf Teilen und dann auf „Zum Home-Bildschirm“. Mach das am besten vor der ersten Sitzung, denn die
+                installierte App hat einen eigenen Lernstand.
+              </p>
+            </section>
+          )}
 
-      <Week progress={progress} today={today} />
+          <Week progress={progress} today={today} />
 
-      {examDue && <ExamNote stage={examDue} progress={progress} onStart={onStart} />}
+          {examDue && <ExamNote stage={examDue} progress={progress} onStart={onStart} />}
 
-      {sprintWords(units, progress).length >= MIN_WORDS && (
-        <section className="note">
-          <div className="caption">
-            <h2>Paare-Sprint</h2>
-            {progress.sprintBest && <span className="strong">Rekord {progress.sprintBest}</span>}
-          </div>
-          <p>Wie viele Wortpaare findest du in {SPRINT_SECONDS} Sekunden?</p>
-          <button className="btn" onClick={onSprint}>
-            Los geht’s
-          </button>
-        </section>
-      )}
+          {sprintWords(units, progress).length >= MIN_WORDS && (
+            <section className="note">
+              <div className="caption">
+                <h2>Paare-Sprint</h2>
+                {progress.sprintBest && <span className="strong">Rekord {progress.sprintBest}</span>}
+              </div>
+              <p>Wie viele Wortpaare findest du in {SPRINT_SECONDS} Sekunden?</p>
+              <button className="btn" onClick={onSprint}>
+                Los geht’s
+              </button>
+            </section>
+          )}
 
-      {heardScenes(units, progress).length > 0 && (
-        <section className="note">
-          <h2>Hörmodus</h2>
-          <p>Hör deine Geschichten und Dialoge am Stück, zum Beispiel beim Spazieren.</p>
-          <a className="btn" href="#/hoeren">
-            Zuhören
-          </a>
-        </section>
-      )}
+          {heardScenes(units, progress).length > 0 && (
+            <section className="note">
+              <h2>Hörmodus</h2>
+              <p>Hör deine Geschichten und Dialoge am Stück, zum Beispiel beim Spazieren.</p>
+              <a className="btn" href="#/hoeren">
+                Zuhören
+              </a>
+            </section>
+          )}
 
-      {started && <WordProgress progress={progress} />}
-
-      <section>
-        <h2>Deine Bilder</h2>
-        <p className="small">{stageName(stage)}</p>
-        <Stage stage={stage} progress={progress} onStart={onStart} />
-        {otherStages.map((s) => (
-          <details key={s}>
-            <summary>{stageName(s)}</summary>
-            <Stage stage={s} progress={progress} onStart={onStart} />
-          </details>
-        ))}
-      </section>
+          {started && <WordProgress progress={progress} />}
+        </div>
+        <div>
+          <section>
+            <h2>Deine Bilder</h2>
+            <p className="small">{stageName(stage)}</p>
+            <Stage stage={stage} progress={progress} onStart={onStart} />
+            {otherStages.map((s) => (
+              <details key={s}>
+                <summary>{stageName(s)}</summary>
+                <Stage stage={s} progress={progress} onStart={onStart} />
+              </details>
+            ))}
+          </section>
+        </div>
+      </div>
 
       <footer className="about small">
         <span>{appVersion}</span>

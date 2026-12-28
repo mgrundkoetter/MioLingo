@@ -4,7 +4,7 @@
 |---|---|---|---|
 | **MioLingo** | **MyLingo** | **MonLingo** | **MiLingo** |
 
-MioLingo hilft dir, jeden Tag ein bisschen Italienisch zu üben. Dieselbe App gibt es auch für Englisch, Französisch und Spanisch. Sie ist für das iPhone gemacht und legt den Schwerpunkt auf Hören und Sprechen. Sie ist kostenlos, ohne Anmeldung und ohne Werbung.
+MioLingo hilft dir, jeden Tag ein bisschen Italienisch zu üben. Dieselbe App gibt es auch für Englisch, Französisch und Spanisch. Sie ist für das iPhone gemacht, nutzt auf dem iPad den ganzen Platz und legt den Schwerpunkt auf Hören und Sprechen. Sie ist kostenlos, ohne Anmeldung und ohne Werbung.
 
 <p>
   <img src="docs/start.png" width="24%" alt="Startseite mit der nächsten Lektion und dem Knopf „Sitzung starten“">

@@ -14,23 +14,27 @@ export function ReadingStep({ scene, onDone }: { scene: Reading; onDone: () => v
   if (stage === 'text') return <Transcript lines={scene.lines} onDone={onDone} />
 
   return (
-    <>
+    <div className="sides">
       <div>
-        <h1 ref={focusOnMount} tabIndex={-1} lang={language.code} className="display-small">
-          {scene.title}
-        </h1>
-        <p>Lies den Text laut. Tippe einen Satz an, um ihn zu hören.</p>
+        <div>
+          <h1 ref={focusOnMount} tabIndex={-1} lang={language.code} className="display-small">
+            {scene.title}
+          </h1>
+          <p>Lies den Text laut. Tippe einen Satz an, um ihn zu hören.</p>
+        </div>
       </div>
-      <ReadableLines lines={scene.lines} translated={false} />
-      <button
-        className="btn primary bottom"
-        onClick={() => {
-          stopAudio()
-          setStage('questions')
-        }}
-      >
-        Zu den Fragen
-      </button>
-    </>
+      <div>
+        <ReadableLines lines={scene.lines} translated={false} />
+        <button
+          className="btn primary bottom"
+          onClick={() => {
+            stopAudio()
+            setStage('questions')
+          }}
+        >
+          Zu den Fragen
+        </button>
+      </div>
+    </div>
   )
 }
