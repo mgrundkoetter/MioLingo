@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { examAudio, exams, figures, unitAudio, unitItems, units } from '../content'
 import { toDay } from '../core/dates'
 import { examScores, isExamOpen } from '../core/exam'
-import { finishSession, finishSprint, grade, PASS_RATE, passExam, skipUnit } from '../core/progress'
+import { finishSession, finishSprint, grade, PASS_RATE, passExam, skipUnits } from '../core/progress'
 import { seeded } from '../core/random'
 import { answered, firstTry, type Run } from '../core/run'
 import { buildSession, unitsToKeep, type Session, type SessionMode } from '../core/session'
@@ -11,6 +11,7 @@ import { keepStorage, loadProgress, saveProgress } from '../platform/storage'
 import { DoneView, type Result } from './DoneView'
 import { HomeView } from './HomeView'
 import { ListenView } from './ListenView'
+import { PlacementView } from './PlacementView'
 import { SessionView } from './SessionView'
 import { SprintView } from './SprintView'
 import { SettingsView } from './SettingsView'
@@ -24,6 +25,7 @@ export function App() {
   const [session, setSession] = useState<Session>()
   const [result, setResult] = useState<Result>()
   const [sprinting, setSprinting] = useState(false)
+  const [placing, setPlacing] = useState(false)
   const today = useToday()
   const hash = useHash()
 
@@ -55,7 +57,7 @@ export function App() {
       (part) => part?.id ?? [],
     )
     setProgress((p) => {
-      if (test && passed) return skipUnit(p, test, run.results, day)
+      if (test && passed) return finishSession(skipUnits(p, [test], run.results, day), [], day)
       const done = finishSession(p, finished, day)
       return exam && passed ? passExam(done, exam.stage, day) : done
     })
@@ -70,8 +72,14 @@ export function App() {
     if (next.steps.length) setSession(next)
   }
 
+  const startPlacing = () => {
+    unlockAudio()
+    keepStorage()
+    setPlacing(true)
+  }
+
   const unit = units.find((u) => hash === `#/einheit/${u.id}`)
-  const atHome = !session && !sprinting && !result && !unit && hash !== '#/einstellungen' && hash !== '#/hoeren'
+  const atHome = !session && !sprinting && !placing && !result && !unit && hash !== '#/einstellungen' && hash !== '#/hoeren'
   useUpdates(atHome)
 
   if (session) {
@@ -102,19 +110,38 @@ export function App() {
     )
   }
 
+  if (placing) {
+    const close = () => {
+      stopAudio()
+      setPlacing(false)
+      location.hash = '#/'
+    }
+    return (
+      <PlacementView
+        progress={progress}
+        onPlace={(entry, results) => {
+          setProgress((p) => skipUnits(p, units.slice(0, entry), results, toDay(new Date())))
+          close()
+        }}
+        onClose={close}
+      />
+    )
+  }
+
   if (result) {
     return <DoneView result={result} progress={progress} today={today} onClose={() => setResult(undefined)} />
   }
 
   if (unit) return <UnitView unit={unit} progress={progress} onStart={start} />
   if (hash === '#/hoeren') return <ListenView progress={progress} />
-  if (hash === '#/einstellungen') return <SettingsView progress={progress} today={today} onReplace={setProgress} />
+  if (hash === '#/einstellungen') return <SettingsView progress={progress} today={today} onReplace={setProgress} onPlacement={startPlacing} />
 
   return (
     <HomeView
       progress={progress}
       today={today}
       onStart={start}
+      onPlacement={startPlacing}
       onSprint={() => {
         unlockAudio()
         window.scrollTo(0, 0)

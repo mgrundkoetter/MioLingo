@@ -6,7 +6,7 @@ import { readContent } from '../tools/pack.mjs'
 import { tokens } from '../src/core/tokens'
 import type { ExamSource } from '../src/content/schema'
 
-const { units, words, sentences, solvePairs, solveStep } = solver('it')
+const { units, words, sentences, answerTiles, answerGap, solvePairs, solveStep } = solver('it')
 
 const stored = {
   version: 1,
@@ -987,4 +987,56 @@ test.describe('iPad', () => {
     expect((await box(page.getByRole('heading', { name: 'Lektionen' }))).y).toBeGreaterThan(picture.y + picture.height)
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(820)
   })
+})
+
+test('Einstufung ohne Vorkenntnisse beginnt vorn', async ({ page }) => {
+  await page.goto('')
+  await button(page, 'Ja, einstufen').click()
+  const suggestion = page.getByRole('heading', { name: 'Dein Einstieg' })
+  let tasks = 0
+  while (!(await suggestion.count())) {
+    await button(page, 'Weiß ich nicht').click()
+    tasks++
+  }
+  expect(tasks).toBeLessThanOrEqual(10)
+  await expect(page.getByText(`Einheit 1, ${units[0]!.title}`)).toBeVisible()
+  await expect(button(page, 'Eine früher')).toBeDisabled()
+  await button(page, 'Hier anfangen').click()
+  await expect(page.getByText(`${units[0]!.title}, Lektion 1`)).toBeVisible()
+})
+
+test('Einstufung aus den Einstellungen überspringt Einheiten', async ({ page }) => {
+  await seed(page)
+  await page.goto('#/einstellungen')
+  await button(page, 'Einstufen').click()
+
+  // Beim ersten Hörsatz auf Text wechseln, danach kommt keiner mehr.
+  const suggestion = page.getByRole('heading', { name: 'Dein Einstieg' })
+  const heading = page.locator('.step h1')
+  let heard = 0
+  while (!(await suggestion.count())) {
+    if ((await heading.textContent()) === 'Was hörst du?') {
+      heard++
+      await button(page, 'Kann gerade nicht hören').click()
+      await expect(heading).toHaveText('Übersetze den Satz')
+    }
+    if ((await heading.textContent()) === 'Was fehlt?') await answerGap(page)
+    else await answerTiles(page)
+    await expect(page.locator('.feedback')).toHaveCount(0)
+  }
+  expect(heard).toBe(1)
+  await expect(page.getByText(`Einheit ${units.length}, ${units.at(-1)!.title}`)).toBeVisible()
+
+  await button(page, 'Eine früher').click()
+  const entry = units.at(-2)!
+  await expect(page.getByText(`Einheit ${units.length - 1}, ${entry.title}`)).toBeVisible()
+  await button(page, 'Hier anfangen').click()
+  await expect(page.getByText(`${entry.title}, Lektion 1`)).toBeVisible()
+
+  const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('miolingo.progress')!))
+  expect(saved.lessons['conoscersi/1']).toBe('2020-01-01')
+  expect(saved.cards['conoscersi.ciao']).toEqual(stored.cards['conoscersi.ciao'])
+  expect(saved.days).toEqual(stored.days)
+  await page.goto('#/einstellungen')
+  await expect(button(page, 'Einstufen')).toBeVisible()
 })

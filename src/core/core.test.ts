@@ -9,11 +9,12 @@ import { nearestIndex } from './flow'
 import { hint, isSilent, rate } from './pronunciation'
 import { cellOwners, CELLS, COLUMNS } from './picture'
 import { EXAM_RATE, examScores, isExamOpen, type Skills } from './exam'
-import { emptyProgress, finishSession, finishSprint, grade, parseProgress, passExam, skipUnit, type Progress } from './progress'
+import { emptyProgress, finishSession, finishSprint, grade, parseProgress, passExam, skipUnits, type Progress } from './progress'
 import { audioFrames, BYTES_PER_SECOND, joinClips } from './mp3'
 import { seeded } from './random'
 import { advance, answered, firstTry, newResults, startRun } from './run'
-import { heardScenes, buildSession, dueItems, nextUp, openScenes, unitsToKeep, type Step } from './session'
+import { firstOpenUnit, placementSteps, heardScenes, buildSession, dueItems, nextUp, openScenes, unitsToKeep, type Step } from './session'
+import { entryUnit, isPlaced, place, startPlacement, testedUnit } from './placement'
 import { MIN_WORDS, needsRefill, refill, solve, sprintDeck, sprintWords, startBoard, nextTier, tierOf } from './sprint'
 import { isSecure, MAX_LEVEL, review } from './srs'
 import { streak } from './streak'
@@ -83,6 +84,48 @@ describe('mp3', () => {
     const { parts, starts } = joinClips([file('al-bar.story-1'), file('al-bar.story-2')])
     expect(starts[0]).toBe(0)
     expect(starts[1]).toBe((parts[0]!.length + parts[1]!.length) / BYTES_PER_SECOND)
+  })
+})
+
+describe('Einstufung', () => {
+  /** Wer die ersten `known` Einheiten kann, bei Bedarf mit einem Fehler je Runde. */
+  const run = (count: number, known: number, slips = false, start = 0) => {
+    let p = startPlacement(count, start)
+    let tasks = 0
+    while (!isPlaced(p)) {
+      p = place(p, `${testedUnit(p)}.${p.round.length}`, testedUnit(p) < known && !(slips && !p.round.length))
+      tasks++
+    }
+    return { entry: entryUnit(p), tasks }
+  }
+
+  it('findet die erste Einheit, die nicht sitzt', () => {
+    for (const count of [6, 18]) for (let known = 0; known < count; known++) expect(run(count, known).entry).toBe(known)
+    expect(run(18, 18).entry).toBe(17)
+  })
+  it('braucht höchstens 15 Aufgaben', () => {
+    for (let known = 0; known <= 18; known++) expect(run(18, known, true).tasks).toBeLessThanOrEqual(15)
+  })
+  it('stuft im Zweifel eine Einheit niedriger ein, aber nie unter das Geschaffte', () => {
+    expect(run(18, 7, true).entry).toBe(6)
+    expect(run(18, 0, true).entry).toBe(0)
+    expect(run(18, 5, true, 5).entry).toBe(5)
+    expect(run(18, 0, false, 5).entry).toBe(5)
+  })
+  it('hat in jeder Einheit drei verschiedene Aufgaben', () => {
+    for (const unit of units) {
+      const steps = placementSteps(unit, true, seeded(1))
+      expect(new Set(steps.map((s) => s.item.id)).size).toBe(3)
+      expect(steps.map((s) => (s.type === 'tiles' ? s.prompt : s.type))).toEqual(['text', 'gap', 'audio'])
+    }
+  })
+  it('macht nur Geprüftes aus übersprungenen Einheiten zu Karten', () => {
+    const [first, second, third] = units
+    const id = (unit: typeof first) => unit!.lessons[0]!.sentences[0]!.id
+    const after = skipUnits(emptyProgress(), [first!, second!], { [id(first)]: true, [id(second)]: false, [id(third)]: true }, today)
+    expect(Object.keys(after.cards)).toEqual([id(first), id(second)])
+    expect(firstOpenUnit(units, after)).toBe(2)
+    expect(after.days).toEqual([])
   })
 })
 
@@ -444,7 +487,7 @@ describe('progress', () => {
     const [unit] = units
     const [known, missed, passed] = unitItems(unit!)
     const before = { ...emptyProgress(), cards: { [known!.id]: { level: 6, due: '2027-02-01' } } }
-    const after = skipUnit(before, unit!, { [known!.id]: true, [missed!.id]: false, [passed!.id]: true }, today)
+    const after = skipUnits(before, [unit!], { [known!.id]: true, [missed!.id]: false, [passed!.id]: true }, today)
     expect(after.cards[known!.id]).toEqual(before.cards[known!.id])
     expect(after.cards[missed!.id]?.level).toBe(1)
     expect(after.cards[passed!.id]?.level).toBe(3)
@@ -456,7 +499,7 @@ describe('progress', () => {
     const answer = (steps: Step[]) => Object.fromEntries(steps.flatMap((s) => (s.type === 'pairs' ? s.graded : 'item' in s ? [s.item.id] : [])).map((id) => [id, true]))
     for (const unit of units.slice(0, 3)) {
       const { steps } = buildSession(units, progress, today, { kind: 'test', unitId: unit.id }, seeded(1))
-      progress = skipUnit(progress, unit, answer(steps), today)
+      progress = skipUnits(progress, [unit], answer(steps), today)
     }
     const skipped = Object.keys(progress.lessons).length
     for (let i = 1; i <= 40; i++) {

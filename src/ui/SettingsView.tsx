@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { units } from '../content'
 import type { Day } from '../core/dates'
+import { firstOpenUnit } from '../core/session'
 import { belongsTo, emptyProgress, parseProgress, type Progress } from '../core/progress'
 import { exportProgress } from '../platform/storage'
 import { BackLink } from './controls'
@@ -11,7 +12,7 @@ import { PronunciationSettings } from './PronunciationSettings'
 import { language, otherApps } from '../language'
 import { appVersion, reportUrl } from './report'
 
-type Props = { progress: Progress; today: Day; onReplace: (progress: Progress) => void }
+type Props = { progress: Progress; today: Day; onReplace: (progress: Progress) => void; onPlacement: () => void }
 
 /** Hinweise zum Backup stehen oben, die zum Löschen unter ihrem Knopf. */
 type Place = 'backup' | 'reset'
@@ -20,7 +21,7 @@ type Pending = { progress: Progress; question: string; action: string }
 
 const showUp = (element: HTMLElement | null) => element?.scrollIntoView({ block: 'center' })
 
-export function SettingsView({ progress, today, onReplace }: Props) {
+export function SettingsView({ progress, today, onReplace, onPlacement }: Props) {
   const [pending, setPending] = useState<Pending>()
   const [message, setMessage] = useState('')
   const [place, setPlace] = useState<Place>('backup')
@@ -105,6 +106,16 @@ export function SettingsView({ progress, today, onReplace }: Props) {
               />
             </label>
           </section>
+
+          {firstOpenUnit(units, progress) < units.length - 1 && (
+            <section className="note">
+              <h2>Einstufung</h2>
+              <p>Du kannst schon mehr, als deine nächste Lektion verlangt? Ein Test von etwa fünf Minuten sucht die passende Einheit. Dein Lernstand bleibt erhalten.</p>
+              <button className="btn" onClick={onPlacement}>
+                Einstufen
+              </button>
+            </section>
+          )}
 
           <PronunciationSettings />
           <MicrophoneSettings />
