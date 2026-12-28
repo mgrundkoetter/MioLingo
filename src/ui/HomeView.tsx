@@ -23,6 +23,7 @@ type Props = {
   progress: Progress
   today: Day
   onStart: (mode: SessionMode) => void
+  onPlacement: () => void
   onSprint: () => void
 }
 
@@ -138,7 +139,7 @@ const Stage = ({ stage, progress, onStart }: StageProps) => (
   </div>
 )
 
-export function HomeView({ progress, today, onStart, onSprint }: Props) {
+export function HomeView({ progress, today, onStart, onPlacement, onSprint }: Props) {
   const due = dueItems(units, progress, today).length
   const { lesson, scene } = nextUp(units, progress, today)
   const reading = scene?.kind === 'reading' ? scene : undefined
@@ -208,6 +209,16 @@ export function HomeView({ progress, today, onStart, onSprint }: Props) {
             </section>
           )}
 
+          {!started && !Object.keys(progress.lessons).length && (
+            <section className="note">
+              <h2>Hast du schon {language.language} gelernt?</h2>
+              <p>Ein Test von etwa fünf Minuten sucht die passende Einheit für dich. Wenn nicht, starte oben einfach deine erste Sitzung.</p>
+              <button className="btn" onClick={onPlacement}>
+                Ja, einstufen
+              </button>
+            </section>
+          )}
+
           <Week progress={progress} today={today} />
 
           {examDue && <ExamNote stage={examDue} progress={progress} onStart={onStart} />}
@@ -219,16 +230,16 @@ export function HomeView({ progress, today, onStart, onSprint }: Props) {
                 {progress.sprintBest && <span className="strong">Rekord {progress.sprintBest}</span>}
               </div>
               {progress.sprintBest ? (
-            <div className="rank">
-              <Medal tier={tierOf(progress.sprintBest)} />
-              <p>
-                {tierOf(progress.sprintBest) && <span className="strong">{tierOf(progress.sprintBest)!.name}</span>}
-                <span>{toNextTier(progress.sprintBest)}</span>
-              </p>
-            </div>
-          ) : (
-            <p>Wie viele Wortpaare findest du in {SPRINT_SECONDS} Sekunden?</p>
-          )}
+                <div className="rank">
+                  <Medal tier={tierOf(progress.sprintBest)} />
+                  <p>
+                    {tierOf(progress.sprintBest) && <span className="strong">{tierOf(progress.sprintBest)!.name}</span>}
+                    <span>{toNextTier(progress.sprintBest)}</span>
+                  </p>
+                </div>
+              ) : (
+                <p>Wie viele Wortpaare findest du in {SPRINT_SECONDS} Sekunden?</p>
+              )}
               <button className="btn" onClick={onSprint}>
                 Los geht’s
               </button>
