@@ -11,6 +11,16 @@
   --color-error: oklch(47% 0.17 30);
   --color-focus: oklch(64% 0.17 34);
 
+  /* Stufen im Paare-Sprint */
+  --color-bronze: oklch(54% 0.105 52);
+  --color-bronze-pale: oklch(88% 0.055 62);
+  --color-silver: oklch(60% 0.018 250);
+  --color-silver-pale: oklch(92% 0.008 250);
+  --color-gold: oklch(70% 0.135 82);
+  --color-gold-pale: oklch(94% 0.07 95);
+  --color-platinum: oklch(46% 0.045 215);
+  --color-platinum-pale: oklch(91% 0.035 205);
+
   /* Haut und Haare der Figuren */
   --color-skin: oklch(80% 0.075 58);
   --color-skin-light: oklch(87% 0.05 62);

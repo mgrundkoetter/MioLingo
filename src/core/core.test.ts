@@ -14,7 +14,7 @@ import { audioFrames, BYTES_PER_SECOND, joinClips } from './mp3'
 import { seeded } from './random'
 import { advance, answered, firstTry, newResults, startRun } from './run'
 import { heardScenes, buildSession, dueItems, nextUp, openScenes, unitsToKeep, type Step } from './session'
-import { MIN_WORDS, needsRefill, refill, solve, sprintDeck, sprintWords, startBoard } from './sprint'
+import { MIN_WORDS, needsRefill, refill, solve, sprintDeck, sprintWords, startBoard, nextTier, tierOf } from './sprint'
 import { isSecure, MAX_LEVEL, review } from './srs'
 import { streak } from './streak'
 
@@ -129,6 +129,19 @@ describe('Paare-Sprint', () => {
     expect(finishSprint(best, 9)).toBe(best)
     expect(finishSprint(progress, 0)).toBe(progress)
     expect(parseProgress(JSON.stringify(best))).toEqual(best)
+  })
+
+  it('ordnet Ergebnisse den Stufen zu', () => {
+    const steps = [0, 29, 30, 57, 70, 90, 120].map((pairs) => [tierOf(pairs)?.name, nextTier(pairs)?.name])
+    expect(steps).toEqual([
+      [undefined, 'Bronze'],
+      [undefined, 'Bronze'],
+      ['Bronze', 'Silber'],
+      ['Silber', 'Gold'],
+      ['Gold', 'Platin'],
+      ['Platin', undefined],
+      ['Platin', undefined],
+    ])
   })
 })
 

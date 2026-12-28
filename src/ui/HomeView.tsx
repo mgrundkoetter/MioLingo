@@ -5,12 +5,13 @@ import { CELLS, laidCells } from '../core/picture'
 import { isExamOpen } from '../core/exam'
 import type { Progress } from '../core/progress'
 import { dueItems, heardScenes, nextLesson, nextUp, type SessionMode } from '../core/session'
-import { MIN_WORDS, SPRINT_SECONDS, sprintWords } from '../core/sprint'
+import { MIN_WORDS, SPRINT_SECONDS, sprintWords, tierOf } from '../core/sprint'
 import { streak } from '../core/streak'
 import { needsInstall } from '../platform/install'
 import { playAudio } from '../platform/audio'
 import { Figure } from './Figure'
 import { useClip } from './hooks'
+import { Medal, toNextTier } from './Medal'
 import { Frieze } from './Tile'
 import { Picture } from './Picture'
 import { SCENE_NAMES } from './sceneNames'
@@ -217,7 +218,17 @@ export function HomeView({ progress, today, onStart, onSprint }: Props) {
                 <h2>Paare-Sprint</h2>
                 {progress.sprintBest && <span className="strong">Rekord {progress.sprintBest}</span>}
               </div>
-              <p>Wie viele Wortpaare findest du in {SPRINT_SECONDS} Sekunden?</p>
+              {progress.sprintBest ? (
+            <div className="rank">
+              <Medal tier={tierOf(progress.sprintBest)} />
+              <p>
+                {tierOf(progress.sprintBest) && <span className="strong">{tierOf(progress.sprintBest)!.name}</span>}
+                <span>{toNextTier(progress.sprintBest)}</span>
+              </p>
+            </div>
+          ) : (
+            <p>Wie viele Wortpaare findest du in {SPRINT_SECONDS} Sekunden?</p>
+          )}
               <button className="btn" onClick={onSprint}>
                 Los geht’s
               </button>
