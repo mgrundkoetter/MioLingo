@@ -70,14 +70,16 @@ Du kannst schon etwas Italienisch? Öffne eine Einheit und tippe auf „Kann ich
 
 ## Weitere Sprachen
 
-MioLingo hat drei Schwestern. Sie funktionieren genauso, haben aber eigene Figuren, eigene Bilder und einen eigenen Lernstand. Bisher sind es je sechs Einheiten in zwei Stufen, jede Stufe mit Test.
+MioLingo hat drei Schwestern. Sie funktionieren genauso, haben aber eigene Figuren, eigene Bilder und einen eigenen Lernstand. Jede hat wie MioLingo 18 Einheiten in vier Stufen, jede Stufe mit Test.
 
 | Stufe | Englisch | Französisch | Spanisch |
 |---|---|---|---|
 | 1 | Meine Schule; Mein Wochenende; Unterwegs in der Stadt | Erste Begegnung; Ferien bei Papi; Eine Woche in der Schule | Kennenlernen; In der Tapasbar; Familie und Zuhause |
 | 2 | Reise nach Dublin; Auf dem Land; Sturm an der Küste | Ausflug nach Brüssel; Ein Tag in Brügge; Geschenke und Geschäfte | Unterwegs in Mexiko; Auf dem Markt; Was gestern war |
+| 3 | Ankunft in New York; Essen und Kochen; Schule und Regeln; Unterwegs im Auto; Gesund und krank; Sport und Freizeit | Essen und Kochen; Wetter und Jahreszeiten; Wohnen und Tagesablauf; Von Reisen erzählen; Gesundheit; Arbeit und Schule | Essen und Kochen; Wetter und Jahreszeiten; Wohnen und Tagesablauf; Arbeit und Termine; Gesundheit; Von Reisen erzählen |
+| 4 | Tiere und Natur; Erinnerungen; Pläne; Was wäre, wenn; Meinungen; Abschied | Erinnerungen; Geschichten erzählen; Pläne; Träume und Natur; Meinungen; Abschied | Erinnerungen; Geschichten erzählen; Pläne; Einladungen und Feste; Meinungen; Wünsche |
 
-**[MyLingo](https://mgrundkoetter.github.io/MioLingo/en/)** ist für Englisch. Die Bilder führen durch Großbritannien und Irland.
+**[MyLingo](https://mgrundkoetter.github.io/MioLingo/en/)** ist für Englisch. Die Bilder führen durch Großbritannien, Irland, die USA und Australien.
 
 <p>
   <img src="docs/englisch-start.png" width="24%" alt="Startseite von MyLingo in Grün mit der nächsten Lektion">
@@ -85,7 +87,7 @@ MioLingo hat drei Schwestern. Sie funktionieren genauso, haben aber eigene Figur
   <img src="docs/englisch-bild.png" width="24%" alt="Einheit „Meine Schule“ mit dem halb aufgedeckten Bild der Tower Bridge">
 </p>
 
-**[MonLingo](https://mgrundkoetter.github.io/MioLingo/fr/)** ist für Französisch und beginnt ganz von vorn. Die Bilder führen durch Frankreich und Belgien. Akzente zählen hier mit: Fehlt einer, kommt die Aufgabe noch einmal.
+**[MonLingo](https://mgrundkoetter.github.io/MioLingo/fr/)** ist für Französisch und beginnt ganz von vorn. Die Bilder führen durch Frankreich, Belgien, die Schweiz und Kanada. Akzente zählen hier mit: Fehlt einer, kommt die Aufgabe noch einmal.
 
 <p>
   <img src="docs/franzoesisch-start.png" width="24%" alt="Startseite von MonLingo in Weinrot mit der nächsten Lektion">
@@ -93,7 +95,7 @@ MioLingo hat drei Schwestern. Sie funktionieren genauso, haben aber eigene Figur
   <img src="docs/franzoesisch-bild.png" width="24%" alt="Einheit „Erste Begegnung“ mit dem halb aufgedeckten Bild des Eiffelturms">
 </p>
 
-**[MiLingo](https://mgrundkoetter.github.io/MioLingo/es/)** ist für das Spanisch, das man in Spanien spricht, und beginnt ebenfalls ganz von vorn. Die Bilder führen durch Spanien und Mexiko.
+**[MiLingo](https://mgrundkoetter.github.io/MioLingo/es/)** ist für das Spanisch, das man in Spanien spricht, und beginnt ebenfalls ganz von vorn. Die Bilder führen durch Spanien, Mexiko, Peru und Argentinien.
 
 <p>
   <img src="docs/spanisch-start.png" width="24%" alt="Startseite von MiLingo in Terrakotta mit der nächsten Lektion">

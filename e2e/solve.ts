@@ -11,6 +11,14 @@ export function solver(language: string) {
   const units = readUnits(language) as UnitSource[]
   const words = units.flatMap((u) => [...u.lessons, u.reading]).flatMap((l) => l.words)
   const sentences = units.flatMap((u) => u.lessons.flatMap((l) => l.sentences.map((s) => ({ ...s, audioId: `${u.id}.${s.id}` }))))
+
+  /** Gleiche deutsche Texte gibt es in mehreren Einheiten. Die offene Einheit geht vor. */
+  function find<T>(page: Page, pick: (unit: UnitSource) => T[], fits: (item: T) => boolean): T {
+    const open = units.filter((u) => page.url().endsWith(`/einheit/${u.id}`))
+    return [...open, ...units].flatMap(pick).find(fits)!
+  }
+  const wordsOf = (u: UnitSource) => [...u.lessons, u.reading].flatMap((l) => l.words)
+  const sentencesOf = (u: UnitSource) => u.lessons.flatMap((l) => l.sentences)
   const sizeOf = (audioId: string) => statSync(`${packDir(language)}public/audio/${audioId}.mp3`).size
 
   /** Größe der Aufnahme, die gerade geübt wird. Daran lässt sich der Satz erkennen. */
@@ -32,7 +40,7 @@ export function solver(language: string) {
     for (const text of await page.locator(`.column[lang=${language}] button`).allTextContents()) {
       await button(page, text).click()
       const shown = await page.locator(`.column:not([lang=${language}]) button`).allTextContents()
-      await button(page, words.find((w) => w.text === text && shown.includes(w.de))!.de).click()
+      await button(page, find(page, wordsOf, (w) => w.text === text && shown.includes(w.de)).de).click()
     }
     await button(page, 'Weiter').click()
   }
@@ -56,7 +64,7 @@ export function solver(language: string) {
 
   async function solveGap(page: Page) {
     const german = await page.locator('.prompt p').last().textContent()
-    await button(page, sentences.find((s) => s.de === german)!.gap![0]!).click()
+    await button(page, find(page, sentencesOf, (s) => s.de === german && !!s.gap).gap![0]!).click()
     await button(page, 'Prüfen').click()
     await button(page, 'Weiter').click()
   }
@@ -75,7 +83,7 @@ export function solver(language: string) {
       await button(page, 'Ging gut').click()
     } else if (heading?.startsWith('Schreib es auf')) {
       const german = await page.locator('.prompt .phrase').textContent()
-      await page.getByLabel('Deine Antwort').fill([...words, ...sentences].find((i) => i.de === german)!.text)
+      await page.getByLabel('Deine Antwort').fill(find(page, (u) => [...wordsOf(u), ...sentencesOf(u)], (i) => i.de === german).text)
       await button(page, 'Prüfen').click()
       await expect(page.getByRole('heading', { name: 'Richtig', exact: true })).toBeVisible()
       await button(page, 'Weiter').click()
