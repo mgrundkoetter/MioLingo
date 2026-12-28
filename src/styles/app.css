@@ -121,7 +121,7 @@
 .secure { background: var(--color-brand); }
 
 .finish .hero { padding-top: calc(env(safe-area-inset-top) + var(--space-xl)); justify-items: center; text-align: center; gap: var(--space-sm); }
-.big { width: 128px; margin-bottom: var(--space-sm); border-radius: var(--radius-control); }
+.figure.big { width: 128px; margin-bottom: var(--space-sm); border-radius: var(--radius-control); }
 .fresh { animation: settle var(--dur-long) var(--ease-out) backwards; }
 @keyframes settle { from { opacity: 0; transform: scale(1.5) rotate(-14deg); } }
 

@@ -87,7 +87,8 @@ export function solver(language: string) {
       await button(page, 'Prüfen').click()
       await expect(page.getByRole('heading', { name: 'Richtig', exact: true })).toBeVisible()
       await button(page, 'Weiter').click()
-    } else if (await button(page, 'Gleich zur Regel').count()) await button(page, 'Gleich zur Regel').click()
+    } else if (heading === 'Schreib, was du hörst') await button(page, 'Kann gerade nicht hören').click()
+    else if (await button(page, 'Gleich zur Regel').count()) await button(page, 'Gleich zur Regel').click()
     else return false
     return true
   }
