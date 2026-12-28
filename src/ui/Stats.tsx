@@ -1,4 +1,5 @@
-import { units, unitWords } from '../content'
+import { paths, units, unitWords } from '../content'
+import { pathOf } from '../core/path'
 import { weekOf, type Day } from '../core/dates'
 import type { Progress } from '../core/progress'
 import { isSecure } from '../core/srs'
@@ -32,7 +33,10 @@ export function Week({ progress, today }: { progress: Progress; today: Day }) {
 }
 
 export function WordProgress({ progress }: { progress: Progress }) {
-  const words = units.flatMap(unitWords)
+  const { units: planned } = pathOf(paths, progress)
+
+  // Wörter aus dem anderen Pfad zählen erst mit, wenn man sie geübt hat.
+  const words = units.flatMap((u) => unitWords(u).filter((w) => planned.includes(u) || progress.cards[w.id]))
   const seen = words.filter((w) => progress.cards[w.id]).length
   const secure = words.filter((w) => progress.cards[w.id] && isSecure(progress.cards[w.id]!)).length
 
