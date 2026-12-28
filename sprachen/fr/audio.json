@@ -1,0 +1,810 @@
+{
+ "bonjour.bonjour": {
+  "text": "bonjour",
+  "voice": "malik"
+ },
+ "bonjour.salut": {
+  "text": "salut",
+  "voice": "henri"
+ },
+ "bonjour.merci": {
+  "text": "merci",
+  "voice": "lea"
+ },
+ "bonjour.au-revoir": {
+  "text": "au revoir",
+  "voice": "laurent"
+ },
+ "bonjour.aussi": {
+  "text": "aussi",
+  "voice": "henri"
+ },
+ "bonjour.s01": {
+  "text": "Bonjour, je suis Léa.",
+  "voice": "lea"
+ },
+ "bonjour.s02": {
+  "text": "Tu es Malik ?",
+  "voice": "henri"
+ },
+ "bonjour.s03": {
+  "text": "Elle est française.",
+  "voice": "laurent"
+ },
+ "bonjour.s04": {
+  "text": "Nous sommes à Paris.",
+  "voice": "malik"
+ },
+ "bonjour.s05": {
+  "text": "Ils sont aussi à l'école.",
+  "voice": "lea"
+ },
+ "bonjour.s06": {
+  "text": "Au revoir, madame Laurent.",
+  "voice": "henri"
+ },
+ "bonjour.parler": {
+  "text": "parler",
+  "voice": "lea"
+ },
+ "bonjour.habiter": {
+  "text": "habiter",
+  "voice": "henri"
+ },
+ "bonjour.comment": {
+  "text": "comment",
+  "voice": "malik"
+ },
+ "bonjour.ou": {
+  "text": "où",
+  "voice": "laurent"
+ },
+ "bonjour.un-peu": {
+  "text": "un peu",
+  "voice": "lea"
+ },
+ "bonjour.s07": {
+  "text": "Comment tu t'appelles ?",
+  "voice": "laurent"
+ },
+ "bonjour.s08": {
+  "text": "Je m'appelle Malik.",
+  "voice": "malik"
+ },
+ "bonjour.s09": {
+  "text": "Tu habites où ?",
+  "voice": "lea"
+ },
+ "bonjour.s10": {
+  "text": "J'habite à Berlin.",
+  "voice": "laurent"
+ },
+ "bonjour.s11": {
+  "text": "Nous parlons un peu français.",
+  "voice": "malik"
+ },
+ "bonjour.s12": {
+  "text": "Elle parle allemand.",
+  "voice": "lea"
+ },
+ "bonjour.le-copain": {
+  "text": "le copain",
+  "voice": "laurent"
+ },
+ "bonjour.la-copine": {
+  "text": "la copine",
+  "voice": "lea"
+ },
+ "bonjour.la-ville": {
+  "text": "la ville",
+  "voice": "laurent"
+ },
+ "bonjour.une-ecole": {
+  "text": "une école",
+  "voice": "henri"
+ },
+ "bonjour.les-vacances": {
+  "text": "les vacances",
+  "voice": "malik"
+ },
+ "bonjour.s13": {
+  "text": "C'est la copine de Léa.",
+  "voice": "henri"
+ },
+ "bonjour.s14": {
+  "text": "Paris est une ville magnifique.",
+  "voice": "laurent"
+ },
+ "bonjour.s15": {
+  "text": "Malik est un copain.",
+  "voice": "malik"
+ },
+ "bonjour.s16": {
+  "text": "L'école est grande.",
+  "voice": "lea"
+ },
+ "bonjour.s17": {
+  "text": "J'aime les vacances.",
+  "voice": "henri"
+ },
+ "bonjour.s18": {
+  "text": "Où est la tour Eiffel ?",
+  "voice": "laurent"
+ },
+ "bonjour.un-an": {
+  "text": "un an",
+  "voice": "henri"
+ },
+ "bonjour.un-frere": {
+  "text": "un frère",
+  "voice": "lea"
+ },
+ "bonjour.une-soeur": {
+  "text": "une sœur",
+  "voice": "henri"
+ },
+ "bonjour.un-chien": {
+  "text": "un chien",
+  "voice": "henri"
+ },
+ "bonjour.un-chat": {
+  "text": "un chat",
+  "voice": "lea"
+ },
+ "bonjour.s19": {
+  "text": "J'ai douze ans.",
+  "voice": "malik"
+ },
+ "bonjour.s20": {
+  "text": "Tu as un frère ?",
+  "voice": "henri"
+ },
+ "bonjour.s21": {
+  "text": "Il a deux chiens.",
+  "voice": "laurent"
+ },
+ "bonjour.s22": {
+  "text": "Nous avons un chat.",
+  "voice": "malik"
+ },
+ "bonjour.s23": {
+  "text": "Elles ont dix ans.",
+  "voice": "lea"
+ },
+ "bonjour.s24": {
+  "text": "Ma sœur est petite.",
+  "voice": "henri"
+ },
+ "bonjour.comprendre": {
+  "text": "comprendre",
+  "voice": "malik"
+ },
+ "bonjour.aimer": {
+  "text": "aimer",
+  "voice": "laurent"
+ },
+ "bonjour.difficile": {
+  "text": "difficile",
+  "voice": "malik"
+ },
+ "bonjour.loin": {
+  "text": "loin",
+  "voice": "lea"
+ },
+ "bonjour.la-gare": {
+  "text": "la gare",
+  "voice": "henri"
+ },
+ "bonjour.s25": {
+  "text": "Je ne comprends pas.",
+  "voice": "laurent"
+ },
+ "bonjour.s26": {
+  "text": "Ce n'est pas difficile.",
+  "voice": "malik"
+ },
+ "bonjour.s27": {
+  "text": "Tu n'aimes pas les chats ?",
+  "voice": "lea"
+ },
+ "bonjour.s28": {
+  "text": "Je ne parle pas italien.",
+  "voice": "henri"
+ },
+ "bonjour.s29": {
+  "text": "La gare n'est pas loin.",
+  "voice": "laurent"
+ },
+ "bonjour.s30": {
+  "text": "Nous n'habitons pas à Paris.",
+  "voice": "lea"
+ },
+ "bonjour.la-rue": {
+  "text": "la rue",
+  "voice": "laurent"
+ },
+ "bonjour.la-boulangerie": {
+  "text": "la boulangerie",
+  "voice": "malik"
+ },
+ "bonjour.le-pain": {
+  "text": "le pain",
+  "voice": "laurent"
+ },
+ "bonjour.chaud": {
+  "text": "chaud",
+  "voice": "malik"
+ },
+ "bonjour.la-voisine": {
+  "text": "la voisine",
+  "voice": "henri"
+ },
+ "bonjour.chanter": {
+  "text": "chanter",
+  "voice": "malik"
+ },
+ "bonjour.le-balcon": {
+  "text": "le balcon",
+  "voice": "henri"
+ },
+ "bonjour.le-marche": {
+  "text": "le marché",
+  "voice": "laurent"
+ },
+ "bonjour.la-fraise": {
+  "text": "la fraise",
+  "voice": "laurent"
+ },
+ "bonjour.le-fromage": {
+  "text": "le fromage",
+  "voice": "henri"
+ },
+ "bonjour.dialog-1": {
+  "text": "Salut ! Tu parles français ?",
+  "voice": "lea"
+ },
+ "bonjour.dialog-2": {
+  "text": "Oui, un peu.",
+  "voice": "malik"
+ },
+ "bonjour.dialog-3": {
+  "text": "Super ! Moi, c'est Léa. Et toi ?",
+  "voice": "lea"
+ },
+ "bonjour.dialog-4": {
+  "text": "Je m'appelle Alex.",
+  "voice": "malik"
+ },
+ "bonjour.dialog-5": {
+  "text": "Tu habites où, Alex ?",
+  "voice": "lea"
+ },
+ "bonjour.dialog-6": {
+  "text": "J'habite en Allemagne.",
+  "voice": "malik"
+ },
+ "bonjour.dialog-7": {
+  "text": "Cool ! Tu as quel âge ?",
+  "voice": "lea"
+ },
+ "bonjour.dialog-8": {
+  "text": "J'ai douze ans.",
+  "voice": "malik"
+ },
+ "bonjour.dialog-9": {
+  "text": "Moi aussi ! C'est ton chien ?",
+  "voice": "lea"
+ },
+ "bonjour.dialog-10": {
+  "text": "Non, ce n'est pas mon chien.",
+  "voice": "malik"
+ },
+ "bonjour.dialog-11": {
+  "text": "Oh là là ! Il mange ton sandwich !",
+  "voice": "lea"
+ },
+ "bonjour.story-1": {
+  "text": "Malik cherche son téléphone.",
+  "voice": "henri"
+ },
+ "bonjour.story-2": {
+  "text": "Il n'est pas dans le sac.",
+  "voice": "henri"
+ },
+ "bonjour.story-3": {
+  "text": "Il n'est pas sur la table.",
+  "voice": "henri"
+ },
+ "bonjour.story-4": {
+  "text": "Léa, tu as mon téléphone ?",
+  "voice": "malik"
+ },
+ "bonjour.story-5": {
+  "text": "Non, mais j'ai une idée !",
+  "voice": "lea"
+ },
+ "bonjour.story-6": {
+  "text": "Léa appelle le numéro de Malik.",
+  "voice": "henri"
+ },
+ "bonjour.story-7": {
+  "text": "Le téléphone sonne sous le chat.",
+  "voice": "henri"
+ },
+ "bonjour.story-8": {
+  "text": "Oh non, Minou ! Ce n'est pas ton lit !",
+  "voice": "malik"
+ },
+ "bonjour.listening-1": {
+  "text": "Bonjour à tous ! Vous êtes prêts ?",
+  "voice": "laurent"
+ },
+ "bonjour.listening-2": {
+  "text": "Ce matin, nous visitons la tour Eiffel.",
+  "voice": "laurent"
+ },
+ "bonjour.listening-3": {
+  "text": "À midi, nous mangeons dans le parc.",
+  "voice": "laurent"
+ },
+ "bonjour.listening-4": {
+  "text": "Le musée n'est pas loin.",
+  "voice": "laurent"
+ },
+ "bonjour.listening-5": {
+  "text": "Le bus arrive à cinq heures.",
+  "voice": "laurent"
+ },
+ "bonjour.listening-6": {
+  "text": "Vous avez une bouteille d'eau ?",
+  "voice": "laurent"
+ },
+ "bonjour.listening-7": {
+  "text": "Et le téléphone reste dans le sac !",
+  "voice": "laurent"
+ },
+ "bonjour.reading-1": {
+  "text": "Léa habite dans une petite rue à Paris.",
+  "voice": "lea"
+ },
+ "bonjour.reading-2": {
+  "text": "À gauche, il y a une boulangerie.",
+  "voice": "lea"
+ },
+ "bonjour.reading-3": {
+  "text": "Le matin, le pain est encore chaud.",
+  "voice": "lea"
+ },
+ "bonjour.reading-4": {
+  "text": "La voisine s'appelle Rosa.",
+  "voice": "lea"
+ },
+ "bonjour.reading-5": {
+  "text": "Elle a un chat et elle chante sur le balcon.",
+  "voice": "lea"
+ },
+ "bonjour.reading-6": {
+  "text": "Le dimanche, il y a un marché.",
+  "voice": "lea"
+ },
+ "bonjour.reading-7": {
+  "text": "Léa aime les fraises et le fromage.",
+  "voice": "lea"
+ },
+ "bonjour.reading-8": {
+  "text": "Le chat de Rosa aime aussi le fromage !",
+  "voice": "lea"
+ },
+ "chez-papi.la-famille": {
+  "text": "la famille",
+  "voice": "lea"
+ },
+ "chez-papi.les-parents": {
+  "text": "les parents",
+  "voice": "lea"
+ },
+ "chez-papi.la-mere": {
+  "text": "la mère",
+  "voice": "henri"
+ },
+ "chez-papi.le-pere": {
+  "text": "le père",
+  "voice": "laurent"
+ },
+ "chez-papi.le-grand-pere": {
+  "text": "le grand-père",
+  "voice": "malik"
+ },
+ "chez-papi.s01": {
+  "text": "C'est ma famille.",
+  "voice": "laurent"
+ },
+ "chez-papi.s02": {
+  "text": "Mon père s'appelle Marc.",
+  "voice": "malik"
+ },
+ "chez-papi.s03": {
+  "text": "Ta mère parle allemand ?",
+  "voice": "lea"
+ },
+ "chez-papi.s04": {
+  "text": "Ses parents habitent en Normandie.",
+  "voice": "henri"
+ },
+ "chez-papi.s05": {
+  "text": "Léa aime son grand-père.",
+  "voice": "laurent"
+ },
+ "chez-papi.s06": {
+  "text": "C'est mon amie Emma.",
+  "voice": "malik"
+ },
+ "chez-papi.la-plage": {
+  "text": "la plage",
+  "voice": "henri"
+ },
+ "chez-papi.la-mer": {
+  "text": "la mer",
+  "voice": "lea"
+ },
+ "chez-papi.le-cinema": {
+  "text": "le cinéma",
+  "voice": "malik"
+ },
+ "chez-papi.la-piscine": {
+  "text": "la piscine",
+  "voice": "henri"
+ },
+ "chez-papi.a-pied": {
+  "text": "à pied",
+  "voice": "laurent"
+ },
+ "chez-papi.s07": {
+  "text": "Je vais à la plage.",
+  "voice": "lea"
+ },
+ "chez-papi.s08": {
+  "text": "Tu vas où ?",
+  "voice": "henri"
+ },
+ "chez-papi.s09": {
+  "text": "Nous allons au cinéma.",
+  "voice": "laurent"
+ },
+ "chez-papi.s10": {
+  "text": "Papi va à pied à la mer.",
+  "voice": "lea"
+ },
+ "chez-papi.s11": {
+  "text": "Vous allez à la piscine ?",
+  "voice": "henri"
+ },
+ "chez-papi.s12": {
+  "text": "Comment ça va ?",
+  "voice": "laurent"
+ },
+ "chez-papi.le-petit-dejeuner": {
+  "text": "le petit-déjeuner",
+  "voice": "malik"
+ },
+ "chez-papi.le-lait": {
+  "text": "le lait",
+  "voice": "laurent"
+ },
+ "chez-papi.le-beurre": {
+  "text": "le beurre",
+  "voice": "henri"
+ },
+ "chez-papi.la-confiture": {
+  "text": "la confiture",
+  "voice": "malik"
+ },
+ "chez-papi.un-oeuf": {
+  "text": "un œuf",
+  "voice": "henri"
+ },
+ "chez-papi.s13": {
+  "text": "Je mange du pain.",
+  "voice": "malik"
+ },
+ "chez-papi.s14": {
+  "text": "Il y a de la confiture ?",
+  "voice": "lea"
+ },
+ "chez-papi.s15": {
+  "text": "Papi achète du lait et des œufs.",
+  "voice": "henri"
+ },
+ "chez-papi.s16": {
+  "text": "Elle boit de l'eau.",
+  "voice": "laurent"
+ },
+ "chez-papi.s17": {
+  "text": "Il n'y a pas de beurre.",
+  "voice": "malik"
+ },
+ "chez-papi.s18": {
+  "text": "J'adore les crêpes.",
+  "voice": "lea"
+ },
+ "chez-papi.la-maison": {
+  "text": "la maison",
+  "voice": "malik"
+ },
+ "chez-papi.le-jardin": {
+  "text": "le jardin",
+  "voice": "lea"
+ },
+ "chez-papi.le-bateau": {
+  "text": "le bateau",
+  "voice": "laurent"
+ },
+ "chez-papi.joli": {
+  "text": "joli",
+  "voice": "lea"
+ },
+ "chez-papi.froid": {
+  "text": "froid",
+  "voice": "lea"
+ },
+ "chez-papi.s19": {
+  "text": "La maison est grande.",
+  "voice": "henri"
+ },
+ "chez-papi.s20": {
+  "text": "L'eau est froide.",
+  "voice": "malik"
+ },
+ "chez-papi.s21": {
+  "text": "C'est un joli jardin.",
+  "voice": "lea"
+ },
+ "chez-papi.s22": {
+  "text": "Papi a deux petits bateaux.",
+  "voice": "henri"
+ },
+ "chez-papi.s23": {
+  "text": "Je cherche mon pull bleu.",
+  "voice": "laurent"
+ },
+ "chez-papi.s24": {
+  "text": "Les chats noirs sont gentils.",
+  "voice": "malik"
+ },
+ "chez-papi.demain": {
+  "text": "demain",
+  "voice": "lea"
+ },
+ "chez-papi.ce-soir": {
+  "text": "ce soir",
+  "voice": "laurent"
+ },
+ "chez-papi.dormir": {
+  "text": "dormir",
+  "voice": "henri"
+ },
+ "chez-papi.visiter": {
+  "text": "visiter",
+  "voice": "laurent"
+ },
+ "chez-papi.arriver": {
+  "text": "arriver",
+  "voice": "henri"
+ },
+ "chez-papi.s25": {
+  "text": "Demain, nous allons visiter le Mont-Saint-Michel.",
+  "voice": "lea"
+ },
+ "chez-papi.s26": {
+  "text": "Je vais dormir chez Papi.",
+  "voice": "henri"
+ },
+ "chez-papi.s27": {
+  "text": "Tu vas faire quoi ce soir ?",
+  "voice": "laurent"
+ },
+ "chez-papi.s28": {
+  "text": "Il va pleuvoir.",
+  "voice": "malik"
+ },
+ "chez-papi.s29": {
+  "text": "Nous n'allons pas acheter de glace.",
+  "voice": "lea"
+ },
+ "chez-papi.s30": {
+  "text": "Ils vont arriver demain.",
+  "voice": "laurent"
+ },
+ "chez-papi.le-panier": {
+  "text": "le panier",
+  "voice": "malik"
+ },
+ "chez-papi.tot": {
+  "text": "tôt",
+  "voice": "malik"
+ },
+ "chez-papi.le-poisson": {
+  "text": "le poisson",
+  "voice": "malik"
+ },
+ "chez-papi.frais": {
+  "text": "frais",
+  "voice": "henri"
+ },
+ "chez-papi.la-crevette": {
+  "text": "la crevette",
+  "voice": "laurent"
+ },
+ "chez-papi.cher": {
+  "text": "cher",
+  "voice": "lea"
+ },
+ "chez-papi.la-pomme": {
+  "text": "la pomme",
+  "voice": "lea"
+ },
+ "chez-papi.lourd": {
+  "text": "lourd",
+  "voice": "laurent"
+ },
+ "chez-papi.la-cle": {
+  "text": "la clé",
+  "voice": "laurent"
+ },
+ "chez-papi.la-bouche": {
+  "text": "la bouche",
+  "voice": "laurent"
+ },
+ "chez-papi.dialog-1": {
+  "text": "Bonjour ! Tu as faim ?",
+  "voice": "henri"
+ },
+ "chez-papi.dialog-2": {
+  "text": "Oui, j'ai très faim.",
+  "voice": "lea"
+ },
+ "chez-papi.dialog-3": {
+  "text": "Il y a du pain, du beurre et de la confiture.",
+  "voice": "henri"
+ },
+ "chez-papi.dialog-4": {
+  "text": "Super ! Il y a aussi du lait ?",
+  "voice": "lea"
+ },
+ "chez-papi.dialog-5": {
+  "text": "Bien sûr. Tu vas faire quoi aujourd'hui ?",
+  "voice": "henri"
+ },
+ "chez-papi.dialog-6": {
+  "text": "Je vais aller à la plage.",
+  "voice": "lea"
+ },
+ "chez-papi.dialog-7": {
+  "text": "Attention, la mer est très froide !",
+  "voice": "henri"
+ },
+ "chez-papi.dialog-8": {
+  "text": "Ce n'est pas grave, j'aime l'eau froide.",
+  "voice": "lea"
+ },
+ "chez-papi.dialog-9": {
+  "text": "Alors, je vais préparer des crêpes pour ce soir.",
+  "voice": "henri"
+ },
+ "chez-papi.dialog-10": {
+  "text": "Miam ! J'adore les crêpes.",
+  "voice": "lea"
+ },
+ "chez-papi.dialog-11": {
+  "text": "Mais attention, le chat adore les crêpes aussi !",
+  "voice": "henri"
+ },
+ "chez-papi.story-1": {
+  "text": "Léa et Malik vont au Mont-Saint-Michel avec Papi.",
+  "voice": "henri"
+ },
+ "chez-papi.story-2": {
+  "text": "La plage est grande et la mer est loin.",
+  "voice": "henri"
+ },
+ "chez-papi.story-3": {
+  "text": "Malik pose ses chaussures sur le sable.",
+  "voice": "henri"
+ },
+ "chez-papi.story-4": {
+  "text": "Regarde, Léa ! Un petit crabe !",
+  "voice": "malik"
+ },
+ "chez-papi.story-5": {
+  "text": "Ils jouent dans l'eau et cherchent des coquillages.",
+  "voice": "henri"
+ },
+ "chez-papi.story-6": {
+  "text": "Vite, les enfants ! La mer arrive !",
+  "voice": "henri"
+ },
+ "chez-papi.story-7": {
+  "text": "Léa et Malik sont rapides, mais les chaussures nagent.",
+  "voice": "henri"
+ },
+ "chez-papi.story-8": {
+  "text": "Mes chaussures vont en Angleterre !",
+  "voice": "malik"
+ },
+ "chez-papi.listening-1": {
+  "text": "Salut, c'est Léa ! Je suis chez mon grand-père.",
+  "voice": "lea"
+ },
+ "chez-papi.listening-2": {
+  "text": "Il a une petite maison et un grand jardin.",
+  "voice": "lea"
+ },
+ "chez-papi.listening-3": {
+  "text": "Aujourd'hui, il pleut et il fait froid.",
+  "voice": "lea"
+ },
+ "chez-papi.listening-4": {
+  "text": "Cet après-midi, nous allons au cinéma.",
+  "voice": "lea"
+ },
+ "chez-papi.listening-5": {
+  "text": "Demain, mon frère va arriver avec son chien.",
+  "voice": "lea"
+ },
+ "chez-papi.listening-6": {
+  "text": "Papi va préparer des crêpes pour tout le monde.",
+  "voice": "lea"
+ },
+ "chez-papi.listening-7": {
+  "text": "Et toi ? Tu vas à la piscine ?",
+  "voice": "lea"
+ },
+ "chez-papi.reading-1": {
+  "text": "Le samedi, Papi va au marché avec son panier.",
+  "voice": "laurent"
+ },
+ "chez-papi.reading-2": {
+  "text": "Il va tôt, parce que le poisson est très frais.",
+  "voice": "laurent"
+ },
+ "chez-papi.reading-3": {
+  "text": "Les crevettes sont trop chères.",
+  "voice": "laurent"
+ },
+ "chez-papi.reading-4": {
+  "text": "Il achète des pommes et un grand poisson.",
+  "voice": "laurent"
+ },
+ "chez-papi.reading-5": {
+  "text": "Le panier est lourd et Papi est fatigué.",
+  "voice": "laurent"
+ },
+ "chez-papi.reading-6": {
+  "text": "À la maison, il cherche ses clés.",
+  "voice": "laurent"
+ },
+ "chez-papi.reading-7": {
+  "text": "Elles ne sont pas dans son sac.",
+  "voice": "laurent"
+ },
+ "chez-papi.reading-8": {
+  "text": "Le poisson a les clés dans la bouche !",
+  "voice": "laurent"
+ },
+ "figure.lea": {
+  "text": "Salut, je suis Léa ! J'habite à Paris et j'adore les chats.",
+  "voice": "lea"
+ },
+ "figure.malik": {
+  "text": "Salut, moi, c'est Malik ! J'aime le foot et je cherche toujours mon téléphone.",
+  "voice": "malik"
+ },
+ "figure.laurent": {
+  "text": "Bonjour, je suis madame Laurent. Je suis professeure et j'adore le chocolat.",
+  "voice": "laurent"
+ },
+ "figure.henri": {
+  "text": "Bonjour ! Je suis Henri, le grand-père de Léa. J'habite près de la mer.",
+  "voice": "henri"
+ }
+}

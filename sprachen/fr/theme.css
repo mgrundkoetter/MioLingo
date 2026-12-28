@@ -1,0 +1,17 @@
+@import "@fontsource-variable/jost";
+
+/* Zementfliesen: Cassis, Mirabelle und das Graublau der Pariser Zinkdächer. Die Jost erinnert an französische Plakate der 1920er. */
+:root {
+  --color-paper-2: oklch(95.5% 0.014 350);
+  --color-paper-3: oklch(90% 0.026 350);
+  --color-rule: oklch(83% 0.03 350);
+  --color-ink: oklch(27% 0.055 350);
+  --color-muted: oklch(46% 0.04 350);
+  --color-brand: oklch(35% 0.1 355);
+  --color-brand-deep: oklch(28% 0.08 355);
+  --color-sky: oklch(79% 0.045 240);
+  --color-accent: oklch(86% 0.125 85);
+  --color-accent-deep: oklch(78% 0.135 78);
+
+  --font-foreign: "Jost Variable", Futura, "Century Gothic", sans-serif;
+}

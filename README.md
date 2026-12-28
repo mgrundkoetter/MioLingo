@@ -66,14 +66,24 @@ Wenn du mal einen Tag auslässt, geht deine Serie nicht verloren.
 
 Du kannst schon etwas Italienisch? Öffne eine Einheit und tippe auf „Kann ich schon“. Nach einem kurzen Test darfst du sie überspringen.
 
-## Englisch
+## Englisch und Französisch
 
-Für Englisch gibt es die Schwester-App **[MyLingo](https://mgrundkoetter.github.io/MioLingo/en/)**. Sie funktioniert genauso, hat aber eigene Figuren, eigene Bilder und einen eigenen Lernstand. Bisher sind es zwei Einheiten zum Ausprobieren: Meine Schule und Mein Wochenende.
+MioLingo hat zwei Schwestern. Sie funktionieren genauso, haben aber eigene Figuren, eigene Bilder und einen eigenen Lernstand. Bisher sind es je zwei Einheiten zum Ausprobieren.
+
+**[MyLingo](https://mgrundkoetter.github.io/MioLingo/en/)** ist für Englisch, mit den Einheiten Meine Schule und Mein Wochenende.
 
 <p>
   <img src="docs/englisch-start.png" width="24%" alt="Startseite von MyLingo in Grün mit der nächsten Lektion">
   <img src="docs/englisch-dialog.png" width="24%" alt="Englischer Dialog mit Ruby am ersten Schultag">
   <img src="docs/englisch-bild.png" width="24%" alt="Einheit „Meine Schule“ mit dem halb aufgedeckten Bild der Tower Bridge">
+</p>
+
+**[MonLingo](https://mgrundkoetter.github.io/MioLingo/fr/)** ist für Französisch und beginnt ganz von vorn, mit den Einheiten Erste Begegnung und Ferien bei Papi. Akzente zählen hier mit: Fehlt einer, kommt die Aufgabe noch einmal.
+
+<p>
+  <img src="docs/franzoesisch-start.png" width="24%" alt="Startseite von MonLingo in Weinrot mit der nächsten Lektion">
+  <img src="docs/franzoesisch-dialog.png" width="24%" alt="Französischer Dialog mit Léa vor dem Eiffelturm">
+  <img src="docs/franzoesisch-bild.png" width="24%" alt="Einheit „Erste Begegnung“ mit dem halb aufgedeckten Bild des Eiffelturms">
 </p>
 
 ## Auf dem iPhone einrichten
@@ -103,7 +113,7 @@ npm run dev
 | `npm run audio` | Fehlende oder geänderte Audiodateien erzeugen (Mac mit Apple Silicon, `uv` und `ffmpeg`) |
 | `npm run audio:check` | Alle Aufnahmen per Spracherkennung prüfen |
 
-Alle Befehle gelten für Italienisch. Mit `SPRACHE=en` davor, zum Beispiel `SPRACHE=en npm run dev`, gelten sie für Englisch. `npm run build` und `npm test` nehmen beide Sprachen.
+Alle Befehle gelten für Italienisch. Mit `SPRACHE=en` davor, zum Beispiel `SPRACHE=en npm run dev`, gelten sie für Englisch, mit `SPRACHE=fr` für Französisch. `npm run build` und `npm test` nehmen alle drei Sprachen.
 
 Jeder Push auf `main` wird nach grünen Tests veröffentlicht. Geplant wird über [Issues](https://github.com/mgrundkoetter/MioLingo/issues) und [Milestones](https://github.com/mgrundkoetter/MioLingo/milestones).
 
@@ -127,4 +137,4 @@ Am Ende der Datei stehen ein Dialog (`dialog`), eine Hörgeschichte (`story`), e
 
 ## Dank
 
-Die Stimmen gehören keinen echten Menschen. Sie sind mit [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) (Apache 2.0) entworfen und erzeugt. Die Schriften sind Bodoni Moda, Cabin und Manrope (OFL).
+Die Stimmen gehören keinen echten Menschen. Sie sind mit [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) (Apache 2.0) entworfen und erzeugt. Die Schriften sind Bodoni Moda, Cabin, Jost und Manrope (OFL).

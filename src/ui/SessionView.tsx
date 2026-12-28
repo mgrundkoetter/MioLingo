@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import type { Verdict } from '../core/answer'
+import { isAccepted, type Verdict } from '../core/answer'
 import { advance, newResults, startRun, stepAudio, type Run } from '../core/run'
 import { isScene, type Session } from '../core/session'
 import { playAudio, preloadAudio, stopAudio } from '../platform/audio'
@@ -115,6 +115,7 @@ export function SessionView({ session, onGrade, onExercisesDone, onQuit, onFinis
     }
   }
 
+  const accepted = !!verdict && isAccepted(verdict)
   const listening = (step.type === 'type' || step.type === 'tiles') && step.prompt === 'audio'
 
   return (
@@ -135,8 +136,8 @@ export function SessionView({ session, onGrade, onExercisesDone, onQuit, onFinis
       )}
 
       {verdict && 'item' in step && (
-        <section className={`feedback ${verdict === 'wrong' ? 'wrong' : 'right'}`} aria-live="polite">
-          {verdict !== 'wrong' && (
+        <section className={`feedback ${accepted ? 'right' : 'wrong'}`} aria-live="polite">
+          {accepted && (
             <p className="praise" lang={language.code}>
               {language.praise[turn % language.praise.length]}
             </p>
@@ -161,7 +162,7 @@ export function SessionView({ session, onGrade, onExercisesDone, onQuit, onFinis
           <button
             className="btn primary"
             ref={(button) => button?.focus({ preventScroll: true })}
-            onClick={() => next({ [step.item.id]: verdict !== 'wrong' })}
+            onClick={() => next({ [step.item.id]: accepted })}
           >
             Weiter
           </button>

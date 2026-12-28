@@ -2,7 +2,7 @@ import app from '#sprache/app.json'
 import { AutoProcessor, AutoTokenizer, env, Tensor, WhisperForConditionalGeneration, type ProgressInfo } from '@huggingface/transformers'
 import wasmModule from 'onnxruntime-web/ort-wasm-simd-threaded.mjs?url'
 import wasm from 'onnxruntime-web/ort-wasm-simd-threaded.wasm?url'
-import type { SpokenWord } from '../core/pronunciation'
+import { spokenWords, type SpokenWord } from '../core/pronunciation'
 
 export type Request = { id: number; type: 'load' } | { id: number; type: 'score'; audio: Float32Array; text: string }
 export type Response = { id: number; progress: number } | { id: number; words: SpokenWord[] } | { id: number; error: string }
@@ -42,7 +42,7 @@ async function score(id: number, audio: Float32Array, text: string): Promise<Spo
   const { processor, tokenizer, model } = await load(id)
   const encode = (part: string) => tokenizer.encode(part, { add_special_tokens: false })
   const prompt = PROMPT.flatMap(encode)
-  const words = text.split(/\s+/)
+  const words = spokenWords(text)
   const tokens = words.map((word) => encode(` ${word}`))
 
   const ids = [...prompt, ...tokens.flat()]

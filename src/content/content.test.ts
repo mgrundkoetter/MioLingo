@@ -63,8 +63,8 @@ describe('Inhalte', () => {
     expect(units.flatMap((u) => u.reading.words).filter((w) => known.has(w.text)).map((w) => w.id)).toEqual([])
   })
 
-  // Englisch ist noch eine Probe mit zwei Einheiten.
-  it.skipIf(language.code === 'en')('haben je Stufe einen Test', () => {
+  // Englisch und Französisch sind noch Proben mit zwei Einheiten.
+  it.skipIf(['en', 'fr'].includes(language.code))('haben je Stufe einen Test', () => {
     expect(exams.map((e) => e.stage)).toEqual([...new Set(units.map((u) => u.stage))])
   })
 

@@ -1,6 +1,9 @@
 export type SpokenWord = { word: string; score: number }
 export type Rating = 'clear' | 'unclear' | 'missed'
 
+/** Im Französischen steht vor ? und ! ein Leerzeichen, gesprochen wird dort nichts. */
+export const spokenWords = (text: string) => text.replace(/\s+(?=[?!:;])/g, '').split(/\s+/)
+
 /**
  * `score` sagt, wie viel schlechter das erwartete Wort zur Aufnahme passt als das wahrscheinlichste, 0 ist perfekt.
  * Gemessen an 190 richtigen Sätzen: 98 % der Wörter liegen über -3, 99,8 % über -5.

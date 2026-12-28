@@ -11,6 +11,7 @@ export const language: Language = {
   stages: ['Auffrischen', 'Alltag', 'Erzählen', 'Vertiefen'],
   retell: 'Ho sentito che …',
   nearly: 'Richtig, achte auf Akzente und Apostrophe',
+  strictSpelling: false,
   hasArticle: (word) => /^((il|lo|la|i|gli|le) |l')/.test(word),
   pronouns: ['io', 'tu', 'lui', 'lei', 'noi', 'voi', 'loro'],
   capitals: [],

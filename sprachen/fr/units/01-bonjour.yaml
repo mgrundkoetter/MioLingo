@@ -1,0 +1,368 @@
+id: bonjour
+title: Erste Begegnung
+subtitle: Begrüßen, dich vorstellen und Fragen stellen
+stage: 1
+picture: { fr: La tour Eiffel, de: Der Eiffelturm in Paris }
+lessons:
+  - rule:
+      id: etre
+      title: "sein: être"
+      text:
+        - "*Être* ist unregelmäßig und kommt ständig vor. Lerne die Formen am besten laut."
+        - "„Ich“, „du“ und „er“ lässt man im Französischen nie weg: *je suis*, *tu es*, *il est*."
+      examples:
+        - { fr: "je suis", de: "ich bin" }
+        - { fr: "tu es", de: "du bist" }
+        - { fr: "il est, elle est", de: "er ist, sie ist" }
+        - { fr: "nous sommes", de: "wir sind" }
+        - { fr: "vous êtes", de: "ihr seid, Sie sind" }
+        - { fr: "ils sont, elles sont", de: "sie sind" }
+      note: "Das s am Ende von *suis*, *es* und *sommes* hört man nicht. *Tu es* und *il est* klingen hinten gleich."
+    discover:
+      sentences: [ s02, s03 ]
+      q: "Warum steht einmal „es“ und einmal „est“?"
+      options:
+        - "Es hängt davon ab, um wen es geht."
+        - "„Es“ steht nur in Fragen."
+        - "„Est“ ist die Vergangenheit."
+    words:
+      - { id: bonjour, fr: "bonjour", de: "guten Tag" }
+      - { id: salut, fr: "salut", de: "hallo, tschüss" }
+      - { id: merci, fr: "merci", de: "danke" }
+      - { id: au-revoir, fr: "au revoir", de: "auf Wiedersehen" }
+      - { id: aussi, fr: "aussi", de: "auch" }
+    sentences:
+      - { id: s01, fr: "Bonjour, je suis Léa.", de: "Guten Tag, ich bin Léa." }
+      - { id: s02, fr: "Tu es Malik ?", de: "Bist du Malik?", alt: [ "Es-tu Malik ?", "Est-ce que tu es Malik ?" ], gap: [ es, est, suis ], why: "Zu *tu* gehört *es*.", rule: etre }
+      - { id: s03, fr: "Elle est française.", de: "Sie ist Französin.", gap: [ est, es, suis ], why: "Zu *il* und *elle* gehört *est*.", rule: etre }
+      - { id: s04, fr: "Nous sommes à Paris.", de: "Wir sind in Paris.", alt: [ "On est à Paris." ], gap: [ sommes, êtes, sont ], why: "Zu *nous* gehört *sommes*.", rule: etre }
+      - { id: s05, fr: "Ils sont aussi à l'école.", de: "Sie sind auch in der Schule.", alt: [ "Elles sont aussi à l'école.", "Ils sont à l'école aussi." ], gap: [ sont, êtes, est ], why: "Zu *ils* und *elles* gehört *sont*.", rule: etre }
+      - { id: s06, fr: "Au revoir, madame Laurent.", de: "Auf Wiedersehen, Frau Laurent." }
+  - rule:
+      id: verben-er
+      title: "Verben auf -er"
+      text:
+        - "Die meisten Verben enden auf -er. Du streichst -er und hängst die Endung der Person an."
+        - "Die Endungen -e, -es und -ent sind stumm. *Parle*, *parles* und *parlent* klingen also gleich."
+      examples:
+        - { fr: "je parle", de: "ich spreche" }
+        - { fr: "tu parles", de: "du sprichst" }
+        - { fr: "il parle", de: "er spricht" }
+        - { fr: "nous parlons", de: "wir sprechen" }
+        - { fr: "vous parlez", de: "ihr sprecht, Sie sprechen" }
+        - { fr: "ils parlent", de: "sie sprechen" }
+      note: "Vor einem Vokal oder stummen h wird *je* zu *j'*: *j'habite*."
+    discover:
+      sentences: [ s09, s10 ]
+      q: "Beide Sätze handeln vom Wohnen. Was ändert sich, wenn nicht du, sondern ich gemeint bin?"
+      options:
+        - "Am Verb fehlt das -s."
+        - "Es steht ein anderes Verb."
+        - "Nur das Satzzeichen ist anders."
+    words:
+      - { id: parler, fr: "parler", de: "sprechen" }
+      - { id: habiter, fr: "habiter", de: "wohnen" }
+      - { id: comment, fr: "comment", de: "wie" }
+      - { id: ou, fr: "où", de: "wo" }
+      - { id: un-peu, fr: "un peu", de: "ein bisschen" }
+    sentences:
+      - { id: s07, fr: "Comment tu t'appelles ?", de: "Wie heißt du?", alt: [ "Tu t'appelles comment ?", "Comment t'appelles-tu ?", "Comment est-ce que tu t'appelles ?" ] }
+      - { id: s08, fr: "Je m'appelle Malik.", de: "Ich heiße Malik.", gap: [ "m'appelle", "t'appelles", "s'appelle" ], why: "Wörtlich heißt es „ich nenne mich“. Zu *je* gehört *m'*." }
+      - { id: s09, fr: "Tu habites où ?", de: "Wo wohnst du?", alt: [ "Où habites-tu ?", "Où est-ce que tu habites ?", "Où tu habites ?" ], gap: [ habites, habite, habitez ], why: "Bei *tu* endet das Verb auf -es.", rule: verben-er }
+      - { id: s10, fr: "J'habite à Berlin.", de: "Ich wohne in Berlin.", alt: [ "Je vis à Berlin." ] }
+      - { id: s11, fr: "Nous parlons un peu français.", de: "Wir sprechen ein bisschen Französisch.", alt: [ "On parle un peu français.", "Nous parlons un peu le français." ], gap: [ parlons, parlez, parlent ], why: "Bei *nous* endet das Verb auf -ons.", rule: verben-er }
+      - { id: s12, fr: "Elle parle allemand.", de: "Sie spricht Deutsch.", gap: [ parle, parles, parlent ], why: "Bei *il* und *elle* endet das Verb auf -e.", rule: verben-er }
+  - rule:
+      id: artikel
+      title: "Der, die, das: le, la, les"
+      text:
+        - "Französisch kennt nur männlich und weiblich, kein „das“. „Der“ heißt *le*, „die“ heißt *la*, in der Mehrzahl steht immer *les*."
+        - "„Ein“ heißt *un*, „eine“ heißt *une*. Lerne den Artikel immer gleich mit, denn oft passt er nicht zum deutschen."
+      examples:
+        - { fr: "le train", de: "der Zug" }
+        - { fr: "la gare", de: "der Bahnhof" }
+        - { fr: "les vacances", de: "die Ferien" }
+        - { fr: "un sac", de: "eine Tasche" }
+        - { fr: "une table", de: "ein Tisch" }
+      note: "Vor einem Vokal oder stummen h wird aus *le* und *la* ein *l'*: *l'école*."
+    discover:
+      sentences: [ s14, s15 ]
+      q: "Warum steht einmal „une“ und einmal „un“?"
+      options:
+        - "Stadt ist weiblich, Freund ist männlich."
+        - "„Une“ steht nur bei großen Dingen."
+        - "Beides bedeutet das Gleiche und ist austauschbar."
+    words:
+      - { id: le-copain, fr: "le copain", de: "der Freund" }
+      - { id: la-copine, fr: "la copine", de: "die Freundin" }
+      - { id: la-ville, fr: "la ville", de: "die Stadt" }
+      - { id: une-ecole, fr: "une école", de: "eine Schule" }
+      - { id: les-vacances, fr: "les vacances", de: "die Ferien" }
+    sentences:
+      - { id: s13, fr: "C'est la copine de Léa.", de: "Das ist die Freundin von Léa.", alt: [ "C'est l'amie de Léa." ], gap: [ la, le, les ], why: "*Copine* ist weiblich, also *la*.", rule: artikel }
+      - { id: s14, fr: "Paris est une ville magnifique.", de: "Paris ist eine herrliche Stadt.", alt: [ "Paris est une magnifique ville." ], gap: [ une, un, les ], why: "*Ville* ist weiblich, also *une*.", rule: artikel }
+      - { id: s15, fr: "Malik est un copain.", de: "Malik ist ein Freund.", alt: [ "Malik est un ami." ], gap: [ un, une, la ], why: "*Copain* ist männlich, also *un*.", rule: artikel }
+      - { id: s16, fr: "L'école est grande.", de: "Die Schule ist groß." }
+      - { id: s17, fr: "J'aime les vacances.", de: "Ich mag die Ferien.", alt: [ "J'aime bien les vacances." ], gap: [ les, la, le ], why: "*Vacances* steht in der Mehrzahl, also *les*.", rule: artikel }
+      - { id: s18, fr: "Où est la tour Eiffel ?", de: "Wo ist der Eiffelturm?", alt: [ "Elle est où, la tour Eiffel ?", "La tour Eiffel est où ?", "Où se trouve la tour Eiffel ?" ], gap: [ la, le, un ], why: "Im Deutschen heißt es „der Turm“, *tour* ist aber weiblich.", rule: artikel }
+  - rule:
+      id: avoir
+      title: "haben: avoir"
+      text:
+        - "Auch *avoir* ist unregelmäßig. Du brauchst es für Dinge, Tiere und Geschwister."
+        - "Das Alter sagst du ebenfalls damit, wörtlich „ich habe zwölf Jahre“: *J'ai douze ans.*"
+      examples:
+        - { fr: "j'ai", de: "ich habe" }
+        - { fr: "tu as", de: "du hast" }
+        - { fr: "il a, elle a", de: "er hat, sie hat" }
+        - { fr: "nous avons", de: "wir haben" }
+        - { fr: "vous avez", de: "ihr habt, Sie haben" }
+        - { fr: "ils ont, elles ont", de: "sie haben" }
+      note: "Bei *ils ont* klingt das s wie ein weiches s mit. Bei *ils sont* ist es scharf. So hörst du, ob jemand „haben“ oder „sein“ sagt."
+    discover:
+      sentences: [ s19 ]
+      q: "Léa sagt, wie alt sie ist. Was heißt „j'ai“ wörtlich?"
+      options:
+        - "Ich habe"
+        - "Ich bin"
+        - "Ich werde"
+    words:
+      - { id: un-an, fr: "un an", de: "ein Jahr" }
+      - { id: un-frere, fr: "un frère", de: "ein Bruder" }
+      - { id: une-soeur, fr: "une sœur", de: "eine Schwester" }
+      - { id: un-chien, fr: "un chien", de: "ein Hund" }
+      - { id: un-chat, fr: "un chat", de: "eine Katze" }
+    sentences:
+      - { id: s19, fr: "J'ai douze ans.", de: "Ich bin zwölf Jahre alt.", gap: [ "J'ai", "Je suis", "Tu as" ], why: "Das Alter steht mit *avoir*. „Ich habe“ heißt *j'ai*.", rule: avoir }
+      - { id: s20, fr: "Tu as un frère ?", de: "Hast du einen Bruder?", alt: [ "As-tu un frère ?", "Est-ce que tu as un frère ?" ], gap: [ as, a, ai ], why: "Zu *tu* gehört *as*.", rule: avoir }
+      - { id: s21, fr: "Il a deux chiens.", de: "Er hat zwei Hunde.", gap: [ a, as, ont ], why: "Zu *il* und *elle* gehört *a*.", rule: avoir }
+      - { id: s22, fr: "Nous avons un chat.", de: "Wir haben eine Katze.", alt: [ "On a un chat." ], gap: [ avons, avez, sommes ], why: "Zu *nous* gehört *avons*.", rule: avoir }
+      - { id: s23, fr: "Elles ont dix ans.", de: "Sie sind zehn Jahre alt.", alt: [ "Ils ont dix ans." ], gap: [ ont, sont, avons ], why: "Das Alter steht mit *avoir*. Zu *elles* gehört *ont*.", rule: avoir }
+      - { id: s24, fr: "Ma sœur est petite.", de: "Meine Schwester ist klein." }
+  - rule:
+      id: ne-pas
+      title: "Nein sagen: ne … pas"
+      text:
+        - "Für „nicht“ brauchst du zwei Wörter. *Ne* steht vor dem Verb und *pas* dahinter: *Je ne parle pas.*"
+        - "Vor einem Vokal oder stummen h wird *ne* zu *n'*: *Il n'est pas là.*"
+      examples:
+        - { fr: "Je ne sais pas.", de: "Ich weiß es nicht." }
+        - { fr: "Tu n'es pas seul.", de: "Du bist nicht allein." }
+        - { fr: "Elle n'habite pas ici.", de: "Sie wohnt nicht hier." }
+      note: "Beim Sprechen lassen viele das *ne* weg: *C'est pas grave.* Beim Schreiben gehört es dazu."
+    discover:
+      sentences: [ s25, s28 ]
+      q: "Beide Sätze sagen „nicht“ oder „kein“. Wo stehen „ne“ und „pas“?"
+      options:
+        - "Sie nehmen das Verb in die Mitte."
+        - "Beide stehen vor dem Verb."
+        - "Beide stehen am Ende."
+    words:
+      - { id: comprendre, fr: "comprendre", de: "verstehen" }
+      - { id: aimer, fr: "aimer", de: "mögen, lieben" }
+      - { id: difficile, fr: "difficile", de: "schwierig" }
+      - { id: loin, fr: "loin", de: "weit weg" }
+      - { id: la-gare, fr: "la gare", de: "der Bahnhof" }
+    sentences:
+      - { id: s25, fr: "Je ne comprends pas.", de: "Ich verstehe nicht.", alt: [ "Je comprends pas." ] }
+      - { id: s26, fr: "Ce n'est pas difficile.", de: "Das ist nicht schwierig.", alt: [ "C'est pas difficile." ], gap: [ pas, non, ne ], why: "Nach dem Verb steht *pas*.", rule: ne-pas }
+      - { id: s27, fr: "Tu n'aimes pas les chats ?", de: "Magst du keine Katzen?", alt: [ "Tu aimes pas les chats ?", "Est-ce que tu n'aimes pas les chats ?" ], gap: [ "n'aimes", "ne aimes", "non aimes" ], why: "*Aimes* beginnt mit einem Vokal, also *n'*.", rule: ne-pas }
+      - { id: s28, fr: "Je ne parle pas italien.", de: "Ich spreche kein Italienisch.", alt: [ "Je parle pas italien." ], gap: [ ne, non, pas ], why: "Vor dem Verb steht *ne*, dahinter *pas*.", rule: ne-pas }
+      - { id: s29, fr: "La gare n'est pas loin.", de: "Der Bahnhof ist nicht weit weg.", alt: [ "La gare est pas loin." ] }
+      - { id: s30, fr: "Nous n'habitons pas à Paris.", de: "Wir wohnen nicht in Paris.", alt: [ "On n'habite pas à Paris.", "Nous ne vivons pas à Paris." ], gap: [ "n'habitons", "n'habitez", "n'habitent" ], why: "Bei *nous* endet das Verb auf -ons.", rule: verben-er }
+
+dialog:
+  title: Vor dem Eiffelturm
+  setting: Du bist mit deiner Klasse in Paris und machst gerade Pause. Léa setzt sich neben dich.
+  partner: lea
+  turns:
+    - fr: Salut ! Tu parles français ?
+      de: Hallo! Sprichst du Französisch?
+    - options:
+        - Oui, un peu.
+        - Oui, c'est une gare.
+        - Non, j'ai deux chats.
+      de: Ja, ein bisschen.
+      why: "Sie fragt nach deinem Französisch. *Un peu* heißt „ein bisschen“."
+    - fr: Super ! Moi, c'est Léa. Et toi ?
+      de: Super! Ich bin Léa. Und du?
+    - options:
+        - Je m'appelle Alex.
+        - J'habite Alex.
+        - Il s'appelle Alex.
+      de: Ich heiße Alex.
+      why: "Mit *Et toi ?* fragt sie nach dir, also *je m'appelle*."
+    - fr: Tu habites où, Alex ?
+      de: Wo wohnst du, Alex?
+    - options:
+        - J'habite en Allemagne.
+        - J'aime les vacances.
+        - Je suis Alex.
+      de: Ich wohne in Deutschland.
+      why: "*Où* heißt „wo“, sie fragt nach deinem Wohnort."
+    - fr: Cool ! Tu as quel âge ?
+      de: Cool! Wie alt bist du?
+    - options:
+        - J'ai douze ans.
+        - Je suis douze ans.
+        - J'ai douze frères.
+      de: Ich bin zwölf.
+      why: "Das Alter steht mit *avoir*: *j'ai*."
+    - fr: Moi aussi ! C'est ton chien ?
+      de: Ich auch! Ist das dein Hund?
+    - options:
+        - Non, ce n'est pas mon chien.
+        - Non, je ne suis pas un chien.
+        - Non, je ne comprends pas Paris.
+      de: Nein, das ist nicht mein Hund.
+      why: "*C'est …* wird mit Nein zu *ce n'est pas …*"
+    - fr: Oh là là ! Il mange ton sandwich !
+      de: Oje! Er frisst dein Sandwich!
+
+story:
+  title: Le téléphone de Malik
+  lines:
+    - { fr: "Malik cherche son téléphone.", de: "Malik sucht sein Handy." }
+    - { fr: "Il n'est pas dans le sac.", de: "Es ist nicht in der Tasche." }
+    - { fr: "Il n'est pas sur la table.", de: "Es ist nicht auf dem Tisch." }
+    - { fr: "Léa, tu as mon téléphone ?", de: "Léa, hast du mein Handy?", voice: malik }
+    - { fr: "Non, mais j'ai une idée !", de: "Nein, aber ich habe eine Idee!", voice: lea }
+    - { fr: "Léa appelle le numéro de Malik.", de: "Léa ruft Maliks Nummer an." }
+    - { fr: "Le téléphone sonne sous le chat.", de: "Das Handy klingelt unter der Katze." }
+    - { fr: "Oh non, Minou ! Ce n'est pas ton lit !", de: "Oh nein, Minou! Das ist nicht dein Bett!", voice: malik }
+  questions:
+    - q: Was sucht Malik?
+      options:
+        - Sein Handy
+        - Seine Katze
+        - Seine Tasche
+    - q: Welche Idee hat Léa?
+      options:
+        - Sie ruft Maliks Nummer an.
+        - Sie schaut in die Tasche.
+        - Sie kauft ein neues Handy.
+    - q: Wo ist das Handy?
+      options:
+        - Unter der Katze
+        - Auf dem Tisch
+        - Im Bett von Léa
+
+listening:
+  title: "Ein Tag in Paris"
+  setting: "Deine Klasse besucht die Partnerschule. Madame Laurent erklärt, wie der Tag läuft."
+  figure: laurent
+  lines:
+    - { fr: "Bonjour à tous ! Vous êtes prêts ?", de: "Guten Morgen zusammen! Seid ihr bereit?", voice: laurent }
+    - { fr: "Ce matin, nous visitons la tour Eiffel.", de: "Heute Morgen besichtigen wir den Eiffelturm.", voice: laurent }
+    - { fr: "À midi, nous mangeons dans le parc.", de: "Mittags essen wir im Park.", voice: laurent }
+    - { fr: "Le musée n'est pas loin.", de: "Das Museum ist nicht weit weg.", voice: laurent }
+    - { fr: "Le bus arrive à cinq heures.", de: "Der Bus kommt um fünf Uhr.", voice: laurent }
+    - { fr: "Vous avez une bouteille d'eau ?", de: "Habt ihr eine Flasche Wasser dabei?", voice: laurent }
+    - { fr: "Et le téléphone reste dans le sac !", de: "Und das Handy bleibt in der Tasche!", voice: laurent }
+  gist:
+    q: "Worum geht es?"
+    options:
+      - "Was die Klasse heute vorhat"
+      - "Was die Klasse gestern gemacht hat"
+      - "Wer heute zu spät gekommen ist"
+  details:
+    - q: "Was macht die Klasse am Morgen?"
+      options:
+        - "Sie besichtigt den Eiffelturm."
+        - "Sie geht ins Museum."
+        - "Sie schreibt eine Arbeit."
+    - q: "Wo essen alle zu Mittag?"
+      options:
+        - "Im Park"
+        - "In der Schule"
+        - "Im Bus"
+    - q: "Wann kommt der Bus?"
+      options:
+        - "Um fünf Uhr"
+        - "Um zwölf Uhr"
+        - "Um zwei Uhr"
+  points:
+    - "Am Morgen geht es zum Eiffelturm."
+    - "Mittags essen alle im Park."
+    - "Das Museum ist in der Nähe."
+    - "Der Bus kommt um fünf Uhr."
+    - "Das Handy bleibt in der Tasche."
+
+reading:
+  title: "La rue de Léa"
+  words:
+    - { id: la-rue, fr: "la rue", de: "die Straße" }
+    - { id: la-boulangerie, fr: "la boulangerie", de: "die Bäckerei" }
+    - { id: le-pain, fr: "le pain", de: "das Brot" }
+    - { id: chaud, fr: "chaud", de: "warm, heiß" }
+    - { id: la-voisine, fr: "la voisine", de: "die Nachbarin" }
+    - { id: chanter, fr: "chanter", de: "singen" }
+    - { id: le-balcon, fr: "le balcon", de: "der Balkon" }
+    - { id: le-marche, fr: "le marché", de: "der Markt" }
+    - { id: la-fraise, fr: "la fraise", de: "die Erdbeere" }
+    - { id: le-fromage, fr: "le fromage", de: "der Käse" }
+  lines:
+    - { fr: "Léa habite dans une petite rue à Paris.", de: "Léa wohnt in einer kleinen Straße in Paris." }
+    - { fr: "À gauche, il y a une boulangerie.", de: "Links gibt es eine Bäckerei." }
+    - { fr: "Le matin, le pain est encore chaud.", de: "Morgens ist das Brot noch warm." }
+    - { fr: "La voisine s'appelle Rosa.", de: "Die Nachbarin heißt Rosa." }
+    - { fr: "Elle a un chat et elle chante sur le balcon.", de: "Sie hat eine Katze und singt auf dem Balkon." }
+    - { fr: "Le dimanche, il y a un marché.", de: "Sonntags gibt es einen Markt." }
+    - { fr: "Léa aime les fraises et le fromage.", de: "Léa mag Erdbeeren und Käse." }
+    - { fr: "Le chat de Rosa aime aussi le fromage !", de: "Rosas Katze mag auch Käse!" }
+  questions:
+    - q: "Was gibt es links in der Straße?"
+      options:
+        - "Eine Bäckerei"
+        - "Eine Schule"
+        - "Einen Bahnhof"
+    - q: "Was macht Rosa auf dem Balkon?"
+      options:
+        - "Sie singt."
+        - "Sie schläft."
+        - "Sie isst Erdbeeren."
+    - q: "Was mag die Katze?"
+      options:
+        - "Käse"
+        - "Brot"
+        - "Erdbeeren"
+
+literal:
+  dialog:
+    - "Hallo! Du sprichst Französisch?"
+    - "Ja, ein bisschen."
+    - "Super! Ich, das-ist Léa. Und du?"
+    - "Ich mich-nenne Alex."
+    - "Du wohnst wo, Alex?"
+    - "Ich-wohne in Deutschland."
+    - "Cool! Du hast welches Alter?"
+    - "Ich-habe zwölf Jahre."
+    - "Ich auch! Das-ist dein Hund?"
+    - "Nein, das nicht-ist (nicht) mein Hund."
+    - "Oh da da! Er isst dein Sandwich!"
+  story:
+    - "Malik sucht sein Telefon."
+    - "Es nicht-ist (nicht) in der Tasche."
+    - "Es nicht-ist (nicht) auf dem Tisch."
+    - "Léa, du hast mein Telefon?"
+    - "Nein, aber ich-habe eine Idee!"
+    - "Léa ruft die Nummer von Malik."
+    - "Das Telefon klingelt unter der Katze."
+    - "Oh nein, Minou! Das nicht-ist (nicht) dein Bett!"
+  listening:
+    - "Guten-Tag an alle! Ihr seid bereit?"
+    - "Diesen Morgen, wir besichtigen den Turm Eiffel."
+    - "Um Mittag, wir essen in dem Park."
+    - "Das Museum nicht-ist (nicht) weit."
+    - "Der Bus kommt um fünf Uhr."
+    - "Ihr habt eine Flasche von-Wasser?"
+    - "Und das Telefon bleibt in der Tasche!"
+  reading:
+    - "Léa wohnt in einer kleinen Straße in Paris."
+    - "Zu links, es dort hat eine Bäckerei."
+    - "Den Morgen, das Brot ist noch warm."
+    - "Die Nachbarin sich-nennt Rosa."
+    - "Sie hat eine Katze und sie singt auf dem Balkon."
+    - "Den Sonntag, es dort hat einen Markt."
+    - "Léa mag die Erdbeeren und den Käse."
+    - "Die Katze von Rosa mag auch den Käse!"
