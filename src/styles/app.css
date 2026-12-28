@@ -274,7 +274,7 @@ summary { min-height: 52px; display: flex; align-items: center; justify-content:
 summary::-webkit-details-marker { display: none; }
 summary::after { content: "+"; font-size: var(--text-xl); font-weight: 500; }
 [open] > summary::after { content: "–"; }
-.grades { padding: var(--space-md) var(--space-md) 0; display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.grades { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
 .grades .chip { font-family: inherit; font-size: var(--text-sm); }
 .grades [aria-pressed="true"] { background: var(--color-brand); border-color: var(--color-brand); color: var(--color-paper); }
 .count { margin: 0 var(--space-sm) 0 auto; }
