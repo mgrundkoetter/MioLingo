@@ -25,6 +25,7 @@ for (const { code, app, path, storage, greeting, done, word, first, second } of 
     await expect(page).toHaveTitle('MioLingo')
     expect(await page.evaluate(() => localStorage.getItem('miolingo.progress') ?? '')).not.toContain(first)
     await page.goto(`${ITALIAN}#/einstellungen`)
+    await expect(page.getByRole('link', { name: `localhost:4173${path}` })).toHaveAttribute('href', `http://localhost:4173${path}`)
     await page.getByRole('link', { name: `${app} öffnen` }).click()
     await expect(page).toHaveTitle(app)
     await expect(page.getByText(second)).toBeVisible()
@@ -78,4 +79,15 @@ test('Im Französischen kommt ein Wort ohne Akzent noch einmal', async ({ page }
   await button(page, 'Weiter').click()
   await answer('une école')
   await expect(page.getByRole('heading', { name: 'Richtig', exact: true })).toBeVisible()
+})
+
+test('In der installierten App führen die Adressen der anderen Sprachen zu Safari', async ({ page }) => {
+  await page.addInitScript(() => {
+    const original = window.matchMedia.bind(window)
+    window.matchMedia = (query) => (query.includes('standalone') ? ({ ...original(query), matches: true } as MediaQueryList) : original(query))
+  })
+  await page.goto(`${ITALIAN}#/einstellungen`)
+  for (const { path } of PACKS) {
+    await expect(page.getByRole('link', { name: `localhost:4173${path}` })).toHaveAttribute('href', `x-safari-http://localhost:4173${path}`)
+  }
 })

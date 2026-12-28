@@ -4,7 +4,7 @@ import type { Day } from '../core/dates'
 import { belongsTo, emptyProgress, parseProgress, type Progress } from '../core/progress'
 import { exportProgress } from '../platform/storage'
 import { BackLink } from './controls'
-import { isInstalled } from '../platform/install'
+import { browserUrl, isInstalled } from '../platform/install'
 import { MicrophoneSettings } from './MicrophoneSettings'
 import { PronunciationSettings } from './PronunciationSettings'
 import { language, otherApps } from '../language'
@@ -97,7 +97,9 @@ export function SettingsView({ progress, today, onReplace }: Props) {
         <section key={app.code} className="note">
           <h2>{app.name}</h2>
           <p>Die gleiche App für {app.language}, mit eigenem Lernstand. Öffne in Safari diese Adresse und leg sie auf den Home-Bildschirm:</p>
-          <p className="strong">{location.host + app.path}</p>
+          <a className="link address" href={browserUrl(app.path)}>
+            {location.host + app.path}
+          </a>
           {!isInstalled() && (
             <a className="btn" href={app.path}>
               {app.name} öffnen
