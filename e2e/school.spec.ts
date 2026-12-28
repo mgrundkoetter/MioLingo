@@ -35,3 +35,19 @@ test('Schulpfad: ein Thema vor der Klassenarbeit üben', async ({ page }) => {
   await practice.click()
   await expect(page.getByRole('progressbar')).toBeVisible()
 })
+
+for (const [path, storage, grade, topic] of [
+  ['/MioLingo/', 'miolingo', 'Klasse 8', 'trapassato prossimo'],
+  ['/MioLingo/fr/', 'monlingo', 'Klasse 8', 'imparfait'],
+  ['/MioLingo/es/', 'milingo', 'Klasse 6', 'Ordnungszahlen'],
+] as const) {
+  test(`Schulpfad unter ${path}: Klasse und Thema wählen`, async ({ page }) => {
+    await page.goto(path)
+    await button(page, 'Für die Schule lernen').click()
+    await button(page, grade).click()
+    await page.getByText(topic).first().click()
+    await button(page, 'Das machen wir gerade').click()
+    await expect(page.getByText('Ihr macht gerade')).toContainText(topic)
+    expect(await page.evaluate((key) => JSON.parse(localStorage.getItem(key)!).path, `${storage}.progress`)).toBe('school')
+  })
+}
