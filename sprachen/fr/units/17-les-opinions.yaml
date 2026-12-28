@@ -71,7 +71,7 @@ lessons:
       title: "Du musst: il faut que tu manges"
       text:
         - "Nach *il faut que* (es ist nötig, dass) steht eine besondere Form, der *subjonctif*. Bei vielen Verben klingt er wie die Gegenwart."
-        - "Nimm die Form mit *ils*, streich *-ent* und häng *-e, -es, -e, -ions, -iez, -ent* an: *ils finissent*, *que je finisse*."
+        - "Nimm die Form mit *ils*, streich *-ent* und häng *-e, -es, -e, -ent* an: *ils finissent*, *que je finisse*. Bei *nous* und *vous* sieht er aus wie das *imparfait*: *que nous finissions*."
       examples:
         - { fr: "Il faut que tu partes.", de: "Du musst losgehen." }
         - { fr: "Il faut que je prenne le bus.", de: "Ich muss den Bus nehmen." }
@@ -96,7 +96,7 @@ lessons:
       - { id: s14, fr: "Il faut que nous triions les déchets.", de: "Wir müssen den Müll trennen.", alt: [ "Il faut trier les déchets.", "Il faut qu'on trie les déchets.", "Nous devons trier les déchets.", "On doit trier les déchets." ] }
       - { id: s15, fr: "Il faut protéger les animaux.", de: "Man muss die Tiere schützen.", alt: [ "On doit protéger les animaux." ], gap: [ "protéger", "protège", "protégé" ], why: "Ohne *que* steht nach *il faut* die Grundform.", rule: il-faut-que }
       - { id: s16, fr: "Il faut que je parte maintenant.", de: "Ich muss jetzt losgehen.", alt: [ "Je dois partir maintenant.", "Maintenant, il faut que je parte." ], gap: [ "parte", "pars", "partir" ], why: "Nach *il faut que* steht der *subjonctif*: *que je parte*.", rule: il-faut-que }
-      - { id: s17, fr: "Vous connaissez la règle ?", de: "Kennt ihr die Regel?", alt: [ "Est-ce que vous connaissez la règle ?", "Connaissez-vous la règle ?" ], gap: [ "connaissez", "savez", "connaît" ], why: "Eine Regel „kennt“ man: *connaître*. Zu *vous* gehört *connaissez*.", rule: savoir-connaitre }
+      - { id: s17, fr: "Vous connaissez la règle ?", de: "Kennt ihr die Regel?", alt: [ "Est-ce que vous connaissez la règle ?", "Connaissez-vous la règle ?" ], gap: [ "connaissez", "connaissent", "connaît" ], why: "Eine Regel „kennt“ man: *connaître*. Zu *vous* gehört *connaissez*.", rule: savoir-connaitre }
       - { id: s18, fr: "Il ne faut pas donner de pain aux oiseaux.", de: "Man darf den Vögeln kein Brot geben.", alt: [ "Il faut pas donner de pain aux oiseaux." ], gap: [ "de", "du", "le" ], why: "Nach der Verneinung bleibt nur *de*.", rule: ne-pas }
   - rule:
       id: subjonctif-unregelmaessig
@@ -129,7 +129,7 @@ lessons:
       - { id: s21, fr: "Il faut que tu ailles chez le médecin.", de: "Du musst zum Arzt gehen.", alt: [ "Tu dois aller chez le médecin." ], gap: [ "ailles", "vas", "iras" ], why: "Der *subjonctif* von *aller* heißt *que tu ailles*.", rule: subjonctif-unregelmaessig }
       - { id: s22, fr: "Il est possible qu'elle ait raison.", de: "Es ist möglich, dass sie recht hat.", alt: [ "C'est possible qu'elle ait raison." ], gap: [ "ait", "a", "soit" ], why: "„Recht haben“ geht mit *avoir*, im *subjonctif* *qu'elle ait*.", rule: subjonctif-unregelmaessig }
       - { id: s23, fr: "Ce n'est pas nécessaire.", de: "Das ist nicht nötig.", alt: [ "C'est pas nécessaire.", "Il n'est pas nécessaire." ] }
-      - { id: s24, fr: "Je n'ai plus d'énergie.", de: "Ich habe keine Energie mehr.", alt: [ "J'ai plus d'énergie." ], gap: [ "plus", "pas", "rien" ], why: "„Nicht mehr“ heißt *ne … plus*.", rule: ne-plus-que }
+      - { id: s24, fr: "Je n'ai plus d'énergie.", de: "Ich habe keine Energie mehr.", gap: [ "plus", "pas", "rien" ], why: "„Nicht mehr“ heißt *ne … plus*.", rule: ne-plus-que }
   - rule:
       id: moi-aussi
       title: "Ich auch, ich auch nicht"

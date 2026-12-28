@@ -64,7 +64,7 @@ lessons:
     sentences:
       - { id: s07, fr: "Elle est partie en souriant.", de: "Sie ging lächelnd weg.", alt: [ "Elle est partie avec un sourire." ], gap: [ "souriant", "sourire", "sourit" ], why: "Nach *en* steht die Form auf -ant.", rule: en-marchant }
       - { id: s08, fr: "J'ai trouvé ton message en rentrant.", de: "Ich habe deine Nachricht beim Heimkommen gefunden.", alt: [ "En rentrant, j'ai trouvé ton message." ], gap: [ "en", "de", "pour" ], why: "„Beim Heimkommen“ heißt *en rentrant*.", rule: en-marchant }
-      - { id: s09, fr: "Papi conduit en chantant.", de: "Papi singt beim Fahren.", alt: [ "Papi chante en conduisant." ], gap: [ "chantant", "chante", "chanter" ], why: "Nach *en* steht die Form auf -ant.", rule: en-marchant }
+      - { id: s09, fr: "Papi conduit en chantant.", de: "Papi fährt und singt dabei.", alt: [ "Papi chante en conduisant." ], gap: [ "chantant", "chante", "chanter" ], why: "Nach *en* steht die Form auf -ant.", rule: en-marchant }
       - { id: s10, fr: "Nous avons regardé l'aurore boréale en buvant du thé.", de: "Wir haben das Nordlicht angeschaut und dabei Tee getrunken.", alt: [ "En buvant du thé, nous avons regardé l'aurore boréale.", "On a regardé l'aurore boréale en buvant du thé." ], gap: [ "buvant", "boivant", "boire" ], why: "Die Form kommt von *nous buvons*, also *buvant*.", rule: en-marchant }
       - { id: s11, fr: "Le phare est plus vieux que Papi.", de: "Der Leuchtturm ist älter als Papi.", gap: [ "que", "de", "comme" ], why: "Nach *plus vieux* heißt „als“ *que*.", rule: vergleich }
       - { id: s12, fr: "Malik danse sur le quai en attendant le bateau.", de: "Malik tanzt auf der Anlegestelle, während er auf das Schiff wartet.", alt: [ "En attendant le bateau, Malik danse sur le quai.", "Malik danse sur le quai pendant qu'il attend le bateau." ], gap: [ "attendant", "attendre", "attend" ], why: "Nach *en* steht die Form auf -ant.", rule: en-marchant }
@@ -98,7 +98,7 @@ lessons:
       - { id: s14, fr: "Nous sommes tristes que tu partes.", de: "Wir sind traurig, dass du gehst.", alt: [ "On est tristes que tu partes." ], gap: [ "partes", "pars", "partiras" ], why: "Nach *triste que* steht der *subjonctif*: *que tu partes*.", rule: je-veux-que }
       - { id: s15, fr: "Tu vas me manquer.", de: "Du wirst mir fehlen.", alt: [ "Tu me manqueras." ], gap: [ "me", "moi", "mon" ], why: "„Mir“ steht vor dem Verb und heißt *me*.", rule: me-te-nous }
       - { id: s16, fr: "Papi voudrait que nous fassions une fête.", de: "Papi möchte, dass wir ein Fest machen.", alt: [ "Papi voudrait qu'on fasse une fête." ], gap: [ "fassions", "faisons", "ferions" ], why: "Nach *il voudrait que* steht der *subjonctif*: *que nous fassions*.", rule: je-veux-que }
-      - { id: s17, fr: "J'espère que vous reviendrez.", de: "Ich hoffe, dass ihr wiederkommt.", gap: [ "reviendrez", "revenir", "reveniez" ], why: "Nach *j'espère que* steht kein *subjonctif*, hier passt die Zukunft.", rule: futur-unregelmaessig }
+      - { id: s17, fr: "J'espère que vous reviendrez.", de: "Ich hoffe, dass ihr wiederkommt.", alt: [ "J'espère que vous allez revenir." ], gap: [ "reviendrez", "revenir", "reveniez" ], why: "Nach *j'espère que* steht kein *subjonctif*, hier passt die Zukunft.", rule: futur-unregelmaessig }
       - { id: s18, fr: "Je vous souhaite un bon voyage.", de: "Ich wünsche Ihnen eine gute Reise.", gap: [ "bon", "bonne", "bien" ], why: "*Voyage* ist männlich, also *bon*.", rule: bon-bien }
   - rule:
       id: devrais

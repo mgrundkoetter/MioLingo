@@ -35,7 +35,7 @@ lessons:
       - { id: s03, fr: "Léa visitera le monde.", de: "Léa wird die Welt bereisen.", alt: [ "Léa va visiter le monde." ], gap: [ "visitera", "visiteras", "visiterai" ], why: "Léa ist eine *elle*, also die Endung -a.", rule: futur }
       - { id: s04, fr: "Malik veut devenir chanteur.", de: "Malik will Sänger werden.", gap: [ "chanteur", "un chanteur", "chanteuse" ], why: "Der Beruf steht nach *devenir* ohne Artikel.", rule: berufe }
       - { id: s05, fr: "Nous prendrons le train de nuit.", de: "Wir werden den Nachtzug nehmen.", alt: [ "On prendra le train de nuit.", "Nous allons prendre le train de nuit." ], gap: [ "prendrons", "prendrez", "prenons" ], why: "Bei *nous* endet die Zukunft auf -ons.", rule: futur }
-      - { id: s06, fr: "J'espère te voir demain.", de: "Ich hoffe, dich morgen zu sehen.", alt: [ "J'espère te voir demain." ] }
+      - { id: s06, fr: "J'espère te voir demain.", de: "Ich hoffe, dich morgen zu sehen.", alt: [ "J'espère que je te verrai demain." ] }
   - rule:
       id: futur-unregelmaessig
       title: "Kurze Formen: serai, aurai, irai"
@@ -66,9 +66,9 @@ lessons:
       - { id: s07, fr: "Demain, je serai au Canada.", de: "Morgen werde ich in Kanada sein.", alt: [ "Je serai au Canada demain." ], gap: [ "serai", "aurai", "sera" ], why: "„Ich werde sein“ heißt *je serai*.", rule: futur-unregelmaessig }
       - { id: s08, fr: "Nous aurons une grande tente.", de: "Wir werden ein großes Zelt haben.", alt: [ "On aura une grande tente." ], gap: [ "aurons", "serons", "avons" ], why: "„Wir werden haben“ heißt *nous aurons*.", rule: futur-unregelmaessig }
       - { id: s09, fr: "Il fera beau samedi.", de: "Am Samstag wird schönes Wetter sein.", alt: [ "Samedi, il fera beau.", "Il va faire beau samedi.", "Samedi, il va faire beau." ], gap: [ "fera", "sera", "fait" ], why: "Beim Wetter steht *faire*, in der Zukunft *il fera*.", rule: futur-unregelmaessig }
-      - { id: s10, fr: "Je t'enverrai une photo des chutes.", de: "Ich schicke dir ein Foto von den Wasserfällen.", alt: [ "Je vais t'envoyer une photo des chutes." ], gap: [ "t'enverrai", "t'enverra", "t'envoyer" ], why: "*Envoyer* wird zu *enverr-*. Bei *je* folgt -ai.", rule: futur-unregelmaessig }
+      - { id: s10, fr: "Je t'enverrai une photo des chutes.", de: "Ich werde dir ein Foto von den Wasserfällen schicken.", alt: [ "Je vais t'envoyer une photo des chutes." ], gap: [ "t'enverrai", "t'enverra", "t'envoyer" ], why: "*Envoyer* wird zu *enverr-*. Bei *je* folgt -ai.", rule: futur-unregelmaessig }
       - { id: s11, fr: "Vous irez à pied ou en bus ?", de: "Werdet ihr zu Fuß gehen oder mit dem Bus fahren?", alt: [ "Est-ce que vous irez à pied ou en bus ?", "Irez-vous à pied ou en bus ?", "Vous allez y aller à pied ou en bus ?" ], gap: [ "irez", "allez", "iront" ], why: "*Aller* wird zu *ir-*. Bei *vous* folgt -ez.", rule: futur-unregelmaessig }
-      - { id: s12, fr: "C'est un beau projet !", de: "Das ist ein schöner Plan!", alt: [ "C'est un beau projet." ] }
+      - { id: s12, fr: "C'est un beau projet !", de: "Das ist ein schöner Plan!" }
   - rule:
       id: dans-pendant
       title: "In zwei Tagen, zwei Tage lang"
@@ -100,7 +100,7 @@ lessons:
       - { id: s15, fr: "Le film dure deux heures.", de: "Der Film dauert zwei Stunden.", gap: [ "dure", "dur", "durent" ], why: "*Le film* ist ein *il*, also -e.", rule: verben-er }
       - { id: s16, fr: "J'ai perdu mon passeport à l'aéroport.", de: "Ich habe am Flughafen meinen Pass verloren.", alt: [ "À l'aéroport, j'ai perdu mon passeport." ] }
       - { id: s17, fr: "La frontière est à dix kilomètres.", de: "Die Grenze ist zehn Kilometer entfernt.", gap: [ "à", "dans", "en" ], why: "Eine Entfernung steht mit *à*.", rule: dans-pendant }
-      - { id: s18, fr: "Dans un mois, je serai en vacances.", de: "In einem Monat habe ich Ferien.", alt: [ "Je serai en vacances dans un mois." ], gap: [ "Dans", "Pendant", "Il y a" ], why: "„In“ heißt hier *dans*, weil du von heute an zählst.", rule: dans-pendant }
+      - { id: s18, fr: "Dans un mois, je serai en vacances.", de: "In einem Monat werde ich Ferien haben.", alt: [ "Je serai en vacances dans un mois." ], gap: [ "Dans", "Pendant", "Il y a" ], why: "„In“ heißt hier *dans*, weil du von heute an zählst.", rule: dans-pendant }
   - rule:
       id: si-praesens
       title: "Wenn ich Zeit habe, …"
@@ -126,12 +126,12 @@ lessons:
       - { id: un-impermeable, fr: "un imperméable", de: "ein Regenmantel" }
       - { id: le-temps, fr: "le temps", de: "die Zeit, das Wetter" }
     sentences:
-      - { id: s19, fr: "Si j'ai le temps, je viendrai.", de: "Wenn ich Zeit habe, komme ich.", alt: [ "Je viendrai si j'ai le temps.", "Si j'ai le temps, je vais venir." ], gap: [ "j'ai", "j'aurai", "j'avais" ], why: "Nach *si* steht die Gegenwart, nicht die Zukunft.", rule: si-praesens }
-      - { id: s20, fr: "S'il pleut, nous mettrons nos imperméables.", de: "Wenn es regnet, ziehen wir unsere Regenmäntel an.", alt: [ "Nous mettrons nos imperméables s'il pleut.", "S'il pleut, on mettra nos imperméables." ], gap: [ "pleut", "pleuvra", "pleuvait" ], why: "Nach *si* steht die Gegenwart: *il pleut*.", rule: si-praesens }
-      - { id: s21, fr: "Si vous voulez, nous louerons une voiture.", de: "Wenn ihr wollt, mieten wir ein Auto.", alt: [ "Nous louerons une voiture si vous voulez.", "Si vous voulez, on louera une voiture." ], gap: [ "louerons", "louons", "louions" ], why: "Die Folge steht in der Zukunft: *nous louerons*.", rule: si-praesens }
+      - { id: s19, fr: "Si j'ai le temps, je viendrai.", de: "Wenn ich Zeit habe, komme ich.", alt: [ "Je viendrai si j'ai le temps.", "Si j'ai le temps, je vais venir.", "Si j'ai le temps, je viens.", "Je viens si j'ai le temps." ], gap: [ "j'ai", "j'aurai", "j'avais" ], why: "Nach *si* steht die Gegenwart, nicht die Zukunft.", rule: si-praesens }
+      - { id: s20, fr: "S'il pleut, nous mettrons nos imperméables.", de: "Wenn es regnet, ziehen wir unsere Regenmäntel an.", alt: [ "Nous mettrons nos imperméables s'il pleut.", "S'il pleut, on mettra nos imperméables.", "S'il pleut, nous mettons nos imperméables.", "S'il pleut, on met nos imperméables." ], gap: [ "pleut", "pleuvra", "pleuvait" ], why: "Nach *si* steht die Gegenwart: *il pleut*.", rule: si-praesens }
+      - { id: s21, fr: "Si vous voulez, nous louerons une voiture.", de: "Wenn ihr wollt, mieten wir ein Auto.", alt: [ "Nous louerons une voiture si vous voulez.", "Si vous voulez, on louera une voiture.", "Si vous voulez, nous louons une voiture.", "Si vous voulez, on loue une voiture." ], gap: [ "louerons", "louerez", "louions" ], why: "Die Folge steht in der Zukunft: *nous louerons*.", rule: si-praesens }
       - { id: s22, fr: "Si elle n'a pas de permis, je conduirai.", de: "Wenn sie keinen Führerschein hat, fahre ich.", alt: [ "Je conduirai si elle n'a pas de permis.", "Si elle n'a pas le permis, je conduirai.", "Je conduirai si elle n'a pas le permis.", "Si elle a pas de permis, je conduirai." ], gap: [ "conduirai", "conduisais", "conduira" ], why: "Zu *je* gehört die Endung -ai. Das e von *conduire* fällt weg.", rule: si-praesens }
       - { id: s23, fr: "Il va pleuvoir toute la semaine.", de: "Es wird die ganze Woche regnen.", alt: [ "Toute la semaine, il va pleuvoir.", "Il pleuvra toute la semaine." ], gap: [ "toute", "tout", "toutes" ], why: "*Semaine* ist weiblich, also *toute*.", rule: tout-chaque }
-      - { id: s24, fr: "Je t'aiderai si tu veux.", de: "Ich helfe dir, wenn du willst.", alt: [ "Si tu veux, je t'aiderai.", "Si tu veux, je vais t'aider." ], gap: [ "veux", "voudras", "voulais" ], why: "Nach *si* steht die Gegenwart.", rule: si-praesens }
+      - { id: s24, fr: "Je t'aiderai si tu veux.", de: "Ich helfe dir, wenn du willst.", alt: [ "Si tu veux, je t'aiderai.", "Si tu veux, je vais t'aider.", "Je t'aide si tu veux.", "Si tu veux, je t'aide." ], gap: [ "veux", "voudras", "voulais" ], why: "Nach *si* steht die Gegenwart.", rule: si-praesens }
   - rule:
       id: quand-futur
       title: "Wenn es so weit ist: quand"
@@ -160,9 +160,9 @@ lessons:
       - { id: s25, fr: "Quand je serai grande, j'aurai trois chiens.", de: "Wenn ich groß bin, habe ich drei Hunde.", alt: [ "Quand je serai grand, j'aurai trois chiens.", "J'aurai trois chiens quand je serai grande.", "J'aurai trois chiens quand je serai grand." ], gap: [ "serai", "suis", "étais" ], why: "Nach *quand* steht hier die Zukunft: *je serai*.", rule: quand-futur }
       - { id: s26, fr: "Quand il arrivera, nous mangerons.", de: "Wenn er kommt, essen wir.", alt: [ "Nous mangerons quand il arrivera.", "Quand il arrivera, on mangera.", "On mangera quand il arrivera." ], gap: [ "arrivera", "arrive", "arrivait" ], why: "Er kommt sicher noch, deshalb steht nach *quand* die Zukunft.", rule: quand-futur }
       - { id: s27, fr: "Léa étudiera à l'université de Montréal.", de: "Léa wird an der Universität in Montréal studieren.", alt: [ "Léa va étudier à l'université de Montréal." ], gap: [ "étudiera", "étudierai", "étudieras" ], why: "Léa ist eine *elle*, also -a.", rule: futur }
-      - { id: s28, fr: "L'année prochaine, nous irons au mariage de ma sœur.", de: "Nächstes Jahr gehen wir auf die Hochzeit meiner Schwester.", alt: [ "Nous irons au mariage de ma sœur l'année prochaine.", "L'année prochaine, on ira au mariage de ma sœur." ], gap: [ "prochaine", "prochain", "prochaines" ], why: "*Année* ist weiblich, also *prochaine*.", rule: adjektive }
+      - { id: s28, fr: "L'année prochaine, nous irons au mariage de ma sœur.", de: "Nächstes Jahr gehen wir auf die Hochzeit meiner Schwester.", alt: [ "Nous irons au mariage de ma sœur l'année prochaine.", "L'année prochaine, on ira au mariage de ma sœur.", "L'année prochaine, nous allons au mariage de ma sœur." ], gap: [ "prochaine", "prochain", "prochaines" ], why: "*Année* ist weiblich, also *prochaine*.", rule: adjektive }
       - { id: s29, fr: "Madame Laurent n'est pas encore à la retraite.", de: "Madame Laurent ist noch nicht in Rente.", alt: [ "Madame Laurent est pas encore à la retraite." ] }
-      - { id: s30, fr: "Appelle-moi quand tu seras à l'aéroport !", de: "Ruf mich an, wenn du am Flughafen bist!", alt: [ "Quand tu seras à l'aéroport, appelle-moi !", "Téléphone-moi quand tu seras à l'aéroport !" ], gap: [ "seras", "es", "étais" ], why: "Das kommt erst noch, also Zukunft nach *quand*.", rule: quand-futur }
+      - { id: s30, fr: "Appelle-moi quand tu seras à l'aéroport !", de: "Ruf mich an, wenn du am Flughafen bist!", alt: [ "Quand tu seras à l'aéroport, appelle-moi !", "Téléphone-moi quand tu seras à l'aéroport !" ], gap: [ "seras", "sera", "étais" ], why: "Das kommt erst noch, also Zukunft nach *quand*. Zu *tu* gehört *seras*.", rule: quand-futur }
 
 dialog:
   title: "Pläne am Wasserfall"
@@ -243,7 +243,7 @@ tell:
     - { de: "Was machst du nächstes Jahr?", fr: "L'année prochaine, j'irai …" }
     - { de: "Und wenn etwas dazwischenkommt?", fr: "Si …, je …" }
   lines:
-    - { fr: "Dans deux semaines, j'aurai des vacances.", de: "In zwei Wochen habe ich Ferien." }
+    - { fr: "Dans deux semaines, je serai en vacances.", de: "In zwei Wochen habe ich Ferien." }
     - { fr: "J'irai chez Papi, et nous ferons du bateau.", de: "Ich fahre zu Papi, und wir werden Boot fahren." }
     - { fr: "S'il pleut, nous jouerons aux cartes.", de: "Wenn es regnet, spielen wir Karten." }
     - { fr: "Et quand je serai grande, j'étudierai au Canada.", de: "Und wenn ich groß bin, studiere ich in Kanada." }

@@ -160,7 +160,7 @@ lessons:
     sentences:
       - { id: s25, fr: "Il n'y avait personne à la maison.", de: "Es war niemand zu Hause.", alt: [ "Il y avait personne à la maison.", "À la maison, il n'y avait personne." ], gap: [ "personne", "rien", "jamais" ], why: "„Niemand“ heißt *ne … personne*.", rule: rien-personne }
       - { id: s26, fr: "Personne ne répondait.", de: "Niemand antwortete.", gap: [ "ne", "pas", "rien" ], why: "Auch wenn *personne* vorn steht, braucht das Verb *ne*.", rule: rien-personne }
-      - { id: s27, fr: "Quelqu'un frappe à la porte.", de: "Jemand klopft an die Tür.", alt: [ "Il y a quelqu'un à la porte." ], gap: [ "Quelqu'un", "Personne", "Quelque" ], why: "„Jemand“ heißt *quelqu'un*.", rule: rien-personne }
+      - { id: s27, fr: "Quelqu'un frappe à la porte.", de: "Jemand klopft an die Tür.", alt: [ "On frappe à la porte." ], gap: [ "Quelqu'un", "Personne", "Quelque" ], why: "„Jemand“ heißt *quelqu'un*.", rule: rien-personne }
       - { id: s28, fr: "J'ai entendu quelque chose.", de: "Ich habe etwas gehört.", alt: [ "Moi, j'ai entendu quelque chose." ] }
       - { id: s29, fr: "La boîte était vide.", de: "Die Schachtel war leer.", gap: [ "était", "avait", "étais" ], why: "„War“ heißt bei *la boîte* *était*.", rule: imparfait-etre-avoir }
       - { id: s30, fr: "Rien n'était cher.", de: "Nichts war teuer.", gap: [ "n'était", "était", "pas était" ], why: "*Rien* braucht *ne*, vor einem Vokal *n'*.", rule: rien-personne }
@@ -183,10 +183,10 @@ dialog:
       de: "Warst du ein braves Kind?"
       why: "„Du warst“ heißt *tu étais*."
     - { fr: "Euh… Un jour, le cheval du voisin était dans notre cuisine.", de: "Äh … Eines Tages war das Pferd des Nachbarn in unserer Küche." }
-    - options: [ "Quoi ? Et qu'est-ce qu'il faisait là ?", "Quoi ? Et qu'est-ce qu'il faisais là ?", "Quoi ? Et qui faisait la soupe ?" ]
+    - options: [ "Quoi ? Et qu'est-ce qu'il faisait là ?", "Quoi ? Et qu'est-ce qu'il faisais là ?", "Quoi ? Et qu'est-ce qu'il a faisait là ?" ]
       de: "Was? Und was machte es dort?"
       why: "*Le cheval* ist ein *il*, also *faisait*."
-    - { fr: "Il mangeait la tarte de ma mère. Et c'est mon frère qui avait la clé !", de: "Es fraß die Torte meiner Mutter. Und mein Bruder hatte den Schlüssel!" }
+    - { fr: "Il mangeait la tarte de ma mère. Et c'est mon frère qui avait la clé !", de: "Es fraß die Tarte meiner Mutter. Und mein Bruder hatte den Schlüssel!" }
 
 story:
   title: "La luge de Papi"
@@ -289,7 +289,7 @@ literal:
     - "Du warst ein Kind brav?"
     - "Äh… Einen Tag, das Pferd vom Nachbarn war in unserer Küche."
     - "Was? Und was-ist-es das-es machte da?"
-    - "Es aß die Torte von meiner Mutter. Und das-ist mein Bruder der hatte den Schlüssel!"
+    - "Es aß die Tarte von meiner Mutter. Und das-ist mein Bruder der hatte den Schlüssel!"
   story:
     - "Als Papi war klein, es dort hatte viel von Schnee."
     - "Alle die Kinder hatten einen Schlitten, aber nicht er."

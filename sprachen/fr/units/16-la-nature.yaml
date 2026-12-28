@@ -67,13 +67,13 @@ lessons:
       - { id: s09, fr: "Nous dormirions sur le sable.", de: "Wir würden auf dem Sand schlafen.", alt: [ "On dormirait sur le sable." ], gap: [ "dormirions", "dormirons", "dormions" ], why: "„Würden“ heißt bei *nous* -ions nach dem Stamm der Zukunft.", rule: konditional }
       - { id: s10, fr: "Tu aurais peur la nuit.", de: "Du hättest nachts Angst.", alt: [ "La nuit, tu aurais peur." ], gap: [ "aurais", "auras", "avais" ], why: "„Du hättest“ heißt *tu aurais*.", rule: konditional }
       - { id: s11, fr: "J'adore le silence.", de: "Ich liebe die Stille.", alt: [ "J'aime le silence." ], gap: [ "le", "un", "du" ], why: "Nach *adorer* steht der Artikel *le*.", rule: artikel }
-      - { id: s12, fr: "Je rêve souvent de la mer.", de: "Ich träume oft vom Meer.", gap: [ "de", "à", "sur" ], why: "Man träumt *de* etwas.", rule: konditional }
+      - { id: s12, fr: "Je rêve souvent de la mer.", de: "Ich träume oft vom Meer.", gap: [ "de", "en", "pour" ], why: "Man träumt *de* etwas.", rule: konditional }
   - rule:
       id: si-imparfait
       title: "Wenn ich reich wäre, …"
       text:
         - "Was du dir nur vorstellst, steht nach *si* im *imparfait*. Im anderen Teil steht das *conditionnel*: *Si j'étais riche, je voyagerais.*"
-        - "Nach *si* steht nie „würde“, also nie eine Form auf *-rais*."
+        - "Nach *si* steht nie „würde“, also nie das *conditionnel*."
       examples:
         - { fr: "Si j'avais le temps, je viendrais.", de: "Wenn ich Zeit hätte, würde ich kommen." }
         - { fr: "Si tu étais là, ce serait mieux.", de: "Wenn du da wärst, wäre es besser." }
@@ -96,9 +96,9 @@ lessons:
       - { id: s13, fr: "Si j'étais riche, je voyagerais.", de: "Wenn ich reich wäre, würde ich reisen.", alt: [ "Je voyagerais si j'étais riche.", "Moi, si j'étais riche, je voyagerais." ], gap: [ "j'étais", "je serais", "je suis" ], why: "Nach *si* steht für etwas nur Gedachtes das *imparfait*.", rule: si-imparfait }
       - { id: s14, fr: "Si nous avions un bateau, nous irions sur l'île.", de: "Wenn wir ein Boot hätten, würden wir auf die Insel fahren.", alt: [ "Nous irions sur l'île si nous avions un bateau.", "Si on avait un bateau, on irait sur l'île.", "On irait sur l'île si on avait un bateau." ], gap: [ "irions", "irons", "allions" ], why: "Die Folge steht im *conditionnel*. Der Stamm von *aller* ist *ir-*.", rule: si-imparfait }
       - { id: s15, fr: "Que ferais-tu à ma place ?", de: "Was würdest du an meiner Stelle tun?", alt: [ "Tu ferais quoi à ma place ?", "Qu'est-ce que tu ferais à ma place ?", "À ma place, que ferais-tu ?", "À ma place, tu ferais quoi ?", "À ma place, qu'est-ce que tu ferais ?" ] }
-      - { id: s16, fr: "Malik n'ose pas nager ici.", de: "Malik traut sich nicht, hier zu schwimmen.", alt: [ "Malik ose pas nager ici.", "Malik n'ose pas nager là." ] }
+      - { id: s16, fr: "Malik n'ose pas nager ici.", de: "Malik traut sich nicht, hier zu schwimmen.", alt: [ "Malik ose pas nager ici." ] }
       - { id: s17, fr: "Si tu venais, nous construirions une cabane.", de: "Wenn du kommen würdest, würden wir eine Hütte bauen.", alt: [ "Nous construirions une cabane si tu venais.", "Si tu venais, on construirait une cabane." ], gap: [ "venais", "viendrais", "viendras" ], why: "Auch wenn im Deutschen „würdest“ steht: Nach *si* kommt das *imparfait*.", rule: si-imparfait }
-      - { id: s18, fr: "Quelle chance !", de: "Was für ein Glück! |" }
+      - { id: s18, fr: "Quelle chance !", de: "Was für ein Glück!" }
   - rule:
       id: adverbien
       title: "Wie tut man es? lentement"
@@ -127,7 +127,7 @@ lessons:
     sentences:
       - { id: s19, fr: "Parle doucement, il y a un oiseau !", de: "Sprich leise, da ist ein Vogel!", alt: [ "Parle doucement ! Il y a un oiseau !" ], gap: [ "doucement", "douce", "doux" ], why: "Es geht darum, wie du sprichst, also die Form auf -ment.", rule: adverbien }
       - { id: s20, fr: "Le bateau avance lentement.", de: "Das Boot fährt langsam.", alt: [ "Le bateau va lentement." ], gap: [ "lentement", "lent", "lente" ], why: "Es geht darum, wie das Boot fährt, also *lentement*.", rule: adverbien }
-      - { id: s21, fr: "C'est vraiment beau ici.", de: "Es ist wirklich schön hier.", alt: [ "Ici, c'est vraiment beau.", "C'est très beau ici." ], gap: [ "vraiment", "vrai", "vraie" ], why: "„Wirklich“ heißt *vraiment*. Vor einer Eigenschaft steht auch die Form auf -ment.", rule: adverbien }
+      - { id: s21, fr: "C'est vraiment beau ici.", de: "Es ist wirklich schön hier.", alt: [ "Ici, c'est vraiment beau." ], gap: [ "vraiment", "vrai", "vraie" ], why: "„Wirklich“ heißt *vraiment*. Vor einer Eigenschaft steht auch die Form auf -ment.", rule: adverbien }
       - { id: s22, fr: "Elle trouve facilement son chemin.", de: "Sie findet leicht ihren Weg.", alt: [ "Elle trouve son chemin facilement." ], gap: [ "facilement", "facile", "faciles" ], why: "Es geht darum, wie sie den Weg findet, also *facilement*.", rule: adverbien }
       - { id: s23, fr: "Les oiseaux dorment sur le rocher.", de: "Die Vögel schlafen auf dem Felsen.", gap: [ "dorment", "dort", "dormons" ], why: "*Les oiseaux* sind mehrere, also *dorment*.", rule: sortir-partir }
       - { id: s24, fr: "Tu nages bien !", de: "Du schwimmst gut!", gap: [ "bien", "bon", "bons" ], why: "Zu einem Verb gehört *bien*.", rule: bon-bien }
@@ -162,7 +162,7 @@ lessons:
       - { id: s27, fr: "C'est la maison dont je rêve.", de: "Das ist das Haus, von dem ich träume.", gap: [ "dont", "que", "où" ], why: "Man träumt *de* etwas, deshalb *dont*.", rule: ou-dont }
       - { id: s28, fr: "Tu connais le livre dont il parle ?", de: "Kennst du das Buch, von dem er spricht?", alt: [ "Est-ce que tu connais le livre dont il parle ?", "Connais-tu le livre dont il parle ?" ], gap: [ "dont", "que", "où" ], why: "Man spricht *de* etwas, deshalb *dont*.", rule: ou-dont }
       - { id: s29, fr: "Les vagues sont trop hautes aujourd'hui.", de: "Die Wellen sind heute zu hoch.", alt: [ "Aujourd'hui, les vagues sont trop hautes." ], gap: [ "hautes", "hauts", "haute" ], why: "*Les vagues* ist weiblich und Mehrzahl, also *hautes*.", rule: adjektive }
-      - { id: s30, fr: "Le soir où nous sommes arrivés, le coucher de soleil était magnifique.", de: "An dem Abend, an dem wir ankamen, war der Sonnenuntergang herrlich.", alt: [ "Le soir où nous sommes arrivées, le coucher de soleil était magnifique.", "Le soir où on est arrivés, le coucher de soleil était magnifique." ], gap: [ "où", "quand", "que" ], why: "Auch bei einer Zeit hängst du den Satz mit *où* an.", rule: ou-dont }
+      - { id: s30, fr: "Le soir où nous sommes arrivés, le coucher de soleil était magnifique.", de: "An dem Abend, an dem wir ankamen, war der Sonnenuntergang herrlich.", alt: [ "Le soir où nous sommes arrivées, le coucher de soleil était magnifique.", "Le soir où on est arrivés, le coucher de soleil était magnifique." ], gap: [ "où", "quand", "dont" ], why: "Auch bei einer Zeit hängst du den Satz mit *où* an.", rule: ou-dont }
 
 dialog:
   title: "Auf der Suche nach den Walen"
