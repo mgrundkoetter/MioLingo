@@ -367,6 +367,41 @@ test('Dialog mit falscher und richtigen Antworten', async ({ page }) => {
   await expect(page.getByRole('button', { name: /Dialog geschafft/ })).toBeVisible()
 })
 
+test('Antworten lassen sich ändern, wenn sie erst bestätigt werden', async ({ page }) => {
+  await seedWith(page, finishedUnit('al-bar'))
+  await page.goto('#/einstellungen')
+  await page.getByLabel('Antworten erst bestätigen').check()
+  await page.reload()
+  await expect(page.getByLabel('Antworten erst bestätigen')).toBeChecked()
+  const { dialog, story } = units.find((u) => u.id === 'al-bar')!
+
+  await page.goto('#/einheit/al-bar')
+  await page.getByRole('button', { name: /^Dialog/ }).click()
+  const [right, wrong] = dialog.turns.flatMap((t) => ('options' in t ? [t.options] : []))[0]!
+  await expect(button(page, 'Prüfen')).toBeDisabled()
+  await button(page, wrong!).click()
+  await expect(page.getByText('passt hier nicht')).toHaveCount(0)
+  await button(page, right!).click()
+  await expect(button(page, wrong!)).toHaveAttribute('aria-pressed', 'false')
+  await button(page, 'Prüfen').dblclick()
+  await expect(page.getByText('Sprich deine Antwort jetzt laut nach.')).toBeVisible()
+  await button(page, 'Beenden').click()
+
+  await page.getByRole('button', { name: /Hörgeschichte/ }).click()
+  await button(page, 'Text zeigen').click()
+  await button(page, 'Zu den Fragen').click()
+  const { q, options } = story.questions[0]!
+  await button(page, options[1]!).click()
+  await button(page, options[0]!).click()
+  await expect(page.getByText('Richtig verstanden.')).toHaveCount(0)
+
+  // Ein Doppeltipp auf „Prüfen“ überspringt die Rückmeldung nicht.
+  await button(page, 'Prüfen').dblclick()
+  await expect(page.getByText('Richtig verstanden.')).toBeVisible()
+  await button(page, 'Weiter').click()
+  await expect(page.getByRole('heading', { name: q })).toHaveCount(0)
+})
+
 test('Hörgeschichte mit Fragen', async ({ page }) => {
   await seedWith(page, finishedUnit('al-bar'))
   await page.goto('#/einheit/al-bar')
