@@ -43,7 +43,7 @@ describe('Schulpfad', () => {
   })
 
   it('übt vor der Klassenarbeit nur das Thema', () => {
-    const topic = school.topics.grammar.find((t) => t.id === 'simple-past')!
+    const topic = school.topics.find((t) => t.id === 'simple-past')!
     const session = buildSession(units, atSchool, today, { kind: 'topic', lessons: topic.lessons }, seeded(1))
     expect(session.steps.length).toBeGreaterThan(5)
     expect(session).not.toHaveProperty('lesson')

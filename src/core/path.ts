@@ -6,7 +6,7 @@ export type Course = { units: Unit[]; topic: Lesson[] }
 
 export const pathOf = (paths: Path[], progress: Progress): Path => paths.find((p) => p.id === progress.path) ?? paths[0]!
 
-export const topicOf = (path: Path, progress: Progress) => [...path.topics.grammar, ...path.topics.themes].find((t) => t.id === progress.topic)
+export const topicOf = (path: Path, progress: Progress) => path.topics.find((t) => t.id === progress.topic)
 
 /** Nach dem Thema geht es dort weiter, wo der Unterricht steht. Offenes von früher kommt zum Schluss. */
 export function courseOf(path: Path, progress: Progress): Course {

@@ -196,11 +196,11 @@ const [school] = Object.values(schoolFiles).map((source) => schoolSchema.parse(s
 
 export type Topic = { id: string; title: string; lessons: Lesson[] }
 
-/** Ein Abschnitt trägt eine Nummer, wenn er eine Stufe mit eigenem Test ist. */
-export type Part = { title: string; stage?: number; units: Unit[] }
+/** Ein Abschnitt ist eine Stufe mit eigenem Test oder eine Klasse mit ihren Themen. */
+export type Part = { title: string; stage?: number; units: Unit[]; grammar?: Topic[]; themes?: Topic[] }
 
 /** Ein Lernpfad bestimmt, welche Einheiten in welcher Reihenfolge drankommen. */
-export type Path = { id: 'travel' | 'school'; title: string; parts: Part[]; units: Unit[]; topics: { grammar: Topic[]; themes: Topic[] }; source?: { title: string; url: string } }
+export type Path = { id: 'travel' | 'school'; title: string; parts: Part[]; units: Unit[]; topics: Topic[]; source?: { title: string; url: string }; note?: string }
 
 const unitById = (id: string) => {
   const unit = units.find((u) => u.id === id)
@@ -217,7 +217,11 @@ const buildTopic = ({ id, title, lessons }: { id: string; title: string; lessons
   }),
 })
 
-const buildPath = (path: Omit<Path, 'units'>): Path => ({ ...path, units: path.parts.flatMap((p) => p.units) })
+const buildPath = (path: Omit<Path, 'units' | 'topics'>): Path => ({
+  ...path,
+  units: path.parts.flatMap((p) => p.units),
+  topics: path.parts.flatMap((p) => [...(p.grammar ?? []), ...(p.themes ?? [])]),
+})
 
 const travelUnits = units.filter((u) => !u.schoolOnly)
 
@@ -226,16 +230,15 @@ export const paths: Path[] = [
     id: 'travel',
     title: 'Reise und Alltag',
     parts: [...new Set(travelUnits.map((u) => u.stage))].map((stage) => ({ title: `Stufe ${stage}, ${language.stages[stage - 1]}`, stage, units: travelUnits.filter((u) => u.stage === stage) })),
-    topics: { grammar: [], themes: [] },
   }),
   ...(school
     ? [
         buildPath({
           id: 'school',
           title: school.title,
-          parts: school.grades.map((g) => ({ title: g.title, units: g.units.map(unitById) })),
-          topics: { grammar: school.grammar.map(buildTopic), themes: school.themes.map(buildTopic) },
+          parts: school.grades.map((g) => ({ title: g.title, units: g.units.map(unitById), grammar: g.grammar.map(buildTopic), themes: g.themes.map(buildTopic) })),
           source: school.source,
+          note: school.note,
         }),
       ]
     : []),

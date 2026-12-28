@@ -89,10 +89,9 @@ describe('Inhalte', () => {
   it('gehören zu einem Lernpfad, und jede Lektion der Schule steht im Verzeichnis der Themen', () => {
     expect(units.filter((u) => !paths.some((p) => p.units.includes(u))).map((u) => u.id)).toEqual([])
     for (const { topics, units } of paths.filter((p) => p.id === 'school')) {
-      const all = [...topics.grammar, ...topics.themes]
-      const listed = new Set(all.flatMap((t) => t.lessons))
-      expect(new Set(all.map((t) => t.id)).size).toBe(all.length)
-      expect(all.filter((t) => !t.lessons.length).map((t) => t.id)).toEqual([])
+      const listed = new Set(topics.flatMap((t) => t.lessons))
+      expect(new Set(topics.map((t) => t.id)).size).toBe(topics.length)
+      expect(topics.filter((t) => !t.lessons.length).map((t) => t.id)).toEqual([])
       expect(units.flatMap((u) => u.lessons).filter((l) => !listed.has(l)).map((l) => l.id)).toEqual([])
     }
   })
