@@ -1,5 +1,6 @@
+import { statSync } from 'node:fs'
 import { expect, type Page } from '@playwright/test'
-import { readUnits } from '../tools/pack.mjs'
+import { packDir, readUnits } from '../tools/pack.mjs'
 import { tokens } from '../src/core/tokens'
 import type { UnitSource } from '../src/content/schema'
 
@@ -9,7 +10,23 @@ export const button = (page: Page, name: string) => page.getByRole('button', { n
 export function solver(language: string) {
   const units = readUnits(language) as UnitSource[]
   const words = units.flatMap((u) => [...u.lessons, u.reading]).flatMap((l) => l.words)
-  const sentences = units.flatMap((u) => u.lessons).flatMap((l) => l.sentences)
+  const sentences = units.flatMap((u) => u.lessons.flatMap((l) => l.sentences.map((s) => ({ ...s, audioId: `${u.id}.${s.id}` }))))
+  const sizeOf = (audioId: string) => statSync(`${packDir(language)}public/audio/${audioId}.mp3`).size
+
+  /** Größe der Aufnahme, die gerade geübt wird. Daran lässt sich der Satz erkennen. */
+  async function heardSize(page: Page) {
+    await page.evaluate(() => {
+      const { play } = HTMLMediaElement.prototype
+      HTMLMediaElement.prototype.play = function () {
+        HTMLMediaElement.prototype.play = play
+        Object.assign(window, { heard: this.src })
+        return play.call(this)
+      }
+    })
+    await button(page, 'Anhören').click()
+    const src = await page.waitForFunction(() => (window as unknown as { heard?: string }).heard)
+    return src.evaluate(async (url) => (await (await fetch(url!)).blob()).size)
+  }
 
   async function solvePairs(page: Page) {
     for (const text of await page.locator(`.column[lang=${language}] button`).allTextContents()) {
@@ -25,9 +42,9 @@ export function solver(language: string) {
     const lower = pool.map((t) => t.toLowerCase())
     const prompt = page.locator('.prompt .phrase')
     const german = (await prompt.count()) ? await prompt.textContent() : undefined
-    const [sentence] = sentences
-      .filter((s) => (german ? s.de === german : true) && tokens(s.text).every((t) => lower.includes(t.toLowerCase())))
-      .toSorted((a, b) => tokens(b.text).length - tokens(a.text).length)
+    const fitting = sentences.filter((s) => (german ? s.de === german : true) && tokens(s.text).every((t) => lower.includes(t.toLowerCase())))
+    const size = !german && fitting.length > 1 ? await heardSize(page) : undefined
+    const sentence = size ? fitting.find((s) => sizeOf(s.audioId) === size) : fitting.toSorted((a, b) => tokens(b.text).length - tokens(a.text).length)[0]
     if (!sentence) throw new Error(`Keine Lösung für ${german ?? pool.join(' ')}`)
     for (const token of tokens(sentence.text)) {
       await page.locator('.pool button:enabled').filter({ hasText: new RegExp(`^${token}$`, 'i') }).first().click()
