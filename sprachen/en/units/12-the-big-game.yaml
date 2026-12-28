@@ -5,7 +5,7 @@ stage: 3
 picture:
   en: "A geyser in Yellowstone"
   de: "Ein Geysir im Yellowstone-Nationalpark"
-  about: "Yellowstone ist seit 1872 geschützt und damit der älteste Nationalpark der Welt. Unter dem Park liegt ein riesiger Vulkan, der das Wasser erhitzt. Etwa die Hälfte aller Geysire der Erde gibt es hier. Der bekannteste, Old Faithful, bricht ungefähr alle 90 Minuten aus."
+  about: "Yellowstone ist seit 1872 geschützt und damit der älteste Nationalpark der Welt. Unter dem Park liegt ein riesiger Vulkan, der das Wasser erhitzt. Mehr als die Hälfte aller Geysire der Erde gibt es hier. Der bekannteste, Old Faithful, bricht ungefähr alle 100 Minuten aus."
 lessons:
   - rule:
       id: used-to

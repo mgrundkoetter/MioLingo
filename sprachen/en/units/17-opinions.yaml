@@ -5,7 +5,7 @@ stage: 4
 picture:
   en: "Flinders Street Station in Melbourne"
   de: "Der Bahnhof Flinders Street in Melbourne"
-  about: "Der gelbe Bahnhof mit der grünen Kuppel ist seit 1910 fertig. Über dem Eingang zeigen viele Uhren, wann die nächsten Züge fahren. „Wir treffen uns unter den Uhren“, sagt man in Melbourne bis heute."
+  about: "Der Bahnhof mit der grünen Kuppel wurde 1910 eröffnet und war lange gelb gestrichen. Über dem Eingang zeigen viele Uhren, wann die nächsten Züge fahren. „Wir treffen uns unter den Uhren“, sagt man in Melbourne bis heute."
 lessons:
   - rule:
       id: i-agree

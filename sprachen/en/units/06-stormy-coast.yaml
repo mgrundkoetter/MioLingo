@@ -5,7 +5,7 @@ stage: 2
 picture:
   en: "Fanad Lighthouse"
   de: "Der Leuchtturm von Fanad im Norden Irlands"
-  about: "Der Leuchtturm steht in Donegal, ganz im Norden der Insel. Gebaut wurde er, nachdem 1811 vor der Küste ein Kriegsschiff gesunken war. Überlebt haben soll nur der Papagei des Kapitäns. Seit 1817 leuchtet der Turm den Schiffen."
+  about: "Der Leuchtturm steht in Donegal, ganz im Norden der Insel. Gebaut wurde er, nachdem 1811 vor der Küste ein Kriegsschiff gesunken war. Überlebt haben soll nur der Papagei des Schiffs. Seit 1817 leuchtet der Turm den Schiffen."
 lessons:
   - rule:
       id: will

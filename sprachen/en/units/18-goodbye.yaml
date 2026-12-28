@@ -5,7 +5,7 @@ stage: 4
 picture:
   en: "Cradle Mountain in Tasmania"
   de: "Cradle Mountain in Tasmanien"
-  about: "Der Berg ist 1.545 Meter hoch und sieht von Weitem aus wie eine Wiege, auf Englisch *cradle*. Hier beginnt ein bekannter Wanderweg, der in etwa sechs Tagen quer durch die Wildnis führt. Abends kommen oft Wombats zum Grasen heraus."
+  about: "Der Berg ist 1.545 Meter hoch. Er heißt nach seiner Form, denn *cradle* bedeutet Wiege. Hier beginnt ein bekannter Wanderweg, der in etwa sechs Tagen quer durch die Wildnis führt. Abends kommen oft Wombats zum Grasen heraus."
 lessons:
   - rule:
       id: been-waiting

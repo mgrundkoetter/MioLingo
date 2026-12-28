@@ -5,7 +5,7 @@ stage: 3
 picture:
   es: "La Plaza de Armas de Cusco"
   de: "Die Plaza de Armas in Cusco"
-  about: "Cusco liegt auf 3.400 Metern und war die Hauptstadt der Inka. Sie nannten es den Nabel der Welt. Ihre Mauern passen ohne Mörtel so genau zusammen, dass kaum ein Blatt Papier dazwischengeht."
+  about: "Cusco liegt auf 3.400 Metern und war die Hauptstadt der Inka. Man nennt es auch den Nabel der Welt. Die Mauern der Inka passen ohne Mörtel so genau zusammen, dass kaum ein Blatt Papier dazwischengeht."
 lessons:
   - rule:
       id: saber-conocer
