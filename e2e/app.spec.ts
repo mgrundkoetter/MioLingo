@@ -257,7 +257,8 @@ test('verweigertes Mikrofon blockiert die Übung nicht', async ({ page }) => {
   await expect(button(page, 'Ging gut')).toBeEnabled()
 })
 
-test('Bewertung der Aussprache mit Anzeige während der Wartezeit', async ({ page }) => {
+/** Das erste Wort klingt undeutlich, alle weiteren klar. */
+async function fakeAssessment(page: Page) {
   await fakeMicrophone(page)
   await page.addInitScript(() => {
     localStorage.setItem('miolingo.aussprache', 'an')
@@ -274,6 +275,23 @@ test('Bewertung der Aussprache mit Anzeige während der Wartezeit', async ({ pag
     }
     Object.assign(window, { OfflineAudioContext: FakeAudioContext, Worker: FakeWorker })
   })
+}
+
+test('Bewertung der Aussprache auch bei einzelnen Wörtern', async ({ page }) => {
+  await fakeAssessment(page)
+  const due = { version: 1, cards: { 'conoscersi.grazie': { level: 3, due: '2020-01-01' } }, lessons: { 'conoscersi/1': '2020-01-01' }, days: [] }
+  await page.addInitScript((json) => localStorage.setItem('miolingo.progress', json), JSON.stringify(due))
+  await page.goto('')
+  await button(page, 'Nur wiederholen').click()
+  await expect(page.locator('h1')).toHaveText('Sag es auf Italienisch')
+  await button(page, 'Aufnehmen').click()
+  await button(page, 'Aufnahme beenden').click()
+  await expect(page.locator('.prompt .unclear')).toHaveText('grazie')
+  await expect(page.getByText('Das klang noch anders')).toBeVisible()
+})
+
+test('Bewertung der Aussprache mit Anzeige während der Wartezeit', async ({ page }) => {
+  await fakeAssessment(page)
   await page.goto('')
   await button(page, 'Sitzung starten').click()
   while ((await page.locator('h1').textContent()) !== 'Hör zu und sprich nach') await solveStep(page)

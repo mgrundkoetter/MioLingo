@@ -3,15 +3,15 @@ import { playComparison } from '../platform/audio'
 import { useAssessment } from './Assessment'
 import { useRecorder } from './hooks'
 
-type Options = { text: string; audioId: string; rated: boolean; open: boolean }
+type Options = { text: string; audioId: string; open: boolean; tolerance?: number }
 
 /** Einen Text sprechen: aufnehmen, danach auflösen, vergleichen und auf Wunsch bewerten. */
-export function useSpeaking({ text, audioId, rated, open }: Options) {
+export function useSpeaking({ text, audioId, open, tolerance = 0 }: Options) {
   const [revealed, setRevealed] = useState(open)
-  const { assessment, assess, reset } = useAssessment(text)
+  const { assessment, assess, reset } = useAssessment(text, tolerance)
   const recorder = useRecorder((url) => {
     setRevealed(true)
-    if (rated) void assess(url)
+    void assess(url)
     void playComparison(audioId, url)
   })
   const toggle = () => {

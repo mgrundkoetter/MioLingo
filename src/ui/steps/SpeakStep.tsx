@@ -9,9 +9,8 @@ type Props = { item: Item; recall: boolean; onDone: (results: Record<string, boo
 
 /** Neue Sätze werden nachgesprochen, Bekanntes wird aus dem Deutschen abgerufen. */
 export function SpeakStep({ item, recall, onDone }: Props) {
-  // Für einzelne Wörter ist die Bewertung zu unzuverlässig.
-  const rated = item.kind === 'sentence'
-  const { recorder, recording, revealed, reveal, assessment, compare } = useSpeaking({ text: item.text, audioId: item.id, rated, open: !recall })
+  const tolerance = item.kind === 'word' ? language.wordTolerance : 0
+  const { recorder, recording, revealed, reveal, assessment, compare } = useSpeaking({ text: item.text, audioId: item.id, tolerance, open: !recall })
 
   return (
     <>
@@ -23,7 +22,7 @@ export function SpeakStep({ item, recall, onDone }: Props) {
         {revealed && !recording && <Player itemId={item.id} autoPlay={!recorder.url} />}
       </div>
 
-      {rated && <AssessmentStatus assessment={assessment} />}
+      <AssessmentStatus assessment={assessment} />
       <Recorder recorder={recorder}>
         <button className="btn" onClick={compare}>
           Vergleichen
