@@ -764,7 +764,7 @@
   "voice": "laurent"
  },
  "chez-papi.reading-2": {
-  "text": "Il va tôt, parce que le poisson est très frais.",
+  "text": "Il va tôt parce que le poisson est très frais.",
   "voice": "laurent"
  },
  "chez-papi.reading-3": {
@@ -2363,6 +2363,2434 @@
   "text": "Papi lit la lettre et il est très content. C'est sa lettre !",
   "voice": "malik"
  },
+ "la-cuisine.mettre": {
+  "text": "mettre",
+  "voice": "lea"
+ },
+ "la-cuisine.le-verre": {
+  "text": "le verre",
+  "voice": "malik"
+ },
+ "la-cuisine.la-table": {
+  "text": "la table",
+  "voice": "malik"
+ },
+ "la-cuisine.le-sel": {
+  "text": "le sel",
+  "voice": "malik"
+ },
+ "la-cuisine.la-casserole": {
+  "text": "la casserole",
+  "voice": "laurent"
+ },
+ "la-cuisine.s01": {
+  "text": "Je bois un verre de lait.",
+  "voice": "malik"
+ },
+ "la-cuisine.s02": {
+  "text": "Tu mets la table ?",
+  "voice": "lea"
+ },
+ "la-cuisine.s03": {
+  "text": "Nous buvons beaucoup d'eau.",
+  "voice": "henri"
+ },
+ "la-cuisine.s04": {
+  "text": "Papi met du sel dans la casserole.",
+  "voice": "laurent"
+ },
+ "la-cuisine.s05": {
+  "text": "Où est-ce que vous mettez les verres ?",
+  "voice": "malik"
+ },
+ "la-cuisine.s06": {
+  "text": "Malik a mis ma veste !",
+  "voice": "lea"
+ },
+ "la-cuisine.la-soupe": {
+  "text": "la soupe",
+  "voice": "malik"
+ },
+ "la-cuisine.la-carotte": {
+  "text": "la carotte",
+  "voice": "malik"
+ },
+ "la-cuisine.un-oignon": {
+  "text": "un oignon",
+  "voice": "malik"
+ },
+ "la-cuisine.la-farine": {
+  "text": "la farine",
+  "voice": "lea"
+ },
+ "la-cuisine.le-riz": {
+  "text": "le riz",
+  "voice": "lea"
+ },
+ "la-cuisine.s07": {
+  "text": "De la soupe ? Oui, j'en veux.",
+  "voice": "henri"
+ },
+ "la-cuisine.s08": {
+  "text": "Des carottes ? Nous en avons trois.",
+  "voice": "laurent"
+ },
+ "la-cuisine.s09": {
+  "text": "Il n'y a pas de farine.",
+  "voice": "malik"
+ },
+ "la-cuisine.s10": {
+  "text": "Tu mets des oignons dans le riz ?",
+  "voice": "henri"
+ },
+ "la-cuisine.s11": {
+  "text": "Du sel ? Non, je n'en mets pas.",
+  "voice": "laurent"
+ },
+ "la-cuisine.s12": {
+  "text": "J'en prends deux.",
+  "voice": "malik"
+ },
+ "la-cuisine.assez": {
+  "text": "assez",
+  "voice": "henri"
+ },
+ "la-cuisine.le-poivre": {
+  "text": "le poivre",
+  "voice": "laurent"
+ },
+ "la-cuisine.sale": {
+  "text": "salé",
+  "voice": "lea"
+ },
+ "la-cuisine.la-recette": {
+  "text": "la recette",
+  "voice": "henri"
+ },
+ "la-cuisine.couper": {
+  "text": "couper",
+  "voice": "henri"
+ },
+ "la-cuisine.s13": {
+  "text": "Il y a trop de poivre.",
+  "voice": "lea"
+ },
+ "la-cuisine.s14": {
+  "text": "La soupe est trop salée.",
+  "voice": "henri"
+ },
+ "la-cuisine.s15": {
+  "text": "Nous n'avons pas assez d'œufs.",
+  "voice": "laurent"
+ },
+ "la-cuisine.s16": {
+  "text": "Coupe les oignons, s'il te plaît !",
+  "voice": "malik"
+ },
+ "la-cuisine.s17": {
+  "text": "La recette n'est pas difficile.",
+  "voice": "lea"
+ },
+ "la-cuisine.s18": {
+  "text": "L'eau est assez chaude ?",
+  "voice": "henri"
+ },
+ "la-cuisine.aider": {
+  "text": "aider",
+  "voice": "lea"
+ },
+ "la-cuisine.montrer": {
+  "text": "montrer",
+  "voice": "laurent"
+ },
+ "la-cuisine.inviter": {
+  "text": "inviter",
+  "voice": "lea"
+ },
+ "la-cuisine.ecouter": {
+  "text": "écouter",
+  "voice": "lea"
+ },
+ "la-cuisine.le-couteau": {
+  "text": "le couteau",
+  "voice": "malik"
+ },
+ "la-cuisine.s19": {
+  "text": "Tu peux m'aider ?",
+  "voice": "laurent"
+ },
+ "la-cuisine.s20": {
+  "text": "Je te montre la recette.",
+  "voice": "lea"
+ },
+ "la-cuisine.s21": {
+  "text": "Léa nous invite samedi.",
+  "voice": "henri"
+ },
+ "la-cuisine.s22": {
+  "text": "Tu ne m'écoutes pas !",
+  "voice": "laurent"
+ },
+ "la-cuisine.s23": {
+  "text": "Attention, ce couteau est dangereux !",
+  "voice": "malik"
+ },
+ "la-cuisine.s24": {
+  "text": "Je vous attends dans la cuisine.",
+  "voice": "lea"
+ },
+ "la-cuisine.donner": {
+  "text": "donner",
+  "voice": "henri"
+ },
+ "la-cuisine.demander": {
+  "text": "demander",
+  "voice": "henri"
+ },
+ "la-cuisine.expliquer": {
+  "text": "expliquer",
+  "voice": "laurent"
+ },
+ "la-cuisine.repondre": {
+  "text": "répondre",
+  "voice": "lea"
+ },
+ "la-cuisine.le-dessert": {
+  "text": "le dessert",
+  "voice": "malik"
+ },
+ "la-cuisine.s25": {
+  "text": "Papi a faim. Je lui donne du pain.",
+  "voice": "henri"
+ },
+ "la-cuisine.s26": {
+  "text": "Léa ne comprend pas. Je lui explique la recette.",
+  "voice": "laurent"
+ },
+ "la-cuisine.s27": {
+  "text": "Les enfants attendent. Je leur donne le dessert.",
+  "voice": "malik"
+ },
+ "la-cuisine.s28": {
+  "text": "Malik ne répond pas.",
+  "voice": "lea"
+ },
+ "la-cuisine.s29": {
+  "text": "Tu lui demandes le prix ?",
+  "voice": "henri"
+ },
+ "la-cuisine.s30": {
+  "text": "On prend un dessert ?",
+  "voice": "malik"
+ },
+ "la-cuisine.le-four": {
+  "text": "le four",
+  "voice": "henri"
+ },
+ "la-cuisine.la-cuillere": {
+  "text": "la cuillère",
+  "voice": "lea"
+ },
+ "la-cuisine.la-fourchette": {
+  "text": "la fourchette",
+  "voice": "laurent"
+ },
+ "la-cuisine.le-citron": {
+  "text": "le citron",
+  "voice": "laurent"
+ },
+ "la-cuisine.melanger": {
+  "text": "mélanger",
+  "voice": "lea"
+ },
+ "la-cuisine.bruler": {
+  "text": "brûler",
+  "voice": "henri"
+ },
+ "la-cuisine.la-fumee": {
+  "text": "la fumée",
+  "voice": "malik"
+ },
+ "la-cuisine.noir": {
+  "text": "noir",
+  "voice": "malik"
+ },
+ "la-cuisine.dur": {
+  "text": "dur",
+  "voice": "lea"
+ },
+ "la-cuisine.la-poule": {
+  "text": "la poule",
+  "voice": "lea"
+ },
+ "la-cuisine.dialog-1": {
+  "text": "Salut ! Je fais une soupe. Tu m'aides ?",
+  "voice": "malik"
+ },
+ "la-cuisine.dialog-2": {
+  "text": "Oui, je t'aide.",
+  "voice": "lea"
+ },
+ "la-cuisine.dialog-3": {
+  "text": "Super ! Nous avons des carottes ?",
+  "voice": "malik"
+ },
+ "la-cuisine.dialog-4": {
+  "text": "Oui, nous en avons cinq.",
+  "voice": "lea"
+ },
+ "la-cuisine.dialog-5": {
+  "text": "Parfait. Coupe les oignons, s'il te plaît.",
+  "voice": "malik"
+ },
+ "la-cuisine.dialog-6": {
+  "text": "D'accord. Où est le couteau ?",
+  "voice": "lea"
+ },
+ "la-cuisine.dialog-7": {
+  "text": "Sur la table. Moi, je mets le sel dans la casserole.",
+  "voice": "malik"
+ },
+ "la-cuisine.dialog-8": {
+  "text": "Attention, il y a trop de sel !",
+  "voice": "lea"
+ },
+ "la-cuisine.dialog-9": {
+  "text": "Oh non ! Et Léa arrive. Qu'est-ce qu'on lui donne ?",
+  "voice": "malik"
+ },
+ "la-cuisine.dialog-10": {
+  "text": "On lui donne un grand verre d'eau !",
+  "voice": "lea"
+ },
+ "la-cuisine.dialog-11": {
+  "text": "Non, on lui donne le dessert d'abord. C'est une bonne idée !",
+  "voice": "malik"
+ },
+ "la-cuisine.story-1": {
+  "text": "À Genève, Papi veut faire une fondue.",
+  "voice": "henri"
+ },
+ "la-cuisine.story-2": {
+  "text": "Il a du fromage, mais il n'en a pas assez.",
+  "voice": "henri"
+ },
+ "la-cuisine.story-3": {
+  "text": "Léa, tu peux aller au magasin ?",
+  "voice": "henri"
+ },
+ "la-cuisine.story-4": {
+  "text": "Léa arrive avec un très grand sac.",
+  "voice": "henri"
+ },
+ "la-cuisine.story-5": {
+  "text": "J'en ai trois kilos !",
+  "voice": "lea"
+ },
+ "la-cuisine.story-6": {
+  "text": "Papi met tout le fromage dans la casserole.",
+  "voice": "henri"
+ },
+ "la-cuisine.story-7": {
+  "text": "Une heure après, ils ne peuvent pas ouvrir la bouche.",
+  "voice": "henri"
+ },
+ "la-cuisine.story-8": {
+  "text": "Le chien les regarde. Il attend le dessert.",
+  "voice": "henri"
+ },
+ "la-cuisine.listening-1": {
+  "text": "Bonjour à tous ! Aujourd'hui, nous faisons une soupe de carottes.",
+  "voice": "laurent"
+ },
+ "la-cuisine.listening-2": {
+  "text": "Vous avez des oignons ? Il en faut deux.",
+  "voice": "laurent"
+ },
+ "la-cuisine.listening-3": {
+  "text": "Mettez six carottes et un litre d'eau dans la casserole.",
+  "voice": "laurent"
+ },
+ "la-cuisine.listening-4": {
+  "text": "Attendez vingt minutes.",
+  "voice": "laurent"
+ },
+ "la-cuisine.listening-5": {
+  "text": "Goûtez la soupe ! Il y a assez de sel ?",
+  "voice": "laurent"
+ },
+ "la-cuisine.listening-6": {
+  "text": "Vos enfants n'aiment pas les carottes ?",
+  "voice": "laurent"
+ },
+ "la-cuisine.listening-7": {
+  "text": "Alors, vous pouvez leur montrer le dessert !",
+  "voice": "laurent"
+ },
+ "la-cuisine.reading-1": {
+  "text": "Dimanche, Malik a fait un gâteau au citron.",
+  "voice": "malik"
+ },
+ "la-cuisine.reading-2": {
+  "text": "Il a mélangé la farine, le sucre et trois œufs avec une cuillère.",
+  "voice": "malik"
+ },
+ "la-cuisine.reading-3": {
+  "text": "Il a mis le gâteau dans le four.",
+  "voice": "malik"
+ },
+ "la-cuisine.reading-4": {
+  "text": "Puis, il a regardé un film.",
+  "voice": "malik"
+ },
+ "la-cuisine.reading-5": {
+  "text": "Après une heure, il a vu de la fumée.",
+  "voice": "malik"
+ },
+ "la-cuisine.reading-6": {
+  "text": "Oh non ! Il a brûlé !",
+  "voice": "malik"
+ },
+ "la-cuisine.reading-7": {
+  "text": "Le gâteau est noir et très dur. Malik a cassé une fourchette.",
+  "voice": "malik"
+ },
+ "la-cuisine.reading-8": {
+  "text": "Les poules de Papi goûtent le gâteau, mais elles préfèrent le pain.",
+  "voice": "malik"
+ },
+ "la-cuisine.tell-1": {
+  "text": "J'adore la soupe de carottes de ma mère.",
+  "voice": "malik"
+ },
+ "la-cuisine.tell-2": {
+  "text": "Il faut des carottes, un oignon et du sel.",
+  "voice": "malik"
+ },
+ "la-cuisine.tell-3": {
+  "text": "Je coupe les carottes et je les mets dans la casserole.",
+  "voice": "malik"
+ },
+ "la-cuisine.tell-4": {
+  "text": "Mon frère en mange toujours trop !",
+  "voice": "malik"
+ },
+ "le-temps.le-soleil": {
+  "text": "le soleil",
+  "voice": "laurent"
+ },
+ "le-temps.le-vent": {
+  "text": "le vent",
+  "voice": "malik"
+ },
+ "le-temps.la-neige": {
+  "text": "la neige",
+  "voice": "laurent"
+ },
+ "le-temps.un-orage": {
+  "text": "un orage",
+  "voice": "laurent"
+ },
+ "le-temps.le-lac": {
+  "text": "le lac",
+  "voice": "lea"
+ },
+ "le-temps.s01": {
+  "text": "Aujourd'hui, il fait beau.",
+  "voice": "laurent"
+ },
+ "le-temps.s02": {
+  "text": "Il pleut encore !",
+  "voice": "malik"
+ },
+ "le-temps.s03": {
+  "text": "Il y a du vent sur le lac.",
+  "voice": "lea"
+ },
+ "le-temps.s04": {
+  "text": "Il fait froid et il neige.",
+  "voice": "henri"
+ },
+ "le-temps.s05": {
+  "text": "Un orage arrive !",
+  "voice": "laurent"
+ },
+ "le-temps.s06": {
+  "text": "Il y a beaucoup de neige.",
+  "voice": "malik"
+ },
+ "le-temps.un-anniversaire": {
+  "text": "un anniversaire",
+  "voice": "henri"
+ },
+ "le-temps.le-printemps": {
+  "text": "le printemps",
+  "voice": "laurent"
+ },
+ "le-temps.un-ete": {
+  "text": "un été",
+  "voice": "lea"
+ },
+ "le-temps.un-automne": {
+  "text": "un automne",
+  "voice": "malik"
+ },
+ "le-temps.un-hiver": {
+  "text": "un hiver",
+  "voice": "lea"
+ },
+ "le-temps.s07": {
+  "text": "Mon anniversaire est le trois mai.",
+  "voice": "lea"
+ },
+ "le-temps.s08": {
+  "text": "En août, il fait très chaud.",
+  "voice": "henri"
+ },
+ "le-temps.s09": {
+  "text": "J'adore le printemps.",
+  "voice": "laurent"
+ },
+ "le-temps.s10": {
+  "text": "En hiver, nous restons à la maison.",
+  "voice": "lea"
+ },
+ "le-temps.s11": {
+  "text": "L'école commence le premier septembre.",
+  "voice": "henri"
+ },
+ "le-temps.s12": {
+  "text": "Au printemps, il pleut beaucoup.",
+  "voice": "laurent"
+ },
+ "le-temps.sortir": {
+  "text": "sortir",
+  "voice": "henri"
+ },
+ "le-temps.le-manteau": {
+  "text": "le manteau",
+  "voice": "henri"
+ },
+ "le-temps.le-bonnet": {
+  "text": "le bonnet",
+  "voice": "laurent"
+ },
+ "le-temps.la-nuit": {
+  "text": "la nuit",
+  "voice": "lea"
+ },
+ "le-temps.le-parc": {
+  "text": "le parc",
+  "voice": "lea"
+ },
+ "le-temps.s13": {
+  "text": "Je sors avec le chien.",
+  "voice": "malik"
+ },
+ "le-temps.s14": {
+  "text": "Nous sortons ce soir.",
+  "voice": "lea"
+ },
+ "le-temps.s15": {
+  "text": "Il fait froid, prends ton manteau !",
+  "voice": "henri"
+ },
+ "le-temps.s16": {
+  "text": "Vous partez à quelle heure ?",
+  "voice": "laurent"
+ },
+ "le-temps.s17": {
+  "text": "La nuit, le chat dort sur mon bonnet.",
+  "voice": "malik"
+ },
+ "le-temps.s18": {
+  "text": "Léa est sortie dans le parc.",
+  "voice": "lea"
+ },
+ "le-temps.courir": {
+  "text": "courir",
+  "voice": "lea"
+ },
+ "le-temps.rire": {
+  "text": "rire",
+  "voice": "lea"
+ },
+ "le-temps.pleurer": {
+  "text": "pleurer",
+  "voice": "henri"
+ },
+ "le-temps.neiger": {
+  "text": "neiger",
+  "voice": "lea"
+ },
+ "le-temps.le-nuage": {
+  "text": "le nuage",
+  "voice": "laurent"
+ },
+ "le-temps.s19": {
+  "text": "Je suis en train de manger.",
+  "voice": "henri"
+ },
+ "le-temps.s20": {
+  "text": "Il est en train de neiger.",
+  "voice": "malik"
+ },
+ "le-temps.s21": {
+  "text": "Les enfants sont en train de courir.",
+  "voice": "lea"
+ },
+ "le-temps.s22": {
+  "text": "Pourquoi est-ce que tu pleures ?",
+  "voice": "henri"
+ },
+ "le-temps.s23": {
+  "text": "Malik est tombé dans la neige, et Léa rit.",
+  "voice": "laurent"
+ },
+ "le-temps.s24": {
+  "text": "Il y a des nuages, mais il ne pleut pas.",
+  "voice": "malik"
+ },
+ "le-temps.chaque": {
+  "text": "chaque",
+  "voice": "malik"
+ },
+ "le-temps.le-ski": {
+  "text": "le ski",
+  "voice": "malik"
+ },
+ "le-temps.la-saison": {
+  "text": "la saison",
+  "voice": "henri"
+ },
+ "le-temps.le-degre": {
+  "text": "le degré",
+  "voice": "malik"
+ },
+ "le-temps.le-ciel": {
+  "text": "le ciel",
+  "voice": "malik"
+ },
+ "le-temps.s25": {
+  "text": "Il a plu toute la nuit.",
+  "voice": "lea"
+ },
+ "le-temps.s26": {
+  "text": "Chaque hiver, nous faisons du ski.",
+  "voice": "henri"
+ },
+ "le-temps.s27": {
+  "text": "Je sors tous les jours.",
+  "voice": "laurent"
+ },
+ "le-temps.s28": {
+  "text": "L'été est ma saison préférée.",
+  "voice": "malik"
+ },
+ "le-temps.s29": {
+  "text": "Le ciel est bleu et il fait vingt degrés.",
+  "voice": "lea"
+ },
+ "le-temps.s30": {
+  "text": "Toutes les fenêtres sont fermées.",
+  "voice": "laurent"
+ },
+ "le-temps.le-brouillard": {
+  "text": "le brouillard",
+  "voice": "laurent"
+ },
+ "le-temps.la-tempete": {
+  "text": "la tempête",
+  "voice": "lea"
+ },
+ "le-temps.le-fantome": {
+  "text": "le fantôme",
+  "voice": "lea"
+ },
+ "le-temps.le-bruit": {
+  "text": "le bruit",
+  "voice": "laurent"
+ },
+ "le-temps.la-porte": {
+  "text": "la porte",
+  "voice": "laurent"
+ },
+ "le-temps.la-bougie": {
+  "text": "la bougie",
+  "voice": "henri"
+ },
+ "le-temps.trembler": {
+  "text": "trembler",
+  "voice": "malik"
+ },
+ "le-temps.le-mur": {
+  "text": "le mur",
+  "voice": "lea"
+ },
+ "le-temps.le-roi": {
+  "text": "le roi",
+  "voice": "laurent"
+ },
+ "le-temps.blanc": {
+  "text": "blanc",
+  "voice": "laurent"
+ },
+ "le-temps.dialog-1": {
+  "text": "Bonjour ! Je suis en train de préparer notre voyage. Quel temps fait-il chez vous ?",
+  "voice": "laurent"
+ },
+ "le-temps.dialog-2": {
+  "text": "Il pleut et il y a du vent.",
+  "voice": "lea"
+ },
+ "le-temps.dialog-3": {
+  "text": "Oh là là ! Demain, il va faire beau. Vous avez un manteau ?",
+  "voice": "laurent"
+ },
+ "le-temps.dialog-4": {
+  "text": "Oui, et j'ai aussi un bonnet.",
+  "voice": "lea"
+ },
+ "le-temps.dialog-5": {
+  "text": "Très bien. Nous partons à huit heures.",
+  "voice": "laurent"
+ },
+ "le-temps.dialog-6": {
+  "text": "Malik dort encore à huit heures !",
+  "voice": "lea"
+ },
+ "le-temps.dialog-7": {
+  "text": "Encore ? Chaque jour, c'est la même histoire !",
+  "voice": "laurent"
+ },
+ "le-temps.dialog-8": {
+  "text": "Oui, il est en retard tous les jours.",
+  "voice": "lea"
+ },
+ "le-temps.dialog-9": {
+  "text": "Alors, pour Malik, nous partons à sept heures et demie !",
+  "voice": "laurent"
+ },
+ "le-temps.story-1": {
+  "text": "Aujourd'hui, c'est le dix juin, et c'est l'anniversaire de Malik.",
+  "voice": "henri"
+ },
+ "le-temps.story-2": {
+  "text": "Il fait beau et tous ses copains sont au bord du lac.",
+  "voice": "henri"
+ },
+ "le-temps.story-3": {
+  "text": "Regardez, j'ai un gâteau avec treize fraises !",
+  "voice": "lea"
+ },
+ "le-temps.story-4": {
+  "text": "Mais le ciel est noir, et il y a du vent.",
+  "voice": "henri"
+ },
+ "le-temps.story-5": {
+  "text": "Vite ! Un orage arrive !",
+  "voice": "malik"
+ },
+ "le-temps.story-6": {
+  "text": "Les enfants courent avec le gâteau sous un grand parapluie.",
+  "voice": "henri"
+ },
+ "le-temps.story-7": {
+  "text": "Maintenant, ils sont tous dans la voiture de madame Laurent.",
+  "voice": "henri"
+ },
+ "le-temps.story-8": {
+  "text": "C'est mon meilleur anniversaire ! Mais qui est assis sur le gâteau ?",
+  "voice": "malik"
+ },
+ "le-temps.listening-1": {
+  "text": "Bonjour ! Voici le temps pour ce samedi dix-huit avril.",
+  "voice": "henri"
+ },
+ "le-temps.listening-2": {
+  "text": "Ce matin, il y a du soleil, mais il fait froid.",
+  "voice": "henri"
+ },
+ "le-temps.listening-3": {
+  "text": "À Genève, il fait six degrés.",
+  "voice": "henri"
+ },
+ "le-temps.listening-4": {
+  "text": "Cet après-midi, le vent arrive sur le lac.",
+  "voice": "henri"
+ },
+ "le-temps.listening-5": {
+  "text": "Ne sortez pas en bateau aujourd'hui !",
+  "voice": "henri"
+ },
+ "le-temps.listening-6": {
+  "text": "Ce soir, il va pleuvoir toute la nuit.",
+  "voice": "henri"
+ },
+ "le-temps.listening-7": {
+  "text": "Demain, il va neiger en montagne. Bonne journée !",
+  "voice": "henri"
+ },
+ "le-temps.reading-1": {
+  "text": "En novembre, la classe visite le château de Chillon.",
+  "voice": "laurent"
+ },
+ "le-temps.reading-2": {
+  "text": "Il y a du brouillard sur le lac, et une tempête arrive.",
+  "voice": "laurent"
+ },
+ "le-temps.reading-3": {
+  "text": "Madame Laurent lit l'histoire d'un vieux roi.",
+  "voice": "laurent"
+ },
+ "le-temps.reading-4": {
+  "text": "Puis, il y a un bruit derrière la porte.",
+  "voice": "laurent"
+ },
+ "le-temps.reading-5": {
+  "text": "Léa prend une bougie. Sa main tremble.",
+  "voice": "laurent"
+ },
+ "le-temps.reading-6": {
+  "text": "Elle voit un grand fantôme blanc sur le mur !",
+  "voice": "laurent"
+ },
+ "le-temps.reading-7": {
+  "text": "Au secours ! Je suis dans le rideau !",
+  "voice": "malik"
+ },
+ "le-temps.reading-8": {
+  "text": "Le fantôme s'appelle Malik.",
+  "voice": "laurent"
+ },
+ "le-temps.tell-1": {
+  "text": "Ma saison préférée est l'été.",
+  "voice": "lea"
+ },
+ "le-temps.tell-2": {
+  "text": "Il fait chaud et il y a beaucoup de soleil.",
+  "voice": "lea"
+ },
+ "le-temps.tell-3": {
+  "text": "Mon anniversaire est en juillet.",
+  "voice": "lea"
+ },
+ "le-temps.tell-4": {
+  "text": "Tous les jours, je sors avec mes copines.",
+  "voice": "lea"
+ },
+ "la-maison.se-lever": {
+  "text": "se lever",
+  "voice": "henri"
+ },
+ "la-maison.se-laver": {
+  "text": "se laver",
+  "voice": "henri"
+ },
+ "la-maison.s-habiller": {
+  "text": "s'habiller",
+  "voice": "henri"
+ },
+ "la-maison.se-coucher": {
+  "text": "se coucher",
+  "voice": "laurent"
+ },
+ "la-maison.le-reveil": {
+  "text": "le réveil",
+  "voice": "malik"
+ },
+ "la-maison.s01": {
+  "text": "Je me lève à sept heures.",
+  "voice": "laurent"
+ },
+ "la-maison.s02": {
+  "text": "Elle se couche très tard.",
+  "voice": "malik"
+ },
+ "la-maison.s03": {
+  "text": "Tu te laves avec de l'eau froide ?",
+  "voice": "lea"
+ },
+ "la-maison.s04": {
+  "text": "Nous nous habillons vite.",
+  "voice": "henri"
+ },
+ "la-maison.s05": {
+  "text": "Malik n'écoute pas son réveil.",
+  "voice": "laurent"
+ },
+ "la-maison.s06": {
+  "text": "Les enfants se lèvent.",
+  "voice": "malik"
+ },
+ "la-maison.la-cuisine": {
+  "text": "la cuisine",
+  "voice": "laurent"
+ },
+ "la-maison.la-chambre": {
+  "text": "la chambre",
+  "voice": "laurent"
+ },
+ "la-maison.le-salon": {
+  "text": "le salon",
+  "voice": "malik"
+ },
+ "la-maison.la-salle-de-bains": {
+  "text": "la salle de bains",
+  "voice": "malik"
+ },
+ "la-maison.un-escalier": {
+  "text": "un escalier",
+  "voice": "lea"
+ },
+ "la-maison.s07": {
+  "text": "La cuisine ? J'y vais.",
+  "voice": "lea"
+ },
+ "la-maison.s08": {
+  "text": "Fribourg ? Nous y allons demain.",
+  "voice": "henri"
+ },
+ "la-maison.s09": {
+  "text": "La salle de bains est à côté de ma chambre.",
+  "voice": "laurent"
+ },
+ "la-maison.s10": {
+  "text": "Mon chat est dans le salon. Il y dort.",
+  "voice": "lea"
+ },
+ "la-maison.s11": {
+  "text": "Tu veux y aller aussi ?",
+  "voice": "henri"
+ },
+ "la-maison.s12": {
+  "text": "Attention, l'escalier est dangereux !",
+  "voice": "laurent"
+ },
+ "la-maison.la-douche": {
+  "text": "la douche",
+  "voice": "lea"
+ },
+ "la-maison.ranger": {
+  "text": "ranger",
+  "voice": "malik"
+ },
+ "la-maison.la-vaisselle": {
+  "text": "la vaisselle",
+  "voice": "lea"
+ },
+ "la-maison.nettoyer": {
+  "text": "nettoyer",
+  "voice": "lea"
+ },
+ "la-maison.le-soir": {
+  "text": "le soir",
+  "voice": "malik"
+ },
+ "la-maison.s13": {
+  "text": "Range ta chambre avant de sortir !",
+  "voice": "malik"
+ },
+ "la-maison.s14": {
+  "text": "Après le dîner, je fais la vaisselle.",
+  "voice": "lea"
+ },
+ "la-maison.s15": {
+  "text": "Je prends une douche avant le petit-déjeuner.",
+  "voice": "henri"
+ },
+ "la-maison.s16": {
+  "text": "Papi nettoie la cuisine tous les jours.",
+  "voice": "laurent"
+ },
+ "la-maison.s17": {
+  "text": "Et après, qu'est-ce que tu fais ?",
+  "voice": "malik"
+ },
+ "la-maison.s18": {
+  "text": "Le soir, je lis dans mon lit.",
+  "voice": "lea"
+ },
+ "la-maison.un-appartement": {
+  "text": "un appartement",
+  "voice": "malik"
+ },
+ "la-maison.demenager": {
+  "text": "déménager",
+  "voice": "laurent"
+ },
+ "la-maison.le-quartier": {
+  "text": "le quartier",
+  "voice": "henri"
+ },
+ "la-maison.un-immeuble": {
+  "text": "un immeuble",
+  "voice": "lea"
+ },
+ "la-maison.depuis": {
+  "text": "depuis",
+  "voice": "laurent"
+ },
+ "la-maison.s19": {
+  "text": "J'habite ici depuis un an.",
+  "voice": "henri"
+ },
+ "la-maison.s20": {
+  "text": "Il pleut depuis hier.",
+  "voice": "malik"
+ },
+ "la-maison.s21": {
+  "text": "Notre appartement est petit, mais très joli.",
+  "voice": "lea"
+ },
+ "la-maison.s22": {
+  "text": "Depuis quand est-ce que tu attends ?",
+  "voice": "henri"
+ },
+ "la-maison.s23": {
+  "text": "Nous avons déménagé il y a deux mois.",
+  "voice": "laurent"
+ },
+ "la-maison.s24": {
+  "text": "J'aime mon quartier.",
+  "voice": "malik"
+ },
+ "la-maison.le-lit": {
+  "text": "le lit",
+  "voice": "henri"
+ },
+ "la-maison.la-chaise": {
+  "text": "la chaise",
+  "voice": "henri"
+ },
+ "la-maison.une-armoire": {
+  "text": "une armoire",
+  "voice": "laurent"
+ },
+ "la-maison.la-couverture": {
+  "text": "la couverture",
+  "voice": "lea"
+ },
+ "la-maison.le-coussin": {
+  "text": "le coussin",
+  "voice": "lea"
+ },
+ "la-maison.s25": {
+  "text": "Cette couverture est la mienne !",
+  "voice": "lea"
+ },
+ "la-maison.s26": {
+  "text": "Ce coussin est à toi ?",
+  "voice": "henri"
+ },
+ "la-maison.s27": {
+  "text": "Mon lit est plus grand que le tien.",
+  "voice": "laurent"
+ },
+ "la-maison.s28": {
+  "text": "L'armoire est à nous.",
+  "voice": "malik"
+ },
+ "la-maison.s29": {
+  "text": "Il y a un chat sur ma chaise.",
+  "voice": "lea"
+ },
+ "la-maison.s30": {
+  "text": "Je mets les livres dans l'armoire.",
+  "voice": "laurent"
+ },
+ "la-maison.le-grenier": {
+  "text": "le grenier",
+  "voice": "lea"
+ },
+ "la-maison.la-souris": {
+  "text": "la souris",
+  "voice": "henri"
+ },
+ "la-maison.la-valise": {
+  "text": "la valise",
+  "voice": "lea"
+ },
+ "la-maison.la-poussiere": {
+  "text": "la poussière",
+  "voice": "malik"
+ },
+ "la-maison.le-tapis": {
+  "text": "le tapis",
+  "voice": "malik"
+ },
+ "la-maison.le-miroir": {
+  "text": "le miroir",
+  "voice": "lea"
+ },
+ "la-maison.le-trou": {
+  "text": "le trou",
+  "voice": "laurent"
+ },
+ "la-maison.gratter": {
+  "text": "gratter",
+  "voice": "henri"
+ },
+ "la-maison.silencieux": {
+  "text": "silencieux",
+  "voice": "henri"
+ },
+ "la-maison.un-tiroir": {
+  "text": "un tiroir",
+  "voice": "henri"
+ },
+ "la-maison.dialog-1": {
+  "text": "Bienvenue ! Voici le salon. La cuisine est à droite.",
+  "voice": "lea"
+ },
+ "la-maison.dialog-2": {
+  "text": "Et où est la salle de bains ?",
+  "voice": "malik"
+ },
+ "la-maison.dialog-3": {
+  "text": "En haut. On y va ?",
+  "voice": "lea"
+ },
+ "la-maison.dialog-4": {
+  "text": "Oui, allons-y !",
+  "voice": "malik"
+ },
+ "la-maison.dialog-5": {
+  "text": "Et voici notre chambre. Ce lit est à moi.",
+  "voice": "lea"
+ },
+ "la-maison.dialog-6": {
+  "text": "Et le mien est où ?",
+  "voice": "malik"
+ },
+ "la-maison.dialog-7": {
+  "text": "À côté de la fenêtre. Tu te lèves à quelle heure ?",
+  "voice": "lea"
+ },
+ "la-maison.dialog-8": {
+  "text": "Je me lève tard, avant midi.",
+  "voice": "malik"
+ },
+ "la-maison.dialog-9": {
+  "text": "Oh là là ! Mon chien se lève à cinq heures, et il dort dans ton lit !",
+  "voice": "lea"
+ },
+ "la-maison.story-1": {
+  "text": "Malik se lève trop tard tous les jours.",
+  "voice": "henri"
+ },
+ "la-maison.story-2": {
+  "text": "Alors, Léa lui donne un vieux réveil.",
+  "voice": "henri"
+ },
+ "la-maison.story-3": {
+  "text": "Il est très fort. Tu ne dois pas le mettre à côté de ton lit !",
+  "voice": "lea"
+ },
+ "la-maison.story-4": {
+  "text": "Le soir, Malik met le réveil dans l'armoire.",
+  "voice": "henri"
+ },
+ "la-maison.story-5": {
+  "text": "Il se couche et il dort très bien.",
+  "voice": "henri"
+ },
+ "la-maison.story-6": {
+  "text": "À six heures, tout l'immeuble se lève.",
+  "voice": "henri"
+ },
+ "la-maison.story-7": {
+  "text": "La voisine chante, les chiens courent dans l'escalier.",
+  "voice": "henri"
+ },
+ "la-maison.story-8": {
+  "text": "Et Malik ? Il dort encore.",
+  "voice": "henri"
+ },
+ "la-maison.listening-1": {
+  "text": "Je me lève à six heures, avant le soleil.",
+  "voice": "henri"
+ },
+ "la-maison.listening-2": {
+  "text": "Je prends une douche et je m'habille.",
+  "voice": "henri"
+ },
+ "la-maison.listening-3": {
+  "text": "Après le petit-déjeuner, je vais au jardin et j'y reste jusqu'à midi.",
+  "voice": "henri"
+ },
+ "la-maison.listening-4": {
+  "text": "L'après-midi, je dors un peu dans le salon.",
+  "voice": "henri"
+ },
+ "la-maison.listening-5": {
+  "text": "Depuis un an, je fais aussi de la musique.",
+  "voice": "henri"
+ },
+ "la-maison.listening-6": {
+  "text": "Mes voisins ont déménagé.",
+  "voice": "henri"
+ },
+ "la-maison.listening-7": {
+  "text": "Et le soir, je me couche à dix heures.",
+  "voice": "henri"
+ },
+ "la-maison.reading-1": {
+  "text": "Depuis trois nuits, Léa entend un bruit dans le grenier.",
+  "voice": "laurent"
+ },
+ "la-maison.reading-2": {
+  "text": "Quelque chose gratte sous le tapis.",
+  "voice": "laurent"
+ },
+ "la-maison.reading-3": {
+  "text": "Elle y monte avant de se coucher.",
+  "voice": "laurent"
+ },
+ "la-maison.reading-4": {
+  "text": "Il y a un vieux miroir et beaucoup de poussière.",
+  "voice": "laurent"
+ },
+ "la-maison.reading-5": {
+  "text": "Maintenant, tout est silencieux.",
+  "voice": "laurent"
+ },
+ "la-maison.reading-6": {
+  "text": "Dans une valise, il y a un trou.",
+  "voice": "laurent"
+ },
+ "la-maison.reading-7": {
+  "text": "Une souris y dort sur les chaussettes de Papi.",
+  "voice": "laurent"
+ },
+ "la-maison.reading-8": {
+  "text": "Léa pose un morceau de fromage dans un tiroir. Bonne nuit, petite souris !",
+  "voice": "laurent"
+ },
+ "la-maison.tell-1": {
+  "text": "Je me lève à sept heures et je prends une douche.",
+  "voice": "malik"
+ },
+ "la-maison.tell-2": {
+  "text": "Après le petit-déjeuner, je vais à l'école à vélo.",
+  "voice": "malik"
+ },
+ "la-maison.tell-3": {
+  "text": "Le soir, je mange avec mes parents et je fais la vaisselle.",
+  "voice": "malik"
+ },
+ "la-maison.tell-4": {
+  "text": "Je me couche à dix heures.",
+  "voice": "malik"
+ },
+ "la-montagne.s-amuser": {
+  "text": "s'amuser",
+  "voice": "malik"
+ },
+ "la-montagne.se-perdre": {
+  "text": "se perdre",
+  "voice": "malik"
+ },
+ "la-montagne.se-reposer": {
+  "text": "se reposer",
+  "voice": "henri"
+ },
+ "la-montagne.la-montagne": {
+  "text": "la montagne",
+  "voice": "malik"
+ },
+ "la-montagne.le-chemin": {
+  "text": "le chemin",
+  "voice": "lea"
+ },
+ "la-montagne.s01": {
+  "text": "Léa s'est perdue.",
+  "voice": "laurent"
+ },
+ "la-montagne.s02": {
+  "text": "Nous nous sommes bien amusés.",
+  "voice": "malik"
+ },
+ "la-montagne.s03": {
+  "text": "Malik s'est levé à cinq heures.",
+  "voice": "lea"
+ },
+ "la-montagne.s04": {
+  "text": "Tu t'es reposé un peu ?",
+  "voice": "henri"
+ },
+ "la-montagne.s05": {
+  "text": "Ils se sont couchés très tard.",
+  "voice": "laurent"
+ },
+ "la-montagne.s06": {
+  "text": "Le chemin est très beau.",
+  "voice": "malik"
+ },
+ "la-montagne.haut": {
+  "text": "haut",
+  "voice": "laurent"
+ },
+ "la-montagne.le-glacier": {
+  "text": "le glacier",
+  "voice": "henri"
+ },
+ "la-montagne.la-vue": {
+  "text": "la vue",
+  "voice": "lea"
+ },
+ "la-montagne.dangereux": {
+  "text": "dangereux",
+  "voice": "malik"
+ },
+ "la-montagne.le-village": {
+  "text": "le village",
+  "voice": "laurent"
+ },
+ "la-montagne.s07": {
+  "text": "C'est la plus haute montagne du pays.",
+  "voice": "lea"
+ },
+ "la-montagne.s08": {
+  "text": "Cet hôtel est le plus cher du village.",
+  "voice": "henri"
+ },
+ "la-montagne.s09": {
+  "text": "La vue est magnifique !",
+  "voice": "laurent"
+ },
+ "la-montagne.s10": {
+  "text": "Malik est le plus rapide de la classe.",
+  "voice": "lea"
+ },
+ "la-montagne.s11": {
+  "text": "C'est le chemin le moins dangereux.",
+  "voice": "henri"
+ },
+ "la-montagne.s12": {
+  "text": "J'ai mangé la meilleure glace du monde.",
+  "voice": "laurent"
+ },
+ "la-montagne.deja": {
+  "text": "déjà",
+  "voice": "laurent"
+ },
+ "la-montagne.une-fois": {
+  "text": "une fois",
+  "voice": "laurent"
+ },
+ "la-montagne.la-cabane": {
+  "text": "la cabane",
+  "voice": "laurent"
+ },
+ "la-montagne.monter": {
+  "text": "monter",
+  "voice": "malik"
+ },
+ "la-montagne.la-vache": {
+  "text": "la vache",
+  "voice": "malik"
+ },
+ "la-montagne.s13": {
+  "text": "Tu as déjà vu un glacier ?",
+  "voice": "malik"
+ },
+ "la-montagne.s14": {
+  "text": "Nous n'avons pas encore mangé.",
+  "voice": "lea"
+ },
+ "la-montagne.s15": {
+  "text": "Je suis monté à la cabane une fois.",
+  "voice": "henri"
+ },
+ "la-montagne.s16": {
+  "text": "Papi a déjà réservé.",
+  "voice": "laurent"
+ },
+ "la-montagne.s17": {
+  "text": "Les vaches sont devant la cabane.",
+  "voice": "malik"
+ },
+ "la-montagne.s18": {
+  "text": "Elle n'a jamais fait de ski.",
+  "voice": "lea"
+ },
+ "la-montagne.le-sac-a-dos": {
+  "text": "le sac à dos",
+  "voice": "laurent"
+ },
+ "la-montagne.la-carte": {
+  "text": "la carte",
+  "voice": "malik"
+ },
+ "la-montagne.la-gourde": {
+  "text": "la gourde",
+  "voice": "lea"
+ },
+ "la-montagne.descendre": {
+  "text": "descendre",
+  "voice": "malik"
+ },
+ "la-montagne.rencontrer": {
+  "text": "rencontrer",
+  "voice": "lea"
+ },
+ "la-montagne.s19": {
+  "text": "La carte ? Malik l'a perdue.",
+  "voice": "henri"
+ },
+ "la-montagne.s20": {
+  "text": "Le sac à dos ? Je l'ai trouvé.",
+  "voice": "malik"
+ },
+ "la-montagne.s21": {
+  "text": "Où sont les photos ? Je les ai prises hier.",
+  "voice": "lea"
+ },
+ "la-montagne.s22": {
+  "text": "Nous sommes descendus à pied.",
+  "voice": "henri"
+ },
+ "la-montagne.s23": {
+  "text": "J'ai rencontré mes voisins.",
+  "voice": "laurent"
+ },
+ "la-montagne.s24": {
+  "text": "Ta gourde ? Je ne l'ai pas vue.",
+  "voice": "malik"
+ },
+ "la-montagne.rentrer": {
+  "text": "rentrer",
+  "voice": "lea"
+ },
+ "la-montagne.le-retour": {
+  "text": "le retour",
+  "voice": "henri"
+ },
+ "la-montagne.reserver": {
+  "text": "réserver",
+  "voice": "lea"
+ },
+ "la-montagne.pret": {
+  "text": "prêt",
+  "voice": "malik"
+ },
+ "la-montagne.fatigue": {
+  "text": "fatigué",
+  "voice": "henri"
+ },
+ "la-montagne.s25": {
+  "text": "Le train vient de partir.",
+  "voice": "lea"
+ },
+ "la-montagne.s26": {
+  "text": "Nous venons de rentrer.",
+  "voice": "henri"
+ },
+ "la-montagne.s27": {
+  "text": "Je viens de réserver une chambre.",
+  "voice": "laurent"
+ },
+ "la-montagne.s28": {
+  "text": "Vous êtes prêts pour le retour ?",
+  "voice": "malik"
+ },
+ "la-montagne.s29": {
+  "text": "Léa est fatiguée après la montagne.",
+  "voice": "lea"
+ },
+ "la-montagne.s30": {
+  "text": "Ils viennent de voir une vache.",
+  "voice": "laurent"
+ },
+ "la-montagne.la-marmotte": {
+  "text": "la marmotte",
+  "voice": "malik"
+ },
+ "la-montagne.siffler": {
+  "text": "siffler",
+  "voice": "henri"
+ },
+ "la-montagne.la-pierre": {
+  "text": "la pierre",
+  "voice": "malik"
+ },
+ "la-montagne.un-aigle": {
+  "text": "un aigle",
+  "voice": "laurent"
+ },
+ "la-montagne.voler": {
+  "text": "voler",
+  "voice": "laurent"
+ },
+ "la-montagne.le-pique-nique": {
+  "text": "le pique-nique",
+  "voice": "malik"
+ },
+ "la-montagne.la-botte": {
+  "text": "la botte",
+  "voice": "laurent"
+ },
+ "la-montagne.un-panneau": {
+  "text": "un panneau",
+  "voice": "laurent"
+ },
+ "la-montagne.entrer": {
+  "text": "entrer",
+  "voice": "laurent"
+ },
+ "la-montagne.affame": {
+  "text": "affamé",
+  "voice": "laurent"
+ },
+ "la-montagne.dialog-1": {
+  "text": "Enfin ! Vous venez d'arriver ?",
+  "voice": "henri"
+ },
+ "la-montagne.dialog-2": {
+  "text": "Oui, nous nous sommes perdus.",
+  "voice": "lea"
+ },
+ "la-montagne.dialog-3": {
+  "text": "Et la carte ? Je l'ai donnée à Malik !",
+  "voice": "henri"
+ },
+ "la-montagne.dialog-4": {
+  "text": "Une vache l'a mangée.",
+  "voice": "lea"
+ },
+ "la-montagne.dialog-5": {
+  "text": "Quoi ? Vous avez déjà mangé, vous aussi ?",
+  "voice": "henri"
+ },
+ "la-montagne.dialog-6": {
+  "text": "Non, pas encore.",
+  "voice": "lea"
+ },
+ "la-montagne.dialog-7": {
+  "text": "Et la vue ? Elle est belle ?",
+  "voice": "henri"
+ },
+ "la-montagne.dialog-8": {
+  "text": "C'est la plus belle vue du monde !",
+  "voice": "lea"
+ },
+ "la-montagne.dialog-9": {
+  "text": "Alors, venez ! Je viens de commander trois fondues.",
+  "voice": "henri"
+ },
+ "la-montagne.story-1": {
+  "text": "Hier, Léa et Malik sont montés à une cabane.",
+  "voice": "henri"
+ },
+ "la-montagne.story-2": {
+  "text": "Ils ont rencontré une grosse vache blanche.",
+  "voice": "henri"
+ },
+ "la-montagne.story-3": {
+  "text": "Elle est trop belle ! Je veux une photo avec elle !",
+  "voice": "malik"
+ },
+ "la-montagne.story-4": {
+  "text": "La vache s'est approchée, et elle a regardé le téléphone.",
+  "voice": "henri"
+ },
+ "la-montagne.story-5": {
+  "text": "Et elle l'a léché !",
+  "voice": "henri"
+ },
+ "la-montagne.story-6": {
+  "text": "Beurk ! Je viens de le nettoyer !",
+  "voice": "malik"
+ },
+ "la-montagne.story-7": {
+  "text": "Le soir, Léa a regardé les photos de Malik.",
+  "voice": "henri"
+ },
+ "la-montagne.story-8": {
+  "text": "Vingt photos de la langue d'une vache. C'est ton meilleur selfie !",
+  "voice": "lea"
+ },
+ "la-montagne.listening-1": {
+  "text": "Bonjour, la classe ! Je viens de rentrer à l'hôtel.",
+  "voice": "laurent"
+ },
+ "la-montagne.listening-2": {
+  "text": "Ce matin, je me suis levée à quatre heures.",
+  "voice": "laurent"
+ },
+ "la-montagne.listening-3": {
+  "text": "J'ai pris le premier train et je suis montée au glacier.",
+  "voice": "laurent"
+ },
+ "la-montagne.listening-4": {
+  "text": "J'ai vu le Cervin. C'est la plus belle montagne de Suisse !",
+  "voice": "laurent"
+ },
+ "la-montagne.listening-5": {
+  "text": "Mon bonnet ? Le vent l'a pris.",
+  "voice": "laurent"
+ },
+ "la-montagne.listening-6": {
+  "text": "Alors, j'en ai acheté un autre, avec une petite vache.",
+  "voice": "laurent"
+ },
+ "la-montagne.listening-7": {
+  "text": "Et vous ? Vous avez déjà fait vos devoirs ?",
+  "voice": "laurent"
+ },
+ "la-montagne.reading-1": {
+  "text": "Malik s'est assis sur une pierre pour le pique-nique.",
+  "voice": "laurent"
+ },
+ "la-montagne.reading-2": {
+  "text": "Il a enlevé ses bottes et il a posé son sandwich à côté.",
+  "voice": "laurent"
+ },
+ "la-montagne.reading-3": {
+  "text": "Un aigle est passé dans le ciel.",
+  "voice": "laurent"
+ },
+ "la-montagne.reading-4": {
+  "text": "Une marmotte a sifflé, et toutes sont entrées dans leurs trous.",
+  "voice": "laurent"
+ },
+ "la-montagne.reading-5": {
+  "text": "Une seule est restée. Elle a volé le sandwich !",
+  "voice": "laurent"
+ },
+ "la-montagne.reading-6": {
+  "text": "Malik a vu un panneau trop tard.",
+  "voice": "laurent"
+ },
+ "la-montagne.reading-7": {
+  "text": "Attention, marmottes affamées !",
+  "voice": "laurent"
+ },
+ "la-montagne.reading-8": {
+  "text": "Maintenant, Malik mange les bananes de Léa.",
+  "voice": "laurent"
+ },
+ "la-montagne.tell-1": {
+  "text": "L'été dernier, je suis allée en Suisse avec Papi.",
+  "voice": "lea"
+ },
+ "la-montagne.tell-2": {
+  "text": "Nous sommes montés à une cabane et nous nous sommes reposés.",
+  "voice": "lea"
+ },
+ "la-montagne.tell-3": {
+  "text": "J'ai pris cent photos, mais je les ai perdues.",
+  "voice": "lea"
+ },
+ "la-montagne.tell-4": {
+  "text": "C'est le plus beau voyage de l'année !",
+  "voice": "lea"
+ },
+ "la-sante.la-tete": {
+  "text": "la tête",
+  "voice": "laurent"
+ },
+ "la-sante.le-ventre": {
+  "text": "le ventre",
+  "voice": "lea"
+ },
+ "la-sante.la-gorge": {
+  "text": "la gorge",
+  "voice": "lea"
+ },
+ "la-sante.le-dos": {
+  "text": "le dos",
+  "voice": "lea"
+ },
+ "la-sante.la-jambe": {
+  "text": "la jambe",
+  "voice": "henri"
+ },
+ "la-sante.s01": {
+  "text": "J'ai mal à la tête.",
+  "voice": "lea"
+ },
+ "la-sante.s02": {
+  "text": "Malik a mal au ventre.",
+  "voice": "henri"
+ },
+ "la-sante.s03": {
+  "text": "Tu as mal où ?",
+  "voice": "laurent"
+ },
+ "la-sante.s04": {
+  "text": "Papi a mal aux jambes.",
+  "voice": "malik"
+ },
+ "la-sante.s05": {
+  "text": "Je me suis cassé la jambe.",
+  "voice": "lea"
+ },
+ "la-sante.s06": {
+  "text": "J'ai mal au dos depuis hier.",
+  "voice": "henri"
+ },
+ "la-sante.malade": {
+  "text": "malade",
+  "voice": "laurent"
+ },
+ "la-sante.la-fievre": {
+  "text": "la fièvre",
+  "voice": "malik"
+ },
+ "la-sante.le-medicament": {
+  "text": "le médicament",
+  "voice": "henri"
+ },
+ "la-sante.tousser": {
+  "text": "tousser",
+  "voice": "malik"
+ },
+ "la-sante.le-the": {
+  "text": "le thé",
+  "voice": "henri"
+ },
+ "la-sante.s07": {
+  "text": "Je ne suis plus malade.",
+  "voice": "laurent"
+ },
+ "la-sante.s08": {
+  "text": "Elle n'a plus de fièvre.",
+  "voice": "malik"
+ },
+ "la-sante.s09": {
+  "text": "Il ne boit que du thé.",
+  "voice": "lea"
+ },
+ "la-sante.s10": {
+  "text": "Tu tousses depuis quand ?",
+  "voice": "laurent"
+ },
+ "la-sante.s11": {
+  "text": "Ce médicament n'est pas bon !",
+  "voice": "malik"
+ },
+ "la-sante.s12": {
+  "text": "Nous n'avons que deux jours de vacances.",
+  "voice": "lea"
+ },
+ "la-sante.se-depecher": {
+  "text": "se dépêcher",
+  "voice": "malik"
+ },
+ "la-sante.respirer": {
+  "text": "respirer",
+  "voice": "laurent"
+ },
+ "la-sante.le-medecin": {
+  "text": "le médecin",
+  "voice": "malik"
+ },
+ "la-sante.un-rendez-vous": {
+  "text": "un rendez-vous",
+  "voice": "laurent"
+ },
+ "la-sante.la-pharmacie": {
+  "text": "la pharmacie",
+  "voice": "laurent"
+ },
+ "la-sante.s13": {
+  "text": "Ce médicament est bon pour toi. Prends-le !",
+  "voice": "henri"
+ },
+ "la-sante.s14": {
+  "text": "Dépêche-toi !",
+  "voice": "laurent"
+ },
+ "la-sante.s15": {
+  "text": "Respirez, s'il vous plaît.",
+  "voice": "malik"
+ },
+ "la-sante.s16": {
+  "text": "Le médecin est là. Montre-lui ta jambe !",
+  "voice": "lea"
+ },
+ "la-sante.s17": {
+  "text": "J'ai un rendez-vous à dix heures.",
+  "voice": "henri"
+ },
+ "la-sante.s18": {
+  "text": "Tu es malade ? Ne te lève pas !",
+  "voice": "laurent"
+ },
+ "la-sante.bien": {
+  "text": "bien",
+  "voice": "lea"
+ },
+ "la-sante.mieux": {
+  "text": "mieux",
+  "voice": "lea"
+ },
+ "la-sante.mal": {
+  "text": "mal",
+  "voice": "lea"
+ },
+ "la-sante.un-exercice": {
+  "text": "un exercice",
+  "voice": "lea"
+ },
+ "la-sante.sain": {
+  "text": "sain",
+  "voice": "malik"
+ },
+ "la-sante.s19": {
+  "text": "J'ai bien dormi.",
+  "voice": "malik"
+ },
+ "la-sante.s20": {
+  "text": "C'est un bon exercice.",
+  "voice": "henri"
+ },
+ "la-sante.s21": {
+  "text": "Aujourd'hui, je vais mieux.",
+  "voice": "laurent"
+ },
+ "la-sante.s22": {
+  "text": "Malik chante mal, mais il aime chanter.",
+  "voice": "malik"
+ },
+ "la-sante.s23": {
+  "text": "Les légumes sont plus sains que les frites.",
+  "voice": "lea"
+ },
+ "la-sante.s24": {
+  "text": "Cette soupe est meilleure que le médicament.",
+  "voice": "henri"
+ },
+ "la-sante.le-besoin": {
+  "text": "le besoin",
+  "voice": "lea"
+ },
+ "la-sante.une-envie": {
+  "text": "une envie",
+  "voice": "lea"
+ },
+ "la-sante.calme": {
+  "text": "calme",
+  "voice": "laurent"
+ },
+ "la-sante.le-miel": {
+  "text": "le miel",
+  "voice": "malik"
+ },
+ "la-sante.la-peur": {
+  "text": "la peur",
+  "voice": "laurent"
+ },
+ "la-sante.s25": {
+  "text": "J'ai besoin d'une pause.",
+  "voice": "laurent"
+ },
+ "la-sante.s26": {
+  "text": "Tu as envie de sortir ?",
+  "voice": "malik"
+ },
+ "la-sante.s27": {
+  "text": "Il a besoin de dormir.",
+  "voice": "lea"
+ },
+ "la-sante.s28": {
+  "text": "Je n'ai pas envie de manger.",
+  "voice": "henri"
+ },
+ "la-sante.s29": {
+  "text": "Reste calme, le médecin arrive.",
+  "voice": "laurent"
+ },
+ "la-sante.s30": {
+  "text": "Mets du miel dans ton thé !",
+  "voice": "lea"
+ },
+ "la-sante.la-vigne": {
+  "text": "la vigne",
+  "voice": "malik"
+ },
+ "la-sante.le-raisin": {
+  "text": "le raisin",
+  "voice": "laurent"
+ },
+ "la-sante.une-abeille": {
+  "text": "une abeille",
+  "voice": "malik"
+ },
+ "la-sante.piquer": {
+  "text": "piquer",
+  "voice": "laurent"
+ },
+ "la-sante.gonfler": {
+  "text": "gonfler",
+  "voice": "henri"
+ },
+ "la-sante.le-doigt": {
+  "text": "le doigt",
+  "voice": "malik"
+ },
+ "la-sante.crier": {
+  "text": "crier",
+  "voice": "malik"
+ },
+ "la-sante.le-vigneron": {
+  "text": "le vigneron",
+  "voice": "laurent"
+ },
+ "la-sante.le-pansement": {
+  "text": "le pansement",
+  "voice": "henri"
+ },
+ "la-sante.une-ombre": {
+  "text": "une ombre",
+  "voice": "laurent"
+ },
+ "la-sante.dialog-1": {
+  "text": "Bonjour ! Il est déjà dix heures. Qu'est-ce que tu as ?",
+  "voice": "henri"
+ },
+ "la-sante.dialog-2": {
+  "text": "J'ai mal à la gorge.",
+  "voice": "lea"
+ },
+ "la-sante.dialog-3": {
+  "text": "Depuis quand ?",
+  "voice": "henri"
+ },
+ "la-sante.dialog-4": {
+  "text": "Depuis trois jours, et je tousse aussi.",
+  "voice": "lea"
+ },
+ "la-sante.dialog-5": {
+  "text": "Tu as de la fièvre ?",
+  "voice": "henri"
+ },
+ "la-sante.dialog-6": {
+  "text": "Non, je n'ai plus de fièvre.",
+  "voice": "lea"
+ },
+ "la-sante.dialog-7": {
+  "text": "Très bien. Prends ce médicament, mais ne le prends pas avec du chocolat !",
+  "voice": "henri"
+ },
+ "la-sante.dialog-8": {
+  "text": "Et avec du miel ?",
+  "voice": "lea"
+ },
+ "la-sante.dialog-9": {
+  "text": "Oui, le miel est très bon. Et maintenant, repose-toi !",
+  "voice": "henri"
+ },
+ "la-sante.story-1": {
+  "text": "Lundi matin, Malik reste au lit.",
+  "voice": "henri"
+ },
+ "la-sante.story-2": {
+  "text": "J'ai mal à la tête, au ventre et aux dents !",
+  "voice": "malik"
+ },
+ "la-sante.story-3": {
+  "text": "Et je ne peux plus marcher.",
+  "voice": "malik"
+ },
+ "la-sante.story-4": {
+  "text": "Papi le regarde, et il reste très calme.",
+  "voice": "henri"
+ },
+ "la-sante.story-5": {
+  "text": "Repose-toi, mon petit. Alors, Léa va manger ta part de tarte.",
+  "voice": "henri"
+ },
+ "la-sante.story-6": {
+  "text": "Deux secondes après, Malik est dans la cuisine.",
+  "voice": "henri"
+ },
+ "la-sante.story-7": {
+  "text": "Tu n'es plus malade ?",
+  "voice": "henri"
+ },
+ "la-sante.story-8": {
+  "text": "Non, je vais beaucoup mieux !",
+  "voice": "malik"
+ },
+ "la-sante.listening-1": {
+  "text": "Bonjour, c'est madame Laurent. Je suis malade depuis samedi.",
+  "voice": "laurent"
+ },
+ "la-sante.listening-2": {
+  "text": "Je tousse toute la nuit et j'ai mal au dos.",
+  "voice": "laurent"
+ },
+ "la-sante.listening-3": {
+  "text": "Je n'ai plus de médicament, et je ne bois que du thé.",
+  "voice": "laurent"
+ },
+ "la-sante.listening-4": {
+  "text": "J'ai besoin de quelque chose pour la gorge.",
+  "voice": "laurent"
+ },
+ "la-sante.listening-5": {
+  "text": "Demain, je dois parler pendant six heures !",
+  "voice": "laurent"
+ },
+ "la-sante.listening-6": {
+  "text": "Vous fermez à quelle heure ? À sept heures ? Parfait.",
+  "voice": "laurent"
+ },
+ "la-sante.listening-7": {
+  "text": "Et vous avez aussi du chocolat ? C'est pour le moral.",
+  "voice": "laurent"
+ },
+ "la-sante.reading-1": {
+  "text": "En septembre, Papi et Léa se promènent dans les vignes de Lavaux.",
+  "voice": "lea"
+ },
+ "la-sante.reading-2": {
+  "text": "Il fait chaud, et ils cherchent un peu d'ombre.",
+  "voice": "lea"
+ },
+ "la-sante.reading-3": {
+  "text": "Papi veut goûter le raisin.",
+  "voice": "lea"
+ },
+ "la-sante.reading-4": {
+  "text": "Une abeille l'a piqué ! Papi a crié très fort.",
+  "voice": "lea"
+ },
+ "la-sante.reading-5": {
+  "text": "Son doigt a gonflé.",
+  "voice": "lea"
+ },
+ "la-sante.reading-6": {
+  "text": "Le vigneron est arrivé avec de l'eau froide et un pansement.",
+  "voice": "lea"
+ },
+ "la-sante.reading-7": {
+  "text": "Vous avez goûté mon raisin ? Alors, vous devez m'aider !",
+  "voice": "malik"
+ },
+ "la-sante.reading-8": {
+  "text": "Papi a travaillé dans les vignes jusqu'au soir.",
+  "voice": "lea"
+ },
+ "la-sante.tell-1": {
+  "text": "Bonjour, je suis malade depuis deux jours.",
+  "voice": "lea"
+ },
+ "la-sante.tell-2": {
+  "text": "J'ai mal à la gorge et je tousse beaucoup.",
+  "voice": "lea"
+ },
+ "la-sante.tell-3": {
+  "text": "Je ne mange que de la soupe.",
+  "voice": "lea"
+ },
+ "la-sante.tell-4": {
+  "text": "J'ai besoin d'un médicament, s'il vous plaît.",
+  "voice": "lea"
+ },
+ "le-travail.savoir": {
+  "text": "savoir",
+  "voice": "lea"
+ },
+ "le-travail.connaitre": {
+  "text": "connaître",
+  "voice": "malik"
+ },
+ "le-travail.la-reponse": {
+  "text": "la réponse",
+  "voice": "laurent"
+ },
+ "le-travail.un-ordinateur": {
+  "text": "un ordinateur",
+  "voice": "henri"
+ },
+ "le-travail.travailler": {
+  "text": "travailler",
+  "voice": "lea"
+ },
+ "le-travail.s01": {
+  "text": "Je ne sais pas la réponse.",
+  "voice": "lea"
+ },
+ "le-travail.s02": {
+  "text": "Tu connais ma collègue ?",
+  "voice": "henri"
+ },
+ "le-travail.s03": {
+  "text": "Elle sait parler trois langues.",
+  "voice": "laurent"
+ },
+ "le-travail.s04": {
+  "text": "Nous connaissons bien cette ville.",
+  "voice": "malik"
+ },
+ "le-travail.s05": {
+  "text": "Mon ordinateur ne marche plus.",
+  "voice": "lea"
+ },
+ "le-travail.s06": {
+  "text": "Mon père travaille le samedi.",
+  "voice": "henri"
+ },
+ "le-travail.dire": {
+  "text": "dire",
+  "voice": "lea"
+ },
+ "le-travail.ecrire": {
+  "text": "écrire",
+  "voice": "lea"
+ },
+ "le-travail.le-journal": {
+  "text": "le journal",
+  "voice": "malik"
+ },
+ "le-travail.le-mot": {
+  "text": "le mot",
+  "voice": "laurent"
+ },
+ "le-travail.une-erreur": {
+  "text": "une erreur",
+  "voice": "laurent"
+ },
+ "le-travail.s07": {
+  "text": "J'écris un message à ma collègue.",
+  "voice": "laurent"
+ },
+ "le-travail.s08": {
+  "text": "Nous écrivons un mot au tableau.",
+  "voice": "malik"
+ },
+ "le-travail.s09": {
+  "text": "Papi lit le journal tous les matins.",
+  "voice": "lea"
+ },
+ "le-travail.s10": {
+  "text": "Qu'est-ce que vous dites ?",
+  "voice": "laurent"
+ },
+ "le-travail.s11": {
+  "text": "Il y a une erreur dans ce mot.",
+  "voice": "malik"
+ },
+ "le-travail.s12": {
+  "text": "Elle m'a écrit une lettre.",
+  "voice": "lea"
+ },
+ "le-travail.le-collegue": {
+  "text": "le collègue",
+  "voice": "laurent"
+ },
+ "le-travail.le-bureau": {
+  "text": "le bureau",
+  "voice": "laurent"
+ },
+ "le-travail.gagner": {
+  "text": "gagner",
+  "voice": "laurent"
+ },
+ "le-travail.le-client": {
+  "text": "le client",
+  "voice": "malik"
+ },
+ "le-travail.une-equipe": {
+  "text": "une équipe",
+  "voice": "laurent"
+ },
+ "le-travail.s13": {
+  "text": "J'ai un collègue qui rit tout le temps.",
+  "voice": "henri"
+ },
+ "le-travail.s14": {
+  "text": "C'est un travail que j'aime.",
+  "voice": "laurent"
+ },
+ "le-travail.s15": {
+  "text": "La cliente qui est au téléphone parle vite.",
+  "voice": "malik"
+ },
+ "le-travail.s16": {
+  "text": "Notre équipe a gagné !",
+  "voice": "lea"
+ },
+ "le-travail.s17": {
+  "text": "Où est la lettre que tu as écrite ?",
+  "voice": "henri"
+ },
+ "le-travail.s18": {
+  "text": "Mon bureau est à côté de la fenêtre.",
+  "voice": "laurent"
+ },
+ "le-travail.parce-que": {
+  "text": "parce que",
+  "voice": "malik"
+ },
+ "le-travail.donc": {
+  "text": "donc",
+  "voice": "lea"
+ },
+ "le-travail.la-reunion": {
+  "text": "la réunion",
+  "voice": "lea"
+ },
+ "le-travail.occupe": {
+  "text": "occupé",
+  "voice": "malik"
+ },
+ "le-travail.en-retard": {
+  "text": "en retard",
+  "voice": "laurent"
+ },
+ "le-travail.s19": {
+  "text": "Je suis en retard parce que le bus n'est pas venu.",
+  "voice": "malik"
+ },
+ "le-travail.s20": {
+  "text": "Elle est malade, donc elle reste à la maison.",
+  "voice": "henri"
+ },
+ "le-travail.s21": {
+  "text": "La réunion commence à neuf heures.",
+  "voice": "laurent"
+ },
+ "le-travail.s22": {
+  "text": "Je t'aide parce que tu es occupé.",
+  "voice": "malik"
+ },
+ "le-travail.s23": {
+  "text": "Il est tard, mais Léa travaille encore.",
+  "voice": "lea"
+ },
+ "le-travail.s24": {
+  "text": "Pourquoi est-ce que vous êtes en retard ?",
+  "voice": "henri"
+ },
+ "le-travail.le-metier": {
+  "text": "le métier",
+  "voice": "laurent"
+ },
+ "le-travail.le-cuisinier": {
+  "text": "le cuisinier",
+  "voice": "henri"
+ },
+ "le-travail.une-infirmiere": {
+  "text": "une infirmière",
+  "voice": "malik"
+ },
+ "le-travail.un-acteur": {
+  "text": "un acteur",
+  "voice": "lea"
+ },
+ "le-travail.le-facteur": {
+  "text": "le facteur",
+  "voice": "laurent"
+ },
+ "le-travail.s25": {
+  "text": "Son frère est cuisinier.",
+  "voice": "laurent"
+ },
+ "le-travail.s26": {
+  "text": "Tu fais quel métier ?",
+  "voice": "malik"
+ },
+ "le-travail.s27": {
+  "text": "C'est un très bon acteur.",
+  "voice": "lea"
+ },
+ "le-travail.s28": {
+  "text": "Ma mère est infirmière.",
+  "voice": "henri"
+ },
+ "le-travail.s29": {
+  "text": "Le facteur qui vient chez nous a peur du chien.",
+  "voice": "laurent"
+ },
+ "le-travail.s30": {
+  "text": "C'est le métier que je préfère.",
+  "voice": "lea"
+ },
+ "le-travail.le-pompier": {
+  "text": "le pompier",
+  "voice": "lea"
+ },
+ "le-travail.un-incendie": {
+  "text": "un incendie",
+  "voice": "henri"
+ },
+ "le-travail.une-echelle": {
+  "text": "une échelle",
+  "voice": "henri"
+ },
+ "le-travail.le-stage": {
+  "text": "le stage",
+  "voice": "laurent"
+ },
+ "le-travail.le-casque": {
+  "text": "le casque",
+  "voice": "lea"
+ },
+ "le-travail.le-camion": {
+  "text": "le camion",
+  "voice": "henri"
+ },
+ "le-travail.la-sirene": {
+  "text": "la sirène",
+  "voice": "lea"
+ },
+ "le-travail.sauver": {
+  "text": "sauver",
+  "voice": "lea"
+ },
+ "le-travail.le-toit": {
+  "text": "le toit",
+  "voice": "laurent"
+ },
+ "le-travail.courageux": {
+  "text": "courageux",
+  "voice": "henri"
+ },
+ "le-travail.dialog-1": {
+  "text": "Bonjour ! Vous êtes en retard aujourd'hui.",
+  "voice": "laurent"
+ },
+ "le-travail.dialog-2": {
+  "text": "Oui, parce que le bus n'est pas venu.",
+  "voice": "lea"
+ },
+ "le-travail.dialog-3": {
+  "text": "Ce n'est pas grave. Vous connaissez monsieur Favre ?",
+  "voice": "laurent"
+ },
+ "le-travail.dialog-4": {
+  "text": "Non, je ne le connais pas.",
+  "voice": "lea"
+ },
+ "le-travail.dialog-5": {
+  "text": "C'est le facteur qui vient tous les matins. Il adore parler.",
+  "voice": "laurent"
+ },
+ "le-travail.dialog-6": {
+  "text": "D'accord. Qu'est-ce que je dois faire ?",
+  "voice": "lea"
+ },
+ "le-travail.dialog-7": {
+  "text": "Écrivez un message aux parents, s'il vous plaît. Sans erreur !",
+  "voice": "laurent"
+ },
+ "le-travail.dialog-8": {
+  "text": "Voici le message que j'ai écrit.",
+  "voice": "lea"
+ },
+ "le-travail.dialog-9": {
+  "text": "Très bien ! Mais je m'appelle Laurent, pas Croissant.",
+  "voice": "laurent"
+ },
+ "le-travail.story-1": {
+  "text": "Papi connaît tous les gens de son village.",
+  "voice": "henri"
+ },
+ "le-travail.story-2": {
+  "text": "Un nouveau facteur arrive. Il a peur du chien, donc il reste devant la porte du jardin.",
+  "voice": "henri"
+ },
+ "le-travail.story-3": {
+  "text": "J'ai une lettre qui est pour vous !",
+  "voice": "malik"
+ },
+ "le-travail.story-4": {
+  "text": "Il est très gentil ! Donnez-lui la lettre !",
+  "voice": "henri"
+ },
+ "le-travail.story-5": {
+  "text": "Le chien prend la lettre et il la donne à Papi.",
+  "voice": "henri"
+ },
+ "le-travail.story-6": {
+  "text": "Maintenant, le chien va au bureau de poste tous les matins.",
+  "voice": "henri"
+ },
+ "le-travail.story-7": {
+  "text": "C'est lui qui travaille, et c'est moi qui lis le journal !",
+  "voice": "malik"
+ },
+ "le-travail.listening-1": {
+  "text": "Bonjour ! Je m'appelle Nadia et je suis infirmière.",
+  "voice": "laurent"
+ },
+ "le-travail.listening-2": {
+  "text": "Je travaille à Fribourg, dans une équipe de douze personnes.",
+  "voice": "laurent"
+ },
+ "le-travail.listening-3": {
+  "text": "Je connais tous les médecins qui travaillent avec moi.",
+  "voice": "laurent"
+ },
+ "le-travail.listening-4": {
+  "text": "Je travaille souvent la nuit, donc je dors le jour.",
+  "voice": "laurent"
+ },
+ "le-travail.listening-5": {
+  "text": "C'est difficile parce que mes voisins font beaucoup de bruit.",
+  "voice": "laurent"
+ },
+ "le-travail.listening-6": {
+  "text": "Mais c'est un métier que j'adore.",
+  "voice": "laurent"
+ },
+ "le-travail.listening-7": {
+  "text": "Hier, un enfant m'a donné un dessin. C'est mon plus beau cadeau !",
+  "voice": "laurent"
+ },
+ "le-travail.reading-1": {
+  "text": "Malik fait un stage chez les pompiers de Fribourg.",
+  "voice": "lea"
+ },
+ "le-travail.reading-2": {
+  "text": "Il porte un casque qui est trop grand.",
+  "voice": "lea"
+ },
+ "le-travail.reading-3": {
+  "text": "Tout à coup, la sirène sonne et le camion part.",
+  "voice": "lea"
+ },
+ "le-travail.reading-4": {
+  "text": "Ce n'est pas un incendie. Un chat est sur un toit et il ne peut plus descendre.",
+  "voice": "lea"
+ },
+ "le-travail.reading-5": {
+  "text": "Malik, tu es courageux ? Monte !",
+  "voice": "henri"
+ },
+ "le-travail.reading-6": {
+  "text": "Malik monte à l'échelle, et le chat le regarde.",
+  "voice": "lea"
+ },
+ "le-travail.reading-7": {
+  "text": "Puis, le chat descend tout seul.",
+  "voice": "lea"
+ },
+ "le-travail.reading-8": {
+  "text": "Maintenant, les pompiers doivent sauver Malik !",
+  "voice": "lea"
+ },
+ "le-travail.tell-1": {
+  "text": "Je suis professeure dans une grande école.",
+  "voice": "laurent"
+ },
+ "le-travail.tell-2": {
+  "text": "J'ai un collègue qui raconte de bonnes histoires.",
+  "voice": "laurent"
+ },
+ "le-travail.tell-3": {
+  "text": "J'aime mon métier parce que les élèves sont drôles.",
+  "voice": "laurent"
+ },
+ "le-travail.tell-4": {
+  "text": "Le soir, je lis leurs devoirs, donc je me couche tard.",
+  "voice": "laurent"
+ },
  "exam-1.listening-1": {
   "text": "Salut, c'est Léa ! Samedi, je vais faire une fête.",
   "voice": "lea"
@@ -2473,6 +4901,66 @@
  },
  "exam-2.speaking-3": {
   "text": "D'accord, je le prends. Merci et au revoir !",
+  "voice": "malik"
+ },
+ "exam-3.listening-1": {
+  "text": "Bonjour, c'est Henri ! Je viens de rentrer de la montagne.",
+  "voice": "henri"
+ },
+ "exam-3.listening-2": {
+  "text": "Je me suis levé à cinq heures, et je suis monté au plus haut glacier du pays.",
+  "voice": "henri"
+ },
+ "exam-3.listening-3": {
+  "text": "En haut, il y a une cabane. J'y ai mangé une soupe trop salée.",
+  "voice": "henri"
+ },
+ "exam-3.listening-4": {
+  "text": "J'ai rencontré une dame qui travaille à la pharmacie de mon village.",
+  "voice": "henri"
+ },
+ "exam-3.listening-5": {
+  "text": "Mon sac à dos ? Je l'ai oublié là-haut, avec mes clés !",
+  "voice": "henri"
+ },
+ "exam-3.listening-6": {
+  "text": "Maintenant, j'ai mal aux jambes et je suis devant ma porte.",
+  "voice": "henri"
+ },
+ "exam-3.listening-7": {
+  "text": "Il pleut, et j'ai besoin d'un thé. Tu es chez toi ?",
+  "voice": "henri"
+ },
+ "exam-3.writing-1": {
+  "text": "En juillet, je suis allée en Suisse avec mes parents.",
+  "voice": "lea"
+ },
+ "exam-3.writing-2": {
+  "text": "Nous avons dormi dans une cabane qui n'a pas de douche.",
+  "voice": "lea"
+ },
+ "exam-3.writing-3": {
+  "text": "Je me suis levée très tôt et j'ai vu les plus belles montagnes du pays.",
+  "voice": "lea"
+ },
+ "exam-3.writing-4": {
+  "text": "Mon père n'est pas venu parce qu'il a eu mal au dos.",
+  "voice": "lea"
+ },
+ "exam-3.writing-5": {
+  "text": "Il est resté au village et il a mangé trois fondues.",
+  "voice": "lea"
+ },
+ "exam-3.speaking-1": {
+  "text": "Bonjour, c'est Malik. Je ne peux pas venir aujourd'hui.",
+  "voice": "malik"
+ },
+ "exam-3.speaking-2": {
+  "text": "J'ai mal à la gorge et je tousse depuis hier soir.",
+  "voice": "malik"
+ },
+ "exam-3.speaking-3": {
+  "text": "J'ai besoin de dormir, donc je reste au lit.",
   "voice": "malik"
  },
  "figure.lea": {
