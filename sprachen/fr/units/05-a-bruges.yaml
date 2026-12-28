@@ -5,7 +5,7 @@ stage: 2
 picture:
   fr: "Les canaux de Bruges"
   de: "Die Kanäle von Brügge"
-  about: "Brügge war im Mittelalter eine der reichsten Handelsstädte Europas. Dann versandete der Zugang zum Meer, und die Schiffe blieben aus. Weil danach kaum noch neu gebaut wurde, sieht die Altstadt bis heute so alt aus."
+  about: "Brügge war im Mittelalter eine der reichsten Handelsstädte Europas. Dann versandete der Zugang zum Meer, und die Schiffe blieben aus. Viele der alten Häuser stehen bis heute."
 lessons:
   - rule:
       id: passe-compose

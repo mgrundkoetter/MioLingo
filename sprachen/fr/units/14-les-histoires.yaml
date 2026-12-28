@@ -5,7 +5,7 @@ stage: 4
 picture:
   fr: "Le vieux port de Montréal"
   de: "Der alte Hafen von Montréal"
-  about: "Montréal ist die größte Stadt Nordamerikas, in der die meisten Menschen Französisch sprechen. Am alten Hafen kamen früher Schiffe mit Pelzen und Getreide an. Heute fährt man hier Riesenrad und im Winter Schlittschuh."
+  about: "Montréal ist die größte französischsprachige Stadt Nordamerikas. Am alten Hafen kamen früher Schiffe mit Pelzen und Getreide an. Heute fährt man hier Riesenrad und im Winter Schlittschuh."
 lessons:
   - rule:
       id: imparfait-passe-compose

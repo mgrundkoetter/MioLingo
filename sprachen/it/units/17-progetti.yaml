@@ -5,7 +5,7 @@ stage: 4
 picture:
   it: "Lo Stivale"
   de: "Italien, der Stiefel"
-  about: "Italien sieht auf der Karte aus wie ein Stiefel, der gegen Sizilien tritt. Von Norden nach Süden sind es rund 1.200 Kilometer. Mitten darin liegen zwei eigene Staaten, San Marino und der Vatikan."
+  about: "Italien sieht auf der Karte aus wie ein Stiefel, der gegen Sizilien tritt. Von den Alpen bis zur Südspitze Siziliens sind es rund 1.200 Kilometer. Mitten darin liegen zwei eigene Staaten, San Marino und der Vatikan."
 
 lessons:
   - rule:

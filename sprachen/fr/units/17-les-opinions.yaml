@@ -5,7 +5,7 @@ stage: 4
 picture:
   fr: "Le lac Moraine"
   de: "Der Moraine Lake in den Rocky Mountains"
-  about: "Der See ist so türkis, weil Gletscher Gestein zu feinem Mehl zerreiben, das im Wasser schwebt. Zehn Gipfel stehen um ihn herum. Sie waren früher auf dem kanadischen 20-Dollar-Schein zu sehen."
+  about: "Der See ist so türkis, weil Gletscher Gestein zu feinem Mehl zerreiben, das im Wasser schwebt. Zehn Gipfel ragen über dem Tal auf. Dieser Blick war früher auf dem kanadischen 20-Dollar-Schein zu sehen."
 lessons:
   - rule:
       id: je-trouve-que
