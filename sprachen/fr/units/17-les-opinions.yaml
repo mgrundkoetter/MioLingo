@@ -1,0 +1,312 @@
+id: les-opinions
+title: Meinungen
+subtitle: "Sagen, was du denkst, zustimmen und widersprechen"
+stage: 4
+picture: { fr: "Le lac Moraine", de: "Der Moraine Lake in den Rocky Mountains" }
+lessons:
+  - rule:
+      id: je-trouve-que
+      title: "Ich finde, dass …: je trouve que"
+      text:
+        - "Deine Meinung leitest du mit *je trouve que* (ich finde, dass) oder *je pense que* (ich denke, dass) ein."
+        - "Danach kommt ein ganz normaler Satz. *Que* darf nie fehlen, auch wenn das „dass“ im Deutschen oft wegfällt."
+      examples:
+        - { fr: "Je pense qu'il a raison.", de: "Ich denke, er hat recht." }
+        - { fr: "À mon avis, c'est trop cher.", de: "Meiner Meinung nach ist das zu teuer." }
+        - { fr: "Je suis d'accord avec toi.", de: "Ich bin deiner Meinung." }
+      note: "Recht und unrecht „hat“ man auch hier: *avoir raison*, *avoir tort*. Einverstanden „ist“ man: *être d'accord*."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Was steht zwischen „ich finde“ und der Meinung?"
+      options:
+        - "Immer „que“"
+        - "Nur ein Komma"
+        - "Gar nichts"
+    words:
+      - { id: penser, fr: "penser", de: "denken" }
+      - { id: un-avis, fr: "un avis", de: "eine Meinung" }
+      - { id: avoir-raison, fr: "avoir raison", de: "recht haben" }
+      - { id: avoir-tort, fr: "avoir tort", de: "unrecht haben" }
+      - { id: etre-d-accord, fr: "être d'accord", de: "einverstanden sein" }
+    sentences:
+      - { id: s01, fr: "Je trouve que ce lac est magnifique.", de: "Ich finde, dass dieser See herrlich ist.", alt: [ "Je trouve ce lac magnifique.", "Moi, je trouve que ce lac est magnifique." ], gap: [ "que", "qui", "dont" ], why: "Nach *je trouve* folgt *que* und ein ganzer Satz.", rule: je-trouve-que }
+      - { id: s02, fr: "À mon avis, tu as tort.", de: "Meiner Meinung nach hast du unrecht.", alt: [ "Tu as tort, à mon avis." ], gap: [ "as", "es", "a" ], why: "„Unrecht haben“ heißt *avoir tort*. Zu *tu* gehört *as*.", rule: avoir }
+      - { id: s03, fr: "Je pense que Léa a raison.", de: "Ich denke, dass Léa recht hat.", alt: [ "Moi, je pense que Léa a raison." ], gap: [ "a", "est", "as" ], why: "„Recht haben“ heißt *avoir raison*.", rule: je-trouve-que }
+      - { id: s04, fr: "Je ne suis pas d'accord avec vous.", de: "Ich bin nicht Ihrer Meinung.", alt: [ "Je suis pas d'accord avec vous." ], gap: [ "suis", "ai", "vais" ], why: "„Einverstanden sein“ geht mit *être*.", rule: etre }
+      - { id: s05, fr: "Qu'est-ce que tu en penses ?", de: "Was hältst du davon?", alt: [ "Tu en penses quoi ?", "Qu'en penses-tu ?" ], gap: [ "en", "y", "le" ], why: "„Davon“ heißt *en*.", rule: en }
+      - { id: s06, fr: "Malik pense qu'il fait trop froid.", de: "Malik denkt, dass es zu kalt ist.", alt: [ "Malik pense que c'est trop froid." ], gap: [ "qu'il", "que il", "qui" ], why: "Vor *il* wird *que* zu *qu'*.", rule: je-trouve-que }
+  - rule:
+      id: il-dit-que
+      title: "Er sagt, dass … und sie fragt, ob …"
+      text:
+        - "Was jemand sagt, gibst du mit *il dit que* weiter: *Il dit qu'il est malade.*"
+        - "Bei Fragen steht *si* (ob): *Elle demande si tu viens.* Fragewörter bleiben: *Elle demande où tu habites.*"
+      examples:
+        - { fr: "Papi dit que le lac est froid.", de: "Papi sagt, dass der See kalt ist." }
+        - { fr: "Elle demande si nous avons faim.", de: "Sie fragt, ob wir Hunger haben." }
+        - { fr: "Je ne sais pas si c'est vrai.", de: "Ich weiß nicht, ob das wahr ist." }
+      note: "Denk an die Person: Aus *Je suis fatigué* wird *Il dit qu'il est fatigué*."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Einmal sagt jemand etwas, einmal fragt jemand. Was steht bei der Frage?"
+      options:
+        - "„si“"
+        - "„que“"
+        - "„est-ce que“"
+    words:
+      - { id: annoncer, fr: "annoncer", de: "ankündigen, mitteilen" }
+      - { id: la-verite, fr: "la vérité", de: "die Wahrheit" }
+      - { id: promettre, fr: "promettre", de: "versprechen" }
+      - { id: la-rumeur, fr: "la rumeur", de: "das Gerücht" }
+      - { id: mentir, fr: "mentir", de: "lügen" }
+    sentences:
+      - { id: s07, fr: "Il dit que la route est fermée.", de: "Er sagt, dass die Straße gesperrt ist.", gap: [ "que", "si", "qui" ], why: "Er sagt etwas, also *que*.", rule: il-dit-que }
+      - { id: s08, fr: "Elle demande si tu as froid.", de: "Sie fragt, ob dir kalt ist.", gap: [ "si", "que", "quand" ], why: "„Ob“ heißt *si*.", rule: il-dit-que }
+      - { id: s09, fr: "Je te promets que c'est la vérité.", de: "Ich verspreche dir, dass das die Wahrheit ist.", gap: [ "te", "toi", "à toi" ], why: "„Dir“ steht vor dem Verb und heißt *te*.", rule: me-te-nous }
+      - { id: s10, fr: "Je ne sais pas si c'est une rumeur.", de: "Ich weiß nicht, ob das ein Gerücht ist.", alt: [ "Je sais pas si c'est une rumeur." ], gap: [ "si", "que", "ou" ], why: "„Ob“ heißt *si*.", rule: il-dit-que }
+      - { id: s11, fr: "Léa pense que Malik ment.", de: "Léa denkt, dass Malik lügt.", gap: [ "ment", "mens", "mentir" ], why: "Malik ist ein *il*. *Mentir* geht wie *sortir*: *il ment*.", rule: sortir-partir }
+      - { id: s12, fr: "Ils ont annoncé de la neige.", de: "Sie haben Schnee angekündigt.", alt: [ "Elles ont annoncé de la neige.", "On a annoncé de la neige." ], gap: [ "annoncé", "annoncer", "annoncent" ], why: "Nach *ont* steht das Partizip auf -é.", rule: passe-compose }
+  - rule:
+      id: il-faut-que
+      title: "Du musst: il faut que tu manges"
+      text:
+        - "Nach *il faut que* (es ist nötig, dass) steht eine besondere Form, der *subjonctif*. Bei vielen Verben klingt er wie die Gegenwart."
+        - "Nimm die Form mit *ils*, streich *-ent* und häng *-e, -es, -e, -ions, -iez, -ent* an: *ils finissent*, *que je finisse*."
+      examples:
+        - { fr: "Il faut que tu partes.", de: "Du musst losgehen." }
+        - { fr: "Il faut que je prenne le bus.", de: "Ich muss den Bus nehmen." }
+        - { fr: "Il faut que nous parlions.", de: "Wir müssen reden." }
+        - { fr: "Il faut que vous mettiez un manteau.", de: "Ihr müsst einen Mantel anziehen." }
+      note: "Ohne Person geht es mit der Grundform: *Il faut partir*, man muss losgehen."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Du kennst „nous trions“ und „tu finis“. Was ist nach „il faut que“ anders?"
+      options:
+        - "Die Form des Verbs"
+        - "Die Person fehlt."
+        - "Das Verb steht am Ende."
+    words:
+      - { id: proteger, fr: "protéger", de: "schützen" }
+      - { id: les-dechets, fr: "les déchets", de: "der Müll" }
+      - { id: trier, fr: "trier", de: "sortieren, trennen" }
+      - { id: un-animal, fr: "un animal", de: "ein Tier" }
+      - { id: une-regle, fr: "une règle", de: "eine Regel" }
+    sentences:
+      - { id: s13, fr: "Il faut que tu finisses ton repas.", de: "Du musst dein Essen aufessen.", alt: [ "Tu dois finir ton repas." ], gap: [ "finisses", "finis", "finir" ], why: "Nach *il faut que* steht der *subjonctif*: *que tu finisses*.", rule: il-faut-que }
+      - { id: s14, fr: "Il faut que nous triions les déchets.", de: "Wir müssen den Müll trennen.", alt: [ "Il faut trier les déchets.", "Il faut qu'on trie les déchets.", "Nous devons trier les déchets.", "On doit trier les déchets." ] }
+      - { id: s15, fr: "Il faut protéger les animaux.", de: "Man muss die Tiere schützen.", alt: [ "On doit protéger les animaux." ], gap: [ "protéger", "protège", "protégé" ], why: "Ohne *que* steht nach *il faut* die Grundform.", rule: il-faut-que }
+      - { id: s16, fr: "Il faut que je parte maintenant.", de: "Ich muss jetzt losgehen.", alt: [ "Je dois partir maintenant.", "Maintenant, il faut que je parte." ], gap: [ "parte", "pars", "partir" ], why: "Nach *il faut que* steht der *subjonctif*: *que je parte*.", rule: il-faut-que }
+      - { id: s17, fr: "Vous connaissez la règle ?", de: "Kennt ihr die Regel?", alt: [ "Est-ce que vous connaissez la règle ?", "Connaissez-vous la règle ?" ], gap: [ "connaissez", "savez", "connaît" ], why: "Eine Regel „kennt“ man: *connaître*. Zu *vous* gehört *connaissez*.", rule: savoir-connaitre }
+      - { id: s18, fr: "Il ne faut pas donner de pain aux oiseaux.", de: "Man darf den Vögeln kein Brot geben.", alt: [ "Il faut pas donner de pain aux oiseaux." ], gap: [ "de", "du", "le" ], why: "Nach der Verneinung bleibt nur *de*.", rule: ne-pas }
+  - rule:
+      id: subjonctif-unregelmaessig
+      title: "Sois, aies, ailles, fasses"
+      text:
+        - "Vier wichtige Verben haben im *subjonctif* eigene Formen: *être* (*que je sois*), *avoir* (*que j'aie*), *aller* (*que j'aille*), *faire* (*que je fasse*)."
+        - "Den *subjonctif* brauchst du auch, wenn du etwas bewertest: *C'est dommage que tu sois malade.*"
+      examples:
+        - { fr: "que tu sois, qu'il soit, que nous soyons", de: "dass du bist, dass er ist, dass wir sind" }
+        - { fr: "que tu aies, qu'il ait, que nous ayons", de: "dass du hast, dass er hat, dass wir haben" }
+        - { fr: "que tu ailles, que nous allions", de: "dass du gehst, dass wir gehen" }
+        - { fr: "que tu fasses, que nous fassions", de: "dass du machst, dass wir machen" }
+      note: "Nach *je pense que* und *je trouve que* steht kein *subjonctif*: *Je pense qu'il est là.*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Zu welchen Verben gehören „soit“ und „fassions“?"
+      options:
+        - "„Être“ und „faire“"
+        - "„Savoir“ und „finir“"
+        - "„Avoir“ und „aller“"
+    words:
+      - { id: important, fr: "important", de: "wichtig" }
+      - { id: necessaire, fr: "nécessaire", de: "nötig" }
+      - { id: possible, fr: "possible", de: "möglich" }
+      - { id: dommage, fr: "dommage", de: "schade" }
+      - { id: une-energie, fr: "une énergie", de: "eine Energie" }
+    sentences:
+      - { id: s19, fr: "C'est dommage qu'il soit malade.", de: "Schade, dass er krank ist.", alt: [ "Dommage qu'il soit malade.", "Il est dommage qu'il soit malade." ], gap: [ "soit", "est", "sera" ], why: "*C'est dommage que* bewertet etwas, danach steht der *subjonctif*.", rule: subjonctif-unregelmaessig }
+      - { id: s20, fr: "Il est important que nous fassions attention.", de: "Es ist wichtig, dass wir aufpassen.", alt: [ "C'est important que nous fassions attention.", "C'est important qu'on fasse attention.", "Il est important qu'on fasse attention." ], gap: [ "fassions", "faisons", "ferons" ], why: "Nach *il est important que* steht der *subjonctif*: *que nous fassions*.", rule: subjonctif-unregelmaessig }
+      - { id: s21, fr: "Il faut que tu ailles chez le médecin.", de: "Du musst zum Arzt gehen.", alt: [ "Tu dois aller chez le médecin." ], gap: [ "ailles", "vas", "iras" ], why: "Der *subjonctif* von *aller* heißt *que tu ailles*.", rule: subjonctif-unregelmaessig }
+      - { id: s22, fr: "Il est possible qu'elle ait raison.", de: "Es ist möglich, dass sie recht hat.", alt: [ "C'est possible qu'elle ait raison." ], gap: [ "ait", "a", "soit" ], why: "„Recht haben“ geht mit *avoir*, im *subjonctif* *qu'elle ait*.", rule: subjonctif-unregelmaessig }
+      - { id: s23, fr: "Ce n'est pas nécessaire.", de: "Das ist nicht nötig.", alt: [ "C'est pas nécessaire.", "Il n'est pas nécessaire." ] }
+      - { id: s24, fr: "Je n'ai plus d'énergie.", de: "Ich habe keine Energie mehr.", alt: [ "J'ai plus d'énergie." ], gap: [ "plus", "pas", "rien" ], why: "„Nicht mehr“ heißt *ne … plus*.", rule: ne-plus-que }
+  - rule:
+      id: moi-aussi
+      title: "Ich auch, ich auch nicht"
+      text:
+        - "Auf einen Satz ohne Verneinung antwortest du *moi aussi* (ich auch). Bist du anderer Meinung, sagst du *moi non* oder *pas moi*."
+        - "Auf einen verneinten Satz antwortest du *moi non plus* (ich auch nicht). Bei anderer Meinung sagst du *moi si* (ich schon)."
+      examples:
+        - { fr: "J'aime les chats. Moi aussi !", de: "Ich mag Katzen. Ich auch!" }
+        - { fr: "Je n'aime pas l'hiver. Moi non plus.", de: "Ich mag den Winter nicht. Ich auch nicht." }
+        - { fr: "Je n'ai pas froid. Moi si !", de: "Mir ist nicht kalt. Mir schon!" }
+        - { fr: "Lui aussi, elle non plus", de: "er auch, sie auch nicht" }
+      note: "Mit *si* widersprichst du jedem verneinten Satz: *Tu ne viens pas ? Si !*"
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Welche Antwort passt zu einem Satz mit „ne … pas“?"
+      options:
+        - "„Moi non plus“"
+        - "„Moi aussi“"
+        - "Beide passen."
+    words:
+      - { id: detester, fr: "détester", de: "hassen, gar nicht mögen" }
+      - { id: le-contraire, fr: "le contraire", de: "das Gegenteil" }
+      - { id: plutot, fr: "plutôt", de: "eher, lieber" }
+      - { id: ennuyeux, fr: "ennuyeux", de: "langweilig" }
+      - { id: interessant, fr: "intéressant", de: "interessant" }
+    sentences:
+      - { id: s25, fr: "Tu aimes les animaux ? Moi aussi !", de: "Du magst Tiere? Ich auch!", alt: [ "Tu aimes les animaux ? Moi aussi." ], gap: [ "aussi", "non plus", "si" ], why: "Der erste Satz ist nicht verneint, also *moi aussi*.", rule: moi-aussi }
+      - { id: s26, fr: "Tu n'es pas fatigué ? Moi non plus.", de: "Du bist nicht müde? Ich auch nicht.", alt: [ "Tu n'es pas fatiguée ? Moi non plus.", "Tu es pas fatigué ? Moi non plus." ], gap: [ "non", "si", "aussi" ], why: "Der erste Satz ist verneint, also *moi non plus*.", rule: moi-aussi }
+      - { id: s27, fr: "Papi déteste le café froid, et moi aussi.", de: "Papi hasst kalten Kaffee, und ich auch.", alt: [ "Papi déteste le café froid et moi aussi." ], gap: [ "froid", "froide", "froids" ], why: "*Café* ist männlich, also *froid*.", rule: adjektive }
+      - { id: s28, fr: "Je pense exactement le contraire.", de: "Ich denke genau das Gegenteil.", alt: [ "Moi, je pense exactement le contraire." ], gap: [ "exactement", "exact", "exacte" ], why: "Es geht darum, wie ich denke, also die Form auf -ment.", rule: adverbien }
+      - { id: s29, fr: "Ce livre est plutôt ennuyeux.", de: "Dieses Buch ist eher langweilig.", gap: [ "Ce", "Cet", "Cette" ], why: "*Livre* ist männlich und beginnt mit einem Konsonanten, also *ce*.", rule: ce-cette }
+      - { id: s30, fr: "C'est l'avis le plus intéressant.", de: "Das ist die interessanteste Meinung.", gap: [ "le", "la", "plus" ], why: "*Avis* ist männlich, also *le plus intéressant*.", rule: superlativ }
+
+dialog:
+  title: "Streit am See"
+  setting: "Madame Laurent steht mit dir am Moraine Lake. Sie hat eine feste Meinung."
+  partner: laurent
+  turns:
+    - { fr: "Je trouve qu'il y a trop de monde ici. Et vous ?", de: "Ich finde, hier sind zu viele Leute. Und Sie?" }
+    - options: [ "Je suis d'accord avec vous.", "J'ai d'accord avec vous.", "Je suis raison avec vous." ]
+      de: "Ich bin Ihrer Meinung."
+      why: "„Einverstanden sein“ geht mit *être*."
+    - { fr: "Et tous ces déchets ! Il faut que quelqu'un fasse quelque chose.", de: "Und der ganze Müll! Jemand muss etwas tun." }
+    - options: [ "Il faut que nous protégions les animaux.", "Il faut que nous protégeons les animaux.", "Il faut nous protéger les animaux." ]
+      de: "Wir müssen die Tiere schützen."
+      why: "Nach *il faut que* steht der *subjonctif* auf -ions."
+    - { fr: "Exactement ! Je n'aime pas les gens qui laissent tout par terre.", de: "Genau! Ich mag keine Leute, die alles auf den Boden werfen." }
+    - options: [ "Moi non plus.", "Moi aussi.", "Moi si non." ]
+      de: "Ich auch nicht."
+      why: "Der Satz davor ist verneint, also *moi non plus*."
+    - { fr: "Vous êtes très gentils, vous, les jeunes.", de: "Ihr jungen Leute seid sehr nett." }
+    - options: [ "Madame, je pense que votre écharpe est tombée dans l'eau.", "Madame, je pense votre écharpe est tombée dans l'eau.", "Madame, je pense que votre écharpe soit tombée dans l'eau." ]
+      de: "Madame, ich glaube, Ihr Schal ist ins Wasser gefallen."
+      why: "Nach *je pense* folgt *que*, aber kein *subjonctif*."
+    - { fr: "Oh ! C'est dommage que l'eau soit si froide. Malik, viens ici !", de: "Oh! Schade, dass das Wasser so kalt ist. Malik, komm her!" }
+
+story:
+  title: "La rumeur du lac"
+  lines:
+    - { fr: "Malik dit à Léa qu'il a vu un monstre dans le lac.", de: "Malik sagt zu Léa, dass er im See ein Monster gesehen hat." }
+    - { fr: "Léa le raconte à Papi. Elle dit que le monstre est très grand.", de: "Léa erzählt es Papi. Sie sagt, das Monster ist sehr groß." }
+    - { fr: "Papi demande à une dame si le monstre mange les touristes.", de: "Papi fragt eine Dame, ob das Monster Touristen frisst." }
+    - { fr: "À midi, tout le monde quitte la plage.", de: "Mittags verlassen alle den Strand." }
+    - { fr: "Malik, il faut que tu dises la vérité !", de: "Malik, du musst die Wahrheit sagen!", voice: lea }
+    - { fr: "D'accord. C'était un morceau de bois.", de: "Na gut. Es war ein Stück Holz.", voice: malik }
+    - { fr: "Mais je trouve que la plage est beaucoup plus calme maintenant !", de: "Aber ich finde, der Strand ist jetzt viel ruhiger!", voice: malik }
+  questions:
+    - q: "Was will Malik gesehen haben?"
+      options: [ "Ein Monster", "Einen Wal", "Einen Bären" ]
+    - q: "Was passierte mittags?"
+      options: [ "Alle gingen vom Strand weg.", "Die Polizei kam.", "Das Monster tauchte auf." ]
+    - q: "Was war es wirklich?"
+      options: [ "Ein Stück Holz", "Ein Boot", "Papis Hut" ]
+
+listening:
+  title: "Frage des Tages"
+  setting: "Im Radio geht es heute um Handys auf Reisen. Eine Hörerin ruft an."
+  lines:
+    - { fr: "Bonjour, je vous appelle de Calgary.", de: "Guten Tag, ich rufe Sie aus Calgary an.", voice: lea }
+    - { fr: "Vous avez demandé si le téléphone est nécessaire en voyage.", de: "Sie haben gefragt, ob man auf Reisen ein Telefon braucht.", voice: lea }
+    - { fr: "À mon avis, non. Je pense même le contraire.", de: "Meiner Meinung nach nicht. Ich denke sogar das Gegenteil.", voice: lea }
+    - { fr: "L'été dernier, j'avais oublié le mien à la maison.", de: "Letzten Sommer hatte ich meins zu Hause vergessen.", voice: lea }
+    - { fr: "D'abord, j'ai eu peur, mais ensuite, j'ai parlé avec plein de gens intéressants.", de: "Zuerst hatte ich Angst, aber dann habe ich mit vielen interessanten Leuten gesprochen.", voice: lea }
+    - { fr: "Mon mari n'est pas d'accord. Il dit que c'est dangereux.", de: "Mein Mann ist nicht einverstanden. Er sagt, das ist gefährlich.", voice: lea }
+    - { fr: "Il faut dire que lui, il se perd même dans notre quartier !", de: "Man muss dazusagen, dass er sich sogar in unserem Viertel verläuft!", voice: lea }
+  gist:
+    q: "Was meint die Hörerin?"
+    options: [ "Auf Reisen braucht man kein Telefon.", "Ein Telefon ist unterwegs sehr wichtig.", "Reisen ist zu gefährlich." ]
+  details:
+    - q: "Was war letzten Sommer?"
+      options: [ "Sie hatte ihr Telefon vergessen.", "Sie hatte sich verlaufen.", "Sie war in Calgary." ]
+    - q: "Was tat sie dann?"
+      options: [ "Sie sprach mit vielen Leuten.", "Sie fuhr nach Hause.", "Sie kaufte ein neues Telefon." ]
+    - q: "Was sagt ihr Mann?"
+      options: [ "Es ist gefährlich.", "Es ist langweilig.", "Es ist zu teuer." ]
+  points:
+    - "Die Hörerin findet, dass man auf Reisen kein Telefon braucht."
+    - "Letzten Sommer hatte sie ihres zu Hause vergessen."
+    - "Erst hatte sie Angst, dann sprach sie mit vielen interessanten Leuten."
+    - "Ihr Mann ist anderer Meinung, er findet es gefährlich."
+    - "Er verläuft sich sogar in seinem eigenen Viertel."
+
+tell:
+  title: "Meine Meinung"
+  task: "Sag deine Meinung zu einem Thema, zum Beispiel zu Hausaufgaben, Haustieren oder Handys."
+  voice: malik
+  cues:
+    - { de: "Was findest du?", fr: "Je trouve que …" }
+    - { de: "Was sagen andere?", fr: "Mes parents disent que …" }
+    - { de: "Was müsste passieren?", fr: "Il faut que …" }
+  lines:
+    - { fr: "Je trouve que les devoirs sont souvent ennuyeux.", de: "Ich finde Hausaufgaben oft langweilig." }
+    - { fr: "Ma prof dit qu'ils sont importants.", de: "Meine Lehrerin sagt, dass sie wichtig sind." }
+    - { fr: "Je ne suis pas d'accord avec elle.", de: "Ich bin nicht ihrer Meinung." }
+    - { fr: "Il faut que nous ayons aussi le temps de jouer.", de: "Wir müssen auch Zeit zum Spielen haben." }
+
+reading:
+  title: "L'ours et le miel"
+  words:
+    - { id: un-ours, fr: "un ours", de: "ein Bär" }
+    - { id: la-poubelle, fr: "la poubelle", de: "der Mülleimer" }
+    - { id: le-garde, fr: "le garde", de: "der Parkwächter" }
+    - { id: une-empreinte, fr: "une empreinte", de: "ein Fußabdruck" }
+    - { id: une-odeur, fr: "une odeur", de: "ein Geruch" }
+    - { id: grogner, fr: "grogner", de: "brummen, knurren" }
+    - { id: le-renard, fr: "le renard", de: "der Fuchs" }
+    - { id: fouiller, fr: "fouiller", de: "durchwühlen" }
+    - { id: une-amende, fr: "une amende", de: "eine Geldstrafe" }
+    - { id: meriter, fr: "mériter", de: "verdienen" }
+  lines:
+    - { fr: "Un garde du parc explique les règles à Papi et à Malik.", de: "Ein Parkwächter erklärt Papi und Malik die Regeln." }
+    - { fr: "Il ne faut rien laisser dehors parce que les ours aiment les odeurs.", de: "Man darf nichts draußen lassen, weil Bären Gerüche lieben." }
+    - { fr: "La nuit, quelqu'un fouille dans la poubelle et grogne.", de: "Nachts wühlt jemand im Mülleimer und brummt." }
+    - { fr: "Malik pense que c'est un renard. Léa n'est pas d'accord.", de: "Malik denkt, dass es ein Fuchs ist. Léa ist anderer Meinung." }
+    - { fr: "Le matin, le garde regarde les empreintes.", de: "Am Morgen schaut sich der Wächter die Fußabdrücke an." }
+    - { fr: "Je trouve que cet ours a de drôles de chaussures.", de: "Ich finde, dieser Bär hat komische Schuhe.", voice: laurent }
+    - { fr: "C'était moi. Je cherchais mon miel… Est-ce que je mérite une amende ?", de: "Das war ich. Ich habe meinen Honig gesucht … Verdiene ich eine Geldstrafe?", voice: henri }
+  questions:
+    - q: "Was darf man nicht tun?"
+      options: [ "Etwas draußen liegen lassen", "Im Park schlafen", "Feuer machen" ]
+    - q: "Was glaubt Malik?"
+      options: [ "Dass es ein Fuchs ist", "Dass es ein Bär ist", "Dass es Léa ist" ]
+    - q: "Wer war es wirklich?"
+      options: [ "Papi", "Ein Bär", "Der Wächter" ]
+
+literal:
+  dialog:
+    - "Ich finde dass-es dort hat zu-viel von Welt hier. Und Sie?"
+    - "Ich bin einverstanden mit Ihnen."
+    - "Und alle diese Abfälle! Es ist-nötig dass jemand mache irgendein Ding."
+    - "Es ist-nötig dass wir schützen die Tiere."
+    - "Genau! Ich nicht-mag (nicht) die Leute die lassen alles auf Boden."
+    - "Ich nicht mehr."
+    - "Ihr seid sehr nett, ihr, die Jungen."
+    - "Dame, ich denke dass Ihr Schal ist gefallen in das-Wasser."
+    - "Oh! Das-ist schade dass das-Wasser sei so kalt. Malik, komm hier!"
+  story:
+    - "Malik sagt zu Léa dass-er hat gesehen ein Monster in dem See."
+    - "Léa es erzählt zu Papi. Sie sagt dass das Monster ist sehr groß."
+    - "Papi fragt zu einer Dame ob das Monster isst die Touristen."
+    - "Um Mittag, all die Welt verlässt den Strand."
+    - "Malik, es ist-nötig dass du sagest die Wahrheit!"
+    - "Einverstanden. Das-war ein Stück von Holz."
+    - "Aber ich finde dass der Strand ist viel mehr ruhig jetzt!"
+  listening:
+    - "Guten-Tag, ich Sie rufe von Calgary."
+    - "Sie haben gefragt ob das Telefon ist nötig in Reise."
+    - "Zu meiner Meinung, nein. Ich denke sogar das Gegenteil."
+    - "Den-Sommer letzten, ich-hatte vergessen das meine zu dem Haus."
+    - "Zuerst, ich-habe gehabt Angst, aber danach, ich-habe gesprochen mit voll von Leuten interessanten."
+    - "Mein Mann nicht-ist (nicht) einverstanden. Er sagt dass das-ist gefährlich."
+    - "Es ist-nötig sagen dass er, er sich verliert sogar in unserem Viertel!"
+  reading:
+    - "Ein Wächter von-dem Park erklärt die Regeln zu Papi und zu Malik."
+    - "Es nicht ist-nötig nichts lassen draußen, weil dass die Bären lieben die Gerüche."
+    - "Die Nacht, jemand wühlt in dem Mülleimer und brummt."
+    - "Malik denkt dass das-ist ein Fuchs. Léa nicht-ist (nicht) einverstanden."
+    - "Den Morgen, der Wächter anschaut die Fußabdrücke."
+    - "Ich finde dass dieser Bär hat von komischen von Schuhen."
+    - "Das-war ich. Ich suchte meinen Honig… Ist-es dass ich verdiene eine Geldstrafe?"

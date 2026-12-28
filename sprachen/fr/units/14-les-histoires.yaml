@@ -1,0 +1,316 @@
+id: les-histoires
+title: Geschichten erzählen
+subtitle: "Spannend berichten, was los war und was dann passierte"
+stage: 4
+picture: { fr: "Le vieux port de Montréal", de: "Der alte Hafen von Montréal" }
+lessons:
+  - rule:
+      id: imparfait-passe-compose
+      title: "Hintergrund oder Ereignis"
+      text:
+        - "Das *imparfait* malt den Hintergrund: Wie war es, was lief gerade? Das *passé composé* erzählt, was dann passierte."
+        - "*Il pleuvait* ist der Hintergrund, *Malik est tombé* das Ereignis."
+      examples:
+        - { fr: "Je dormais, et le téléphone a sonné.", de: "Ich schlief, und das Telefon hat geklingelt." }
+        - { fr: "Il faisait nuit. Soudain, j'ai vu un chat.", de: "Es war dunkel. Plötzlich sah ich eine Katze." }
+        - { fr: "Elle était malade, alors elle est restée au lit.", de: "Sie war krank, also ist sie im Bett geblieben." }
+      note: "Frag dich: „Was war gerade los?“ Dann nimmst du das *imparfait*. „Was passierte dann?“ Dann nimmst du das *passé composé*."
+    discover:
+      sentences: [ s01 ]
+      q: "Was lief schon, und was kam plötzlich dazu?"
+      options:
+        - "„Je marchais“ lief schon, „il a commencé“ kam dazu."
+        - "„Il a commencé“ lief schon, „je marchais“ kam dazu."
+        - "Beides begann gleichzeitig."
+    words:
+      - { id: marcher, fr: "marcher", de: "gehen, laufen, funktionieren" }
+      - { id: la-police, fr: "la police", de: "die Polizei" }
+      - { id: un-accident, fr: "un accident", de: "ein Unfall" }
+      - { id: s-arreter, fr: "s'arrêter", de: "anhalten" }
+      - { id: se-passer, fr: "se passer", de: "passieren" }
+    sentences:
+      - { id: s01, fr: "Je marchais, et il a commencé à pleuvoir.", de: "Ich ging gerade spazieren, und es fing an zu regnen.", gap: [ "marchais", "marche", "marché" ], why: "Das Gehen ist der Hintergrund, also *imparfait*.", rule: imparfait-passe-compose }
+      - { id: s02, fr: "Le bus s'est arrêté devant l'école.", de: "Der Bus hat vor der Schule angehalten.", alt: [ "Devant l'école, le bus s'est arrêté." ], gap: [ "s'est", "s'a", "s'était" ], why: "Verben mit *se* stehen mit *être*, also *s'est arrêté*.", rule: reflexiv-vergangenheit }
+      - { id: s03, fr: "Qu'est-ce qui s'est passé ?", de: "Was ist passiert?", alt: [ "Il s'est passé quoi ?", "Que s'est-il passé ?", "Qu'est-ce qu'il s'est passé ?" ] }
+      - { id: s04, fr: "Il faisait nuit quand la police est arrivée.", de: "Es war dunkel, als die Polizei kam.", alt: [ "Quand la police est arrivée, il faisait nuit." ], gap: [ "faisait", "fait", "faisais" ], why: "Die Dunkelheit ist der Hintergrund, also *imparfait*.", rule: imparfait-passe-compose }
+      - { id: s05, fr: "J'ai vu un accident hier.", de: "Ich habe gestern einen Unfall gesehen.", alt: [ "Hier, j'ai vu un accident." ], gap: [ "J'ai", "Je suis", "J'avais" ], why: "Das ist einmal passiert, also *passé composé*. *Voir* steht mit *avoir*.", rule: imparfait-passe-compose }
+      - { id: s06, fr: "Elle était fatiguée, donc elle est partie.", de: "Sie war müde, also ist sie gegangen.", alt: [ "Elle était fatiguée, alors elle est partie." ], gap: [ "était", "étaient", "étais" ], why: "Wie sie sich fühlte, ist der Hintergrund: *elle était*.", rule: imparfait-etre-avoir }
+  - rule:
+      id: quand-pendant-que
+      title: "Als und während: quand, pendant que"
+      text:
+        - "*Quand* heißt „als“ und „wenn“, *pendant que* heißt „während“. Nach *pendant que* folgt ein ganzer Satz."
+        - "Laufen zwei Dinge gleichzeitig, stehen beide im *imparfait*: *Pendant que je lisais, il dormait.*"
+      examples:
+        - { fr: "quand je suis arrivé", de: "als ich ankam" }
+        - { fr: "pendant qu'il conduisait", de: "während er fuhr" }
+        - { fr: "pendant le film", de: "während des Films" }
+      note: "*Pendant* allein steht vor einem Ding oder einer Dauer, *pendant que* vor einem Satz."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "„Während“ und „als“: Womit laufen zwei Dinge gleichzeitig?"
+      options:
+        - "Mit „pendant que“"
+        - "Mit „quand“ und „arrivé“"
+        - "Mit keinem von beiden"
+    words:
+      - { id: conduire, fr: "conduire", de: "fahren (am Steuer)" }
+      - { id: la-voiture, fr: "la voiture", de: "das Auto" }
+      - { id: glisser, fr: "glisser", de: "rutschen" }
+      - { id: le-trottoir, fr: "le trottoir", de: "der Gehweg" }
+      - { id: la-patinoire, fr: "la patinoire", de: "die Eisbahn" }
+    sentences:
+      - { id: s07, fr: "Pendant que Papi conduisait, je dormais.", de: "Während Papi fuhr, schlief ich.", alt: [ "Je dormais pendant que Papi conduisait." ], gap: [ "dormais", "dormait", "dormi" ], why: "Beides lief gleichzeitig, also steht auch das Schlafen im *imparfait*.", rule: quand-pendant-que }
+      - { id: s08, fr: "Quand je suis arrivé, le magasin était fermé.", de: "Als ich ankam, war das Geschäft zu.", alt: [ "Quand je suis arrivée, le magasin était fermé.", "Le magasin était fermé quand je suis arrivé.", "Le magasin était fermé quand je suis arrivée." ], gap: [ "Quand", "Pendant", "Depuis" ], why: "„Als“ heißt *quand*.", rule: quand-pendant-que }
+      - { id: s09, fr: "Malik a glissé sur le trottoir.", de: "Malik ist auf dem Gehweg ausgerutscht.", gap: [ "a", "est", "avait" ], why: "*Glisser* steht im Französischen mit *avoir*.", rule: passe-compose }
+      - { id: s10, fr: "La voiture ne s'est pas arrêtée.", de: "Das Auto hat nicht angehalten.", alt: [ "La voiture s'est pas arrêtée." ], gap: [ "arrêtée", "arrêté", "arrêtés" ], why: "*Voiture* ist weiblich, also mit -e.", rule: reflexiv-vergangenheit }
+      - { id: s11, fr: "Léa a téléphoné pendant que tu mangeais.", de: "Léa hat angerufen, während du gegessen hast.", alt: [ "Pendant que tu mangeais, Léa a téléphoné.", "Léa a appelé pendant que tu mangeais.", "Pendant que tu mangeais, Léa a appelé." ], gap: [ "mangeais", "mangeait", "mangé" ], why: "Das Essen lief gerade, also *imparfait*. Zu *tu* gehört -ais.", rule: quand-pendant-que }
+      - { id: s12, fr: "En hiver, la patinoire est pleine de monde.", de: "Im Winter ist die Eisbahn voller Leute.", alt: [ "La patinoire est pleine de monde en hiver." ], gap: [ "pleine", "plein", "pleins" ], why: "*Patinoire* ist weiblich, also *pleine*.", rule: adjektive }
+  - rule:
+      id: plus-que-parfait
+      title: "Vorher passiert: j'avais oublié"
+      text:
+        - "War etwas schon vorher passiert, gehst du einen Schritt weiter zurück: *j'avais mangé*, ich hatte gegessen."
+        - "Du brauchst nur das *imparfait* von *avoir* oder *être* und das Partizip: *elle était partie*, sie war gegangen."
+      examples:
+        - { fr: "j'avais oublié", de: "ich hatte vergessen" }
+        - { fr: "tu avais fini", de: "du hattest beendet" }
+        - { fr: "il était tombé", de: "er war gefallen" }
+        - { fr: "nous nous étions perdus", de: "wir hatten uns verlaufen" }
+      note: "Ob *avoir* oder *être*, das bleibt wie im *passé composé*. Nur die Zeit davor ändert sich."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Was passierte zuerst?"
+      options:
+        - "Was mit „avait“ oder „était“ und Partizip steht"
+        - "Was im „passé composé“ steht"
+        - "Alles passierte gleichzeitig."
+    words:
+      - { id: quitter, fr: "quitter", de: "verlassen" }
+      - { id: laisser, fr: "laisser", de: "lassen, liegen lassen" }
+      - { id: le-portefeuille, fr: "le portefeuille", de: "der Geldbeutel" }
+      - { id: reconnaitre, fr: "reconnaître", de: "wiedererkennen" }
+      - { id: rendre, fr: "rendre", de: "zurückgeben" }
+    sentences:
+      - { id: s13, fr: "J'avais oublié mon portefeuille.", de: "Ich hatte meinen Geldbeutel vergessen.", gap: [ "J'avais", "J'étais", "J'ai" ], why: "„Ich hatte vergessen“ heißt *j'avais oublié*.", rule: plus-que-parfait }
+      - { id: s14, fr: "Quand il est arrivé, elle était déjà partie.", de: "Als er ankam, war sie schon weg.", alt: [ "Elle était déjà partie quand il est arrivé." ], gap: [ "partie", "parti", "partir" ], why: "Mit *être* passt sich das Partizip an. *Elle* ist weiblich, also mit -e.", rule: plus-que-parfait }
+      - { id: s15, fr: "Nous avions laissé la clé sous le tapis.", de: "Wir hatten den Schlüssel unter dem Teppich liegen lassen.", alt: [ "On avait laissé la clé sous le tapis." ], gap: [ "avions", "étions", "avons" ], why: "„Wir hatten“ heißt *nous avions*.", rule: plus-que-parfait }
+      - { id: s16, fr: "Quelqu'un a rendu le portefeuille.", de: "Jemand hat den Geldbeutel zurückgegeben.", gap: [ "rendu", "rendre", "rendé" ], why: "*Rendu* ist das Partizip von *rendre*.", rule: partizipien }
+      - { id: s17, fr: "Je ne l'ai pas reconnue.", de: "Ich habe sie nicht wiedererkannt.", alt: [ "Je l'ai pas reconnue." ], gap: [ "reconnue", "reconnu", "reconnaître" ], why: "*L'* steht hier für „sie“, also mit -e.", rule: pronomen-vergangenheit }
+      - { id: s18, fr: "Ils avaient quitté l'hôtel très tôt.", de: "Sie hatten das Hotel sehr früh verlassen.", alt: [ "Elles avaient quitté l'hôtel très tôt." ], gap: [ "avaient", "étaient", "avait" ], why: "*Quitter* steht mit *avoir*. Zu *ils* gehört *avaient*.", rule: plus-que-parfait }
+  - rule:
+      id: erzaehlen
+      title: "Und plötzlich: soudain, pourtant"
+      text:
+        - "Mit kleinen Wörtern führst du durch deine Geschichte: *d'abord* (zuerst), *ensuite* (danach), *soudain* (plötzlich), *enfin* (endlich)."
+        - "*Pourtant* heißt „trotzdem“ oder „dabei“, *heureusement* „zum Glück“. Meist stehen sie am Anfang, dann folgt ein Komma."
+      examples:
+        - { fr: "Un jour, …", de: "Eines Tages …" }
+        - { fr: "Soudain, …", de: "Plötzlich …" }
+        - { fr: "À la fin, …", de: "Am Ende …" }
+        - { fr: "C'est pour ça que je suis en retard.", de: "Deshalb bin ich zu spät." }
+      note: "Nach dem Komma bleibt die Reihenfolge normal: *Soudain, la porte s'est ouverte.*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Das Verb steht nach „plötzlich“ im Deutschen gleich an zweiter Stelle. Und im Französischen?"
+      options:
+        - "Zuerst kommt die Person, dann das Verb."
+        - "Genauso, das Verb kommt gleich nach „soudain“."
+        - "Das Verb steht am Ende."
+    words:
+      - { id: soudain, fr: "soudain", de: "plötzlich" }
+      - { id: ensuite, fr: "ensuite", de: "danach" }
+      - { id: pourtant, fr: "pourtant", de: "trotzdem" }
+      - { id: heureusement, fr: "heureusement", de: "zum Glück" }
+      - { id: la-fin, fr: "la fin", de: "das Ende" }
+    sentences:
+      - { id: s19, fr: "Soudain, Malik est tombé de la luge.", de: "Plötzlich ist Malik vom Schlitten gefallen.", alt: [ "Malik est soudain tombé de la luge.", "Soudain, Malik est tombé de sa luge." ], gap: [ "est", "a", "était" ], why: "*Tomber* steht mit *être*.", rule: passe-compose-etre }
+      - { id: s20, fr: "Heureusement, il n'y avait pas de voiture.", de: "Zum Glück war kein Auto da.", alt: [ "Heureusement, il y avait pas de voiture." ], gap: [ "Heureusement", "Pourtant", "Soudain" ], why: "„Zum Glück“ heißt *heureusement*.", rule: erzaehlen }
+      - { id: s21, fr: "Il pleuvait, pourtant nous sommes sortis.", de: "Es regnete, trotzdem sind wir rausgegangen.", alt: [ "Il pleuvait, pourtant nous sommes sorties.", "Il pleuvait, pourtant on est sortis.", "Il pleuvait, mais nous sommes quand même sortis." ], gap: [ "pourtant", "donc", "puis" ], why: "Beim Regen erwartet man das Gegenteil, also *pourtant*.", rule: erzaehlen }
+      - { id: s22, fr: "J'ai mangé, ensuite j'ai fait la vaisselle.", de: "Ich habe gegessen, danach habe ich gespült.", alt: [ "J'ai mangé, puis j'ai fait la vaisselle.", "J'ai mangé, après j'ai fait la vaisselle.", "J'ai mangé, ensuite j'ai lavé la vaisselle." ] }
+      - { id: s23, fr: "Je n'ai pas compris la fin du film.", de: "Ich habe das Ende des Films nicht verstanden.", alt: [ "J'ai pas compris la fin du film." ], gap: [ "la", "le", "les" ], why: "*Fin* ist weiblich, also *la*.", rule: artikel }
+      - { id: s24, fr: "Enfin, le train est arrivé.", de: "Endlich ist der Zug gekommen.", alt: [ "Le train est enfin arrivé." ], gap: [ "est", "a", "était" ], why: "*Arriver* steht mit *être*.", rule: passe-compose-etre }
+  - rule:
+      id: celui-celle
+      title: "Der hier, die da: celui, celle"
+      text:
+        - "Willst du ein Ding nicht wiederholen, sagst du *celui* (männlich) oder *celle* (weiblich), in der Mehrzahl *ceux* und *celles*."
+        - "Allein stehen sie nie. Dahinter kommt *-ci*, *-là*, *de* oder *qui* und *que*."
+      examples:
+        - { fr: "Celui-ci ou celui-là ?", de: "Der hier oder der da?" }
+        - { fr: "la voiture de Papi et celle de Malik", de: "Papis Auto und das von Malik" }
+        - { fr: "ceux qui chantent", de: "die, die singen" }
+        - { fr: "celle que je préfère", de: "die, die mir am besten gefällt" }
+      note: "*Ce* und *cette* stehen vor einem Ding, *celui* und *celle* anstelle eines Dings."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Wofür stehen „celle-ci“ und „celui“?"
+      options:
+        - "Für ein Ding, das schon genannt wurde"
+        - "Für „ich“ und „du“"
+        - "Für einen Ort"
+    words:
+      - { id: une-affiche, fr: "une affiche", de: "ein Plakat" }
+      - { id: le-concert, fr: "le concert", de: "das Konzert" }
+      - { id: le-chanteur, fr: "le chanteur", de: "der Sänger" }
+      - { id: un-ecran, fr: "un écran", de: "ein Bildschirm" }
+      - { id: la-scene, fr: "la scène", de: "die Bühne, die Szene" }
+    sentences:
+      - { id: s25, fr: "Quelle affiche ? Celle-ci ?", de: "Welches Plakat? Dieses hier?", gap: [ "Celle-ci", "Celui-ci", "Cette-ci" ], why: "*Affiche* ist weiblich, also *celle*.", rule: celui-celle }
+      - { id: s26, fr: "Ce concert est meilleur que celui de samedi.", de: "Dieses Konzert ist besser als das vom Samstag.", alt: [ "Ce concert est mieux que celui de samedi." ], gap: [ "celui", "celle", "ce" ], why: "*Concert* ist männlich, also *celui*.", rule: celui-celle }
+      - { id: s27, fr: "Le chanteur qui est sur scène est mon voisin.", de: "Der Sänger, der auf der Bühne steht, ist mein Nachbar.", alt: [ "Le chanteur qui est sur la scène est mon voisin." ], gap: [ "qui", "que", "qu'il" ], why: "Der Sänger tut etwas, danach kommt das Verb: *qui*.", rule: qui-que }
+      - { id: s28, fr: "Mon écran est plus grand que celui de Léa.", de: "Mein Bildschirm ist größer als der von Léa.", gap: [ "celui", "celle", "ceux" ], why: "*Écran* ist männlich, also *celui*.", rule: celui-celle }
+      - { id: s29, fr: "Ceux qui étaient devant ont tout vu.", de: "Die, die vorn standen, haben alles gesehen.", alt: [ "Celles qui étaient devant ont tout vu." ], gap: [ "Ceux", "Celui", "Ces" ], why: "Es sind mehrere, also *ceux*.", rule: celui-celle }
+      - { id: s30, fr: "C'est la scène que je préfère.", de: "Das ist die Szene, die mir am besten gefällt.", alt: [ "C'est ma scène préférée." ], gap: [ "que", "qui", "celle" ], why: "Danach kommt eine Person (*je*), also *que*.", rule: qui-que }
+
+dialog:
+  title: "Was ist denn passiert?"
+  setting: "In Montréal wartet Léa auf dich. Du kommst viel zu spät und musst alles erklären."
+  partner: lea
+  turns:
+    - { fr: "Enfin ! Je t'attends depuis une heure. Qu'est-ce qui s'est passé ?", de: "Endlich! Ich warte seit einer Stunde auf dich. Was ist passiert?" }
+    - options: [ "Je marchais quand j'ai vu un accident.", "Je marche quand j'ai vu un accident.", "J'ai marché quand je voyais un accident." ]
+      de: "Ich war gerade unterwegs, als ich einen Unfall gesehen habe."
+      why: "Das Gehen ist der Hintergrund, der Unfall das Ereignis."
+    - { fr: "Oh non ! Quelqu'un était blessé ?", de: "Oh nein! War jemand verletzt?" }
+    - options: [ "Heureusement, il n'y avait personne dans la voiture.", "Heureusement, il y avait pas personne dans la voiture.", "Soudain, il était personne dans la voiture." ]
+      de: "Zum Glück war niemand im Auto."
+      why: "„Niemand“ heißt *ne … personne*, ohne *pas*."
+    - { fr: "Personne ? Et qui conduisait ?", de: "Niemand? Und wer ist gefahren?" }
+    - options: [ "Personne ! La voiture a glissé toute seule sur la neige.", "Personne ! La voiture est glissé toute seule sur la neige.", "Personne ! La voiture a glissée toute seule sur la neige." ]
+      de: "Niemand! Das Auto ist ganz allein auf dem Schnee gerutscht."
+      why: "*Glisser* steht mit *avoir*."
+    - { fr: "C'était quelle voiture ?", de: "Welches Auto war es?" }
+    - options: [ "Celle de madame Laurent.", "Celui de madame Laurent.", "Cette de madame Laurent." ]
+      de: "Das von Madame Laurent."
+      why: "*Voiture* ist weiblich, also *celle*."
+    - { fr: "Celle de madame Laurent ? Mais elle avait laissé son sac dedans, avec nos devoirs !", de: "Das von Madame Laurent? Aber sie hatte ihre Tasche darin gelassen, mit unseren Hausaufgaben!" }
+
+story:
+  title: "Le voleur de poutine"
+  lines:
+    - { fr: "Il faisait très froid à Montréal, et Malik avait faim.", de: "Es war sehr kalt in Montréal, und Malik hatte Hunger." }
+    - { fr: "Il a acheté une poutine, des frites avec du fromage et de la sauce.", de: "Er hat eine Poutine gekauft, Pommes mit Käse und Soße." }
+    - { fr: "Pendant qu'il cherchait une fourchette, quelqu'un a pris la boîte.", de: "Während er eine Gabel suchte, hat jemand die Schachtel genommen." }
+    - { fr: "Hé ! C'était la mienne !", de: "He! Das war meine!", voice: malik }
+    - { fr: "Le voleur courait très vite, mais soudain, il a glissé.", de: "Der Dieb rannte sehr schnell, aber plötzlich ist er ausgerutscht." }
+    - { fr: "Malik l'a reconnu. C'était Papi !", de: "Malik hat ihn erkannt. Es war Papi!" }
+    - { fr: "Excuse-moi ! Celle que j'ai commandée est encore dans la cuisine !", de: "Entschuldige! Die, die ich bestellt habe, ist noch in der Küche!", voice: henri }
+    - { fr: "Heureusement, il n'avait pas encore mangé les frites.", de: "Zum Glück hatte er die Pommes noch nicht gegessen." }
+  questions:
+    - q: "Was hat Malik gekauft?"
+      options: [ "Pommes mit Käse und Soße", "Eine heiße Schokolade", "Ein Stück Torte" ]
+    - q: "Warum hat Malik den Dieb eingeholt?"
+      options: [ "Der Dieb ist ausgerutscht.", "Die Polizei kam.", "Der Dieb war müde." ]
+    - q: "Wer war der Dieb?"
+      options: [ "Papi", "Ein Hund", "Der Verkäufer" ]
+
+listening:
+  title: "Zeugin gesucht"
+  setting: "Im Radio erzählt eine Frau, was ihr gestern in der Metro passiert ist."
+  lines:
+    - { fr: "Hier soir, je rentrais d'un concert en métro.", de: "Gestern Abend fuhr ich mit der U-Bahn von einem Konzert nach Hause.", voice: lea }
+    - { fr: "Il était tard, et j'étais très fatiguée.", de: "Es war spät, und ich war sehr müde.", voice: lea }
+    - { fr: "Soudain, j'ai vu un portefeuille sous mon siège.", de: "Plötzlich habe ich unter meinem Sitz einen Geldbeutel gesehen.", voice: lea }
+    - { fr: "Quelqu'un l'avait oublié. Il n'y avait pas de nom.", de: "Jemand hatte ihn vergessen. Es stand kein Name drin.", voice: lea }
+    - { fr: "Dedans, il y avait deux billets de cirque et une photo de chien.", de: "Drinnen waren zwei Zirkuskarten und ein Hundefoto.", voice: lea }
+    - { fr: "Je suis allée à la police, mais le bureau était déjà fermé.", de: "Ich bin zur Polizei gegangen, aber das Büro war schon zu.", voice: lea }
+    - { fr: "Vous connaissez ce chien ? Téléphonez-moi !", de: "Kennen Sie diesen Hund? Rufen Sie mich an!", voice: lea }
+  gist:
+    q: "Warum erzählt die Frau davon?"
+    options: [ "Sie sucht den Besitzer eines Geldbeutels.", "Sie hat ihren Hund verloren.", "Sie wirbt für einen Zirkus." ]
+  details:
+    - q: "Woher kam die Frau?"
+      options: [ "Von einem Konzert", "Aus dem Zirkus", "Von der Arbeit" ]
+    - q: "Was war im Geldbeutel?"
+      options: [ "Zwei Zirkuskarten und ein Foto", "Viel Geld", "Ein Ausweis" ]
+    - q: "Warum hat die Polizei ihn noch nicht?"
+      options: [ "Das Büro war schon zu.", "Die Frau war zu müde.", "Der Name fehlte." ]
+  points:
+    - "Die Frau fuhr abends mit der U-Bahn von einem Konzert nach Hause."
+    - "Unter ihrem Sitz lag ein Geldbeutel."
+    - "Darin waren zwei Zirkuskarten und ein Hundefoto, aber kein Name."
+    - "Das Büro der Polizei war schon zu."
+    - "Wer den Hund kennt, soll anrufen."
+
+tell:
+  title: "Eine verrückte Geschichte"
+  task: "Erzähl eine Geschichte, die dir oder jemand anderem passiert ist."
+  voice: malik
+  cues:
+    - { de: "Wo und wann war das?", fr: "Il faisait …, c'était …" }
+    - { de: "Was hast du gerade gemacht?", fr: "Je marchais …, je dormais …" }
+    - { de: "Was ist plötzlich passiert?", fr: "Soudain, …" }
+  lines:
+    - { fr: "Il faisait nuit et je dormais.", de: "Es war Nacht, und ich schlief." }
+    - { fr: "Soudain, j'ai entendu un bruit dans la cuisine.", de: "Plötzlich habe ich in der Küche ein Geräusch gehört." }
+    - { fr: "J'ai pris une lampe et je suis descendu.", de: "Ich habe eine Lampe genommen und bin hinuntergegangen." }
+    - { fr: "C'était ma sœur. Elle avait mangé tout mon chocolat !", de: "Es war meine Schwester. Sie hatte meine ganze Schokolade gegessen!" }
+
+reading:
+  title: "Vingt minutes dans l'ascenseur"
+  words:
+    - { id: un-ascenseur, fr: "un ascenseur", de: "ein Aufzug" }
+    - { id: coince, fr: "coincé", de: "eingeklemmt, festgefahren" }
+    - { id: le-bouton, fr: "le bouton", de: "der Knopf" }
+    - { id: appuyer, fr: "appuyer", de: "drücken" }
+    - { id: la-lumiere, fr: "la lumière", de: "das Licht" }
+    - { id: un-etage, fr: "un étage", de: "ein Stockwerk" }
+    - { id: un-inconnu, fr: "un inconnu", de: "ein Unbekannter" }
+    - { id: la-blague, fr: "la blague", de: "der Witz" }
+    - { id: la-voix, fr: "la voix", de: "die Stimme" }
+    - { id: soulage, fr: "soulagé", de: "erleichtert" }
+  lines:
+    - { fr: "Madame Laurent montait au dixième étage d'un hôtel de Montréal.", de: "Madame Laurent fuhr in den zehnten Stock eines Hotels in Montréal." }
+    - { fr: "Soudain, l'ascenseur s'est arrêté, et la lumière s'est éteinte.", de: "Plötzlich blieb der Aufzug stehen, und das Licht ging aus." }
+    - { fr: "Elle a appuyé sur tous les boutons, mais elle était coincée.", de: "Sie drückte auf alle Knöpfe, aber sie saß fest." }
+    - { fr: "Un inconnu était là aussi. Il avait une belle voix.", de: "Ein Unbekannter war auch da. Er hatte eine schöne Stimme." }
+    - { fr: "Pendant tout ce temps, il racontait des blagues.", de: "Die ganze Zeit erzählte er Witze." }
+    - { fr: "Madame Laurent riait et n'avait plus peur.", de: "Madame Laurent lachte und hatte keine Angst mehr." }
+    - { fr: "Après vingt minutes, la porte s'est ouverte.", de: "Nach zwanzig Minuten ging die Tür auf." }
+    - { fr: "Elle était soulagée. Et l'inconnu ? C'était le chanteur de l'affiche !", de: "Sie war erleichtert. Und der Unbekannte? Es war der Sänger vom Plakat!" }
+  questions:
+    - q: "Was passierte im Aufzug?"
+      options: [ "Er blieb stehen.", "Er fuhr zu schnell.", "Die Tür ging nicht zu." ]
+    - q: "Was machte der Unbekannte?"
+      options: [ "Er erzählte Witze.", "Er sang ein Lied.", "Er rief die Polizei." ]
+    - q: "Wer war er?"
+      options: [ "Der Sänger vom Plakat", "Ein Polizist", "Der Hoteldirektor" ]
+
+literal:
+  dialog:
+    - "Endlich! Ich dich-erwarte seit einer Stunde. Was-ist-es das sich-ist ereignet?"
+    - "Ich ging als ich-habe gesehen einen Unfall."
+    - "Oh nein! Jemand war verletzt?"
+    - "Glücklicherweise, es nicht-dort hatte niemanden in dem Auto."
+    - "Niemand? Und wer fuhr?"
+    - "Niemand! Das Auto hat gerutscht ganz allein auf dem Schnee."
+    - "Das-war welches Auto?"
+    - "Dasjenige von Frau Laurent."
+    - "Dasjenige von Frau Laurent? Aber sie hatte gelassen ihre Tasche drinnen, mit unseren Hausaufgaben!"
+  story:
+    - "Es machte sehr kalt in Montréal, und Malik hatte Hunger."
+    - "Er hat gekauft eine Poutine, welche Pommes mit von-dem Käse und von der Soße."
+    - "Während dass-er suchte eine Gabel, jemand hat genommen die Schachtel."
+    - "He! Das-war die meine!"
+    - "Der Dieb rannte sehr schnell, aber plötzlich, er hat gerutscht."
+    - "Malik ihn-hat erkannt. Das-war Papi!"
+    - "Entschuldige-mich! Diejenige die ich-habe bestellt ist noch in der Küche!"
+    - "Glücklicherweise, er nicht-hatte (nicht) noch gegessen die Pommes."
+  listening:
+    - "Gestern Abend, ich kam-zurück von-einem Konzert in U-Bahn."
+    - "Es war spät, und ich-war sehr müde."
+    - "Plötzlich, ich-habe gesehen einen Geldbeutel unter meinem Sitz."
+    - "Jemand ihn-hatte vergessen. Es nicht-dort hatte (nicht) von Name."
+    - "Drinnen, es dort hatte zwei Karten von Zirkus und ein Foto von Hund."
+    - "Ich bin gegangen zu der Polizei, aber das Büro war schon geschlossen."
+    - "Sie kennen diesen Hund? Telefonieren-Sie-mir!"
+  reading:
+    - "Frau Laurent fuhr-hinauf zum zehnten Stockwerk von-einem Hotel von Montréal."
+    - "Plötzlich, der-Aufzug sich-ist angehalten, und das Licht sich-ist ausgemacht."
+    - "Sie hat gedrückt auf alle die Knöpfe, aber sie war festgefahren."
+    - "Ein Unbekannter war da auch. Er hatte eine schöne Stimme."
+    - "Während all dieser Zeit, er erzählte welche Witze."
+    - "Frau Laurent lachte und nicht-hatte mehr Angst."
+    - "Nach zwanzig Minuten, die Tür sich-ist geöffnet."
+    - "Sie war erleichtert. Und der-Unbekannte? Das-war der Sänger von dem-Plakat!"

@@ -299,7 +299,7 @@ reading:
     - { id: la-bouche, fr: "la bouche", de: "der Mund" }
   lines:
     - { fr: "Le samedi, Papi va au marché avec son panier.", de: "Samstags geht Papi mit seinem Korb auf den Markt." }
-    - { fr: "Il va tôt, parce que le poisson est très frais.", de: "Er geht früh hin, weil der Fisch dann ganz frisch ist." }
+    - { fr: "Il va tôt parce que le poisson est très frais.", de: "Er geht früh hin, weil der Fisch dann ganz frisch ist." }
     - { fr: "Les crevettes sont trop chères.", de: "Die Garnelen sind zu teuer." }
     - { fr: "Il achète des pommes et un grand poisson.", de: "Er kauft Äpfel und einen großen Fisch." }
     - { fr: "Le panier est lourd et Papi est fatigué.", de: "Der Korb ist schwer und Papi ist müde." }

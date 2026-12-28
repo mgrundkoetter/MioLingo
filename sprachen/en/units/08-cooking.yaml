@@ -8,7 +8,7 @@ lessons:
       id: a-cup-of
       title: "Eine Tasse Tee: a cup of tea"
       text:
-        - "Zwischen der Menge und der Sache steht im Englischen immer *of*: *a cup of tea*."
+        - "Zwischen Wörtern wie *cup* oder *slice* und der Sache steht im Englischen *of*: *a cup of tea*."
         - "Das hilft bei allem, was man nicht zählen kann, zum Beispiel Brot, Käse oder Wasser: *two slices of bread*."
       examples:
         - { en: "a glass of milk", de: "ein Glas Milch" }
@@ -85,7 +85,7 @@ lessons:
       - { id: sour, en: "sour", de: "sauer" }
       - { id: pan, en: "pan", de: "Pfanne" }
     sentences:
-      - { id: s13, en: "The pan isn't hot enough.", de: "Die Pfanne ist nicht heiß genug.", alt: [ "The pan is not hot enough yet." ], gap: [ "enough", "too", "much" ], why: "„Genug“ steht hinter der Eigenschaft: *hot enough*.", rule: too-enough }
+      - { id: s13, en: "The pan isn't hot enough.", de: "Die Pfanne ist nicht heiß genug.", gap: [ "enough", "too", "much" ], why: "„Genug“ steht hinter der Eigenschaft: *hot enough*.", rule: too-enough }
       - { id: s14, en: "This soup is too spicy for me.", de: "Diese Suppe ist mir zu scharf.", alt: [ "This soup's too spicy for me.", "This soup is too hot for me.", "The soup is too spicy for me." ], gap: [ "too", "enough", "much" ], why: "„Zu scharf“ heißt *too spicy*.", rule: too-enough }
       - { id: s15, en: "Have we got enough salt?", de: "Haben wir genug Salz?", alt: [ "Do we have enough salt?", "Is there enough salt?" ], gap: [ "enough", "too", "many" ], why: "„Genug“ steht vor der Sache: *enough salt*.", rule: too-enough }
       - { id: s16, en: "There are too many cooks in the kitchen.", de: "In der Küche sind zu viele Köche.", alt: [ "In the kitchen there are too many cooks.", "There are too many chefs in the kitchen." ], gap: [ "many", "much", "little" ], why: "Köche kann man zählen, also *too many*.", rule: too-enough }
@@ -160,11 +160,11 @@ dialog:
       de: "Wie viele Zwiebeln brauchen wir?"
       why: "Zwiebeln kann man zählen, also *how many*."
     - { en: "Three. Have we got enough rice?", de: "Drei. Haben wir genug Reis?" }
-    - options: [ "Yes, but there aren't any eggs.", "Yes, but there aren't some eggs.", "Yes, but there isn't an egg cup." ]
+    - options: [ "Yes, but there aren't any eggs.", "Yes, but there aren't some eggs.", "Yes, but there isn't any eggs." ]
       de: "Ja, aber es gibt keine Eier."
-      why: "Nach „nicht“ steht *any*."
+      why: "Nach „nicht“ steht *any*, und Eier sind mehrere: *there aren't any*."
     - { en: "We don't need any. Now add a little salt.", de: "Wir brauchen keine. Gib jetzt ein bisschen Salz dazu." }
-    - options: [ "Oh no, that was too much!", "Oh no, that was too many!", "Oh no, that was too little!" ]
+    - options: [ "Oh no, that was too much!", "Oh no, that was too many!", "Oh no, that was too few!" ]
       de: "Oh nein, das war zu viel!"
       why: "Salz kann man nicht zählen, also *too much*."
     - { en: "Don't worry. Add a cup of water and stir slowly.", de: "Keine Sorge. Gib eine Tasse Wasser dazu und rühr langsam um." }

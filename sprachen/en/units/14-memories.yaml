@@ -1,0 +1,297 @@
+id: memories
+title: "Erinnerungen"
+subtitle: "Erzählen, was vorher war und was jemand gesagt hat"
+stage: 4
+picture: { en: "The Sydney Opera House", de: "Die Oper von Sydney" }
+lessons:
+  - rule:
+      id: past-perfect
+      title: "Vorher passiert: had seen"
+      text:
+        - "Erzählst du von früher und etwas war da schon vorbei, nimmst du *had* und die dritte Form: *The train had left.*"
+        - "*Had* ist bei allen Personen gleich. Mit „nicht“ heißt es *hadn't*."
+      examples:
+        - { en: "I had forgotten my key.", de: "Ich hatte meinen Schlüssel vergessen." }
+        - { en: "She hadn't eaten.", de: "Sie hatte nichts gegessen." }
+        - { en: "Had you met before?", de: "Hattet ihr euch schon vorher getroffen?" }
+      note: "Im Deutschen heißt es manchmal „war“: *They had gone* heißt „sie waren gegangen“. Im Englischen ist es immer *had*."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Beide Sätze blicken von einem Moment in der Vergangenheit noch weiter zurück. Welches Wort zeigt das?"
+      options: [ "„had“ oder „hadn't“", "„was“ oder „wasn't“", "„did“ oder „didn't“" ]
+    words:
+      - { id: concert, en: "concert", de: "Konzert" }
+      - { id: performance, en: "performance", de: "Aufführung, Auftritt" }
+      - { id: stage, en: "stage", de: "Bühne" }
+      - { id: curtain, en: "curtain", de: "Vorhang" }
+      - { id: to-realise, en: "to realise", de: "merken, erkennen" }
+    sentences:
+      - { id: s01, en: "The concert had already started.", de: "Das Konzert hatte schon angefangen.", alt: [ "The concert had already begun.", "The concert had started already." ], gap: [ "had", "has", "was" ], why: "Es war vorher passiert, also *had*.", rule: past-perfect }
+      - { id: s02, en: "We hadn't bought any tickets.", de: "Wir hatten keine Karten gekauft.", alt: [ "We had bought no tickets.", "We hadn't got any tickets." ], gap: [ "hadn't", "haven't", "didn't" ], why: "*Had* und *not* werden zu *hadn't*.", rule: past-perfect }
+      - { id: s03, en: "Then I realised that I had lost my phone.", de: "Da merkte ich, dass ich mein Handy verloren hatte.", alt: [ "Then I noticed that I had lost my phone.", "I realised then that I had lost my phone.", "Then I realised I had lost my phone." ], gap: [ "lost", "lose", "losing" ], why: "Nach *had* steht die dritte Form: *lose, lost, lost*.", rule: past-perfect }
+      - { id: s04, en: "The guests had gone home.", de: "Die Gäste waren nach Hause gegangen.", gap: [ "gone", "went", "go" ], why: "Nach *had* steht die dritte Form: *go, went, gone*.", rule: past-perfect }
+      - { id: s05, en: "Had you ever seen such a big stage?", de: "Hattest du jemals so eine große Bühne gesehen?", alt: [ "Had you ever seen such a big stage before?" ], gap: [ "such", "so", "very" ], why: "Danach kommt eine Sache, also *such*.", rule: so-such }
+      - { id: s06, en: "The curtain was opened slowly.", de: "Der Vorhang wurde langsam geöffnet.", alt: [ "They slowly opened the curtain.", "The curtain was slowly opened.", "The curtains were opened slowly." ], gap: [ "opened", "open", "opening" ], why: "Nach *was* steht hier die dritte Form.", rule: passive-past }
+  - rule:
+      id: before-after
+      title: "Bevor und nachdem"
+      text:
+        - "*After* heißt „nachdem“, *before* „bevor“. Das Frühere steht mit *had*, das Spätere in der einfachen Vergangenheit."
+        - "Ist dieselbe Person gemeint, geht es auch kürzer mit -ing: *after eating*, nach dem Essen."
+      examples:
+        - { en: "After he had eaten, he slept.", de: "Nachdem er gegessen hatte, schlief er." }
+        - { en: "I had read the book before I saw the film.", de: "Ich hatte das Buch gelesen, bevor ich den Film sah." }
+        - { en: "before going to bed", de: "vor dem Schlafengehen" }
+      note: "Bei *when* macht *had* den Unterschied: *When we came, she left* heißt: Sie ging dann. *When we came, she had left* heißt: Sie war schon weg."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "In jedem Satz passieren zwei Dinge. Welches steht mit „had“?"
+      options: [ "Das, was zuerst war", "Das, was danach kam", "Immer das, was vorn im Satz steht" ]
+    words:
+      - { id: before, en: "before", de: "bevor, vor" }
+      - { id: after, en: "after", de: "nachdem, nach" }
+      - { id: seat, en: "seat", de: "Sitzplatz" }
+      - { id: actor, en: "actor", de: "Schauspieler, Schauspielerin" }
+      - { id: to-clap, en: "to clap", de: "klatschen" }
+    sentences:
+      - { id: s07, en: "After we had found our seats, the music began.", de: "Nachdem wir unsere Plätze gefunden hatten, begann die Musik.", alt: [ "The music began after we had found our seats.", "After we had found our seats, the music started.", "After we found our seats, the music began." ], gap: [ "After", "Before", "While" ], why: "„Nachdem“ heißt *after*.", rule: before-after }
+      - { id: s08, en: "She had practised for weeks before she sang.", de: "Sie hatte wochenlang geübt, bevor sie sang.", alt: [ "Before she sang, she had practised for weeks.", "She had been practising for weeks before she sang." ], gap: [ "before", "after", "since" ], why: "„Bevor“ heißt *before*.", rule: before-after }
+      - { id: s09, en: "After he had thanked us, the actor left the stage.", de: "Nachdem er uns gedankt hatte, verließ der Schauspieler die Bühne.", alt: [ "The actor left the stage after he had thanked us.", "After thanking us, the actor left the stage." ], gap: [ "had", "has", "was" ], why: "Das Danken war zuerst, also *had*.", rule: before-after }
+      - { id: s10, en: "Everybody clapped after the concert.", de: "Nach dem Konzert klatschten alle.", alt: [ "After the concert everybody clapped.", "After the concert everyone clapped.", "Everyone clapped after the concert." ], gap: [ "clapped", "claps", "clapping" ], why: "Es ist vorbei, also Vergangenheit.", rule: past-ed }
+      - { id: s11, en: "Turn off your phone before going in.", de: "Schalte dein Handy aus, bevor du hineingehst.", alt: [ "Turn your phone off before going in.", "Turn off your phone before you go in.", "Before going in, turn off your phone.", "Turn your phone off before you go in.", "Switch off your phone before you go in." ], gap: [ "going", "go", "went" ], why: "Ohne neue Person steht nach *before* das Verb mit -ing.", rule: before-after }
+      - { id: s12, en: "When we arrived, the bus had left.", de: "Als wir ankamen, war der Bus schon abgefahren.", alt: [ "When we arrived, the bus had already left.", "The bus had left when we arrived.", "The bus had already left when we arrived." ], gap: [ "left", "leave", "leaving" ], why: "Nach *had* steht die dritte Form: *leave, left, left*.", rule: past-perfect }
+  - rule:
+      id: said-that
+      title: "Er sagte, dass …"
+      text:
+        - "Erzählst du weiter, was jemand gesagt hat, rutscht das Verb eine Stufe zurück: *I am tired* wird zu *He said that he was tired*."
+        - "Aus *have* wird *had*, aus *will* wird *would*, aus *can* wird *could*. Auch *I* und *my* passt du an."
+      examples:
+        - { en: "She said that she lived here.", de: "Sie sagte, dass sie hier wohnt." }
+        - { en: "He told me that he had won.", de: "Er erzählte mir, dass er gewonnen hatte." }
+        - { en: "They said they would come.", de: "Sie sagten, sie würden kommen." }
+      note: "Nach *tell* steht immer, wem: *He told me*. Nach *say* nicht: *He said*. Das Wort *that* darfst du weglassen."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Beide Sätze geben wieder, was jemand gesagt hat. Was passiert mit „is“ und „will“?"
+      options: [ "Sie werden zu „was“ und „would“.", "Sie bleiben gleich.", "Sie fallen weg." ]
+    words:
+      - { id: to-say, en: "to say", de: "sagen" }
+      - { id: to-tell, en: "to tell", de: "erzählen, sagen" }
+      - { id: truth, en: "truth", de: "Wahrheit" }
+      - { id: to-lie, en: "to lie", de: "lügen" }
+      - { id: news, en: "news", de: "Nachricht, Neuigkeiten" }
+    sentences:
+      - { id: s13, en: "Ruby said that she was tired.", de: "Ruby sagte, dass sie müde ist.", alt: [ "Ruby said she was tired.", "Ruby said that she's tired." ], gap: [ "was", "be", "been" ], why: "Beim Weitererzählen wird aus *am* oder *is* *was*.", rule: said-that }
+      - { id: s14, en: "He told me that he would come later.", de: "Er sagte mir, dass er später kommen würde.", alt: [ "He told me he would come later." ], gap: [ "would", "will", "is" ], why: "Beim Weitererzählen wird aus *will* *would*.", rule: said-that }
+      - { id: s15, en: "She said that she had seen a ghost.", de: "Sie sagte, dass sie einen Geist gesehen hatte.", alt: [ "She said she had seen a ghost.", "She said that she saw a ghost.", "She said she saw a ghost." ], gap: [ "said", "told", "asked" ], why: "Es steht nicht da, wem sie es sagt, also *said*.", rule: said-that }
+      - { id: s16, en: "I told him the truth.", de: "Ich habe ihm die Wahrheit gesagt.", alt: [ "I've told him the truth." ], gap: [ "told", "said", "spoke" ], why: "Es steht da, wem: *told him*.", rule: said-that }
+      - { id: s17, en: "The news was very good.", de: "Die Nachricht war sehr gut.", alt: [ "The news was really good." ], gap: [ "was", "were", "are" ], why: "*News* sieht aus wie Mehrzahl, ist aber Einzahl.", rule: said-that }
+      - { id: s18, en: "I think that he was lying.", de: "Ich glaube, dass er gelogen hat.", alt: [ "I think he was lying.", "I think that he lied.", "I think he lied." ], gap: [ "lying", "lie", "lies" ], why: "Nach *was* steht das Verb hier mit -ing. Aus *lie* wird *lying*.", rule: past-progressive }
+  - rule:
+      id: asked-if
+      title: "Sie fragte, ob …"
+      text:
+        - "„Ob“ heißt *if* oder *whether*: *He asked if I was hungry.* Bei Fragewörtern bleibt das Fragewort: *She asked where I lived.*"
+        - "Die Frage wird dabei zum normalen Satz. Also kein *do* und kein Tausch der Plätze."
+      examples:
+        - { en: "He asked me if I was ready.", de: "Er fragte mich, ob ich fertig bin." }
+        - { en: "She asked what I wanted.", de: "Sie fragte, was ich will." }
+        - { en: "They asked whether we knew him.", de: "Sie fragten, ob wir ihn kennen." }
+      note: "Vergleiche: *Where do you live?* wird zu *She asked where I lived.*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Aus einer Frage ist hier ein normaler Satz geworden. Wo steht das Verb?"
+      options: [ "Hinter der Person", "Vor der Person", "Ganz am Anfang" ]
+    words:
+      - { id: to-wonder, en: "to wonder", de: "sich fragen" }
+      - { id: whether, en: "whether", de: "ob" }
+      - { id: to-reply, en: "to reply", de: "antworten" }
+      - { id: stranger, en: "stranger", de: "Fremder, Fremde" }
+      - { id: memory, en: "memory", de: "Erinnerung" }
+    sentences:
+      - { id: s19, en: "A stranger asked me if I was from Sydney.", de: "Ein Fremder fragte mich, ob ich aus Sydney komme.", alt: [ "A stranger asked me whether I was from Sydney.", "A stranger asked me if I came from Sydney." ], gap: [ "if", "that", "when" ], why: "„Ob“ heißt *if* oder *whether*.", rule: asked-if }
+      - { id: s20, en: "She asked where I lived.", de: "Sie fragte, wo ich wohne.", alt: [ "She asked me where I lived.", "She asked where I live." ], gap: [ "lived", "do live", "living" ], why: "In der wiedergegebenen Frage steht kein *do*.", rule: asked-if }
+      - { id: s21, en: "I wondered whether he remembered me.", de: "Ich fragte mich, ob er sich an mich erinnert.", alt: [ "I wondered if he remembered me.", "I asked myself whether he remembered me.", "I asked myself if he remembered me." ], gap: [ "whether", "that", "because" ], why: "„Ob“ heißt *if* oder *whether*.", rule: asked-if }
+      - { id: s22, en: "He replied that he couldn't swim.", de: "Er antwortete, dass er nicht schwimmen kann.", alt: [ "He replied he couldn't swim.", "He answered that he couldn't swim." ], gap: [ "couldn't", "can't", "isn't" ], why: "Beim Weitererzählen wird aus *can't* *couldn't*.", rule: said-that }
+      - { id: s23, en: "It's my earliest memory.", de: "Es ist meine früheste Erinnerung.", alt: [ "That's my earliest memory.", "This is my earliest memory." ], gap: [ "earliest", "earlier", "early" ], why: "„Früheste“ heißt *earliest*.", rule: superlative }
+      - { id: s24, en: "They asked what had happened.", de: "Sie fragten, was passiert war.", alt: [ "They asked what happened.", "They asked us what had happened." ], gap: [ "had", "has", "did" ], why: "Es war vorher passiert, also *had*.", rule: past-perfect }
+  - rule:
+      id: told-to
+      title: "Er bat mich zu …"
+      text:
+        - "Gibst du eine Bitte oder einen Befehl wieder, nimmst du *asked* oder *told*, dann die Person und *to*: *She told me to wait.*"
+        - "„Nicht“ steht vor dem *to*: *She told me not to wait.*"
+      examples:
+        - { en: "He asked us to help.", de: "Er bat uns zu helfen." }
+        - { en: "I told him to stop.", de: "Ich sagte ihm, er soll aufhören." }
+        - { en: "She warned me not to go.", de: "Sie warnte mich hinzugehen." }
+      note: "Genauso geht es mit *want*: *I want you to come* heißt „ich will, dass du kommst“."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Hier sagt jemand, was ein anderer tun soll. Was folgt nach der Person?"
+      options: [ "„to“ und die Grundform", "„that“ und die Vergangenheit", "ein Verb mit „-ing“" ]
+    words:
+      - { id: to-warn, en: "to warn", de: "warnen" }
+      - { id: to-remind, en: "to remind", de: "erinnern (jemanden)" }
+      - { id: to-invite, en: "to invite", de: "einladen" }
+      - { id: to-bring, en: "to bring", de: "mitbringen" }
+      - { id: to-keep, en: "to keep", de: "behalten" }
+    sentences:
+      - { id: s25, en: "She told me to bring a jacket.", de: "Sie sagte mir, ich soll eine Jacke mitbringen.", alt: [ "She told me that I should bring a jacket.", "She told me I should bring a jacket.", "She told me to bring a jacket with me.", "She told me to take a jacket." ], gap: [ "bring", "brought", "bringing" ], why: "Nach *told me to* steht die Grundform.", rule: told-to }
+      - { id: s26, en: "He asked us not to talk.", de: "Er bat uns, nicht zu reden.", alt: [ "He asked us not to speak.", "He asked us to not talk." ], gap: [ "not", "don't", "no" ], why: "„Nicht“ steht als *not* vor dem *to*.", rule: told-to }
+      - { id: s27, en: "Remind me to call my grandma.", de: "Erinnere mich daran, meine Oma anzurufen.", alt: [ "Remind me to phone my grandma.", "Remind me to ring my grandma.", "Remind me to call my grandmother." ], gap: [ "to", "that", "for" ], why: "Nach der Person steht *to* mit der Grundform.", rule: told-to }
+      - { id: s28, en: "We were invited to a concert.", de: "Wir wurden zu einem Konzert eingeladen.", alt: [ "We've been invited to a concert.", "We got invited to a concert." ], gap: [ "invited", "invite", "inviting" ], why: "Nach *were* steht hier die dritte Form.", rule: passive-past }
+      - { id: s29, en: "I want you to keep this ring.", de: "Ich will, dass du diesen Ring behältst.", alt: [ "I'd like you to keep this ring." ], gap: [ "to", "that", "will" ], why: "Nach *want you* steht *to* mit der Grundform.", rule: told-to }
+      - { id: s30, en: "They warned him not to swim there.", de: "Sie warnten ihn davor, dort zu schwimmen.", alt: [ "They warned him not to swim in there.", "They warned him about swimming there.", "They warned him against swimming there." ], gap: [ "swim", "swam", "swimming" ], why: "Nach *not to* steht die Grundform.", rule: told-to }
+
+dialog:
+  title: "Das alte Programmheft"
+  setting: "Du sitzt mit Rose vor der Oper von Sydney. Sie hält ein vergilbtes Programmheft in der Hand."
+  partner: rose
+  turns:
+    - { en: "I was here in 1973, you know, just after they had opened it.", de: "Weißt du, ich war 1973 hier, kurz nachdem sie eröffnet worden war." }
+    - options: [ "Did you come alone?", "Had you came alone?", "Were you come alone?" ]
+      de: "Bist du allein gekommen?"
+      why: "Nach *did* steht die Grundform."
+    - { en: "Yes. After I had sold my car, I bought a ticket to Sydney.", de: "Ja. Nachdem ich mein Auto verkauft hatte, kaufte ich ein Ticket nach Sydney." }
+    - options: [ "What did your parents say?", "What did your parents tell?", "What had your parents say?" ]
+      de: "Was haben deine Eltern gesagt?"
+      why: "Es steht nicht da, wem, also *say*."
+    - { en: "They told me not to go. My mother said that I was crazy!", de: "Sie sagten mir, ich soll nicht fahren. Meine Mutter sagte, ich sei verrückt!" }
+    - options: [ "But you went anyway!", "But you had go anyway!", "But you gone anyway!" ]
+      de: "Aber du bist trotzdem gefahren!"
+      why: "Es ist vorbei: *go, went*."
+    - { en: "Of course. And that evening the man in the next seat asked me if I was cold.", de: "Natürlich. Und an dem Abend fragte mich der Mann auf dem Platz neben mir, ob mir kalt ist." }
+    - options: [ "Did he give you his jacket?", "Did he gave you his jacket?", "Did he tell you his jacket?" ]
+      de: "Hat er dir seine Jacke gegeben?"
+      why: "Nach *did* steht die Grundform."
+    - { en: "He did. He had left his passport in it!", de: "Ja. Er hatte seinen Reisepass darin gelassen!" }
+    - options: [ "Did you see him again?", "Did you saw him again?", "Had you see him again?" ]
+      de: "Hast du ihn wiedergesehen?"
+      why: "Nach *did* steht die Grundform."
+    - { en: "Every day for forty years, dear. He was Ben's grandpa.", de: "Vierzig Jahre lang jeden Tag, mein Schatz. Er war Bens Opa." }
+
+story:
+  title: "The night I sang"
+  lines:
+    - { en: "When I was twenty, I worked as a cleaner in a big theatre.", de: "Als ich zwanzig war, arbeitete ich in einem großen Theater als Putzfrau." }
+    - { en: "One evening, after everybody had left, I walked onto the stage.", de: "Eines Abends, nachdem alle gegangen waren, ging ich auf die Bühne." }
+    - { en: "I sang my favourite song to three hundred empty seats.", de: "Ich sang mein Lieblingslied vor dreihundert leeren Plätzen." }
+    - { en: "When I had finished, somebody clapped.", de: "Als ich fertig war, klatschte jemand." }
+    - { en: "A stranger asked me if I sang every night.", de: "Ein Fremder fragte mich, ob ich jeden Abend singe." }
+    - { en: "I replied that I only cleaned the floor.", de: "Ich antwortete, dass ich nur den Boden putze." }
+    - { en: "He told me to come back the next day in a nice dress.", de: "Er sagte mir, ich soll am nächsten Tag in einem schönen Kleid wiederkommen." }
+    - { en: "And then you became a star, Grandma?", de: "Und dann wurdest du ein Star, Oma?", voice: ben }
+    - { en: "No, dear. He was the cook, and he needed a waitress!", de: "Nein, mein Schatz. Er war der Koch und brauchte eine Kellnerin!" }
+  questions:
+    - { q: "Wann ging Rose auf die Bühne?", options: [ "Nachdem alle gegangen waren", "Vor dem Konzert", "In der Pause" ] }
+    - { q: "Was sagte der Fremde?", options: [ "Sie soll am nächsten Tag wiederkommen.", "Sie soll sofort aufhören.", "Sie soll den Boden putzen." ] }
+    - { q: "Wer war der Fremde?", options: [ "Der Koch", "Ein berühmter Sänger", "Der Direktor" ] }
+
+listening:
+  title: "Bens neue Geschichte"
+  setting: "Ben ruft dich nach dem Theaterabend an."
+  figure: ben
+  lines:
+    - { en: "Hey! You won't believe what happened at the opera.", de: "Hey! Du wirst nicht glauben, was in der Oper passiert ist.", voice: ben }
+    - { en: "Grandma had told me to wear a tie, but I had forgotten it.", de: "Oma hatte mir gesagt, ich soll eine Krawatte tragen, aber ich hatte sie vergessen.", voice: ben }
+    - { en: "Before we went in, a man asked me if I worked there.", de: "Bevor wir hineingingen, fragte mich ein Mann, ob ich dort arbeite.", voice: ben }
+    - { en: "I didn't understand him, so I said yes.", de: "Ich habe ihn nicht verstanden, also habe ich Ja gesagt.", voice: ben }
+    - { en: "Two minutes later I was standing on the stage with a plastic tree!", de: "Zwei Minuten später stand ich mit einem Plastikbaum auf der Bühne!", voice: ben }
+    - { en: "He had told me not to move, so I stood there for an hour.", de: "Er hatte mir gesagt, ich soll mich nicht bewegen, also stand ich eine Stunde lang da.", voice: ben }
+    - { en: "Grandma said that I was the best tree she had ever seen.", de: "Oma sagte, ich sei der beste Baum gewesen, den sie je gesehen hat.", voice: ben }
+  gist: { q: "Was ist Ben passiert?", options: [ "Er stand aus Versehen auf der Bühne.", "Er hat die Oper verpasst.", "Er hat eine Arbeit im Theater gesucht." ] }
+  details:
+    - { q: "Was hatte Ben vergessen?", options: [ "Die Krawatte", "Die Karten", "Sein Handy" ] }
+    - { q: "Was wollte der Mann wissen?", options: [ "Ob Ben dort arbeitet", "Ob Ben singen kann", "Wo Bens Platz ist" ] }
+    - { q: "Was sagte Rose am Ende?", options: [ "Ben war der beste Baum.", "Ben hat schön gesungen.", "Ben soll nach Hause gehen." ] }
+  points:
+    - "Ben hatte seine Krawatte vergessen."
+    - "Ein Mann fragte ihn, ob er dort arbeitet, und er sagte Ja."
+    - "Dann stand er mit einem Plastikbaum auf der Bühne."
+    - "Er durfte sich eine Stunde lang nicht bewegen."
+    - "Rose fand, er war der beste Baum."
+
+tell:
+  title: "Eine Erinnerung"
+  task: "Erzähl von einem Erlebnis, an das du dich gut erinnerst, und was die Leute gesagt haben."
+  voice: rose
+  cues:
+    - { de: "Was war vorher passiert?", en: "We had …" }
+    - { de: "Was passierte dann?", en: "After … / When …" }
+    - { de: "Wer hat was gesagt?", en: "My mum said that … / She told me to …" }
+  lines:
+    - { en: "When I was six, I got lost at a market. My mum had told me not to run away.", de: "Als ich sechs war, ging ich auf einem Markt verloren. Meine Mutter hatte mir gesagt, ich soll nicht weglaufen." }
+    - { en: "After I had looked everywhere, I asked a stranger if she knew my mum.", de: "Nachdem ich überall gesucht hatte, fragte ich eine Fremde, ob sie meine Mutter kennt." }
+    - { en: "She said that she didn't, but she gave me a strawberry. Then I saw my mum behind her!", de: "Sie sagte Nein, aber sie gab mir eine Erdbeere. Dann sah ich meine Mutter hinter ihr!" }
+
+reading:
+  title: "The drawer in the attic"
+  words:
+    - { id: attic, en: "attic", de: "Dachboden" }
+    - { id: dust, en: "dust", de: "Staub" }
+    - { id: diary, en: "diary", de: "Tagebuch" }
+    - { id: wedding, en: "wedding", de: "Hochzeit" }
+    - { id: to-marry, en: "to marry", de: "heiraten" }
+    - { id: suit, en: "suit", de: "Anzug" }
+    - { id: ship, en: "ship", de: "Schiff" }
+    - { id: to-cry, en: "to cry", de: "weinen" }
+    - { id: lonely, en: "lonely", de: "einsam" }
+    - { id: drawer, en: "drawer", de: "Schublade" }
+  lines:
+    - { en: "After Rose's aunt had died, Rose went up to the attic of her house.", de: "Nachdem Roses Tante gestorben war, ging Rose auf den Dachboden ihres Hauses." }
+    - { en: "Under the dust she found a drawer which nobody had opened for years.", de: "Unter dem Staub fand sie eine Schublade, die seit Jahren niemand geöffnet hatte." }
+    - { en: "There was a diary in it, and a photo of a man in a suit.", de: "Darin lagen ein Tagebuch und ein Foto von einem Mann im Anzug." }
+    - { en: "In 1958 her aunt had met a sailor whose ship was going to Australia.", de: "1958 hatte ihre Tante einen Seemann getroffen, dessen Schiff nach Australien fuhr." }
+    - { en: "He had asked her if she would marry him, and she had said yes.", de: "Er hatte sie gefragt, ob sie ihn heiraten würde, und sie hatte Ja gesagt." }
+    - { en: "But her father told her not to go, and the wedding never happened.", de: "Aber ihr Vater sagte ihr, sie soll nicht gehen, und die Hochzeit fand nie statt." }
+    - { en: "On the last page she had written that she was lonely without him.", de: "Auf die letzte Seite hatte sie geschrieben, dass sie ohne ihn einsam war." }
+    - { en: "Rose cried a little. Then she saw an address in Sydney.", de: "Rose weinte ein bisschen. Dann sah sie eine Adresse in Sydney." }
+    - { en: "Last week she knocked on a blue door, and an old man in a suit opened it.", de: "Letzte Woche klopfte sie an eine blaue Tür, und ein alter Mann im Anzug öffnete." }
+  questions:
+    - { q: "Was fand Rose in der Schublade?", options: [ "Ein Tagebuch und ein Foto", "Einen Ring", "Geld und einen Reisepass" ] }
+    - { q: "Warum gab es keine Hochzeit?", options: [ "Der Vater war dagegen.", "Das Schiff ging unter.", "Die Tante wollte nicht." ] }
+    - { q: "Was tat Rose mit der Adresse?", options: [ "Sie fuhr hin und klopfte an.", "Sie schrieb einen Brief.", "Sie warf sie weg." ] }
+
+literal:
+  dialog:
+    - "Ich war hier in 1973, du weißt, gerade nachdem sie hatten eröffnet es."
+    - "Tatest du kommen allein?"
+    - "Ja. Nachdem ich hatte verkauft mein Auto, ich kaufte ein Ticket nach Sydney."
+    - "Was taten deine Eltern sagen?"
+    - "Sie sagten mir nicht zu gehen. Meine Mutter sagte dass ich war verrückt!"
+    - "Aber du gingst trotzdem!"
+    - "Von Kurs. Und jenen Abend der Mann in dem nächsten Sitz fragte mich ob ich war kalt."
+    - "Tat er geben dir seine Jacke?"
+    - "Er tat. Er hatte gelassen seinen Pass in ihr!"
+    - "Tatest du sehen ihn wieder?"
+    - "Jeden Tag für vierzig Jahre, Schatz. Er war Bens Opa."
+  story:
+    - "Als ich war zwanzig, ich arbeitete als eine Putzkraft in einem großen Theater."
+    - "Einen Abend, nachdem jeder hatte verlassen, ich ging auf die Bühne."
+    - "Ich sang mein Lieblings Lied zu drei hundert leeren Sitzen."
+    - "Als ich hatte beendet, jemand klatschte."
+    - "Ein Fremder fragte mich ob ich sang jede Nacht."
+    - "Ich antwortete dass ich nur putzte den Boden."
+    - "Er sagte mir zu kommen zurück den nächsten Tag in einem schönen Kleid."
+    - "Und dann du wurdest ein Star, Oma?"
+    - "Nein, Schatz. Er war der Koch, und er brauchte eine Kellnerin!"
+  listening:
+    - "Hey! Du wirst-nicht glauben was passierte in der Oper."
+    - "Oma hatte gesagt mir zu tragen eine Krawatte, aber ich hatte vergessen sie."
+    - "Bevor wir gingen hinein, ein Mann fragte mich ob ich arbeitete dort."
+    - "Ich tat-nicht verstehen ihn, also ich sagte ja."
+    - "Zwei Minuten später ich war stehend auf der Bühne mit einem Plastik Baum!"
+    - "Er hatte gesagt mir nicht zu bewegen, also ich stand dort für eine Stunde."
+    - "Oma sagte dass ich war der beste Baum sie hatte jemals gesehen."
+  reading:
+    - "Nachdem Roses Tante hatte gestorben, Rose ging hinauf zu dem Dachboden von ihrem Haus."
+    - "Unter dem Staub sie fand eine Schublade die niemand hatte geöffnet für Jahre."
+    - "Dort war ein Tagebuch in ihr, und ein Foto von einem Mann in einem Anzug."
+    - "In 1958 ihre Tante hatte getroffen einen Seemann dessen Schiff war gehend nach Australien."
+    - "Er hatte gefragt sie ob sie würde heiraten ihn, und sie hatte gesagt ja."
+    - "Aber ihr Vater sagte ihr nicht zu gehen, und die Hochzeit nie passierte."
+    - "Auf die letzte Seite sie hatte geschrieben dass sie war einsam ohne ihn."
+    - "Rose weinte ein wenig. Dann sie sah eine Adresse in Sydney."
+    - "Letzte Woche sie klopfte an eine blaue Tür, und ein alter Mann in einem Anzug öffnete sie."

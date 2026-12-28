@@ -68,7 +68,7 @@ lessons:
       - { id: s09, fr: "La salle de bains est à côté de ma chambre.", de: "Das Badezimmer ist neben meinem Zimmer.", gap: [ "ma", "mon", "mes" ], why: "*Chambre* ist weiblich, also *ma*.", rule: possessiv }
       - { id: s10, fr: "Mon chat est dans le salon. Il y dort.", de: "Meine Katze ist im Wohnzimmer. Sie schläft dort.", gap: [ "y", "en", "le" ], why: "„Dort“ heißt *y*.", rule: y }
       - { id: s11, fr: "Tu veux y aller aussi ?", de: "Willst du auch hingehen?", alt: [ "Est-ce que tu veux y aller aussi ?", "Tu veux aussi y aller ?", "Veux-tu y aller aussi ?" ], gap: [ "y", "en", "là" ], why: "Bei zwei Verben steht *y* vor der Grundform.", rule: y }
-      - { id: s12, fr: "Attention, l'escalier est dangereux !", de: "Vorsicht, die Treppe ist gefährlich! |" }
+      - { id: s12, fr: "Attention, l'escalier est dangereux !", de: "Vorsicht, die Treppe ist gefährlich!" }
   - rule:
       id: avant-apres
       title: "Vorher und nachher"
@@ -146,7 +146,7 @@ lessons:
       note: "In der Mehrzahl heißt es *les miens*, *les miennes*, *les tiens*, *les tiennes*."
     discover:
       sentences: [ s25, s27 ]
-      q: "„La mienne“ oder „le mien“: Wonach richtet sich das?"
+      q: "Einmal steht „la“, einmal „le“. Wonach richtet sich das?"
       options:
         - "Nach dem Ding, nicht nach der Person"
         - "Danach, ob ein Mädchen spricht"

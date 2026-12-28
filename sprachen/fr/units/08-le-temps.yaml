@@ -32,8 +32,8 @@ lessons:
       - { id: le-lac, fr: "le lac", de: "der See" }
     sentences:
       - { id: s01, fr: "Aujourd'hui, il fait beau.", de: "Heute ist schönes Wetter.", alt: [ "Il fait beau aujourd'hui." ], gap: [ "fait", "est", "a" ], why: "Beim Wetter steht *il fait*.", rule: wetter }
-      - { id: s02, fr: "Il pleut encore !", de: "Es regnet immer noch! |" }
-      - { id: s03, fr: "Il y a du vent sur le lac.", de: "Auf dem See ist es windig.", alt: [ "Sur le lac, il y a du vent." ], gap: [ "a", "est", "fait" ], why: "*Vent* ist ein Ding, also *il y a du vent*.", rule: wetter }
+      - { id: s02, fr: "Il pleut encore !", de: "Es regnet immer noch!" }
+      - { id: s03, fr: "Il y a du vent sur le lac.", de: "Auf dem See ist es windig.", alt: [ "Sur le lac, il y a du vent.", "Il fait du vent sur le lac.", "Sur le lac, il fait du vent." ], gap: [ "a", "est", "fait" ], why: "*Vent* ist ein Ding, also *il y a du vent*.", rule: wetter }
       - { id: s04, fr: "Il fait froid et il neige.", de: "Es ist kalt, und es schneit.", alt: [ "Il neige et il fait froid." ], gap: [ "froid", "froide", "froids" ], why: "Bei *il fait* bleibt das Wort immer gleich.", rule: wetter }
       - { id: s05, fr: "Un orage arrive !", de: "Ein Gewitter kommt!", alt: [ "Il y a un orage qui arrive !", "Voilà un orage !" ] }
       - { id: s06, fr: "Il y a beaucoup de neige.", de: "Es liegt viel Schnee.", gap: [ "de", "du", "de la" ], why: "Nach *beaucoup* steht nur *de*.", rule: mengen }
@@ -101,7 +101,7 @@ lessons:
       - { id: s15, fr: "Il fait froid, prends ton manteau !", de: "Es ist kalt, nimm deinen Mantel!", alt: [ "Il fait froid, mets ton manteau !" ] }
       - { id: s16, fr: "Vous partez à quelle heure ?", de: "Um wie viel Uhr fahrt ihr los?", alt: [ "À quelle heure est-ce que vous partez ?", "À quelle heure partez-vous ?", "À quelle heure vous partez ?" ], gap: [ "partez", "partons", "part" ], why: "Zu *vous* gehört *partez*.", rule: sortir-partir }
       - { id: s17, fr: "La nuit, le chat dort sur mon bonnet.", de: "Nachts schläft die Katze auf meiner Mütze.", alt: [ "Le chat dort sur mon bonnet la nuit." ], gap: [ "dort", "dors", "dorment" ], why: "*Le chat* ist ein *il*, also *dort*.", rule: sortir-partir }
-      - { id: s18, fr: "Léa est sortie dans le parc.", de: "Léa ist in den Park gegangen.", gap: [ "sortie", "sorti", "sortir" ], why: "Mit *être* passt sich das Partizip an. Léa ist eine *elle*, also mit -e.", rule: passe-compose-etre }
+      - { id: s18, fr: "Léa est sortie dans le parc.", de: "Léa ist in den Park gegangen.", alt: [ "Léa est allée au parc.", "Léa est allée dans le parc." ], gap: [ "sortie", "sorti", "sortir" ], why: "Mit *être* passt sich das Partizip an. Léa ist eine *elle*, also mit -e.", rule: passe-compose-etre }
   - rule:
       id: en-train-de
       title: "Gerade dabei: être en train de"
@@ -157,7 +157,7 @@ lessons:
       - { id: chaque, fr: "chaque", de: "jeder" }
       - { id: le-ski, fr: "le ski", de: "das Skifahren" }
       - { id: la-saison, fr: "la saison", de: "die Jahreszeit" }
-      - { id: le-degre, fr: "le degré", de: "das Grad" }
+      - { id: le-degre, fr: "le degré", de: "der Grad" }
       - { id: le-ciel, fr: "le ciel", de: "der Himmel" }
     sentences:
       - { id: s25, fr: "Il a plu toute la nuit.", de: "Es hat die ganze Nacht geregnet.", alt: [ "Toute la nuit, il a plu." ], gap: [ "toute", "tout", "toutes" ], why: "*Nuit* ist weiblich, also *toute*.", rule: tout-chaque }
@@ -218,7 +218,7 @@ listening:
     - { fr: "À Genève, il fait six degrés.", de: "In Genf sind es sechs Grad.", voice: henri }
     - { fr: "Cet après-midi, le vent arrive sur le lac.", de: "Am Nachmittag kommt Wind auf dem See auf.", voice: henri }
     - { fr: "Ne sortez pas en bateau aujourd'hui !", de: "Fahren Sie heute nicht mit dem Boot hinaus!", voice: henri }
-    - { fr: "Ce soir, il va pleuvoir pendant toute la nuit.", de: "Heute Abend fängt es an und regnet die ganze Nacht.", voice: henri }
+    - { fr: "Ce soir, il va pleuvoir toute la nuit.", de: "Ab heute Abend regnet es die ganze Nacht.", voice: henri }
     - { fr: "Demain, il va neiger en montagne. Bonne journée !", de: "Morgen schneit es in den Bergen. Einen schönen Tag!", voice: henri }
   gist:
     q: "Wie wird das Wetter an diesem Samstag?"
@@ -307,7 +307,7 @@ literal:
     - "In Genf, es macht sechs Grad."
     - "Diesen Nachmittag, der Wind kommt-an auf dem See."
     - "Nicht gehen-Sie-raus (nicht) in Boot heute!"
-    - "Diesen Abend, es wird regnen während ganzer der Nacht."
+    - "Diesen Abend, es wird regnen ganze die Nacht."
     - "Morgen, es wird schneien in Gebirge. Guten Tagesverlauf!"
   reading:
     - "In November, die Klasse besichtigt das Schloss von Chillon."

@@ -27,9 +27,9 @@ lessons:
       - { id: crowd, en: "crowd", de: "Menschenmenge" }
       - { id: view, en: "view", de: "Aussicht" }
     sentences:
-      - { id: s01, en: "We have visited the island.", de: "Wir haben die Insel besucht.", gap: [ "visited", "visit", "visiting" ], why: "Nach *have* steht die dritte Form, hier mit -ed.", rule: present-perfect }
+      - { id: s01, en: "We have visited the island.", de: "Wir haben die Insel besucht.", alt: [ "We visited the island." ], gap: [ "visited", "visit", "visiting" ], why: "Nach *have* steht die dritte Form, hier mit -ed.", rule: present-perfect }
       - { id: s02, en: "I have lost my hat in the crowd.", de: "Ich habe meinen Hut in der Menge verloren.", alt: [ "I lost my hat in the crowd.", "I've lost my hat in the crowd." ], gap: [ "lost", "lose", "losing" ], why: "*Lose* ist unregelmäßig: *lose, lost, lost*.", rule: present-perfect }
-      - { id: s03, en: "Ben has climbed a lot of stairs.", de: "Ben ist viele Treppen hochgestiegen.", alt: [ "Ben's climbed a lot of stairs.", "Ben has climbed many stairs." ], gap: [ "has", "have", "is" ], why: "Ben ist ein *he*, also *has*.", rule: present-perfect }
+      - { id: s03, en: "Ben has climbed a lot of stairs.", de: "Ben ist viele Treppen hochgestiegen.", alt: [ "Ben's climbed a lot of stairs.", "Ben has climbed many stairs.", "Ben climbed a lot of stairs." ], gap: [ "has", "have", "is" ], why: "Ben ist ein *he*, also *has*.", rule: present-perfect }
       - { id: s04, en: "Have you opened your suitcase?", de: "Hast du deinen Koffer geöffnet?", alt: [ "Did you open your suitcase?" ], gap: [ "Have", "Did", "Are" ], why: "Vor *you* und der dritten Form steht *have*.", rule: present-perfect }
       - { id: s05, en: "The view is beautiful.", de: "Die Aussicht ist wunderschön.", alt: [ "The view is wonderful.", "The view is lovely." ] }
       - { id: s06, en: "This is the highest skyscraper in the city.", de: "Das ist der höchste Wolkenkratzer der Stadt.", alt: [ "This is the tallest skyscraper in the city.", "That's the highest skyscraper in the city.", "That's the tallest skyscraper in the city.", "It's the tallest skyscraper in the city.", "It's the highest skyscraper in the city." ], gap: [ "highest", "higher", "high" ], why: "Mit *the* und -est sagst du, was an der Spitze steht.", rule: superlative }
@@ -87,7 +87,7 @@ lessons:
       - { id: famous, en: "famous", de: "berühmt" }
     sentences:
       - { id: s13, en: "Have you ever been abroad?", de: "Warst du schon einmal im Ausland?", alt: [ "Have you been abroad before?" ], gap: [ "ever", "never", "yesterday" ], why: "In der Frage heißt „schon einmal“ *ever*.", rule: ever-never }
-      - { id: s14, en: "I have never flown before.", de: "Ich bin noch nie geflogen.", alt: [ "I've never flown.", "I have never been on a plane." ], gap: [ "never", "ever", "not" ], why: "„Noch nie“ heißt *never*.", rule: ever-never }
+      - { id: s14, en: "I have never flown before.", de: "Ich bin noch nie geflogen.", alt: [ "I've never flown.", "I have never been on a plane." ], gap: [ "never", "ever", "no" ], why: "„Noch nie“ heißt *never*.", rule: ever-never }
       - { id: s15, en: "Ruby has never met a famous person.", de: "Ruby hat noch nie eine berühmte Person getroffen.", alt: [ "Ruby's never met a famous person.", "Ruby has never met anyone famous.", "Ruby has never met anybody famous.", "Ruby has never met a celebrity." ], gap: [ "has", "have", "is" ], why: "Ruby ist eine *she*, also *has*.", rule: ever-never }
       - { id: s16, en: "We've never taken the underground.", de: "Wir sind noch nie mit der U-Bahn gefahren.", alt: [ "We've never taken the subway.", "We've never gone by underground.", "We've never been on the underground.", "We've never travelled by underground." ], gap: [ "taken", "took", "take" ], why: "Nach *have* steht die dritte Form: *take, took, taken*.", rule: participles }
       - { id: s17, en: "Has he ever won a match?", de: "Hat er jemals ein Spiel gewonnen?", alt: [ "Did he ever win a match?", "Has he ever won a game?" ], gap: [ "Has", "Have", "Did" ], why: "Zu *he* gehört *has*.", rule: ever-never }

@@ -1,0 +1,298 @@
+id: plans
+title: "Pläne"
+subtitle: "Dich verabreden und sagen, was passieren wird oder könnte"
+stage: 4
+picture: { en: "The Great Barrier Reef", de: "Das Great Barrier Reef" }
+lessons:
+  - rule:
+      id: meeting-tomorrow
+      title: "Fest verabredet: I'm meeting"
+      text:
+        - "Was schon fest abgemacht ist, sagst du mit *am, are, is* und -ing und einer Zeitangabe: *I'm meeting Ruby tomorrow.*"
+        - "Fahrpläne und Programme stehen in der einfachen Gegenwart: *The boat leaves at nine.*"
+      examples:
+        - { en: "We're flying on Friday.", de: "Wir fliegen am Freitag." }
+        - { en: "Are you doing anything tonight?", de: "Hast du heute Abend etwas vor?" }
+        - { en: "She isn't coming tomorrow.", de: "Sie kommt morgen nicht." }
+        - { en: "The film starts at eight.", de: "Der Film fängt um acht an." }
+      note: "Ohne Zeitangabe klingt *I'm meeting Ruby* so, als wäre es gerade jetzt. Das *tomorrow* macht den Unterschied."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Beide Sätze haben ein Verb mit „-ing“. Passiert das gerade jetzt?"
+      options: [ "Nein, es ist für später ausgemacht.", "Ja, in diesem Moment.", "Nein, es ist schon vorbei." ]
+    words:
+      - { id: reef, en: "reef", de: "Riff" }
+      - { id: to-dive, en: "to dive", de: "tauchen" }
+      - { id: tonight, en: "tonight", de: "heute Abend, heute Nacht" }
+      - { id: instructor, en: "instructor", de: "Trainer, Trainerin" }
+      - { id: to-join, en: "to join", de: "mitkommen, mitmachen" }
+    sentences:
+      - { id: s01, en: "We're diving at the reef tomorrow.", de: "Wir tauchen morgen am Riff.", alt: [ "Tomorrow we're diving at the reef.", "We're going to dive at the reef tomorrow.", "We're going diving at the reef tomorrow.", "We're going diving on the reef tomorrow." ], gap: [ "diving", "dive", "dived" ], why: "Es ist fest geplant: *we're* und -ing.", rule: meeting-tomorrow }
+      - { id: s02, en: "I'm meeting the instructor tonight.", de: "Ich treffe heute Abend die Tauchlehrerin.", alt: [ "Tonight I'm meeting the instructor.", "I'm meeting the instructor this evening.", "I'm going to meet the instructor tonight." ], gap: [ "meeting", "meet", "met" ], why: "Es ist verabredet: *I'm* und -ing.", rule: meeting-tomorrow }
+      - { id: s03, en: "What are you doing on Saturday?", de: "Was machst du am Samstag?", alt: [ "What are you going to do on Saturday?", "What are you up to on Saturday?" ], gap: [ "are", "do", "will" ], why: "Nach einer Verabredung fragst du mit *are you … -ing*.", rule: meeting-tomorrow }
+      - { id: s04, en: "The boat leaves at seven.", de: "Das Boot fährt um sieben ab.", alt: [ "The boat leaves at seven o'clock.", "The boat departs at seven." ], gap: [ "leaves", "leave", "leaving" ], why: "Das steht im Fahrplan, also einfache Gegenwart mit -s.", rule: meeting-tomorrow }
+      - { id: s05, en: "Would you like to join us?", de: "Möchtest du mitkommen?", alt: [ "Do you want to join us?", "Would you like to come with us?", "Would you like to come along?", "Do you want to come with us?" ], gap: [ "join", "joining", "joined" ], why: "Nach *would you like to* steht die Grundform.", rule: want-to }
+      - { id: s06, en: "She told us to be on time.", de: "Sie sagte uns, wir sollen pünktlich sein.", alt: [ "She told us that we should be on time.", "She told us we should be on time.", "She told us to be punctual." ], gap: [ "be", "are", "being" ], why: "Nach *told us to* steht die Grundform.", rule: told-to }
+  - rule:
+      id: which-future
+      title: "Welche Zukunft? will, going to, -ing"
+      text:
+        - "Du kennst jetzt drei Wege. Spontane Entschlüsse und Vermutungen: *will*. Eigene Vorhaben: *going to*. Feste Verabredungen: -ing."
+        - "Siehst du schon, dass etwas gleich passiert, nimmst du ebenfalls *going to*."
+      examples:
+        - { en: "I'll carry your bag.", de: "Ich trage deine Tasche. (spontan)" }
+        - { en: "I'm going to learn to dive.", de: "Ich werde tauchen lernen. (Vorhaben)" }
+        - { en: "I'm meeting Tom at six.", de: "Ich treffe Tom um sechs. (verabredet)" }
+        - { en: "Look, he's going to fall!", de: "Schau, er fällt gleich! (man sieht es)" }
+      note: "Im Zweifel ist *going to* bei Plänen selten falsch. Bei einem spontanen Angebot muss es *will* sein."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Einmal hilft jemand spontan, einmal sieht man etwas kommen. Was steht jeweils?"
+      options: [ "Spontan „will“, bei Anzeichen „going to“", "Beide Male „will“", "Beide Male „going to“" ]
+    words:
+      - { id: forecast, en: "forecast", de: "Vorhersage" }
+      - { id: sun-cream, en: "sun cream", de: "Sonnencreme" }
+      - { id: heavy, en: "heavy", de: "schwer" }
+      - { id: to-sink, en: "to sink", de: "sinken" }
+      - { id: certainly, en: "certainly", de: "bestimmt, sicherlich" }
+    sentences:
+      - { id: s07, en: "That's heavy. I'll help you.", de: "Das ist schwer. Ich helfe dir.", alt: [ "That's heavy. Let me help you.", "It's heavy. I'll help you.", "This is heavy. I'll help you." ], gap: [ "I'll", "I'm", "I've" ], why: "Du entscheidest dich spontan, also *I'll*.", rule: which-future }
+      - { id: s08, en: "Look at that boat! It's going to sink.", de: "Schau dir das Boot an! Es sinkt gleich.", alt: [ "Look at the boat! It's going to sink.", "Look at that boat! It's about to sink." ], gap: [ "going", "will", "gone" ], why: "Man sieht es kommen, also *going to*.", rule: which-future }
+      - { id: s09, en: "The forecast says it will be sunny.", de: "Laut Vorhersage wird es sonnig.", alt: [ "According to the forecast it will be sunny.", "The forecast says that it will be sunny.", "The forecast says it's going to be sunny." ], gap: [ "be", "is", "being" ], why: "Nach *will* steht die Grundform.", rule: which-future }
+      - { id: s10, en: "He will certainly be late again.", de: "Er kommt bestimmt wieder zu spät.", alt: [ "He'll definitely be late again.", "He's certainly going to be late again.", "He'll surely be late again." ], gap: [ "will", "is", "does" ], why: "Es ist eine Vermutung, also *will*.", rule: which-future }
+      - { id: s11, en: "I'm going to buy some sun cream.", de: "Ich werde Sonnencreme kaufen.", alt: [ "I'm going to buy sun cream.", "I'm going to get some sun cream." ], gap: [ "going", "will", "go" ], why: "Du hast es dir vorgenommen, also *going to*.", rule: which-future }
+      - { id: s12, en: "We've got a lesson at nine tomorrow.", de: "Wir haben morgen um neun Unterricht.", alt: [ "We have a lesson at nine tomorrow.", "Tomorrow we've got a lesson at nine.", "Tomorrow at nine we've got a lesson.", "We're having a lesson at nine tomorrow." ], gap: [ "at", "on", "in" ], why: "Bei Uhrzeiten steht *at*.", rule: at-on-in }
+  - rule:
+      id: when-as-soon-as
+      title: "Wenn und sobald: when, as soon as"
+      text:
+        - "Nach *when* (wenn), *as soon as* (sobald), *before* und *after* steht die Gegenwart, auch wenn es um später geht."
+        - "Das *will* steht nur im anderen Teil: *I'll call you when I arrive.* Es ist dieselbe Regel wie bei *if*."
+      examples:
+        - { en: "When it stops raining, we'll go out.", de: "Wenn es aufhört zu regnen, gehen wir raus." }
+        - { en: "I'll tell you as soon as I know.", de: "Ich sage es dir, sobald ich es weiß." }
+        - { en: "We'll eat before we leave.", de: "Wir essen, bevor wir losfahren." }
+      note: "*When* heißt: Es passiert sicher. *If* heißt: Es passiert vielleicht."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Beide Sätze handeln von später. Wo steht kein „will“?"
+      options: [ "Direkt nach „when“ und „as soon as“", "Im Hauptteil des Satzes", "„Will“ steht überall." ]
+    words:
+      - { id: as-soon-as, en: "as soon as", de: "sobald" }
+      - { id: surface, en: "surface", de: "Oberfläche" }
+      - { id: to-return, en: "to return", de: "zurückkehren" }
+      - { id: shark, en: "shark", de: "Hai" }
+      - { id: ready, en: "ready", de: "bereit, fertig" }
+    sentences:
+      - { id: s13, en: "I'll call you when we get back.", de: "Ich rufe dich an, wenn wir zurück sind.", alt: [ "When we get back, I'll call you.", "I'll phone you when we get back.", "I'll call you when we're back.", "When we're back, I'll call you.", "I'll ring you when we get back." ], gap: [ "get", "will get", "got" ], why: "Nach *when* steht die Gegenwart.", rule: when-as-soon-as }
+      - { id: s14, en: "As soon as you're ready, we'll start.", de: "Sobald du fertig bist, fangen wir an.", alt: [ "We'll start as soon as you're ready.", "As soon as you're ready, we'll begin." ], gap: [ "soon", "long", "early" ], why: "„Sobald“ heißt *as soon as*.", rule: when-as-soon-as }
+      - { id: s15, en: "We'll swim to the surface before it gets dark.", de: "Wir schwimmen an die Oberfläche, bevor es dunkel wird.", alt: [ "Before it gets dark, we'll swim to the surface.", "We'll swim up to the surface before it gets dark." ], gap: [ "gets", "will get", "got" ], why: "Nach *before* steht die Gegenwart.", rule: when-as-soon-as }
+      - { id: s16, en: "What will you do when you see a shark?", de: "Was machst du, wenn du einen Hai siehst?", alt: [ "When you see a shark, what will you do?", "What are you going to do when you see a shark?" ], gap: [ "see", "will see", "saw" ], why: "Nach *when* steht die Gegenwart.", rule: when-as-soon-as }
+      - { id: s17, en: "The boat returns at four o'clock.", de: "Das Boot kehrt um vier Uhr zurück.", alt: [ "The boat comes back at four o'clock.", "The boat gets back at four o'clock.", "The boat returns at four." ], gap: [ "returns", "return", "returning" ], why: "Das steht im Fahrplan, also einfache Gegenwart mit -s.", rule: meeting-tomorrow }
+      - { id: s18, en: "Sharks are not as dangerous as people think.", de: "Haie sind nicht so gefährlich, wie man denkt.", alt: [ "Sharks aren't as dangerous as you think.", "Sharks aren't as dangerous as people believe.", "Sharks are not so dangerous as people think." ], gap: [ "dangerous", "more dangerous", "dangerously" ], why: "Zwischen *as* und *as* steht das einfache Wort.", rule: more-as }
+  - rule:
+      id: might
+      title: "Vielleicht: might"
+      text:
+        - "Mit *might* sagst du, dass etwas möglich ist: *It might rain*, vielleicht regnet es."
+        - "Danach steht die Grundform, bei allen Personen gleich. „Vielleicht nicht“ heißt *might not*."
+      examples:
+        - { en: "He might be ill.", de: "Vielleicht ist er krank." }
+        - { en: "I might stay at home.", de: "Vielleicht bleibe ich zu Hause." }
+        - { en: "She might not come.", de: "Vielleicht kommt sie nicht." }
+      note: "*Maybe* heißt auch „vielleicht“. Es steht am Satzanfang und das Verb bleibt normal: *Maybe he's ill.*"
+    discover:
+      sentences: [ s19, s21 ]
+      q: "Im Deutschen steht hier „vielleicht“. Wo steckt es im englischen Satz?"
+      options: [ "In „might“ vor dem Verb", "In einem Wort am Satzende", "Es fehlt." ]
+    words:
+      - { id: might, en: "might", de: "könnte vielleicht" }
+      - { id: maybe, en: "maybe", de: "vielleicht" }
+      - { id: turtle, en: "turtle", de: "Schildkröte" }
+      - { id: current, en: "current", de: "Strömung" }
+      - { id: jellyfish, en: "jellyfish", de: "Qualle" }
+    sentences:
+      - { id: s19, en: "We might see a turtle.", de: "Vielleicht sehen wir eine Schildkröte.", alt: [ "Maybe we'll see a turtle.", "We may see a turtle.", "Perhaps we'll see a turtle." ], gap: [ "see", "saw", "seeing" ], why: "Nach *might* steht die Grundform.", rule: might }
+      - { id: s20, en: "Maybe the water is too cold.", de: "Vielleicht ist das Wasser zu kalt.", alt: [ "The water might be too cold.", "Perhaps the water is too cold.", "The water may be too cold." ], gap: [ "Maybe", "Might", "Must" ], why: "Am Satzanfang heißt „vielleicht“ *maybe*.", rule: might }
+      - { id: s21, en: "She might not find the way.", de: "Vielleicht findet sie den Weg nicht.", alt: [ "Maybe she won't find the way.", "She may not find the way.", "Perhaps she won't find the way." ], gap: [ "not", "don't", "no" ], why: "„Vielleicht nicht“ heißt *might not*.", rule: might }
+      - { id: s22, en: "The current is stronger than yesterday.", de: "Die Strömung ist stärker als gestern.", alt: [ "The current is stronger than it was yesterday." ], gap: [ "stronger", "strong", "strongest" ], why: "Beim Vergleichen kommt -er dazu.", rule: comparative }
+      - { id: s23, en: "There might be jellyfish here.", de: "Hier gibt es vielleicht Quallen.", alt: [ "There may be jellyfish here.", "Maybe there are jellyfish here.", "Perhaps there are jellyfish here." ], gap: [ "be", "are", "is" ], why: "Nach *might* steht die Grundform *be*.", rule: might }
+      - { id: s24, en: "Ruby was stung by a jellyfish.", de: "Ruby wurde von einer Qualle gestochen.", alt: [ "A jellyfish stung Ruby.", "Ruby got stung by a jellyfish.", "Ruby has been stung by a jellyfish." ], gap: [ "by", "from", "of" ], why: "Wer es tut, steht mit *by*.", rule: passive-past }
+  - rule:
+      id: unless
+      title: "Außer wenn: unless"
+      text:
+        - "*Unless* heißt „außer wenn“ oder „wenn nicht“. Das „nicht“ steckt schon drin: *unless it rains*, wenn es nicht regnet."
+        - "Danach steht die Gegenwart, wie nach *if* und *when*."
+      examples:
+        - { en: "We'll go unless it rains.", de: "Wir gehen, wenn es nicht regnet." }
+        - { en: "Unless you hurry, we'll be late.", de: "Wenn du dich nicht beeilst, kommen wir zu spät." }
+        - { en: "Hurry up, otherwise we'll be late.", de: "Beeil dich, sonst kommen wir zu spät." }
+      note: "Zum Prüfen kannst du *unless* durch *if … not* ersetzen: *if it doesn't rain*."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "In beiden deutschen Sätzen steht „nicht“ oder „außer“. Wo steckt es im Englischen?"
+      options: [ "In „unless“", "In „will“", "Am Satzende" ]
+    words:
+      - { id: unless, en: "unless", de: "außer wenn, wenn nicht" }
+      - { id: mask, en: "mask", de: "Maske" }
+      - { id: to-cancel, en: "to cancel", de: "absagen" }
+      - { id: otherwise, en: "otherwise", de: "sonst" }
+      - { id: deep, en: "deep", de: "tief" }
+    sentences:
+      - { id: s25, en: "We'll go out tomorrow unless the weather is bad.", de: "Morgen fahren wir raus, außer wenn das Wetter schlecht ist.", alt: [ "Unless the weather is bad, we'll go out tomorrow.", "Tomorrow we'll go out unless the weather is bad.", "We'll go out tomorrow if the weather isn't bad." ], gap: [ "unless", "if", "because" ], why: "„Außer wenn“ heißt *unless*.", rule: unless }
+      - { id: s26, en: "You can't dive unless you wear a mask.", de: "Du kannst nicht tauchen, wenn du keine Maske trägst.", alt: [ "You can't dive if you don't wear a mask.", "Unless you wear a mask, you can't dive.", "You can't dive unless you're wearing a mask.", "You can't dive if you're not wearing a mask." ], gap: [ "unless", "if", "when" ], why: "„Wenn nicht“ heißt *unless*.", rule: unless }
+      - { id: s27, en: "They will cancel the trip if it's too windy.", de: "Sie sagen den Ausflug ab, wenn es zu windig ist.", alt: [ "If it's too windy, they'll cancel the trip.", "They're going to cancel the trip if it's too windy." ], gap: [ "cancel", "cancels", "cancelled" ], why: "Nach *will* steht die Grundform.", rule: if-will }
+      - { id: s28, en: "Stay with me, otherwise you'll get lost.", de: "Bleib bei mir, sonst verläufst du dich.", alt: [ "Stay with me, or you'll get lost.", "Stay with me or else you'll get lost." ], gap: [ "otherwise", "unless", "although" ], why: "„Sonst“ heißt *otherwise*.", rule: unless }
+      - { id: s29, en: "How deep is the water here?", de: "Wie tief ist das Wasser hier?", alt: [ "How deep is the water?" ], gap: [ "deep", "depth", "deeply" ], why: "Nach *how* steht hier das einfache Wort.", rule: how-far }
+      - { id: s30, en: "The concert was cancelled because of the storm.", de: "Das Konzert wurde wegen des Sturms abgesagt.", alt: [ "The concert was called off because of the storm.", "Because of the storm the concert was cancelled." ], gap: [ "cancelled", "cancel", "cancelling" ], why: "Nach *was* steht hier die dritte Form.", rule: passive-past }
+
+dialog:
+  title: "Morgen am Riff"
+  setting: "Ruby plant mit dir den morgigen Tag. Sie ist schon sehr aufgeregt."
+  partner: ruby
+  turns:
+    - { en: "Are you doing anything tomorrow morning?", de: "Hast du morgen früh etwas vor?" }
+    - options: [ "Yes, I'm meeting Ben at ten.", "Yes, I meet Ben yesterday.", "Yes, I will met Ben at ten." ]
+      de: "Ja, ich treffe Ben um zehn."
+      why: "Es ist fest verabredet: *I'm meeting*."
+    - { en: "Bring him! We're diving at the reef. The boat leaves at eleven.", de: "Bring ihn mit! Wir tauchen am Riff. Das Boot fährt um elf ab." }
+    - options: [ "Are there any sharks there?", "Is there any sharks there?", "Have there any sharks?" ]
+      de: "Gibt es dort Haie?"
+      why: "Haie sind mehrere, also *are there*."
+    - { en: "There might be a small one. But they aren't interested in us.", de: "Vielleicht ein kleiner. Aber sie interessieren sich nicht für uns." }
+    - options: [ "I won't come unless you swim in front of me!", "I won't come if you swim in front of me!", "I won't come unless you will swim in front of me!" ]
+      de: "Ich komme nicht mit, außer wenn du vor mir schwimmst!"
+      why: "„Außer wenn“ heißt *unless*, danach steht die Gegenwart."
+    - { en: "Deal! What does the forecast say?", de: "Abgemacht! Was sagt die Vorhersage?" }
+    - options: [ "It will be sunny, but it might be windy.", "It will sunny, but it might windy.", "It is being sunny, but it might to be windy." ]
+      de: "Es wird sonnig, aber vielleicht windig."
+      why: "Nach *will* und *might* steht die Grundform *be*."
+    - { en: "Good. I'll buy the sun cream and you carry the bags.", de: "Gut. Ich kaufe die Sonnencreme, und du trägst die Taschen." }
+    - options: [ "And what will we do when we get back?", "And what will we do when we will get back?", "And what we do when we got back?" ]
+      de: "Und was machen wir, wenn wir zurückkommen?"
+      why: "Nach *when* steht die Gegenwart."
+    - { en: "As soon as we're back, we're going to eat the biggest pizza in Australia!", de: "Sobald wir zurück sind, essen wir die größte Pizza Australiens!" }
+
+story:
+  title: "Mr Khan can't swim"
+  lines:
+    - { en: "Tomorrow the whole class is going to the reef.", de: "Morgen fährt die ganze Klasse zum Riff." }
+    - { en: "I might stay on the boat. Somebody has to watch the bags.", de: "Vielleicht bleibe ich auf dem Boot. Jemand muss auf die Taschen aufpassen.", voice: khan }
+    - { en: "Mr Khan, you can't swim, can you?", de: "Herr Khan, Sie können nicht schwimmen, oder?", voice: ruby }
+    - { en: "He looked at his shoes and didn't answer.", de: "Er schaute auf seine Schuhe und antwortete nicht." }
+    - { en: "We'll teach you tonight. We're meeting at the hotel pool at eight!", de: "Wir bringen es Ihnen heute Abend bei. Wir treffen uns um acht am Hotelpool!", voice: ruby }
+    - { en: "Unless you let go of the wall, you'll never learn it!", de: "Wenn Sie den Rand nicht loslassen, lernen Sie es nie!", voice: ben }
+    - { en: "At midnight Mr Khan swam ten metres, and all the guests clapped.", de: "Um Mitternacht schwamm Herr Khan zehn Meter, und alle Gäste klatschten." }
+    - { en: "The next day he was the first in the water and the last on the boat.", de: "Am nächsten Tag war er der Erste im Wasser und der Letzte auf dem Boot." }
+  questions:
+    - { q: "Warum wollte Mr Khan auf dem Boot bleiben?", options: [ "Er konnte nicht schwimmen.", "Ihm war schlecht.", "Er hatte Angst vor Quallen." ] }
+    - { q: "Was machten sie am Abend?", options: [ "Sie übten im Hotelpool.", "Sie packten die Taschen.", "Sie aßen Pizza." ] }
+    - { q: "Wie war es am nächsten Tag?", options: [ "Er wollte gar nicht mehr aus dem Wasser.", "Er blieb im Hotel.", "Er verlor die Taschen." ] }
+
+listening:
+  title: "Vor dem Tauchgang"
+  setting: "Auf dem Boot erklärt die Tauchlehrerin, was gleich passiert."
+  lines:
+    - { en: "Hi, everybody! We're arriving at the reef in ten minutes.", de: "Hallo zusammen! In zehn Minuten sind wir am Riff.", voice: ruby }
+    - { en: "As soon as the boat stops, put on your masks.", de: "Sobald das Boot hält, setzt ihr eure Masken auf.", voice: ruby }
+    - { en: "Don't touch anything, otherwise the reef might be destroyed.", de: "Fasst nichts an, sonst könnte das Riff zerstört werden.", voice: ruby }
+    - { en: "We'll stay in the water for forty minutes unless the current gets too strong.", de: "Wir bleiben vierzig Minuten im Wasser, außer wenn die Strömung zu stark wird.", voice: ruby }
+    - { en: "If you hear three whistles, swim back to the boat.", de: "Wenn ihr drei Pfiffe hört, schwimmt zum Boot zurück.", voice: ruby }
+    - { en: "After that we're having lunch on a small island.", de: "Danach essen wir auf einer kleinen Insel zu Mittag.", voice: ruby }
+    - { en: "You might see a turtle there. Her name is Doris, and she loves salad.", de: "Vielleicht seht ihr dort eine Schildkröte. Sie heißt Doris und liebt Salat.", voice: ruby }
+  gist: { q: "Worum geht es?", options: [ "Um die Regeln und den Plan für den Ausflug", "Um einen Unfall am Riff", "Um ein neues Restaurant" ] }
+  details:
+    - { q: "Wie lange bleiben sie im Wasser?", options: [ "Vierzig Minuten", "Zehn Minuten", "Drei Stunden" ] }
+    - { q: "Was bedeuten drei Pfiffe?", options: [ "Zurück zum Boot", "Hai in Sicht", "Maske aufsetzen" ] }
+    - { q: "Wo gibt es Mittagessen?", options: [ "Auf einer kleinen Insel", "Auf dem Boot", "Im Hotel" ] }
+  points:
+    - "In zehn Minuten sind sie am Riff."
+    - "Man darf nichts anfassen, sonst geht das Riff kaputt."
+    - "Sie bleiben vierzig Minuten im Wasser, wenn die Strömung nicht zu stark wird."
+    - "Bei drei Pfiffen soll man zum Boot zurückschwimmen."
+    - "Mittagessen gibt es auf einer kleinen Insel."
+
+tell:
+  title: "Mein nächstes Wochenende"
+  task: "Erzähl, was du am Wochenende vorhast und was vielleicht passiert."
+  voice: ben
+  cues:
+    - { de: "Was ist fest verabredet?", en: "On Saturday I'm meeting …" }
+    - { de: "Was hängt vom Wetter ab?", en: "We'll … unless …" }
+    - { de: "Was passiert vielleicht?", en: "We might …" }
+  lines:
+    - { en: "On Saturday I'm meeting two friends at the lake.", de: "Am Samstag treffe ich zwei Freunde am See." }
+    - { en: "We'll swim unless it's too cold, and we might rent a boat.", de: "Wir gehen schwimmen, wenn es nicht zu kalt ist, und vielleicht mieten wir ein Boot." }
+    - { en: "As soon as I get home, I'm going to sleep for twelve hours!", de: "Sobald ich zu Hause bin, werde ich zwölf Stunden schlafen!" }
+
+reading:
+  title: "The octopus and the gold"
+  words:
+    - { id: wreck, en: "wreck", de: "Wrack" }
+    - { id: treasure, en: "treasure", de: "Schatz" }
+    - { id: anchor, en: "anchor", de: "Anker" }
+    - { id: coin, en: "coin", de: "Münze" }
+    - { id: crew, en: "crew", de: "Besatzung" }
+    - { id: to-explore, en: "to explore", de: "erkunden" }
+    - { id: octopus, en: "octopus", de: "Krake" }
+    - { id: rusty, en: "rusty", de: "rostig" }
+    - { id: bubble, en: "bubble", de: "Luftblase" }
+    - { id: to-glitter, en: "to glitter", de: "glitzern" }
+  lines:
+    - { en: "Tomorrow Ruby and Ben are exploring an old wreck.", de: "Morgen erkunden Ruby und Ben ein altes Wrack." }
+    - { en: "The ship sank in 1890, but the crew was saved.", de: "Das Schiff sank 1890, aber die Besatzung wurde gerettet." }
+    - { en: "The captain always said that there was still a treasure on board.", de: "Der Kapitän sagte immer, dass noch ein Schatz an Bord war." }
+    - { en: "We might be rich tomorrow! I'll buy a boat as soon as we find it!", de: "Vielleicht sind wir morgen reich! Ich kaufe ein Boot, sobald wir ihn finden!", voice: ben }
+    - { en: "The next day they swam past the rusty anchor.", de: "Am nächsten Tag schwammen sie am rostigen Anker vorbei." }
+    - { en: "Something was glittering behind a door. Coins!", de: "Hinter einer Tür glitzerte etwas. Münzen!" }
+    - { en: "But an octopus was sitting on them. It took Ben's mask and gave him nothing.", de: "Aber eine Krake saß darauf. Sie nahm Bens Maske und gab ihm nichts." }
+    - { en: "Ben came up in a cloud of bubbles.", de: "Ben kam in einer Wolke von Luftblasen nach oben." }
+    - { en: "Then the instructor told him that the coins were made of chocolate.", de: "Da sagte ihm die Tauchlehrerin, dass die Münzen aus Schokolade waren." }
+    - { en: "They are put there for the tourists every week!", de: "Die werden jede Woche für die Touristen hingelegt!" }
+  questions:
+    - { q: "Was geschah 1890?", options: [ "Das Schiff sank.", "Der Schatz wurde gefunden.", "Die Besatzung verschwand." ] }
+    - { q: "Wer saß auf den Münzen?", options: [ "Eine Krake", "Eine Schildkröte", "Ein Hai" ] }
+    - { q: "Was waren die Münzen in Wirklichkeit?", options: [ "Schokolade", "Gold", "Muscheln" ] }
+
+literal:
+  dialog:
+    - "Bist du tuend irgendetwas morgen Morgen?"
+    - "Ja, ich-bin treffend Ben um zehn."
+    - "Bring ihn! Wir-sind tauchend an dem Riff. Das Boot fährt um elf."
+    - "Sind dort irgendwelche Haie dort?"
+    - "Dort könnte sein ein kleiner einer. Aber sie sind-nicht interessiert in uns."
+    - "Ich werde-nicht kommen außer-wenn du schwimmst in Front von mir!"
+    - "Abgemacht! Was tut die Vorhersage sagen?"
+    - "Es wird sein sonnig, aber es könnte sein windig."
+    - "Gut. Ich-werde kaufen die Sonnen Creme und du trägst die Taschen."
+    - "Und was werden wir tun wenn wir gelangen zurück?"
+    - "So bald wie wir-sind zurück, wir-sind gehend zu essen die größte Pizza in Australien!"
+  story:
+    - "Morgen die ganze Klasse ist gehend zu dem Riff."
+    - "Ich könnte bleiben auf dem Boot. Jemand hat zu bewachen die Taschen."
+    - "Herr Khan, Sie können-nicht schwimmen, können Sie?"
+    - "Er schaute auf seine Schuhe und tat-nicht antworten."
+    - "Wir-werden lehren Sie heute-Abend. Wir-sind treffend an dem Hotel Becken um acht!"
+    - "Außer-wenn Sie lassen los von der Wand, Sie-werden nie lernen es!"
+    - "Um Mitternacht Herr Khan schwamm zehn Meter, und alle die Gäste klatschten."
+    - "Den nächsten Tag er war der erste in dem Wasser und der letzte auf dem Boot."
+  listening:
+    - "Hallo, jeder! Wir-sind ankommend an dem Riff in zehn Minuten."
+    - "So bald wie das Boot hält, setzt auf eure Masken."
+    - "Tut-nicht anfassen etwas, sonst das Riff könnte sein zerstört."
+    - "Wir-werden bleiben in dem Wasser für vierzig Minuten außer-wenn die Strömung wird zu stark."
+    - "Wenn ihr hört drei Pfiffe, schwimmt zurück zu dem Boot."
+    - "Nach dem wir-sind habend Mittagessen auf einer kleinen Insel."
+    - "Ihr könntet sehen eine Schildkröte dort. Ihr Name ist Doris, und sie liebt Salat."
+  reading:
+    - "Morgen Ruby und Ben sind erkundend ein altes Wrack."
+    - "Das Schiff sank in 1890, aber die Besatzung wurde gerettet."
+    - "Der Kapitän immer sagte dass dort war noch ein Schatz an Bord."
+    - "Wir könnten sein reich morgen! Ich-werde kaufen ein Boot so bald wie wir finden ihn!"
+    - "Den nächsten Tag sie schwammen vorbei-an dem rostigen Anker."
+    - "Etwas war glitzernd hinter einer Tür. Münzen!"
+    - "Aber eine Krake war sitzend auf ihnen. Sie nahm Bens Maske und gab ihm nichts."
+    - "Ben kam hoch in einer Wolke von Luftblasen."
+    - "Dann die Lehrerin sagte ihm dass die Münzen waren gemacht aus Schokolade."
+    - "Sie werden gelegt dort für die Touristen jede Woche!"

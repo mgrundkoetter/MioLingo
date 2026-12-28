@@ -1,0 +1,294 @@
+id: opinions
+title: "Meinungen"
+subtitle: "Zustimmen, widersprechen und Vermutungen äußern"
+stage: 4
+picture: { en: "Flinders Street Station in Melbourne", de: "Der Bahnhof Flinders Street in Melbourne" }
+lessons:
+  - rule:
+      id: i-agree
+      title: "Ich finde, ich stimme zu"
+      text:
+        - "„Meiner Meinung nach“ heißt *in my opinion*, einfacher sagst du *I think*. Danach bleibt der Satz wie immer."
+        - "„Zustimmen“ ist im Englischen ein normales Verb: *I agree with you*. Also kein *am* davor."
+      examples:
+        - { en: "I think you're right.", de: "Ich finde, du hast recht." }
+        - { en: "I don't agree.", de: "Ich bin nicht einverstanden." }
+        - { en: "She agrees with me.", de: "Sie stimmt mir zu." }
+        - { en: "In my opinion, it's too loud.", de: "Meiner Meinung nach ist es zu laut." }
+      note: "„Recht haben“ heißt *be right*: *You're right.* „Unrecht haben“ heißt *be wrong*."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Im Deutschen sagt man „ich bin einverstanden“. Was fehlt im englischen Satz?"
+      options: [ "Ein Wort für „bin“", "Ein Wort für „ich“", "Ein Wort für „mit“" ]
+    words:
+      - { id: opinion, en: "opinion", de: "Meinung" }
+      - { id: to-agree, en: "to agree", de: "zustimmen, einverstanden sein" }
+      - { id: to-disagree, en: "to disagree", de: "anderer Meinung sein" }
+      - { id: reason, en: "reason", de: "Grund" }
+      - { id: meat, en: "meat", de: "Fleisch" }
+    sentences:
+      - { id: s01, en: "I agree with you.", de: "Ich bin deiner Meinung.", alt: [ "I'm of the same opinion.", "I think so too.", "I think the same.", "I'm with you." ], gap: [ "agree", "am agree", "agreeing" ], why: "*Agree* ist ein normales Verb, ohne *am*.", rule: i-agree }
+      - { id: s02, en: "He doesn't agree with his sister.", de: "Er ist nicht der Meinung seiner Schwester.", alt: [ "He disagrees with his sister.", "He does not share his sister's opinion." ], gap: [ "doesn't", "isn't", "don't" ], why: "*Agree* ist ein normales Verb, „nicht“ heißt also *doesn't*.", rule: i-agree }
+      - { id: s03, en: "In my opinion, we eat too much meat.", de: "Meiner Meinung nach essen wir zu viel Fleisch.", alt: [ "We eat too much meat, in my opinion.", "I think we eat too much meat.", "I think that we eat too much meat." ], gap: [ "In", "After", "On" ], why: "„Meiner Meinung nach“ heißt *in my opinion*.", rule: i-agree }
+      - { id: s04, en: "You're right, it's too expensive.", de: "Du hast recht, es ist zu teuer.", alt: [ "You are right, that's too expensive." ], gap: [ "You're", "You've", "You'll" ], why: "„Recht haben“ heißt *be right*.", rule: i-agree }
+      - { id: s05, en: "What is the reason for the noise?", de: "Was ist der Grund für den Lärm?", alt: [ "What's the reason for that noise?", "What's the reason for this noise?" ] }
+      - { id: s06, en: "We often disagree about food.", de: "Wir sind beim Essen oft verschiedener Meinung.", alt: [ "We often don't agree about food.", "We often have different opinions about food.", "We often disagree on food." ], gap: [ "often", "soon", "yet" ], why: "„Oft“ heißt *often* und steht vor dem Verb.", rule: i-agree }
+  - rule:
+      id: so-do-i
+      title: "Ich auch, ich auch nicht"
+      text:
+        - "„Ich auch“ sagst du mit *So* und dem passenden Hilfswort: *I like tea. So do I.* Die Person rückt ans Ende."
+        - "„Ich auch nicht“ heißt *Neither do I*: *I don't like tea. Neither do I.*"
+      examples:
+        - { en: "I'm tired. So am I.", de: "Ich bin müde. Ich auch." }
+        - { en: "I can swim. So can I.", de: "Ich kann schwimmen. Ich auch." }
+        - { en: "He went home. So did she.", de: "Er ging heim. Sie auch." }
+        - { en: "I haven't got a car. Neither have I.", de: "Ich habe kein Auto. Ich auch nicht." }
+      note: "Unter Freunden reicht *Me too* und *Me neither*."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Beide Antworten heißen „ich auch“. Warum steht einmal „am“ und einmal „do“?"
+      options: [ "Die Antwort greift das Hilfswort aus dem ersten Satz auf.", "„Am“ ist höflicher.", "„Do“ steht nur bei Fragen." ]
+    words:
+      - { id: tram, en: "tram", de: "Straßenbahn" }
+      - { id: traffic, en: "traffic", de: "Verkehr" }
+      - { id: to-cycle, en: "to cycle", de: "Rad fahren" }
+      - { id: pedestrian, en: "pedestrian", de: "Fußgänger, Fußgängerin" }
+      - { id: building, en: "building", de: "Gebäude" }
+    sentences:
+      - { id: s07, en: "I'm afraid of the traffic. So am I.", de: "Ich habe Angst vor dem Verkehr. Ich auch.", alt: [ "I'm scared of the traffic. So am I." ], gap: [ "So", "Neither", "Too" ], why: "Der erste Satz ist bejaht, also *so*.", rule: so-do-i }
+      - { id: s08, en: "I like this building. So do I.", de: "Ich mag dieses Gebäude. Ich auch.", alt: [ "I like this building. Me too." ], gap: [ "do", "am", "have" ], why: "*Like* ist ein normales Verb, also *do*.", rule: so-do-i }
+      - { id: s09, en: "I can't see the tram. Neither can I.", de: "Ich kann die Straßenbahn nicht sehen. Ich auch nicht.", alt: [ "I can't see the tram. Me neither.", "I can't see the tram. Nor can I." ], gap: [ "Neither", "So", "Both" ], why: "Der erste Satz ist verneint, also *neither*.", rule: so-do-i }
+      - { id: s10, en: "Ruby went by bus, and so did Ben.", de: "Ruby fuhr mit dem Bus, und Ben auch.", alt: [ "Ruby went by bus and Ben did too.", "Ruby took the bus, and so did Ben.", "Ruby went by bus, and Ben did too." ], gap: [ "did", "was", "does" ], why: "*Went* ist Vergangenheit eines normalen Verbs, also *did*.", rule: so-do-i }
+      - { id: s11, en: "I'd rather cycle than drive.", de: "Ich fahre lieber Rad als Auto.", alt: [ "I prefer cycling to driving.", "I would rather ride a bike than drive." ], gap: [ "than", "to", "as" ], why: "Nach *rather* heißt „als“ *than*.", rule: would-rather }
+      - { id: s12, en: "Pedestrians aren't allowed on this bridge.", de: "Fußgänger sind auf dieser Brücke nicht erlaubt.", alt: [ "Pedestrians are not permitted on this bridge.", "No pedestrians are allowed on this bridge." ], gap: [ "allowed", "allow", "allowing" ], why: "Nach *are* steht hier die dritte Form.", rule: allowed-to }
+  - rule:
+      id: however
+      title: "Einerseits, andererseits"
+      text:
+        - "Mit *however* (jedoch) beginnst du einen neuen Satz, der dem vorigen widerspricht. Danach kommt ein Komma."
+        - "Zwei Seiten zeigst du mit *on the one hand* und *on the other hand*. Einen weiteren Grund fügst du mit *besides* (außerdem) an."
+      examples:
+        - { en: "It's cheap. However, it's slow.", de: "Es ist billig. Es ist jedoch langsam." }
+        - { en: "On the one hand it's near, on the other hand it's loud.", de: "Einerseits ist es nah, andererseits laut." }
+        - { en: "Besides, I'm tired.", de: "Außerdem bin ich müde." }
+      note: "*But* verbindet zwei Teile in einem Satz. *However* steht meist am Anfang eines neuen und klingt etwas feiner."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Beide Male kommt nach dem ersten Gedanken ein Widerspruch. Womit fängt er an?"
+      options: [ "Einmal mit „However“, einmal mit „on the other hand“", "Beide Male mit „because“", "Beide Male mit „besides“" ]
+    words:
+      - { id: however, en: "however", de: "jedoch, allerdings" }
+      - { id: advantage, en: "advantage", de: "Vorteil" }
+      - { id: disadvantage, en: "disadvantage", de: "Nachteil" }
+      - { id: environment, en: "environment", de: "Umwelt" }
+      - { id: besides, en: "besides", de: "außerdem" }
+    sentences:
+      - { id: s13, en: "Cars are fast. However, they are bad for the environment.", de: "Autos sind schnell. Allerdings sind sie schlecht für die Umwelt.", alt: [ "Cars are fast. However, they're bad for the environment.", "Cars are fast. But they're bad for the environment." ], gap: [ "However", "Because", "Besides" ], why: "Der zweite Satz widerspricht, also *however*.", rule: however }
+      - { id: s14, en: "On the one hand it's cheap, on the other hand it's ugly.", de: "Einerseits ist es billig, andererseits ist es hässlich.", alt: [ "On the one hand it's cheap, but on the other hand it's ugly." ], gap: [ "other", "second", "next" ], why: "„Andererseits“ heißt *on the other hand*.", rule: however }
+      - { id: s15, en: "What are the advantages of living here?", de: "Was sind die Vorteile, wenn man hier lebt?", gap: [ "living", "live", "lived" ], why: "Nach *of* steht das Verb mit -ing.", rule: enjoy-ing }
+      - { id: s16, en: "The biggest disadvantage is the noise.", de: "Der größte Nachteil ist der Lärm.", alt: [ "The noise is the biggest disadvantage.", "The main disadvantage is the noise." ], gap: [ "biggest", "bigger", "big" ], why: "Mit *the* und -est sagst du, was an der Spitze steht.", rule: superlative }
+      - { id: s17, en: "It's late. Besides, I'm hungry.", de: "Es ist spät. Außerdem habe ich Hunger.", alt: [ "It's late. I'm also hungry." ], gap: [ "Besides", "However", "Although" ], why: "Es kommt ein weiterer Grund dazu, also *besides*.", rule: however }
+      - { id: s18, en: "Trams are better for the environment than cars.", de: "Straßenbahnen sind besser für die Umwelt als Autos.", alt: [ "For the environment trams are better than cars." ], gap: [ "better", "good", "best" ], why: "*Good* steigert man *good, better, best*.", rule: good-better-best }
+  - rule:
+      id: must-be-cant-be
+      title: "Das muss, das kann nicht sein"
+      text:
+        - "Bist du dir bei einer Vermutung sehr sicher, sagst du *must be*: *She must be ill*, sie ist bestimmt krank."
+        - "Das Gegenteil heißt *can't be*: *That can't be true*, das kann nicht stimmen."
+      examples:
+        - { en: "You must be Ben.", de: "Du bist bestimmt Ben." }
+        - { en: "He can't be sixty!", de: "Er kann keine sechzig sein!" }
+        - { en: "They might be brothers.", de: "Vielleicht sind sie Brüder." }
+      note: "*Mustn't* passt hier nicht, denn das heißt „nicht dürfen“. „Das kann nicht sein“ ist immer *can't be*."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Hier vermutet jemand etwas. Welcher Satz hält etwas für unmöglich?"
+      options: [ "Der mit „can't be“", "Der mit „must be“", "Keiner von beiden" ]
+    words:
+      - { id: to-guess, en: "to guess", de: "raten, schätzen" }
+      - { id: to-joke, en: "to joke", de: "Witze machen" }
+      - { id: impossible, en: "impossible", de: "unmöglich" }
+      - { id: wallet, en: "wallet", de: "Geldbeutel" }
+      - { id: twins, en: "twins", de: "Zwillinge" }
+    sentences:
+      - { id: s19, en: "They look the same. They must be twins.", de: "Sie sehen gleich aus. Sie sind bestimmt Zwillinge.", alt: [ "They look the same. They're surely twins.", "They look alike. They must be twins." ], gap: [ "must", "can't", "mustn't" ], why: "Du bist dir sehr sicher, also *must be*.", rule: must-be-cant-be }
+      - { id: s20, en: "That can't be my wallet.", de: "Das kann nicht mein Geldbeutel sein.", alt: [ "That can't be my purse." ], gap: [ "can't", "mustn't", "needn't" ], why: "„Das kann nicht sein“ heißt *that can't be*.", rule: must-be-cant-be }
+      - { id: s21, en: "You must be joking!", de: "Du machst wohl Witze!", alt: [ "You've got to be joking!", "You're joking, right?" ], gap: [ "joking", "joke", "joked" ], why: "Nach *must be* steht das Verb hier mit -ing.", rule: must-be-cant-be }
+      - { id: s22, en: "Can you guess how old she is?", de: "Kannst du raten, wie alt sie ist?", alt: [ "Can you guess her age?" ], gap: [ "guess", "guesses", "guessing" ], why: "Nach *can* steht die Grundform.", rule: can-must }
+      - { id: s23, en: "He must have a lot of money.", de: "Er hat bestimmt viel Geld.", alt: [ "He must have lots of money.", "He surely has a lot of money.", "He must be very rich." ], gap: [ "have", "has", "had" ], why: "Nach *must* steht die Grundform.", rule: must-be-cant-be }
+      - { id: s24, en: "It's impossible to find a seat.", de: "Es ist unmöglich, einen Sitzplatz zu finden.", alt: [ "Finding a seat is impossible.", "It is not possible to find a seat." ], gap: [ "find", "finding", "found" ], why: "Nach *impossible to* steht die Grundform.", rule: must-be-cant-be }
+  - rule:
+      id: indirect-questions
+      title: "Höflich fragen: Do you know where …?"
+      text:
+        - "Eine Frage klingt höflicher, wenn du sie verpackst: *Could you tell me where the station is?*"
+        - "Im hinteren Teil steht das Verb nach der Person, ohne *do*: *Do you know when it starts?* Gibt es kein Fragewort, nimmst du *if*."
+      examples:
+        - { en: "Where is he? Do you know where he is?", de: "Wo ist er? Weißt du, wo er ist?" }
+        - { en: "Can you tell me what it costs?", de: "Können Sie mir sagen, was es kostet?" }
+        - { en: "I'd like to know if it's open.", de: "Ich wüsste gern, ob es offen ist." }
+      note: "Es ist dieselbe Reihenfolge wie bei *She asked where I lived*."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Die Fragen beginnen höflich. Wo steht das Verb im hinteren Teil?"
+      options: [ "Nach der Person oder Sache", "Direkt nach dem Fragewort", "Es fällt weg." ]
+    words:
+      - { id: platform, en: "platform", de: "Bahnsteig" }
+      - { id: delay, en: "delay", de: "Verspätung" }
+      - { id: clock, en: "clock", de: "Uhr" }
+      - { id: information, en: "information", de: "Auskunft, Informationen" }
+      - { id: to-hold, en: "to hold", de: "halten" }
+    sentences:
+      - { id: s25, en: "Could you tell me where the platform is?", de: "Könnten Sie mir sagen, wo der Bahnsteig ist?", alt: [ "Can you tell me where the platform is?", "Could you please tell me where the platform is?" ], gap: [ "is", "does", "are" ], why: "Im hinteren Teil steht das Verb nach der Sache: *the platform is*.", rule: indirect-questions }
+      - { id: s26, en: "Do you know when the next train leaves?", de: "Weißt du, wann der nächste Zug abfährt?", alt: [ "Do you know when the next train goes?", "Do you know when the next train departs?" ], gap: [ "leaves", "does leave", "leaving" ], why: "Im hinteren Teil steht kein *do*, dafür das -s am Verb.", rule: indirect-questions }
+      - { id: s27, en: "I'd like to know if there is a delay.", de: "Ich wüsste gern, ob es eine Verspätung gibt.", alt: [ "I'd like to know whether there is a delay." ], gap: [ "if", "that", "what" ], why: "„Ob“ heißt *if* oder *whether*.", rule: indirect-questions }
+      - { id: s28, en: "We need some information about the trip.", de: "Wir brauchen ein paar Informationen über die Reise.", alt: [ "We need information about the trip.", "We need some information about the journey." ], gap: [ "some", "many", "few" ], why: "*Information* kann man im Englischen nicht zählen, also *some*.", rule: some-any }
+      - { id: s29, en: "We'll meet under the clock.", de: "Wir treffen uns unter der Uhr.", alt: [ "We're meeting under the clock.", "Let's meet under the clock.", "We're going to meet under the clock." ], gap: [ "meet", "met", "meeting" ], why: "Nach *will* steht die Grundform.", rule: will }
+      - { id: s30, en: "Can you hold my bag for a moment?", de: "Kannst du kurz meine Tasche halten?", alt: [ "Could you hold my bag for a moment?", "Can you hold my bag for a second?", "Can you hold my bag for a minute?" ] }
+
+dialog:
+  title: "Unter der Uhr"
+  setting: "Du wartest mit Mr Khan am Bahnhof in Melbourne. Ruby und Ben streiten sich gerade, wohin es gehen soll."
+  partner: khan
+  turns:
+    - { en: "They've been here for ten minutes, and they still disagree.", de: "Sie stehen seit zehn Minuten hier und sind sich immer noch nicht einig." }
+    - options: [ "What is it about?", "About what goes it?", "What does it go?" ]
+      de: "Worum geht es?"
+      why: "„Worum geht es?“ heißt *What is it about?*"
+    - { en: "Ruby wants to go to the museum. Ben thinks that museums are boring.", de: "Ruby will ins Museum. Ben findet Museen langweilig." }
+    - options: [ "I agree with Ruby.", "I'm agree with Ruby.", "I agree by Ruby." ]
+      de: "Ich bin Rubys Meinung."
+      why: "*Agree* ist ein normales Verb, ohne *am*."
+    - { en: "So do I. However, it's the last sunny day.", de: "Ich auch. Allerdings ist es der letzte sonnige Tag." }
+    - options: [ "Do you know when the museum closes?", "Do you know when does the museum close?", "Do you know when closes the museum?" ]
+      de: "Wissen Sie, wann das Museum schließt?"
+      why: "Im hinteren Teil steht kein *do* und das Verb nach der Sache."
+    - { en: "At six, I think. Oh! That can't be right.", de: "Um sechs, glaube ich. Oh! Das kann nicht stimmen." }
+    - options: [ "What's the matter?", "What's loose?", "What is the matters?" ]
+      de: "Was ist los?"
+      why: "„Was ist los?“ heißt *What's the matter?*"
+    - { en: "The clock says ten past six! We must have the wrong time.", de: "Auf der Uhr ist es zehn nach sechs! Wir haben bestimmt die falsche Zeit." }
+    - options: [ "Then we can only go to the beach.", "Then can we only go to the beach.", "Then we can only going to the beach." ]
+      de: "Dann können wir nur noch an den Strand gehen."
+      why: "Nach *then* bleibt die Reihenfolge: erst *we*, dann *can*."
+    - { en: "Look at Ben. He's smiling. He must be the happiest boy in Melbourne!", de: "Schau dir Ben an. Er lächelt. Er ist bestimmt der glücklichste Junge in Melbourne!" }
+
+story:
+  title: "The boy with the same face"
+  lines:
+    - { en: "Ben was waiting for the tram when he saw a boy on the other side of the street.", de: "Ben wartete auf die Straßenbahn, als er auf der anderen Straßenseite einen Jungen sah." }
+    - { en: "He had the same hair, the same nose and the same red jacket.", de: "Er hatte die gleichen Haare, die gleiche Nase und die gleiche rote Jacke." }
+    - { en: "That can't be true! I must be dreaming!", de: "Das kann nicht wahr sein! Ich träume bestimmt!", voice: ben }
+    - { en: "Ben lifted his hand, and so did the boy.", de: "Ben hob die Hand, und der Junge auch." }
+    - { en: "Ben jumped, and so did the boy.", de: "Ben sprang, und der Junge auch." }
+    - { en: "He must be my twin! I have to talk to him!", de: "Das muss mein Zwilling sein! Ich muss mit ihm reden!", voice: ben }
+    - { en: "He ran across the street and hit his nose.", de: "Er rannte über die Straße und stieß sich die Nase." }
+    - { en: "Ben, could you tell me why you're talking to a shop window?", de: "Ben, könntest du mir sagen, warum du mit einem Schaufenster redest?", voice: khan }
+  questions:
+    - { q: "Wen glaubte Ben zu sehen?", options: [ "Seinen Zwilling", "Einen berühmten Spieler", "Einen alten Freund" ] }
+    - { q: "Was tat der andere Junge?", options: [ "Dasselbe wie Ben", "Er rannte weg.", "Er rief etwas." ] }
+    - { q: "Was war es wirklich?", options: [ "Ein Schaufenster", "Ein Bildschirm", "Ein Verkleideter" ] }
+
+listening:
+  title: "Straßenbahn statt Autos"
+  setting: "Im Radio diskutiert eine Frau über eine Idee der Stadt Melbourne."
+  lines:
+    - { en: "Should cars be allowed in the city centre? In my opinion, no.", de: "Sollten Autos in der Innenstadt erlaubt sein? Meiner Meinung nach nicht.", voice: ruby }
+    - { en: "The biggest advantage would be clean air.", de: "Der größte Vorteil wäre saubere Luft.", voice: ruby }
+    - { en: "Besides, it would be safer for children who cycle to school.", de: "Außerdem wäre es sicherer für Kinder, die mit dem Rad zur Schule fahren.", voice: ruby }
+    - { en: "On the other hand, the trams are already very crowded.", de: "Andererseits sind die Straßenbahnen schon jetzt sehr voll.", voice: ruby }
+    - { en: "Many shops don't like the idea, and neither do the taxi drivers.", de: "Vielen Läden gefällt die Idee nicht und den Taxifahrern auch nicht.", voice: ruby }
+    - { en: "However, I think we should try it for one summer.", de: "Trotzdem finde ich, wir sollten es einen Sommer lang ausprobieren.", voice: ruby }
+    - { en: "Do you agree with me? Call us and tell us why!", de: "Sind Sie meiner Meinung? Rufen Sie an und sagen Sie uns, warum!", voice: ruby }
+  gist: { q: "Worum geht es?", options: [ "Ob Autos in der Innenstadt fahren dürfen sollen", "Wo man neue Straßen bauen soll", "Wie teuer die Straßenbahn ist" ] }
+  details:
+    - { q: "Was ist für sie der größte Vorteil?", options: [ "Saubere Luft", "Billigere Fahrkarten", "Neue Läden" ] }
+    - { q: "Was spricht dagegen?", options: [ "Die Straßenbahnen sind schon voll.", "Es gibt zu wenig Radwege.", "Der Sommer ist zu heiß." ] }
+    - { q: "Was schlägt sie vor?", options: [ "Es einen Sommer lang zu versuchen", "Sofort alle Autos zu verbieten", "Mehr Taxis zu kaufen" ] }
+  points:
+    - "Sie ist gegen Autos in der Innenstadt."
+    - "Die Luft wäre sauberer und der Schulweg sicherer."
+    - "Andererseits sind die Straßenbahnen schon voll."
+    - "Läden und Taxifahrer sind dagegen."
+    - "Sie möchte es einen Sommer lang ausprobieren."
+
+tell:
+  title: "Meine Meinung"
+  task: "Handys in der Schule: Sag, was du davon hältst, und nenne Gründe für beide Seiten."
+  voice: khan
+  cues:
+    - { de: "Was denkst du?", en: "In my opinion, …" }
+    - { de: "Was spricht dafür und dagegen?", en: "On the one hand …, on the other hand …" }
+    - { de: "Was wäre eine gute Lösung?", en: "I think we should …" }
+  lines:
+    - { en: "In my opinion, phones should be allowed at school, but not in every lesson.", de: "Meiner Meinung nach sollten Handys in der Schule erlaubt sein, aber nicht in jeder Stunde." }
+    - { en: "On the one hand you can look for information, on the other hand many pupils only play games.", de: "Einerseits kann man nach Informationen suchen, andererseits spielen viele Schüler nur." }
+    - { en: "I think we should keep them in our bags. However, my best friend doesn't agree with me.", de: "Ich finde, wir sollten sie in der Tasche lassen. Mein bester Freund ist allerdings anderer Meinung." }
+
+reading:
+  title: "Save the old tree"
+  words:
+    - { id: to-vote, en: "to vote", de: "abstimmen, wählen" }
+    - { id: headline, en: "headline", de: "Schlagzeile" }
+    - { id: newspaper, en: "newspaper", de: "Zeitung" }
+    - { id: mayor, en: "mayor", de: "Bürgermeister, Bürgermeisterin" }
+    - { id: citizen, en: "citizen", de: "Bürger, Bürgerin" }
+    - { id: speech, en: "speech", de: "Rede" }
+    - { id: to-paint, en: "to paint", de: "malen, streichen" }
+    - { id: majority, en: "majority", de: "Mehrheit" }
+    - { id: tree, en: "tree", de: "Baum" }
+    - { id: car-park, en: "car park", de: "Parkplatz" }
+  lines:
+    - { en: "There was a strange headline in the newspaper: The tree must go!", de: "In der Zeitung stand eine seltsame Schlagzeile: Der Baum muss weg!" }
+    - { en: "The mayor wanted to build a car park instead.", de: "Die Bürgermeisterin wollte stattdessen einen Parkplatz bauen." }
+    - { en: "Ruby didn't agree, and neither did Ben.", de: "Ruby war dagegen und Ben auch." }
+    - { en: "They painted a big sign: This tree is older than your car!", de: "Sie malten ein großes Schild: Dieser Baum ist älter als Ihr Auto!" }
+    - { en: "On Saturday there was a meeting, and Mr Khan made a speech.", de: "Am Samstag gab es eine Versammlung, und Herr Khan hielt eine Rede." }
+    - { en: "A car park has one advantage. However, nobody has ever had a picnic in one!", de: "Ein Parkplatz hat einen Vorteil. Aber auf einem Parkplatz hat noch nie jemand ein Picknick gemacht!", voice: khan }
+    - { en: "Then the citizens voted, and the majority wanted to keep the tree.", de: "Dann stimmten die Bürger ab, und die Mehrheit wollte den Baum behalten." }
+    - { en: "The mayor smiled. She was happy too, because she was sitting in the shade.", de: "Die Bürgermeisterin lächelte. Sie war auch froh, denn sie saß im Schatten." }
+  questions:
+    - { q: "Was sollte statt des Baums kommen?", options: [ "Ein Parkplatz", "Eine Schule", "Ein Denkmal" ] }
+    - { q: "Wer hielt eine Rede?", options: [ "Mr Khan", "Ruby", "Ben" ] }
+    - { q: "Wie ging die Abstimmung aus?", options: [ "Der Baum bleibt.", "Der Parkplatz wird gebaut.", "Es wurde nicht abgestimmt." ] }
+
+literal:
+  dialog:
+    - "Sie-haben gewesen hier für zehn Minuten, und sie noch nicht-zustimmen."
+    - "Was ist es über?"
+    - "Ruby will zu gehen zu dem Museum. Ben denkt dass Museen sind langweilig."
+    - "Ich stimme-zu mit Ruby."
+    - "So tue ich. Jedoch, es-ist der letzte sonnige Tag."
+    - "Tun Sie wissen wann das Museum schließt?"
+    - "Um sechs, ich denke. Oh! Das kann-nicht sein richtig."
+    - "Was-ist die Sache?"
+    - "Die Uhr sagt zehn nach sechs! Wir müssen haben die falsche Zeit."
+    - "Dann wir können nur gehen zu dem Strand."
+    - "Schau auf Ben. Er-ist lächelnd. Er muss sein der glücklichste Junge in Melbourne!"
+  story:
+    - "Ben war wartend auf die Straßenbahn als er sah einen Jungen auf der anderen Seite von der Straße."
+    - "Er hatte das gleiche Haar, die gleiche Nase und die gleiche rote Jacke."
+    - "Das kann-nicht sein wahr! Ich muss sein träumend!"
+    - "Ben hob seine Hand, und so tat der Junge."
+    - "Ben sprang, und so tat der Junge."
+    - "Er muss sein mein Zwilling! Ich habe zu reden zu ihm!"
+    - "Er rannte über die Straße und stieß seine Nase."
+    - "Ben, könntest du sagen mir warum du-bist redend zu einem Laden Fenster?"
+  listening:
+    - "Sollten Autos sein erlaubt in dem Stadt Zentrum? In meiner Meinung, nein."
+    - "Der größte Vorteil würde sein saubere Luft."
+    - "Außerdem, es würde sein sicherer für Kinder die radeln zu Schule."
+    - "Auf der anderen Hand, die Straßenbahnen sind schon sehr voll."
+    - "Viele Läden tun-nicht mögen die Idee, und auch-nicht tun die Taxi Fahrer."
+    - "Jedoch, ich denke wir sollten versuchen es für einen Sommer."
+    - "Tust du zustimmen mit mir? Rufe uns und erzähl uns warum!"
+  reading:
+    - "Dort war eine seltsame Schlagzeile in der Zeitung: Der Baum muss gehen!"
+    - "Die Bürgermeisterin wollte zu bauen einen Auto Park stattdessen."
+    - "Ruby tat-nicht zustimmen, und auch-nicht tat Ben."
+    - "Sie malten ein großes Schild: Dieser Baum ist älter als dein Auto!"
+    - "An Samstag dort war ein Treffen, und Herr Khan machte eine Rede."
+    - "Ein Auto Park hat einen Vorteil. Jedoch, niemand hat jemals gehabt ein Picknick in einem!"
+    - "Dann die Bürger stimmten-ab, und die Mehrheit wollte zu behalten den Baum."
+    - "Die Bürgermeisterin lächelte. Sie war glücklich auch, weil sie war sitzend in dem Schatten."

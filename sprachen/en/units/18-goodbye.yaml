@@ -1,0 +1,296 @@
+id: goodbye
+title: "Abschied"
+subtitle: "Zurückblicken, dich freuen und Abschied nehmen"
+stage: 4
+picture: { en: "Cradle Mountain in Tasmania", de: "Cradle Mountain in Tasmanien" }
+lessons:
+  - rule:
+      id: been-waiting
+      title: "Schon die ganze Zeit: been waiting"
+      text:
+        - "Dauert etwas schon länger und läuft noch, sagst du *have been* und -ing: *I've been waiting for an hour*, ich warte seit einer Stunde."
+        - "*For* und *since* kennst du schon. Im Deutschen steht einfach die Gegenwart mit „seit“ oder „schon“."
+      examples:
+        - { en: "It's been raining since Monday.", de: "Es regnet seit Montag." }
+        - { en: "How long have you been learning English?", de: "Wie lange lernst du schon Englisch?" }
+        - { en: "We've been walking all day.", de: "Wir laufen schon den ganzen Tag." }
+      note: "Bei *know*, *be* und *have* geht -ing nicht. Es bleibt bei *I've known her for years*."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Beide Sätze beschreiben etwas, das vorher begann und noch läuft. Woraus besteht das Verb?"
+      options: [ "Aus „have been“ oder „has been“ und „-ing“", "Aus „am“ und „-ing“", "Aus „had“ und der dritten Form" ]
+    words:
+      - { id: to-learn, en: "to learn", de: "lernen" }
+      - { id: rucksack, en: "rucksack", de: "Rucksack" }
+      - { id: blister, en: "blister", de: "Blase (an der Haut)" }
+      - { id: all-day, en: "all day", de: "den ganzen Tag" }
+      - { id: hut, en: "hut", de: "Hütte" }
+    sentences:
+      - { id: s01, en: "I have been learning English for three years.", de: "Ich lerne seit drei Jahren Englisch.", alt: [ "For three years I've been learning English.", "I have learnt English for three years.", "I've been studying English for three years." ], gap: [ "learning", "learn", "learnt" ], why: "Es läuft noch: *have been* und -ing.", rule: been-waiting }
+      - { id: s02, en: "It has been raining all day.", de: "Es regnet schon den ganzen Tag.", alt: [ "It's been raining all day.", "It has been raining the whole day.", "It's been raining the whole day.", "It has rained all day." ], gap: [ "been", "be", "being" ], why: "Nach *has* steht die dritte Form von *be*.", rule: been-waiting }
+      - { id: s03, en: "How long have you been waiting?", de: "Wie lange wartest du schon?", alt: [ "How long have you waited?" ], gap: [ "have", "are", "do" ], why: "Vor *you been waiting* steht *have*.", rule: been-waiting }
+      - { id: s04, en: "My rucksack is heavier than yours.", de: "Mein Rucksack ist schwerer als deiner.", alt: [ "My backpack is heavier than yours." ], gap: [ "yours", "your", "you" ], why: "„Deiner“ ohne die Sache dahinter heißt *yours*.", rule: mine-yours }
+      - { id: s05, en: "She's got a blister on her foot.", de: "Sie hat eine Blase am Fuß.", alt: [ "She has a blister on her foot.", "She has got a blister on her foot." ], gap: [ "foot", "feet", "foots" ], why: "Es ist nur ein Fuß. Die Mehrzahl heißt *feet*.", rule: plural }
+      - { id: s06, en: "We've been looking for the hut since four o'clock.", de: "Wir suchen die Hütte seit vier Uhr.", alt: [ "Since four o'clock we've been looking for the hut.", "We've been searching for the hut since four o'clock.", "We've been looking for the hut since four." ], gap: [ "since", "for", "ago" ], why: "Vier Uhr ist der Anfang, also *since*.", rule: for-since }
+  - rule:
+      id: look-forward-to
+      title: "Sich freuen auf: look forward to"
+      text:
+        - "„Sich freuen auf“ heißt *look forward to*. Danach steht eine Sache oder ein Verb mit -ing: *I'm looking forward to seeing you.*"
+        - "Das *to* gehört hier fest dazu. Deshalb folgt nicht die Grundform."
+      examples:
+        - { en: "I'm looking forward to the holidays.", de: "Ich freue mich auf die Ferien." }
+        - { en: "She's looking forward to going home.", de: "Sie freut sich darauf, nach Hause zu fahren." }
+        - { en: "I'm used to getting up early.", de: "Ich bin es gewohnt, früh aufzustehen." }
+      note: "Mit *I look forward to hearing from you* endet ein höflicher Brief: „Ich freue mich, von Ihnen zu hören.“"
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Nach „to“ kennst du die Grundform. Was steht hier?"
+      options: [ "Eine Sache oder ein Verb mit „-ing“", "Immer die Vergangenheit", "Immer „the“" ]
+    words:
+      - { id: to-look-forward-to, en: "to look forward to", de: "sich freuen auf" }
+      - { id: to-celebrate, en: "to celebrate", de: "feiern" }
+      - { id: farewell, en: "farewell", de: "Abschied" }
+      - { id: to-hug, en: "to hug", de: "umarmen" }
+      - { id: host-family, en: "host family", de: "Gastfamilie" }
+    sentences:
+      - { id: s07, en: "I'm looking forward to the farewell party.", de: "Ich freue mich auf die Abschiedsparty.", alt: [ "I'm looking forward to the goodbye party.", "I look forward to the farewell party." ], gap: [ "forward", "back", "up" ], why: "„Sich freuen auf“ heißt *look forward to*.", rule: look-forward-to }
+      - { id: s08, en: "We're looking forward to seeing you again.", de: "Wir freuen uns darauf, dich wiederzusehen.", alt: [ "We look forward to seeing you again.", "We're looking forward to meeting you again." ], gap: [ "seeing", "see", "saw" ], why: "Nach *look forward to* steht das Verb mit -ing.", rule: look-forward-to }
+      - { id: s09, en: "My host family has invited everybody.", de: "Meine Gastfamilie hat alle eingeladen.", alt: [ "My host family invited everybody.", "My host family has invited everyone.", "My host family invited everyone." ], gap: [ "invited", "invite", "inviting" ], why: "Nach *has* steht die dritte Form.", rule: present-perfect }
+      - { id: s10, en: "They hugged me before I left.", de: "Sie umarmten mich, bevor ich ging.", alt: [ "Before I left, they hugged me.", "They gave me a hug before I left." ], gap: [ "before", "after", "since" ], why: "„Bevor“ heißt *before*.", rule: before-after }
+      - { id: s11, en: "Are you looking forward to going home?", de: "Freust du dich darauf, nach Hause zu fahren?", alt: [ "Do you look forward to going home?", "Are you looking forward to returning home?" ], gap: [ "going", "go", "gone" ], why: "Nach *look forward to* steht das Verb mit -ing.", rule: look-forward-to }
+      - { id: s12, en: "We're celebrating Ben's birthday tomorrow.", de: "Wir feiern morgen Bens Geburtstag.", alt: [ "Tomorrow we're celebrating Ben's birthday.", "We're going to celebrate Ben's birthday tomorrow." ], gap: [ "celebrating", "celebrate", "celebrated" ], why: "Es ist fest geplant: *we're* und -ing.", rule: meeting-tomorrow }
+  - rule:
+      id: make-let
+      title: "Lassen und bringen: let, make"
+      text:
+        - "„Jemanden etwas tun lassen“ heißt *let*, im Sinn von erlauben: *They let me stay*, sie ließen mich bleiben."
+        - "„Jemanden dazu bringen“ heißt *make*: *He made me laugh.* Nach beiden steht die Person und dann die Grundform ohne *to*."
+      examples:
+        - { en: "Let me see.", de: "Lass mich sehen." }
+        - { en: "She lets him drive.", de: "Sie lässt ihn fahren." }
+        - { en: "It made us cry.", de: "Es brachte uns zum Weinen." }
+        - { en: "They made us wait.", de: "Sie ließen uns warten." }
+      note: "Die Vergangenheit von *let* heißt auch *let*. „Lass uns gehen“ kennst du schon: *Let's go*."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Hier darf jemand etwas oder wird dazu gebracht. Was folgt nach „me“ und „us“?"
+      options: [ "Die Grundform ohne „to“", "Ein Verb mit „-ing“", "„to“ und die Grundform" ]
+    words:
+      - { id: to-let, en: "to let", de: "lassen (erlauben)" }
+      - { id: strict, en: "strict", de: "streng" }
+      - { id: to-tidy-up, en: "to tidy up", de: "aufräumen" }
+      - { id: to-wash-up, en: "to wash up", de: "abspülen" }
+      - { id: permission, en: "permission", de: "Erlaubnis" }
+    sentences:
+      - { id: s13, en: "They let me stay up late.", de: "Sie ließen mich lange aufbleiben.", alt: [ "They allowed me to stay up late.", "They've let me stay up late." ], gap: [ "stay", "to stay", "staying" ], why: "Nach *let me* steht die Grundform ohne *to*.", rule: make-let }
+      - { id: s14, en: "Ben always makes us laugh.", de: "Ben bringt uns immer zum Lachen.", alt: [ "Ben makes us laugh all the time." ], gap: [ "laugh", "laughing", "to laugh" ], why: "Nach *makes us* steht die Grundform ohne *to*.", rule: make-let }
+      - { id: s15, en: "My host mother made me tidy up my room.", de: "Meine Gastmutter ließ mich mein Zimmer aufräumen.", alt: [ "My host mother made me tidy my room.", "My host mum made me tidy up my room.", "My host mother made me tidy my room up.", "My host mother told me to tidy up my room." ], gap: [ "made", "let", "did" ], why: "Du musstest es tun, also *made me*.", rule: make-let }
+      - { id: s16, en: "We weren't allowed to go without permission.", de: "Wir durften nicht ohne Erlaubnis gehen.", alt: [ "We weren't allowed to leave without permission.", "We couldn't go without permission." ], gap: [ "weren't", "didn't", "hadn't" ], why: "Vor *allowed* steht eine Form von *be*.", rule: allowed-to }
+      - { id: s17, en: "Let me wash up tonight.", de: "Lass mich heute Abend abspülen.", alt: [ "Tonight let me wash up.", "Let me do the dishes tonight.", "Let me wash the dishes tonight.", "Let me do the washing-up tonight." ], gap: [ "Let", "Make", "Leave" ], why: "„Lass mich“ heißt *let me*.", rule: make-let }
+      - { id: s18, en: "My parents are not as strict as yours.", de: "Meine Eltern sind nicht so streng wie deine.", alt: [ "My parents aren't as strict as yours.", "My parents are less strict than yours.", "My parents aren't so strict as yours." ], gap: [ "strict", "stricter", "strictly" ], why: "Zwischen *as* und *as* steht das einfache Wort.", rule: more-as }
+  - rule:
+      id: if-had
+      title: "Hätte ich das gewusst: if, had"
+      text:
+        - "Stellst du dir vor, etwas wäre anders gelaufen, steht nach *if* *had* mit der dritten Form: *If I had known …*"
+        - "Im anderen Teil steht *would have* mit der dritten Form: *I would have helped you.* Ändern kann man es nicht mehr."
+      examples:
+        - { en: "If I had known, I would have come.", de: "Wenn ich es gewusst hätte, wäre ich gekommen." }
+        - { en: "If we hadn't run, we would have been late.", de: "Wenn wir nicht gerannt wären, wären wir zu spät gekommen." }
+        - { en: "I wish I had asked her.", de: "Ich wünschte, ich hätte sie gefragt." }
+      note: "Direkt nach *if* steht nie *would*. Beide Teile auf einen Blick: *if … had done, … would have done*."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Diese Sätze stellen sich vor, wie es anders gelaufen wäre. Was steht nach „if“?"
+      options: [ "„had“ oder „hadn't“ und die dritte Form", "„would have“ und die dritte Form", "Die Grundform" ]
+    words:
+      - { id: to-oversleep, en: "to oversleep", de: "verschlafen" }
+      - { id: alarm-clock, en: "alarm clock", de: "Wecker" }
+      - { id: to-notice, en: "to notice", de: "bemerken" }
+      - { id: luck, en: "luck", de: "Glück" }
+      - { id: to-catch, en: "to catch", de: "erwischen, fangen" }
+    sentences:
+      - { id: s19, en: "If I had set my alarm clock, I wouldn't have overslept.", de: "Wenn ich meinen Wecker gestellt hätte, hätte ich nicht verschlafen.", alt: [ "I wouldn't have overslept if I had set my alarm clock.", "If I had set my alarm, I wouldn't have overslept.", "If I'd set my alarm clock, I wouldn't have overslept." ], gap: [ "had", "have", "would" ], why: "Nach *if* steht hier *had*.", rule: if-had }
+      - { id: s20, en: "If we hadn't hurried, we wouldn't have caught the train.", de: "Wenn wir uns nicht beeilt hätten, hätten wir den Zug nicht erwischt.", alt: [ "We wouldn't have caught the train if we hadn't hurried.", "If we hadn't hurried, we wouldn't have got the train.", "If we hadn't hurried, we would have missed the train." ], gap: [ "caught", "catch", "catching" ], why: "Nach *have* steht die dritte Form: *catch, caught, caught*.", rule: if-had }
+      - { id: s21, en: "I would have helped you.", de: "Ich hätte dir geholfen.", gap: [ "helped", "help", "helping" ], why: "Nach *would have* steht die dritte Form.", rule: if-had }
+      - { id: s22, en: "What would you have done?", de: "Was hättest du getan?", alt: [ "What would you have done instead?" ], gap: [ "done", "did", "do" ], why: "Nach *would have* steht die dritte Form: *do, did, done*.", rule: if-had }
+      - { id: s23, en: "We were lucky that nobody noticed.", de: "Wir hatten Glück, dass es niemand bemerkt hat.", alt: [ "Luckily, nobody noticed.", "We were lucky that nobody noticed it.", "We were lucky nobody noticed." ], gap: [ "were", "had", "have" ], why: "„Glück haben“ heißt *be lucky*.", rule: if-had }
+      - { id: s24, en: "I wish I had stayed longer.", de: "Ich wünschte, ich wäre länger geblieben.", alt: [ "I wish that I had stayed longer.", "I wish I'd stayed longer." ], gap: [ "stayed", "stay", "staying" ], why: "Nach *I wish I had* steht hier die dritte Form.", rule: if-had }
+  - rule:
+      id: by-until
+      title: "Bis: by oder until"
+      text:
+        - "„Bis“ hat zwei Wörter. *Until* sagt, wie lange etwas andauert: *I'll stay until Friday.*"
+        - "*By* nennt den spätesten Zeitpunkt für etwas Einmaliges: *I need it by Friday*, spätestens am Freitag."
+      examples:
+        - { en: "We slept until ten.", de: "Wir haben bis zehn geschlafen." }
+        - { en: "Be home by ten!", de: "Sei bis spätestens zehn zu Hause!" }
+        - { en: "Wait until I'm back.", de: "Warte, bis ich zurück bin." }
+      note: "Probier „spätestens“ aus. Passt es in den deutschen Satz, nimmst du *by*, sonst *until*."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Im Deutschen steht beide Male „bis“. In welchem Satz könntest du „spätestens“ sagen?"
+      options: [ "In dem mit „by“", "In dem mit „until“", "In keinem" ]
+    words:
+      - { id: until, en: "until", de: "bis (so lange)" }
+      - { id: by, en: "by", de: "bis (spätestens)" }
+      - { id: to-hand-in, en: "to hand in", de: "abgeben" }
+      - { id: form, en: "form", de: "Formular" }
+      - { id: to-land, en: "to land", de: "landen" }
+    sentences:
+      - { id: s25, en: "You must hand in the form by Monday.", de: "Du musst das Formular bis Montag abgeben.", alt: [ "You have to hand in the form by Monday.", "You must hand the form in by Monday.", "You have to hand the form in by Monday.", "By Monday you must hand in the form." ], gap: [ "by", "until", "since" ], why: "Spätestens am Montag, also *by*.", rule: by-until }
+      - { id: s26, en: "The café is open until midnight.", de: "Das Café hat bis Mitternacht geöffnet.", alt: [ "The café's open until midnight.", "The café is open till midnight." ], gap: [ "until", "by", "since" ], why: "Es geht darum, wie lange, also *until*.", rule: by-until }
+      - { id: s27, en: "We have to be at the airport by six.", de: "Wir müssen bis sechs am Flughafen sein.", alt: [ "We must be at the airport by six.", "We've got to be at the airport by six.", "We have to be at the airport by six o'clock.", "By six we have to be at the airport.", "We need to be at the airport by six." ], gap: [ "by", "until", "since" ], why: "Spätestens um sechs, also *by*.", rule: by-until }
+      - { id: s28, en: "Let's wait until the rain stops.", de: "Lass uns warten, bis der Regen aufhört.", alt: [ "Let's wait until it stops raining.", "Let's wait till the rain stops." ], gap: [ "stops", "will stop", "stopped" ], why: "Nach *until* steht die Gegenwart, wie nach *when*.", rule: by-until }
+      - { id: s29, en: "We talked until three in the morning.", de: "Wir haben bis drei Uhr morgens geredet.", alt: [ "We talked until three o'clock in the morning.", "We talked till three in the morning.", "We were talking until three in the morning." ], gap: [ "until", "by", "for" ], why: "Es geht darum, wie lange, also *until*.", rule: by-until }
+      - { id: s30, en: "Could you tell me when we land?", de: "Könnten Sie mir sagen, wann wir landen?", alt: [ "Could you tell me when we're landing?", "Can you tell me when we land?", "Could you tell me when we'll land?" ], gap: [ "land", "do land", "landing" ], why: "Im hinteren Teil der Frage steht kein *do*.", rule: indirect-questions }
+
+dialog:
+  title: "Der letzte Abend"
+  setting: "Morgen fliegt ihr zurück. Du sitzt mit Ruby vor einer Berghütte in Tasmanien und schaust in die Sterne."
+  partner: ruby
+  turns:
+    - { en: "I can't believe it's our last evening. We've been travelling for so long.", de: "Ich kann nicht glauben, dass es unser letzter Abend ist. Wir reisen schon so lange." }
+    - options: [ "Are you looking forward to going home?", "Are you looking forward to go home?", "Do you look for going home?" ]
+      de: "Freust du dich auf zu Hause?"
+      why: "Nach *look forward to* steht das Verb mit -ing."
+    - { en: "Yes and no. I miss my bed. But I'll miss the kangaroos too.", de: "Ja und nein. Ich vermisse mein Bett. Aber die Kängurus werde ich auch vermissen." }
+    - options: [ "What was the best moment?", "What was the goodest moment?", "What were the better moment?" ]
+      de: "Was war der beste Moment?"
+      why: "*Good* steigert man *good, better, best*."
+    - { en: "The reef! If I hadn't come, I would never have seen Mr Khan swim.", de: "Das Riff! Wenn ich nicht mitgekommen wäre, hätte ich Herrn Khan nie schwimmen sehen." }
+    - options: [ "He made us all laugh.", "He made us all to laugh.", "He let us all laughing." ]
+      de: "Er hat uns alle zum Lachen gebracht."
+      why: "Nach *made us* steht die Grundform ohne *to*."
+    - { en: "And you? What would you have done differently?", de: "Und du? Was hättest du anders gemacht?" }
+    - options: [ "I would have taken more photos.", "I would took more photos.", "I had would take more photos." ]
+      de: "Ich hätte mehr Fotos gemacht."
+      why: "Nach *would have* steht die dritte Form: *taken*."
+    - { en: "You can have mine. I've got two thousand!", de: "Du kannst meine haben. Ich habe zweitausend!" }
+    - options: [ "When do we have to be ready by?", "When do we must be ready by?", "Until when we be ready?" ]
+      de: "Bis wann müssen wir morgen fertig sein?"
+      why: "Spätestens bis: *by*. Es steht hier am Ende der Frage."
+    - { en: "By six. So let's stay up until the last star disappears!", de: "Bis sechs. Also lass uns aufbleiben, bis der letzte Stern verschwindet!" }
+
+story:
+  title: "Ben oversleeps again"
+  lines:
+    - { en: "The plane to London left at nine, and we had to be at the airport by seven.", de: "Das Flugzeug nach London ging um neun, und wir mussten bis sieben am Flughafen sein." }
+    - { en: "At half past six everybody was sitting on the bus. Only Ben was missing.", de: "Um halb sieben saßen alle im Bus. Nur Ben fehlte." }
+    - { en: "He had set his alarm clock, but it was still on London time.", de: "Er hatte seinen Wecker gestellt, aber der lief noch nach Londoner Zeit." }
+    - { en: "If you had listened to me, you would have noticed it!", de: "Wenn du auf mich gehört hättest, hättest du es bemerkt!", voice: ruby }
+    - { en: "Ben ran to the bus in his pyjamas with one shoe.", de: "Ben rannte im Schlafanzug und mit einem Schuh zum Bus." }
+    - { en: "At the airport they made us wait for five hours because of the fog.", de: "Am Flughafen ließen sie uns wegen des Nebels fünf Stunden warten." }
+    - { en: "You see? I could have slept until noon!", de: "Seht ihr? Ich hätte bis mittags schlafen können!", voice: ben }
+    - { en: "He flew across the whole world in his pyjamas.", de: "Er flog im Schlafanzug um die halbe Welt." }
+  questions:
+    - { q: "Warum verschlief Ben?", options: [ "Sein Wecker lief nach Londoner Zeit.", "Er hatte keinen Wecker.", "Er hatte die ganze Nacht getanzt." ] }
+    - { q: "Wie kam er zum Bus?", options: [ "Im Schlafanzug und mit einem Schuh", "Mit dem Taxi", "Mit nassen Haaren" ] }
+    - { q: "Was geschah am Flughafen?", options: [ "Sie mussten wegen des Nebels warten.", "Sie verpassten das Flugzeug.", "Ben verlor seinen Reisepass." ] }
+
+listening:
+  title: "Abschiedsrede"
+  setting: "Auf der Abschiedsparty hält Mr Khan eine kleine Rede."
+  figure: khan
+  lines:
+    - { en: "Dear pupils, dear host families, we've been travelling together for weeks.", de: "Liebe Schüler, liebe Gastfamilien, wir reisen nun seit Wochen zusammen.", voice: khan }
+    - { en: "If somebody had told me that I would learn to swim, I would have laughed.", de: "Wenn mir jemand gesagt hätte, dass ich schwimmen lerne, hätte ich gelacht.", voice: khan }
+    - { en: "You have made me laugh every day, and only sometimes cry.", de: "Ihr habt mich jeden Tag zum Lachen gebracht und nur manchmal zum Weinen.", voice: khan }
+    - { en: "Thank you to the families who let us stay in their homes.", de: "Danke an die Familien, die uns bei sich wohnen ließen.", voice: khan }
+    - { en: "I'm looking forward to seeing you all in London next year.", de: "Ich freue mich darauf, euch alle nächstes Jahr in London zu sehen.", voice: khan }
+    - { en: "Now let's celebrate until midnight!", de: "Jetzt lasst uns bis Mitternacht feiern!", voice: khan }
+    - { en: "And please hand in your homework by Monday. I'm not joking!", de: "Und gebt bitte bis Montag eure Hausaufgaben ab. Das ist kein Witz!", voice: khan }
+  gist: { q: "Was macht Mr Khan?", options: [ "Er bedankt sich und nimmt Abschied.", "Er erklärt den Weg zum Flughafen.", "Er beschwert sich über die Schüler." ] }
+  details:
+    - { q: "Was hat Mr Khan gelernt?", options: [ "Schwimmen", "Kochen", "Tauchen" ] }
+    - { q: "Wann sehen sich alle wieder?", options: [ "Nächstes Jahr", "Am Montag", "Um Mitternacht" ] }
+    - { q: "Was sollen die Schüler bis Montag tun?", options: [ "Die Hausaufgaben abgeben", "Die Koffer packen", "Einen Brief schreiben" ] }
+  points:
+    - "Sie sind seit Wochen zusammen unterwegs."
+    - "Mr Khan hat schwimmen gelernt."
+    - "Er dankt den Gastfamilien."
+    - "Nächstes Jahr sehen sich alle in London."
+    - "Die Hausaufgaben müssen bis Montag abgegeben werden."
+
+tell:
+  title: "Mein Rückblick"
+  task: "Erzähl, wie lange du schon Englisch lernst, was gut war und worauf du dich freust."
+  voice: ruby
+  cues:
+    - { de: "Wie lange lernst du schon?", en: "I've been learning English for …" }
+    - { de: "Was hättest du anders gemacht?", en: "If I had …, I would have …" }
+    - { de: "Worauf freust du dich?", en: "I'm looking forward to …" }
+  lines:
+    - { en: "I've been learning English for two years, and it has made me braver.", de: "Ich lerne seit zwei Jahren Englisch, und es hat mich mutiger gemacht." }
+    - { en: "If I had practised more in the beginning, I would have understood more films.", de: "Wenn ich am Anfang mehr geübt hätte, hätte ich mehr Filme verstanden." }
+    - { en: "I'm looking forward to travelling, and I want to speak only English until the end of the trip!", de: "Ich freue mich aufs Reisen, und ich will bis zum Ende der Reise nur Englisch sprechen!" }
+
+reading:
+  title: "A letter above the clouds"
+  words:
+    - { id: envelope, en: "envelope", de: "Briefumschlag" }
+    - { id: tear, en: "tear", de: "Träne" }
+    - { id: window-seat, en: "window seat", de: "Fensterplatz" }
+    - { id: cloud, en: "cloud", de: "Wolke" }
+    - { id: seat-belt, en: "seat belt", de: "Sicherheitsgurt" }
+    - { id: flight-attendant, en: "flight attendant", de: "Flugbegleiter, Flugbegleiterin" }
+    - { id: wing, en: "wing", de: "Flügel" }
+    - { id: homesick, en: "homesick", de: "heimwehkrank" }
+    - { id: page, en: "page", de: "Seite" }
+    - { id: to-fold, en: "to fold", de: "falten" }
+  lines:
+    - { en: "Ruby had the window seat and was looking at the wing.", de: "Ruby hatte den Fensterplatz und schaute auf den Flügel." }
+    - { en: "Under the clouds Australia was getting smaller and smaller.", de: "Unter den Wolken wurde Australien immer kleiner." }
+    - { en: "Her host family had given her an envelope and told her not to open it until the plane was in the air.", de: "Ihre Gastfamilie hatte ihr einen Umschlag gegeben und gesagt, sie soll ihn erst öffnen, wenn das Flugzeug in der Luft ist." }
+    - { en: "On the first page she read: If you hadn't come, our house would have been too quiet.", de: "Auf der ersten Seite las sie: Wenn du nicht gekommen wärst, wäre unser Haus zu still gewesen." }
+    - { en: "A tear fell on the paper.", de: "Eine Träne fiel auf das Papier." }
+    - { en: "The flight attendant asked her if she was homesick.", de: "Der Flugbegleiter fragte sie, ob sie Heimweh hat." }
+    - { en: "Yes. But I don't know which home I'm missing.", de: "Ja. Aber ich weiß nicht, welches Zuhause ich vermisse.", voice: ruby }
+    - { en: "She folded the letter, opened her seat belt and went to look for Ben.", de: "Sie faltete den Brief zusammen, öffnete den Sicherheitsgurt und ging Ben suchen." }
+    - { en: "He was asleep, and he was still wearing only one shoe.", de: "Er schlief und trug immer noch nur einen Schuh." }
+  questions:
+    - { q: "Wann durfte Ruby den Umschlag öffnen?", options: [ "Wenn das Flugzeug in der Luft ist", "Erst in London", "An ihrem Geburtstag" ] }
+    - { q: "Was stand in dem Brief?", options: [ "Ohne Ruby wäre das Haus zu still gewesen.", "Ruby soll ihr Zimmer aufräumen.", "Ben hat seinen Schuh vergessen." ] }
+    - { q: "Warum weinte Ruby?", options: [ "Sie vermisste ihre Gastfamilie.", "Sie hatte Angst vor dem Fliegen.", "Ben war weg." ] }
+
+literal:
+  dialog:
+    - "Ich kann-nicht glauben es-ist unser letzter Abend. Wir-haben gewesen reisend für so lange."
+    - "Bist du schauend vorwärts zu gehend heim?"
+    - "Ja und nein. Ich vermisse mein Bett. Aber ich-werde vermissen die Kängurus auch."
+    - "Was war der beste Moment?"
+    - "Das Riff! Wenn ich hatte-nicht gekommen, ich würde nie haben gesehen Herrn Khan schwimmen."
+    - "Er machte uns alle lachen."
+    - "Und du? Was würdest du haben getan anders?"
+    - "Ich würde haben genommen mehr Fotos."
+    - "Du kannst haben meine. Ich-habe bekommen zwei tausend!"
+    - "Wann tun wir haben zu sein bereit bis?"
+    - "Bis sechs. So lass-uns bleiben auf bis der letzte Stern verschwindet!"
+  story:
+    - "Das Flugzeug nach London ging um neun, und wir hatten zu sein an dem Flughafen bis sieben."
+    - "Um halb nach sechs jeder war sitzend auf dem Bus. Nur Ben war fehlend."
+    - "Er hatte gestellt seinen Alarm Wecker, aber er war noch auf London Zeit."
+    - "Wenn du hattest gehört zu mir, du würdest haben bemerkt es!"
+    - "Ben rannte zu dem Bus in seinem Schlafanzug mit einem Schuh."
+    - "An dem Flughafen sie machten uns warten für fünf Stunden wegen von dem Nebel."
+    - "Ihr seht? Ich könnte haben geschlafen bis Mittag!"
+    - "Er flog über die ganze Welt in seinem Schlafanzug."
+  listening:
+    - "Liebe Schüler, liebe Gast Familien, wir-haben gewesen reisend zusammen für Wochen."
+    - "Wenn jemand hatte gesagt mir dass ich würde lernen zu schwimmen, ich würde haben gelacht."
+    - "Ihr habt gemacht mich lachen jeden Tag, und nur manchmal weinen."
+    - "Danke euch zu den Familien die ließen uns bleiben in ihren Heimen."
+    - "Ich-bin schauend vorwärts zu sehend euch alle in London nächstes Jahr."
+    - "Jetzt lass-uns feiern bis Mitternacht!"
+    - "Und bitte gebt ab eure Hausaufgaben bis Montag. Ich-bin nicht scherzend!"
+  reading:
+    - "Ruby hatte den Fenster Sitz und war schauend auf den Flügel."
+    - "Unter den Wolken Australien war werdend kleiner und kleiner."
+    - "Ihre Gast Familie hatte gegeben ihr einen Umschlag und gesagt ihr nicht zu öffnen ihn bis das Flugzeug war in der Luft."
+    - "Auf der ersten Seite sie las: Wenn du hattest-nicht gekommen, unser Haus würde haben gewesen zu still."
+    - "Eine Träne fiel auf das Papier."
+    - "Der Flug Begleiter fragte sie ob sie war heimwehkrank."
+    - "Ja. Aber ich tue-nicht wissen welches Zuhause ich-bin vermissend."
+    - "Sie faltete den Brief, öffnete ihren Sitz Gurt und ging zu schauen nach Ben."
+    - "Er war schlafend, und er war noch tragend nur einen Schuh."

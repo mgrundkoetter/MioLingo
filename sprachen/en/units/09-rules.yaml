@@ -26,10 +26,10 @@ lessons:
       - { id: exam, en: "exam", de: "Prüfung" }
       - { id: to-touch, en: "to touch", de: "anfassen" }
     sentences:
-      - { id: s01, en: "You mustn't cheat in the exam.", de: "Du darfst in der Prüfung nicht schummeln.", alt: [ "In the exam you mustn't cheat.", "You can't cheat in the exam.", "You must not cheat in the test." ], gap: [ "mustn't", "needn't", "don't" ], why: "Es ist verboten, also *mustn't*.", rule: must-not-need-not }
+      - { id: s01, en: "You mustn't cheat in the exam.", de: "Du darfst in der Prüfung nicht schummeln.", alt: [ "In the exam you mustn't cheat.", "You can't cheat in the exam.", "You must not cheat in the test.", "You're not allowed to cheat in the exam." ], gap: [ "mustn't", "needn't", "don't" ], why: "Es ist verboten, also *mustn't*.", rule: must-not-need-not }
       - { id: s02, en: "You needn't write down the rules.", de: "Du brauchst die Regeln nicht aufzuschreiben.", alt: [ "You don't have to write down the rules.", "You don't need to write down the rules.", "You needn't write the rules down.", "You don't have to write the rules down.", "You don't need to write the rules down." ], gap: [ "needn't", "mustn't", "aren't" ], why: "„Nicht brauchen“ heißt *needn't*.", rule: must-not-need-not }
       - { id: s03, en: "Don't touch my locker!", de: "Fass mein Schließfach nicht an!", alt: [ "Do not touch my locker!" ], gap: [ "Don't", "Needn't", "Not" ], why: "„Nicht“ heißt bei Anweisungen *don't*.", rule: imperative }
-      - { id: s04, en: "We mustn't use our phones here.", de: "Wir dürfen hier unsere Handys nicht benutzen.", alt: [ "Here we mustn't use our phones.", "We can't use our phones here." ], gap: [ "mustn't", "needn't", "haven't" ], why: "Es ist verboten, also *mustn't*.", rule: must-not-need-not }
+      - { id: s04, en: "We mustn't use our phones here.", de: "Wir dürfen hier unsere Handys nicht benutzen.", alt: [ "Here we mustn't use our phones.", "We can't use our phones here.", "We're not allowed to use our phones here." ], gap: [ "mustn't", "needn't", "haven't" ], why: "Es ist verboten, also *mustn't*.", rule: must-not-need-not }
       - { id: s05, en: "She needn't get up early tomorrow.", de: "Sie muss morgen nicht früh aufstehen.", alt: [ "Tomorrow she needn't get up early.", "She doesn't have to get up early tomorrow.", "She doesn't need to get up early tomorrow.", "Tomorrow she doesn't have to get up early." ], gap: [ "needn't", "mustn't", "isn't" ], why: "Es ist nicht nötig, aber auch nicht verboten: *needn't*.", rule: must-not-need-not }
       - { id: s06, en: "There are too many rules here.", de: "Hier gibt es zu viele Regeln.", alt: [ "There are too many rules." ], gap: [ "many", "much", "enough" ], why: "Regeln kann man zählen, also *too many*.", rule: too-enough }
   - rule:
@@ -55,7 +55,7 @@ lessons:
       - { id: corridor, en: "corridor", de: "Flur" }
       - { id: trainers, en: "trainers", de: "Turnschuhe" }
     sentences:
-      - { id: s07, en: "We aren't allowed to eat chewing gum.", de: "Wir dürfen keinen Kaugummi kauen.", alt: [ "We aren't allowed to chew gum.", "We mustn't eat chewing gum.", "We can't eat chewing gum.", "We aren't allowed to chew chewing gum.", "We aren't allowed chewing gum." ], gap: [ "allowed", "must", "can" ], why: "„Wir dürfen nicht“ heißt *we aren't allowed to*.", rule: allowed-to }
+      - { id: s07, en: "We aren't allowed to eat chewing gum.", de: "Wir dürfen keinen Kaugummi kauen.", alt: [ "We aren't allowed to chew gum.", "We mustn't chew gum.", "We can't chew gum.", "We mustn't eat chewing gum.", "We can't eat chewing gum.", "We aren't allowed to chew chewing gum.", "We aren't allowed chewing gum." ], gap: [ "allowed", "must", "can" ], why: "„Wir dürfen nicht“ heißt *we aren't allowed to*.", rule: allowed-to }
       - { id: s08, en: "Are you allowed to wear trainers at school?", de: "Darfst du in der Schule Turnschuhe tragen?", alt: [ "Can you wear trainers at school?", "Are you allowed to wear trainers in school?" ], gap: [ "Are", "Do", "Have" ], why: "Vor *allowed* steht eine Form von *be*.", rule: allowed-to }
       - { id: s09, en: "Ruby is allowed to stay up late.", de: "Ruby darf lange aufbleiben.", alt: [ "Ruby can stay up late.", "Ruby's allowed to stay up late." ], gap: [ "is", "has", "does" ], why: "Ruby ist eine *she*, also *is allowed to*.", rule: allowed-to }
       - { id: s10, en: "I wasn't allowed to go to the party.", de: "Ich durfte nicht zur Party gehen.", alt: [ "I couldn't go to the party." ], gap: [ "wasn't", "didn't", "weren't" ], why: "Es ist vorbei, also *was* mit „nicht“: *wasn't*.", rule: allowed-to }
@@ -86,7 +86,7 @@ lessons:
       - { id: s13, en: "You should practise every day.", de: "Du solltest jeden Tag üben.", alt: [ "You ought to practise every day.", "Every day you should practise." ], gap: [ "should", "are", "have" ], why: "„Du solltest“ heißt *you should*.", rule: should }
       - { id: s14, en: "What should I do?", de: "Was soll ich tun?", alt: [ "What shall I do?", "What am I supposed to do?" ], gap: [ "should", "am", "have" ], why: "Nach einem Rat fragst du mit *should I*.", rule: should }
       - { id: s15, en: "She shouldn't worry about her mistakes.", de: "Sie sollte sich keine Sorgen um ihre Fehler machen.", alt: [ "She shouldn't worry about her errors." ], gap: [ "worry", "worries", "worrying" ], why: "Nach *shouldn't* steht die Grundform.", rule: should }
-      - { id: s16, en: "He should talk to the head teacher.", de: "Er sollte mit dem Schulleiter sprechen.", alt: [ "He should speak to the head teacher.", "He should talk to the headteacher.", "He should speak to the headteacher.", "He should talk with the head teacher.", "He ought to talk to the head teacher." ], gap: [ "talk", "talks", "talked" ], why: "Nach *should* steht die Grundform, auch bei *he*.", rule: should }
+      - { id: s16, en: "He should talk to the head teacher.", de: "Er sollte mit dem Schulleiter sprechen.", alt: [ "He should speak to the head teacher.", "He should talk to the headteacher.", "He should speak to the headteacher.", "He should talk with the head teacher.", "He ought to talk to the head teacher.", "He should talk to the headmaster." ], gap: [ "talk", "talks", "talked" ], why: "Nach *should* steht die Grundform, auch bei *he*.", rule: should }
       - { id: s17, en: "Can you give me some advice?", de: "Kannst du mir einen Rat geben?", alt: [ "Could you give me some advice?", "Can you give me a piece of advice?" ], gap: [ "some", "many", "few" ], why: "*Advice* kann man im Englischen nicht zählen. „Ein Rat“ heißt *some advice*.", rule: some-any }
       - { id: s18, en: "I've made a big mistake.", de: "Ich habe einen großen Fehler gemacht.", alt: [ "I made a big mistake." ], gap: [ "made", "make", "making" ], why: "Nach *have* steht die dritte Form: *make, made, made*.", rule: participles }
   - rule:
@@ -105,7 +105,7 @@ lessons:
       q: "Einmal steht „who“, einmal „which“. Woran liegt das?"
       options: [ "Ein Lehrer ist ein Mensch, eine Maschine eine Sache.", "Der Lehrer ist wichtiger als die Maschine.", "„Which“ steht nur in Fragen." ]
     words:
-      - { id: to-carry, en: "to carry", de: "tragen" }
+      - { id: to-carry, en: "to carry", de: "tragen (in der Hand)" }
       - { id: machine, en: "machine", de: "Maschine" }
       - { id: caretaker, en: "caretaker", de: "Hausmeister, Hausmeisterin" }
       - { id: to-explain, en: "to explain", de: "erklären" }
@@ -141,7 +141,7 @@ lessons:
       - { id: scissors, en: "scissors", de: "Schere" }
     sentences:
       - { id: s25, en: "Is this your desk?", de: "Ist das dein Schreibtisch?", alt: [ "Is that your desk?" ], gap: [ "your", "yours", "you" ], why: "*Desk* steht dabei, also *your*.", rule: mine-yours }
-      - { id: s26, en: "No, it's not mine.", de: "Nein, es ist nicht meiner.", alt: [ "No, that's not mine.", "No, it isn't mine." ], gap: [ "mine", "my", "me" ], why: "Die Sache steht nicht dabei, also *mine*.", rule: mine-yours }
+      - { id: s26, en: "No, it's not mine.", de: "Nein, das ist nicht meiner.", alt: [ "No, that's not mine.", "No, it isn't mine." ], gap: [ "mine", "my", "me" ], why: "Die Sache steht nicht dabei, also *mine*.", rule: mine-yours }
       - { id: s27, en: "These scissors belong to Ruby.", de: "Diese Schere gehört Ruby.", alt: [ "These scissors are Ruby's.", "This pair of scissors belongs to Ruby.", "The scissors belong to Ruby." ], gap: [ "belong", "belongs", "belonging" ], why: "*Scissors* ist im Englischen immer Mehrzahl.", rule: mine-yours }
       - { id: s28, en: "My phone is older than yours.", de: "Mein Handy ist älter als deins.", alt: [ "My phone's older than yours.", "My mobile is older than yours." ], gap: [ "yours", "your", "you" ], why: "„Deins“ ohne die Sache dahinter heißt *yours*.", rule: mine-yours }
       - { id: s29, en: "That isn't our bus, it's theirs.", de: "Das ist nicht unser Bus, es ist ihrer.", alt: [ "That's not our bus, it's theirs.", "That isn't our bus. It's theirs." ], gap: [ "theirs", "their", "them" ], why: "*Bus* steht am Ende nicht noch einmal da, also *theirs*.", rule: mine-yours }
@@ -177,7 +177,7 @@ dialog:
 story:
   title: "The singing locker"
   lines:
-    - { en: "It was the quietest hour of the day. Everybody was writing an exam.", de: "Es war die ruhigste Stunde des Tages. Alle schrieben gerade eine Prüfung." }
+    - { en: "It was the quietest hour of the day. Everybody was taking an exam.", de: "Es war die ruhigste Stunde des Tages. Alle schrieben gerade eine Prüfung." }
     - { en: "Suddenly there was music in the corridor.", de: "Plötzlich war Musik auf dem Flur." }
     - { en: "You aren't allowed to use your phones!", de: "Ihr dürft eure Handys nicht benutzen!", voice: khan }
     - { en: "But all the phones were on his desk.", de: "Aber alle Handys lagen auf seinem Schreibtisch." }
@@ -197,7 +197,7 @@ listening:
   figure: khan
   lines:
     - { en: "Hello, it's Mr Khan. Don't worry about the exam tomorrow.", de: "Hallo, hier ist Herr Khan. Mach dir keine Sorgen wegen der Prüfung morgen.", voice: khan }
-    - { en: "You should go to bed early tonight.", de: "Du solltest heute früh ins Bett gehen.", voice: khan }
+    - { en: "You should go to bed early tonight.", de: "Du solltest heute Abend früh ins Bett gehen.", voice: khan }
     - { en: "Learn the rules which are on page thirty.", de: "Lern die Regeln, die auf Seite dreißig stehen.", voice: khan }
     - { en: "You needn't learn the whole book.", de: "Du brauchst nicht das ganze Buch zu lernen.", voice: khan }
     - { en: "You're allowed to use a ruler, but you mustn't bring a phone.", de: "Du darfst ein Lineal benutzen, aber kein Handy mitbringen.", voice: khan }
@@ -224,7 +224,7 @@ tell:
     - { de: "Was findest du daran gut oder schlecht?", en: "I think they should …" }
   lines:
     - { en: "At my school we aren't allowed to use our phones.", de: "An meiner Schule dürfen wir unsere Handys nicht benutzen." }
-    - { en: "We mustn't eat in the library, but we're allowed to drink water in the lessons.", de: "In der Bücherei dürfen wir nicht essen, aber im Unterricht dürfen wir Wasser trinken." }
+    - { en: "We mustn't eat in the library, but we're allowed to drink water in lessons.", de: "In der Bücherei dürfen wir nicht essen, aber im Unterricht dürfen wir Wasser trinken." }
     - { en: "We needn't wear a tie. I think school should start later!", de: "Wir müssen keine Krawatte tragen. Ich finde, die Schule sollte später anfangen!" }
 
 reading:
@@ -269,7 +269,7 @@ literal:
     - "Du solltest fragen ihn für Hilfe."
     - "Ich tat. Und er ist-nicht der Hausmeister. Er-ist der Haupt Lehrer!"
   story:
-    - "Es war die ruhigste Stunde von dem Tag. Jeder war schreibend eine Prüfung."
+    - "Es war die ruhigste Stunde von dem Tag. Jeder war nehmend eine Prüfung."
     - "Plötzlich dort war Musik in dem Flur."
     - "Ihr seid-nicht erlaubt zu benutzen eure Handys!"
     - "Aber alle die Handys waren auf seinem Schreibtisch."

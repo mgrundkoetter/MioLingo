@@ -62,7 +62,7 @@ lessons:
       - { id: le-mot, fr: "le mot", de: "das Wort" }
       - { id: une-erreur, fr: "une erreur", de: "ein Fehler" }
     sentences:
-      - { id: s07, fr: "J'écris un message à ma collègue.", de: "Ich schreibe meiner Kollegin eine Nachricht.", alt: [ "J'écris un message à mon collègue." ], gap: [ "J'écris", "J'écrit", "J'écrire" ], why: "Zu *je* gehört die Endung -s.", rule: dire-lire-ecrire }
+      - { id: s07, fr: "J'écris un message à ma collègue.", de: "Ich schreibe meiner Kollegin eine Nachricht.", gap: [ "J'écris", "J'écrit", "J'écrire" ], why: "Zu *je* gehört die Endung -s.", rule: dire-lire-ecrire }
       - { id: s08, fr: "Nous écrivons un mot au tableau.", de: "Wir schreiben ein Wort an die Tafel.", alt: [ "On écrit un mot au tableau." ], gap: [ "écrivons", "écrisons", "écrivez" ], why: "Bei *nous* kommt ein v dazu: *écrivons*.", rule: dire-lire-ecrire }
       - { id: s09, fr: "Papi lit le journal tous les matins.", de: "Papi liest jeden Morgen die Zeitung.", alt: [ "Tous les matins, Papi lit le journal.", "Papi lit le journal chaque matin.", "Chaque matin, Papi lit le journal." ], gap: [ "lit", "lis", "lire" ], why: "Papi ist ein *il*, also *lit*.", rule: dire-lire-ecrire }
       - { id: s10, fr: "Qu'est-ce que vous dites ?", de: "Was sagt ihr?", alt: [ "Vous dites quoi ?", "Que dites-vous ?" ], gap: [ "dites", "disez", "disent" ], why: "*Vous dites* ist eine Ausnahme wie *vous faites*.", rule: dire-lire-ecrire }
@@ -99,12 +99,12 @@ lessons:
       - { id: s15, fr: "La cliente qui est au téléphone parle vite.", de: "Die Kundin, die am Telefon ist, spricht schnell.", gap: [ "qui", "que", "qu'elle" ], why: "Nach dem Wörtchen kommt gleich ein Verb, also *qui*.", rule: qui-que }
       - { id: s16, fr: "Notre équipe a gagné !", de: "Unser Team hat gewonnen!", gap: [ "Notre", "Nos", "Nous" ], why: "*Équipe* steht in der Einzahl, also *notre*.", rule: notre-votre }
       - { id: s17, fr: "Où est la lettre que tu as écrite ?", de: "Wo ist der Brief, den du geschrieben hast?", alt: [ "Elle est où, la lettre que tu as écrite ?", "Où est la lettre que t'as écrite ?" ], gap: [ "que", "qui", "qu'" ], why: "Danach kommt eine Person (*tu*), also *que*.", rule: qui-que }
-      - { id: s18, fr: "Mon bureau est à côté de la fenêtre.", de: "Mein Schreibtisch steht neben dem Fenster.", alt: [ "Mon bureau est près de la fenêtre." ] }
+      - { id: s18, fr: "Mon bureau est à côté de la fenêtre.", de: "Mein Schreibtisch steht neben dem Fenster." }
   - rule:
       id: weil-also
       title: "Weil, also, aber"
       text:
-        - "*Parce que* heißt „weil“. Das Verb bleibt vorn, anders als im Deutschen: *Je reste ici, parce que je suis malade.*"
+        - "*Parce que* heißt „weil“. Das Verb bleibt vorn, anders als im Deutschen: *Je reste ici parce que je suis malade.*"
         - "*Donc* und *alors* heißen „also“ und nennen die Folge, *mais* heißt „aber“."
       examples:
         - { fr: "parce qu'il pleut", de: "weil es regnet" }
@@ -126,10 +126,10 @@ lessons:
       - { id: occupe, fr: "occupé", de: "beschäftigt" }
       - { id: en-retard, fr: "en retard", de: "zu spät, verspätet" }
     sentences:
-      - { id: s19, fr: "Je suis en retard, parce que le bus n'est pas venu.", de: "Ich bin zu spät, weil der Bus nicht gekommen ist.", alt: [ "Je suis en retard parce que le bus est pas venu." ] }
+      - { id: s19, fr: "Je suis en retard parce que le bus n'est pas venu.", de: "Ich bin zu spät, weil der Bus nicht gekommen ist.", alt: [ "Je suis en retard parce que le bus est pas venu." ] }
       - { id: s20, fr: "Elle est malade, donc elle reste à la maison.", de: "Sie ist krank, also bleibt sie zu Hause.", alt: [ "Elle est malade, alors elle reste à la maison.", "Elle est malade, donc elle reste chez elle.", "Elle est malade, alors elle reste chez elle." ], gap: [ "donc", "mais", "puis" ], why: "Zu Hause bleiben ist die Folge, also *donc*.", rule: weil-also }
       - { id: s21, fr: "La réunion commence à neuf heures.", de: "Die Besprechung fängt um neun Uhr an.", alt: [ "À neuf heures, la réunion commence." ] }
-      - { id: s22, fr: "Je t'aide, parce que tu es occupé.", de: "Ich helfe dir, weil du beschäftigt bist.", alt: [ "Je t'aide, parce que tu es occupée." ] }
+      - { id: s22, fr: "Je t'aide parce que tu es occupé.", de: "Ich helfe dir, weil du beschäftigt bist.", alt: [ "Je t'aide parce que tu es occupée." ] }
       - { id: s23, fr: "Il est tard, mais Léa travaille encore.", de: "Es ist spät, aber Léa arbeitet noch.", alt: [ "Il est tard, mais Léa est encore en train de travailler." ], gap: [ "mais", "donc", "parce que" ], why: "„Aber“ heißt *mais*.", rule: weil-also }
       - { id: s24, fr: "Pourquoi est-ce que vous êtes en retard ?", de: "Warum seid ihr zu spät?", alt: [ "Pourquoi vous êtes en retard ?", "Pourquoi êtes-vous en retard ?", "Vous êtes en retard pourquoi ?" ] }
   - rule:
@@ -214,7 +214,7 @@ listening:
     - { fr: "Je travaille à Fribourg, dans une équipe de douze personnes.", de: "Ich arbeite in Freiburg, in einem Team von zwölf Leuten.", voice: laurent }
     - { fr: "Je connais tous les médecins qui travaillent avec moi.", de: "Ich kenne alle Ärzte, die mit mir arbeiten.", voice: laurent }
     - { fr: "Je travaille souvent la nuit, donc je dors le jour.", de: "Ich arbeite oft nachts, also schlafe ich tagsüber.", voice: laurent }
-    - { fr: "C'est difficile, parce que mes voisins font beaucoup de bruit.", de: "Das ist schwierig, weil meine Nachbarn viel Lärm machen.", voice: laurent }
+    - { fr: "C'est difficile parce que mes voisins font beaucoup de bruit.", de: "Das ist schwierig, weil meine Nachbarn viel Lärm machen.", voice: laurent }
     - { fr: "Mais c'est un métier que j'adore.", de: "Aber es ist ein Beruf, den ich liebe.", voice: laurent }
     - { fr: "Hier, un enfant m'a donné un dessin. C'est mon plus beau cadeau !", de: "Gestern hat mir ein Kind eine Zeichnung gegeben. Das ist mein schönstes Geschenk!", voice: laurent }
   gist:
@@ -245,7 +245,7 @@ tell:
   lines:
     - { fr: "Je suis professeure dans une grande école.", de: "Ich bin Lehrerin an einer großen Schule." }
     - { fr: "J'ai un collègue qui raconte de bonnes histoires.", de: "Ich habe einen Kollegen, der gute Geschichten erzählt." }
-    - { fr: "J'aime mon métier, parce que les élèves sont drôles.", de: "Ich mag meinen Beruf, weil die Schüler lustig sind." }
+    - { fr: "J'aime mon métier parce que les élèves sont drôles.", de: "Ich mag meinen Beruf, weil die Schüler lustig sind." }
     - { fr: "Le soir, je lis leurs devoirs, donc je me couche tard.", de: "Abends lese ich ihre Hausaufgaben, also gehe ich spät ins Bett." }
 
 reading:

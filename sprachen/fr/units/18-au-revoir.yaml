@@ -1,0 +1,319 @@
+id: au-revoir
+title: Abschied
+subtitle: "Wünsche, Ratschläge und ein letzter gemeinsamer Abend"
+stage: 4
+picture: { fr: "Une aurore boréale à Peggy's Cove", de: "Nordlicht über dem Leuchtturm von Peggy's Cove" }
+lessons:
+  - rule:
+      id: me-le
+      title: "Ich gebe es dir: je te le donne"
+      text:
+        - "Stehen zwei kleine Wörter vor dem Verb, kommen zuerst *me, te, nous, vous*, dann *le, la, les*: *Je te le donne.*"
+        - "Mit *lui* und *leur* ist es umgekehrt: *Je le lui donne*, ich gebe es ihm."
+      examples:
+        - { fr: "Il me le montre.", de: "Er zeigt es mir." }
+        - { fr: "Elle nous les envoie.", de: "Sie schickt sie uns." }
+        - { fr: "Je la lui rends.", de: "Ich gebe sie ihm zurück." }
+        - { fr: "Tu ne me l'as pas dit.", de: "Du hast es mir nicht gesagt." }
+      note: "*En* steht immer als Letztes: *Je t'en donne*, ich gebe dir davon."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "„Ich gebe es dir“: Was steht im Französischen zuerst?"
+      options:
+        - "„te“, also „dir“"
+        - "„le“, also „es“"
+        - "Das Verb"
+    words:
+      - { id: preter, fr: "prêter", de: "leihen, verleihen" }
+      - { id: offrir, fr: "offrir", de: "schenken" }
+      - { id: garder, fr: "garder", de: "behalten, aufheben" }
+      - { id: le-carnet, fr: "le carnet", de: "das Notizbuch" }
+      - { id: une-adresse, fr: "une adresse", de: "eine Adresse" }
+    sentences:
+      - { id: s01, fr: "Mon carnet ? Je te le prête.", de: "Mein Notizbuch? Ich leihe es dir.", alt: [ "Mon carnet ? Je te le prête !" ], gap: [ "le", "la", "les" ], why: "*Carnet* ist männlich, also *le*. Es steht hinter *te*.", rule: me-le }
+      - { id: s02, fr: "La photo ? Papi me l'a offerte.", de: "Das Foto? Papi hat es mir geschenkt.", alt: [ "La photo ? C'est Papi qui me l'a offerte.", "La photo ? Papi me l'a donnée." ], gap: [ "offerte", "offert", "offrir" ], why: "*L'* steht vorn für *la photo*, also bekommt das Partizip ein -e.", rule: pronomen-vergangenheit }
+      - { id: s03, fr: "Je le lui ai promis.", de: "Ich habe es ihm versprochen.", gap: [ "lui", "leur", "te" ], why: "„Ihm“ heißt *lui* und steht hinter *le*.", rule: me-le }
+      - { id: s04, fr: "Tu nous donnes ton adresse ?", de: "Gibst du uns deine Adresse?", alt: [ "Est-ce que tu nous donnes ton adresse ?", "Nous donnes-tu ton adresse ?", "Tu nous donnes ton adresse, s'il te plaît ?" ], gap: [ "ton", "ta", "tes" ], why: "Vor einem Vokal steht auch bei weiblichen Wörtern *ton*.", rule: possessiv }
+      - { id: s05, fr: "Garde mes clés, je te les donne.", de: "Behalte meine Schlüssel, ich gebe sie dir.", alt: [ "Garde mes clés ! Je te les donne." ], gap: [ "les", "le", "la" ], why: "*Mes clés* sind mehrere, also *les*.", rule: me-le }
+      - { id: s06, fr: "Il ne me l'a jamais rendu.", de: "Er hat es mir nie zurückgegeben.", alt: [ "Il me l'a jamais rendu." ], gap: [ "jamais", "rien", "personne" ], why: "„Nie“ heißt *ne … jamais*.", rule: verneinung-vergangenheit }
+  - rule:
+      id: en-marchant
+      title: "Beim Gehen: en marchant"
+      text:
+        - "Tust du zwei Dinge gleichzeitig, sagst du *en* und die Form auf *-ant*: *Il chante en marchant.*"
+        - "Nimm die Form mit *nous*, streich *-ons* und häng *-ant* an: *nous faisons*, *en faisant*."
+      examples:
+        - { fr: "en mangeant", de: "beim Essen" }
+        - { fr: "en attendant le train", de: "beim Warten auf den Zug" }
+        - { fr: "J'ai appris le français en jouant.", de: "Ich habe Französisch spielend gelernt." }
+        - { fr: "Il s'est blessé en skiant.", de: "Er hat sich beim Skifahren verletzt." }
+      note: "Beide Dinge tut dieselbe Person. Sind es zwei Personen, brauchst du *pendant que*."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Wer macht das, was mit „en“ dabeisteht?"
+      options:
+        - "Dieselbe Person"
+        - "Eine andere Person"
+        - "Niemand"
+    words:
+      - { id: sourire, fr: "sourire", de: "lächeln" }
+      - { id: le-quai, fr: "le quai", de: "der Bahnsteig, die Anlegestelle" }
+      - { id: le-phare, fr: "le phare", de: "der Leuchtturm" }
+      - { id: une-aurore-boreale, fr: "une aurore boréale", de: "ein Nordlicht" }
+      - { id: danser, fr: "danser", de: "tanzen" }
+    sentences:
+      - { id: s07, fr: "Elle est partie en souriant.", de: "Sie ging lächelnd weg.", alt: [ "Elle est partie avec un sourire." ], gap: [ "souriant", "sourire", "sourit" ], why: "Nach *en* steht die Form auf -ant.", rule: en-marchant }
+      - { id: s08, fr: "J'ai trouvé ton message en rentrant.", de: "Ich habe deine Nachricht beim Heimkommen gefunden.", alt: [ "En rentrant, j'ai trouvé ton message." ], gap: [ "en", "de", "pour" ], why: "„Beim Heimkommen“ heißt *en rentrant*.", rule: en-marchant }
+      - { id: s09, fr: "Papi conduit en chantant.", de: "Papi singt beim Fahren.", alt: [ "Papi chante en conduisant." ], gap: [ "chantant", "chante", "chanter" ], why: "Nach *en* steht die Form auf -ant.", rule: en-marchant }
+      - { id: s10, fr: "Nous avons regardé l'aurore boréale en buvant du thé.", de: "Wir haben das Nordlicht angeschaut und dabei Tee getrunken.", alt: [ "En buvant du thé, nous avons regardé l'aurore boréale.", "On a regardé l'aurore boréale en buvant du thé." ], gap: [ "buvant", "boivant", "boire" ], why: "Die Form kommt von *nous buvons*, also *buvant*.", rule: en-marchant }
+      - { id: s11, fr: "Le phare est plus vieux que Papi.", de: "Der Leuchtturm ist älter als Papi.", gap: [ "que", "de", "comme" ], why: "Nach *plus vieux* heißt „als“ *que*.", rule: vergleich }
+      - { id: s12, fr: "Malik danse sur le quai en attendant le bateau.", de: "Malik tanzt auf der Anlegestelle, während er auf das Schiff wartet.", alt: [ "En attendant le bateau, Malik danse sur le quai.", "Malik danse sur le quai pendant qu'il attend le bateau." ], gap: [ "attendant", "attendre", "attend" ], why: "Nach *en* steht die Form auf -ant.", rule: en-marchant }
+  - rule:
+      id: je-veux-que
+      title: "Ich will, dass du bleibst"
+      text:
+        - "Willst oder wünschst du, dass jemand anders etwas tut, folgt auf *que* der *subjonctif*: *Je veux que tu viennes.*"
+        - "Geht es nur um dich, nimmst du die Grundform: *Je veux venir.*"
+      examples:
+        - { fr: "Je voudrais que tu restes.", de: "Ich möchte, dass du bleibst." }
+        - { fr: "Elle veut que nous partions.", de: "Sie will, dass wir gehen." }
+        - { fr: "Je suis triste que tu partes.", de: "Ich bin traurig, dass du gehst." }
+        - { fr: "Il souhaite que vous soyez là.", de: "Er wünscht sich, dass ihr da seid." }
+      note: "Bei *venir* heißt es *que je vienne*, *que tu viennes*, aber *que nous venions*. Nach *j'espère que* steht kein *subjonctif*."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Wer soll hier etwas tun?"
+      options:
+        - "Jemand anders als der, der es will"
+        - "Der, der es will"
+        - "Niemand"
+    words:
+      - { id: souhaiter, fr: "souhaiter", de: "wünschen" }
+      - { id: revenir, fr: "revenir", de: "wiederkommen" }
+      - { id: la-fete, fr: "la fête", de: "das Fest" }
+      - { id: manquer, fr: "manquer", de: "fehlen" }
+      - { id: triste, fr: "triste", de: "traurig" }
+    sentences:
+      - { id: s13, fr: "Je veux que tu reviennes !", de: "Ich will, dass du wiederkommst!", alt: [ "Je veux que tu reviennes." ], gap: [ "reviennes", "reviens", "revenir" ], why: "Nach *je veux que* steht der *subjonctif*: *que tu reviennes*.", rule: je-veux-que }
+      - { id: s14, fr: "Nous sommes tristes que tu partes.", de: "Wir sind traurig, dass du gehst.", alt: [ "On est tristes que tu partes." ], gap: [ "partes", "pars", "partiras" ], why: "Nach *triste que* steht der *subjonctif*: *que tu partes*.", rule: je-veux-que }
+      - { id: s15, fr: "Tu vas me manquer.", de: "Du wirst mir fehlen.", alt: [ "Tu me manqueras." ], gap: [ "me", "moi", "mon" ], why: "„Mir“ steht vor dem Verb und heißt *me*.", rule: me-te-nous }
+      - { id: s16, fr: "Papi voudrait que nous fassions une fête.", de: "Papi möchte, dass wir ein Fest machen.", alt: [ "Papi voudrait qu'on fasse une fête." ], gap: [ "fassions", "faisons", "ferions" ], why: "Nach *il voudrait que* steht der *subjonctif*: *que nous fassions*.", rule: je-veux-que }
+      - { id: s17, fr: "J'espère que vous reviendrez.", de: "Ich hoffe, dass ihr wiederkommt.", gap: [ "reviendrez", "revenir", "reveniez" ], why: "Nach *j'espère que* steht kein *subjonctif*, hier passt die Zukunft.", rule: futur-unregelmaessig }
+      - { id: s18, fr: "Je vous souhaite un bon voyage.", de: "Ich wünsche Ihnen eine gute Reise.", gap: [ "bon", "bonne", "bien" ], why: "*Voyage* ist männlich, also *bon*.", rule: bon-bien }
+  - rule:
+      id: devrais
+      title: "Rat geben: tu devrais"
+      text:
+        - "*Tu devrais* heißt „du solltest“. Damit gibst du einen Rat. *Tu dois* (du musst) klingt viel strenger."
+        - "Danach steht die Grundform: *Tu devrais dormir.*"
+      examples:
+        - { fr: "Je devrais partir.", de: "Ich sollte losgehen." }
+        - { fr: "Il devrait écrire plus souvent.", de: "Er sollte öfter schreiben." }
+        - { fr: "Vous devriez voir le phare.", de: "Ihr solltet den Leuchtturm sehen." }
+        - { fr: "Nous ne devrions pas attendre.", de: "Wir sollten nicht warten." }
+      note: "Auch gut für einen Rat ist *À ta place, je …* mit dem *conditionnel*: *À ta place, je resterais.*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "„Tu dois“ heißt „du musst“. Und „tu devrais“?"
+      options:
+        - "„Du solltest“"
+        - "„Du wirst müssen“"
+        - "„Du musstest“"
+    words:
+      - { id: le-conseil, fr: "le conseil", de: "der Rat" }
+      - { id: s-inquieter, fr: "s'inquiéter", de: "sich Sorgen machen" }
+      - { id: continuer, fr: "continuer", de: "weitermachen" }
+      - { id: peut-etre, fr: "peut-être", de: "vielleicht" }
+      - { id: le-calin, fr: "le câlin", de: "die Umarmung" }
+    sentences:
+      - { id: s19, fr: "Tu devrais écouter mon conseil.", de: "Du solltest auf meinen Rat hören.", gap: [ "devrais", "dois", "devrait" ], why: "„Du solltest“ heißt *tu devrais*.", rule: devrais }
+      - { id: s20, fr: "Vous devriez peut-être continuer.", de: "Ihr solltet vielleicht weitermachen.", alt: [ "Peut-être que vous devriez continuer." ], gap: [ "continuer", "continuez", "continué" ], why: "Nach *vous devriez* steht die Grundform.", rule: devrais }
+      - { id: s21, fr: "Ne t'inquiète pas !", de: "Mach dir keine Sorgen!", alt: [ "T'inquiète pas !", "Ne t'inquiète pas." ], gap: [ "t'inquiète", "s'inquiète", "m'inquiète" ], why: "Du sprichst jemanden mit *tu* an, also *t'*.", rule: reflexiv }
+      - { id: s22, fr: "Nous devrions nous écrire plus souvent.", de: "Wir sollten uns öfter schreiben.", alt: [ "On devrait s'écrire plus souvent." ], gap: [ "devrions", "devons", "devrons" ], why: "„Wir sollten“ heißt *nous devrions*.", rule: devrais }
+      - { id: s23, fr: "Viens, je te fais un câlin.", de: "Komm, ich umarme dich.", alt: [ "Viens, je te fais un câlin !" ], gap: [ "te", "toi", "ton" ], why: "„Dir“ steht vor dem Verb und heißt *te*.", rule: me-te-nous }
+      - { id: s24, fr: "À ta place, je ne lui dirais rien.", de: "An deiner Stelle würde ich ihm nichts sagen.", alt: [ "Je ne lui dirais rien à ta place.", "À ta place, je lui dirais rien." ], gap: [ "dirais", "dirai", "dirait" ], why: "„Ich würde sagen“ heißt *je dirais*.", rule: konditional }
+  - rule:
+      id: pour-que
+      title: "Damit du nichts vergisst: pour que"
+      text:
+        - "„Damit“ heißt *pour que*, und danach steht der *subjonctif*: *Je l'écris pour que tu le saches.*"
+        - "Tut dieselbe Person beides, reicht *pour* mit der Grundform: *J'écris pour ne pas oublier*, um nicht zu vergessen."
+      examples:
+        - { fr: "pour que tu comprennes", de: "damit du verstehst" }
+        - { fr: "pour qu'il soit content", de: "damit er froh ist" }
+        - { fr: "pour voir la mer", de: "um das Meer zu sehen" }
+        - { fr: "Je reste jusqu'à ce que tu partes.", de: "Ich bleibe, bis du losfährst." }
+      note: "*Avant que* (bevor) verlangt auch den *subjonctif*: *avant que tu partes*."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Einmal steht nur „pour“, einmal „pour que“. Wann brauchst du „que“?"
+      options:
+        - "Wenn danach eine andere Person etwas tut"
+        - "Wenn der Satz verneint ist"
+        - "Wenn es um früher geht"
+    words:
+      - { id: un-album, fr: "un album", de: "ein Album" }
+      - { id: la-surprise, fr: "la surprise", de: "die Überraschung" }
+      - { id: se-souvenir, fr: "se souvenir", de: "sich erinnern" }
+      - { id: coller, fr: "coller", de: "kleben" }
+      - { id: le-stylo, fr: "le stylo", de: "der Stift" }
+    sentences:
+      - { id: s25, fr: "J'ai fait un album pour que tu te souviennes de nous.", de: "Ich habe ein Album gemacht, damit du dich an uns erinnerst.", gap: [ "souviennes", "souviens", "souvenir" ], why: "Nach *pour que* steht der *subjonctif*: *que tu te souviennes*.", rule: pour-que }
+      - { id: s26, fr: "Je prends un stylo pour écrire ton adresse.", de: "Ich nehme einen Stift, um deine Adresse aufzuschreiben.", alt: [ "Je prends un stylo pour noter ton adresse." ], gap: [ "écrire", "écris", "écrive" ], why: "Dieselbe Person tut beides, also *pour* mit der Grundform.", rule: pour-que }
+      - { id: s27, fr: "C'est une surprise, ne lui dis rien !", de: "Das ist eine Überraschung, sag ihm nichts!", alt: [ "C'est une surprise, lui dis rien !", "C'est une surprise. Ne lui dis rien !" ], gap: [ "lui", "le", "leur" ], why: "„Ihm“ heißt *lui*.", rule: lui-leur }
+      - { id: s28, fr: "Parle plus fort pour qu'il t'entende !", de: "Sprich lauter, damit er dich hört!", alt: [ "Parle plus fort pour qu'il t'entende." ], gap: [ "t'entende", "t'entend", "t'entendre" ], why: "Nach *pour que* steht der *subjonctif*.", rule: pour-que }
+      - { id: s29, fr: "Je me souviendrai toujours de ce voyage.", de: "Ich werde mich immer an diese Reise erinnern.", alt: [ "Je vais toujours me souvenir de ce voyage." ], gap: [ "de", "à", "sur" ], why: "Man erinnert sich *de* etwas.", rule: pour-que }
+      - { id: s30, fr: "Nous avons collé toutes les photos.", de: "Wir haben alle Fotos eingeklebt.", alt: [ "On a collé toutes les photos." ], gap: [ "toutes", "tous", "tout" ], why: "*Les photos* ist weiblich und Mehrzahl, also *toutes*.", rule: tout-chaque }
+
+dialog:
+  title: "Der letzte Abend"
+  setting: "Léa sitzt mit dir auf den Felsen beim Leuchtturm. Morgen fährst du nach Hause."
+  partner: lea
+  turns:
+    - { fr: "Je suis triste que tu partes demain.", de: "Ich bin traurig, dass du morgen fährst." }
+    - options: [ "Moi aussi. Vous allez me manquer.", "Moi non plus. Vous allez me manquer.", "Moi aussi. Vous allez moi manquer." ]
+      de: "Ich auch. Ihr werdet mir fehlen."
+      why: "Der Satz davor ist nicht verneint, also *moi aussi*."
+    - { fr: "Tiens, c'est pour toi. C'est une petite surprise.", de: "Hier, das ist für dich. Es ist eine kleine Überraschung." }
+    - options: [ "Un carnet ! Tu me l'offres ?", "Un carnet ! Tu l'me offres ?", "Un carnet ! Tu me la offres ?" ]
+      de: "Ein Notizbuch! Schenkst du es mir?"
+      why: "Zuerst *me*, dann *l'*."
+    - { fr: "Oui, pour que tu continues à écrire en français.", de: "Ja, damit du weiter auf Französisch schreibst." }
+    - options: [ "Je t'écrirai en rentrant.", "Je t'écrirai en rentrer.", "Je t'écrivais en rentrant demain." ]
+      de: "Ich schreibe dir, wenn ich zurück bin."
+      why: "Nach *en* steht die Form auf -ant."
+    - { fr: "Promis ? Tu devrais aussi écrire à Papi. Il pleure déjà derrière le phare.", de: "Versprochen? Du solltest auch Papi schreiben. Er weint schon hinter dem Leuchtturm." }
+    - options: [ "Je veux que vous veniez tous chez moi !", "Je veux que vous venez tous chez moi !", "Je veux vous venir tous chez moi !" ]
+      de: "Ich will, dass ihr alle zu mir kommt!"
+      why: "Nach *je veux que* steht der *subjonctif*: *que vous veniez*."
+    - { fr: "Attention, Malik a déjà fait sa valise !", de: "Vorsicht, Malik hat schon seinen Koffer gepackt!" }
+
+story:
+  title: "Une fête sous le phare"
+  lines:
+    - { fr: "C'est le dernier soir. Papi voudrait que tout soit parfait.", de: "Es ist der letzte Abend. Papi möchte, dass alles perfekt ist." }
+    - { fr: "Il a préparé une soupe, mais il l'a brûlée en racontant une histoire.", de: "Er hat eine Suppe gekocht, aber beim Geschichtenerzählen ist sie ihm angebrannt." }
+    - { fr: "Tu devrais raconter moins, et regarder plus !", de: "Du solltest weniger erzählen und mehr hinschauen!", voice: laurent }
+    - { fr: "Soudain, la lumière du phare s'éteint.", de: "Plötzlich geht das Licht des Leuchtturms aus." }
+    - { fr: "Oh non ! Il faut que quelqu'un répare ça !", de: "Oh nein! Jemand muss das reparieren!", voice: henri }
+    - { fr: "Non, attends ! Regarde le ciel !", de: "Nein, warte! Schau in den Himmel!", voice: malik }
+    - { fr: "Une aurore boréale danse au-dessus de la mer, verte et rose.", de: "Ein Nordlicht tanzt über dem Meer, grün und rosa." }
+    - { fr: "Voilà. Je l'ai commandée pour que tu reviennes.", de: "Bitte sehr. Die habe ich bestellt, damit du wiederkommst.", voice: henri }
+  questions:
+    - q: "Was ist mit der Suppe passiert?"
+      options: [ "Sie ist angebrannt.", "Malik hat sie gegessen.", "Sie ist ins Meer gefallen." ]
+    - q: "Was geht plötzlich aus?"
+      options: [ "Das Licht des Leuchtturms", "Das Feuer", "Papis Radio" ]
+    - q: "Was sehen sie am Himmel?"
+      options: [ "Ein Nordlicht", "Ein Flugzeug", "Ein Gewitter" ]
+
+listening:
+  title: "Post von Léa"
+  setting: "Du bist wieder zu Hause. Léa hat dir eine Sprachnachricht geschickt."
+  figure: lea
+  lines:
+    - { fr: "Salut ! J'espère que ton voyage s'est bien passé.", de: "Hallo! Ich hoffe, deine Reise ist gut verlaufen.", voice: lea }
+    - { fr: "Ici, tout le monde parle encore de toi.", de: "Hier reden noch alle von dir.", voice: lea }
+    - { fr: "Tu as oublié ton bonnet dans la voiture. Malik le porte tous les jours.", de: "Du hast deine Mütze im Auto vergessen. Malik trägt sie jeden Tag.", voice: lea }
+    - { fr: "Je lui ai dit qu'il devrait te le rendre.", de: "Ich habe ihm gesagt, dass er sie dir zurückgeben sollte.", voice: lea }
+    - { fr: "Il dit qu'il te l'apportera en été !", de: "Er sagt, er bringt sie dir im Sommer vorbei!", voice: lea }
+    - { fr: "Papi veut que nous venions tous en train.", de: "Papi will, dass wir alle mit dem Zug kommen.", voice: lea }
+    - { fr: "Alors prépare des lits et beaucoup de fromage. Bisous !", de: "Also mach Betten bereit und viel Käse. Küsschen!", voice: lea }
+  gist:
+    q: "Was kündigt Léa an?"
+    options: [ "Alle kommen im Sommer zu Besuch.", "Sie zieht nach Kanada.", "Papi ist krank." ]
+  details:
+    - q: "Was hast du vergessen?"
+      options: [ "Deine Mütze", "Dein Notizbuch", "Deinen Pass" ]
+    - q: "Wer hat sie jetzt?"
+      options: [ "Malik", "Papi", "Léa" ]
+    - q: "Was sollst du vorbereiten?"
+      options: [ "Betten und viel Käse", "Einen Kuchen", "Fahrkarten" ]
+  points:
+    - "Léa hofft, dass deine Reise gut verlaufen ist."
+    - "Du hast deine Mütze im Auto vergessen, Malik trägt sie jeden Tag."
+    - "Er will sie dir im Sommer bringen."
+    - "Papi will, dass alle mit dem Zug kommen."
+    - "Du sollst Betten und viel Käse vorbereiten."
+
+tell:
+  title: "Mein Abschied"
+  task: "Verabschiede dich von einem Freund oder einer Freundin nach einer gemeinsamen Zeit."
+  voice: laurent
+  cues:
+    - { de: "Wie geht es dir dabei?", fr: "Je suis triste que …" }
+    - { de: "Was rätst du?", fr: "Tu devrais …" }
+    - { de: "Was wünschst du dir?", fr: "Je voudrais que …" }
+  lines:
+    - { fr: "Je suis triste que tu partes déjà.", de: "Ich bin traurig, dass du schon gehst." }
+    - { fr: "Tu devrais écrire dans ton carnet tous les jours.", de: "Du solltest jeden Tag in dein Notizbuch schreiben." }
+    - { fr: "Je voudrais que tu reviennes l'année prochaine.", de: "Ich möchte, dass du nächstes Jahr wiederkommst." }
+    - { fr: "Voici mon adresse. Je te la donne pour que tu ne m'oublies pas.", de: "Hier ist meine Adresse. Ich gebe sie dir, damit du mich nicht vergisst." }
+
+reading:
+  title: "La lettre dans la bouteille"
+  words:
+    - { id: le-gardien, fr: "le gardien", de: "der Wärter" }
+    - { id: allumer, fr: "allumer", de: "anzünden, einschalten" }
+    - { id: une-etoile, fr: "une étoile", de: "ein Stern" }
+    - { id: la-falaise, fr: "la falaise", de: "die Klippe" }
+    - { id: le-capitaine, fr: "le capitaine", de: "der Kapitän" }
+    - { id: la-lanterne, fr: "la lanterne", de: "die Laterne" }
+    - { id: une-ancre, fr: "une ancre", de: "ein Anker" }
+    - { id: le-tresor, fr: "le trésor", de: "der Schatz" }
+    - { id: flou, fr: "flou", de: "verschwommen" }
+    - { id: signer, fr: "signer", de: "unterschreiben" }
+  lines:
+    - { fr: "En marchant sous la falaise, Malik trouve une vieille bouteille.", de: "Beim Spazieren unter der Klippe findet Malik eine alte Flasche." }
+    - { fr: "Dedans, il y a une lettre. L'écriture est un peu floue.", de: "Darin liegt ein Brief. Die Schrift ist etwas verschwommen." }
+    - { fr: "Cher gardien, allumez la lanterne pour que je trouve le port !", de: "Lieber Wärter, zünden Sie die Laterne an, damit ich den Hafen finde!", voice: henri }
+    - { fr: "Je vous donnerai la moitié de mon trésor.", de: "Ich gebe Ihnen die Hälfte von meinem Schatz.", voice: henri }
+    - { fr: "Le capitaine a signé avec une ancre et trois étoiles.", de: "Der Kapitän hat mit einem Anker und drei Sternen unterschrieben." }
+    - { fr: "Il faut que nous cherchions ce trésor !", de: "Wir müssen diesen Schatz suchen!", voice: malik }
+    - { fr: "Papi sourit. Il a encore de l'encre sur les doigts.", de: "Papi lächelt. Er hat noch Tinte an den Fingern." }
+    - { fr: "Et derrière le phare, il y a une boîte pleine de chocolat.", de: "Und hinter dem Leuchtturm steht eine Schachtel voller Schokolade." }
+  questions:
+    - q: "Was findet Malik?"
+      options: [ "Eine Flasche mit einem Brief", "Eine Kiste mit Gold", "Einen alten Anker" ]
+    - q: "Was verspricht der Kapitän?"
+      options: [ "Die Hälfte seines Schatzes", "Sein Schiff", "Eine Laterne" ]
+    - q: "Wer hat den Brief geschrieben?"
+      options: [ "Papi", "Ein echter Kapitän", "Der Wärter" ]
+
+literal:
+  dialog:
+    - "Ich bin traurig dass du wegfahrest morgen."
+    - "Ich auch. Ihr geht mir fehlen."
+    - "Halte, das-ist für dich. Das-ist eine kleine Überraschung."
+    - "Ein Notizbuch! Du mir es-schenkst?"
+    - "Ja, für dass du weitermachest zu schreiben in Französisch."
+    - "Ich dir-werde-schreiben beim Heimkommen."
+    - "Versprochen? Du solltest auch schreiben zu Papi. Er weint schon hinter dem Leuchtturm."
+    - "Ich will dass ihr kommet alle zu mir!"
+    - "Achtung, Malik hat schon gemacht seinen Koffer!"
+  story:
+    - "Das-ist der letzte Abend. Papi möchte dass alles sei perfekt."
+    - "Er hat vorbereitet eine Suppe, aber er sie-hat verbrannt beim Erzählen eine Geschichte."
+    - "Du solltest erzählen weniger, und schauen mehr!"
+    - "Plötzlich, das Licht vom Leuchtturm sich-ausmacht."
+    - "Oh nein! Es ist-nötig dass jemand repariere das!"
+    - "Nein, warte! Schau den Himmel!"
+    - "Ein Licht nördliches tanzt darüber von dem Meer, grün und rosa."
+    - "Siehe-da. Ich sie-habe bestellt für dass du wiederkommest."
+  listening:
+    - "Hallo! Ich-hoffe dass deine Reise sich-ist gut vergangen."
+    - "Hier, all die Welt spricht noch von dir."
+    - "Du hast vergessen deine Mütze in dem Auto. Malik sie trägt alle die Tage."
+    - "Ich ihm habe gesagt dass-er sollte dir sie zurückgeben."
+    - "Er sagt dass-er dir sie-wird-bringen in Sommer!"
+    - "Papi will dass wir kommen alle in Zug."
+    - "Also bereite-vor welche Betten und viel von Käse. Küsschen!"
+  reading:
+    - "Beim Gehen unter der Klippe, Malik findet eine alte Flasche."
+    - "Drinnen, es dort hat einen Brief. Die-Schrift ist ein bisschen verschwommen."
+    - "Lieber Wärter, anzünden-Sie die Laterne für dass ich finde den Hafen!"
+    - "Ich Ihnen werde-geben die Hälfte von meinem Schatz."
+    - "Der Kapitän hat unterschrieben mit einem Anker und drei Sternen."
+    - "Es ist-nötig dass wir suchen diesen Schatz!"
+    - "Papi lächelt. Er hat noch von der-Tinte auf den Fingern."
+    - "Und hinter dem Leuchtturm, es dort hat eine Schachtel voll von Schokolade."

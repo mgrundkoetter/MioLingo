@@ -59,7 +59,7 @@ lessons:
       - { id: s08, en: "The spectators were so loud.", de: "Die Zuschauer waren so laut.", alt: [ "The spectators were so noisy.", "The audience was so loud." ], gap: [ "so", "such", "too" ], why: "Danach kommt nur eine Eigenschaft, also *so*.", rule: so-such }
       - { id: s09, en: "I've never heard such a noise.", de: "Ich habe noch nie so einen Lärm gehört.", alt: [ "I've never heard such noise." ], gap: [ "such", "so", "much" ], why: "„So einen Lärm“ heißt *such a noise*.", rule: so-such }
       - { id: s10, en: "You're so amazing!", de: "Du bist so großartig!", alt: [ "You are so great!" ], gap: [ "so", "such", "much" ], why: "Danach kommt nur eine Eigenschaft, also *so*.", rule: so-such }
-      - { id: s11, en: "It was so hot that we stopped.", de: "Es war so heiß, dass wir aufgehört haben.", alt: [ "It was so hot that we've stopped.", "It was so hot we stopped." ], gap: [ "that", "than", "then" ], why: "Die Folge beginnt mit *that*.", rule: so-such }
+      - { id: s11, en: "It was so hot that we stopped.", de: "Es war so heiß, dass wir aufgehört haben.", alt: [ "It was so hot we stopped." ], gap: [ "that", "than", "then" ], why: "Die Folge beginnt mit *that*.", rule: so-such }
       - { id: s12, en: "He ran faster than all the others.", de: "Er ist schneller gerannt als alle anderen.", alt: [ "He ran faster than everyone else.", "He ran faster than everybody else.", "He has run faster than all the others." ], gap: [ "than", "that", "as" ], why: "Beim Vergleichen heißt „als“ *than*.", rule: comparative }
   - rule:
       id: both-neither
@@ -169,7 +169,7 @@ dialog:
     - { en: "Why is everybody standing up? Did somebody score?", de: "Warum stehen alle auf? Hat jemand gepunktet?" }
     - options: [ "No, the ball is flying towards us!", "No, the ball is flying towards ours!", "No, the ball flies from we!" ]
       de: "Nein, der Ball fliegt zu uns!"
-      why: "Es passiert gerade: *is* und -ing."
+      why: "„Zu uns“ heißt *towards us*. Es passiert gerade, also *is* und -ing."
     - { en: "I've got it! Look, I caught it! With my popcorn box!", de: "Ich hab ihn! Schau, ich habe ihn gefangen! Mit meiner Popcornschachtel!" }
     - options: [ "That was such a great catch!", "That was so a great catch!", "That was so great catch!" ]
       de: "Das war so ein toller Fang!"
@@ -204,7 +204,7 @@ listening:
     - { en: "Our goalkeeper used to play for the other team, you know.", de: "Unsere Torhüterin hat ja früher für die andere Mannschaft gespielt.", voice: ruby }
     - { en: "In the last minute she ran across the field and scored!", de: "In der letzten Minute rannte sie über das Feld und schoss ein Tor!", voice: ruby }
     - { en: "We won one nil, and both teams danced in the rain.", de: "Wir haben eins zu null gewonnen, und beide Mannschaften haben im Regen getanzt.", voice: ruby }
-    - { en: "You're coming to the next one, aren't you?", de: "Zum nächsten kommst du mit, oder?", voice: ruby }
+    - { en: "You'll come to the next one, won't you?", de: "Zum nächsten kommst du mit, oder?", voice: ruby }
   gist: { q: "Worum geht es?", options: [ "Um ein verrücktes Fußballspiel", "Um einen Tanzkurs", "Um das Training am Montag" ] }
   details:
     - { q: "Was passierte in der ersten Hälfte?", options: [ "Es fiel kein Tor.", "Beide Mannschaften schossen ein Tor.", "Das Spiel wurde abgesagt." ] }
@@ -247,9 +247,9 @@ reading:
     - { en: "Don't feed the animals!", de: "Tiere nicht füttern!" }
     - { en: "At ten o'clock steam came out of a hole in the ground.", de: "Um zehn Uhr kam Dampf aus einem Loch im Boden." }
     - { en: "The geyser was so loud that both of us jumped.", de: "Der Geysir war so laut, dass wir beide erschraken." }
-    - { en: "I wanted to take my binoculars, but my bag was open and my biscuits were gone.", de: "Ich wollte mein Fernglas nehmen, aber meine Tasche war offen, und meine Kekse waren weg." }
+    - { en: "I wanted to get my binoculars, but my bag was open and my biscuits were gone.", de: "Ich wollte mein Fernglas holen, aber meine Tasche war offen, und meine Kekse waren weg." }
     - { en: "There were small tracks on the ground. It was a bear, wasn't it?", de: "Auf dem Boden waren kleine Spuren. Das war ein Bär, oder?" }
-    - { en: "We followed the paws through the forest and sneaked behind a tree.", de: "Wir folgten den Pfoten durch den Wald und schlichen hinter einen Baum." }
+    - { en: "We followed the paw prints through the forest and sneaked behind a tree.", de: "Wir folgten den Pfotenabdrücken durch den Wald und schlichen hinter einen Baum." }
     - { en: "There sat the fattest squirrel in America.", de: "Da saß das dickste Eichhörnchen Amerikas." }
     - { en: "Next to it was a sign. This one was new: Don't feed the squirrel!", de: "Daneben stand ein Schild. Dieses war neu: Eichhörnchen nicht füttern!" }
   questions:
@@ -287,14 +287,14 @@ literal:
     - "Unsere Tor-Hüterin pflegte zu spielen für die andere Mannschaft, du weißt."
     - "In der letzten Minute sie rannte über das Feld und punktete!"
     - "Wir gewannen eins null, und beide Mannschaften tanzten in dem Regen."
-    - "Du-bist kommend zu dem nächsten einen, bist-nicht du?"
+    - "Du-wirst kommen zu dem nächsten einen, wirst-nicht du?"
   reading:
     - "Dort sind so viele Schilder in Yellowstone, und alle von ihnen sagen das gleiche."
     - "Tu-nicht füttern die Tiere!"
     - "Um zehn Uhr Dampf kam aus von einem Loch in dem Boden."
     - "Der Geysir war so laut dass beide von uns sprangen."
-    - "Ich wollte zu nehmen mein Fernglas, aber meine Tasche war offen und meine Kekse waren weg."
+    - "Ich wollte zu holen mein Fernglas, aber meine Tasche war offen und meine Kekse waren weg."
     - "Dort waren kleine Spuren auf dem Boden. Es war ein Bär, war-nicht es?"
-    - "Wir folgten den Pfoten durch den Wald und schlichen hinter einen Baum."
+    - "Wir folgten den Pfoten Abdrücken durch den Wald und schlichen hinter einen Baum."
     - "Dort saß das fetteste Eichhörnchen in Amerika."
     - "Nächst zu ihm war ein Schild. Dieses eine war neu: Tu-nicht füttern das Eichhörnchen!"

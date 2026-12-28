@@ -30,7 +30,7 @@ lessons:
       - { id: s02, en: "We've had this car since Monday.", de: "Wir haben dieses Auto seit Montag.", alt: [ "Since Monday we've had this car.", "We've had the car since Monday." ], gap: [ "since", "for", "ago" ], why: "Montag ist der Anfang, also *since*.", rule: for-since }
       - { id: s03, en: "How long have you known Ruby?", de: "Wie lange kennst du Ruby schon?", alt: [ "How long have you known Ruby for?" ], gap: [ "known", "knew", "know" ], why: "Nach *have* steht die dritte Form: *know, knew, known*.", rule: for-since }
       - { id: s04, en: "I haven't seen a petrol station for an hour.", de: "Ich habe seit einer Stunde keine Tankstelle gesehen.", alt: [ "I haven't seen a petrol station in an hour.", "I haven't seen a gas station for an hour.", "I've seen no petrol station for an hour.", "For an hour I haven't seen a petrol station." ], gap: [ "for", "since", "ago" ], why: "„Eine Stunde“ ist eine Dauer, also *for*.", rule: for-since }
-      - { id: s05, en: "The motorway is closed.", de: "Die Autobahn ist gesperrt.", alt: [ "The motorway's closed.", "The motorway has been closed.", "The highway is closed." ] }
+      - { id: s05, en: "The motorway is closed.", de: "Die Autobahn ist gesperrt.", alt: [ "The motorway's closed.", "The highway is closed." ] }
       - { id: s06, en: "We rented the car a week ago.", de: "Wir haben das Auto vor einer Woche gemietet.", alt: [ "A week ago we rented the car.", "We hired the car a week ago." ], gap: [ "rented", "rent", "renting" ], why: "Mit *ago* steht die einfache Vergangenheit.", rule: perfect-or-past }
   - rule:
       id: enjoy-ing
@@ -57,7 +57,7 @@ lessons:
     sentences:
       - { id: s07, en: "I enjoy hiking in the mountains.", de: "Ich wandere gern in den Bergen.", alt: [ "I like hiking in the mountains.", "I love hiking in the mountains.", "I enjoy walking in the mountains." ], gap: [ "hiking", "hike", "to hike" ], why: "Nach *enjoy* steht das Verb mit -ing.", rule: enjoy-ing }
       - { id: s08, en: "Do you mind opening the window?", de: "Macht es dir etwas aus, das Fenster zu öffnen?", alt: [ "Would you mind opening the window?" ], gap: [ "opening", "open", "opened" ], why: "Nach *mind* steht das Verb mit -ing.", rule: enjoy-ing }
-      - { id: s09, en: "We finished packing at midnight.", de: "Wir waren um Mitternacht mit dem Packen fertig.", alt: [ "At midnight we finished packing.", "We had finished packing at midnight.", "We finished packing by midnight." ], gap: [ "packing", "pack", "packed" ], why: "Nach *finish* steht das Verb mit -ing.", rule: enjoy-ing }
+      - { id: s09, en: "We finished packing at midnight.", de: "Wir waren um Mitternacht mit dem Packen fertig.", alt: [ "At midnight we finished packing.", "We finished packing by midnight." ], gap: [ "packing", "pack", "packed" ], why: "Nach *finish* steht das Verb mit -ing.", rule: enjoy-ing }
       - { id: s10, en: "My dad hates driving in the dark.", de: "Mein Vater hasst es, im Dunkeln zu fahren.", alt: [ "My dad hates driving at night.", "My dad hates to drive in the dark.", "My father hates driving in the dark." ], gap: [ "hates", "hate", "hating" ], why: "*My dad* ist ein *he*, also mit -s.", rule: simple-present }
       - { id: s11, en: "He left without saying goodbye.", de: "Er ist gegangen, ohne sich zu verabschieden.", alt: [ "He went without saying goodbye.", "He has left without saying goodbye.", "He's gone without saying goodbye." ], gap: [ "saying", "say", "said" ], why: "Nach *without* steht das Verb mit -ing.", rule: enjoy-ing }
       - { id: s12, en: "Have you ever seen the sunrise in the desert?", de: "Hast du schon einmal den Sonnenaufgang in der Wüste gesehen?", alt: [ "Have you ever seen a sunrise in the desert?", "Have you ever seen the desert sunrise?", "Have you ever seen the sun rise in the desert?" ], gap: [ "ever", "never", "ago" ], why: "In der Frage heißt „schon einmal“ *ever*.", rule: ever-never }
@@ -84,12 +84,12 @@ lessons:
       - { id: to-hope, en: "to hope", de: "hoffen" }
       - { id: to-turn, en: "to turn", de: "abbiegen" }
     sentences:
-      - { id: s13, en: "I want to see the sunset.", de: "Ich will den Sonnenuntergang sehen.", alt: [ "I'd like to see the sunset." ], gap: [ "see", "seeing", "saw" ], why: "Nach *want to* steht die Grundform.", rule: want-to }
+      - { id: s13, en: "I want to see the sunrise.", de: "Ich will den Sonnenaufgang sehen.", alt: [ "I'd like to see the sunrise." ], gap: [ "see", "seeing", "saw" ], why: "Nach *want to* steht die Grundform.", rule: want-to }
       - { id: s14, en: "We decided to stay for another night.", de: "Wir haben beschlossen, noch eine Nacht zu bleiben.", alt: [ "We've decided to stay for another night.", "We decided to stay another night.", "We've decided to stay another night.", "We decided to stay one more night." ], gap: [ "stay", "staying", "stayed" ], why: "Nach *decided to* steht die Grundform.", rule: want-to }
       - { id: s15, en: "Ben is trying to read the map.", de: "Ben versucht gerade, die Karte zu lesen.", gap: [ "trying", "try", "tries" ], why: "Es passiert gerade: *is* und -ing.", rule: progressive }
       - { id: s16, en: "They stopped to buy some water.", de: "Sie haben angehalten, um Wasser zu kaufen.", alt: [ "They stopped to buy water.", "They've stopped to buy some water." ], gap: [ "buy", "buying", "bought" ], why: "„Um zu kaufen“ heißt *to buy*.", rule: want-to }
       - { id: s17, en: "Turn left at the petrol station.", de: "Bieg an der Tankstelle links ab.", alt: [ "At the petrol station turn left.", "Turn left at the gas station." ], gap: [ "Turn", "Turns", "Turning" ], why: "Eine Anweisung steht in der Grundform.", rule: imperative }
-      - { id: s18, en: "She hopes to visit us again soon.", de: "Sie hofft, uns bald wieder zu besuchen.", alt: [ "She hopes to visit us soon again.", "She hopes to see us again soon.", "She hopes to visit us again before long." ], gap: [ "visit", "visiting", "visits" ], why: "Nach *hopes to* steht die Grundform.", rule: want-to }
+      - { id: s18, en: "She hopes to visit us again soon.", de: "Sie hofft, uns bald wieder zu besuchen.", alt: [ "She hopes to see us again soon.", "She hopes to visit us again before long." ], gap: [ "visit", "visiting", "visits" ], why: "Nach *hopes to* steht die Grundform.", rule: want-to }
   - rule:
       id: way-prepositions
       title: "Durch, über, entlang, vorbei"
@@ -147,7 +147,7 @@ lessons:
       - { id: s27, en: "How long does the film last?", de: "Wie lange dauert der Film?", alt: [ "How long is the film?", "How long does the movie last?" ], gap: [ "long", "far", "often" ], why: "„Wie lange“ heißt *how long*.", rule: how-far }
       - { id: s28, en: "It's fifty miles to the motorway.", de: "Bis zur Autobahn sind es fünfzig Meilen.", alt: [ "The motorway is fifty miles away.", "It's fifty miles to the highway." ] }
       - { id: s29, en: "I go hiking twice a month.", de: "Ich gehe zweimal im Monat wandern.", alt: [ "Twice a month I go hiking.", "I hike twice a month.", "I go hiking two times a month." ], gap: [ "twice", "two", "second" ], why: "„Zweimal“ heißt *twice*.", rule: how-far }
-      - { id: s30, en: "Go straight on at the crossroads.", de: "Geh an der Kreuzung geradeaus.", alt: [ "At the crossroads go straight on.", "Go straight ahead at the crossroads.", "Drive straight on at the crossroads." ], gap: [ "Go", "Goes", "Going" ], why: "Eine Anweisung steht in der Grundform.", rule: imperative }
+      - { id: s30, en: "Go straight on at the crossroads.", de: "Geh an der Kreuzung geradeaus.", alt: [ "At the crossroads go straight on.", "Go straight ahead at the crossroads.", "Walk straight on at the crossroads." ], gap: [ "Go", "Goes", "Going" ], why: "Eine Anweisung steht in der Grundform.", rule: imperative }
 
 dialog:
   title: "Die letzte Tankstelle"
@@ -167,11 +167,11 @@ dialog:
       de: "Kein Problem. Schau, dort drüben ist eine Farm!"
       why: "„Da ist“ heißt *there is*, kurz *there's*."
     - { en: "Wonderful! How do we get there?", de: "Wunderbar! Wie kommen wir dorthin?" }
-    - options: [ "We have to drive along the river.", "We have to drive through the river.", "We have to drive under the river." ]
+    - options: [ "We have to drive along the river.", "We have to drive the river along.", "We have to drive between the river." ]
       de: "Wir müssen den Fluss entlangfahren."
-      why: "Neben dem Fluss her heißt *along the river*."
+      why: "„Den Fluss entlang“ heißt *along the river*, *along* steht vor dem Ort."
     - { en: "And then? I don't want to turn around again.", de: "Und dann? Ich will nicht noch einmal umdrehen." }
-    - options: [ "Then across the bridge and past the trees.", "Then through the bridge and past the trees.", "Then across the bridge and into the trees." ]
+    - options: [ "Then across the bridge and past the trees.", "Then through the bridge and past the trees.", "Then across the bridge and the trees past." ]
       de: "Dann über die Brücke und an den Bäumen vorbei."
       why: "Von einer Seite zur anderen: *across*. „Vorbei an“: *past*."
     - { en: "You're a better guide than my phone. If they have tea, we'll stay for the night!", de: "Du kennst dich besser aus als mein Handy. Wenn sie Tee haben, bleiben wir über Nacht!" }
@@ -235,7 +235,7 @@ reading:
     - { id: lorry, en: "lorry", de: "Lastwagen" }
     - { id: to-break-down, en: "to break down", de: "eine Panne haben" }
     - { id: snake, en: "snake", de: "Schlange" }
-    - { id: shade, en: "shade", de: "Schatten" }
+    - { id: shade, en: "shade", de: "Schatten (vor der Sonne)" }
     - { id: heat, en: "heat", de: "Hitze" }
     - { id: tyre, en: "tyre", de: "Reifen" }
     - { id: to-lend, en: "to lend", de: "leihen" }

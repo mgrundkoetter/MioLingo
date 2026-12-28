@@ -61,8 +61,8 @@ lessons:
       - { id: tousser, fr: "tousser", de: "husten" }
       - { id: le-the, fr: "le thé", de: "der Tee" }
     sentences:
-      - { id: s07, fr: "Je ne suis plus malade.", de: "Ich bin nicht mehr krank.", alt: [ "Je suis plus malade." ], gap: [ "plus", "pas", "jamais" ], why: "„Nicht mehr“ heißt *ne … plus*.", rule: ne-plus-que }
-      - { id: s08, fr: "Elle n'a plus de fièvre.", de: "Sie hat kein Fieber mehr.", alt: [ "Elle a plus de fièvre." ], gap: [ "de", "la", "du" ], why: "Nach *plus* steht vor einem Ding *de*.", rule: ne-plus-que }
+      - { id: s07, fr: "Je ne suis plus malade.", de: "Ich bin nicht mehr krank.", gap: [ "plus", "pas", "jamais" ], why: "„Nicht mehr“ heißt *ne … plus*.", rule: ne-plus-que }
+      - { id: s08, fr: "Elle n'a plus de fièvre.", de: "Sie hat kein Fieber mehr.", gap: [ "de", "la", "du" ], why: "Nach *plus* steht vor einem Ding *de*.", rule: ne-plus-que }
       - { id: s09, fr: "Il ne boit que du thé.", de: "Er trinkt nur Tee.", alt: [ "Il boit seulement du thé.", "Il boit que du thé." ], gap: [ "que", "pas", "rien" ], why: "„Nur“ heißt *ne … que*.", rule: ne-plus-que }
       - { id: s10, fr: "Tu tousses depuis quand ?", de: "Seit wann hustest du?", alt: [ "Depuis quand est-ce que tu tousses ?", "Depuis quand tousses-tu ?", "Depuis quand tu tousses ?" ], gap: [ "tousses", "tousse", "toussé" ], why: "Bei *tu* endet das Verb auf -es. Was andauert, steht in der Gegenwart.", rule: depuis }
       - { id: s11, fr: "Ce médicament n'est pas bon !", de: "Dieses Medikament schmeckt nicht!", alt: [ "Ce médicament est pas bon !" ], gap: [ "Ce", "Cette", "Cet" ], why: "*Médicament* ist männlich, also *ce*.", rule: ce-cette }
@@ -194,7 +194,7 @@ story:
     - { fr: "J'ai mal à la tête, au ventre et aux dents !", de: "Ich habe Kopfweh, Bauchweh und Zahnweh!", voice: malik }
     - { fr: "Et je ne peux plus marcher.", de: "Und ich kann nicht mehr laufen.", voice: malik }
     - { fr: "Papi le regarde, et il reste très calme.", de: "Papi schaut ihn an und bleibt ganz ruhig." }
-    - { fr: "Repose-toi, mon petit. Alors, Léa va manger ta part de tarte.", de: "Ruh dich aus, mein Kleiner. Dann isst Léa dein Stück Torte.", voice: henri }
+    - { fr: "Repose-toi, mon petit. Alors, Léa va manger ta part de tarte.", de: "Ruh dich aus, mein Kleiner. Dann isst Léa dein Stück Tarte.", voice: henri }
     - { fr: "Deux secondes après, Malik est dans la cuisine.", de: "Zwei Sekunden später ist Malik in der Küche." }
     - { fr: "Tu n'es plus malade ?", de: "Bist du nicht mehr krank?", voice: henri }
     - { fr: "Non, je vais beaucoup mieux !", de: "Nein, mir geht es viel besser!", voice: malik }
@@ -202,9 +202,9 @@ story:
     - q: "Wann ist Malik krank?"
       options: [ "Am Montagmorgen", "Am Samstagabend", "In den Ferien" ]
     - q: "Was macht Papi?"
-      options: [ "Er bleibt ruhig und spricht von der Torte.", "Er ruft den Arzt.", "Er holt ein Medikament." ]
+      options: [ "Er bleibt ruhig und spricht von der Tarte.", "Er ruft den Arzt.", "Er holt ein Medikament." ]
     - q: "Warum wird Malik so schnell gesund?"
-      options: [ "Er will seine Torte selbst essen.", "Der Tee hat geholfen.", "Die Schule fällt aus." ]
+      options: [ "Er will seine Tarte selbst essen.", "Der Tee hat geholfen.", "Die Schule fällt aus." ]
 
 listening:
   title: "Anruf in der Apotheke"
@@ -295,7 +295,7 @@ literal:
     - "Ich-habe Schmerz an dem Kopf, am Bauch und an-den Zähnen!"
     - "Und ich nicht kann mehr laufen."
     - "Papi ihn anschaut, und er bleibt sehr ruhig."
-    - "Ruh-dich-aus, mein Kleiner. Also, Léa wird essen deinen Teil von Torte."
+    - "Ruh-dich-aus, mein Kleiner. Also, Léa wird essen deinen Teil von Tarte."
     - "Zwei Sekunden danach, Malik ist in der Küche."
     - "Du nicht-bist mehr krank?"
     - "Nein, ich gehe viel besser!"

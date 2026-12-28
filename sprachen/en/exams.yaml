@@ -89,7 +89,7 @@
 
 - stage: 3
   listening:
-    title: The lost bus
+    title: The broken bus
     setting: Ben schickt dir eine Sprachnachricht von der Klassenfahrt.
     figure: ben
     voice: ben
@@ -131,3 +131,49 @@
       - { en: "You should lie down and drink a cup of tea.", de: "Du solltest dich hinlegen und eine Tasse Tee trinken." }
       - { en: "You shouldn't go to school because you've got a cough.", de: "Du solltest nicht zur Schule gehen, weil du Husten hast." }
       - { en: "If you don't feel better tomorrow, you should make an appointment.", de: "Wenn es dir morgen nicht besser geht, solltest du einen Termin machen." }
+
+- stage: 4
+  listening:
+    title: The wrong suitcase
+    setting: Ruby erzählt dir am Telefon, was nach der Landung in London passiert ist.
+    figure: ruby
+    voice: ruby
+    lines:
+      - { en: "You won't believe this! I took the wrong suitcase at the airport.", de: "Du wirst es nicht glauben! Ich habe am Flughafen den falschen Koffer genommen." }
+      - { en: "When I opened it at home, I realised that it was full of plastic spiders.", de: "Als ich ihn zu Hause aufmachte, merkte ich, dass er voller Plastikspinnen war." }
+      - { en: "If I had looked at the name, I would have noticed it.", de: "Wenn ich auf den Namen geschaut hätte, hätte ich es bemerkt." }
+      - { en: "The owner must be an actor, because there were three theatre tickets inside.", de: "Der Besitzer ist bestimmt Schauspieler, denn es waren drei Theaterkarten darin." }
+      - { en: "I called the airport, and they told me to bring it back by Friday.", de: "Ich habe am Flughafen angerufen, und sie sagten mir, ich soll ihn bis Freitag zurückbringen." }
+      - { en: "So I'm meeting him tomorrow at noon, under the big clock.", de: "Also treffe ich ihn morgen Mittag unter der großen Uhr." }
+      - { en: "I'd rather keep the spiders, though. My brother has been screaming all day!", de: "Die Spinnen würde ich aber lieber behalten. Mein Bruder schreit schon den ganzen Tag!" }
+    questions:
+      - { q: "Was war in dem Koffer?", options: [ Plastikspinnen, Schauspielkostüme, Rubys Kleidung ] }
+      - { q: "Was vermutet Ruby über den Besitzer?", options: [ Er ist Schauspieler., Er arbeitet am Flughafen., Er sammelt Uhren. ] }
+      - { q: "Bis wann soll sie den Koffer zurückbringen?", options: [ Bis Freitag, Bis morgen früh, Bis Montag ] }
+      - { q: "Was würde Ruby am liebsten tun?", options: [ Die Spinnen behalten, Den Koffer wegwerfen, Ins Theater gehen ] }
+  writing:
+    task: "Schreib deine Meinung: Sollten Schüler ein Jahr im Ausland verbringen? Sechs oder sieben Sätze genügen."
+    voice: khan
+    points:
+      - "Ich habe meine Meinung gesagt, zum Beispiel mit *in my opinion* oder *I think*."
+      - "Ich habe beide Seiten gezeigt, zum Beispiel mit *however* oder *on the other hand*."
+      - "Ich habe mir mit *if* und *would* etwas vorgestellt."
+    lines:
+      - { en: "In my opinion, every pupil should spend some time abroad.", de: "Meiner Meinung nach sollte jeder Schüler einige Zeit im Ausland verbringen." }
+      - { en: "The biggest advantage is that you learn the language much faster.", de: "Der größte Vorteil ist, dass man die Sprache viel schneller lernt." }
+      - { en: "Besides, you meet people whose lives are different from yours.", de: "Außerdem lernt man Menschen kennen, deren Leben anders ist als das eigene." }
+      - { en: "On the other hand, a year is long, and it's expensive.", de: "Andererseits ist ein Jahr lang, und es ist teuer." }
+      - { en: "My cousin told me that she had missed her friends a lot.", de: "Meine Cousine erzählte mir, dass sie ihre Freunde sehr vermisst hatte." }
+      - { en: "However, if I had the chance, I would go tomorrow.", de: "Trotzdem würde ich morgen losfahren, wenn ich die Möglichkeit hätte." }
+  speaking:
+    task: Du nimmst Abschied von deiner Gastfamilie. Bedank dich, erzähl von einer Erinnerung und sag, worauf du dich freust.
+    voice: rose
+    points:
+      - "Ich habe mich bedankt und gesagt, was die Familie für mich getan hat."
+      - "Ich habe von etwas erzählt, das passiert ist."
+      - "Ich habe mit *looking forward to* gesagt, worauf ich mich freue."
+    lines:
+      - { en: "Thank you for everything. You let me stay in your home, and you made me laugh every day.", de: "Danke für alles. Ihr habt mich bei euch wohnen lassen und mich jeden Tag zum Lachen gebracht." }
+      - { en: "I'll never forget the evening when the kangaroo came into the kitchen.", de: "Ich werde nie den Abend vergessen, als das Känguru in die Küche kam." }
+      - { en: "If I hadn't come here, I would never have learnt so much.", de: "Wenn ich nicht hergekommen wäre, hätte ich nie so viel gelernt." }
+      - { en: "I'm looking forward to seeing you in Germany next summer!", de: "Ich freue mich darauf, euch nächsten Sommer in Deutschland zu sehen!" }
