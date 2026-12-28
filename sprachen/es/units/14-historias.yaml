@@ -29,7 +29,7 @@ lessons:
       - { id: s01, es: "Dormía cuando oí un ruido.", de: "Ich schlief, als ich ein Geräusch hörte.", alt: [ "Estaba durmiendo cuando oí un ruido.", "Cuando oí un ruido, dormía.", "Yo dormía cuando oí un ruido." ], gap: [ "oí", "oía", "oigo" ], why: "Das Geräusch kam plötzlich, also die Zeit für Ereignisse: *oí*.", rule: imperfekt-indefinido }
       - { id: s02, es: "Hacía sol y salimos al bosque.", de: "Die Sonne schien, und wir gingen in den Wald hinaus.", alt: [ "Hacía sol y fuimos al bosque.", "Hacía sol y nos fuimos al bosque." ], gap: [ "Hacía", "Era", "Estaba" ], why: "Beim Wetter sagt man *hacer*, als Hintergrund also *hacía*.", rule: imperfekt-indefinido }
       - { id: s03, es: "Javier se asustó y empezó a correr.", de: "Javier erschrak und fing an zu rennen.", alt: [ "Javier se asustó y echó a correr.", "Javier se ha asustado y ha empezado a correr." ], gap: [ "asustó", "asustaba", "asusté" ], why: "Das ist ein plötzliches Ereignis, und Javier ist ein „er“: *asustó*.", rule: imperfekt-indefinido }
-      - { id: s04, es: "Había mucha gente en la catarata.", de: "Am Wasserfall waren viele Leute.", alt: [ "En la catarata había mucha gente.", "Había muchas personas en la catarata." ], gap: [ "Había", "Eran", "Tenía" ], why: "So war es dort die ganze Zeit, also *había*.", rule: habia }
+      - { id: s04, es: "Había mucha gente en la catarata.", de: "Am Wasserfall waren viele Leute.", alt: [ "En la catarata había mucha gente.", "Había muchas personas en la catarata." ], gap: [ "Había", "Habían", "Tenía" ], why: "So war es dort die ganze Zeit, also *había*.", rule: habia }
       - { id: s05, es: "Fue una sorpresa muy bonita.", de: "Das war eine sehr schöne Überraschung.", alt: [ "Ha sido una sorpresa muy bonita." ], gap: [ "Fue", "Fui", "Estuvo" ], why: "Die Überraschung passierte einmal und ist eine „sie“, also *fue*.", rule: imperfekt-indefinido }
       - { id: s06, es: "Era tarde y volvimos al hotel.", de: "Es war spät, und wir gingen ins Hotel zurück.", alt: [ "Era tarde y regresamos al hotel.", "Era tarde y nosotros volvimos al hotel." ], gap: [ "volvimos", "volvieron", "volvemos" ], why: "„Und dann gingen wir zurück“ ist ein Ereignis, also *volvimos*.", rule: imperfekt-indefinido }
   - rule:
@@ -60,7 +60,7 @@ lessons:
       - { id: s09, es: "¿Por qué estabas llorando?", de: "Warum hast du gerade geweint?", alt: [ "¿Por qué llorabas?", "¿Por qué estabas tú llorando?" ], gap: [ "estabas", "eras", "estaba" ], why: "„Du warst dabei“ heißt *estabas*.", rule: estaba-gerundio }
       - { id: s10, es: "Los niños estaban durmiendo en la tienda de campaña.", de: "Die Kinder schliefen gerade im Zelt.", alt: [ "En la tienda de campaña estaban durmiendo los niños.", "Los niños dormían en la tienda de campaña.", "Los niños estaban durmiendo en la tienda." ], gap: [ "durmiendo", "dormiendo", "dormido" ], why: "Bei *dormir* wird aus o ein u: *durmiendo*.", rule: estaba-gerundio }
       - { id: s11, es: "Necesitas una linterna para entrar.", de: "Du brauchst eine Taschenlampe, um hineinzugehen.", alt: [ "Para entrar necesitas una linterna.", "Tú necesitas una linterna para entrar.", "Tú para entrar necesitas una linterna." ], gap: [ "para", "por", "de" ], why: "Du nennst ein Ziel, also *para*.", rule: por-para }
-      - { id: s12, es: "Nadie conocía el camino.", de: "Niemand kannte den Weg.", alt: [ "No conocía el camino nadie." ], gap: [ "conocía", "sabía", "conocían" ], why: "Einen Weg kennt man, also *conocer*.", rule: saber-conocer }
+      - { id: s12, es: "Nadie conocía el camino.", de: "Niemand kannte den Weg.", alt: [ "No conocía el camino nadie." ], gap: [ "conocía", "conocer", "conocían" ], why: "Einen Weg kennt man, und *nadie* ist Einzahl, also *conocía*.", rule: saber-conocer }
   - rule:
       id: cuando-mientras
       title: "Als und während: cuando, mientras"
@@ -89,7 +89,7 @@ lessons:
       - { id: s15, es: "Mateo resbaló en una roca.", de: "Mateo ist auf einem Felsen ausgerutscht.", alt: [ "Mateo se resbaló en una roca.", "Mateo ha resbalado en una roca." ], gap: [ "resbaló", "resbalaba", "resbalé" ], why: "Das passierte einmal, und Mateo ist ein „er“: *resbaló*.", rule: imperfekt-indefinido }
       - { id: s16, es: "Todos se rieron mucho.", de: "Alle haben sehr gelacht.", alt: [ "Todos se han reído mucho." ], gap: [ "se", "nos", "les" ], why: "„Sie alle“ lachen, also *se*.", rule: reflexiv }
       - { id: s17, es: "Empezó la tormenta cuando estábamos en el barco.", de: "Das Gewitter begann, als wir auf dem Schiff waren.", alt: [ "La tormenta empezó cuando estábamos en el barco.", "Cuando estábamos en el barco, empezó la tormenta.", "Cuando estábamos en el barco empezó la tormenta." ], gap: [ "estábamos", "estuvimos", "éramos" ], why: "Ihr wart schon dort: Das ist der Hintergrund, also *estábamos*.", rule: cuando-mientras }
-      - { id: s18, es: "De niño me gustaban las tormentas.", de: "Als Kind mochte ich Gewitter.", alt: [ "Me gustaban las tormentas de niño.", "De niña me gustaban las tormentas.", "Cuando era niño, me gustaban las tormentas.", "Cuando era niña, me gustaban las tormentas." ], gap: [ "gustaban", "gustaba", "gustaron" ], why: "Es sind mehrere Gewitter, und es war eine Vorliebe von früher: *gustaban*.", rule: gustar }
+      - { id: s18, es: "De niño me gustaban las tormentas.", de: "Als Kind mochte ich Gewitter.", alt: [ "Me gustaban las tormentas de niño.", "De niña me gustaban las tormentas.", "Cuando era niño, me gustaban las tormentas.", "Cuando era niña, me gustaban las tormentas." ], gap: [ "gustaban", "gustaba", "gustan" ], why: "Es sind mehrere Gewitter, und es war eine Vorliebe von früher: *gustaban*.", rule: gustar }
   - rule:
       id: plusquamperfekt
       title: "Vorher schon passiert: había comido"
@@ -244,10 +244,10 @@ reading:
   lines:
     - { es: "Mateo caminaba solo por un sendero húmedo.", de: "Mateo ging allein auf einem feuchten Pfad." }
     - { es: "Había mariposas en los árboles y barro en el suelo.", de: "In den Bäumen waren Schmetterlinge und auf dem Boden Schlamm." }
-    - { es: "De repente oyó un rugido y vio garras en el barro.", de: "Plötzlich hörte er ein Brüllen und sah Krallenspuren im Schlamm." }
+    - { es: "De repente oyó un rugido y vio huellas de garras en el barro.", de: "Plötzlich hörte er ein Brüllen und sah Krallenspuren im Schlamm." }
     - { es: "¡Un jaguar! ¡Lo había leído en el folleto!", de: "Ein Jaguar! Das hatte ich im Prospekt gelesen!", voice: mateo }
     - { es: "Las hojas se movían, y Mateo temblaba.", de: "Die Blätter bewegten sich, und Mateo zitterte." }
-    - { es: "Entonces salió Javier con una caja de música.", de: "Da kam Javier mit einer Musikbox heraus." }
+    - { es: "Entonces salió Javier con un altavoz.", de: "Da kam Javier mit einem Lautsprecher heraus." }
     - { es: "¿Te gusta mi disco? Son animales de la selva.", de: "Gefällt dir meine Platte? Das sind Tiere aus dem Urwald.", voice: javier }
     - { es: "Mateo no dijo nada. Detrás de Javier había dos ojos amarillos.", de: "Mateo sagte nichts. Hinter Javier waren zwei gelbe Augen." }
   questions:
@@ -288,9 +288,9 @@ literal:
   reading:
     - "Mateo ging allein durch einen Pfad feucht."
     - "Es-gab Schmetterlinge in den Bäumen und Schlamm auf dem Boden."
-    - "Von plötzlich er-hörte ein Brüllen und er-sah Krallen in dem Schlamm."
+    - "Von plötzlich er-hörte ein Brüllen und er-sah Spuren von Krallen in dem Schlamm."
     - "Ein Jaguar! Es ich-hatte gelesen in dem Prospekt!"
     - "Die Blätter sich bewegten, und Mateo zitterte."
-    - "Dann kam-heraus Javier mit einer Kiste von Musik."
+    - "Dann kam-heraus Javier mit einem Lautsprecher."
     - "Dir gefällt meine Platte? Sie-sind Tiere von dem Urwald."
     - "Mateo nicht sagte nichts. Hinter von Javier es-gab zwei Augen gelb."

@@ -105,7 +105,7 @@ lessons:
     discover:
       sentences: [ s19, s21 ]
       q: "Bei „llévate“ hängt „te“ hinten am Verb. Wo stehen „te“ und „lo“, wenn etwas verboten wird?"
-      options: [ "Vor das Verb", "Hinter das Verb", "Sie fallen weg." ]
+      options: [ "Vor dem Verb", "Hinter dem Verb", "Sie fallen weg." ]
     words:
       - { id: preocuparse, es: "preocuparse", de: "sich Sorgen machen" }
       - { id: tirar, es: "tirar", de: "werfen, wegwerfen" }
@@ -114,7 +114,7 @@ lessons:
       - { id: el-riesgo, es: "el riesgo", de: "das Risiko" }
     sentences:
       - { id: s19, es: "¡No te preocupes!", de: "Mach dir keine Sorgen!", alt: [ "¡No te preocupes por nada!", "¡Tú no te preocupes!" ], gap: [ "te", "tú", "se" ], why: "„Dir“ heißt hier *te*, und es steht vor dem Verb.", rule: nein-aufforderung }
-      - { id: s20, es: "¡No sueltes la cuerda!", de: "Lass das Seil nicht los!", gap: [ "sueltes", "suelta", "soltar" ], why: "Mit *no* steht die Form für Wünsche, und aus o wird ue: *sueltes*.", rule: nein-aufforderung }
+      - { id: s20, es: "¡No sueltes la cuerda!", de: "Lass das Seil nicht los!", gap: [ "sueltes", "suelta", "sueltas" ], why: "Mit *no* steht die Form für Wünsche, und aus o wird ue: *sueltes*.", rule: nein-aufforderung }
       - { id: s21, es: "No lo tires a la basura.", de: "Wirf es nicht in den Müll.", alt: [ "No lo tires en la basura." ], gap: [ "tires", "tira", "tiras" ], why: "Mit *no* wird aus -ar ein *-es*: *tires*.", rule: nein-aufforderung }
       - { id: s22, es: "No vayáis solos, es un riesgo.", de: "Geht nicht allein, das ist ein Risiko.", alt: [ "No vayáis solas, es un riesgo." ], gap: [ "vayáis", "vais", "id" ], why: "Du sprichst mit „euch“ und verbietest: *no vayáis*.", rule: nein-aufforderung }
       - { id: s23, es: "Dame la mano y no mires abajo.", de: "Gib mir die Hand und schau nicht nach unten.", alt: [ "Dame la mano y no mires hacia abajo.", "Dame la mano y no mires para abajo." ], gap: [ "mires", "mira", "miras" ], why: "Mit *no* steht die Form für Wünsche: *no mires*.", rule: nein-aufforderung }
@@ -198,7 +198,7 @@ listening:
     - { es: "Buenos días. Quiero que me escuchéis bien.", de: "Guten Morgen. Ich möchte, dass ihr mir gut zuhört.", voice: lucia }
     - { es: "Es posible que haga mucho viento arriba.", de: "Es kann sein, dass es oben sehr windig ist.", voice: lucia }
     - { es: "No caminéis solos y no salgáis del camino.", de: "Geht nicht allein und verlasst den Weg nicht.", voice: lucia }
-    - { es: "Bebed agua, para que no os duela la cabeza.", de: "Trinkt Wasser, damit euch nicht der Kopf wehtut.", voice: lucia }
+    - { es: "Tenéis que beber agua, para que no os duela la cabeza.", de: "Ihr müsst Wasser trinken, damit euch nicht der Kopf wehtut.", voice: lucia }
     - { es: "Cuando lleguemos al lago, comeremos algo.", de: "Wenn wir am See ankommen, werden wir etwas essen.", voice: lucia }
     - { es: "No tiréis nada al suelo, tampoco la fruta.", de: "Werft nichts auf den Boden, auch kein Obst.", voice: lucia }
     - { es: "Y ojalá veamos un cóndor. ¡Vamos!", de: "Und hoffentlich sehen wir einen Kondor. Los geht's!", voice: lucia }
@@ -242,7 +242,7 @@ reading:
     - { id: la-despedida, es: "la despedida", de: "der Abschied" }
   lines:
     - { es: "Para la despedida, Mateo ha hecho una cometa de papel.", de: "Zum Abschied hat Mateo einen Drachen aus Papier gebaut." }
-    - { es: "Escribid vuestros deseos y atadlos al hilo.", de: "Schreibt eure Wünsche auf und bindet sie an den Faden.", voice: mateo }
+    - { es: "Quiero que escribáis vuestros deseos y los atéis al hilo.", de: "Ich möchte, dass ihr eure Wünsche aufschreibt und an den Faden bindet.", voice: mateo }
     - { es: "Hay mucho viento, y la cometa vuela sobre el valle.", de: "Es ist sehr windig, und der Drachen fliegt über das Tal." }
     - { es: "Cuando llegue muy arriba, soltaremos el hilo.", de: "Wenn er sehr weit oben ist, lassen wir den Faden los.", voice: carmen }
     - { es: "De repente viene un cóndor y vuela a su lado.", de: "Plötzlich kommt ein Kondor und fliegt neben ihm her." }
@@ -271,7 +271,7 @@ literal:
     - "Es-ist die letzte Nacht, und die vier essen-zu-Abend an-der Seite von-dem Feuer."
     - "Ich-will dass jeder eine bitte einen Wunsch."
     - "Hoffentlich mein Restaurant sei immer voll."
-    - "Ich will dass wir-wieder zu reisen zusammen."
+    - "Ich will dass wir-zurückkehren zu reisen zusammen."
     - "Javier schaut das Feuer und nicht sagt nichts. Es-ist sehr seltsam."
     - "Nicht dich sorge, Javier. Sag-es."
     - "Wenn wir-ankommen in Sevilla, euch ich-werde-bringen zu Haus in meinem Taxi."
@@ -280,13 +280,13 @@ literal:
     - "Gute Tage. Ich-will dass mir ihr-zuhört gut."
     - "Es-ist möglich dass es-mache viel Wind oben."
     - "Nicht geht allein und nicht geht-hinaus von-dem Weg."
-    - "Trinkt Wasser, damit dass nicht euch schmerze der Kopf."
+    - "Ihr-habt zu trinken Wasser, damit dass nicht euch schmerze der Kopf."
     - "Wenn wir-ankommen an-dem See, wir-werden-essen etwas."
     - "Nicht werft nichts zu-dem Boden, auch-nicht das Obst."
     - "Und hoffentlich wir-sehen einen Kondor. Wir-gehen!"
   reading:
     - "Für den Abschied, Mateo hat gemacht einen Drachen von Papier."
-    - "Schreibt eure Wünsche und bindet-sie an-den Faden."
+    - "Ich-will dass ihr-schreibt eure Wünsche und sie bindet an-den Faden."
     - "Es-gibt viel Wind, und der Drachen fliegt über das Tal."
     - "Wenn er-ankomme sehr oben, wir-werden-loslassen den Faden."
     - "Von plötzlich kommt ein Kondor und fliegt an seiner Seite."

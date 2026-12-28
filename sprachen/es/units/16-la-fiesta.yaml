@@ -85,7 +85,7 @@ lessons:
       - { id: la-verdad, es: "la verdad", de: "die Wahrheit" }
       - { id: el-lugar, es: "el lugar", de: "der Ort, die Stelle" }
     sentences:
-      - { id: s13, es: "Deberías decir la verdad.", de: "Du solltest die Wahrheit sagen.", alt: [ "Tú deberías decir la verdad.", "Tendrías que decir la verdad." ], gap: [ "Deberías", "Debías", "Deberás" ], why: "„Du solltest“ heißt *deberías*.", rule: rat }
+      - { id: s13, es: "Deberías decir la verdad.", de: "Du solltest die Wahrheit sagen.", alt: [ "Tú deberías decir la verdad.", "Tendrías que decir la verdad." ], gap: [ "Deberías", "Debería", "Deberás" ], why: "„Du solltest“ heißt *deberías*.", rule: rat }
       - { id: s14, es: "Yo en tu lugar me disculparía.", de: "Ich an deiner Stelle würde mich entschuldigen.", alt: [ "En tu lugar yo me disculparía.", "En tu lugar me disculparía.", "Yo que tú me disculparía.", "Yo, en tu lugar, pediría perdón." ], gap: [ "disculparía", "disculparé", "disculpaba" ], why: "„Ich würde“ heißt Grundform und *-ía*.", rule: konditional }
       - { id: s15, es: "Lucía está enfadada con Javier.", de: "Lucía ist böse auf Javier.", gap: [ "enfadada", "enfadado", "enfadadas" ], why: "Lucía ist weiblich, also *enfadada*.", rule: adjektive }
       - { id: s16, es: "Ayer discutieron por una canción.", de: "Gestern haben sie sich wegen eines Liedes gestritten.", alt: [ "Discutieron ayer por una canción.", "Discutieron por una canción ayer.", "Ayer se pelearon por una canción." ], gap: [ "por", "para", "de" ], why: "Das Lied ist der Grund, also *por*.", rule: por-para }
@@ -114,7 +114,7 @@ lessons:
       - { id: fuera, es: "fuera", de: "draußen" }
     sentences:
       - { id: s19, es: "¿Y si comemos fuera?", de: "Wie wäre es, wenn wir draußen essen?", alt: [ "¿Qué tal si comemos fuera?", "¿Y si nosotros comemos fuera?" ], gap: [ "si", "sí", "que" ], why: "„Wenn“ heißt *si*, ohne Akzent.", rule: vorschlagen }
-      - { id: s20, es: "¿Por qué no hacemos un asado?", de: "Warum machen wir kein Grillfest?", alt: [ "¿Y si hacemos un asado?", "¿Qué tal si hacemos un asado?" ], gap: [ "hacemos", "haremos", "hacer" ], why: "Beim Vorschlagen steht die Gegenwart.", rule: vorschlagen }
+      - { id: s20, es: "¿Por qué no hacemos un asado?", de: "Warum machen wir kein Grillfest?", alt: [ "¿Y si hacemos un asado?", "¿Qué tal si hacemos un asado?" ], gap: [ "hacemos", "haremos", "hacen" ], why: "Beim Vorschlagen steht die Gegenwart.", rule: vorschlagen }
       - { id: s21, es: "Ya hemos preparado los globos.", de: "Wir haben die Luftballons schon vorbereitet.", alt: [ "Hemos preparado ya los globos.", "Los globos ya los hemos preparado.", "Nosotros ya hemos preparado los globos." ], gap: [ "Ya", "Todavía", "Nunca" ], why: "„Schon“ heißt *ya*.", rule: ya-todavia }
       - { id: s22, es: "Las velas están encima de la tarta.", de: "Die Kerzen sind auf der Torte.", alt: [ "Las velas están en la tarta.", "Las velas están sobre la tarta." ], gap: [ "están", "son", "hay" ], why: "Wo etwas ist, steht mit *estar*.", rule: ser-estar }
       - { id: s23, es: "¿Qué tal si se lo preguntamos a Carmen?", de: "Wie wäre es, wenn wir es Carmen fragen?", alt: [ "¿Y si se lo preguntamos a Carmen?", "¿Por qué no se lo preguntamos a Carmen?", "¿Qué tal si le preguntamos a Carmen?" ], gap: [ "se", "le", "la" ], why: "Vor *lo* wird aus *le* ein *se*.", rule: me-lo }
@@ -182,11 +182,11 @@ story:
     - { es: "Deberían recordarlo. ¡Yo nunca olvido un cumpleaños!", de: "Sie sollten daran denken. Ich vergesse nie einen Geburtstag!", voice: carmen }
     - { es: "De repente empieza la música, y suben cien globos azules.", de: "Plötzlich fängt die Musik an, und hundert blaue Luftballons steigen auf." }
     - { es: "¡Felicidades, Carmen! ¿Te gustaría bailar conmigo?", de: "Alles Gute, Carmen! Würdest du gern mit mir tanzen?", voice: javier }
-    - { es: "Me encantaría. Pero, Javier… ¡mi cumpleaños es mañana!", de: "Sehr gern. Aber Javier … mein Geburtstag ist morgen!", voice: carmen }
+    - { es: "Me encantaría. Pero, Javier… ¡hoy no cantas tú!", de: "Sehr gern. Aber Javier … heute singst nicht du!", voice: carmen }
   questions:
     - { q: "Warum ist Carmen böse?", options: [ "Niemand hat ihr gratuliert.", "Der Wein ist schlecht.", "Es regnet." ] }
     - { q: "Was soll sie holen?", options: [ "Eine Flasche Wein", "Luftballons", "Eine Torte" ] }
-    - { q: "Was ist am Ende die Überraschung?", options: [ "Der Geburtstag ist erst morgen.", "Javier hat das Geschenk vergessen.", "Carmen will nicht tanzen." ] }
+    - { q: "Was will Carmen am Ende?", options: [ "Dass Javier heute nicht singt", "Dass die Musik aufhört", "Dass Lucía mehr Wein holt" ] }
 
 listening:
   title: "Eine Einladung"
@@ -197,7 +197,7 @@ listening:
     - { es: "Es dentro de dos semanas, el sábado a las doce.", de: "Sie ist in zwei Wochen, am Samstag um zwölf.", voice: lucia }
     - { es: "Será en el campo, así que deberías llevar zapatos cómodos.", de: "Sie wird auf dem Land sein, also solltest du bequeme Schuhe tragen.", voice: lucia }
     - { es: "¿Podrías hacer las fotos? Las tuyas siempre son bonitas.", de: "Könntest du die Fotos machen? Deine sind immer schön.", voice: lucia }
-    - { es: "¿Y si vamos juntos en el coche de Javier?", de: "Wie wäre es, wenn wir zusammen in Javiers Auto fahren?", voice: lucia }
+    - { es: "¿Y si vamos con Javier en su coche?", de: "Wie wäre es, wenn wir mit Javier in seinem Auto fahren?", voice: lucia }
     - { es: "Todavía no sé qué regalo comprar. ¿Tienes alguna idea?", de: "Ich weiß noch nicht, welches Geschenk ich kaufen soll. Hast du eine Idee?", voice: lucia }
     - { es: "Yo les compraría una planta, pero mi prima tiene tres gatos.", de: "Ich würde ihnen eine Pflanze kaufen, aber meine Cousine hat drei Katzen.", voice: lucia }
   gist: { q: "Worum geht es in der Nachricht?", options: [ "Um eine Einladung zur Hochzeit", "Um Lucías Geburtstag", "Um einen Autokauf" ] }
@@ -209,7 +209,7 @@ listening:
     - "Lucía lädt dich zur Hochzeit ihrer Cousine ein."
     - "Sie ist in zwei Wochen, am Samstag um zwölf, auf dem Land."
     - "Du solltest bequeme Schuhe tragen und die Fotos machen."
-    - "Sie schlägt vor, zusammen in Javiers Auto zu fahren."
+    - "Sie schlägt vor, mit Javier in seinem Auto zu fahren."
     - "Sie weiß noch nicht, was sie schenken soll."
 
 tell:
@@ -234,13 +234,13 @@ reading:
     - { id: la-etiqueta, es: "la etiqueta", de: "das Etikett" }
     - { id: el-barril, es: "el barril", de: "das Fass" }
     - { id: el-nieto, es: "el nieto", de: "der Enkel" }
-    - { id: la-cosecha, es: "la cosecha", de: "die Ernte" }
+    - { id: la-cosecha, es: "la cosecha", de: "die Ernte, der Jahrgang (Wein)" }
     - { id: el-invitado, es: "el invitado", de: "der Gast" }
     - { id: el-polvo, es: "el polvo", de: "der Staub" }
     - { id: brindar, es: "brindar", de: "anstoßen" }
   lines:
     - { es: "En la bodega de don Luis hay barriles de cien años.", de: "Im Weinkeller von Don Luis liegen hundertjährige Fässer." }
-    - { es: "Los invitados quieren probar la mejor cosecha.", de: "Die Gäste möchten die beste Ernte probieren." }
+    - { es: "Los invitados quieren probar la mejor cosecha.", de: "Die Gäste möchten den besten Jahrgang probieren." }
     - { es: "Don Luis trae una botella con mucho polvo y sin etiqueta.", de: "Don Luis bringt eine Flasche mit viel Staub und ohne Etikett." }
     - { es: "¡Qué maravilla! ¿Podría abrirla yo?", de: "Wie wunderbar! Dürfte ich sie öffnen?", voice: javier }
     - { es: "Javier saca el corcho, pero la botella está vacía.", de: "Javier zieht den Korken heraus, aber die Flasche ist leer." }
@@ -271,13 +271,13 @@ literal:
     - "Sie-sollten erinnern-es. Ich nie vergesse einen Geburtstag!"
     - "Von plötzlich beginnt die Musik, und steigen hundert Ballons blau."
     - "Glückwünsche, Carmen! Dir würde-gefallen tanzen mit-mir?"
-    - "Mir würde-sehr-gefallen. Aber, Javier… mein Geburtstag ist morgen!"
+    - "Mir würde-sehr-gefallen. Aber, Javier… heute nicht singst du!"
   listening:
     - "Hallo! Mir würde-gefallen einladen-dich zu der Hochzeit von meiner Cousine."
     - "Sie-ist innerhalb von zwei Wochen, den Samstag um die zwölf."
     - "Sie-wird-sein auf dem Land, so dass du-solltest tragen Schuhe bequem."
     - "Könntest machen die Fotos? Die deinen immer sind schön."
-    - "Und wenn wir-fahren zusammen in dem Auto von Javier?"
+    - "Und wenn wir-fahren mit Javier in seinem Auto?"
     - "Noch nicht ich-weiß welches Geschenk kaufen. Hast irgendeine Idee?"
     - "Ich ihnen würde-kaufen eine Pflanze, aber meine Cousine hat drei Katzen."
   reading:

@@ -158,13 +158,13 @@
       - "Ich habe ein einzelnes Ereignis in der Vergangenheit erzählt."
       - "Ich habe mit *ojalá*, *espero que* oder *quiero que* einen Wunsch geschrieben."
     lines:
-      - { es: "De niña vivía en el campo y tenía dos perros.", de: "Als Kind lebte ich auf dem Land und hatte zwei Hunde." }
+      - { es: "De niña vivía en Sevilla y tenía dos perros.", de: "Als Kind lebte ich in Sevilla und hatte zwei Hunde." }
       - { es: "Mi abuelo me contaba historias cada noche.", de: "Mein Großvater erzählte mir jeden Abend Geschichten." }
-      - { es: "Con dieciocho años me mudé a Sevilla para trabajar.", de: "Mit achtzehn zog ich nach Sevilla, um zu arbeiten." }
+      - { es: "Con dieciocho años me mudé a Madrid para trabajar.", de: "Mit achtzehn zog ich nach Madrid, um zu arbeiten." }
       - { es: "Al principio echaba de menos a mi familia.", de: "Am Anfang vermisste ich meine Familie." }
       - { es: "Ahora creo que fue una buena idea.", de: "Heute glaube ich, dass es eine gute Idee war." }
-      - { es: "Cuando tenga tiempo, volveré a mi pueblo.", de: "Wenn ich Zeit habe, werde ich in mein Dorf zurückkehren." }
-      - { es: "Ojalá mis nietos lo conozcan algún día.", de: "Hoffentlich lernen meine Enkel es eines Tages kennen." }
+      - { es: "Cuando tenga tiempo, volveré a Madrid.", de: "Wenn ich Zeit habe, werde ich wieder nach Madrid fahren." }
+      - { es: "Ojalá mis nietos vengan conmigo.", de: "Hoffentlich kommen meine Enkel mit." }
   speaking:
     task: "Ein Freund streitet sich mit seinem Chef und will kündigen. Gib ihm einen Rat, sag deine Meinung und schlag etwas vor."
     voice: mateo
