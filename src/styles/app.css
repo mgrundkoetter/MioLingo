@@ -99,6 +99,9 @@
 .rank span { display: block; }
 .ranking li { padding: var(--space-xs) var(--space-sm); display: grid; grid-template-columns: 2rem minmax(0, 1fr) auto; border-radius: var(--radius-control); overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
 .ranking .own { background: var(--color-paper-3); font-weight: 700; }
+.nickname { min-height: 44px; display: flex; align-items: center; gap: var(--space-xs); overflow-wrap: anywhere; }
+.nickname input { flex: 1; min-width: 0; }
+.nickname .icon { flex: none; margin: 0; color: var(--color-brand); }
 .tally { display: flex; align-items: center; justify-content: flex-end; gap: var(--space-xs); }
 .tally .medal { width: 32px; border-radius: 6px; }
 
@@ -221,10 +224,12 @@
 .primary:disabled { background: var(--color-paper-3); border-color: var(--color-paper-3); color: var(--color-muted); }
 .btn.accent { min-height: 58px; background: var(--color-accent); border-color: var(--color-accent); color: var(--color-ink); font-size: var(--text-lg); }
 .btn.accent:active:not(:disabled) { background: var(--color-accent-deep); }
+.btn.danger { background: var(--color-error); border-color: var(--color-error); color: var(--color-paper); }
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-sm); }
 .split .btn { padding-inline: var(--space-xs); }
 
 .link { min-height: 44px; padding: 0; border: 0; background: none; color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
+.link:has(svg) { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); }
 .skip { align-self: center; order: 1; color: var(--color-muted); }
 .btn:enabled + .skip { display: none; }
 

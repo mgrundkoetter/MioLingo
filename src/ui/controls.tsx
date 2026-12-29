@@ -3,15 +3,14 @@ import type { Line } from '../content'
 import { playAudio, playRecording, playSequence } from '../platform/audio'
 import { canRecord } from '../platform/recorder'
 import type { useRecorder } from './hooks'
+import { Icon, PlayIcon } from './Icon'
 import { LineText } from './LineText'
 import { language } from '../language'
 
 export const BackLink = () => (
   <nav className="topbar">
     <a href="#/">
-      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <path d="M15 5l-7 7 7 7" />
-      </svg>
+      <Icon name="back" />
       Zurück
     </a>
   </nav>
@@ -27,9 +26,7 @@ export const CloseButton = ({ onClick }: { onClick: () => void }) => (
 
 export const ListenButton = ({ label, onClick }: { label: string; onClick: () => void }) => (
   <button className="btn listen" onClick={onClick}>
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M8 5v14l11-7z" />
-    </svg>
+    <PlayIcon />
     <span>{label}</span>
   </button>
 )

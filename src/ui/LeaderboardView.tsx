@@ -5,7 +5,8 @@ import type { Progress } from '../core/progress'
 import { sprintWords } from '../core/sprint'
 import { contact, createCode, join, leave, membership, ownEntries, rename } from '../platform/leaderboard'
 import { saveJson } from '../platform/storage'
-import { BackLink } from './controls'
+import { BackLink, focusOnMount } from './controls'
+import { Icon } from './Icon'
 import { Ranking } from './Ranking'
 
 const NAME_RULE = 'Der Spitzname darf nur Buchstaben, Ziffern, Leerzeichen und einfache Satzzeichen enthalten.'
@@ -60,8 +61,77 @@ function Join({ onJoin }: { onJoin: (member: Member) => void }) {
   )
 }
 
+/** Der Stift öffnet das Feld, Haken und Kreuz schließen es wieder. */
+function Nickname({ member, onChange, onMessage }: { member: Member; onChange: (member: Member) => void; onMessage: (message: string) => void }) {
+  const [draft, setDraft] = useState<string>()
+  const [saving, setSaving] = useState(false)
+
+  const submit = async (event: FormEvent) => {
+    event.preventDefault()
+    const valid = nameSchema.safeParse(draft)
+    if (!valid.success) return onMessage(NAME_RULE)
+    if (valid.data === member.name) return setDraft(undefined)
+    setSaving(true)
+    try {
+      onChange(await rename(member, valid.data))
+      onMessage('Dein Spitzname ist geändert.')
+      setDraft(undefined)
+    } catch {
+      onMessage('Der Spitzname ließ sich nicht ändern. Prüfe deine Verbindung und versuch es noch einmal.')
+    }
+    setSaving(false)
+  }
+
+  if (draft === undefined) {
+    return (
+      <p className="nickname">
+        Spitzname: <span className="strong">{member.name}</span>
+        <button
+          className="icon"
+          aria-label="Spitznamen ändern"
+          onClick={() => {
+            onMessage('')
+            setDraft(member.name)
+          }}
+        >
+          <Icon name="pencil" />
+        </button>
+      </p>
+    )
+  }
+  return (
+    <form className="nickname" lang="de" onSubmit={(event) => void submit(event)}>
+      <input
+        ref={focusOnMount}
+        type="text"
+        aria-label="Spitzname"
+        value={draft}
+        maxLength={MAX_NAME}
+        autoComplete="off"
+        required
+        onChange={(e) => setDraft(e.target.value)}
+        onKeyDown={(e) => e.key === 'Escape' && setDraft(undefined)}
+      />
+      <button className="icon" aria-label="Spitznamen übernehmen" disabled={saving}>
+        <Icon name="check" />
+      </button>
+      <button
+        type="button"
+        className="icon"
+        aria-label="Abbrechen"
+        disabled={saving}
+        onClick={() => {
+          onMessage('')
+          setDraft(undefined)
+        }}
+      >
+        <Icon name="cross" />
+      </button>
+    </form>
+  )
+}
+
 function Group({ member, level, onChange }: { member: Member; level: number; onChange: (member?: Member) => void }) {
-  const [name, setName] = useState(member.name)
   const [message, setMessage] = useState('')
   const code = showGroup(member.group)
 
@@ -71,19 +141,6 @@ function Group({ member, level, onChange }: { member: Member; level: number; onC
     await navigator.clipboard.writeText(text).then(
       () => setMessage('Die Einladung ist kopiert.'),
       () => setMessage(`Gib diesen Code weiter: ${code}`),
-    )
-  }
-
-  const changeName = (event: FormEvent) => {
-    event.preventDefault()
-    const valid = nameSchema.safeParse(name)
-    if (!valid.success) return setMessage(NAME_RULE)
-    void rename(member, valid.data).then(
-      (renamed) => {
-        onChange(renamed)
-        setMessage('Dein Spitzname ist geändert.')
-      },
-      () => setMessage('Der Spitzname ließ sich nicht ändern. Prüfe deine Verbindung und versuch es noch einmal.'),
     )
   }
 
@@ -107,22 +164,15 @@ function Group({ member, level, onChange }: { member: Member; level: number; onC
         <p>
           Code: <span className="strong">{code}</span>
         </p>
-        <button className="btn" onClick={() => void invite()}>
+        <Nickname member={member} onChange={onChange} onMessage={setMessage} />
+        <button className="btn primary" onClick={() => void invite()}>
           Freunde einladen
         </button>
-        <form className="column" lang="de" onSubmit={changeName}>
-          <label>
-            Spitzname
-            <input type="text" value={name} maxLength={MAX_NAME} autoComplete="off" required onChange={(e) => setName(e.target.value)} />
-          </label>
-          <button className="btn" disabled={name.trim() === member.name}>
-            Spitznamen ändern
-          </button>
-        </form>
-        <button className="btn" onClick={() => void save()}>
+        <button className="link" onClick={() => void save()}>
+          <Icon name="download" />
           Meine Daten sichern
         </button>
-        <button className="btn" onClick={() => void quit()}>
+        <button className="btn danger" onClick={() => void quit()}>
           Verlassen und meine Einträge löschen
         </button>
         <p role="status">{message}</p>

@@ -88,13 +88,21 @@ test('Eigene Daten sichern und Spitznamen ändern', async ({ page }) => {
   const file = await (await download).path()
   expect(JSON.parse(readFileSync(file, 'utf8'))).toEqual({ name: 'Anna', group: 'ABCDEFGH', entries: [{ name: 'Anna', pairs: 1 }] })
 
-  await expect(button(page, 'Spitznamen ändern')).toBeDisabled()
-  await page.getByLabel('Spitzname').fill('Änni')
+  const field = page.getByLabel('Spitzname', { exact: true })
   await button(page, 'Spitznamen ändern').click()
+  await expect(field).toBeFocused()
+  await expect(button(page, 'Spitznamen ändern')).toHaveCount(0)
+  await field.fill('Falsch')
+  await button(page, 'Abbrechen').click()
+  await expect(page.locator('.nickname')).toHaveText('Spitzname: Anna')
+
+  await button(page, 'Spitznamen ändern').click()
+  await field.fill('Änni')
+  await button(page, 'Spitznamen übernehmen').click()
   await expect(page.getByText('Dein Spitzname ist geändert.')).toBeVisible()
-  expect(service.calls.find((c) => c.action === 'umbenennen')!.body).toMatchObject({ name: 'Änni' })
+  expect(service.calls.filter((c) => c.action === 'umbenennen').map((c) => c.body.name)).toEqual(['Änni'])
   await page.reload()
-  await expect(page.getByLabel('Spitzname')).toHaveValue('Änni')
+  await expect(page.locator('.nickname')).toHaveText('Spitzname: Änni')
 })
 
 test('Ohne Verbindung wartet das Ergebnis', async ({ page }) => {

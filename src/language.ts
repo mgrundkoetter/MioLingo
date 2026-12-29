@@ -1,6 +1,5 @@
 import type app from '#sprache/app.json'
 import { language } from '#sprache/language'
-import { apps } from './apps'
 
 /** Was die Oberfläche über die gelernte Sprache wissen muss. Alles Weitere steht in den Inhalten. */
 export type Language = typeof app & {
