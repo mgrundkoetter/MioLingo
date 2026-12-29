@@ -24,9 +24,9 @@ export async function loadedLanguages(): Promise<AppInfo[]> {
   return apps.filter((app) => scopes.includes(scopeOf(app)))
 }
 
-/** Lädt alles außer den Aufnahmen. Die holt die Sprache selbst, passend zum Lernstand. */
-export async function loadLanguage({ path }: AppInfo) {
-  if (!('serviceWorker' in navigator)) return
+const LOAD_LIMIT = 60_000
+
+async function install({ path }: AppInfo) {
   const { active, waiting, installing } = await navigator.serviceWorker.register(`${path}sw.js`, { scope: path })
   const worker = active ?? waiting ?? installing
   if (!worker) throw new Error(`Nicht geladen: ${path}`)
@@ -38,6 +38,18 @@ export async function loadLanguage({ path }: AppInfo) {
     worker.addEventListener('statechange', check)
     check()
   })
+}
+
+/**
+ * Lädt alles außer den Aufnahmen. Die holt die Sprache selbst, passend zum Lernstand.
+ * Verlässt man eine Seite, während ihr Service Worker eingerichtet wird, antwortet WebKit für diese Adresse oft nicht mehr.
+ * Deshalb wird eine geladene Sprache nicht noch einmal angemeldet, und das Warten hat eine Grenze.
+ */
+export async function loadLanguage(app: AppInfo) {
+  if (!('serviceWorker' in navigator)) return
+  if ((await loadedLanguages()).includes(app)) return
+  const limit = new Promise<never>((_, reject) => setTimeout(() => reject(new Error(`Zeit abgelaufen: ${app.path}`)), LOAD_LIMIT))
+  await Promise.race([install(app), limit])
 }
 
 /** Gibt den Speicherplatz frei, der Lernstand bleibt. */

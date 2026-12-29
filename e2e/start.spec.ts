@@ -3,6 +3,9 @@ import { button } from './solve'
 
 const START = '/MioLingo/'
 
+/** Das Laden einer Sprache dauert auf einem ausgelasteten Rechner länger als sonst. */
+const LOADING = { timeout: 20_000 }
+
 const progress = (lesson: string) => JSON.stringify({ version: 1, cards: {}, lessons: { [lesson]: '2026-12-01' }, days: [] })
 
 const pretendInstalled = (page: Page) =>
@@ -30,7 +33,7 @@ test('Die App beginnt leer und lädt nur die gewählten Sprachen', async ({ page
   await page.getByRole('checkbox', { name: 'Englisch' }).check()
   await page.getByRole('checkbox', { name: 'Spanisch' }).check()
   await button(page, 'Los geht’s').click()
-  await expect(page).toHaveTitle('MyLingo')
+  await expect(page).toHaveTitle('MyLingo', LOADING)
   expect(await onDevice(page)).toEqual({ workers: ['en', 'es'], stores: ['en', 'es'] })
   expect(await page.evaluate(() => caches.has('milingo-audio'))).toBe(false)
 })
@@ -40,7 +43,7 @@ test('Sprache wechseln, beim Start fortsetzen und entfernen', async ({ page }) =
   await page.goto(START)
   await page.getByRole('checkbox', { name: 'Englisch' }).check()
   await button(page, 'Los geht’s').click()
-  await expect(page).toHaveTitle('MyLingo')
+  await expect(page).toHaveTitle('MyLingo', LOADING)
 
   // Beim Start speichert die App ihren leeren Stand, erst danach bleibt dieser stehen.
   const saved = () => page.evaluate(() => localStorage.getItem('mylingo.progress'))
@@ -49,9 +52,9 @@ test('Sprache wechseln, beim Start fortsetzen und entfernen', async ({ page }) =
 
   await page.goto('/MioLingo/en/#/einstellungen')
   await page.getByRole('link', { name: 'Französisch' }).click()
-  await expect(page).toHaveTitle('MonLingo')
+  await expect(page).toHaveTitle('MonLingo', LOADING)
   await page.goto(START)
-  await expect(page).toHaveTitle('MonLingo')
+  await expect(page).toHaveTitle('MonLingo', LOADING)
 
   await page.goto('/MioLingo/fr/#/einstellungen')
   await button(page, 'Englisch entfernen').click()
@@ -62,7 +65,7 @@ test('Sprache wechseln, beim Start fortsetzen und entfernen', async ({ page }) =
   expect(await saved()).toBe(progress('my-school/1'))
 
   await page.getByRole('link', { name: 'Englisch' }).click()
-  await expect(page).toHaveTitle('MyLingo')
+  await expect(page).toHaveTitle('MyLingo', LOADING)
   await expect(page.getByText('Meine Schule, Lektion 2')).toBeVisible()
 })
 
@@ -83,6 +86,39 @@ test('Schlägt das Laden fehl, bleibt die App bedienbar', async ({ page }) => {
   await page.getByRole('link', { name: 'Spanisch' }).click()
   await expect(page.getByText('Spanisch ließ sich nicht laden.')).toBeVisible()
   await expect(page).toHaveTitle('MioLingo')
+})
+
+/** So verhält sich WebKit, nachdem man eine Seite während der Einrichtung ihres Service Workers verlassen hat. */
+const registerHangs = (page: Page, code: string) =>
+  page.addInitScript((path) => {
+    const { register } = ServiceWorkerContainer.prototype
+    ServiceWorkerContainer.prototype.register = function (url, options) {
+      return String(url).includes(path) ? new Promise(() => {}) : register.call(this, url, options)
+    }
+  }, `/${code}/`)
+
+test('Eine geladene Sprache öffnet auch, wenn der Browser nicht antwortet', async ({ page }) => {
+  await page.goto(START)
+  await page.getByRole('checkbox', { name: 'Englisch' }).check()
+  await page.getByRole('checkbox', { name: 'Französisch' }).check()
+  await button(page, 'Los geht’s').click()
+  await expect(page).toHaveTitle('MyLingo', LOADING)
+
+  await registerHangs(page, 'fr')
+  await page.reload()
+  await page.goto('/MioLingo/en/#/einstellungen')
+  await page.getByRole('link', { name: 'Französisch' }).click()
+  await expect(page).toHaveTitle('MonLingo')
+})
+
+test('Antwortet der Browser beim Laden nicht, endet das Warten', async ({ page }) => {
+  await page.clock.install()
+  await registerHangs(page, 'es')
+  await page.goto('/MioLingo/it/#/einstellungen')
+  await page.getByRole('link', { name: 'Spanisch' }).click()
+  await expect(page.getByText('Spanisch wird geladen …')).toBeVisible()
+  await page.clock.runFor(61_000)
+  await expect(page.getByText('Spanisch ließ sich nicht laden.')).toBeVisible()
 })
 
 test('Wer schon Italienisch lernt, überspringt die Auswahl', async ({ page }) => {

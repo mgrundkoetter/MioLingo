@@ -21,6 +21,8 @@ for (const { code, app, path, storage, greeting, done, word, first, second } of 
     const progress = { version: 1, cards: {}, lessons: { [`${first}/1`]: '2026-12-01' }, days: [] }
     await page.evaluate(([key, json]) => localStorage.setItem(key!, json!), [`${storage}.progress`, JSON.stringify(progress)])
 
+    // Vorher verlassen, bliebe die Einrichtung in WebKit manchmal stecken.
+    await page.evaluate(async () => void (await navigator.serviceWorker.ready))
     await page.goto(ITALIAN)
     await expect(page).toHaveTitle('MioLingo')
     expect(await page.evaluate(() => localStorage.getItem('miolingo.progress') ?? '')).not.toContain(first)
