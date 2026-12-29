@@ -16,6 +16,7 @@ import { ListenView } from './ListenView'
 import { PlacementView } from './PlacementView'
 import { SessionView } from './SessionView'
 import { SprintView } from './SprintView'
+import { LanguagesView } from './LanguagesView'
 import { LeaderboardView } from './LeaderboardView'
 import { SettingsView } from './SettingsView'
 import { TopicsView } from './TopicsView'
@@ -91,7 +92,7 @@ export function App() {
   }
 
   const unit = units.find((u) => hash === `#/einheit/${u.id}`)
-  const atHome = !session && !sprinting && !placing && !result && !unit && hash !== '#/einstellungen' && hash !== '#/hoeren' && hash !== '#/themen' && hash !== '#/rangliste'
+  const atHome = !session && !sprinting && !placing && !result && !unit && hash !== '#/einstellungen' && hash !== '#/sprachen' && hash !== '#/hoeren' && hash !== '#/themen' && hash !== '#/rangliste'
   useUpdates(atHome)
 
   if (session) {
@@ -148,6 +149,7 @@ export function App() {
   }
 
   if (unit) return <UnitView unit={unit} progress={progress} onStart={start} />
+  if (hash === '#/sprachen') return <LanguagesView />
   if (hash === '#/hoeren') return <ListenView progress={progress} />
   if (hash === '#/rangliste' && hasLeaderboard) return <LeaderboardView progress={progress} />
   if (hash === '#/themen') {
