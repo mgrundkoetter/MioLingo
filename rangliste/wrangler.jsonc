@@ -5,7 +5,7 @@
   "vars": { "ORIGINS": "https://mgrundkoetter.github.io" },
 
   // Die ID nennt `npm run rangliste:anlegen`.
-  "d1_databases": [{ "binding": "DB", "database_name": "lingo-rangliste", "database_id": "HIER-EINTRAGEN" }],
+  "d1_databases": [{ "binding": "DB", "database_name": "lingo-rangliste", "database_id": "cb11338c-5fb4-427b-b8fe-12ae42bad306" }],
 
   // Aufrufe je Gerät und Minute
   "ratelimits": [{ "name": "LIMIT", "namespace_id": "7101", "simple": { "limit": 20, "period": 60 } }],

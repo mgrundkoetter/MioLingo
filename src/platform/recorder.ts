@@ -1,17 +1,12 @@
-import { language } from '../language'
 import { setAudioSession } from './audio'
+import { isSet, set } from './setting'
 
 export const canRecord = () => !!navigator.mediaDevices?.getUserMedia && 'MediaRecorder' in window
 
-const KEY = `${language.storage}.mikrofon`
-
 /** Bleibt das Mikrofon zwischen den Aufnahmen einer Sitzung an, fragt iOS nicht jedes Mal neu. */
-export const isMicKept = () => localStorage.getItem(KEY) === 'an'
+export const isMicKept = () => isSet('mikrofon', 'an')
 
-export function keepMic(on: boolean) {
-  if (on) localStorage.setItem(KEY, 'an')
-  else localStorage.removeItem(KEY)
-}
+export const keepMic = (on: boolean) => set('mikrofon', on ? 'an' : 'aus')
 
 let open: MediaStream | undefined
 

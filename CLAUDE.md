@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-MioLingo is a personal PWA for practising Italian on an iPhone, focused on listening and speaking. The same code builds MyLingo for English, MonLingo for French and MiLingo for Spanish. Each app has 18 units in four stages, and more for its school path (15 in English, 7 in the others). UI text, commit messages and issues are in German. The only backend is the optional leaderboard service in `rangliste/`; GitHub Pages serves the builds under `/MioLingo/`, `/MioLingo/en/`, `/MioLingo/fr/` and `/MioLingo/es/`.
+MioLingo is a personal PWA for practising Italian on an iPhone, focused on listening and speaking. The same code builds MyLingo for English, MonLingo for French and MiLingo for Spanish. Each app has 18 units in four stages, and more for its school path (15 in English, 7 in the others). UI text, commit messages and issues are in German. The only backend is the optional leaderboard service in `rangliste/`; GitHub Pages serves the language builds under `/MioLingo/it/`, `/MioLingo/en/`, `/MioLingo/fr/` and `/MioLingo/es/`, and the start page under `/MioLingo/`.
 
 ## Commands
 
@@ -18,6 +18,7 @@ Pushing to `main` deploys once the `check` and `e2e` jobs pass.
 ## Architecture
 
 - `sprachen/<code>/` is a language pack and the only place that knows its language: `units/*.yaml` (ordered by filename), `exams.yaml` (one exam per stage, optional), `figures.yaml`, `pictures/`, `public/` (icons and clips), `audio.json`, `voices/`, `app.json` (name, address, flag, storage prefix), `language.ts` (texts, answer rules), `theme.css`, `motifs.tsx` (ornament tiles), `looks.tsx` (faces) and `cast.mjs` (who speaks what). The alias `#sprache` points to the selected pack. YAML names the language by its code (`it:`, `en:`), `tools/pack.mjs` turns that key into `text`, and the code only knows `text`. A Vite plugin in `vite.config.ts` turns YAML into modules, another provides a checksum per clip (`virtual:audio-versions`), `src/content/schema.ts` validates it.
+- `start/` is the start page, a small build of its own without React. It holds the manifest and icons of the installed app, lets the user choose languages and forwards to the last one used. It must be built first, because it empties `dist`.
 - `rangliste/` is a Cloudflare Worker with a D1 database for the shared weekly leaderboard of the pairs sprint. Its rules and formats live in `src/core/leaderboard.ts`, which app and service share. The app shows it only when `.env` names the service and a contact for the privacy note. Results that cannot be sent wait in `lingo.rangliste.offen`. Players who did not join never contact the service. Deployed by hand, see its README.
 - `src/core/` is pure logic without DOM or clock access. Day and random generator are passed in.
 - `src/platform/` wraps browser APIs (audio, localStorage, share).
@@ -30,7 +31,8 @@ A path (`paths` in `src/content/index.ts`) decides which units come up and in wh
 ## Constraints
 
 - The school path uses its own texts only. Never copy or rebuild the unit lists or texts of a schoolbook, and never name one in the app.
-- All apps share one origin, so everything stored in the browser carries the prefix from `app.json`. The Italian service worker must leave the addresses below its own alone.
+- All apps share one origin, so everything stored in the browser carries the prefix from `app.json`. The start page's service worker must leave the languages below its address alone. Device settings (`setting.ts`) use the shared prefix `lingo.`.
+- Every page links the manifest of the start page, so all languages install as one app and share the pronunciation model. A language counts as on the device once its service worker is active (`languages.ts`). Removing it deletes the worker and its caches, never the progress. iOS gives every installed app its own storage and scope, so apps installed for a single language before this cannot switch and point to Safari. Italian used to live at `/MioLingo/`, the start page sends its learners on to `/MioLingo/it/`.
 - English short and long forms count as the same answer (`unify`), a missing apostrophe is only a hint.
 - French spelling is strict (`strictSpelling`): an answer without its accent, apostrophe or hyphen comes back, because schools count it. French puts a narrow no-break space (U+202F) before `?`, `!` and `;`, so the word counts of `literal` still match. French nouns starting with a vowel are taught with *un* or *une*, because *l'* hides the gender. In `literal`, the *pas* of *ne … pas* is written `(nicht)`.
 - Each lesson teaches exactly one grammar rule in plain German, short enough to read in about 20 seconds, and rules build on each other. Sentences may only link to rules already taught; the content test enforces this. Every gap needs a `why`.

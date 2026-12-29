@@ -192,7 +192,7 @@ test('alles Nötige liegt für die Nutzung ohne Internet bereit', async ({ page 
       const keys = await Promise.all(names.map(async (n) => (await caches.open(n)).keys()))
       return keys.flat().map((r) => new URL(r.url).pathname)
     })
-  expect(await cached()).toContain('/MioLingo/index.html')
+  expect(await cached()).toContain('/MioLingo/it/index.html')
 
   const clips = units.slice(0, 2).flatMap((u) => [
     ...u.lessons.flatMap((l) => [...l.words, ...l.sentences]),

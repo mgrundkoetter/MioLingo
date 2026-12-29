@@ -1,10 +1,10 @@
 # MioLingo
 
-| [🇮🇹 Italienisch](https://mgrundkoetter.github.io/MioLingo/) | [🇬🇧 Englisch](https://mgrundkoetter.github.io/MioLingo/en/) | [🇫🇷 Französisch](https://mgrundkoetter.github.io/MioLingo/fr/) | [🇪🇸 Spanisch](https://mgrundkoetter.github.io/MioLingo/es/) |
+| [🇮🇹 Italienisch](https://mgrundkoetter.github.io/MioLingo/it/) | [🇬🇧 Englisch](https://mgrundkoetter.github.io/MioLingo/en/) | [🇫🇷 Französisch](https://mgrundkoetter.github.io/MioLingo/fr/) | [🇪🇸 Spanisch](https://mgrundkoetter.github.io/MioLingo/es/) |
 |---|---|---|---|
 | **MioLingo** | **MyLingo** | **MonLingo** | **MiLingo** |
 
-MioLingo hilft dir, jeden Tag ein bisschen Italienisch zu üben. Dieselbe App gibt es auch für Englisch, Französisch und Spanisch. Sie ist für das iPhone gemacht, nutzt auf dem iPad den ganzen Platz und legt den Schwerpunkt auf Hören und Sprechen. Sie ist kostenlos, ohne Anmeldung und ohne Werbung.
+MioLingo hilft dir, jeden Tag ein bisschen Italienisch zu üben. Englisch, Französisch und Spanisch stecken in derselben App. Sie ist für das iPhone gemacht, nutzt auf dem iPad den ganzen Platz und legt den Schwerpunkt auf Hören und Sprechen. Sie ist kostenlos, ohne Anmeldung und ohne Werbung.
 
 <p>
   <img src="docs/start.png" width="24%" alt="Startseite mit der nächsten Lektion und dem Knopf „Sitzung starten“">
@@ -156,7 +156,11 @@ MioLingo hat drei Schwestern. Sie funktionieren genauso, haben aber eigene Figur
 
 1. Öffne die [App](https://mgrundkoetter.github.io/MioLingo/) in Safari.
 2. Tippe auf Teilen und dann auf „Zum Home-Bildschirm“.
-3. Starte MioLingo ab jetzt über das neue Symbol.
+3. Starte MioLingo ab jetzt über das neue Symbol und wähle deine Sprachen.
+
+Geladen wird nur, was du auswählst. In den Einstellungen wechselst du die Sprache, holst weitere dazu oder entfernst welche. Der Lernstand bleibt beim Entfernen erhalten.
+
+Hast du bisher eine eigene App für Englisch, Französisch oder Spanisch? Sichere dort ein Backup und lade es in MioLingo in den Einstellungen derselben Sprache. Danach kannst du die einzelne App löschen.
 
 Deine begonnenen und die nächsten Einheiten funktionieren auch ohne Internet, sobald die App sie einmal geladen hat.
 
@@ -185,7 +189,7 @@ npm run dev
 
 Den Dienst für die gemeinsame Rangliste beschreibt [rangliste/README.md](rangliste/README.md).
 
-Alle Befehle gelten für Italienisch. Mit `SPRACHE=en` davor, zum Beispiel `SPRACHE=en npm run dev`, gelten sie für Englisch, mit `SPRACHE=fr` für Französisch und mit `SPRACHE=es` für Spanisch. `npm run build` und `npm test` nehmen alle vier Sprachen.
+Alle Befehle gelten für Italienisch. Mit `SPRACHE=en` davor, zum Beispiel `SPRACHE=en npm run dev`, gelten sie für Englisch, mit `SPRACHE=fr` für Französisch und mit `SPRACHE=es` für Spanisch. `npm run build` und `npm test` nehmen alle vier Sprachen. Die Startseite mit der Auswahl liegt in `start/`.
 
 Jeder Push auf `main` wird nach grünen Tests veröffentlicht. Geplant wird über [Issues](https://github.com/mgrundkoetter/MioLingo/issues) und [Milestones](https://github.com/mgrundkoetter/MioLingo/milestones).
 
