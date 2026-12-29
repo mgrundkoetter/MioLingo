@@ -2,6 +2,7 @@ import { expect, test } from '@playwright/test'
 import { button, solver } from './solve'
 
 const ITALIAN = '/MioLingo/it/'
+const LANGUAGES: Record<string, string> = { en: 'Englisch', fr: 'Französisch', es: 'Spanisch' }
 
 const PACKS = [
   { code: 'en', app: 'MyLingo', path: '/MioLingo/en/', storage: 'mylingo', greeting: /Good (morning|evening)!/, done: 'Well done!', word: 'classmate', first: 'my-school', second: 'Meine Schule, Lektion 2' },
@@ -26,8 +27,8 @@ for (const { code, app, path, storage, greeting, done, word, first, second } of 
     await page.goto(ITALIAN)
     await expect(page).toHaveTitle('MioLingo')
     expect(await page.evaluate(() => localStorage.getItem('miolingo.progress') ?? '')).not.toContain(first)
-    await page.goto(`${ITALIAN}#/einstellungen`)
-    await page.getByRole('link', { name: app }).click()
+    await page.goto(`${ITALIAN}#/sprachen`)
+    await page.getByRole('link', { name: LANGUAGES[code] }).click()
     await expect(page).toHaveTitle(app)
     await expect(page.getByText(second)).toBeVisible()
   })
@@ -78,7 +79,7 @@ test('Einstellungen für das Gerät gelten in allen Sprachen', async ({ page }) 
   await page.evaluate(() => localStorage.setItem('miolingo.antworten', 'bestätigen'))
   await page.goto(`${ITALIAN}#/einstellungen`)
   await page.reload()
-  const box = page.getByRole('checkbox', { name: /Prüfen|bestätigen/i })
+  const box = page.getByRole('switch', { name: /Prüfen|bestätigen/i })
   await expect(box).toBeChecked()
   await box.uncheck()
   await box.check()

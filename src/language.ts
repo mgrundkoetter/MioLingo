@@ -38,6 +38,4 @@ export type Language = typeof app & {
   unify?: (text: string) => string
 }
 
-export const otherApps = apps.filter(({ code }) => code !== language.code)
-
 export { language }

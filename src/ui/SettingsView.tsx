@@ -6,6 +6,7 @@ import { firstOpenUnit } from '../core/session'
 import { belongsTo, emptyProgress, parseProgress, type Progress } from '../core/progress'
 import { saveJson } from '../platform/storage'
 import { BackLink } from './controls'
+import { Confirm } from './Confirm'
 import { AnswerSettings } from './AnswerSettings'
 import { LanguageSettings } from './LanguageSettings'
 import { MicrophoneSettings } from './MicrophoneSettings'
@@ -59,22 +60,16 @@ export function SettingsView({ progress, today, onReplace, onPlacement, onPath }
     <div aria-live="polite" className="notice">
       {at === place && message && <p ref={showUp}>{message}</p>}
       {at === place && pending && (
-        <section className="note confirm" ref={showUp}>
-          <p className="strong">{pending.question}</p>
-          <button
-            className="btn primary"
-            onClick={() => {
-              onReplace(pending.progress)
-              setPending(undefined)
-              setMessage('Erledigt.')
-            }}
-          >
-            {pending.action}
-          </button>
-          <button className="btn" onClick={() => setPending(undefined)}>
-            Abbrechen
-          </button>
-        </section>
+        <Confirm
+          question={pending.question}
+          action={pending.action}
+          onConfirm={() => {
+            onReplace(pending.progress)
+            setPending(undefined)
+            setMessage('Erledigt.')
+          }}
+          onCancel={() => setPending(undefined)}
+        />
       )}
     </div>
   )

@@ -299,6 +299,7 @@ em { font-family: var(--font-foreign); font-size: 1.08em; font-style: normal; fo
 
 .flags { display: grid; grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr)); gap: var(--space-xs); }
 .flags a { height: 100%; padding: var(--space-sm) var(--space-2xs); display: grid; justify-items: center; border: var(--rule-bar) solid var(--color-brand); border-radius: var(--radius-control); background: var(--color-paper); text-decoration: none; }
+.flags [aria-current] { background: var(--color-paper-3); }
 .flags .strong { font-size: var(--text-sm); }
 .flag { font-size: 2.5rem; line-height: 1.2; }
 
@@ -384,6 +385,15 @@ span.chip { display: inline-flex; align-items: center; }
 
 .check { min-height: 44px; padding-block: var(--space-xs); display: flex; align-items: center; gap: var(--space-sm); }
 .check input { flex: none; width: 22px; height: 22px; accent-color: var(--color-brand); }
+.switch { min-height: 52px; display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); font-weight: 700; }
+.switch + .switch { border-top: var(--rule-hair) solid var(--color-rule); }
+.switch > span { display: flex; align-items: center; gap: var(--space-sm); }
+.switch .flag { font-size: var(--text-xl); }
+.switch input { appearance: none; flex: none; width: 51px; height: 31px; margin: 0; padding: 2px; border-radius: var(--radius-pill); background: color-mix(in oklab, var(--color-muted) 55%, var(--color-paper)); transition: background var(--dur-short) var(--ease-out); }
+.switch input::before { content: ""; display: block; width: 27px; height: 27px; border-radius: 50%; background: var(--color-paper); box-shadow: 0 2px 5px oklch(0% 0 0 / 0.25); transition: translate var(--dur-short) var(--ease-out); }
+.switch input:checked { background: var(--color-brand); }
+.switch input:checked::before { translate: 20px; }
+.switch input:disabled { opacity: 0.45; }
 .assessment { min-height: 3.2em; display: flex; align-items: center; justify-content: center; gap: var(--space-sm); font-weight: 700; text-align: center; }
 .listening { height: 24px; display: flex; align-items: center; gap: 3px; }
 .listening span { width: 5px; height: 100%; border-radius: var(--radius-pill); background: var(--color-brand); animation: listen 900ms var(--ease-in-out) infinite alternate; }

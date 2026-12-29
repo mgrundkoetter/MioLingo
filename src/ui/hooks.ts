@@ -1,7 +1,10 @@
-import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
+import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react'
 import { useRegisterSW } from 'virtual:pwa-register/react'
+import { apps, type AppInfo } from '../apps'
 import type { Line } from '../content'
 import { toDay } from '../core/dates'
+import { language } from '../language'
+import { loadedLanguages } from '../platform/languages'
 import { currentClip, playSequence, stopAudio, watchClip } from '../platform/audio'
 import { startRecording, type Recording } from '../platform/recorder'
 
@@ -55,6 +58,14 @@ export function useUpdates(idle: boolean) {
   useEffect(() => {
     if (replaced && idle) window.location.reload()
   }, [replaced, idle])
+}
+
+/** Sprachen auf dem Gerät. Die geöffnete zählt immer dazu, auch wenn ihr Service Worker noch nicht bereit ist. */
+export function useLoadedLanguages(): [AppInfo[], () => Promise<void>] {
+  const [loaded, setLoaded] = useState<AppInfo[]>([])
+  const refresh = useCallback(() => loadedLanguages().then(setLoaded), [])
+  useEffect(() => void refresh(), [refresh])
+  return [apps.filter((app) => app.code === language.code || loaded.includes(app)), refresh]
 }
 
 /** Gilt, solange dieser Clip zu hören ist. */

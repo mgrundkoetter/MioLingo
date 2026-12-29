@@ -158,7 +158,7 @@ MioLingo hat drei Schwestern. Sie funktionieren genauso, haben aber eigene Figur
 2. Tippe auf Teilen und dann auf „Zum Home-Bildschirm“.
 3. Starte MioLingo ab jetzt über das neue Symbol und wähle deine Sprachen.
 
-Geladen wird nur, was du auswählst. In den Einstellungen wechselst du die Sprache, holst weitere dazu oder entfernst welche. Der Lernstand bleibt beim Entfernen erhalten.
+Geladen wird nur, was du auswählst. In den Einstellungen schaltest du weitere Sprachen ein oder wieder aus. Ab der zweiten wechselst du über den Globus auf der Startansicht. Der Lernstand bleibt beim Entfernen erhalten.
 
 Hast du bisher eine eigene App für Englisch, Französisch oder Spanisch? Sichere dort ein Backup und lade es in MioLingo in den Einstellungen derselben Sprache. Danach kannst du die einzelne App löschen.
 
