@@ -26,5 +26,10 @@ button:disabled { cursor: default; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0ms !important; transition-duration: 0.01ms !important; }
 }
 
-/* Die iPhone-Statusleiste zeigt weiße Schrift und braucht überall dunklen Grund. */
-body::before { content: ""; position: fixed; inset: 0 0 auto; z-index: var(--z-raised); height: env(safe-area-inset-top); background: var(--color-brand); }
+/*
+ * iOS legt über den oberen Rand installierter Apps einen Weichzeichner. Nur ein echtes, deckendes Element
+ * über die ganze Breite und mit mehr als 10px Höhe ersetzt ihn durch seine Farbe, ein Pseudo-Element zählt nicht.
+ */
+:root { --top: env(safe-area-inset-top); }
+@media (display-mode: standalone) { :root { --top: max(env(safe-area-inset-top), 12px); } }
+.edge { position: fixed; inset: 0 0 auto; z-index: var(--z-raised); height: var(--top); background-color: var(--color-brand); }
