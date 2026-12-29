@@ -2,6 +2,10 @@ import { expect, test, type Page } from '@playwright/test'
 import { button } from './solve'
 
 const SERVICE = 'http://localhost:8787'
+
+// Aufrufe einer Seite, die ein Service Worker steuert, gehen an `page.route` vorbei.
+test.use({ serviceWorkers: 'block' })
+
 const lessons = Object.fromEntries([1, 2, 3, 4, 5].map((n) => [`al-bar/${n}`, '2020-01-01']))
 const progress = JSON.stringify({ version: 1, cards: {}, lessons, days: [] })
 
@@ -85,7 +89,6 @@ test('Ohne Verbindung wartet das Ergebnis', async ({ page }) => {
   expect(service.calls.filter((c) => c.action === 'melden')).toEqual([])
 
   service.online = true
-  await page.goto('')
   await page.reload()
   await expect.poll(() => service.calls.filter((c) => c.action === 'melden').length).toBe(1)
   await expect.poll(() => page.evaluate(() => localStorage.getItem('lingo.rangliste.offen'))).toBe('[]')
