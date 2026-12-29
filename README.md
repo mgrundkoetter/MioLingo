@@ -68,7 +68,7 @@ Für Platin musst du jede Sekunde ein Paar treffen, das schaffen nur die Schnell
 
 In einer Gruppe seht ihr, wer diese Woche die meisten Paare gefunden hat, egal in welcher Sprache. Öffne unter „Paare-Sprint“ die Rangliste, gründe eine Gruppe und gib den Code weiter. Verglichen wird, wer ähnlich viele Wörter kennt. Jede Woche beginnt neu.
 
-Die Teilnahme ist freiwillig. Andere in der Gruppe sehen nur deinen Spitznamen, deine Sprache und dein Ergebnis. Du kannst deine Einträge jederzeit in der App löschen.
+Die Teilnahme ist freiwillig. Andere in der Gruppe sehen nur deinen Spitznamen, deine Sprache, dein Ergebnis und ungefähr, wie viele Wörter du kennst. Du kannst deine Einträge jederzeit in der App löschen.
 
 ## Für die Schule
 

@@ -186,7 +186,7 @@ const Privacy = () => (
     <summary>Datenschutz</summary>
     <div className="column" lang="de">
       <p>Verantwortlich ist {contact}. Die Teilnahme ist freiwillig, Grundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO).</p>
-      <p>Gespeichert werden Spitzname, Code der Gruppe, Sprache, Woche, Wortschatzklasse, dein bestes Ergebnis und die Prüfsumme einer zufälligen Kennung. Wer den Code kennt, sieht Spitznamen und Ergebnisse. Dein übriger Lernstand bleibt auf dem Gerät.</p>
+      <p>Gespeichert werden Spitzname, Code der Gruppe, Sprache, Woche, Wortschatzklasse, dein bestes Ergebnis und die Prüfsumme einer zufälligen Kennung. Wer den Code kennt, sieht Spitznamen, Sprachen, Wortschatzklassen und Ergebnisse. Dein übriger Lernstand bleibt auf dem Gerät.</p>
       <p>Die Daten liegen bei Cloudflare in einer Datenbank in der EU. Cloudflare verarbeitet beim Aufruf auch deine IP-Adresse, dabei kann sie in die USA gelangen. Der Dienst selbst speichert sie nicht.</p>
       <p>Einträge verschwinden spätestens gut zwei Wochen nach dem Ende ihrer Woche. Mit „Verlassen und meine Einträge löschen“ widerrufst du deine Einwilligung, und alles wird sofort gelöscht. In den automatischen Sicherungen von Cloudflare bleibt es noch bis zu sieben Tage. Tu das, bevor du die App löschst, denn die Kennung liegt nur auf deinem Gerät.</p>
       <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung und Übertragung deiner Daten. Am schnellsten geht das hier in der App: „Meine Daten sichern“ gibt dir alles, was gespeichert ist, als Datei. Deinen Spitznamen kannst du ändern und alle Einträge löschen.</p>
