@@ -41,6 +41,10 @@ test('Sprache wechseln, beim Start fortsetzen und entfernen', async ({ page }) =
   await page.getByRole('checkbox', { name: 'Englisch' }).check()
   await button(page, 'Los geht’s').click()
   await expect(page).toHaveTitle('MyLingo')
+
+  // Beim Start speichert die App ihren leeren Stand, erst danach bleibt dieser stehen.
+  const saved = () => page.evaluate(() => localStorage.getItem('mylingo.progress'))
+  await expect.poll(saved).not.toBeNull()
   await page.evaluate((json) => localStorage.setItem('mylingo.progress', json), progress('my-school/1'))
 
   await page.goto('/MioLingo/en/#/einstellungen')
@@ -55,6 +59,7 @@ test('Sprache wechseln, beim Start fortsetzen und entfernen', async ({ page }) =
   await expect(button(page, 'Englisch entfernen')).toHaveCount(0)
   expect(await onDevice(page)).toEqual({ workers: ['fr'], stores: ['fr'] })
   expect(await page.evaluate(() => caches.has('mylingo-audio'))).toBe(false)
+  expect(await saved()).toBe(progress('my-school/1'))
 
   await page.getByRole('link', { name: 'Englisch' }).click()
   await expect(page).toHaveTitle('MyLingo')
