@@ -6,6 +6,8 @@ const START = '/MioLingo/'
 /** Das Laden einer Sprache dauert auf einem ausgelasteten Rechner länger als sonst. */
 const LOADING = { timeout: 20_000 }
 
+const languageSwitch = (page: Page, name: string) => page.getByRole('switch', { name })
+
 const progress = (lesson: string) => JSON.stringify({ version: 1, cards: {}, lessons: { [lesson]: '2026-12-01' }, days: [] })
 
 const pretendInstalled = (page: Page) =>
@@ -51,19 +53,32 @@ test('Sprache wechseln, beim Start fortsetzen und entfernen', async ({ page }) =
   await page.evaluate((json) => localStorage.setItem('mylingo.progress', json), progress('my-school/1'))
 
   await page.goto('/MioLingo/en/#/einstellungen')
+  await languageSwitch(page, 'Französisch').click()
+  await expect(page.getByText('Französisch ist geladen.')).toBeVisible(LOADING)
+  await page.goto('/MioLingo/en/#/sprachen')
   await page.getByRole('link', { name: 'Französisch' }).click()
   await expect(page).toHaveTitle('MonLingo', LOADING)
   await page.goto(START)
   await expect(page).toHaveTitle('MonLingo', LOADING)
 
   await page.goto('/MioLingo/fr/#/einstellungen')
+  await expect(languageSwitch(page, 'Französisch')).toBeDisabled()
+  const english = languageSwitch(page, 'Englisch')
+  await english.click()
+  await expect(page.getByText('Englisch entfernen?')).toBeVisible()
+  await button(page, 'Abbrechen').click()
+  await expect(english).toBeChecked()
+  await english.click()
   await button(page, 'Englisch entfernen').click()
   await expect(page.getByText('Englisch ist entfernt.')).toBeVisible()
-  await expect(button(page, 'Englisch entfernen')).toHaveCount(0)
+  await expect(english).not.toBeChecked()
   expect(await onDevice(page)).toEqual({ workers: ['fr'], stores: ['fr'] })
   expect(await page.evaluate(() => caches.has('mylingo-audio'))).toBe(false)
   expect(await saved()).toBe(progress('my-school/1'))
 
+  await english.click()
+  await expect(page.getByText('Englisch ist geladen.')).toBeVisible(LOADING)
+  await page.goto('/MioLingo/fr/#/sprachen')
   await page.getByRole('link', { name: 'Englisch' }).click()
   await expect(page).toHaveTitle('MyLingo', LOADING)
   await expect(page.getByText('Meine Schule, Lektion 2')).toBeVisible()
@@ -80,13 +95,18 @@ test('Ab der zweiten Sprache führt der Globus zum Wechsel', async ({ page }) =>
   await expect(globe).toHaveCount(0)
 
   await page.goto('/MioLingo/en/#/einstellungen')
-  await page.reload()
-  await page.getByRole('link', { name: 'Französisch' }).click()
-  await expect(page).toHaveTitle('MonLingo', LOADING)
+  await languageSwitch(page, 'Französisch').click()
+  await expect(page.getByText('Französisch ist geladen.')).toBeVisible(LOADING)
+  await page.goto('/MioLingo/en/#/')
   await globe.click()
-  await expect(page.getByRole('heading', { name: 'Sprachen', exact: true })).toBeVisible()
-  await page.getByRole('link', { name: 'Englisch' }).click()
-  await expect(page).toHaveTitle('MyLingo', LOADING)
+  await expect(page.locator('.flags a')).toHaveText([/Englisch/, /Französisch/])
+  await expect(page.getByRole('switch')).toHaveCount(0)
+  await page.getByRole('link', { name: 'Sprachen hinzufügen oder entfernen' }).click()
+  await expect(languageSwitch(page, 'Spanisch')).toBeInViewport()
+
+  await page.goto('/MioLingo/en/#/sprachen')
+  await page.getByRole('link', { name: 'Französisch' }).click()
+  await expect(page).toHaveTitle('MonLingo')
   await expect(globe).toBeVisible()
 })
 
@@ -104,9 +124,9 @@ test('Schlägt das Laden fehl, bleibt die App bedienbar', async ({ page }) => {
   await expect(button(page, 'Los geht’s')).toBeEnabled()
 
   await page.goto('/MioLingo/it/#/einstellungen')
-  await page.getByRole('link', { name: 'Spanisch' }).click()
+  await languageSwitch(page, 'Spanisch').click()
   await expect(page.getByText('Spanisch ließ sich nicht laden.')).toBeVisible()
-  await expect(page).toHaveTitle('MioLingo')
+  await expect(languageSwitch(page, 'Spanisch')).not.toBeChecked()
 })
 
 /** So verhält sich WebKit, nachdem man eine Seite während der Einrichtung ihres Service Workers verlassen hat. */
@@ -126,7 +146,7 @@ test('Eine geladene Sprache öffnet auch, wenn der Browser nicht antwortet', asy
   await expect(page).toHaveTitle('MyLingo', LOADING)
 
   await registerHangs(page, 'fr')
-  await page.goto('/MioLingo/en/#/einstellungen')
+  await page.goto('/MioLingo/en/#/sprachen')
   await page.reload()
   await page.getByRole('link', { name: 'Französisch' }).click()
   await expect(page).toHaveTitle('MonLingo')
@@ -136,7 +156,7 @@ test('Antwortet der Browser beim Laden nicht, endet das Warten', async ({ page }
   await page.clock.install()
   await registerHangs(page, 'es')
   await page.goto('/MioLingo/it/#/einstellungen')
-  await page.getByRole('link', { name: 'Spanisch' }).click()
+  await languageSwitch(page, 'Spanisch').click()
   await expect(page.getByText('Spanisch wird geladen …')).toBeVisible()
   await page.clock.runFor(61_000)
   await expect(page.getByText('Spanisch ließ sich nicht laden.')).toBeVisible()

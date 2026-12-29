@@ -318,7 +318,7 @@ test('das Modell für die Aussprache lädt erst auf Wunsch', async ({ page }) =>
   const requests: string[] = []
   page.on('request', (r) => requests.push(r.url()))
   await page.goto('#/einstellungen')
-  await expect(button(page, 'Einschalten')).toBeVisible()
+  await expect(page.getByRole('switch', { name: 'Aussprache bewerten' })).not.toBeChecked()
   expect(requests.filter((url) => /huggingface|ort-wasm/.test(url))).toEqual([])
 })
 

@@ -1,6 +1,5 @@
 import type app from '#sprache/app.json'
 import { language } from '#sprache/language'
-import { apps } from './apps'
 
 /** Was die Oberfläche über die gelernte Sprache wissen muss. Alles Weitere steht in den Inhalten. */
 export type Language = typeof app & {
@@ -37,7 +36,5 @@ export type Language = typeof app & {
   /** Bringt gleichwertige Schreibweisen auf eine Form, zum Beispiel Kurzformen. Der Text ist schon klein geschrieben. */
   unify?: (text: string) => string
 }
-
-export const otherApps = apps.filter(({ code }) => code !== language.code)
 
 export { language }

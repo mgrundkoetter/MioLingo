@@ -6,7 +6,9 @@ import { firstOpenUnit } from '../core/session'
 import { belongsTo, emptyProgress, parseProgress, type Progress } from '../core/progress'
 import { saveJson } from '../platform/storage'
 import { BackLink } from './controls'
+import { Confirm } from './Confirm'
 import { AnswerSettings } from './AnswerSettings'
+import { Icon } from './Icon'
 import { LanguageSettings } from './LanguageSettings'
 import { MicrophoneSettings } from './MicrophoneSettings'
 import { PronunciationSettings } from './PronunciationSettings'
@@ -59,22 +61,17 @@ export function SettingsView({ progress, today, onReplace, onPlacement, onPath }
     <div aria-live="polite" className="notice">
       {at === place && message && <p ref={showUp}>{message}</p>}
       {at === place && pending && (
-        <section className="note confirm" ref={showUp}>
-          <p className="strong">{pending.question}</p>
-          <button
-            className="btn primary"
-            onClick={() => {
-              onReplace(pending.progress)
-              setPending(undefined)
-              setMessage('Erledigt.')
-            }}
-          >
-            {pending.action}
-          </button>
-          <button className="btn" onClick={() => setPending(undefined)}>
-            Abbrechen
-          </button>
-        </section>
+        <Confirm
+          question={pending.question}
+          action={pending.action}
+          danger={at === 'reset'}
+          onConfirm={() => {
+            onReplace(pending.progress)
+            setPending(undefined)
+            setMessage('Erledigt.')
+          }}
+          onCancel={() => setPending(undefined)}
+        />
       )}
     </div>
   )
@@ -93,9 +90,11 @@ export function SettingsView({ progress, today, onReplace, onPlacement, onPath }
             <h2>Backup</h2>
             <p>Dein Lernstand liegt nur auf diesem Gerät. Sichere ihn ab und zu, zum Beispiel in der Dateien-App.</p>
             <button className="btn" onClick={() => void save()}>
+              <Icon name="download" />
               Backup sichern
             </button>
             <label className="btn">
+              <Icon name="upload" />
               Backup laden
               <input
                 className="visually-hidden"
@@ -166,7 +165,7 @@ export function SettingsView({ progress, today, onReplace, onPlacement, onPath }
             <h2>Neu beginnen</h2>
             <p>Löscht Serie, Lektionen und Wiederholungen.</p>
             <button
-              className="btn"
+              className="btn danger"
               onClick={() => {
                 setPlace('reset')
                 setMessage('')

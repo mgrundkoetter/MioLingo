@@ -92,7 +92,7 @@ export function App() {
   }
 
   const unit = units.find((u) => hash === `#/einheit/${u.id}`)
-  const atHome = !session && !sprinting && !placing && !result && !unit && hash !== '#/einstellungen' && hash !== '#/sprachen' && hash !== '#/hoeren' && hash !== '#/themen' && hash !== '#/rangliste'
+  const atHome = !session && !sprinting && !placing && !result && !unit && !hash.startsWith('#/einstellungen') && hash !== '#/sprachen' && hash !== '#/hoeren' && hash !== '#/themen' && hash !== '#/rangliste'
   useUpdates(atHome)
 
   if (session) {
@@ -165,7 +165,7 @@ export function App() {
       />
     )
   }
-  if (hash === '#/einstellungen') return <SettingsView progress={progress} today={today} onReplace={setProgress} onPlacement={startPlacing} onPath={(id) => setProgress((p) => choosePath(p, id))} />
+  if (hash.startsWith('#/einstellungen')) return <SettingsView progress={progress} today={today} onReplace={setProgress} onPlacement={startPlacing} onPath={(id) => setProgress((p) => choosePath(p, id))} />
 
   return (
     <HomeView

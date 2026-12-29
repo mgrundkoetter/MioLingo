@@ -14,6 +14,7 @@ import { hasLeaderboard } from '../platform/leaderboard'
 import { Figure } from './Figure'
 import { useClip } from './hooks'
 import { Medal, toNextTier } from './Medal'
+import { Icon, PlayIcon } from './Icon'
 import { LanguageLink } from './LanguageLink'
 import { Frieze } from './Tile'
 import { Picture } from './Picture'
@@ -195,6 +196,7 @@ export function HomeView({ progress, today, onStart, onPlacement, onSchool, onSp
         )}
 
         <button className="btn accent" onClick={() => onStart({ kind: 'daily' })}>
+          <PlayIcon />
           {progress.days.includes(today) ? 'Noch eine Sitzung' : 'Sitzung starten'}
         </button>
         {started && (
@@ -284,6 +286,7 @@ export function HomeView({ progress, today, onStart, onPlacement, onSchool, onSp
               </button>
               {hasLeaderboard && (
                 <a className="btn" href="#/rangliste">
+                  <Icon name="trophy" />
                   Rangliste
                 </a>
               )}
