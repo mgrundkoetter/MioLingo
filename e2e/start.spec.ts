@@ -69,6 +69,27 @@ test('Sprache wechseln, beim Start fortsetzen und entfernen', async ({ page }) =
   await expect(page.getByText('Meine Schule, Lektion 2')).toBeVisible()
 })
 
+test('Ab der zweiten Sprache führt der Globus zum Wechsel', async ({ page }) => {
+  const globe = page.getByRole('link', { name: 'Sprache wechseln' })
+  await page.goto(START)
+  await page.getByRole('checkbox', { name: 'Englisch' }).check()
+  await button(page, 'Los geht’s').click()
+  await expect(page).toHaveTitle('MyLingo', LOADING)
+  await expect(page.getByRole('link', { name: 'Einstellungen' })).toBeVisible()
+  await expect.poll(async () => (await onDevice(page)).workers).toEqual(['en'])
+  await expect(globe).toHaveCount(0)
+
+  await page.goto('/MioLingo/en/#/einstellungen')
+  await page.reload()
+  await page.getByRole('link', { name: 'Französisch' }).click()
+  await expect(page).toHaveTitle('MonLingo', LOADING)
+  await globe.click()
+  await expect(page.getByRole('heading', { name: 'Sprachen', exact: true })).toBeVisible()
+  await page.getByRole('link', { name: 'Englisch' }).click()
+  await expect(page).toHaveTitle('MyLingo', LOADING)
+  await expect(globe).toBeVisible()
+})
+
 test('Schlägt das Laden fehl, bleibt die App bedienbar', async ({ page }) => {
   await page.addInitScript(() => {
     const { register } = ServiceWorkerContainer.prototype

@@ -9,7 +9,7 @@
 }
 
 main:not([hidden]) { max-width: var(--container); min-height: 100dvh; margin-inline: auto; display: flex; flex-direction: column; }
-header { padding: calc(env(safe-area-inset-top) + var(--space-xl)) var(--space-md) var(--space-xl); display: grid; gap: var(--space-sm); background: var(--color-brand); color: var(--color-paper); }
+header { padding: calc(var(--top) + var(--space-xl)) var(--space-md) var(--space-xl); display: grid; gap: var(--space-sm); background: var(--color-brand); color: var(--color-paper); }
 h1 { font-size: var(--text-2xl); }
 
 form { flex: 1; padding: var(--space-lg) var(--space-md) calc(env(safe-area-inset-bottom) + var(--space-md)); display: flex; flex-direction: column; gap: var(--space-md); }
