@@ -41,7 +41,7 @@ function Join({ onJoin }: { onJoin: (member: Member) => void }) {
   return (
     <section className="note">
       <h2>Mit Freunden vergleichen</h2>
-      <p>In einer Gruppe seht ihr, wer diese Woche die meisten Paare gefunden hat. Jeden Montag beginnt die Liste neu.</p>
+      <p>In einer Gruppe seht ihr, wer diese Woche die meisten Paare gefunden hat, egal in welcher Sprache. Jeden Montag beginnt die Liste neu.</p>
       <p>Ohne Code gründest du eine neue Gruppe und kannst danach Freunde einladen.</p>
       <form className="column" lang="de" onSubmit={submit}>
         <label>

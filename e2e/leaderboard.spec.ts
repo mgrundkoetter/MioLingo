@@ -24,8 +24,8 @@ async function fakeService(page: Page) {
     const headers = { 'Access-Control-Allow-Origin': '*' }
     if (action === 'auskunft') return route.fulfill({ headers, json: [{ name: 'Anna', pairs: 1 }] })
     if (action !== 'liste') return route.fulfill({ status: 204, headers })
-    const own = service.calls.filter((c) => c.action === 'melden').map(({ body }) => ({ name: body.name, level: body.level, pairs: body.pairs, own: true }))
-    return route.fulfill({ headers, json: [{ name: 'Ben', level: 1, pairs: 40, own: false }, { name: 'Cleo', level: 3, pairs: 20, own: false }, ...own.slice(-1)] })
+    const own = service.calls.filter((c) => c.action === 'melden').map(({ body }) => ({ name: body.name, language: body.language, level: body.level, pairs: body.pairs, own: true }))
+    return route.fulfill({ headers, json: [{ name: 'Ben', language: 'en', level: 1, pairs: 40, own: false }, { name: 'Cleo', language: 'it', level: 3, pairs: 20, own: false }, ...own.slice(-1)] })
   })
   return service
 }
@@ -61,10 +61,10 @@ test('Gruppe beitreten, Ergebnis melden, verlassen', async ({ page }) => {
   await page.getByLabel('Code der Gruppe').fill('abcd-efgh')
   await button(page, 'Gruppe beitreten').click()
   await expect(page.getByText('ABCD-EFGH')).toBeVisible()
-  await expect(page.locator('.ranking').first()).toHaveText('1.Ben40')
+  await expect(page.locator('.ranking').first()).toHaveText('1.Ben 🇬🇧40')
 
   await playRound(page)
-  await expect(page.locator('.ranking').first().locator('li')).toHaveText(['1.Ben40', '2.Anna (du)1'])
+  await expect(page.locator('.ranking').first().locator('li')).toHaveText(['1.Ben 🇬🇧40', '2.Anna (du) 🇮🇹1'])
   expect(service.calls.find((c) => c.action === 'melden')!.body).toMatchObject({ name: 'Anna', group: 'ABCDEFGH', language: 'it', week: '2026-01-12', level: 1, pairs: 1 })
   await button(page, 'Fertig').click()
 

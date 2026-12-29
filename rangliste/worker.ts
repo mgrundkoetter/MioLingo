@@ -44,10 +44,10 @@ async function report(body: unknown, device: string, { DB }: Env) {
 }
 
 async function list(body: unknown, device: string, { DB }: Env) {
-  const { group, language, week } = listSchema.parse(body)
-  const { results } = await DB.prepare('SELECT name, level, pairs, device = ?4 AS own FROM results WHERE group_code = ?1 AND language = ?2 AND week = ?3 ORDER BY pairs DESC')
-    .bind(group, language, week, device)
-    .all<{ name: string; level: number; pairs: number; own: number }>()
+  const { group, week } = listSchema.parse(body)
+  const { results } = await DB.prepare('SELECT name, language, level, pairs, device = ?3 AS own FROM results WHERE group_code = ?1 AND week = ?2 ORDER BY pairs DESC')
+    .bind(group, week, device)
+    .all<{ name: string; language: string; level: number; pairs: number; own: number }>()
   return Response.json(results.map((entry) => ({ ...entry, own: !!entry.own })))
 }
 

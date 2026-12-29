@@ -132,7 +132,7 @@ describe('Einstufung', () => {
 
 describe('Rangliste', () => {
   it('teilt gleiche Plätze und lässt danach einen aus', () => {
-    const entries = [30, 50, 50, 10].map((pairs, i) => ({ name: `${i}`, level: 1, pairs, own: false }))
+    const entries = [30, 50, 50, 10].map((pairs, i) => ({ name: `${i}`, language: 'it', level: 1, pairs, own: false }))
     expect(ranked(entries).map((e) => [e.name, e.rank])).toEqual([['1', 1], ['2', 1], ['0', 3], ['3', 4]])
   })
   it('liest Codes so, wie man sie abtippt', () => {

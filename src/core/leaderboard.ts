@@ -36,11 +36,11 @@ const week = z.iso.date().refine((day) => weekStart(day) === day)
 export const resultSchema = z.object({ language, week, level: z.int().min(1).max(CLASSES.length), pairs: z.int().min(1).max(MAX_PAIRS) })
 export const memberSchema = z.object({ device, group: z.string().regex(GROUP), name: nameSchema })
 export const reportSchema = z.object({ ...memberSchema.shape, ...resultSchema.shape })
-export const listSchema = z.object({ device, group: memberSchema.shape.group, language, week })
+export const listSchema = z.object({ device, group: memberSchema.shape.group, week })
 export const deleteSchema = z.object({ device })
 export const renameSchema = z.object({ device, name: nameSchema })
 
-const entrySchema = z.object({ name: z.string(), level: z.number(), pairs: z.number(), own: z.boolean() })
+const entrySchema = z.object({ name: z.string(), language, level: z.number(), pairs: z.number(), own: z.boolean() })
 export const entriesSchema = z.array(entrySchema)
 
 export type Result = z.infer<typeof resultSchema>
