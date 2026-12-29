@@ -7203,6 +7203,2858 @@
   "text": "Voici mon adresse. Je te la donne pour que tu ne m'oublies pas.",
   "voice": "laurent"
  },
+ "ma-famille.la-tante": {
+  "text": "la tante",
+  "voice": "laurent"
+ },
+ "ma-famille.le-cousin": {
+  "text": "le cousin",
+  "voice": "malik"
+ },
+ "ma-famille.la-tortue": {
+  "text": "la tortue",
+  "voice": "henri"
+ },
+ "ma-famille.le-poisson-rouge": {
+  "text": "le poisson rouge",
+  "voice": "laurent"
+ },
+ "ma-famille.un-age": {
+  "text": "un âge",
+  "voice": "malik"
+ },
+ "ma-famille.s01": {
+  "text": "Quel chien est-ce que tu préfères ?",
+  "voice": "lea"
+ },
+ "ma-famille.s02": {
+  "text": "Quelle tortue s'appelle Lili ?",
+  "voice": "henri"
+ },
+ "ma-famille.s03": {
+  "text": "Tu as quel âge ?",
+  "voice": "laurent"
+ },
+ "ma-famille.s04": {
+  "text": "Ma tante habite près de la mer.",
+  "voice": "malik"
+ },
+ "ma-famille.s05": {
+  "text": "Mon cousin a deux poissons rouges.",
+  "voice": "lea"
+ },
+ "ma-famille.s06": {
+  "text": "Quelles chaussures est-ce que tu veux ?",
+  "voice": "henri"
+ },
+ "ma-famille.quarante": {
+  "text": "quarante",
+  "voice": "malik"
+ },
+ "ma-famille.cinquante": {
+  "text": "cinquante",
+  "voice": "laurent"
+ },
+ "ma-famille.soixante": {
+  "text": "soixante",
+  "voice": "henri"
+ },
+ "ma-famille.cent": {
+  "text": "cent",
+  "voice": "lea"
+ },
+ "ma-famille.les-grands-parents": {
+  "text": "les grands-parents",
+  "voice": "laurent"
+ },
+ "ma-famille.s07": {
+  "text": "Mon grand-père a soixante-dix ans.",
+  "voice": "laurent"
+ },
+ "ma-famille.s08": {
+  "text": "Ma grand-mère a soixante-douze ans.",
+  "voice": "malik"
+ },
+ "ma-famille.s09": {
+  "text": "La veste coûte quatre-vingts euros.",
+  "voice": "lea"
+ },
+ "ma-famille.s10": {
+  "text": "Mes grands-parents ont un gros chat.",
+  "voice": "laurent"
+ },
+ "ma-famille.s11": {
+  "text": "Il y a quatre-vingt-dix photos dans le salon.",
+  "voice": "malik"
+ },
+ "ma-famille.s12": {
+  "text": "Cent euros ? C'est cher !",
+  "voice": "lea"
+ },
+ "ma-famille.premier": {
+  "text": "premier",
+  "voice": "lea"
+ },
+ "ma-famille.la-visite": {
+  "text": "la visite",
+  "voice": "laurent"
+ },
+ "ma-famille.le-bebe": {
+  "text": "le bébé",
+  "voice": "laurent"
+ },
+ "ma-famille.les-jumeaux": {
+  "text": "les jumeaux",
+  "voice": "laurent"
+ },
+ "ma-famille.le-prenom": {
+  "text": "le prénom",
+  "voice": "henri"
+ },
+ "ma-famille.s13": {
+  "text": "C'est mon troisième chien.",
+  "voice": "henri"
+ },
+ "ma-famille.s14": {
+  "text": "Nous habitons dans la deuxième maison à gauche.",
+  "voice": "laurent"
+ },
+ "ma-famille.s15": {
+  "text": "C'est ta première visite ?",
+  "voice": "malik"
+ },
+ "ma-famille.s16": {
+  "text": "Les jumeaux s'appellent Tom et Zoé.",
+  "voice": "lea"
+ },
+ "ma-famille.s17": {
+  "text": "Quel est le prénom du bébé ?",
+  "voice": "henri"
+ },
+ "ma-famille.s18": {
+  "text": "Le premier jour, le bébé dort beaucoup.",
+  "voice": "laurent"
+ },
+ "ma-famille.entendre": {
+  "text": "entendre",
+  "voice": "malik"
+ },
+ "ma-famille.la-cousine": {
+  "text": "la cousine",
+  "voice": "laurent"
+ },
+ "ma-famille.le-perroquet": {
+  "text": "le perroquet",
+  "voice": "henri"
+ },
+ "ma-famille.la-cage": {
+  "text": "la cage",
+  "voice": "lea"
+ },
+ "ma-famille.le-voisin": {
+  "text": "le voisin",
+  "voice": "lea"
+ },
+ "ma-famille.s19": {
+  "text": "J'attends ma cousine.",
+  "voice": "malik"
+ },
+ "ma-famille.s20": {
+  "text": "Le perroquet attend son petit-déjeuner.",
+  "voice": "henri"
+ },
+ "ma-famille.s21": {
+  "text": "Vous entendez le chien ?",
+  "voice": "laurent"
+ },
+ "ma-famille.s22": {
+  "text": "Nos voisins vendent leur maison.",
+  "voice": "malik"
+ },
+ "ma-famille.s23": {
+  "text": "La cage est devant la fenêtre.",
+  "voice": "lea"
+ },
+ "ma-famille.s24": {
+  "text": "Le voisin ne répond pas.",
+  "voice": "henri"
+ },
+ "ma-famille.la-robe": {
+  "text": "la robe",
+  "voice": "lea"
+ },
+ "ma-famille.le-pull": {
+  "text": "le pull",
+  "voice": "henri"
+ },
+ "ma-famille.un-anorak": {
+  "text": "un anorak",
+  "voice": "laurent"
+ },
+ "ma-famille.le-chapeau": {
+  "text": "le chapeau",
+  "voice": "henri"
+ },
+ "ma-famille.porter": {
+  "text": "porter",
+  "voice": "laurent"
+ },
+ "ma-famille.s25": {
+  "text": "C'est un beau pull.",
+  "voice": "laurent"
+ },
+ "ma-famille.s26": {
+  "text": "C'est un bel anorak.",
+  "voice": "malik"
+ },
+ "ma-famille.s27": {
+  "text": "Elle porte une nouvelle robe.",
+  "voice": "lea"
+ },
+ "ma-famille.s28": {
+  "text": "Le vieil homme cherche son chapeau.",
+  "voice": "henri"
+ },
+ "ma-famille.s29": {
+  "text": "Mon père porte un vieux chapeau.",
+  "voice": "laurent"
+ },
+ "ma-famille.s30": {
+  "text": "Quelle belle robe !",
+  "voice": "lea"
+ },
+ "ma-famille.le-hamster": {
+  "text": "le hamster",
+  "voice": "laurent"
+ },
+ "ma-famille.la-queue": {
+  "text": "la queue",
+  "voice": "henri"
+ },
+ "ma-famille.le-nez": {
+  "text": "le nez",
+  "voice": "malik"
+ },
+ "ma-famille.la-patte": {
+  "text": "la patte",
+  "voice": "lea"
+ },
+ "ma-famille.mignon": {
+  "text": "mignon",
+  "voice": "laurent"
+ },
+ "ma-famille.gris": {
+  "text": "gris",
+  "voice": "henri"
+ },
+ "ma-famille.la-promenade": {
+  "text": "la promenade",
+  "voice": "henri"
+ },
+ "ma-famille.la-laisse": {
+  "text": "la laisse",
+  "voice": "henri"
+ },
+ "ma-famille.aboyer": {
+  "text": "aboyer",
+  "voice": "lea"
+ },
+ "ma-famille.dehors": {
+  "text": "dehors",
+  "voice": "henri"
+ },
+ "ma-famille.dialog-1": {
+  "text": "Voilà ma famille ! Tu vois le vieil homme au chapeau ?",
+  "voice": "lea"
+ },
+ "ma-famille.dialog-2": {
+  "text": "Oui, c'est Papi Henri ! Il a quel âge ?",
+  "voice": "malik"
+ },
+ "ma-famille.dialog-3": {
+  "text": "Soixante-quinze ans. Et voici ma tante Claire. C'est la première à gauche.",
+  "voice": "lea"
+ },
+ "ma-famille.dialog-4": {
+  "text": "Elle porte une belle robe !",
+  "voice": "malik"
+ },
+ "ma-famille.dialog-5": {
+  "text": "Oui, elle adore les vêtements. Et là, ce sont les jumeaux, mes cousins.",
+  "voice": "lea"
+ },
+ "ma-famille.dialog-6": {
+  "text": "Qu'est-ce qu'ils attendent ?",
+  "voice": "malik"
+ },
+ "ma-famille.dialog-7": {
+  "text": "Le gâteau ! C'est l'anniversaire de Papi.",
+  "voice": "lea"
+ },
+ "ma-famille.dialog-8": {
+  "text": "Et quel animal est sur la table ?",
+  "voice": "malik"
+ },
+ "ma-famille.dialog-9": {
+  "text": "C'est Coco, notre nouveau perroquet. Il parle beaucoup !",
+  "voice": "lea"
+ },
+ "ma-famille.dialog-10": {
+  "text": "Quels mots est-ce qu'il aime ?",
+  "voice": "malik"
+ },
+ "ma-famille.dialog-11": {
+  "text": "« Où est le gâteau ? » Papi et les jumeaux ne sont pas contents !",
+  "voice": "lea"
+ },
+ "ma-famille.story-1": {
+  "text": "C'est l'anniversaire de Papi. Il a soixante-quinze ans.",
+  "voice": "henri"
+ },
+ "ma-famille.story-2": {
+  "text": "Tante Claire arrive avec un grand cadeau.",
+  "voice": "henri"
+ },
+ "ma-famille.story-3": {
+  "text": "C'est un nouveau pull, rouge et jaune.",
+  "voice": "henri"
+ },
+ "ma-famille.story-4": {
+  "text": "Papi essaie le pull, mais il est très, très petit.",
+  "voice": "henri"
+ },
+ "ma-famille.story-5": {
+  "text": "Merci, Claire ! C'est un beau pull pour un bébé !",
+  "voice": "henri"
+ },
+ "ma-famille.story-6": {
+  "text": "Mais le vieux chien de Papi a toujours froid.",
+  "voice": "henri"
+ },
+ "ma-famille.story-7": {
+  "text": "Maintenant, il porte un beau pull rouge et jaune.",
+  "voice": "henri"
+ },
+ "ma-famille.story-8": {
+  "text": "Et tante Claire a une idée : quatre petites chaussures !",
+  "voice": "henri"
+ },
+ "ma-famille.listening-1": {
+  "text": "Bonjour ! Aujourd'hui, nous cherchons une famille pour Filou.",
+  "voice": "laurent"
+ },
+ "ma-famille.listening-2": {
+  "text": "Filou est un vieux chien noir.",
+  "voice": "laurent"
+ },
+ "ma-famille.listening-3": {
+  "text": "Il a onze ans et il adore les enfants.",
+  "voice": "laurent"
+ },
+ "ma-famille.listening-4": {
+  "text": "Il n'aime pas beaucoup les chats.",
+  "voice": "laurent"
+ },
+ "ma-famille.listening-5": {
+  "text": "Filou a une vieille couverture et une balle rouge.",
+  "voice": "laurent"
+ },
+ "ma-famille.listening-6": {
+  "text": "Nous attendons votre visite samedi, à partir de dix heures.",
+  "voice": "laurent"
+ },
+ "ma-famille.listening-7": {
+  "text": "Notre adresse : quatre-vingt-deux, rue du Parc. Merci !",
+  "voice": "laurent"
+ },
+ "ma-famille.reading-1": {
+  "text": "Malik a un gros chat gris avec un nez rose.",
+  "voice": "lea"
+ },
+ "ma-famille.reading-2": {
+  "text": "Minou est mignon, mais il reste toujours à la maison.",
+  "voice": "lea"
+ },
+ "ma-famille.reading-3": {
+  "text": "Aujourd'hui, Malik veut faire une promenade avec Minou et une laisse.",
+  "voice": "lea"
+ },
+ "ma-famille.reading-4": {
+  "text": "Dehors, un petit chien aboie.",
+  "voice": "lea"
+ },
+ "ma-famille.reading-5": {
+  "text": "Minou a peur, et sa queue est très grosse.",
+  "voice": "lea"
+ },
+ "ma-famille.reading-6": {
+  "text": "Il ne veut pas marcher avec ses petites pattes !",
+  "voice": "malik"
+ },
+ "ma-famille.reading-7": {
+  "text": "Alors, Malik rentre avec un chat gris dans son anorak.",
+  "voice": "lea"
+ },
+ "ma-famille.reading-8": {
+  "text": "À la maison, le hamster attend la laisse. C'est son tour !",
+  "voice": "lea"
+ },
+ "en-route.un-avion": {
+  "text": "un avion",
+  "voice": "malik"
+ },
+ "en-route.le-ferry": {
+  "text": "le ferry",
+  "voice": "laurent"
+ },
+ "en-route.la-moto": {
+  "text": "la moto",
+  "voice": "henri"
+ },
+ "en-route.le-trajet": {
+  "text": "le trajet",
+  "voice": "laurent"
+ },
+ "en-route.la-trottinette": {
+  "text": "la trottinette",
+  "voice": "laurent"
+ },
+ "en-route.s01": {
+  "text": "Nous allons à Marseille en train.",
+  "voice": "lea"
+ },
+ "en-route.s02": {
+  "text": "Malik rentre à vélo.",
+  "voice": "henri"
+ },
+ "en-route.s03": {
+  "text": "Papi voyage en avion.",
+  "voice": "laurent"
+ },
+ "en-route.s04": {
+  "text": "Le trajet dure trois heures.",
+  "voice": "malik"
+ },
+ "en-route.s05": {
+  "text": "Tu viens à pied ?",
+  "voice": "lea"
+ },
+ "en-route.s06": {
+  "text": "Nous prenons le ferry pour la Corse.",
+  "voice": "henri"
+ },
+ "en-route.lallemagne": {
+  "text": "l'Allemagne",
+  "voice": "laurent"
+ },
+ "en-route.la-region": {
+  "text": "la région",
+  "voice": "lea"
+ },
+ "en-route.les-alpes": {
+  "text": "les Alpes",
+  "voice": "lea"
+ },
+ "en-route.le-touriste": {
+  "text": "le touriste",
+  "voice": "malik"
+ },
+ "en-route.le-sud": {
+  "text": "le sud",
+  "voice": "laurent"
+ },
+ "en-route.s07": {
+  "text": "Cette touriste vient de France.",
+  "voice": "laurent"
+ },
+ "en-route.s08": {
+  "text": "Mon voisin vient du Canada.",
+  "voice": "malik"
+ },
+ "en-route.s09": {
+  "text": "Nous venons d'Allemagne.",
+  "voice": "lea"
+ },
+ "en-route.s10": {
+  "text": "Ce fromage vient des Alpes.",
+  "voice": "laurent"
+ },
+ "en-route.s11": {
+  "text": "Marseille est dans le sud de la France.",
+  "voice": "malik"
+ },
+ "en-route.s12": {
+  "text": "Quelle région est-ce que tu préfères ?",
+  "voice": "lea"
+ },
+ "en-route.le-chateau": {
+  "text": "le château",
+  "voice": "henri"
+ },
+ "en-route.le-fleuve": {
+  "text": "le fleuve",
+  "voice": "henri"
+ },
+ "en-route.la-colline": {
+  "text": "la colline",
+  "voice": "lea"
+ },
+ "en-route.le-champ": {
+  "text": "le champ",
+  "voice": "malik"
+ },
+ "en-route.le-paysage": {
+  "text": "le paysage",
+  "voice": "lea"
+ },
+ "en-route.s13": {
+  "text": "Il y a un château près du fleuve.",
+  "voice": "henri"
+ },
+ "en-route.s14": {
+  "text": "Nous avons visité trois châteaux.",
+  "voice": "laurent"
+ },
+ "en-route.s15": {
+  "text": "Les chevaux sont dans le champ.",
+  "voice": "malik"
+ },
+ "en-route.s16": {
+  "text": "Ces animaux dorment sur la colline.",
+  "voice": "lea"
+ },
+ "en-route.s17": {
+  "text": "Quel beau paysage !",
+  "voice": "henri"
+ },
+ "en-route.s18": {
+  "text": "Il y a beaucoup de bateaux sur le fleuve.",
+  "voice": "laurent"
+ },
+ "en-route.le-depart": {
+  "text": "le départ",
+  "voice": "lea"
+ },
+ "en-route.la-voie": {
+  "text": "la voie",
+  "voice": "henri"
+ },
+ "en-route.les-bagages": {
+  "text": "les bagages",
+  "voice": "henri"
+ },
+ "en-route.le-conducteur": {
+  "text": "le conducteur",
+  "voice": "laurent"
+ },
+ "en-route.la-correspondance": {
+  "text": "la correspondance",
+  "voice": "laurent"
+ },
+ "en-route.s19": {
+  "text": "Il commence à pleuvoir.",
+  "voice": "malik"
+ },
+ "en-route.s20": {
+  "text": "J'ai oublié de prendre mes bagages.",
+  "voice": "henri"
+ },
+ "en-route.s21": {
+  "text": "Nous essayons de trouver la bonne voie.",
+  "voice": "laurent"
+ },
+ "en-route.s22": {
+  "text": "Le conducteur attend, le départ est à neuf heures.",
+  "voice": "malik"
+ },
+ "en-route.s23": {
+  "text": "Mon frère apprend à conduire.",
+  "voice": "lea"
+ },
+ "en-route.s24": {
+  "text": "Nous avons une correspondance à Lyon.",
+  "voice": "henri"
+ },
+ "en-route.la-route": {
+  "text": "la route",
+  "voice": "henri"
+ },
+ "en-route.un-embouteillage": {
+  "text": "un embouteillage",
+  "voice": "malik"
+ },
+ "en-route.le-passager": {
+  "text": "le passager",
+  "voice": "lea"
+ },
+ "en-route.le-feu-rouge": {
+  "text": "le feu rouge",
+  "voice": "malik"
+ },
+ "en-route.la-panne": {
+  "text": "la panne",
+  "voice": "lea"
+ },
+ "en-route.s25": {
+  "text": "Quand il pleut, je prends le bus.",
+  "voice": "laurent"
+ },
+ "en-route.s26": {
+  "text": "Le bus attend au feu rouge.",
+  "voice": "malik"
+ },
+ "en-route.s27": {
+  "text": "Quand il fait beau, nous allons à l'école à vélo.",
+  "voice": "lea"
+ },
+ "en-route.s28": {
+  "text": "Papi chante quand il y a un embouteillage.",
+  "voice": "henri"
+ },
+ "en-route.s29": {
+  "text": "Quand le train arrive, les passagers prennent leurs bagages.",
+  "voice": "laurent"
+ },
+ "en-route.s30": {
+  "text": "Nous avons eu une panne sur la route.",
+  "voice": "lea"
+ },
+ "en-route.un-aqueduc": {
+  "text": "un aqueduc",
+  "voice": "laurent"
+ },
+ "en-route.le-romain": {
+  "text": "le Romain",
+  "voice": "laurent"
+ },
+ "en-route.une-arche": {
+  "text": "une arche",
+  "voice": "laurent"
+ },
+ "en-route.le-metre": {
+  "text": "le mètre",
+  "voice": "malik"
+ },
+ "en-route.le-kayak": {
+  "text": "le kayak",
+  "voice": "henri"
+ },
+ "en-route.la-pagaie": {
+  "text": "la pagaie",
+  "voice": "malik"
+ },
+ "en-route.ramer": {
+  "text": "ramer",
+  "voice": "malik"
+ },
+ "en-route.la-rive": {
+  "text": "la rive",
+  "voice": "laurent"
+ },
+ "en-route.la-chaleur": {
+  "text": "la chaleur",
+  "voice": "laurent"
+ },
+ "en-route.sec": {
+  "text": "sec",
+  "voice": "henri"
+ },
+ "en-route.dialog-1": {
+  "text": "Salut ! On va au pont du Gard en train ou en bus ?",
+  "voice": "malik"
+ },
+ "en-route.dialog-2": {
+  "text": "En train, c'est plus rapide.",
+  "voice": "lea"
+ },
+ "en-route.dialog-3": {
+  "text": "D'accord. Mais quand je voyage, j'ai toujours faim !",
+  "voice": "malik"
+ },
+ "en-route.dialog-4": {
+  "text": "Moi, j'ai oublié d'acheter des sandwichs.",
+  "voice": "lea"
+ },
+ "en-route.dialog-5": {
+  "text": "Ce n'est pas grave. Regarde ce groupe ! Ils viennent d'où ?",
+  "voice": "malik"
+ },
+ "en-route.dialog-6": {
+  "text": "Ils viennent du Canada.",
+  "voice": "lea"
+ },
+ "en-route.dialog-7": {
+  "text": "Ah oui, ils ont le drapeau. Et leurs bagages sont énormes !",
+  "voice": "malik"
+ },
+ "en-route.dialog-8": {
+  "text": "Ils ont visité beaucoup de châteaux.",
+  "voice": "lea"
+ },
+ "en-route.dialog-9": {
+  "text": "Et beaucoup de magasins ! Quelle heure est-il ? Notre train part quand ?",
+  "voice": "malik"
+ },
+ "en-route.dialog-10": {
+  "text": "À dix heures, voie deux.",
+  "voice": "lea"
+ },
+ "en-route.dialog-11": {
+  "text": "Il est dix heures cinq. Bon, alors on prend le bus !",
+  "voice": "malik"
+ },
+ "en-route.story-1": {
+  "text": "Papi veut aller à Marseille en voiture.",
+  "voice": "henri"
+ },
+ "en-route.story-2": {
+  "text": "Sur la route, il y a un grand embouteillage.",
+  "voice": "henri"
+ },
+ "en-route.story-3": {
+  "text": "Quand je ne bouge pas, j'ai faim !",
+  "voice": "henri"
+ },
+ "en-route.story-4": {
+  "text": "Il commence à manger son fromage.",
+  "voice": "henri"
+ },
+ "en-route.story-5": {
+  "text": "Un homme à vélo le regarde et rit.",
+  "voice": "henri"
+ },
+ "en-route.story-6": {
+  "text": "Je viens de Lille, monsieur, et je vais à la mer à vélo !",
+  "voice": "malik"
+ },
+ "en-route.story-7": {
+  "text": "Le soir, Papi arrive à Marseille.",
+  "voice": "henri"
+ },
+ "en-route.story-8": {
+  "text": "L'homme à vélo est déjà sur la plage et mange une glace.",
+  "voice": "henri"
+ },
+ "en-route.listening-1": {
+  "text": "Bonjour et bienvenue à notre grand quiz sur la France !",
+  "voice": "laurent"
+ },
+ "en-route.listening-2": {
+  "text": "Première question : quel fleuve traverse Paris ?",
+  "voice": "laurent"
+ },
+ "en-route.listening-3": {
+  "text": "C'est la Seine ! Elle finit dans la Manche.",
+  "voice": "henri"
+ },
+ "en-route.listening-4": {
+  "text": "Bravo ! Et le mont Blanc, il est dans quelle région ?",
+  "voice": "laurent"
+ },
+ "en-route.listening-5": {
+  "text": "Facile, dans les Alpes ! Je viens des Alpes !",
+  "voice": "henri"
+ },
+ "en-route.listening-6": {
+  "text": "Parfait ! Vous avez gagné un voyage à Marseille, en train.",
+  "voice": "laurent"
+ },
+ "en-route.listening-7": {
+  "text": "Oh, merci ! Mais maintenant, j'habite à Marseille !",
+  "voice": "henri"
+ },
+ "en-route.reading-1": {
+  "text": "Quand il fait beau, les touristes viennent au pont du Gard.",
+  "voice": "lea"
+ },
+ "en-route.reading-2": {
+  "text": "Ce vieil aqueduc fait presque cinquante mètres de haut.",
+  "voice": "lea"
+ },
+ "en-route.reading-3": {
+  "text": "Les Romains ont construit ce pont pour la ville de Nîmes.",
+  "voice": "lea"
+ },
+ "en-route.reading-4": {
+  "text": "Malik et Léa ont loué un kayak rouge.",
+  "voice": "lea"
+ },
+ "en-route.reading-5": {
+  "text": "Malik rame et regarde les arches, mais pas la rive.",
+  "voice": "lea"
+ },
+ "en-route.reading-6": {
+  "text": "Attention, Malik ! Tu as perdu ta pagaie !",
+  "voice": "lea"
+ },
+ "en-route.reading-7": {
+  "text": "Je vais la chercher. Avec cette chaleur, j'aime bien nager !",
+  "voice": "malik"
+ },
+ "en-route.reading-8": {
+  "text": "Dix minutes plus tard, Léa est encore sèche, mais Malik non.",
+  "voice": "lea"
+ },
+ "l-echange.le-correspondant": {
+  "text": "le correspondant",
+  "voice": "malik"
+ },
+ "l-echange.la-famille-daccueil": {
+  "text": "la famille d'accueil",
+  "voice": "lea"
+ },
+ "l-echange.allemand": {
+  "text": "allemand",
+  "voice": "henri"
+ },
+ "l-echange.le-sejour": {
+  "text": "le séjour",
+  "voice": "henri"
+ },
+ "l-echange.sennuyer": {
+  "text": "s'ennuyer",
+  "voice": "laurent"
+ },
+ "l-echange.s01": {
+  "text": "Parles-tu allemand ?",
+  "voice": "henri"
+ },
+ "l-echange.s02": {
+  "text": "Où habitez-vous ?",
+  "voice": "laurent"
+ },
+ "l-echange.s03": {
+  "text": "Habite-t-il dans une famille d'accueil ?",
+  "voice": "malik"
+ },
+ "l-echange.s04": {
+  "text": "Mon correspondant s'appelle Hugo.",
+  "voice": "lea"
+ },
+ "l-echange.s05": {
+  "text": "Nous ne nous ennuyons jamais ici.",
+  "voice": "henri"
+ },
+ "l-echange.s06": {
+  "text": "As-tu aimé ton séjour ?",
+  "voice": "laurent"
+ },
+ "l-echange.le-cahier": {
+  "text": "le cahier",
+  "voice": "henri"
+ },
+ "l-echange.un-emploi-du-temps": {
+  "text": "un emploi du temps",
+  "voice": "henri"
+ },
+ "l-echange.le-college": {
+  "text": "le collège",
+  "voice": "laurent"
+ },
+ "l-echange.la-note": {
+  "text": "la note",
+  "voice": "malik"
+ },
+ "l-echange.le-surveillant": {
+  "text": "le surveillant",
+  "voice": "lea"
+ },
+ "l-echange.s07": {
+  "text": "J'ai deux cahiers. Lequel veux-tu ?",
+  "voice": "malik"
+ },
+ "l-echange.s08": {
+  "text": "Voici trois photos. Laquelle préfères-tu ?",
+  "voice": "lea"
+ },
+ "l-echange.s09": {
+  "text": "Lesquelles de ces matières sont difficiles ?",
+  "voice": "henri"
+ },
+ "l-echange.s10": {
+  "text": "J'ai perdu mon emploi du temps.",
+  "voice": "malik"
+ },
+ "l-echange.s11": {
+  "text": "Le surveillant n'est pas content.",
+  "voice": "lea"
+ },
+ "l-echange.s12": {
+  "text": "Avec qui manges-tu à la cantine ?",
+  "voice": "henri"
+ },
+ "l-echange.longtemps": {
+  "text": "longtemps",
+  "voice": "lea"
+ },
+ "l-echange.une-interro": {
+  "text": "une interro",
+  "voice": "henri"
+ },
+ "l-echange.bavarder": {
+  "text": "bavarder",
+  "voice": "lea"
+ },
+ "l-echange.se-tromper": {
+  "text": "se tromper",
+  "voice": "henri"
+ },
+ "l-echange.la-moyenne": {
+  "text": "la moyenne",
+  "voice": "laurent"
+ },
+ "l-echange.s13": {
+  "text": "Hugo parle plus vite que moi.",
+  "voice": "laurent"
+ },
+ "l-echange.s14": {
+  "text": "Léa court le plus vite de la classe.",
+  "voice": "malik"
+ },
+ "l-echange.s15": {
+  "text": "Tu parles mieux français que lui.",
+  "voice": "lea"
+ },
+ "l-echange.s16": {
+  "text": "Je me trompe moins souvent qu'avant.",
+  "voice": "henri"
+ },
+ "l-echange.s17": {
+  "text": "Ils bavardent pendant l'interro.",
+  "voice": "laurent"
+ },
+ "l-echange.s18": {
+  "text": "Nous restons aussi longtemps que vous.",
+  "voice": "malik"
+ },
+ "l-echange.mille": {
+  "text": "mille",
+  "voice": "laurent"
+ },
+ "l-echange.le-million": {
+  "text": "le million",
+  "voice": "malik"
+ },
+ "l-echange.la-cathedrale": {
+  "text": "la cathédrale",
+  "voice": "laurent"
+ },
+ "l-echange.dater-de": {
+  "text": "dater de",
+  "voice": "henri"
+ },
+ "l-echange.un-habitant": {
+  "text": "un habitant",
+  "voice": "lea"
+ },
+ "l-echange.s19": {
+  "text": "Cette maison date du quinzième siècle.",
+  "voice": "lea"
+ },
+ "l-echange.s20": {
+  "text": "Nous sommes au vingt et unième siècle.",
+  "voice": "laurent"
+ },
+ "l-echange.s21": {
+  "text": "Le village a deux mille habitants.",
+  "voice": "malik"
+ },
+ "l-echange.s22": {
+  "text": "La cathédrale a plus de cinq cents ans.",
+  "voice": "lea"
+ },
+ "l-echange.s23": {
+  "text": "Strasbourg est devenue française au dix-septième siècle.",
+  "voice": "henri"
+ },
+ "l-echange.s24": {
+  "text": "Un million de touristes viennent chaque année.",
+  "voice": "laurent"
+ },
+ "l-echange.shabituer-a": {
+  "text": "s'habituer à",
+  "voice": "laurent"
+ },
+ "l-echange.participer-a": {
+  "text": "participer à",
+  "voice": "lea"
+ },
+ "l-echange.se-moquer-de": {
+  "text": "se moquer de",
+  "voice": "malik"
+ },
+ "l-echange.la-coutume": {
+  "text": "la coutume",
+  "voice": "henri"
+ },
+ "l-echange.une-activite": {
+  "text": "une activité",
+  "voice": "malik"
+ },
+ "l-echange.s25": {
+  "text": "Mon séjour ? J'y pense souvent.",
+  "voice": "malik"
+ },
+ "l-echange.s26": {
+  "text": "Le voyage ? Nous en parlons tous les jours.",
+  "voice": "lea"
+ },
+ "l-echange.s27": {
+  "text": "Je me suis habitué à la cantine.",
+  "voice": "henri"
+ },
+ "l-echange.s28": {
+  "text": "Tout le monde participe à cette activité.",
+  "voice": "laurent"
+ },
+ "l-echange.s29": {
+  "text": "Le concert ? Nous y participons avec la classe.",
+  "voice": "malik"
+ },
+ "l-echange.s30": {
+  "text": "Ne vous moquez pas de nos coutumes !",
+  "voice": "henri"
+ },
+ "l-echange.la-cigogne": {
+  "text": "la cigogne",
+  "voice": "malik"
+ },
+ "l-echange.la-maison-a-colombages": {
+  "text": "la maison à colombages",
+  "voice": "malik"
+ },
+ "l-echange.le-tram": {
+  "text": "le tram",
+  "voice": "malik"
+ },
+ "l-echange.le-parlement-europeen": {
+  "text": "le Parlement européen",
+  "voice": "henri"
+ },
+ "l-echange.la-fleche": {
+  "text": "la flèche",
+  "voice": "laurent"
+ },
+ "l-echange.le-rhin": {
+  "text": "le Rhin",
+  "voice": "lea"
+ },
+ "l-echange.la-guerre": {
+  "text": "la guerre",
+  "voice": "malik"
+ },
+ "l-echange.la-paix": {
+  "text": "la paix",
+  "voice": "henri"
+ },
+ "l-echange.une-horloge": {
+  "text": "une horloge",
+  "voice": "lea"
+ },
+ "l-echange.un-symbole": {
+  "text": "un symbole",
+  "voice": "lea"
+ },
+ "l-echange.dialog-1": {
+  "text": "Bienvenue à Strasbourg ! As-tu fait bon voyage ?",
+  "voice": "laurent"
+ },
+ "l-echange.dialog-2": {
+  "text": "Oui, mais le train allait moins vite qu'un vélo !",
+  "voice": "lea"
+ },
+ "l-echange.dialog-3": {
+  "text": "Ah, c'était un vieux train ! Et ta famille d'accueil, comment est-elle ?",
+  "voice": "laurent"
+ },
+ "l-echange.dialog-4": {
+  "text": "Très gentille. Et leur maison date du seizième siècle !",
+  "voice": "lea"
+ },
+ "l-echange.dialog-5": {
+  "text": "Quelle chance ! Il y a deux activités demain : un tour en bateau et un musée.",
+  "voice": "laurent"
+ },
+ "l-echange.dialog-6": {
+  "text": "Laquelle est la plus courte ?",
+  "voice": "lea"
+ },
+ "l-echange.dialog-7": {
+  "text": "Le tour en bateau, une heure. Mais il fait froid !",
+  "voice": "laurent"
+ },
+ "l-echange.dialog-8": {
+  "text": "J'y participe. J'ai trois pulls !",
+  "voice": "lea"
+ },
+ "l-echange.dialog-9": {
+  "text": "Bien. Et pour les questions, il y a Hugo, ton correspondant.",
+  "voice": "laurent"
+ },
+ "l-echange.dialog-10": {
+  "text": "Où est-il ?",
+  "voice": "lea"
+ },
+ "l-echange.dialog-11": {
+  "text": "Derrière toi. Il t'attend depuis une heure avec un bretzel !",
+  "voice": "laurent"
+ },
+ "l-echange.story-1": {
+  "text": "Malik et Léa passent deux semaines dans une école en Allemagne.",
+  "voice": "henri"
+ },
+ "l-echange.story-2": {
+  "text": "Le premier jour, il y a une interro de français.",
+  "voice": "henri"
+ },
+ "l-echange.story-3": {
+  "text": "Facile ! Je parle français mieux que le prof !",
+  "voice": "malik"
+ },
+ "l-echange.story-4": {
+  "text": "Il écrit le plus vite de la classe, puis il bavarde.",
+  "voice": "henri"
+ },
+ "l-echange.story-5": {
+  "text": "Le lendemain, le prof rend les interros.",
+  "voice": "henri"
+ },
+ "l-echange.story-6": {
+  "text": "Quoi ? J'ai un sur vingt ?",
+  "voice": "malik"
+ },
+ "l-echange.story-7": {
+  "text": "Mais non ! En Allemagne, un est la meilleure note.",
+  "voice": "lea"
+ },
+ "l-echange.story-8": {
+  "text": "Le soir, Malik appelle sa mère : « J'ai eu un ! » Elle n'est pas contente.",
+  "voice": "henri"
+ },
+ "l-echange.listening-1": {
+  "text": "Salut, c'est Hugo, ton correspondant ! Comment vas-tu ?",
+  "voice": "malik"
+ },
+ "l-echange.listening-2": {
+  "text": "Mon collège est grand : nous sommes huit cents élèves.",
+  "voice": "malik"
+ },
+ "l-echange.listening-3": {
+  "text": "Les cours commencent à huit heures et finissent à cinq heures.",
+  "voice": "malik"
+ },
+ "l-echange.listening-4": {
+  "text": "À midi, nous mangeons à la cantine pendant une heure et demie.",
+  "voice": "malik"
+ },
+ "l-echange.listening-5": {
+  "text": "Le mercredi après-midi, nous n'avons pas cours.",
+  "voice": "malik"
+ },
+ "l-echange.listening-6": {
+  "text": "Alors je fais du hand. Participes-tu aussi à une activité ?",
+  "voice": "malik"
+ },
+ "l-echange.listening-7": {
+  "text": "Ah, et ma mère a une question : manges-tu du fromage ?",
+  "voice": "malik"
+ },
+ "l-echange.reading-1": {
+  "text": "Strasbourg est au bord du Rhin, en face de l'Allemagne.",
+  "voice": "henri"
+ },
+ "l-echange.reading-2": {
+  "text": "Dans le vieux quartier, beaucoup de maisons à colombages datent du seizième siècle.",
+  "voice": "henri"
+ },
+ "l-echange.reading-3": {
+  "text": "La flèche de la cathédrale monte à cent quarante-deux mètres.",
+  "voice": "henri"
+ },
+ "l-echange.reading-4": {
+  "text": "À l'intérieur, une grande horloge montre l'heure et les planètes.",
+  "voice": "henri"
+ },
+ "l-echange.reading-5": {
+  "text": "Après des guerres terribles entre la France et l'Allemagne, la ville est devenue un symbole de la paix.",
+  "voice": "henri"
+ },
+ "l-echange.reading-6": {
+  "text": "Aujourd'hui, le Parlement européen y travaille souvent.",
+  "voice": "henri"
+ },
+ "l-echange.reading-7": {
+  "text": "Un tram traverse le Rhin et va en Allemagne en quelques minutes.",
+  "voice": "henri"
+ },
+ "l-echange.reading-8": {
+  "text": "Les cigognes, elles, traversent la frontière plus vite que le tram !",
+  "voice": "henri"
+ },
+ "l-echange.tell-1": {
+  "text": "Chez nous, les cours commencent à sept heures et demie.",
+  "voice": "lea"
+ },
+ "l-echange.tell-2": {
+  "text": "Nous finissons plus tôt que les élèves français.",
+  "voice": "lea"
+ },
+ "l-echange.tell-3": {
+  "text": "Les interros ? J'y pense même la nuit !",
+  "voice": "lea"
+ },
+ "l-echange.tell-4": {
+  "text": "Et toi, manges-tu à la cantine ?",
+  "voice": "lea"
+ },
+ "la-planete.le-papier": {
+  "text": "le papier",
+  "voice": "malik"
+ },
+ "la-planete.planter": {
+  "text": "planter",
+  "voice": "lea"
+ },
+ "la-planete.un-arbre": {
+  "text": "un arbre",
+  "voice": "lea"
+ },
+ "la-planete.disparaitre": {
+  "text": "disparaître",
+  "voice": "lea"
+ },
+ "la-planete.une-espece": {
+  "text": "une espèce",
+  "voice": "laurent"
+ },
+ "la-planete.s01": {
+  "text": "Quand nous aurons trié le papier, nous sortirons.",
+  "voice": "lea"
+ },
+ "la-planete.s02": {
+  "text": "Quand j'aurai fini, je t'aiderai.",
+  "voice": "henri"
+ },
+ "la-planete.s03": {
+  "text": "Dans trente ans, beaucoup d'espèces auront disparu.",
+  "voice": "laurent"
+ },
+ "la-planete.s04": {
+  "text": "Nous planterons cent arbres au printemps.",
+  "voice": "malik"
+ },
+ "la-planete.s05": {
+  "text": "À midi, elle sera déjà partie.",
+  "voice": "lea"
+ },
+ "la-planete.s06": {
+  "text": "Les arbres donnent de l'ombre.",
+  "voice": "henri"
+ },
+ "la-planete.jeter": {
+  "text": "jeter",
+  "voice": "laurent"
+ },
+ "la-planete.reparer": {
+  "text": "réparer",
+  "voice": "malik"
+ },
+ "la-planete.le-plastique": {
+  "text": "le plastique",
+  "voice": "laurent"
+ },
+ "la-planete.le-robinet": {
+  "text": "le robinet",
+  "voice": "henri"
+ },
+ "la-planete.gaspiller": {
+  "text": "gaspiller",
+  "voice": "malik"
+ },
+ "la-planete.s07": {
+  "text": "Elle est partie sans fermer le robinet.",
+  "voice": "laurent"
+ },
+ "la-planete.s08": {
+  "text": "Au lieu de jeter ton vélo, répare-le !",
+  "voice": "malik"
+ },
+ "la-planete.s09": {
+  "text": "Nous marchons au lieu de prendre la voiture.",
+  "voice": "lea"
+ },
+ "la-planete.s10": {
+  "text": "Ne gaspille pas l'eau !",
+  "voice": "laurent"
+ },
+ "la-planete.s11": {
+  "text": "On ne peut pas vivre sans boire.",
+  "voice": "malik"
+ },
+ "la-planete.s12": {
+  "text": "Ce sac est en plastique.",
+  "voice": "lea"
+ },
+ "la-planete.la-pollution": {
+  "text": "la pollution",
+  "voice": "laurent"
+ },
+ "la-planete.la-circulation": {
+  "text": "la circulation",
+  "voice": "malik"
+ },
+ "la-planete.la-ferme": {
+  "text": "la ferme",
+  "voice": "malik"
+ },
+ "la-planete.un-espace-vert": {
+  "text": "un espace vert",
+  "voice": "henri"
+ },
+ "la-planete.un-agriculteur": {
+  "text": "un agriculteur",
+  "voice": "malik"
+ },
+ "la-planete.s13": {
+  "text": "Il y a moins de circulation à la campagne.",
+  "voice": "henri"
+ },
+ "la-planete.s14": {
+  "text": "En ville, il y a plus de bruit.",
+  "voice": "laurent"
+ },
+ "la-planete.s15": {
+  "text": "Nous avons autant d'espaces verts que vous.",
+  "voice": "malik"
+ },
+ "la-planete.s16": {
+  "text": "Cette ferme a moins de vaches qu'avant.",
+  "voice": "lea"
+ },
+ "la-planete.s17": {
+  "text": "L'agriculteur se lève plus tôt que moi.",
+  "voice": "henri"
+ },
+ "la-planete.s18": {
+  "text": "La pollution est un problème grave.",
+  "voice": "laurent"
+ },
+ "la-planete.une-association": {
+  "text": "une association",
+  "voice": "lea"
+ },
+ "la-planete.baisser": {
+  "text": "baisser",
+  "voice": "malik"
+ },
+ "la-planete.le-chauffage": {
+  "text": "le chauffage",
+  "voice": "laurent"
+ },
+ "la-planete.ramasser": {
+  "text": "ramasser",
+  "voice": "lea"
+ },
+ "la-planete.le-covoiturage": {
+  "text": "le covoiturage",
+  "voice": "laurent"
+ },
+ "la-planete.s19": {
+  "text": "Et si on ramassait les déchets ?",
+  "voice": "malik"
+ },
+ "la-planete.s20": {
+  "text": "Et si on baissait le chauffage ?",
+  "voice": "henri"
+ },
+ "la-planete.s21": {
+  "text": "On pourrait créer une association.",
+  "voice": "laurent"
+ },
+ "la-planete.s22": {
+  "text": "Il vaut mieux prendre le train.",
+  "voice": "malik"
+ },
+ "la-planete.s23": {
+  "text": "Le covoiturage coûte moins cher.",
+  "voice": "lea"
+ },
+ "la-planete.s24": {
+  "text": "Vous avez froid ? Mettez un pull !",
+  "voice": "henri"
+ },
+ "la-planete.un-atelier": {
+  "text": "un atelier",
+  "voice": "lea"
+ },
+ "la-planete.une-eolienne": {
+  "text": "une éolienne",
+  "voice": "lea"
+ },
+ "la-planete.installer": {
+  "text": "installer",
+  "voice": "lea"
+ },
+ "la-planete.le-panneau-solaire": {
+  "text": "le panneau solaire",
+  "voice": "laurent"
+ },
+ "la-planete.fondre": {
+  "text": "fondre",
+  "voice": "laurent"
+ },
+ "la-planete.s25": {
+  "text": "Je répare mon vélo.",
+  "voice": "laurent"
+ },
+ "la-planete.s26": {
+  "text": "Je fais réparer mon vélo.",
+  "voice": "malik"
+ },
+ "la-planete.s27": {
+  "text": "Le soleil fait fondre le glacier.",
+  "voice": "lea"
+ },
+ "la-planete.s28": {
+  "text": "Le village a fait installer trois éoliennes.",
+  "voice": "henri"
+ },
+ "la-planete.s29": {
+  "text": "Tu m'as fait rire !",
+  "voice": "laurent"
+ },
+ "la-planete.s30": {
+  "text": "Il y a un atelier dans ma rue.",
+  "voice": "lea"
+ },
+ "la-planete.la-dune": {
+  "text": "la dune",
+  "voice": "lea"
+ },
+ "la-planete.avancer": {
+  "text": "avancer",
+  "voice": "laurent"
+ },
+ "la-planete.le-pin": {
+  "text": "le pin",
+  "voice": "henri"
+ },
+ "la-planete.recouvrir": {
+  "text": "recouvrir",
+  "voice": "malik"
+ },
+ "la-planete.le-sommet": {
+  "text": "le sommet",
+  "voice": "malik"
+ },
+ "la-planete.un-ocean": {
+  "text": "un océan",
+  "voice": "laurent"
+ },
+ "la-planete.le-camping": {
+  "text": "le camping",
+  "voice": "henri"
+ },
+ "la-planete.le-grain": {
+  "text": "le grain",
+  "voice": "malik"
+ },
+ "la-planete.la-marche": {
+  "text": "la marche",
+  "voice": "laurent"
+ },
+ "la-planete.vider": {
+  "text": "vider",
+  "voice": "laurent"
+ },
+ "la-planete.dialog-1": {
+  "text": "Regarde cette plage ! Il y a plus de plastique que de sable.",
+  "voice": "lea"
+ },
+ "la-planete.dialog-2": {
+  "text": "Et si on ramassait tout ?",
+  "voice": "malik"
+ },
+ "la-planete.dialog-3": {
+  "text": "D'accord ! Mais tu n'as pas de sac.",
+  "voice": "lea"
+ },
+ "la-planete.dialog-4": {
+  "text": "Au lieu d'acheter un sac, je prends mon chapeau.",
+  "voice": "malik"
+ },
+ "la-planete.dialog-5": {
+  "text": "Ton beau chapeau ! Et quand il sera plein ?",
+  "voice": "lea"
+ },
+ "la-planete.dialog-6": {
+  "text": "Quand on aura rempli le chapeau, on prendra ton anorak !",
+  "voice": "malik"
+ },
+ "la-planete.dialog-7": {
+  "text": "Ha ha ! Tu me fais rire. Et le gros pneu, là-bas ?",
+  "voice": "lea"
+ },
+ "la-planete.dialog-8": {
+  "text": "On pourrait faire venir un camion.",
+  "voice": "malik"
+ },
+ "la-planete.dialog-9": {
+  "text": "Ou Papi ! Il est fort, il a de gros bras.",
+  "voice": "lea"
+ },
+ "la-planete.dialog-10": {
+  "text": "Il vaut mieux demander d'abord.",
+  "voice": "malik"
+ },
+ "la-planete.dialog-11": {
+  "text": "Trop tard. Il arrive déjà, avec autant de sandwichs que de sacs !",
+  "voice": "lea"
+ },
+ "la-planete.story-1": {
+  "text": "Malik veut vivre une semaine sans produire de déchets.",
+  "voice": "henri"
+ },
+ "la-planete.story-2": {
+  "text": "Lundi, il mange une pomme au lieu d'acheter des chips.",
+  "voice": "henri"
+ },
+ "la-planete.story-3": {
+  "text": "Mardi, il fait réparer ses vieilles chaussures.",
+  "voice": "henri"
+ },
+ "la-planete.story-4": {
+  "text": "Bravo ! Et si tu mangeais avec nous ce soir ?",
+  "voice": "lea"
+ },
+ "la-planete.story-5": {
+  "text": "D'accord, quand j'aurai fini mes devoirs.",
+  "voice": "malik"
+ },
+ "la-planete.story-6": {
+  "text": "Il arrive à huit heures avec sa propre assiette.",
+  "voice": "henri"
+ },
+ "la-planete.story-7": {
+  "text": "Sur la table, il y a quatre grandes pizzas dans des cartons.",
+  "voice": "henri"
+ },
+ "la-planete.story-8": {
+  "text": "Bon, ma semaine commencera demain !",
+  "voice": "malik"
+ },
+ "la-planete.listening-1": {
+  "text": "Avant, j'habitais à Bordeaux, dans un petit appartement.",
+  "voice": "malik"
+ },
+ "la-planete.listening-2": {
+  "text": "Il y avait trop de circulation et trop de bruit.",
+  "voice": "malik"
+ },
+ "la-planete.listening-3": {
+  "text": "Maintenant, je vis dans une ferme avec dix vaches.",
+  "voice": "malik"
+ },
+ "la-planete.listening-4": {
+  "text": "Je gagne moins d'argent, mais j'ai plus de temps.",
+  "voice": "malik"
+ },
+ "la-planete.listening-5": {
+  "text": "Le premier bus passe à dix heures, alors il vaut mieux avoir un vélo.",
+  "voice": "malik"
+ },
+ "la-planete.listening-6": {
+  "text": "L'année prochaine, je ferai installer une éolienne.",
+  "voice": "malik"
+ },
+ "la-planete.listening-7": {
+  "text": "Quand elle aura commencé à tourner, je vous inviterai !",
+  "voice": "malik"
+ },
+ "la-planete.reading-1": {
+  "text": "Près d'Arcachon, il y a la plus haute dune d'Europe.",
+  "voice": "lea"
+ },
+ "la-planete.reading-2": {
+  "text": "Elle avance chaque année de quelques mètres et recouvre les pins.",
+  "voice": "lea"
+ },
+ "la-planete.reading-3": {
+  "text": "Pour monter au sommet, on peut prendre un escalier avec beaucoup de marches.",
+  "voice": "lea"
+ },
+ "la-planete.reading-4": {
+  "text": "Papi, lui, monte dans le sable, sans s'arrêter.",
+  "voice": "lea"
+ },
+ "la-planete.reading-5": {
+  "text": "En haut, on voit l'océan d'un côté et la forêt de l'autre.",
+  "voice": "lea"
+ },
+ "la-planete.reading-6": {
+  "text": "Ne prends pas de sable ! Chaque grain est important pour la dune.",
+  "voice": "lea"
+ },
+ "la-planete.reading-7": {
+  "text": "Le soir, au camping, Papi vide ses poches.",
+  "voice": "lea"
+ },
+ "la-planete.reading-8": {
+  "text": "Regarde ! Maintenant, nous avons une dune devant la tente !",
+  "voice": "henri"
+ },
+ "la-planete.tell-1": {
+  "text": "Au lieu de prendre le bus, je vais au collège à vélo.",
+  "voice": "malik"
+ },
+ "la-planete.tell-2": {
+  "text": "J'achète moins de plastique qu'avant.",
+  "voice": "malik"
+ },
+ "la-planete.tell-3": {
+  "text": "Et si on plantait des arbres devant le collège ?",
+  "voice": "malik"
+ },
+ "la-planete.tell-4": {
+  "text": "Quand ils auront grandi, nous aurons de l'ombre.",
+  "voice": "malik"
+ },
+ "mon-avenir.le-candidat": {
+  "text": "le candidat",
+  "voice": "henri"
+ },
+ "mon-avenir.une-annonce": {
+  "text": "une annonce",
+  "voice": "lea"
+ },
+ "mon-avenir.la-competence": {
+  "text": "la compétence",
+  "voice": "lea"
+ },
+ "mon-avenir.le-salaire": {
+  "text": "le salaire",
+  "voice": "laurent"
+ },
+ "mon-avenir.motive": {
+  "text": "motivé",
+  "voice": "malik"
+ },
+ "mon-avenir.s01": {
+  "text": "Nous cherchons un candidat parlant anglais.",
+  "voice": "malik"
+ },
+ "mon-avenir.s02": {
+  "text": "C'est une annonce demandant beaucoup de compétences.",
+  "voice": "lea"
+ },
+ "mon-avenir.s03": {
+  "text": "Étant malade, je ne peux pas venir.",
+  "voice": "henri"
+ },
+ "mon-avenir.s04": {
+  "text": "Quel est le salaire ?",
+  "voice": "laurent"
+ },
+ "mon-avenir.s05": {
+  "text": "Ne connaissant personne, il a téléphoné à Léa.",
+  "voice": "malik"
+ },
+ "mon-avenir.s06": {
+  "text": "Elle est motivée et curieuse.",
+  "voice": "lea"
+ },
+ "mon-avenir.les-etudes": {
+  "text": "les études",
+  "voice": "lea"
+ },
+ "mon-avenir.le-diplome": {
+  "text": "le diplôme",
+  "voice": "malik"
+ },
+ "mon-avenir.une-entreprise": {
+  "text": "une entreprise",
+  "voice": "henri"
+ },
+ "mon-avenir.une-formation": {
+  "text": "une formation",
+  "voice": "malik"
+ },
+ "mon-avenir.le-bac": {
+  "text": "le bac",
+  "voice": "henri"
+ },
+ "mon-avenir.s07": {
+  "text": "Après avoir passé le bac, elle fera des études.",
+  "voice": "henri"
+ },
+ "mon-avenir.s08": {
+  "text": "Après être rentré, il a lu l'annonce.",
+  "voice": "laurent"
+ },
+ "mon-avenir.s09": {
+  "text": "Après avoir travaillé un an, je voyagerai.",
+  "voice": "malik"
+ },
+ "mon-avenir.s10": {
+  "text": "Cette entreprise cherche des jeunes.",
+  "voice": "henri"
+ },
+ "mon-avenir.s11": {
+  "text": "Avant de commencer, posez vos questions.",
+  "voice": "laurent"
+ },
+ "mon-avenir.s12": {
+  "text": "Ma formation dure trois ans.",
+  "voice": "malik"
+ },
+ "mon-avenir.un-ingenieur": {
+  "text": "un ingénieur",
+  "voice": "henri"
+ },
+ "mon-avenir.le-pilote": {
+  "text": "le pilote",
+  "voice": "lea"
+ },
+ "mon-avenir.le-regret": {
+  "text": "le regret",
+  "voice": "lea"
+ },
+ "mon-avenir.renoncer-a": {
+  "text": "renoncer à",
+  "voice": "malik"
+ },
+ "mon-avenir.un-entretien": {
+  "text": "un entretien",
+  "voice": "henri"
+ },
+ "mon-avenir.s13": {
+  "text": "J'aurais aimé devenir pilote.",
+  "voice": "lea"
+ },
+ "mon-avenir.s14": {
+  "text": "Elle aurait choisi un autre métier.",
+  "voice": "henri"
+ },
+ "mon-avenir.s15": {
+  "text": "Tu aurais dû préparer ton entretien.",
+  "voice": "laurent"
+ },
+ "mon-avenir.s16": {
+  "text": "Ils seraient venus plus tôt.",
+  "voice": "malik"
+ },
+ "mon-avenir.s17": {
+  "text": "Mon père a renoncé à ce travail.",
+  "voice": "lea"
+ },
+ "mon-avenir.s18": {
+  "text": "Je n'ai pas de regrets.",
+  "voice": "henri"
+ },
+ "mon-avenir.la-candidature": {
+  "text": "la candidature",
+  "voice": "malik"
+ },
+ "mon-avenir.refuser": {
+  "text": "refuser",
+  "voice": "henri"
+ },
+ "mon-avenir.accepter": {
+  "text": "accepter",
+  "voice": "laurent"
+ },
+ "mon-avenir.le-chomage": {
+  "text": "le chômage",
+  "voice": "henri"
+ },
+ "mon-avenir.le-patron": {
+  "text": "le patron",
+  "voice": "henri"
+ },
+ "mon-avenir.s19": {
+  "text": "Si j'avais su, je serais venu.",
+  "voice": "laurent"
+ },
+ "mon-avenir.s20": {
+  "text": "Si elle avait envoyé sa candidature, le patron aurait répondu.",
+  "voice": "lea"
+ },
+ "mon-avenir.s21": {
+  "text": "S'il avait refusé, j'aurais compris.",
+  "voice": "henri"
+ },
+ "mon-avenir.s22": {
+  "text": "Nous serions partis si tu avais téléphoné.",
+  "voice": "laurent"
+ },
+ "mon-avenir.s23": {
+  "text": "Le patron a accepté.",
+  "voice": "malik"
+ },
+ "mon-avenir.s24": {
+  "text": "Dans cette région, le chômage est élevé.",
+  "voice": "lea"
+ },
+ "mon-avenir.le-cv": {
+  "text": "le CV",
+  "voice": "laurent"
+ },
+ "mon-avenir.ci-joint": {
+  "text": "ci-joint",
+  "voice": "lea"
+ },
+ "mon-avenir.au-sujet-de": {
+  "text": "au sujet de",
+  "voice": "malik"
+ },
+ "mon-avenir.cordialement": {
+  "text": "cordialement",
+  "voice": "laurent"
+ },
+ "mon-avenir.une-experience": {
+  "text": "une expérience",
+  "voice": "lea"
+ },
+ "mon-avenir.s25": {
+  "text": "Je vous écris au sujet de votre annonce.",
+  "voice": "henri"
+ },
+ "mon-avenir.s26": {
+  "text": "Veuillez trouver ci-joint mon CV.",
+  "voice": "laurent"
+ },
+ "mon-avenir.s27": {
+  "text": "Je souhaiterais faire un stage chez vous.",
+  "voice": "malik"
+ },
+ "mon-avenir.s28": {
+  "text": "J'ai déjà un peu d'expérience.",
+  "voice": "lea"
+ },
+ "mon-avenir.s29": {
+  "text": "Pourriez-vous me répondre avant vendredi ?",
+  "voice": "henri"
+ },
+ "mon-avenir.s30": {
+  "text": "Je vous remercie d'avance.",
+  "voice": "malik"
+ },
+ "mon-avenir.le-compte-a-rebours": {
+  "text": "le compte à rebours",
+  "voice": "lea"
+ },
+ "mon-avenir.le-lancement": {
+  "text": "le lancement",
+  "voice": "laurent"
+ },
+ "mon-avenir.le-satellite": {
+  "text": "le satellite",
+  "voice": "lea"
+ },
+ "mon-avenir.la-jungle": {
+  "text": "la jungle",
+  "voice": "lea"
+ },
+ "mon-avenir.la-base": {
+  "text": "la base",
+  "voice": "lea"
+ },
+ "mon-avenir.decoller": {
+  "text": "décoller",
+  "voice": "malik"
+ },
+ "mon-avenir.le-singe": {
+  "text": "le singe",
+  "voice": "malik"
+ },
+ "mon-avenir.applaudir": {
+  "text": "applaudir",
+  "voice": "henri"
+ },
+ "mon-avenir.le-moteur": {
+  "text": "le moteur",
+  "voice": "malik"
+ },
+ "mon-avenir.le-spectateur": {
+  "text": "le spectateur",
+  "voice": "henri"
+ },
+ "mon-avenir.dialog-1": {
+  "text": "Bonjour ! Je suis le patron. Asseyez-vous et souriez !",
+  "voice": "henri"
+ },
+ "mon-avenir.dialog-2": {
+  "text": "Bonjour, monsieur. Je vous ai écrit au sujet du stage.",
+  "voice": "lea"
+ },
+ "mon-avenir.dialog-3": {
+  "text": "Ah oui. Nous cherchons un jeune aimant les fusées. Et vous ?",
+  "voice": "henri"
+ },
+ "mon-avenir.dialog-4": {
+  "text": "Je les adore ! Après avoir passé le bac, j'aimerais travailler dans l'espace.",
+  "voice": "lea"
+ },
+ "mon-avenir.dialog-5": {
+  "text": "Très bien ! Et pourquoi êtes-vous en retard ?",
+  "voice": "henri"
+ },
+ "mon-avenir.dialog-6": {
+  "text": "Si le bus n'avait pas eu de panne, j'aurais été à l'heure.",
+  "voice": "lea"
+ },
+ "mon-avenir.dialog-7": {
+  "text": "Hum. Moi, j'aurais pris une fusée ! Quelles langues parlez-vous ?",
+  "voice": "henri"
+ },
+ "mon-avenir.dialog-8": {
+  "text": "L'allemand, l'anglais et le français.",
+  "voice": "lea"
+ },
+ "mon-avenir.dialog-9": {
+  "text": "Parfait ! Et quelle est votre plus grande compétence ?",
+  "voice": "henri"
+ },
+ "mon-avenir.dialog-10": {
+  "text": "Je reste calme, même avec un patron comme vous !",
+  "voice": "lea"
+ },
+ "mon-avenir.dialog-11": {
+  "text": "Ha ha ! Je vous aurais pris tout de suite ! Demain, tu réussiras.",
+  "voice": "henri"
+ },
+ "mon-avenir.story-1": {
+  "text": "Après avoir lu une annonce, Malik écrit une lettre très sérieuse.",
+  "voice": "henri"
+ },
+ "mon-avenir.story-2": {
+  "text": "Madame, Monsieur, je souhaiterais travailler dans votre cinéma.",
+  "voice": "malik"
+ },
+ "mon-avenir.story-3": {
+  "text": "Aimant les films, j'en regarde cinq par semaine.",
+  "voice": "malik"
+ },
+ "mon-avenir.story-4": {
+  "text": "Le lendemain, la patronne l'invite à un entretien.",
+  "voice": "henri"
+ },
+ "mon-avenir.story-5": {
+  "text": "Votre lettre est parfaite. Vous commencez ce soir !",
+  "voice": "laurent"
+ },
+ "mon-avenir.story-6": {
+  "text": "Elle lui donne un seau et lui montre les toilettes.",
+  "voice": "henri"
+ },
+ "mon-avenir.story-7": {
+  "text": "Si j'avais lu toute l'annonce, je serais resté au lit !",
+  "voice": "malik"
+ },
+ "mon-avenir.story-8": {
+  "text": "Mais après avoir nettoyé, il peut voir tous les films gratuitement.",
+  "voice": "henri"
+ },
+ "mon-avenir.listening-1": {
+  "text": "Quand j'étais petite, j'aurais aimé devenir danseuse.",
+  "voice": "laurent"
+ },
+ "mon-avenir.listening-2": {
+  "text": "Mais mes parents ont choisi une école d'ingénieurs pour moi.",
+  "voice": "laurent"
+ },
+ "mon-avenir.listening-3": {
+  "text": "Après avoir eu mon diplôme, j'ai envoyé soixante candidatures.",
+  "voice": "laurent"
+ },
+ "mon-avenir.listening-4": {
+  "text": "Toutes les entreprises ont refusé, sauf une.",
+  "voice": "laurent"
+ },
+ "mon-avenir.listening-5": {
+  "text": "Cette entreprise se trouve en Guyane et construit des fusées.",
+  "voice": "laurent"
+ },
+ "mon-avenir.listening-6": {
+  "text": "Si j'avais renoncé, je n'aurais jamais vu une fusée partir.",
+  "voice": "laurent"
+ },
+ "mon-avenir.listening-7": {
+  "text": "Et le samedi, je danse avec mes collègues !",
+  "voice": "laurent"
+ },
+ "mon-avenir.reading-1": {
+  "text": "En Guyane, la base de Kourou se trouve entre la jungle et la mer.",
+  "voice": "malik"
+ },
+ "mon-avenir.reading-2": {
+  "text": "Ce soir, une fusée doit mettre un satellite dans l'espace.",
+  "voice": "malik"
+ },
+ "mon-avenir.reading-3": {
+  "text": "Malik et Papi attendent le lancement avec des centaines de spectateurs.",
+  "voice": "malik"
+ },
+ "mon-avenir.reading-4": {
+  "text": "Le compte à rebours commence : dix, neuf, huit…",
+  "voice": "malik"
+ },
+ "mon-avenir.reading-5": {
+  "text": "Soudain, un singe saute sur la tête de Papi.",
+  "voice": "malik"
+ },
+ "mon-avenir.reading-6": {
+  "text": "Après avoir pris son chapeau, il disparaît dans les arbres.",
+  "voice": "malik"
+ },
+ "mon-avenir.reading-7": {
+  "text": "Les moteurs hurlent, la fusée décolle et tout le monde applaudit.",
+  "voice": "malik"
+ },
+ "mon-avenir.reading-8": {
+  "text": "Si je n'avais pas cherché mon chapeau, j'aurais vu la fusée !",
+  "voice": "henri"
+ },
+ "mon-avenir.tell-1": {
+  "text": "Après avoir passé le bac, je ferai un stage à Lyon.",
+  "voice": "lea"
+ },
+ "mon-avenir.tell-2": {
+  "text": "Étant curieuse, j'aimerais travailler pour un journal.",
+  "voice": "lea"
+ },
+ "mon-avenir.tell-3": {
+  "text": "Quand j'étais petite, j'aurais aimé devenir pilote.",
+  "voice": "lea"
+ },
+ "mon-avenir.tell-4": {
+  "text": "Mais si j'étais devenue pilote, j'aurais eu peur tous les jours !",
+  "voice": "lea"
+ },
+ "les-medias.la-video": {
+  "text": "la vidéo",
+  "voice": "laurent"
+ },
+ "les-medias.publier": {
+  "text": "publier",
+  "voice": "lea"
+ },
+ "les-medias.le-reseau-social": {
+  "text": "le réseau social",
+  "voice": "lea"
+ },
+ "les-medias.le-journaliste": {
+  "text": "le journaliste",
+  "voice": "henri"
+ },
+ "les-medias.un-abonne": {
+  "text": "un abonné",
+  "voice": "lea"
+ },
+ "les-medias.s01": {
+  "text": "Un journaliste publie cette photo.",
+  "voice": "henri"
+ },
+ "les-medias.s02": {
+  "text": "Cette photo est publiée par un journaliste.",
+  "voice": "laurent"
+ },
+ "les-medias.s03": {
+  "text": "Les vidéos sont regardées par des millions de jeunes.",
+  "voice": "malik"
+ },
+ "les-medias.s04": {
+  "text": "Ce journal est lu dans le monde entier.",
+  "voice": "lea"
+ },
+ "les-medias.s05": {
+  "text": "Elle a deux mille abonnés.",
+  "voice": "henri"
+ },
+ "les-medias.s06": {
+  "text": "Quels réseaux sociaux utilises-tu ?",
+  "voice": "laurent"
+ },
+ "les-medias.un-article": {
+  "text": "un article",
+  "voice": "henri"
+ },
+ "les-medias.supprimer": {
+  "text": "supprimer",
+  "voice": "laurent"
+ },
+ "les-medias.pirater": {
+  "text": "pirater",
+  "voice": "laurent"
+ },
+ "les-medias.le-compte": {
+  "text": "le compte",
+  "voice": "henri"
+ },
+ "les-medias.le-mot-de-passe": {
+  "text": "le mot de passe",
+  "voice": "lea"
+ },
+ "les-medias.s07": {
+  "text": "L'article a été publié hier.",
+  "voice": "malik"
+ },
+ "les-medias.s08": {
+  "text": "Mes photos ont été supprimées.",
+  "voice": "lea"
+ },
+ "les-medias.s09": {
+  "text": "Mon compte a été piraté.",
+  "voice": "henri"
+ },
+ "les-medias.s10": {
+  "text": "Choisis un nouveau mot de passe !",
+  "voice": "malik"
+ },
+ "les-medias.s11": {
+  "text": "La vidéo a été partagée mille fois.",
+  "voice": "lea"
+ },
+ "les-medias.s12": {
+  "text": "Cet article est trop long.",
+  "voice": "henri"
+ },
+ "les-medias.la-source": {
+  "text": "la source",
+  "voice": "lea"
+ },
+ "les-medias.le-commentaire": {
+  "text": "le commentaire",
+  "voice": "henri"
+ },
+ "les-medias.filmer": {
+  "text": "filmer",
+  "voice": "lea"
+ },
+ "les-medias.une-emission": {
+  "text": "une émission",
+  "voice": "malik"
+ },
+ "les-medias.influencer": {
+  "text": "influencer",
+  "voice": "lea"
+ },
+ "les-medias.s13": {
+  "text": "C'est Malik qui a filmé la scène.",
+  "voice": "laurent"
+ },
+ "les-medias.s14": {
+  "text": "Quelle est ta source ?",
+  "voice": "malik"
+ },
+ "les-medias.s15": {
+  "text": "C'est cette émission que je préfère.",
+  "voice": "lea"
+ },
+ "les-medias.s16": {
+  "text": "C'est moi qui ai écrit ce commentaire.",
+  "voice": "henri"
+ },
+ "les-medias.s17": {
+  "text": "C'est sur Internet que les jeunes s'informent.",
+  "voice": "laurent"
+ },
+ "les-medias.s18": {
+  "text": "Les images nous influencent.",
+  "voice": "malik"
+ },
+ "les-medias.se-demander": {
+  "text": "se demander",
+  "voice": "lea"
+ },
+ "les-medias.une-enquete": {
+  "text": "une enquête",
+  "voice": "henri"
+ },
+ "les-medias.le-lecteur": {
+  "text": "le lecteur",
+  "voice": "malik"
+ },
+ "les-medias.verifier": {
+  "text": "vérifier",
+  "voice": "henri"
+ },
+ "les-medias.faux": {
+  "text": "faux",
+  "voice": "henri"
+ },
+ "les-medias.s19": {
+  "text": "Elle demande ce que tu fais.",
+  "voice": "lea"
+ },
+ "les-medias.s20": {
+  "text": "Je ne sais pas ce qui se passe.",
+  "voice": "laurent"
+ },
+ "les-medias.s21": {
+  "text": "Il veut savoir ce que les lecteurs pensent.",
+  "voice": "malik"
+ },
+ "les-medias.s22": {
+  "text": "Je me demande si cette photo est fausse.",
+  "voice": "lea"
+ },
+ "les-medias.s23": {
+  "text": "Nous avons fait une enquête au collège.",
+  "voice": "henri"
+ },
+ "les-medias.s24": {
+  "text": "Vérifie toujours tes sources !",
+  "voice": "laurent"
+ },
+ "les-medias.la-plupart": {
+  "text": "la plupart",
+  "voice": "malik"
+ },
+ "les-medias.un-adolescent": {
+  "text": "un adolescent",
+  "voice": "malik"
+ },
+ "les-medias.la-publicite": {
+  "text": "la publicité",
+  "voice": "lea"
+ },
+ "les-medias.la-liberte": {
+  "text": "la liberté",
+  "voice": "laurent"
+ },
+ "les-medias.le-debat": {
+  "text": "le débat",
+  "voice": "malik"
+ },
+ "les-medias.s25": {
+  "text": "Chacun a son avis.",
+  "voice": "malik"
+ },
+ "les-medias.s26": {
+  "text": "Certains lisent, d'autres écoutent.",
+  "voice": "lea"
+ },
+ "les-medias.s27": {
+  "text": "Plusieurs adolescents ont participé au débat.",
+  "voice": "henri"
+ },
+ "les-medias.s28": {
+  "text": "Aucune publicité n'est gratuite.",
+  "voice": "laurent"
+ },
+ "les-medias.s29": {
+  "text": "La plupart des jeunes connaissent le danger.",
+  "voice": "malik"
+ },
+ "les-medias.s30": {
+  "text": "La liberté est importante pour chacun.",
+  "voice": "henri"
+ },
+ "les-medias.le-tuyau": {
+  "text": "le tuyau",
+  "voice": "malik"
+ },
+ "les-medias.un-architecte": {
+  "text": "un architecte",
+  "voice": "henri"
+ },
+ "les-medias.la-facade": {
+  "text": "la façade",
+  "voice": "malik"
+ },
+ "les-medias.une-exposition": {
+  "text": "une exposition",
+  "voice": "lea"
+ },
+ "les-medias.la-bibliotheque": {
+  "text": "la bibliothèque",
+  "voice": "lea"
+ },
+ "les-medias.le-tableau": {
+  "text": "le tableau",
+  "voice": "henri"
+ },
+ "les-medias.le-peintre": {
+  "text": "le peintre",
+  "voice": "lea"
+ },
+ "les-medias.moderne": {
+  "text": "moderne",
+  "voice": "malik"
+ },
+ "les-medias.bleu": {
+  "text": "bleu",
+  "voice": "henri"
+ },
+ "les-medias.choque": {
+  "text": "choqué",
+  "voice": "laurent"
+ },
+ "les-medias.dialog-1": {
+  "text": "Regarde ! Ma vidéo a été partagée trois mille fois !",
+  "voice": "malik"
+ },
+ "les-medias.dialog-2": {
+  "text": "C'est toi qui as filmé ça ?",
+  "voice": "lea"
+ },
+ "les-medias.dialog-3": {
+  "text": "Oui, c'est mon chat Minou dans l'escalier roulant.",
+  "voice": "malik"
+ },
+ "les-medias.dialog-4": {
+  "text": "Et tu as lu ce que les gens écrivent ?",
+  "voice": "lea"
+ },
+ "les-medias.dialog-5": {
+  "text": "Certains adorent, d'autres disent que la vidéo est fausse.",
+  "voice": "malik"
+ },
+ "les-medias.dialog-6": {
+  "text": "Chacun a son avis. Mais vérifie ton mot de passe !",
+  "voice": "lea"
+ },
+ "les-medias.dialog-7": {
+  "text": "Pourquoi ? C'est « Minou ». Personne ne le sait !",
+  "voice": "malik"
+ },
+ "les-medias.dialog-8": {
+  "text": "Trois mille personnes connaissent le nom de ton chat !",
+  "voice": "lea"
+ },
+ "les-medias.dialog-9": {
+  "text": "Oh non ! Attends… mon compte a été piraté !",
+  "voice": "malik"
+ },
+ "les-medias.dialog-10": {
+  "text": "Qu'est-ce qui a été publié ?",
+  "voice": "lea"
+ },
+ "les-medias.dialog-11": {
+  "text": "Cent photos d'un chien ! Minou ne me parlera plus jamais.",
+  "voice": "malik"
+ },
+ "les-medias.story-1": {
+  "text": "Un matin, une photo est publiée sur le site du collège.",
+  "voice": "henri"
+ },
+ "les-medias.story-2": {
+  "text": "On y voit un crocodile dans la piscine.",
+  "voice": "henri"
+ },
+ "les-medias.story-3": {
+  "text": "La photo est partagée par tout le monde.",
+  "voice": "henri"
+ },
+ "les-medias.story-4": {
+  "text": "Certains ont peur, d'autres cherchent leur maillot de bain.",
+  "voice": "henri"
+ },
+ "les-medias.story-5": {
+  "text": "Je me demande ce qui se passe ici.",
+  "voice": "laurent"
+ },
+ "les-medias.story-6": {
+  "text": "Madame Laurent va à la piscine et vérifie la source.",
+  "voice": "henri"
+ },
+ "les-medias.story-7": {
+  "text": "Le crocodile est en plastique. Il a été oublié par un petit garçon.",
+  "voice": "henri"
+ },
+ "les-medias.story-8": {
+  "text": "Le soir, c'est une photo de madame Laurent sur le crocodile qui est partagée !",
+  "voice": "henri"
+ },
+ "les-medias.listening-1": {
+  "text": "Bonjour à tous ! Nous avons fait une enquête sur les médias.",
+  "voice": "lea"
+ },
+ "les-medias.listening-2": {
+  "text": "Deux cents élèves ont été interrogés.",
+  "voice": "lea"
+ },
+ "les-medias.listening-3": {
+  "text": "La plupart utilisent leur téléphone plus de deux heures par jour.",
+  "voice": "lea"
+ },
+ "les-medias.listening-4": {
+  "text": "Ce sont les vidéos qui sont regardées le plus souvent.",
+  "voice": "lea"
+ },
+ "les-medias.listening-5": {
+  "text": "Plusieurs élèves disent qu'ils lisent encore un journal.",
+  "voice": "lea"
+ },
+ "les-medias.listening-6": {
+  "text": "Aucun ne vérifie toujours les sources.",
+  "voice": "lea"
+ },
+ "les-medias.listening-7": {
+  "text": "Vendredi, un journaliste nous expliquera comment on fait.",
+  "voice": "lea"
+ },
+ "les-medias.reading-1": {
+  "text": "Le centre Pompidou a été construit dans les années soixante-dix.",
+  "voice": "henri"
+ },
+ "les-medias.reading-2": {
+  "text": "Les architectes ont mis les tuyaux sur la façade, et non à l'intérieur.",
+  "voice": "henri"
+ },
+ "les-medias.reading-3": {
+  "text": "Les bleus sont pour l'air, les verts pour l'eau.",
+  "voice": "henri"
+ },
+ "les-medias.reading-4": {
+  "text": "Au début, beaucoup de Parisiens étaient choqués.",
+  "voice": "henri"
+ },
+ "les-medias.reading-5": {
+  "text": "Certains trouvaient que ce musée moderne ressemblait à une usine.",
+  "voice": "henri"
+ },
+ "les-medias.reading-6": {
+  "text": "Mais les expositions et la bibliothèque ont été visitées par des millions de gens.",
+  "voice": "henri"
+ },
+ "les-medias.reading-7": {
+  "text": "Devant un tableau bleu, Malik demande à Léa ce que le peintre a voulu dire.",
+  "voice": "henri"
+ },
+ "les-medias.reading-8": {
+  "text": "Rien. Tu es devant une porte, Malik !",
+  "voice": "lea"
+ },
+ "les-medias.tell-1": {
+  "text": "C'est mon téléphone que j'utilise le plus.",
+  "voice": "malik"
+ },
+ "les-medias.tell-2": {
+  "text": "Dans ma classe, certains lisent le journal, d'autres regardent des vidéos.",
+  "voice": "malik"
+ },
+ "les-medias.tell-3": {
+  "text": "Je vérifie les photos avant de les partager.",
+  "voice": "malik"
+ },
+ "les-medias.tell-4": {
+  "text": "Je me demande ce que mes parents faisaient sans Internet !",
+  "voice": "malik"
+ },
+ "la-francophonie.une-raison": {
+  "text": "une raison",
+  "voice": "lea"
+ },
+ "la-francophonie.la-culture": {
+  "text": "la culture",
+  "voice": "henri"
+ },
+ "la-francophonie.le-volcan": {
+  "text": "le volcan",
+  "voice": "laurent"
+ },
+ "la-francophonie.le-randonneur": {
+  "text": "le randonneur",
+  "voice": "henri"
+ },
+ "la-francophonie.le-sentier": {
+  "text": "le sentier",
+  "voice": "henri"
+ },
+ "la-francophonie.s01": {
+  "text": "C'est l'amie avec qui je voyage.",
+  "voice": "henri"
+ },
+ "la-francophonie.s02": {
+  "text": "Voici le bateau avec lequel nous voyageons.",
+  "voice": "laurent"
+ },
+ "la-francophonie.s03": {
+  "text": "C'est la raison pour laquelle je suis là.",
+  "voice": "malik"
+ },
+ "la-francophonie.s04": {
+  "text": "Le sentier sur lequel nous marchons est étroit.",
+  "voice": "lea"
+ },
+ "la-francophonie.s05": {
+  "text": "Ce volcan est encore dangereux.",
+  "voice": "henri"
+ },
+ "la-francophonie.s06": {
+  "text": "Les randonneurs s'intéressent à la culture de l'île.",
+  "voice": "laurent"
+ },
+ "la-francophonie.douter": {
+  "text": "douter",
+  "voice": "laurent"
+ },
+ "la-francophonie.etonner": {
+  "text": "étonner",
+  "voice": "laurent"
+ },
+ "la-francophonie.fier": {
+  "text": "fier",
+  "voice": "malik"
+ },
+ "la-francophonie.decu": {
+  "text": "déçu",
+  "voice": "laurent"
+ },
+ "la-francophonie.le-prejuge": {
+  "text": "le préjugé",
+  "voice": "malik"
+ },
+ "la-francophonie.s07": {
+  "text": "Je pense qu'il est là.",
+  "voice": "malik"
+ },
+ "la-francophonie.s08": {
+  "text": "Je ne pense pas qu'il soit là.",
+  "voice": "lea"
+ },
+ "la-francophonie.s09": {
+  "text": "Elle est fière que tu fasses ce voyage.",
+  "voice": "henri"
+ },
+ "la-francophonie.s10": {
+  "text": "Je doute que ce préjugé soit vrai.",
+  "voice": "malik"
+ },
+ "la-francophonie.s11": {
+  "text": "Ça m'étonne que vous ayez froid.",
+  "voice": "lea"
+ },
+ "la-francophonie.s12": {
+  "text": "Nous sommes déçus par le film.",
+  "voice": "henri"
+ },
+ "la-francophonie.la-moitie": {
+  "text": "la moitié",
+  "voice": "laurent"
+ },
+ "la-francophonie.un-tiers": {
+  "text": "un tiers",
+  "voice": "lea"
+ },
+ "la-francophonie.un-quart": {
+  "text": "un quart",
+  "voice": "laurent"
+ },
+ "la-francophonie.la-population": {
+  "text": "la population",
+  "voice": "laurent"
+ },
+ "la-francophonie.pour-cent": {
+  "text": "pour cent",
+  "voice": "laurent"
+ },
+ "la-francophonie.s13": {
+  "text": "La moitié de la classe vient en bus.",
+  "voice": "laurent"
+ },
+ "la-francophonie.s14": {
+  "text": "Un tiers des élèves apprennent le français.",
+  "voice": "malik"
+ },
+ "la-francophonie.s15": {
+  "text": "Trois quarts du fromage ont disparu.",
+  "voice": "lea"
+ },
+ "la-francophonie.s16": {
+  "text": "Vingt pour cent des touristes viennent d'Allemagne.",
+  "voice": "henri"
+ },
+ "la-francophonie.s17": {
+  "text": "La population de l'île est très jeune.",
+  "voice": "laurent"
+ },
+ "la-francophonie.s18": {
+  "text": "Il me faut un quart d'heure.",
+  "voice": "malik"
+ },
+ "la-francophonie.le-territoire": {
+  "text": "le territoire",
+  "voice": "laurent"
+ },
+ "la-francophonie.le-climat": {
+  "text": "le climat",
+  "voice": "henri"
+ },
+ "la-francophonie.un-accent": {
+  "text": "un accent",
+  "voice": "malik"
+ },
+ "la-francophonie.une-origine": {
+  "text": "une origine",
+  "voice": "malik"
+ },
+ "la-francophonie.tropical": {
+  "text": "tropical",
+  "voice": "malik"
+ },
+ "la-francophonie.s19": {
+  "text": "Bien que l'île soit petite, elle a un grand volcan.",
+  "voice": "lea"
+ },
+ "la-francophonie.s20": {
+  "text": "Bien qu'il pleuve, nous partons.",
+  "voice": "laurent"
+ },
+ "la-francophonie.s21": {
+  "text": "Attends jusqu'à ce que je revienne.",
+  "voice": "malik"
+ },
+ "la-francophonie.s22": {
+  "text": "Ici, le climat est tropical.",
+  "voice": "lea"
+ },
+ "la-francophonie.s23": {
+  "text": "Bien que j'aie un accent, tout le monde me comprend.",
+  "voice": "henri"
+ },
+ "la-francophonie.s24": {
+  "text": "Nos voisins sont d'origine italienne.",
+  "voice": "laurent"
+ },
+ "la-francophonie.le-francais": {
+  "text": "le Français",
+  "voice": "laurent"
+ },
+ "la-francophonie.le-belge": {
+  "text": "le Belge",
+  "voice": "laurent"
+ },
+ "la-francophonie.le-quebecois": {
+  "text": "le Québécois",
+  "voice": "henri"
+ },
+ "la-francophonie.le-creole": {
+  "text": "le créole",
+  "voice": "malik"
+ },
+ "la-francophonie.francophone": {
+  "text": "francophone",
+  "voice": "laurent"
+ },
+ "la-francophonie.s25": {
+  "text": "Les Français parlent français.",
+  "voice": "malik"
+ },
+ "la-francophonie.s26": {
+  "text": "Ce Belge parle trois langues.",
+  "voice": "lea"
+ },
+ "la-francophonie.s27": {
+  "text": "Une Québécoise nous a guidés.",
+  "voice": "henri"
+ },
+ "la-francophonie.s28": {
+  "text": "Le Sénégal est un pays francophone.",
+  "voice": "laurent"
+ },
+ "la-francophonie.s29": {
+  "text": "À La Réunion, on parle aussi créole.",
+  "voice": "malik"
+ },
+ "la-francophonie.s30": {
+  "text": "Il est suisse, mais il habite à Dakar.",
+  "voice": "henri"
+ },
+ "la-francophonie.la-lave": {
+  "text": "la lave",
+  "voice": "henri"
+ },
+ "la-francophonie.le-cratere": {
+  "text": "le cratère",
+  "voice": "henri"
+ },
+ "la-francophonie.une-eruption": {
+  "text": "une éruption",
+  "voice": "lea"
+ },
+ "la-francophonie.la-cendre": {
+  "text": "la cendre",
+  "voice": "lea"
+ },
+ "la-francophonie.actif": {
+  "text": "actif",
+  "voice": "lea"
+ },
+ "la-francophonie.la-vanille": {
+  "text": "la vanille",
+  "voice": "laurent"
+ },
+ "la-francophonie.la-canne-a-sucre": {
+  "text": "la canne à sucre",
+  "voice": "henri"
+ },
+ "la-francophonie.le-parfum": {
+  "text": "le parfum",
+  "voice": "laurent"
+ },
+ "la-francophonie.la-randonnee": {
+  "text": "la randonnée",
+  "voice": "henri"
+ },
+ "la-francophonie.la-poele": {
+  "text": "la poêle",
+  "voice": "laurent"
+ },
+ "la-francophonie.dialog-1": {
+  "text": "Voilà le sentier qui monte au volcan. Ça va ?",
+  "voice": "lea"
+ },
+ "la-francophonie.dialog-2": {
+  "text": "Oui, bien qu'il soit cinq heures du matin !",
+  "voice": "malik"
+ },
+ "la-francophonie.dialog-3": {
+  "text": "Le monsieur avec qui j'ai parlé est né ici. Il nous guide.",
+  "voice": "lea"
+ },
+ "la-francophonie.dialog-4": {
+  "text": "Super ! Il parle aussi créole ?",
+  "voice": "malik"
+ },
+ "la-francophonie.dialog-5": {
+  "text": "Oui, et français, bien sûr. La moitié de sa famille vit à Paris.",
+  "voice": "lea"
+ },
+ "la-francophonie.dialog-6": {
+  "text": "J'ai peur que le volcan fasse du bruit !",
+  "voice": "malik"
+ },
+ "la-francophonie.dialog-7": {
+  "text": "Ce n'est pas le volcan, c'est Papi. Il ronfle encore dans la voiture.",
+  "voice": "lea"
+ },
+ "la-francophonie.dialog-8": {
+  "text": "Je doute qu'il soit prêt avant midi.",
+  "voice": "malik"
+ },
+ "la-francophonie.dialog-9": {
+  "text": "Alors on part sans lui. Tu as le sac dans lequel j'ai mis l'eau ?",
+  "voice": "lea"
+ },
+ "la-francophonie.dialog-10": {
+  "text": "Non, c'est le sac sur lequel Papi dort !",
+  "voice": "malik"
+ },
+ "la-francophonie.dialog-11": {
+  "text": "Bon. Attendons jusqu'à ce qu'il ait faim. Ça ira vite !",
+  "voice": "lea"
+ },
+ "la-francophonie.story-1": {
+  "text": "À La Réunion, Malik rencontre une Québécoise et un Belge.",
+  "voice": "henri"
+ },
+ "la-francophonie.story-2": {
+  "text": "On mange ensemble demain ? Je vous invite à dîner !",
+  "voice": "laurent"
+ },
+ "la-francophonie.story-3": {
+  "text": "Super ! J'apporterai le dessert.",
+  "voice": "malik"
+ },
+ "la-francophonie.story-4": {
+  "text": "Le lendemain, il arrive à huit heures du soir, avec un énorme gâteau.",
+  "voice": "henri"
+ },
+ "la-francophonie.story-5": {
+  "text": "La table est vide, et la moitié de l'hôtel dort déjà.",
+  "voice": "henri"
+ },
+ "la-francophonie.story-6": {
+  "text": "Malik ! Chez nous, on dîne à midi. Nous t'avons attendu jusqu'à trois heures !",
+  "voice": "laurent"
+ },
+ "la-francophonie.story-7": {
+  "text": "En Belgique aussi. Le soir, nous soupons.",
+  "voice": "henri"
+ },
+ "la-francophonie.story-8": {
+  "text": "Je suis content que le mot « gâteau » soit le même partout !",
+  "voice": "malik"
+ },
+ "la-francophonie.listening-1": {
+  "text": "La Réunion est une île française à l'est de Madagascar.",
+  "voice": "laurent"
+ },
+ "la-francophonie.listening-2": {
+  "text": "Bien qu'elle soit à neuf mille kilomètres de Paris, on y paie en euros.",
+  "voice": "laurent"
+ },
+ "la-francophonie.listening-3": {
+  "text": "Autrefois, des esclaves y travaillaient dans les champs de canne à sucre.",
+  "voice": "laurent"
+ },
+ "la-francophonie.listening-4": {
+  "text": "L'esclavage a été aboli en mille huit cent quarante-huit.",
+  "voice": "laurent"
+ },
+ "la-francophonie.listening-5": {
+  "text": "Les habitants ont des origines très différentes, et ils en sont fiers.",
+  "voice": "laurent"
+ },
+ "la-francophonie.listening-6": {
+  "text": "Plus de quarante pour cent de l'île sont protégés.",
+  "voice": "laurent"
+ },
+ "la-francophonie.listening-7": {
+  "text": "Le volcan, lui, attire des touristes du monde entier.",
+  "voice": "laurent"
+ },
+ "la-francophonie.reading-1": {
+  "text": "Avant le lever du soleil, Léa et Papi commencent leur randonnée.",
+  "voice": "henri"
+ },
+ "la-francophonie.reading-2": {
+  "text": "En bas, ils ont vu des champs de canne à sucre et senti le parfum de la vanille.",
+  "voice": "henri"
+ },
+ "la-francophonie.reading-3": {
+  "text": "En haut, il n'y a que de la cendre et de la lave noire.",
+  "voice": "henri"
+ },
+ "la-francophonie.reading-4": {
+  "text": "Ce volcan est très actif, et les éruptions sont fréquentes.",
+  "voice": "henri"
+ },
+ "la-francophonie.reading-5": {
+  "text": "Devant le cratère, Papi sort une poêle et deux œufs de son sac.",
+  "voice": "henri"
+ },
+ "la-francophonie.reading-6": {
+  "text": "Je vais faire mon petit-déjeuner sur la lave !",
+  "voice": "henri"
+ },
+ "la-francophonie.reading-7": {
+  "text": "Bien que le volcan soit actif, cette lave est froide depuis des années.",
+  "voice": "lea"
+ },
+ "la-francophonie.reading-8": {
+  "text": "Alors attendons jusqu'à ce que le soleil fasse son travail !",
+  "voice": "henri"
+ },
+ "la-francophonie.tell-1": {
+  "text": "Bien que La Réunion soit loin de Paris, c'est une île française.",
+  "voice": "lea"
+ },
+ "la-francophonie.tell-2": {
+  "text": "Presque la moitié de l'île est protégée.",
+  "voice": "lea"
+ },
+ "la-francophonie.tell-3": {
+  "text": "Ça m'étonne que les gens n'aient pas peur du volcan.",
+  "voice": "lea"
+ },
+ "la-francophonie.tell-4": {
+  "text": "C'est une île sur laquelle j'aimerais vivre.",
+  "voice": "lea"
+ },
  "exam-1.listening-1": {
   "text": "Salut, c'est Léa ! Samedi, je vais faire une fête.",
   "voice": "lea"
