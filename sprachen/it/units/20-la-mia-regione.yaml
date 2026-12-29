@@ -1,0 +1,360 @@
+id: la-mia-regione
+title: "Meine Region"
+subtitle: "Orte zeigen, von Bräuchen erzählen und Müll trennen"
+stage: 2
+schoolOnly: true
+picture:
+  it: "Il Palio di Siena"
+  de: "Der Palio von Siena"
+  about: "Zweimal im Jahr, am 2. Juli und am 16. August, wird der Hauptplatz von Siena zur Pferderennbahn. Zehn der 17 Stadtviertel treten gegeneinander an, jedes mit eigener Fahne. Das Rennen geht über drei Runden und ist nach gut einer Minute vorbei."
+lessons:
+  - rule:
+      id: nicht-mehr
+      title: "Nicht mehr, niemand: non … più, non … nessuno"
+      text:
+        - "„Nicht mehr“ besteht aus zwei Wörtern: *non* vor dem Verb und *più* dahinter. *Non piove più* heißt „es regnet nicht mehr“."
+        - "Genauso geht „niemand“: *Non vedo nessuno.*"
+      examples:
+        - { it: "Non abito più a Siena.", de: "Ich wohne nicht mehr in Siena." }
+        - { it: "Non c'è nessuno.", de: "Es ist niemand da." }
+        - { it: "Non ho visto nessuno.", de: "Ich habe niemanden gesehen." }
+      note: "Steht *nessuno* ganz vorn, fällt *non* weg: *Nessuno lo sa.*"
+    discover:
+      sentences: [ s02, s03 ]
+      q: "„Nessuno“ heißt „niemand“. Wann fehlt das „non“?"
+      options:
+        - "Wenn „nessuno“ am Satzanfang steht"
+        - "Wenn man nach einem Ort fragt"
+        - "Wenn viele Leute da sind"
+    words:
+      - { id: nessuno, it: "nessuno", de: "niemand" }
+      - { id: la-regione, it: "la regione", de: "die Region" }
+      - { id: il-capoluogo, it: "il capoluogo", de: "die Hauptstadt der Region" }
+      - { id: il-nord, it: "il nord", de: "der Norden" }
+      - { id: il-sud, it: "il sud", de: "der Süden" }
+    sentences:
+      - { id: s01, it: "Non abitiamo più al nord.", de: "Wir wohnen nicht mehr im Norden.", alt: [ "Al nord non abitiamo più." ], gap: [ "più", "niente", "nessuno" ], why: "„Nicht mehr“ heißt *non … più*.", rule: nicht-mehr }
+      - { id: s02, it: "Non c'è nessuno in piazza.", de: "Auf dem Platz ist niemand.", alt: [ "In piazza non c'è nessuno." ], gap: [ "nessuno", "niente", "mai" ], why: "Es geht um Menschen, also *nessuno*.", rule: nicht-mehr }
+      - { id: s03, it: "Nessuno conosce questo paese.", de: "Niemand kennt dieses Dorf.", alt: [ "Questo paese non lo conosce nessuno." ], gap: [ "Nessuno", "Niente", "Mai" ], why: "„Niemand“ heißt *nessuno*.", rule: nicht-mehr }
+      - { id: s04, it: "Il capoluogo della Toscana è Firenze.", de: "Die Hauptstadt der Toskana ist Florenz.", alt: [ "Firenze è il capoluogo della Toscana." ] }
+      - { id: s05, it: "Nella nostra regione non nevica più.", de: "In unserer Region schneit es nicht mehr.", alt: [ "Non nevica più nella nostra regione." ] }
+      - { id: s06, it: "Al sud fa molto caldo.", de: "Im Süden ist es sehr warm.", alt: [ "Fa molto caldo al sud." ] }
+  - rule:
+      id: sein-ihr
+      title: "Sein und ihr: suo, loro"
+      text:
+        - "Italienisch unterscheidet nicht zwischen „sein“ und „ihr“. *Il suo cavallo* heißt beides, denn *suo* richtet sich nach der Sache."
+        - "Gehört etwas mehreren Leuten, steht *loro*. Es ändert sich nie und behält immer den Artikel: *il loro cavallo*."
+      examples:
+        - { it: "la sua bandiera", de: "seine Fahne, ihre Fahne" }
+        - { it: "sua madre", de: "seine Mutter, ihre Mutter" }
+        - { it: "la loro madre", de: "ihre Mutter (von mehreren)" }
+      note: "Bei einem einzelnen Familienmitglied steht *suo* ohne Artikel, *loro* aber mit."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Carla ist eine Frau, Paolo ein Mann. Wonach richten sich „suo“ und „sua“?"
+      options:
+        - "Nach der Sache, die jemandem gehört"
+        - "Nach der Person, der sie gehört"
+        - "Nach der Farbe"
+    words:
+      - { id: la-bandiera, it: "la bandiera", de: "die Fahne" }
+      - { id: il-costume, it: "il costume", de: "das Kostüm" }
+      - { id: labitante, it: "l'abitante", de: "der Einwohner" }
+      - { id: la-corsa, it: "la corsa", de: "das Rennen" }
+      - { id: lusanza, it: "l'usanza", de: "der Brauch" }
+    sentences:
+      - { id: s07, it: "Carla porta il suo costume rosso.", de: "Carla trägt ihr rotes Kostüm.", gap: [ "suo", "sua", "suoi" ], why: "*Costume* ist männlich, also *suo*, auch bei Carla.", rule: sein-ihr }
+      - { id: s08, it: "Paolo cerca la sua bandiera.", de: "Paolo sucht seine Fahne.", gap: [ "sua", "suo", "sue" ], why: "*Bandiera* ist weiblich, also *sua*, auch bei Paolo.", rule: sein-ihr }
+      - { id: s09, it: "Gli abitanti amano la loro città.", de: "Die Einwohner lieben ihre Stadt.", gap: [ "loro", "suo", "sue" ], why: "Es sind mehrere Leute, also *loro*.", rule: sein-ihr }
+      - { id: s10, it: "Ogni paese ha le sue usanze.", de: "Jedes Dorf hat seine Bräuche.", gap: [ "sue", "suoi", "sua" ], why: "*Usanze* ist weiblich und Mehrzahl, also *sue*.", rule: sein-ihr }
+      - { id: s11, it: "Suo nonno ha vinto la corsa.", de: "Sein Großvater hat das Rennen gewonnen.", alt: [ "La corsa l'ha vinta suo nonno." ] }
+      - { id: s12, it: "Marta e Luca hanno perso la loro bandiera.", de: "Marta und Luca haben ihre Fahne verloren." }
+  - rule:
+      id: ortsadverbien
+      title: "Hier, dort, überall: qui, lì, dappertutto"
+      text:
+        - "*Qui* und *qua* heißen „hier“, *lì* und *là* heißen „dort“ oder „dorthin“."
+        - "Mit *su* und *giù* zeigst du genauer: *lassù* ist „dort oben“, *laggiù* ist „dort unten“ oder „dort hinten“."
+      examples:
+        - { it: "Vieni qui!", de: "Komm her!" }
+        - { it: "Il castello è lassù.", de: "Die Burg ist dort oben." }
+        - { it: "C'è carta dappertutto.", de: "Überall liegt Papier." }
+      note: "*Qui* und *qua* haben keinen Akzent, *lì* und *là* schon."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Welches Wort zeigt nach oben?"
+      options:
+        - "„lassù“"
+        - "„laggiù“"
+        - "Beide"
+    words:
+      - { id: laggiu, it: "laggiù", de: "dort hinten, dort unten" }
+      - { id: lassu, it: "lassù", de: "dort oben" }
+      - { id: dappertutto, it: "dappertutto", de: "überall" }
+      - { id: il-bidone, it: "il bidone", de: "die Tonne" }
+      - { id: i-rifiuti, it: "i rifiuti", de: "der Müll" }
+    sentences:
+      - { id: s13, it: "Il bidone giallo è laggiù.", de: "Die gelbe Tonne steht dort hinten.", alt: [ "Laggiù c'è il bidone giallo." ], gap: [ "laggiù", "lassù", "sopra" ], why: "„Dort hinten“ heißt *laggiù*.", rule: ortsadverbien }
+      - { id: s14, it: "Lassù c'è un vecchio castello.", de: "Dort oben steht eine alte Burg.", alt: [ "C'è un vecchio castello lassù." ], gap: [ "Lassù", "Laggiù", "Dentro" ], why: "„Dort oben“ enthält *su*, also *lassù*.", rule: ortsadverbien }
+      - { id: s15, it: "Ci sono rifiuti dappertutto.", de: "Überall liegt Müll.", alt: [ "Dappertutto ci sono rifiuti." ], gap: [ "dappertutto", "sempre", "tutti" ], why: "„Überall“ heißt *dappertutto*.", rule: ortsadverbien }
+      - { id: s16, it: "Qui la gente è gentile.", de: "Hier sind die Leute freundlich.", alt: [ "La gente qui è gentile.", "Qua la gente è gentile." ], gap: [ "Qui", "Chi", "Quel" ], why: "„Hier“ heißt *qui*. *Chi* heißt „wer“.", rule: ortsadverbien }
+      - { id: s17, it: "Dove metto questi rifiuti?", de: "Wohin tue ich diesen Müll?", alt: [ "Questi rifiuti dove li metto?" ] }
+      - { id: s18, it: "Siamo andati là a piedi.", de: "Wir sind zu Fuß dorthin gegangen.", alt: [ "Siamo andati lì a piedi.", "Siamo andate là a piedi.", "Siamo andate lì a piedi." ] }
+  - rule:
+      id: uscire
+      title: "Ausgehen: esco, usciamo"
+      text:
+        - "*Uscire* heißt „hinausgehen“ oder „ausgehen“. Vorn steht meist ein e: *esco, esci, esce, escono*."
+        - "Nur bei „wir“ und „ihr“ bleibt das u: *usciamo, uscite*."
+      examples:
+        - { it: "Esco alle otto.", de: "Ich gehe um acht aus dem Haus." }
+        - { it: "Stasera usciamo.", de: "Heute Abend gehen wir aus." }
+        - { it: "I bambini escono da scuola.", de: "Die Kinder kommen aus der Schule." }
+      note: "Genauso geht *riuscire*, „es schaffen“: *Non riesco a dormire*, „ich kann nicht schlafen“."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "„Esco“ und „uscite“ gehören zum selben Verb. Was wechselt?"
+      options:
+        - "Der erste Buchstabe"
+        - "Das s in der Mitte"
+        - "Gar nichts"
+    words:
+      - { id: la-processione, it: "la processione", de: "die Prozession" }
+      - { id: il-natale, it: "il Natale", de: "Weihnachten" }
+      - { id: la-pasqua, it: "la Pasqua", de: "Ostern" }
+      - { id: la-maschera, it: "la maschera", de: "die Maske" }
+      - { id: la-banda, it: "la banda", de: "die Blaskapelle" }
+    sentences:
+      - { id: s19, it: "Stasera esco con mio cugino.", de: "Heute Abend gehe ich mit meinem Cousin aus.", alt: [ "Esco stasera con mio cugino.", "Esco con mio cugino stasera." ], gap: [ "esco", "esce", "uscite" ], why: "„Ich gehe aus“ heißt *esco*.", rule: uscire }
+      - { id: s20, it: "A che ora uscite da scuola?", de: "Um wie viel Uhr kommt ihr aus der Schule?", alt: [ "Quando uscite da scuola?" ], gap: [ "uscite", "esci", "escono" ], why: "Bei „ihr“ bleibt das u, also *uscite*.", rule: uscire }
+      - { id: s21, it: "La processione esce dalla chiesa.", de: "Die Prozession kommt aus der Kirche.", gap: [ "esce", "esco", "usciamo" ], why: "*La processione* ist eine Sache, also *esce*.", rule: uscire }
+      - { id: s22, it: "A carnevale i bambini escono con le maschere.", de: "Im Karneval gehen die Kinder mit Masken hinaus.", alt: [ "I bambini escono con le maschere a carnevale." ], gap: [ "escono", "esce", "uscite" ], why: "*I bambini* ist Mehrzahl, also *escono*.", rule: uscire }
+      - { id: s23, it: "A Natale stiamo tutti a casa.", de: "Zu Weihnachten bleiben wir alle zu Hause.", alt: [ "A Natale restiamo tutti a casa.", "A Natale stiamo tutte a casa." ] }
+      - { id: s24, it: "A Pasqua la banda suona in piazza.", de: "Zu Ostern spielt die Blaskapelle auf dem Platz.", alt: [ "La banda suona in piazza a Pasqua." ] }
+  - rule:
+      id: imperativ-ihr
+      title: "Kommt! Macht mit! Aufforderung an mehrere"
+      text:
+        - "Sprichst du zu mehreren, nimmst du einfach die Ihr-Form: *Venite! Prendete! Guardate!*"
+        - "Mit der Wir-Form schlägst du etwas Gemeinsames vor: *Andiamo!* Verneint kommt nur *non* davor: *Non correte!*"
+      examples:
+        - { it: "Ascoltate bene!", de: "Hört gut zu!" }
+        - { it: "Non buttate la carta per terra!", de: "Werft das Papier nicht auf den Boden!" }
+        - { it: "Cominciamo!", de: "Fangen wir an!" }
+      note: "Kleine Wörter wie *lo* oder *vi* hängst du hinten an: *Prendetelo!* heißt „Nehmt ihn!“"
+    discover:
+      sentences: [ s25, s26 ]
+      q: "An wen richten sich diese Aufforderungen?"
+      options:
+        - "An mehrere Personen"
+        - "An eine einzelne Person"
+        - "An einen Hund"
+    words:
+      - { id: buttare, it: "buttare", de: "wegwerfen" }
+      - { id: riciclare, it: "riciclare", de: "recyceln" }
+      - { id: la-plastica, it: "la plastica", de: "das Plastik" }
+      - { id: il-vetro, it: "il vetro", de: "das Glas" }
+      - { id: separare, it: "separare", de: "trennen" }
+    sentences:
+      - { id: s25, it: "Separate la carta dalla plastica!", de: "Trennt das Papier vom Plastik!", gap: [ "Separate", "Separa", "Separare" ], why: "Du sprichst zu mehreren, also *separate*.", rule: imperativ-ihr }
+      - { id: s26, it: "Non buttate il vetro qui!", de: "Werft das Glas nicht hier weg!", alt: [ "Non buttate qui il vetro!" ], gap: [ "buttate", "butta", "buttare" ], why: "Du sprichst zu mehreren, also *buttate*.", rule: imperativ-ihr }
+      - { id: s27, it: "Puliamo insieme la spiaggia!", de: "Machen wir zusammen den Strand sauber!", alt: [ "Puliamo la spiaggia insieme!" ], gap: [ "Puliamo", "Pulite", "Pulire" ], why: "Du machst mit, also *puliamo*.", rule: imperativ-ihr }
+      - { id: s28, it: "Venite con noi!", de: "Kommt mit uns!", gap: [ "Venite", "Vieni", "Viene" ], why: "Du sprichst zu mehreren, also *venite*.", rule: imperativ-ihr }
+      - { id: s29, it: "Riciclate le bottiglie!", de: "Recycelt die Flaschen!" }
+      - { id: s30, it: "Questa borsa è di plastica.", de: "Diese Tasche ist aus Plastik." }
+
+dialog:
+  title: "Müll am Strand"
+  setting: "Giulia räumt mit einer Gruppe einen Strand auf. Du willst helfen."
+  partner: giulia
+  turns:
+    - it: "Buongiorno ragazzi, venite qui! Oggi puliamo la spiaggia."
+      de: "Guten Morgen, kommt her! Heute säubern wir den Strand."
+    - options:
+        - "Che disastro! Ci sono rifiuti dappertutto."
+        - "Che disastro! Ci sono usanze dappertutto."
+        - "Che disastro! Non c'è nessuno dappertutto."
+      de: "So ein Chaos! Überall liegt Müll."
+      why: "Ihr putzt, weil Müll herumliegt."
+    - it: "Sì, purtroppo. Prendete i guanti e separate tutto!"
+      de: "Ja, leider. Nehmt die Handschuhe und trennt alles!"
+    - options:
+        - "Dove buttiamo la plastica?"
+        - "Dove beviamo la plastica?"
+        - "Dove usciamo la plastica?"
+      de: "Wohin werfen wir das Plastik?"
+      why: "*Buttare* heißt „wegwerfen“."
+    - it: "Nel bidone giallo, laggiù. Il vetro va in quello verde."
+      de: "In die gelbe Tonne dort hinten. Das Glas kommt in die grüne."
+    - options:
+        - "E di chi è questa borsa? Non vedo nessuno."
+        - "E di chi è questa borsa? Non vedo mai."
+        - "E di chi è questa borsa? Nessuno vedo niente."
+      de: "Und wem gehört diese Tasche? Ich sehe niemanden."
+      why: "„Ich sehe niemanden“ heißt *non vedo nessuno*."
+    - it: "È di Marco e Leo. Sono in acqua."
+      de: "Sie gehört Marco und Leo. Sie sind im Wasser."
+    - options:
+        - "Allora la loro borsa resta qui."
+        - "Allora il loro borsa resta qui."
+        - "Allora nessuno borsa resta qui."
+      de: "Dann bleibt ihre Tasche hier."
+      why: "Die Tasche gehört zwei Leuten, also *la loro borsa*."
+    - it: "Perfetto. E che cosa c'è in quel sacco?"
+      de: "Perfekt. Und was ist in dem Sack da?"
+    - options:
+        - "Dodici bottiglie e una scarpa."
+        - "Dodici corse e un Natale."
+        - "Dodici gradi e una nuvola."
+      de: "Zwölf Flaschen und ein Schuh."
+      why: "Im Sack ist nur, was am Strand lag."
+    - it: "Una scarpa? Ma è la mia! La cerco da un'ora!"
+      de: "Ein Schuh? Aber das ist meiner! Den suche ich seit einer Stunde!"
+
+story:
+  title: "La corsa degli asini"
+  lines:
+    - { it: "Ogni estate nel paese di Gina c'è la corsa degli asini.", de: "Jeden Sommer findet in Ginas Dorf das Eselrennen statt." }
+    - { it: "Gli abitanti escono in piazza con le loro bandiere.", de: "Die Einwohner kommen mit ihren Fahnen auf den Platz." }
+    - { it: "Gina ha dodici anni e il suo asino si chiama Fulmine.", de: "Gina ist zwölf und ihr Esel heißt Fulmine, „Blitz“." }
+    - { it: "Ma Fulmine non è più giovane e nessuno crede in lui.", de: "Aber Fulmine ist nicht mehr jung und niemand glaubt an ihn." }
+    - { it: "Pronti? Partite!", de: "Fertig? Los!", voice: marco }
+    - { it: "Fulmine si ferma subito: per terra c'è una carota.", de: "Fulmine bleibt sofort stehen: Auf dem Boden liegt eine Karotte." }
+    - { it: "Gli altri asini corrono, vedono un giardino e ci restano a mangiare.", de: "Die anderen Esel rennen los, sehen einen Garten und bleiben dort zum Fressen." }
+    - { it: "Fulmine finisce la carota, cammina piano e arriva primo.", de: "Fulmine frisst die Karotte auf, läuft langsam weiter und wird Erster." }
+  questions:
+    - q: "Warum glaubt niemand an Fulmine?"
+      options:
+        - "Er ist nicht mehr jung."
+        - "Er ist krank."
+        - "Er hat Angst."
+    - q: "Was machen die anderen Esel?"
+      options:
+        - "Sie fressen in einem Garten."
+        - "Sie schlafen ein."
+        - "Sie bleiben am Start stehen."
+    - q: "Wie geht das Rennen aus?"
+      options:
+        - "Fulmine gewinnt."
+        - "Es wird abgebrochen."
+        - "Gina gibt auf."
+
+listening:
+  title: "Eine Region stellt sich vor"
+  setting: "Im Radio hörst du Werbung für eine Region in der Mitte Italiens."
+  lines:
+    - { it: "Venite in Umbria, il cuore verde d'Italia!", de: "Kommt nach Umbrien, ins grüne Herz Italiens!", voice: sofia }
+    - { it: "La nostra regione non ha il mare, ma ha un grande lago.", de: "Unsere Region hat kein Meer, aber einen großen See.", voice: sofia }
+    - { it: "Il capoluogo è Perugia, una città famosa per il cioccolato.", de: "Die Hauptstadt ist Perugia, eine Stadt, die für Schokolade berühmt ist.", voice: sofia }
+    - { it: "A maggio, a Gubbio, c'è la Corsa dei Ceri.", de: "Im Mai gibt es in Gubbio den „Lauf der Kerzen“.", voice: sofia }
+    - { it: "Gli abitanti portano in spalla tre enormi torri di legno.", de: "Die Einwohner tragen drei riesige Holztürme auf den Schultern.", voice: sofia }
+    - { it: "Lassù, sul monte, la gente li aspetta.", de: "Dort oben auf dem Berg warten die Leute auf sie.", voice: sofia }
+    - { it: "Lasciate la macchina a casa e prendete il treno!", de: "Lasst das Auto zu Hause und nehmt den Zug!", voice: sofia }
+  gist:
+    q: "Wofür wirbt der Beitrag?"
+    options:
+      - "Für eine Region ohne Meer"
+      - "Für eine Insel"
+      - "Für ein Schokoladengeschäft"
+  details:
+    - q: "Wofür ist Perugia bekannt?"
+      options:
+        - "Für Schokolade"
+        - "Für Käse"
+        - "Für Pferde"
+    - q: "Was tragen die Einwohner von Gubbio?"
+      options:
+        - "Türme aus Holz"
+        - "Große Fahnen"
+        - "Bunte Masken"
+    - q: "Wie soll man anreisen?"
+      options:
+        - "Mit dem Zug"
+        - "Mit dem Auto"
+        - "Mit dem Schiff"
+  points:
+    - "Umbrien hat kein Meer, aber einen großen See."
+    - "Die Hauptstadt Perugia ist für Schokolade bekannt."
+    - "Im Mai gibt es in Gubbio einen Lauf mit Holztürmen."
+    - "Oben auf dem Berg warten viele Leute."
+    - "Man soll mit dem Zug kommen."
+
+reading:
+  title: "La Befana"
+  words:
+    - { id: la-strega, it: "la strega", de: "die Hexe" }
+    - { id: la-scopa, it: "la scopa", de: "der Besen" }
+    - { id: la-calza, it: "la calza", de: "der Strumpf" }
+    - { id: il-carbone, it: "il carbone", de: "die Kohle" }
+    - { id: la-caramella, it: "la caramella", de: "das Bonbon" }
+    - { id: il-tetto, it: "il tetto", de: "das Dach" }
+    - { id: la-leggenda, it: "la leggenda", de: "die Legende" }
+    - { id: volare, it: "volare", de: "fliegen" }
+    - { id: cattivo, it: "cattivo", de: "böse, unartig" }
+    - { id: gennaio, it: "gennaio", de: "Januar" }
+  lines:
+    - { it: "In Italia le feste non finiscono a Natale.", de: "In Italien ist an Weihnachten noch nicht Schluss mit den Festen." }
+    - { it: "La notte tra il cinque e il sei gennaio arriva la Befana.", de: "In der Nacht vom fünften auf den sechsten Januar kommt die Befana." }
+    - { it: "È vecchia e brutta come una strega, ma è buona.", de: "Sie ist alt und hässlich wie eine Hexe, aber sie ist gut." }
+    - { it: "Vola sui tetti con la sua scopa ed entra dal camino.", de: "Sie fliegt mit ihrem Besen über die Dächer und kommt durch den Kamin herein." }
+    - { it: "I bambini buoni trovano caramelle nella calza.", de: "Brave Kinder finden Bonbons im Strumpf." }
+    - { it: "Per i bambini cattivi c'è solo carbone, ma è di zucchero!", de: "Für unartige Kinder gibt es nur Kohle, aber die ist aus Zucker!" }
+    - { it: "Secondo la leggenda la Befana cerca ancora il bambino Gesù.", de: "Der Legende nach sucht die Befana noch immer das Jesuskind." }
+    - { it: "Quest'anno Leo ha trovato del carbone e l'ha mangiato tutto.", de: "Dieses Jahr hat Leo Kohle gefunden und sie ganz aufgegessen." }
+  questions:
+    - q: "Wann kommt die Befana?"
+      options:
+        - "In der Nacht zum sechsten Januar"
+        - "An Heiligabend"
+        - "An Ostern"
+    - q: "Woraus ist die Kohle für unartige Kinder?"
+      options:
+        - "Aus Zucker"
+        - "Aus Schokolade"
+        - "Aus Holz"
+    - q: "Wen sucht die Befana der Legende nach?"
+      options:
+        - "Das Jesuskind"
+        - "Ihre Schwester"
+        - "Eine andere Hexe"
+
+literal:
+  dialog:
+    - "Guten-Tag Kinder, kommt hier! Heute säubern den Strand."
+    - "Welches Unglück! Da sind Abfälle überall."
+    - "Ja, leider. Nehmt die Handschuhe und trennt alles!"
+    - "Wo werfen-weg das Plastik?"
+    - "In-der Tonne gelben, dort-hinten. Das Glas geht in jene grüne."
+    - "Und von wem ist diese Tasche? Nicht sehe niemanden."
+    - "Ist von Marco und Leo. Sind in Wasser."
+    - "Dann die ihre Tasche bleibt hier."
+    - "Perfekt. Und welche Sache da-ist in jenem Sack?"
+    - "Zwölf Flaschen und ein Schuh."
+    - "Ein Schuh? Aber ist der meine! Ihn suche seit einer-Stunde!"
+  story:
+    - "Jeden Sommer in-dem Dorf von Gina da-ist das Rennen der Esel."
+    - "Die Einwohner gehen-hinaus in Platz mit den ihren Fahnen."
+    - "Gina hat zwölf Jahre und der ihr Esel sich nennt Blitz."
+    - "Aber Blitz nicht ist mehr jung und niemand glaubt an ihn."
+    - "Bereit? Startet!"
+    - "Blitz sich hält sofort: auf Erde da-ist eine Karotte."
+    - "Die anderen Esel rennen, sehen einen Garten und dort bleiben zu essen."
+    - "Blitz beendet die Karotte, geht langsam und kommt-an erster."
+  listening:
+    - "Kommt in Umbrien, das Herz grüne von-Italien!"
+    - "Die unsere Region nicht hat das Meer, aber hat einen großen See."
+    - "Der Hauptort ist Perugia, eine Stadt berühmte für die Schokolade."
+    - "In Mai, in Gubbio, da-ist der Lauf der Kerzen."
+    - "Die Einwohner tragen auf Schulter drei riesige Türme aus Holz."
+    - "Dort-oben, auf-dem Berg, die Leute sie erwarten."
+    - "Lasst das Auto zu Haus und nehmt den Zug!"
+  reading:
+    - "In Italien die Feste nicht enden an Weihnachten."
+    - "Die Nacht zwischen dem fünf und dem sechs Januar kommt die Befana."
+    - "Ist alt und hässlich wie eine Hexe, aber ist gut."
+    - "Fliegt auf-den Dächern mit dem ihrem Besen und tritt-ein von-dem Kamin."
+    - "Die Kinder guten finden Bonbons in-dem Strumpf."
+    - "Für die Kinder unartigen da-ist nur Kohle, aber ist aus Zucker!"
+    - "Nach der Legende die Befana sucht noch das Kind Jesus."
+    - "Dieses-Jahr Leo hat gefunden etwas Kohle und sie-hat gegessen ganz."

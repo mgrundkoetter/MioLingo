@@ -613,10 +613,12 @@ test('Lektionen und alle Übungen legen das Bild einer Einheit', async ({ page }
   await seedWith(page, { ...done, lessons })
   await page.reload()
   await expect(picture).toHaveAccessibleName('Bild mit 23 von 24 Fliesen')
+  await expect(page.getByText(/Alfonso Bialetti/)).toHaveCount(0)
   await seedWith(page, { ...done, lessons: { ...lessons, 'al-bar/roleplay': '2020-01-01' } })
   await page.reload()
   await expect(picture).toHaveAccessibleName('Kaffee aus der Moka')
   await expect(page.getByText('Il caffè', { exact: true })).toBeVisible()
+  await expect(page.getByText(/Alfonso Bialetti/)).toBeVisible()
 })
 
 test('Paare-Sprint mit Nachschub, Abzug, Ende und Rekord', async ({ page }) => {
@@ -1025,11 +1027,12 @@ test('Einstufung aus den Einstellungen überspringt Einheiten', async ({ page })
     await expect(page.locator('.feedback')).toHaveCount(0)
   }
   expect(heard).toBe(1)
-  await expect(page.getByText(`Einheit ${units.length}, ${units.at(-1)!.title}`)).toBeVisible()
+  const travel = units.filter((u) => !u.schoolOnly)
+  await expect(page.getByText(`Einheit ${travel.length}, ${travel.at(-1)!.title}`)).toBeVisible()
 
   await button(page, 'Eine früher').click()
-  const entry = units.at(-2)!
-  await expect(page.getByText(`Einheit ${units.length - 1}, ${entry.title}`)).toBeVisible()
+  const entry = travel.at(-2)!
+  await expect(page.getByText(`Einheit ${travel.length - 1}, ${entry.title}`)).toBeVisible()
   await button(page, 'Hier anfangen').click()
   await expect(page.getByText(`${entry.title}, Lektion 1`)).toBeVisible()
 

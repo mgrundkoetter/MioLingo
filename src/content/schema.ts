@@ -100,8 +100,11 @@ export const unitSchema = z.strictObject({
   /** 1 Auffrischen, 2 Alltag, 3 Erzählen, 4 Vertiefen */
   stage: z.number().int().min(1),
 
-  /** Bildtitel, das Bild liegt unter pictures. */
-  picture: z.strictObject({ text, de: text }),
+  /** Gehört nur zum Schulpfad und zu keinem Stufentest */
+  schoolOnly: z.literal(true).optional(),
+
+  /** Bildtitel und zwei bis vier Sätze zum Motiv. Beides erscheint erst mit dem fertigen Bild, das unter pictures liegt. */
+  picture: z.strictObject({ text, de: text, about: text }),
   lessons: z.array(lesson).min(1),
   dialog,
   story,
@@ -123,6 +126,19 @@ export const examSchema = z.strictObject({
   listening: z.strictObject({ title: text, setting: text, figure, voice, lines: z.array(line).min(5), questions: z.array(question).length(4) }),
   writing: examTask,
   speaking: examTask,
+})
+
+/** Lektionen wie `my-town/3` oder ganze Einheiten wie `my-town` */
+const topic = z.strictObject({ id, title: text, lessons: z.array(z.string().regex(/^[a-z0-9-]+(\/\d)?$/)).min(1) })
+
+/** Lernpfad für den Unterricht: Einheiten je Klasse und ein Verzeichnis der Themen */
+export const schoolSchema = z.strictObject({
+  title: text,
+  source: z.strictObject({ title: text, url: z.url() }),
+
+  /** Hinweis zu den Klassen, etwa ab wann die Sprache unterrichtet wird */
+  note: text.optional(),
+  grades: z.array(z.strictObject({ title: text, units: z.array(id).min(1), grammar: z.array(topic).min(1), themes: z.array(topic).min(1) })).min(1),
 })
 
 export type ExamSource = z.infer<typeof examSchema>

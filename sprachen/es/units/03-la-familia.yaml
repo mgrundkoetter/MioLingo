@@ -2,7 +2,10 @@ id: la-familia
 title: Familie und Zuhause
 subtitle: Von der Familie erzählen und dich verabreden
 stage: 1
-picture: { es: "La Sagrada Familia de Barcelona", de: "Die Sagrada Família in Barcelona" }
+picture:
+  es: "La Sagrada Familia de Barcelona"
+  de: "Die Sagrada Família in Barcelona"
+  about: "An dieser Kirche wird seit 1882 gebaut. Der Architekt Antoni Gaudí arbeitete über vierzig Jahre daran und wusste, dass er das Ende nicht erleben würde. Innen stehen die Säulen wie Bäume in einem Wald."
 lessons:
   - rule:
       id: mi-tu-su

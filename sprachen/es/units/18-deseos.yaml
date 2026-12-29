@@ -1,0 +1,298 @@
+id: deseos
+title: "Wünsche"
+subtitle: "Wünschen, hoffen, warnen und Abschied nehmen"
+stage: 4
+picture:
+  es: "El monte Fitz Roy"
+  de: "Der Fitz Roy in Patagonien"
+  about: "Der Fitz Roy ist 3.405 Meter hoch. Die Ureinwohner nannten ihn Chaltén, den „rauchenden Berg“, weil an der Spitze fast immer Wolken hängen. Der spätere Name erinnert an den Kapitän, mit dem Charles Darwin um die Welt segelte."
+lessons:
+  - rule:
+      id: quiero-que
+      title: "Ich will, dass du: quiero que vengas"
+      text:
+        - "Willst du selbst etwas tun, steht die Grundform: *Quiero venir.*"
+        - "Soll ein anderer etwas tun, brauchst du *que* und die Form für Wünsche: *Quiero que vengas.*"
+      examples:
+        - { es: "Quiero que me ayudes.", de: "Ich will, dass du mir hilfst." }
+        - { es: "Prefiero que te quedes.", de: "Es ist mir lieber, wenn du bleibst." }
+        - { es: "Me gustaría hablar.", de: "Ich würde gern sprechen." }
+        - { es: "Te deseo que seas feliz.", de: "Ich wünsche dir, dass du glücklich wirst." }
+      note: "Auch nach einer Bitte steht diese Form: *Te pido que esperes*, „ich bitte dich zu warten“."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Einmal steht nach „quiero“ die Grundform, einmal „que“. Wann kommt „que“?"
+      options: [ "Wenn ein anderer etwas tun soll", "Wenn du selbst etwas tun willst", "Wenn es schon passiert ist" ]
+    words:
+      - { id: desear, es: "desear", de: "wünschen" }
+      - { id: pedir, es: "pedir", de: "bitten, bestellen" }
+      - { id: cuidar, es: "cuidar", de: "aufpassen auf, sich kümmern um" }
+      - { id: la-promesa, es: "la promesa", de: "das Versprechen" }
+      - { id: despedirse, es: "despedirse", de: "sich verabschieden" }
+    sentences:
+      - { id: s01, es: "Quiero despedirme de todos.", de: "Ich will mich von allen verabschieden.", alt: [ "Quiero despedirme de todo el mundo.", "Me quiero despedir de todos.", "Quiero despedirme de todas.", "Yo quiero despedirme de todos.", "Yo quiero despedirme de todo el mundo.", "Yo me quiero despedir de todos.", "Yo quiero despedirme de todas." ], gap: [ "despedirme", "despedirse", "despida" ], why: "Du selbst willst es tun, also die Grundform mit *-me*.", rule: quiero-que }
+      - { id: s02, es: "Quiero que vengas conmigo.", de: "Ich will, dass du mit mir kommst.", alt: [ "Yo quiero que vengas conmigo.", "Quiero que tú vengas conmigo." ], gap: [ "vengas", "vienes", "venir" ], why: "Ein anderer soll es tun: Nach *quiero que* steht *vengas*.", rule: quiero-que }
+      - { id: s03, es: "Carmen quiere que cuidemos las plantas.", de: "Carmen will, dass wir uns um die Pflanzen kümmern.", alt: [ "Carmen quiere que cuidemos de las plantas.", "Carmen quiere que nosotros cuidemos las plantas." ], gap: [ "cuidemos", "cuidamos", "cuiden" ], why: "„Wir“ sollen es tun, und aus -ar wird *-e*: *cuidemos*.", rule: quiero-que }
+      - { id: s04, es: "Os deseo un buen viaje.", de: "Ich wünsche euch eine gute Reise.", alt: [ "Os deseo buen viaje.", "Yo os deseo un buen viaje." ], gap: [ "Os", "Vosotros", "Les" ], why: "„Euch“ heißt *os*.", rule: le-les }
+      - { id: s05, es: "Es una promesa muy importante.", de: "Das ist ein sehr wichtiges Versprechen.", gap: [ "una", "un", "el" ], why: "*Promesa* ist weiblich, also *una*.", rule: artikel }
+      - { id: s06, es: "Te pido que me escribas.", de: "Ich bitte dich, mir zu schreiben.", alt: [ "Yo te pido que me escribas." ], gap: [ "escribas", "escribes", "escribir" ], why: "Nach *te pido que* steht die Form für Wünsche: Aus -ir wird *-a*.", rule: quiero-que }
+  - rule:
+      id: ojala
+      title: "Hoffentlich: ojalá, espero que"
+      text:
+        - "*Ojalá* heißt „hoffentlich“, *espero que* „ich hoffe, dass“. Danach steht wieder die Form für Wünsche."
+        - "Für kurze Wünsche reicht *que*: *¡Que tengas suerte!*, „viel Glück!“"
+      examples:
+        - { es: "Ojalá haga sol.", de: "Hoffentlich scheint die Sonne." }
+        - { es: "Espero que estés bien.", de: "Ich hoffe, es geht dir gut." }
+        - { es: "¡Que te mejores!", de: "Gute Besserung!" }
+        - { es: "¡Que aproveche!", de: "Guten Appetit!" }
+      note: "Hoffst du für dich selbst, reicht die Grundform: *Espero volver*, „ich hoffe zurückzukommen“."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "„Ojalá“ und „espero que“: Braucht „ojalá“ hier ein „que“?"
+      options: [ "Nein, das Verb kann direkt folgen.", "Ja, es fehlt hier nur aus Versehen.", "Ja, sobald eine Person genannt wird" ]
+    words:
+      - { id: ojala, es: "ojalá", de: "hoffentlich" }
+      - { id: la-salud, es: "la salud", de: "die Gesundheit" }
+      - { id: el-exito, es: "el éxito", de: "der Erfolg" }
+      - { id: cumplirse, es: "cumplirse", de: "in Erfüllung gehen" }
+      - { id: el-deseo, es: "el deseo", de: "der Wunsch" }
+    sentences:
+      - { id: s07, es: "Ojalá volvamos pronto.", de: "Hoffentlich kommen wir bald zurück.", alt: [ "Ojalá que volvamos pronto.", "Ojalá pronto volvamos.", "Espero que volvamos pronto." ], gap: [ "volvamos", "volvemos", "volveremos" ], why: "Nach *ojalá* steht die Form für Wünsche: Aus -er wird *-a*.", rule: ojala }
+      - { id: s08, es: "Espero que tengas mucho éxito.", de: "Ich hoffe, dass du viel Erfolg hast.", alt: [ "Yo espero que tengas mucho éxito.", "Ojalá tengas mucho éxito." ], gap: [ "tengas", "tienes", "tendrás" ], why: "Nach *espero que* steht *tengas*.", rule: ojala }
+      - { id: s09, es: "Ojalá se cumpla tu deseo.", de: "Hoffentlich geht dein Wunsch in Erfüllung.", alt: [ "Ojalá tu deseo se cumpla.", "Ojalá que se cumpla tu deseo.", "Espero que se cumpla tu deseo." ], gap: [ "cumpla", "cumple", "cumplan" ], why: "Es ist ein Wunsch, und nach *ojalá* wird aus -ir ein *-a*: *cumpla*.", rule: ojala }
+      - { id: s10, es: "Lo más importante es la salud.", de: "Das Wichtigste ist die Gesundheit.", alt: [ "La salud es lo más importante." ], gap: [ "más", "mejor", "muy" ], why: "„Das Wichtigste“ heißt *lo más importante*.", rule: superlativ }
+      - { id: s11, es: "¡Que tengáis un buen día!", de: "Einen schönen Tag euch!", alt: [ "¡Que tengáis buen día!" ], gap: [ "tengáis", "tenéis", "tengas" ], why: "Du sprichst mit „euch“, und nach *que* steht *tengáis*.", rule: ojala }
+      - { id: s12, es: "Espero aprobar el examen.", de: "Ich hoffe, dass ich die Prüfung bestehe.", alt: [ "Yo espero aprobar el examen.", "Ojalá apruebe el examen." ], gap: [ "aprobar", "apruebo", "aprobaré" ], why: "Du hoffst für dich selbst, also die Grundform.", rule: ojala }
+  - rule:
+      id: cuando-subjuntivo
+      title: "Wenn es so weit ist: cuando llegue"
+      text:
+        - "Liegt *cuando* in der Zukunft, folgt die neue Form: *Cuando llegue, te llamo*, „wenn ich ankomme, rufe ich dich an“."
+        - "Bei Gewohnheiten bleibt das normale Verb: *Cuando llego, ceno.* Dasselbe gilt für *en cuanto*, „sobald“."
+      examples:
+        - { es: "cuando tenga tiempo", de: "wenn ich Zeit habe" }
+        - { es: "en cuanto pueda", de: "sobald ich kann" }
+        - { es: "Cuando era niño, leía mucho.", de: "Als ich ein Kind war, las ich viel." }
+      note: "*Si* bleibt anders: *Si tengo tiempo* steht immer mit dem normalen Verb."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Nach „cuando“ steht einmal „llegue“, einmal „llega“. Wann heißt es „llegue“?"
+      options: [ "Wenn es erst noch passieren wird", "Wenn es jeden Tag passiert", "Wenn es schon vorbei ist" ]
+    words:
+      - { id: en-cuanto, es: "en cuanto", de: "sobald" }
+      - { id: jubilarse, es: "jubilarse", de: "in Rente gehen" }
+      - { id: mayor, es: "mayor", de: "älter, erwachsen" }
+      - { id: el-nacimiento, es: "el nacimiento", de: "die Geburt" }
+      - { id: echar-de-menos, es: "echar de menos", de: "vermissen" }
+    sentences:
+      - { id: s13, es: "Cuando llegue a casa, te llamaré.", de: "Wenn ich nach Hause komme, werde ich dich anrufen.", alt: [ "Te llamaré cuando llegue a casa.", "Cuando llegue a casa, te llamo.", "Te llamo cuando llegue a casa.", "Cuando llegue a casa, te voy a llamar." ], gap: [ "llegue", "llego", "llegaré" ], why: "Das liegt noch vor dir, also nach *cuando* die neue Form.", rule: cuando-subjuntivo }
+      - { id: s14, es: "Cuando Mateo llega a casa, siempre cocina.", de: "Wenn Mateo nach Hause kommt, kocht er immer.", alt: [ "Mateo siempre cocina cuando llega a casa.", "Cuando Mateo llega a casa, cocina siempre.", "Cuando llega a casa, Mateo siempre cocina." ], gap: [ "llega", "llegue", "llegaba" ], why: "Das ist eine Gewohnheit von heute, also das normale Verb.", rule: cuando-subjuntivo }
+      - { id: s15, es: "Te escribiré en cuanto pueda.", de: "Ich schreibe dir, sobald ich kann.", alt: [ "En cuanto pueda, te escribiré.", "Te escribo en cuanto pueda.", "En cuanto pueda, te escribo.", "Te voy a escribir en cuanto pueda." ], gap: [ "pueda", "puedo", "podré" ], why: "Nach *en cuanto* steht für die Zukunft *pueda*.", rule: cuando-subjuntivo }
+      - { id: s16, es: "Os voy a echar de menos.", de: "Ich werde euch vermissen.", alt: [ "Voy a echaros de menos.", "Os echaré de menos." ], gap: [ "menos", "más", "poco" ], why: "„Vermissen“ heißt *echar de menos*.", rule: ir }
+      - { id: s17, es: "Cuando sea mayor, seré piloto.", de: "Wenn ich groß bin, werde ich Pilot.", alt: [ "Seré piloto cuando sea mayor.", "Cuando sea mayor, voy a ser piloto.", "Cuando yo sea mayor, seré piloto.", "De mayor seré piloto." ], gap: [ "sea", "soy", "seré" ], why: "Das liegt in der Zukunft, und *ser* wird *sea*.", rule: cuando-subjuntivo }
+      - { id: s18, es: "Mi jefa se jubiló el año pasado.", de: "Meine Chefin ging letztes Jahr in Rente.", alt: [ "El año pasado se jubiló mi jefa.", "El año pasado mi jefa se jubiló." ], gap: [ "jubiló", "jubile", "jubilaba" ], why: "„Letztes Jahr“ ist vorbei, also *se jubiló*.", rule: vergangenheit-ar }
+  - rule:
+      id: nein-aufforderung
+      title: "Verbieten: no hables, no vayas"
+      text:
+        - "„Sprich!“ heißt *¡Habla!*, aber „sprich nicht!“ heißt *¡No hables!* Mit *no* nimmst du die Form für Wünsche."
+        - "Kleine Wörter wie *te* und *lo* stehen dann wieder vor dem Verb: *Siéntate*, aber *No te sientes*."
+      examples:
+        - { es: "¡No hables! ¡No habléis!", de: "Sprich nicht! Sprecht nicht!" }
+        - { es: "¡No vayas! ¡No vayáis!", de: "Geh nicht! Geht nicht!" }
+        - { es: "¡No lo hagas!", de: "Tu das nicht!" }
+        - { es: "¡No te preocupes!", de: "Mach dir keine Sorgen!" }
+      note: "Zu Fremden sagst du *No hable* und *No se preocupe*."
+    discover:
+      sentences: [ s19, s21 ]
+      q: "Bei „llévate“ hängt „te“ hinten am Verb. Wo stehen „te“ und „lo“, wenn etwas verboten wird?"
+      options: [ "Vor dem Verb", "Hinter dem Verb", "Sie fallen weg." ]
+    words:
+      - { id: preocuparse, es: "preocuparse", de: "sich Sorgen machen" }
+      - { id: tirar, es: "tirar", de: "werfen, wegwerfen" }
+      - { id: la-cuerda, es: "la cuerda", de: "das Seil" }
+      - { id: soltar, es: "soltar", de: "loslassen" }
+      - { id: el-riesgo, es: "el riesgo", de: "das Risiko" }
+    sentences:
+      - { id: s19, es: "¡No te preocupes!", de: "Mach dir keine Sorgen!", alt: [ "¡No te preocupes por nada!", "¡Tú no te preocupes!" ], gap: [ "te", "tú", "se" ], why: "„Dir“ heißt hier *te*, und es steht vor dem Verb.", rule: nein-aufforderung }
+      - { id: s20, es: "¡No sueltes la cuerda!", de: "Lass das Seil nicht los!", gap: [ "sueltes", "suelta", "sueltas" ], why: "Mit *no* steht die Form für Wünsche, und aus o wird ue: *sueltes*.", rule: nein-aufforderung }
+      - { id: s21, es: "No lo tires a la basura.", de: "Wirf es nicht in den Müll.", alt: [ "No lo tires en la basura." ], gap: [ "tires", "tira", "tiras" ], why: "Mit *no* wird aus -ar ein *-es*: *tires*.", rule: nein-aufforderung }
+      - { id: s22, es: "No vayáis solos, es un riesgo.", de: "Geht nicht allein, das ist ein Risiko.", alt: [ "No vayáis solas, es un riesgo." ], gap: [ "vayáis", "vais", "id" ], why: "Du sprichst mit „euch“ und verbietest: *no vayáis*.", rule: nein-aufforderung }
+      - { id: s23, es: "Dame la mano y no mires abajo.", de: "Gib mir die Hand und schau nicht nach unten.", alt: [ "Dame la mano y no mires hacia abajo.", "Dame la mano y no mires para abajo." ], gap: [ "mires", "mira", "miras" ], why: "Mit *no* steht die Form für Wünsche: *no mires*.", rule: nein-aufforderung }
+      - { id: s24, es: "¡No me digas!", de: "Was du nicht sagst!", gap: [ "digas", "dices", "di" ], why: "Mit *no* steht *digas*, aus *digo*.", rule: nein-aufforderung }
+  - rule:
+      id: para-que
+      title: "Damit: para que"
+      text:
+        - "Tust du etwas, damit ein anderer etwas tut oder hat, sagst du *para que* und die Form für Wünsche: *Te lo digo para que lo sepas.*"
+        - "Geht es nur um dich, reicht *para* und die Grundform: *Ahorro para viajar.*"
+      examples:
+        - { es: "para que me entiendas", de: "damit du mich verstehst" }
+        - { es: "para que no llores", de: "damit du nicht weinst" }
+        - { es: "para entender", de: "um zu verstehen" }
+      note: "Nach *para que* steht immer diese Form, ohne Ausnahme."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Wann reicht „para“ mit der Grundform?"
+      options: [ "Wenn dieselbe Person beides tut", "Wenn zwei verschiedene Personen gemeint sind", "Wenn „no“ im Satz steht" ]
+    words:
+      - { id: para-que, es: "para que", de: "damit" }
+      - { id: el-mensaje, es: "el mensaje", de: "die Nachricht, die Botschaft" }
+      - { id: el-corazon, es: "el corazón", de: "das Herz" }
+      - { id: la-lagrima, es: "la lágrima", de: "die Träne" }
+      - { id: la-cima, es: "la cima", de: "der Gipfel" }
+    sentences:
+      - { id: s25, es: "Te doy la llave para que entres.", de: "Ich gebe dir den Schlüssel, damit du hineinkommst.", alt: [ "Te doy la llave para que puedas entrar.", "Yo te doy la llave para que entres." ], gap: [ "entres", "entras", "entrar" ], why: "Nach *para que* steht die Form für Wünsche: *entres*.", rule: para-que }
+      - { id: s26, es: "Subimos a la cima para ver el sol.", de: "Wir steigen auf den Gipfel, um die Sonne zu sehen.", alt: [ "Para ver el sol subimos a la cima.", "Subimos a la cima a ver el sol." ], gap: [ "ver", "veamos", "vemos" ], why: "„Wir“ tun beides, also nach *para* die Grundform.", rule: para-que }
+      - { id: s27, es: "Te dejo un mensaje para que no te olvides.", de: "Ich lasse dir eine Nachricht da, damit du es nicht vergisst.", alt: [ "Te dejo un mensaje para que no lo olvides.", "Te dejo un mensaje para que no se te olvide." ], gap: [ "olvides", "olvidas", "olvidar" ], why: "Nach *para que* wird aus -ar ein *-es*: *olvides*.", rule: para-que }
+      - { id: s28, es: "Carmen tenía lágrimas en los ojos.", de: "Carmen hatte Tränen in den Augen.", gap: [ "tenía", "tenga", "tendrá" ], why: "Du beschreibst, wie es damals war: *tenía*.", rule: imperfekt-er-ir }
+      - { id: s29, es: "Gracias de todo corazón.", de: "Danke von ganzem Herzen.", alt: [ "Muchas gracias de todo corazón.", "Gracias de corazón." ], gap: [ "todo", "toda", "todos" ], why: "*Corazón* ist männlich, also *todo*.", rule: todo-cada }
+      - { id: s30, es: "Lo hago para que seas feliz.", de: "Ich tue es, damit du glücklich bist.", alt: [ "Yo lo hago para que seas feliz.", "Lo hago para que tú seas feliz." ], gap: [ "seas", "eres", "serás" ], why: "Nach *para que* steht die Form von *ser* für Wünsche: *seas*.", rule: para-que }
+
+dialog:
+  title: "Abschied am Berg"
+  setting: "Die letzte Wanderung vor der Heimreise. Lucía sitzt mit dir auf einem Felsen und schaut auf den Fitz Roy."
+  partner: lucia
+  turns:
+    - { es: "No quiero que termine este viaje.", de: "Ich will nicht, dass diese Reise endet." }
+    - options: [ "No llores. ¡Volveremos!", "No llora. ¡Volveremos!", "No lloras. ¡Volveremos!" ]
+      de: "Weine nicht. Wir werden zurückkommen!"
+      why: "Mit *no* steht die Form für Wünsche: *no llores*."
+    - { es: "¿Qué harás cuando llegues a casa?", de: "Was wirst du machen, wenn du nach Hause kommst?" }
+    - options: [ "Cuando llegue, dormiré tres días.", "Cuando llego, dormiré tres días.", "Cuando llegaré, dormiré tres días." ]
+      de: "Wenn ich ankomme, werde ich drei Tage schlafen."
+      why: "Das liegt in der Zukunft, also *cuando llegue*."
+    - { es: "Yo también. Mira, he escrito un deseo para cada uno.", de: "Ich auch. Schau, ich habe für jeden einen Wunsch aufgeschrieben." }
+    - options: [ "¿Y qué me deseas a mí?", "¿Y qué me desees a mí?", "¿Y qué yo deseas a mí?" ]
+      de: "Und was wünschst du mir?"
+      why: "Du fragst nach etwas Wirklichem, also das normale Verb."
+    - { es: "Que hables español siempre y que no tengas miedo.", de: "Dass du immer Spanisch sprichst und keine Angst hast." }
+    - options: [ "Y yo espero que seas muy feliz.", "Y yo espero que eres muy feliz.", "Y yo espero que ser muy feliz." ]
+      de: "Und ich hoffe, dass du sehr glücklich wirst."
+      why: "Nach *espero que* steht *seas*."
+    - { es: "Gracias. ¿Vendrás a verme a Sevilla?", de: "Danke. Wirst du mich in Sevilla besuchen kommen?" }
+    - options: [ "Claro, en cuanto tenga vacaciones.", "Claro, en cuanto tengo vacaciones.", "Claro, en cuanto tendré vacaciones." ]
+      de: "Klar, sobald ich Urlaub habe."
+      why: "Nach *en cuanto* steht für die Zukunft *tenga*."
+    - { es: "Perfecto. Churro ya te está preparando la cama. ¡La suya!", de: "Perfekt. Churro macht dir schon das Bett fertig. Sein eigenes!" }
+
+story:
+  title: "El último brindis"
+  lines:
+    - { es: "Es la última noche, y los cuatro cenan al lado del fuego.", de: "Es ist der letzte Abend, und die vier essen am Feuer zu Abend." }
+    - { es: "Quiero que cada uno pida un deseo.", de: "Ich will, dass jeder sich etwas wünscht.", voice: carmen }
+    - { es: "Ojalá mi restaurante esté siempre lleno.", de: "Hoffentlich ist mein Restaurant immer voll.", voice: mateo }
+    - { es: "Yo quiero que volvamos a viajar juntos.", de: "Ich will, dass wir wieder zusammen reisen.", voice: lucia }
+    - { es: "Javier mira el fuego y no dice nada. Es muy raro.", de: "Javier schaut ins Feuer und sagt nichts. Das ist sehr seltsam." }
+    - { es: "No te preocupes, Javier. Dilo.", de: "Mach dir keine Sorgen, Javier. Sag es.", voice: carmen }
+    - { es: "Cuando lleguemos a Sevilla, os llevaré a casa en mi taxi.", de: "Wenn wir in Sevilla ankommen, fahre ich euch in meinem Taxi nach Hause.", voice: javier }
+    - { es: "Y quiero que cantéis conmigo. ¡Todo el camino!", de: "Und ich will, dass ihr mit mir singt. Den ganzen Weg!", voice: javier }
+  questions:
+    - { q: "Was wünscht sich Mateo?", options: [ "Ein volles Restaurant", "Ein neues Taxi", "Eine lange Reise" ] }
+    - { q: "Was ist seltsam an Javier?", options: [ "Er sagt nichts.", "Er isst nichts.", "Er schläft schon." ] }
+    - { q: "Was will Javier in Sevilla?", options: [ "Alle nach Hause fahren und mit ihnen singen", "Bei Mateo arbeiten", "Allein sein" ] }
+
+listening:
+  title: "Sicher auf den Gipfel"
+  setting: "Vor der Wanderung zum Fitz Roy gibt die Bergführerin letzte Hinweise."
+  lines:
+    - { es: "Buenos días. Quiero que me escuchéis bien.", de: "Guten Morgen. Ich möchte, dass ihr mir gut zuhört.", voice: lucia }
+    - { es: "Es posible que haga mucho viento arriba.", de: "Es kann sein, dass es oben sehr windig ist.", voice: lucia }
+    - { es: "No caminéis solos y no salgáis del camino.", de: "Geht nicht allein und verlasst den Weg nicht.", voice: lucia }
+    - { es: "Tenéis que beber agua, para que no os duela la cabeza.", de: "Ihr müsst Wasser trinken, damit euch nicht der Kopf wehtut.", voice: lucia }
+    - { es: "Cuando lleguemos al lago, comeremos algo.", de: "Wenn wir am See ankommen, werden wir etwas essen.", voice: lucia }
+    - { es: "No tiréis nada al suelo, tampoco la fruta.", de: "Werft nichts auf den Boden, auch kein Obst.", voice: lucia }
+    - { es: "Y ojalá veamos un cóndor. ¡Vamos!", de: "Und hoffentlich sehen wir einen Kondor. Los geht's!", voice: lucia }
+  gist: { q: "Was hörst du?", options: [ "Regeln für eine Wanderung", "Einen Wetterbericht im Radio", "Werbung für ein Hotel" ] }
+  details:
+    - { q: "Was ist verboten?", options: [ "Allein zu gehen", "Wasser zu trinken", "Fotos zu machen" ] }
+    - { q: "Wo wird gegessen?", options: [ "Am See", "Auf dem Gipfel", "Im Bus" ] }
+    - { q: "Worauf hofft die Führerin?", options: [ "Einen Kondor zu sehen", "Dass es schneit", "Früh zurück zu sein" ] }
+  points:
+    - "Oben kann es sehr windig sein."
+    - "Niemand soll allein gehen oder den Weg verlassen."
+    - "Alle sollen Wasser trinken, damit der Kopf nicht wehtut."
+    - "Am See wird gegessen, und nichts darf auf den Boden."
+    - "Hoffentlich sehen sie einen Kondor."
+
+tell:
+  title: "Meine Wünsche"
+  task: "Sag, was du dir für dich und für andere wünschst."
+  voice: carmen
+  cues:
+    - { de: "Was hoffst du für dich?", es: "Espero …, ojalá …" }
+    - { de: "Was wünschst du jemandem?", es: "Quiero que …, espero que tengas …" }
+    - { de: "Was machst du, wenn es so weit ist?", es: "Cuando tenga …, iré …" }
+  lines:
+    - { es: "Ojalá pueda viajar otra vez con mis amigos.", de: "Hoffentlich kann ich noch einmal mit meinen Freunden reisen." }
+    - { es: "Quiero que mi nieta sea feliz y que me llame mucho.", de: "Ich will, dass meine Enkelin glücklich ist und mich oft anruft." }
+    - { es: "Cuando tenga ochenta años, aprenderé a tocar la guitarra.", de: "Wenn ich achtzig bin, werde ich Gitarre spielen lernen." }
+
+reading:
+  title: "La cometa de papel"
+  words:
+    - { id: la-cometa, es: "la cometa", de: "der Drachen (zum Steigenlassen)" }
+    - { id: el-papel, es: "el papel", de: "das Papier" }
+    - { id: el-hilo, es: "el hilo", de: "der Faden" }
+    - { id: atar, es: "atar", de: "festbinden" }
+    - { id: volar, es: "volar", de: "fliegen" }
+    - { id: el-valle, es: "el valle", de: "das Tal" }
+    - { id: la-pluma, es: "la pluma", de: "die Feder" }
+    - { id: susurrar, es: "susurrar", de: "flüstern" }
+    - { id: el-condor, es: "el cóndor", de: "der Kondor" }
+    - { id: la-despedida, es: "la despedida", de: "der Abschied" }
+  lines:
+    - { es: "Para la despedida, Mateo ha hecho una cometa de papel.", de: "Zum Abschied hat Mateo einen Drachen aus Papier gebaut." }
+    - { es: "Quiero que escribáis vuestros deseos y los atéis al hilo.", de: "Ich möchte, dass ihr eure Wünsche aufschreibt und an den Faden bindet.", voice: mateo }
+    - { es: "Hay mucho viento, y la cometa vuela sobre el valle.", de: "Es ist sehr windig, und der Drachen fliegt über das Tal." }
+    - { es: "Cuando llegue muy arriba, soltaremos el hilo.", de: "Wenn er sehr weit oben ist, lassen wir den Faden los.", voice: carmen }
+    - { es: "De repente viene un cóndor y vuela a su lado.", de: "Plötzlich kommt ein Kondor und fliegt neben ihm her." }
+    - { es: "«No habléis, para que no se vaya», susurra Lucía.", de: "„Sprecht nicht, damit er nicht wegfliegt“, flüstert Lucía." }
+    - { es: "La cometa desaparece en el cielo, y cae una pluma negra.", de: "Der Drachen verschwindet am Himmel, und eine schwarze Feder fällt herab." }
+    - { es: "Carmen la guarda en su libro. Hoy está en Sevilla.", de: "Carmen hebt sie in ihrem Buch auf. Heute ist sie in Sevilla." }
+  questions:
+    - { q: "Was hängt am Faden?", options: [ "Die Wünsche der vier", "Eine Feder", "Eine Kerze" ] }
+    - { q: "Wer kommt dazu?", options: [ "Ein Kondor", "Ein Bergführer", "Ein Fuchs" ] }
+    - { q: "Was behält Carmen?", options: [ "Eine schwarze Feder", "Den Drachen", "Den Faden" ] }
+
+literal:
+  dialog:
+    - "Nicht ich-will dass ende diese Reise."
+    - "Nicht weine. Wir-werden-zurückkommen!"
+    - "Was wirst-machen wenn du-kommst zu Haus?"
+    - "Wenn ich-ankomme, ich-werde-schlafen drei Tage."
+    - "Ich auch. Schau, ich-habe geschrieben einen Wunsch für jeden einen."
+    - "Und was mir wünschst zu mir?"
+    - "Dass du-sprechest Spanisch immer und dass nicht habest Angst."
+    - "Und ich hoffe dass du-seist sehr glücklich."
+    - "Danke. Wirst-kommen zu sehen-mich nach Sevilla?"
+    - "Klar, in soviel ich-habe Ferien."
+    - "Perfekt. Churro schon dir ist vorbereitend das Bett. Das seine!"
+  story:
+    - "Es-ist die letzte Nacht, und die vier essen-zu-Abend an-der Seite von-dem Feuer."
+    - "Ich-will dass jeder eine bitte einen Wunsch."
+    - "Hoffentlich mein Restaurant sei immer voll."
+    - "Ich will dass wir-zurückkehren zu reisen zusammen."
+    - "Javier schaut das Feuer und nicht sagt nichts. Es-ist sehr seltsam."
+    - "Nicht dich sorge, Javier. Sag-es."
+    - "Wenn wir-ankommen in Sevilla, euch ich-werde-bringen zu Haus in meinem Taxi."
+    - "Und ich-will dass ihr-singt mit-mir. Ganzen den Weg!"
+  listening:
+    - "Gute Tage. Ich-will dass mir ihr-zuhört gut."
+    - "Es-ist möglich dass es-mache viel Wind oben."
+    - "Nicht geht allein und nicht geht-hinaus von-dem Weg."
+    - "Ihr-habt zu trinken Wasser, damit dass nicht euch schmerze der Kopf."
+    - "Wenn wir-ankommen an-dem See, wir-werden-essen etwas."
+    - "Nicht werft nichts zu-dem Boden, auch-nicht das Obst."
+    - "Und hoffentlich wir-sehen einen Kondor. Wir-gehen!"
+  reading:
+    - "Für den Abschied, Mateo hat gemacht einen Drachen von Papier."
+    - "Ich-will dass ihr-schreibt eure Wünsche und sie bindet an-den Faden."
+    - "Es-gibt viel Wind, und der Drachen fliegt über das Tal."
+    - "Wenn er-ankomme sehr oben, wir-werden-loslassen den Faden."
+    - "Von plötzlich kommt ein Kondor und fliegt an seiner Seite."
+    - "Nicht sprecht, damit dass nicht sich gehe, flüstert Lucía."
+    - "Der Drachen verschwindet in dem Himmel, und fällt eine Feder schwarz."
+    - "Carmen sie bewahrt in ihrem Buch. Heute sie-ist in Sevilla."

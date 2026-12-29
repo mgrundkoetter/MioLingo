@@ -2,7 +2,10 @@ id: my-town
 title: Unterwegs in der Stadt
 subtitle: Orte beschreiben, einkaufen und dich zurechtfinden
 stage: 1
-picture: { en: Edinburgh Castle, de: Die Burg von Edinburgh in Schottland }
+picture:
+  en: "Edinburgh Castle"
+  de: "Die Burg von Edinburgh in Schottland"
+  about: "Die Burg steht mitten in Edinburgh auf dem Rest eines uralten Vulkans. Fast jeden Tag außer sonntags wird dort um 13 Uhr eine Kanone abgefeuert. Früher stellten die Seeleute im Hafen danach ihre Uhren."
 lessons:
   - rule:
       id: there-is

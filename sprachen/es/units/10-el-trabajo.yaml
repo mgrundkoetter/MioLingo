@@ -1,0 +1,301 @@
+id: el-trabajo
+title: "Arbeit und Termine"
+subtitle: "Von der Arbeit sprechen, begründen und dich verabreden"
+stage: 3
+picture:
+  es: "La Plaza de Armas de Cusco"
+  de: "Die Plaza de Armas in Cusco"
+  about: "Cusco liegt auf 3.400 Metern und war die Hauptstadt der Inka. Man nennt es auch den Nabel der Welt. Die Mauern der Inka passen ohne Mörtel so genau zusammen, dass kaum ein Blatt Papier dazwischengeht."
+lessons:
+  - rule:
+      id: saber-conocer
+      title: "Zweimal kennen: saber und conocer"
+      text:
+        - "*Saber* heißt „wissen“ und mit einem zweiten Verb „etwas gelernt haben“: *Sé nadar*, „ich kann schwimmen“."
+        - "*Conocer* heißt „kennen“: Menschen, Orte, Dinge. Vor Menschen steht *a*: *Conozco a Lucía.*"
+      examples:
+        - { es: "sé, sabes, sabe", de: "ich weiß, du weißt, er weiß" }
+        - { es: "sabemos, sabéis, saben", de: "wir wissen, ihr wisst, sie wissen" }
+        - { es: "conozco, conoces, conoce", de: "ich kenne, du kennst, er kennt" }
+        - { es: "conocemos, conocéis, conocen", de: "wir kennen, ihr kennt, sie kennen" }
+      note: "Können hat zwei Seiten: *Sé nadar* (ich habe es gelernt), *Hoy no puedo nadar* (heute geht es nicht)."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Einmal geht es um eine Tatsache, einmal um einen Menschen. Welches Verb gehört zum Menschen?"
+      options: [ "„Conocer“", "„Saber“", "Beide passen immer." ]
+    words:
+      - { id: saber, es: "saber", de: "wissen, können" }
+      - { id: conocer, es: "conocer", de: "kennen" }
+      - { id: el-jefe, es: "el jefe", de: "der Chef" }
+      - { id: la-empresa, es: "la empresa", de: "die Firma" }
+      - { id: el-companero, es: "el compañero", de: "der Kollege" }
+    sentences:
+      - { id: s01, es: "No sé dónde está la oficina.", de: "Ich weiß nicht, wo das Büro ist.", alt: [ "No sé dónde queda la oficina.", "Yo no sé dónde está la oficina.", "Yo no sé dónde queda la oficina." ], gap: [ "sé", "conozco", "sabe" ], why: "Du weißt etwas nicht, also *saber*.", rule: saber-conocer }
+      - { id: s02, es: "¿Conoces al jefe de Lucía?", de: "Kennst du Lucías Chef?", alt: [ "¿Conoces tú al jefe de Lucía?", "¿Tú conoces al jefe de Lucía?" ], gap: [ "Conoces", "Sabes", "Conoce" ], why: "Menschen kennt man, also *conocer*.", rule: saber-conocer }
+      - { id: s03, es: "Mis compañeros saben inglés.", de: "Meine Kollegen können Englisch.", alt: [ "Mis compañeros hablan inglés." ], gap: [ "saben", "conocen", "sabes" ], why: "Eine Sprache hat man gelernt, also *saber*.", rule: saber-conocer }
+      - { id: s04, es: "Conozco bien esta empresa.", de: "Ich kenne diese Firma gut.", alt: [ "Yo conozco bien esta empresa.", "Conozco esta empresa bien." ], gap: [ "Conozco", "Sé", "Conoce" ], why: "Eine Firma kennt man, also *conozco*.", rule: saber-conocer }
+      - { id: s05, es: "Mateo no sabe nadar.", de: "Mateo kann nicht schwimmen.", gap: [ "sabe", "conoce", "puedo" ], why: "Schwimmen hat man gelernt oder nicht, also *saber*.", rule: saber-conocer }
+      - { id: s06, es: "El jefe acaba de salir.", de: "Der Chef ist gerade hinausgegangen.", alt: [ "El jefe ha salido ahora mismo.", "Acaba de salir el jefe.", "El jefe se acaba de ir." ], gap: [ "de", "a", "que" ], why: "„Gerade eben“ heißt *acabar de*.", rule: acabar-de }
+  - rule:
+      id: relativ-que
+      title: "Der Mann, der …: que"
+      text:
+        - "*Que* verbindet zwei Sätze: *el hombre que vive aquí*, „der Mann, der hier wohnt“."
+        - "Es bleibt immer gleich, für Menschen und Dinge, Einzahl und Mehrzahl. Ein Komma steht hier nicht."
+      examples:
+        - { es: "la mujer que trabaja aquí", de: "die Frau, die hier arbeitet" }
+        - { es: "el libro que leo", de: "das Buch, das ich lese" }
+        - { es: "los amigos que tengo", de: "die Freunde, die ich habe" }
+      note: "*Que* darf nie fehlen. Für Orte nimmst du *donde*: *la oficina donde trabajo*."
+    discover:
+      sentences: [ s07, s09 ]
+      q: "Im Deutschen heißt es einmal „die“, einmal „den“. Und im Spanischen?"
+      options: [ "Immer „que“", "Einmal „que“, einmal „el“", "Das Wort fällt weg." ]
+    words:
+      - { id: la-reunion, es: "la reunión", de: "die Besprechung" }
+      - { id: el-ordenador, es: "el ordenador", de: "der Computer" }
+      - { id: la-oficina, es: "la oficina", de: "das Büro" }
+      - { id: el-correo, es: "el correo", de: "die E-Mail, die Post" }
+      - { id: el-cliente, es: "el cliente", de: "der Kunde" }
+    sentences:
+      - { id: s07, es: "La mujer que está hablando es mi jefa.", de: "Die Frau, die gerade spricht, ist meine Chefin.", alt: [ "La mujer que habla es mi jefa.", "La señora que está hablando es mi jefa." ], gap: [ "que", "quien", "donde" ], why: "„Die“ heißt hier *que*.", rule: relativ-que }
+      - { id: s08, es: "Busco el correo que has escrito.", de: "Ich suche die E-Mail, die du geschrieben hast.", alt: [ "Estoy buscando el correo que has escrito.", "Busco el correo que escribiste.", "Yo busco el correo que has escrito.", "Yo estoy buscando el correo que has escrito.", "Yo busco el correo que escribiste." ], gap: [ "escrito", "escribido", "escribir" ], why: "Das Partizip von *escribir* heißt *escrito*.", rule: perfekt-unregelmaessig }
+      - { id: s09, es: "El ordenador que tengo es muy viejo.", de: "Der Computer, den ich habe, ist sehr alt.", gap: [ "que", "el", "lo" ], why: "„Den“ heißt hier *que*.", rule: relativ-que }
+      - { id: s10, es: "Esta es la oficina donde trabajo.", de: "Das ist das Büro, in dem ich arbeite.", alt: [ "Esta es la oficina en la que trabajo.", "Es la oficina donde trabajo.", "Esta es la oficina en que trabajo." ], gap: [ "donde", "que", "dónde" ], why: "Für Orte nimmst du *donde*, hier ohne Akzent, denn es ist keine Frage.", rule: relativ-que }
+      - { id: s11, es: "La reunión empieza a las diez.", de: "Die Besprechung beginnt um zehn Uhr.", alt: [ "A las diez empieza la reunión.", "La reunión comienza a las diez." ], gap: [ "empieza", "empeza", "empiezan" ], why: "Aus e wird ie: *empieza*.", rule: stammwechsel }
+      - { id: s12, es: "¿Conoces al cliente que ha llamado?", de: "Kennst du den Kunden, der angerufen hat?", alt: [ "¿Conoces al cliente que llamó?", "¿Tú conoces al cliente que ha llamado?", "¿Tú conoces al cliente que llamó?" ], gap: [ "al", "el", "del" ], why: "Vor Menschen steht *a*. Aus *a* und *el* wird *al*.", rule: saber-conocer }
+  - rule:
+      id: weil-also
+      title: "Weil, also, obwohl"
+      text:
+        - "*Porque* heißt „weil“, *así que* heißt „also, deshalb“, *aunque* heißt „obwohl“."
+        - "Die Wörter bleiben danach in der normalen Reihenfolge. Das Verb wandert nicht ans Ende."
+      examples:
+        - { es: "porque estoy enfermo", de: "weil ich krank bin" }
+        - { es: "así que me quedo en casa", de: "also bleibe ich zu Hause" }
+        - { es: "aunque hace frío", de: "obwohl es kalt ist" }
+      note: "Fragen stellst du mit zwei Wörtern und Akzent: *¿Por qué?* Die Antwort ist ein Wort ohne Akzent: *Porque …*"
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Ein Satz nennt den Grund, einer die Folge. Welches Wort steht vor der Folge?"
+      options: [ "„Así que“", "„Porque“", "Keins von beiden" ]
+    words:
+      - { id: aunque, es: "aunque", de: "obwohl" }
+      - { id: asi-que, es: "así que", de: "also, deshalb" }
+      - { id: ocupado, es: "ocupado", de: "beschäftigt" }
+      - { id: el-horario, es: "el horario", de: "die Arbeitszeit, der Zeitplan" }
+      - { id: ganar, es: "ganar", de: "verdienen, gewinnen" }
+    sentences:
+      - { id: s13, es: "No puedo ir porque tengo que trabajar.", de: "Ich kann nicht kommen, weil ich arbeiten muss.", alt: [ "Yo no puedo ir porque tengo que trabajar.", "No puedo venir porque tengo que trabajar.", "No puedo ir porque debo trabajar." ], gap: [ "porque", "aunque", "donde" ], why: "„Weil“ heißt *porque*.", rule: weil-also }
+      - { id: s14, es: "Estoy enfermo, así que me quedo en casa.", de: "Ich bin krank, also bleibe ich zu Hause.", alt: [ "Estoy enferma, así que me quedo en casa.", "Estoy enfermo, por eso me quedo en casa.", "Estoy enferma, por eso me quedo en casa." ], gap: [ "quedo", "quedas", "quedar" ], why: "Du sprichst von dir: *me quedo*.", rule: reflexiv }
+      - { id: s15, es: "Lucía trabaja mucho, aunque gana poco.", de: "Lucía arbeitet viel, obwohl sie wenig verdient.", alt: [ "Aunque gana poco, Lucía trabaja mucho.", "Lucía trabaja mucho aunque gane poco." ], gap: [ "aunque", "porque", "para" ], why: "„Obwohl“ heißt *aunque*.", rule: weil-also }
+      - { id: s16, es: "El jefe está muy ocupado hoy.", de: "Der Chef ist heute sehr beschäftigt.", alt: [ "Hoy el jefe está muy ocupado.", "El jefe hoy está muy ocupado.", "Hoy está muy ocupado el jefe." ], gap: [ "está", "es", "ha" ], why: "Beschäftigt ist er gerade jetzt, also *estar*.", rule: ser-estar }
+      - { id: s17, es: "Me gusta mi horario, porque salgo a las tres.", de: "Ich mag meine Arbeitszeit, weil ich um drei Uhr gehe.", gap: [ "gusta", "gustan", "gusto" ], why: "*Horario* ist Einzahl, also *gusta*.", rule: gustar }
+      - { id: s18, es: "¿Por qué has llegado tan tarde?", de: "Warum bist du so spät gekommen?", alt: [ "¿Por qué llegaste tan tarde?", "¿Por qué llegas tan tarde?" ], gap: [ "has", "eres", "estás" ], why: "Auch bei „bist gekommen“ steht *haber*.", rule: perfekt }
+  - rule:
+      id: me-lo
+      title: "Es mir geben: me lo, se lo"
+      text:
+        - "Stehen zwei kleine Wörter vor dem Verb, kommt zuerst die Person, dann die Sache: *Me lo das*, „du gibst es mir“."
+        - "Vor *lo*, *la*, *los*, *las* wird aus *le* und *les* ein *se*: *Se lo doy*, „ich gebe es ihm“."
+      examples:
+        - { es: "te lo explico", de: "ich erkläre es dir" }
+        - { es: "me la ha dado", de: "er hat sie mir gegeben" }
+        - { es: "se los envío", de: "ich schicke sie ihm, ihr oder ihnen" }
+      note: "Bei der Grundform hängen beide hinten dran: *Quiero dártelo*, „ich will es dir geben“."
+    discover:
+      sentences: [ s19, s21 ]
+      q: "„Ich gebe es ihm“ heißt nicht „le lo“. Was ist aus „le“ geworden?"
+      options: [ "„Se“", "„Lo“", "Es ist weggefallen." ]
+    words:
+      - { id: enviar, es: "enviar", de: "schicken" }
+      - { id: el-documento, es: "el documento", de: "das Dokument" }
+      - { id: prestar, es: "prestar", de: "leihen" }
+      - { id: devolver, es: "devolver", de: "zurückgeben" }
+      - { id: el-boligrafo, es: "el bolígrafo", de: "der Kugelschreiber" }
+    sentences:
+      - { id: s19, es: "¿El documento? Te lo envío hoy.", de: "Das Dokument? Ich schicke es dir heute.", alt: [ "¿El documento? Hoy te lo envío.", "¿El documento? Te lo mando hoy.", "¿El documento? Hoy te lo mando." ], gap: [ "lo", "le", "la" ], why: "*Documento* ist männlich, also *lo*.", rule: me-lo }
+      - { id: s20, es: "¿Me prestas un bolígrafo?", de: "Leihst du mir einen Kugelschreiber?", alt: [ "¿Me dejas un bolígrafo?", "¿Me puedes prestar un bolígrafo?", "¿Puedes prestarme un bolígrafo?", "¿Tú me prestas un bolígrafo?" ], gap: [ "Me", "Mi", "Se" ], why: "„Mir“ heißt *me*.", rule: me-lo }
+      - { id: s21, es: "¿La llave? Ya se la he devuelto a Carmen.", de: "Der Schlüssel? Den habe ich Carmen schon zurückgegeben.", alt: [ "¿La llave? Se la he devuelto ya a Carmen.", "¿La llave? Ya se la devolví a Carmen.", "¿La llave? A Carmen ya se la he devuelto." ], gap: [ "se", "le", "lo" ], why: "Vor *la* wird aus *le* ein *se*.", rule: me-lo }
+      - { id: s22, es: "Javier me ha enviado las fotos.", de: "Javier hat mir die Fotos geschickt.", alt: [ "Javier me ha mandado las fotos.", "Javier me envió las fotos.", "Javier me mandó las fotos." ], gap: [ "enviado", "envía", "enviar" ], why: "Nach *ha* steht das Partizip: *enviado*.", rule: perfekt }
+      - { id: s23, es: "¿Tus gafas? Mateo te las trae mañana.", de: "Deine Brille? Mateo bringt sie dir morgen.", alt: [ "¿Tus gafas? Mañana te las trae Mateo.", "¿Tus gafas? Mañana Mateo te las trae." ], gap: [ "las", "les", "la" ], why: "*Gafas* ist im Spanischen weiblich und Mehrzahl, also *las*.", rule: me-lo }
+      - { id: s24, es: "¿El informe? Se lo doy al jefe.", de: "Der Bericht? Den gebe ich dem Chef.", alt: [ "¿El informe? Yo se lo doy al jefe." ], gap: [ "lo", "le", "la" ], why: "*Informe* ist männlich, also *lo*.", rule: me-lo }
+  - rule:
+      id: quedar
+      title: "Verabreden und übrig sein: quedar"
+      text:
+        - "*Quedar* mit einer Uhrzeit oder Person heißt „sich verabreden“: *Hemos quedado a las ocho.*"
+        - "Es heißt auch „noch da sein“: *Quedan dos sillas*, „es sind noch zwei Stühle da“. *Quedarse* mit *me*, *te*, *se* heißt „bleiben“."
+      examples:
+        - { es: "¿Quedamos mañana?", de: "Treffen wir uns morgen?" }
+        - { es: "He quedado con Mateo.", de: "Ich bin mit Mateo verabredet." }
+        - { es: "No queda pan.", de: "Es ist kein Brot mehr da." }
+        - { es: "Me quedan diez euros.", de: "Ich habe noch zehn Euro." }
+      note: "Bei Kleidung hörst du es auch: *Te queda bien*, „es steht dir gut“."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Beide Sätze benutzen „quedar“. Geht es um dasselbe?"
+      options: [ "Nein, einmal um ein Treffen, einmal um etwas, das übrig ist", "Ja, beide Male um ein Treffen", "Ja, beide Male um etwas, das übrig ist" ]
+    words:
+      - { id: quedar, es: "quedar", de: "sich verabreden, übrig sein" }
+      - { id: la-cita, es: "la cita", de: "der Termin, die Verabredung" }
+      - { id: puntual, es: "puntual", de: "pünktlich" }
+      - { id: la-agenda, es: "la agenda", de: "der Terminkalender" }
+      - { id: el-retraso, es: "el retraso", de: "die Verspätung" }
+    sentences:
+      - { id: s25, es: "He quedado con Lucía a las ocho.", de: "Ich bin um acht Uhr mit Lucía verabredet.", alt: [ "He quedado a las ocho con Lucía.", "A las ocho he quedado con Lucía.", "Quedé con Lucía a las ocho.", "Yo he quedado con Lucía a las ocho.", "Yo he quedado a las ocho con Lucía.", "Yo a las ocho he quedado con Lucía.", "Yo quedé con Lucía a las ocho." ], gap: [ "quedado", "quedo", "quedar" ], why: "Nach *he* steht das Partizip: *quedado*.", rule: quedar }
+      - { id: s26, es: "Quedan dos sillas libres.", de: "Es sind noch zwei Stühle frei.", alt: [ "Todavía quedan dos sillas libres.", "Quedan libres dos sillas." ], gap: [ "Quedan", "Queda", "Quedamos" ], why: "Es sind zwei Stühle, also Mehrzahl: *quedan*.", rule: quedar }
+      - { id: s27, es: "¿Quedamos después de la reunión?", de: "Treffen wir uns nach der Besprechung?", alt: [ "¿Nos vemos después de la reunión?", "¿Quedamos tras la reunión?" ], gap: [ "después", "antes", "desde" ], why: "„Nach“ heißt *después de*.", rule: antes-despues }
+      - { id: s28, es: "Tengo una cita el viernes a las once.", de: "Ich habe am Freitag um elf Uhr einen Termin.", alt: [ "El viernes a las once tengo una cita.", "El viernes tengo una cita a las once.", "Yo tengo una cita el viernes a las once.", "Yo el viernes a las once tengo una cita.", "Yo el viernes tengo una cita a las once." ], gap: [ "el", "en", "a" ], why: "Wochentage stehen mit *el*.", rule: desde-hasta }
+      - { id: s29, es: "Mateo nunca es puntual.", de: "Mateo ist nie pünktlich.", alt: [ "Mateo no es puntual nunca.", "Mateo no es nunca puntual." ], gap: [ "nunca", "nada", "nadie" ], why: "„Nie“ heißt *nunca*.", rule: nada-nunca }
+      - { id: s30, es: "El tren tiene un retraso de una hora.", de: "Der Zug hat eine Stunde Verspätung.", alt: [ "El tren tiene una hora de retraso.", "El tren lleva una hora de retraso." ], gap: [ "un", "una", "el" ], why: "*Retraso* ist männlich, also *un*.", rule: artikel }
+
+dialog:
+  title: "Ein Termin mit Lucía"
+  setting: "Lucía arbeitet einen Monat in einem Museum in Cusco. Ihr wollt euch treffen, aber sie hat viel zu tun."
+  partner: lucia
+  turns:
+    - { es: "¡Hola! Estoy muy ocupada. ¿Es importante?", de: "Hallo! Ich bin sehr beschäftigt. Ist es wichtig?" }
+    - options: [ "No, solo quiero quedar contigo.", "No, solo quiero perder contigo.", "No, solo quiero romper contigo." ]
+      de: "Nein, ich will mich nur mit dir verabreden."
+      why: "*Quedar* mit einer Person heißt „sich verabreden“."
+    - { es: "Vale. Hoy no puedo, porque tengo una reunión.", de: "Okay. Heute kann ich nicht, weil ich eine Besprechung habe." }
+    - options: [ "¿Y mañana? ¿Queda tiempo en tu agenda?", "¿Y mañana? ¿Quedan tiempo en tu agenda?", "¿Y mañana? ¿Conoce tiempo en tu agenda?" ]
+      de: "Und morgen? Ist noch Zeit in deinem Terminkalender?"
+      why: "*Tiempo* ist Einzahl, also *queda*."
+    - { es: "Mañana viene el jefe. ¿Lo conoces?", de: "Morgen kommt der Chef. Kennst du ihn?" }
+    - options: [ "No, pero sé cómo se llama.", "No, pero conozco cómo se llama.", "No, pero sé cómo me llama." ]
+      de: "Nein, aber ich weiß, wie er heißt."
+      why: "Du weißt eine Tatsache, also *saber*."
+    - { es: "Quiere el documento que he escrito, y no está listo.", de: "Er will das Dokument, das ich geschrieben habe, und es ist nicht fertig." }
+    - options: [ "Te ayudo, así que mañana se lo das.", "Te ayudo, así que mañana le lo das.", "Te ayudo, aunque mañana se la das." ]
+      de: "Ich helfe dir, also gibst du es ihm morgen."
+      why: "Vor *lo* wird aus *le* ein *se*."
+    - { es: "¡Eres un sol! Entonces, ¿quedamos el viernes a las siete?", de: "Du bist ein Schatz! Treffen wir uns dann am Freitag um sieben?" }
+    - options: [ "Perfecto. ¿En la plaza que tiene la fuente?", "Perfecto. ¿En la plaza quien tiene la fuente?", "Perfecto. ¿En la plaza lo tiene la fuente?" ]
+      de: "Perfekt. Auf dem Platz, der den Brunnen hat?"
+      why: "„Der“ heißt hier *que*."
+    - { es: "Sí. ¡Y esta vez, puntual, por favor!", de: "Ja. Und diesmal bitte pünktlich!" }
+
+story:
+  title: "La llave del museo"
+  lines:
+    - { es: "Lucía trabaja en un museo que está en el centro de Cusco.", de: "Lucía arbeitet in einem Museum, das im Zentrum von Cusco liegt." }
+    - { es: "Hoy es la primera en llegar, pero la puerta está cerrada.", de: "Heute kommt sie als Erste an, aber die Tür ist geschlossen." }
+    - { es: "¿Quién tiene la llave?", de: "Wer hat den Schlüssel?", voice: lucia }
+    - { es: "Un compañero dice que se la ha dado al jefe.", de: "Ein Kollege sagt, dass er ihn dem Chef gegeben hat." }
+    - { es: "El jefe dice que se la ha prestado a Lucía.", de: "Der Chef sagt, dass er ihn Lucía geliehen hat." }
+    - { es: "¿A mí? ¡Imposible!", de: "Mir? Unmöglich!", voice: lucia }
+    - { es: "Llueve, y diez clientes esperan en la calle.", de: "Es regnet, und zehn Kunden warten auf der Straße." }
+    - { es: "Lucía busca un pañuelo en su chaqueta y encuentra algo frío.", de: "Lucía sucht in ihrer Jacke ein Taschentuch und findet etwas Kaltes." }
+    - { es: "Buenos días a todos. El museo está abierto.", de: "Guten Morgen allerseits. Das Museum ist geöffnet.", voice: lucia }
+  questions:
+    - { q: "Warum kann Lucía nicht hinein?", options: [ "Die Tür ist geschlossen.", "Das Museum hat Ruhetag.", "Sie hat Verspätung." ] }
+    - { q: "Wer wartet im Regen?", options: [ "Zehn Kunden", "Zwei Kollegen", "Der Chef" ] }
+    - { q: "Wo war der Schlüssel?", options: [ "In Lucías Jacke", "Beim Chef", "Im Büro" ] }
+
+listening:
+  title: "Nachricht vom Chef"
+  setting: "Du hilfst eine Woche in Lucías Museum aus. Der Chef hat dir eine Nachricht hinterlassen."
+  lines:
+    - { es: "Buenos días. Soy el jefe del museo.", de: "Guten Morgen. Hier ist der Chef vom Museum.", voice: javier }
+    - { es: "Mi avión tiene retraso, así que llego por la tarde.", de: "Mein Flugzeug hat Verspätung, also komme ich am Nachmittag an.", voice: javier }
+    - { es: "La reunión empieza a las cuatro, no a las once.", de: "Die Besprechung beginnt um vier, nicht um elf.", voice: javier }
+    - { es: "El documento que necesitas está en mi ordenador.", de: "Das Dokument, das du brauchst, ist auf meinem Computer.", voice: javier }
+    - { es: "Lucía sabe abrirlo y te lo puede enviar.", de: "Lucía weiß, wie man es öffnet, und kann es dir schicken.", voice: javier }
+    - { es: "También viene una clienta que conoce a mi mujer.", de: "Es kommt auch eine Kundin, die meine Frau kennt.", voice: javier }
+    - { es: "Se llama Ana Torres y siempre es muy puntual.", de: "Sie heißt Ana Torres und ist immer sehr pünktlich.", voice: javier }
+  gist: { q: "Was will der Chef mitteilen?", options: [ "Er kommt später, und die Besprechung verschiebt sich.", "Er ist krank und sagt alles ab.", "Er sucht einen neuen Kollegen." ] }
+  details:
+    - { q: "Wann beginnt die Besprechung?", options: [ "Um vier", "Um elf", "Um sieben" ] }
+    - { q: "Wo ist das Dokument?", options: [ "Auf dem Computer vom Chef", "In Lucías Jacke", "Bei der Kundin" ] }
+    - { q: "Was weißt du über Ana Torres?", options: [ "Sie ist immer pünktlich.", "Sie hat Verspätung.", "Sie arbeitet im Museum." ] }
+  points:
+    - "Das Flugzeug vom Chef hat Verspätung."
+    - "Er kommt am Nachmittag."
+    - "Die Besprechung beginnt um vier statt um elf."
+    - "Lucía kann das Dokument vom Computer schicken."
+    - "Eine Kundin kommt, Ana Torres, die immer pünktlich ist."
+
+tell:
+  title: "Meine Arbeit"
+  task: "Erzähl von deiner Arbeit oder von einer Arbeit, die du gern machen willst."
+  voice: lucia
+  cues:
+    - { de: "Wo arbeitest du?", es: "Trabajo en una empresa que …" }
+    - { de: "Was magst du daran, was nicht?", es: "Me gusta …, porque … Aunque …" }
+    - { de: "Mit wem arbeitest du?", es: "Mis compañeros son …" }
+  lines:
+    - { es: "Trabajo en un museo que está en el centro.", de: "Ich arbeite in einem Museum, das im Zentrum liegt." }
+    - { es: "Me gusta mi trabajo, porque conozco a mucha gente.", de: "Ich mag meine Arbeit, weil ich viele Leute kennenlerne." }
+    - { es: "Aunque a veces tengo demasiadas reuniones, mis compañeros son muy simpáticos.", de: "Obwohl ich manchmal zu viele Besprechungen habe, sind meine Kollegen sehr nett." }
+
+reading:
+  title: "El primer día de Javier"
+  words:
+    - { id: la-corbata, es: "la corbata", de: "die Krawatte" }
+    - { id: el-pasaporte, es: "el pasaporte", de: "der Pass" }
+    - { id: el-turista, es: "el turista", de: "der Tourist" }
+    - { id: la-llama, es: "la llama", de: "das Lama" }
+    - { id: el-traje, es: "el traje", de: "der Anzug" }
+    - { id: el-folleto, es: "el folleto", de: "der Prospekt" }
+    - { id: peligroso, es: "peligroso", de: "gefährlich" }
+    - { id: el-sueldo, es: "el sueldo", de: "das Gehalt" }
+    - { id: el-grupo, es: "el grupo", de: "die Gruppe" }
+    - { id: seguir, es: "seguir", de: "folgen" }
+  lines:
+    - { es: "Javier ha encontrado un trabajo en Cusco.", de: "Javier hat in Cusco eine Arbeit gefunden." }
+    - { es: "Es guía para turistas, aunque no conoce la ciudad.", de: "Er ist Reiseführer für Touristen, obwohl er die Stadt nicht kennt." }
+    - { es: "El sueldo es bajo, pero le dan un traje y una corbata.", de: "Das Gehalt ist niedrig, aber er bekommt einen Anzug und eine Krawatte." }
+    - { es: "Hoy va con un grupo de diez personas y lleva un folleto.", de: "Heute ist er mit einer Gruppe von zehn Personen unterwegs und hat einen Prospekt dabei." }
+    - { es: "En una calle hay una llama que no quiere moverse.", de: "In einer Straße steht ein Lama, das sich nicht bewegen will." }
+    - { es: "No es peligrosa. Solo quiere mi folleto.", de: "Es ist nicht gefährlich. Es will nur meinen Prospekt.", voice: javier }
+    - { es: "La llama se come el folleto y después un pasaporte.", de: "Das Lama frisst den Prospekt und danach einen Pass." }
+    - { es: "Ahora la llama camina y el grupo la sigue.", de: "Jetzt läuft das Lama los, und die Gruppe folgt ihm." }
+    - { es: "¡Muy bien! Ella sí conoce la ciudad.", de: "Sehr gut! Das Lama kennt die Stadt wirklich.", voice: javier }
+  questions:
+    - { q: "Als was arbeitet Javier?", options: [ "Als Reiseführer", "Als Taxifahrer", "Als Koch" ] }
+    - { q: "Was frisst das Lama?", options: [ "Einen Prospekt und einen Pass", "Eine Krawatte", "Javiers Hut" ] }
+    - { q: "Wer führt die Gruppe am Ende?", options: [ "Das Lama", "Javier", "Eine Touristin" ] }
+
+literal:
+  dialog:
+    - "Hallo! Ich-bin sehr beschäftigt. Es-ist wichtig?"
+    - "Nein, nur ich-will verabreden mit-dir."
+    - "Okay. Heute nicht ich-kann, weil ich-habe eine Besprechung."
+    - "Und morgen? Bleibt Zeit in deinem Terminkalender?"
+    - "Morgen kommt der Chef. Ihn kennst?"
+    - "Nein, aber ich-weiß wie sich er-nennt."
+    - "Er-will das Dokument das ich-habe geschrieben, und nicht ist fertig."
+    - "Dir ich-helfe, so dass morgen ihm es gibst."
+    - "Du-bist eine Sonne! Dann, verabreden-wir den Freitag um die sieben?"
+    - "Perfekt. Auf dem Platz der hat den Brunnen?"
+    - "Ja. Und dieses Mal, pünktlich, für Gefallen!"
+  story:
+    - "Lucía arbeitet in einem Museum das ist in dem Zentrum von Cusco."
+    - "Heute sie-ist die erste in ankommen, aber die Tür ist geschlossen."
+    - "Wer hat den Schlüssel?"
+    - "Ein Kollege sagt dass ihm sie er-hat gegeben zum Chef."
+    - "Der Chef sagt dass ihr sie er-hat geliehen zu Lucía."
+    - "Zu mir? Unmöglich!"
+    - "Es-regnet, und zehn Kunden warten auf der Straße."
+    - "Lucía sucht ein Taschentuch in ihrer Jacke und findet etwas kalt."
+    - "Gute Tage zu allen. Das Museum ist geöffnet."
+  listening:
+    - "Gute Tage. Ich-bin der Chef vom Museum."
+    - "Mein Flugzeug hat Verspätung, so dass ich-ankomme durch den Nachmittag."
+    - "Die Besprechung beginnt um die vier, nicht um die elf."
+    - "Das Dokument das du-brauchst ist in meinem Computer."
+    - "Lucía weiß öffnen-es und dir es kann schicken."
+    - "Auch kommt eine Kundin die kennt zu meiner Frau."
+    - "Sich nennt Ana Torres und immer sie-ist sehr pünktlich."
+  reading:
+    - "Javier hat gefunden eine Arbeit in Cusco."
+    - "Er-ist Führer für Touristen, obwohl nicht er-kennt die Stadt."
+    - "Das Gehalt ist niedrig, aber ihm sie-geben einen Anzug und eine Krawatte."
+    - "Heute er-geht mit einer Gruppe von zehn Personen und trägt einen Prospekt."
+    - "In einer Straße es-gibt ein Lama das nicht will bewegen-sich."
+    - "Nicht sie-ist gefährlich. Nur sie-will meinen Prospekt."
+    - "Das Lama sich frisst den Prospekt und danach einen Pass."
+    - "Jetzt das Lama geht und die Gruppe sie folgt."
+    - "Sehr gut! Sie ja kennt die Stadt."

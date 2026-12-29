@@ -1,6 +1,7 @@
 import { useState } from 'react'
-import { units } from '../content'
+import { paths, units, type Path } from '../content'
 import type { Day } from '../core/dates'
+import { pathOf } from '../core/path'
 import { firstOpenUnit } from '../core/session'
 import { belongsTo, emptyProgress, parseProgress, type Progress } from '../core/progress'
 import { exportProgress } from '../platform/storage'
@@ -13,7 +14,7 @@ import { PronunciationSettings } from './PronunciationSettings'
 import { language, otherApps } from '../language'
 import { appVersion, reportUrl } from './report'
 
-type Props = { progress: Progress; today: Day; onReplace: (progress: Progress) => void; onPlacement: () => void }
+type Props = { progress: Progress; today: Day; onReplace: (progress: Progress) => void; onPlacement: () => void; onPath: (id: Path['id']) => void }
 
 /** Hinweise zum Backup stehen oben, die zum Löschen unter ihrem Knopf. */
 type Place = 'backup' | 'reset'
@@ -22,7 +23,8 @@ type Pending = { progress: Progress; question: string; action: string }
 
 const showUp = (element: HTMLElement | null) => element?.scrollIntoView({ block: 'center' })
 
-export function SettingsView({ progress, today, onReplace, onPlacement }: Props) {
+export function SettingsView({ progress, today, onReplace, onPlacement, onPath }: Props) {
+  const path = pathOf(paths, progress)
   const [pending, setPending] = useState<Pending>()
   const [message, setMessage] = useState('')
   const [place, setPlace] = useState<Place>('backup')
@@ -108,7 +110,21 @@ export function SettingsView({ progress, today, onReplace, onPlacement }: Props)
             </label>
           </section>
 
-          {firstOpenUnit(units, progress) < units.length - 1 && (
+          {paths.length > 1 && (
+            <section className="note">
+              <h2>Lernpfad</h2>
+              <p>Bestimmt, welche Einheiten drankommen. Wörter, Serie und Rekorde gelten für beide.</p>
+              <div className="column">
+                {paths.map((p) => (
+                  <button key={p.id} className="choice" aria-pressed={p === path} onClick={() => p !== path && onPath(p.id)}>
+                    {p.title}
+                  </button>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {firstOpenUnit(path.units, progress) < path.units.length - 1 && (
             <section className="note">
               <h2>Einstufung</h2>
               <p>Du kannst schon mehr, als deine nächste Lektion verlangt? Ein Test von etwa fünf Minuten sucht die passende Einheit. Dein Lernstand bleibt erhalten.</p>

@@ -2,7 +2,10 @@ id: my-school
 title: Meine Schule
 subtitle: Über Schule, Fächer und den Alltag sprechen
 stage: 1
-picture: { en: Tower Bridge in London, de: Die Tower Bridge in London }
+picture:
+  en: "Tower Bridge in London"
+  de: "Die Tower Bridge in London"
+  about: "Die Tower Bridge wurde 1894 eröffnet. Für große Schiffe klappt die Straße nach oben, etwa 800 Mal im Jahr. 1952 stand noch ein Doppeldeckerbus auf der Brücke, als sie aufging. Der Fahrer gab Gas und sprang mit dem Bus über den Spalt."
 lessons:
   - rule:
       id: be

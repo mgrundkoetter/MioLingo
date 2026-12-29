@@ -2,7 +2,10 @@ id: weekend
 title: Das Wochenende
 subtitle: Erzählen, was du gemacht hast
 stage: 3
-picture: { it: La Costiera amalfitana, de: Die Amalfiküste }
+picture:
+  it: "La Costiera amalfitana"
+  de: "Die Amalfiküste"
+  about: "Die Amalfiküste liegt südlich von Neapel, ihre Dörfer kleben an steilen Felsen. Auf den Terrassen wachsen besonders große Zitronen. Das kleine Amalfi war im Mittelalter eine mächtige Seerepublik."
 
 lessons:
   - rule:

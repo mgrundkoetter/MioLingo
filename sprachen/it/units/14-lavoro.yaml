@@ -2,7 +2,10 @@ id: lavoro
 title: Arbeit und Kollegen
 subtitle: Termine, Aufgaben und Absprachen
 stage: 3
-picture: { it: La Cinquecento, de: Der Fiat 500 in Turin }
+picture:
+  it: "La Cinquecento"
+  de: "Der Fiat 500 in Turin"
+  about: "Der kleine Fiat 500 kam 1957 auf den Markt und ist nicht einmal drei Meter lang. Mit ihm konnten sich viele Familien zum ersten Mal ein Auto leisten. Hinter ihm steht die Mole Antonelliana, das Wahrzeichen von Turin."
 
 lessons:
   - rule:

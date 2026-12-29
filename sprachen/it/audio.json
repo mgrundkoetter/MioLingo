@@ -7147,6 +7147,2838 @@
   "text": "Mi piacerebbe vivere in un piccolo paese vicino a una grande città.",
   "voice": "marco"
  },
+ "a-scuola.la-materia": {
+  "text": "la materia",
+  "voice": "marco"
+ },
+ "a-scuola.la-classe": {
+  "text": "la classe",
+  "voice": "marco"
+ },
+ "a-scuola.laula": {
+  "text": "l'aula",
+  "voice": "marco"
+ },
+ "a-scuola.il-compagno-di-banco": {
+  "text": "il compagno di banco",
+  "voice": "sofia"
+ },
+ "a-scuola.la-matematica": {
+  "text": "la matematica",
+  "voice": "sofia"
+ },
+ "a-scuola.s01": {
+  "text": "Quale materia ti piace di più?",
+  "voice": "sofia"
+ },
+ "a-scuola.s02": {
+  "text": "Chi è il tuo compagno di banco?",
+  "voice": "marco"
+ },
+ "a-scuola.s03": {
+  "text": "Perché studi matematica stasera?",
+  "voice": "giulia"
+ },
+ "a-scuola.s04": {
+  "text": "Quali materie hai oggi?",
+  "voice": "marco"
+ },
+ "a-scuola.s05": {
+  "text": "La nostra aula è molto grande.",
+  "voice": "sofia"
+ },
+ "a-scuola.s06": {
+  "text": "Che cosa fate in classe oggi?",
+  "voice": "marco"
+ },
+ "a-scuola.terzo": {
+  "text": "terzo",
+  "voice": "giulia"
+ },
+ "a-scuola.quinto": {
+  "text": "quinto",
+  "voice": "sofia"
+ },
+ "a-scuola.la-fila": {
+  "text": "la fila",
+  "voice": "sofia"
+ },
+ "a-scuola.la-pagina": {
+  "text": "la pagina",
+  "voice": "giulia"
+ },
+ "a-scuola.il-banco": {
+  "text": "il banco",
+  "voice": "marco"
+ },
+ "a-scuola.s07": {
+  "text": "La prima lezione è alle otto.",
+  "voice": "giulia"
+ },
+ "a-scuola.s08": {
+  "text": "Leo fa la quinta elementare.",
+  "voice": "marco"
+ },
+ "a-scuola.s09": {
+  "text": "Il mio banco è in terza fila.",
+  "voice": "sofia"
+ },
+ "a-scuola.s10": {
+  "text": "Oggi è il ventesimo giorno di scuola.",
+  "voice": "giulia"
+ },
+ "a-scuola.s11": {
+  "text": "Apriamo il libro a pagina venti.",
+  "voice": "marco"
+ },
+ "a-scuola.s12": {
+  "text": "Il primo giorno di scuola sono sempre stanco.",
+  "voice": "sofia"
+ },
+ "a-scuola.la-penna": {
+  "text": "la penna",
+  "voice": "sofia"
+ },
+ "a-scuola.la-gomma": {
+  "text": "la gomma",
+  "voice": "marco"
+ },
+ "a-scuola.il-quaderno": {
+  "text": "il quaderno",
+  "voice": "marco"
+ },
+ "a-scuola.dare": {
+  "text": "dare",
+  "voice": "sofia"
+ },
+ "a-scuola.attento": {
+  "text": "attento",
+  "voice": "marco"
+ },
+ "a-scuola.s13": {
+  "text": "Come stanno i tuoi genitori?",
+  "voice": "marco"
+ },
+ "a-scuola.s14": {
+  "text": "Oggi sto a casa perché piove.",
+  "voice": "giulia"
+ },
+ "a-scuola.s15": {
+  "text": "L'insegnante dà un quaderno a Leo.",
+  "voice": "marco"
+ },
+ "a-scuola.s16": {
+  "text": "Dai la gomma a Marco?",
+  "voice": "sofia"
+ },
+ "a-scuola.s17": {
+  "text": "Dobbiamo stare attenti in classe.",
+  "voice": "marco"
+ },
+ "a-scuola.s18": {
+  "text": "Questa penna è di Giulia.",
+  "voice": "giulia"
+ },
+ "a-scuola.dire": {
+  "text": "dire",
+  "voice": "sofia"
+ },
+ "a-scuola.la-risposta": {
+  "text": "la risposta",
+  "voice": "marco"
+ },
+ "a-scuola.la-ricreazione": {
+  "text": "la ricreazione",
+  "voice": "marco"
+ },
+ "a-scuola.la-bugia": {
+  "text": "la bugia",
+  "voice": "sofia"
+ },
+ "a-scuola.la-bibita": {
+  "text": "la bibita",
+  "voice": "marco"
+ },
+ "a-scuola.s19": {
+  "text": "Leo non dice mai bugie.",
+  "voice": "marco"
+ },
+ "a-scuola.s20": {
+  "text": "Che cosa bevete a ricreazione?",
+  "voice": "marco"
+ },
+ "a-scuola.s21": {
+  "text": "Oggi dico io la risposta.",
+  "voice": "giulia"
+ },
+ "a-scuola.s22": {
+  "text": "A scuola beviamo solo acqua.",
+  "voice": "marco"
+ },
+ "a-scuola.s23": {
+  "text": "Questa bibita è troppo dolce.",
+  "voice": "sofia"
+ },
+ "a-scuola.s24": {
+  "text": "La ricreazione comincia alle dieci e mezza.",
+  "voice": "marco"
+ },
+ "a-scuola.neanche": {
+  "text": "neanche",
+  "voice": "sofia"
+ },
+ "a-scuola.oppure": {
+  "text": "oppure",
+  "voice": "marco"
+ },
+ "a-scuola.larte": {
+  "text": "l'arte",
+  "voice": "giulia"
+ },
+ "a-scuola.linglese": {
+  "text": "l'inglese",
+  "voice": "marco"
+ },
+ "a-scuola.lastuccio": {
+  "text": "l'astuccio",
+  "voice": "marco"
+ },
+ "a-scuola.s25": {
+  "text": "Il martedì abbiamo arte e inglese.",
+  "voice": "giulia"
+ },
+ "a-scuola.s26": {
+  "text": "Prendi la penna o la gomma?",
+  "voice": "marco"
+ },
+ "a-scuola.s27": {
+  "text": "Anche Leo ha un astuccio nuovo.",
+  "voice": "sofia"
+ },
+ "a-scuola.s28": {
+  "text": "Non lo so neanche io.",
+  "voice": "marco"
+ },
+ "a-scuola.s29": {
+  "text": "Anch'io studio inglese.",
+  "voice": "giulia"
+ },
+ "a-scuola.s30": {
+  "text": "Mangi a casa oppure a scuola?",
+  "voice": "sofia"
+ },
+ "a-scuola.la-campanella": {
+  "text": "la campanella",
+  "voice": "giulia"
+ },
+ "a-scuola.la-lavagna": {
+  "text": "la lavagna",
+  "voice": "giulia"
+ },
+ "a-scuola.il-gesso": {
+  "text": "il gesso",
+  "voice": "marco"
+ },
+ "a-scuola.il-voto": {
+  "text": "il voto",
+  "voice": "giulia"
+ },
+ "a-scuola.il-compito": {
+  "text": "il compito",
+  "voice": "marco"
+ },
+ "a-scuola.la-mensa": {
+  "text": "la mensa",
+  "voice": "sofia"
+ },
+ "a-scuola.il-professore": {
+  "text": "il professore",
+  "voice": "sofia"
+ },
+ "a-scuola.il-disegno": {
+  "text": "il disegno",
+  "voice": "marco"
+ },
+ "a-scuola.difficile": {
+  "text": "difficile",
+  "voice": "marco"
+ },
+ "a-scuola.zitto": {
+  "text": "zitto",
+  "voice": "sofia"
+ },
+ "a-scuola.dialog-1": {
+  "text": "Ciao! Io faccio la quinta. E tu, che classe fai?",
+  "voice": "leo"
+ },
+ "a-scuola.dialog-2": {
+  "text": "Faccio la sesta, in Germania.",
+  "voice": "marco"
+ },
+ "a-scuola.dialog-3": {
+  "text": "Quale materia ti piace di più?",
+  "voice": "leo"
+ },
+ "a-scuola.dialog-4": {
+  "text": "Mi piace l'arte, perché disegno bene.",
+  "voice": "marco"
+ },
+ "a-scuola.dialog-5": {
+  "text": "Anch'io disegno! Ma come sono gli insegnanti?",
+  "voice": "leo"
+ },
+ "a-scuola.dialog-6": {
+  "text": "Sono simpatici, ma danno sempre compiti.",
+  "voice": "marco"
+ },
+ "a-scuola.dialog-7": {
+  "text": "Uffa! E che cosa fate a ricreazione?",
+  "voice": "leo"
+ },
+ "a-scuola.dialog-8": {
+  "text": "Giochiamo a calcio oppure parliamo.",
+  "voice": "marco"
+ },
+ "a-scuola.dialog-9": {
+  "text": "E dite anche le parolacce?",
+  "voice": "leo"
+ },
+ "a-scuola.dialog-10": {
+  "text": "No, non diciamo mai parolacce.",
+  "voice": "marco"
+ },
+ "a-scuola.dialog-11": {
+  "text": "Peccato! Io ho già una lista!",
+  "voice": "leo"
+ },
+ "a-scuola.story-1": {
+  "text": "È il primo giorno di scuola e Leo è in ritardo.",
+  "voice": "giulia"
+ },
+ "a-scuola.story-2": {
+  "text": "Corre in aula, ma vede solo ragazzi molto alti.",
+  "voice": "giulia"
+ },
+ "a-scuola.story-3": {
+  "text": "Buongiorno! Tu chi sei? E perché stai in piedi?",
+  "voice": "marco"
+ },
+ "a-scuola.story-4": {
+  "text": "Sono Leo. Non c'è un banco libero!",
+  "voice": "leo"
+ },
+ "a-scuola.story-5": {
+  "text": "Il professore dà a Leo una sedia e un libro enorme.",
+  "voice": "giulia"
+ },
+ "a-scuola.story-6": {
+  "text": "Ma io non capisco niente!",
+  "voice": "leo"
+ },
+ "a-scuola.story-7": {
+  "text": "Certo. Questa è la terza media.",
+  "voice": "marco"
+ },
+ "a-scuola.story-8": {
+  "text": "Leo guarda il calendario: per la quinta la scuola comincia domani!",
+  "voice": "giulia"
+ },
+ "a-scuola.listening-1": {
+  "text": "Buongiorno, ragazzi! Oggi l'orario è un po' diverso.",
+  "voice": "marco"
+ },
+ "a-scuola.listening-2": {
+  "text": "La seconda B ha arte alle otto.",
+  "voice": "marco"
+ },
+ "a-scuola.listening-3": {
+  "text": "La terza C non ha inglese: la professoressa Neri sta male.",
+  "voice": "marco"
+ },
+ "a-scuola.listening-4": {
+  "text": "Alle undici c'è un incontro con uno scrittore, in biblioteca.",
+  "voice": "marco"
+ },
+ "a-scuola.listening-5": {
+  "text": "Chi ha un astuccio rosso con un gatto? È qui!",
+  "voice": "marco"
+ },
+ "a-scuola.listening-6": {
+  "text": "La ricreazione è fuori, perché c'è il sole.",
+  "voice": "marco"
+ },
+ "a-scuola.listening-7": {
+  "text": "Buona giornata e state attenti!",
+  "voice": "marco"
+ },
+ "a-scuola.reading-1": {
+  "text": "La campanella suona e il professor Ricci entra in aula.",
+  "voice": "sofia"
+ },
+ "a-scuola.reading-2": {
+  "text": "Tutti stanno zitti: oggi c'è un compito difficile.",
+  "voice": "sofia"
+ },
+ "a-scuola.reading-3": {
+  "text": "Il professore prende il gesso e scrive una domanda: che cos'è il coraggio?",
+  "voice": "sofia"
+ },
+ "a-scuola.reading-4": {
+  "text": "Matteo guarda la lavagna, ma non ha idee.",
+  "voice": "sofia"
+ },
+ "a-scuola.reading-5": {
+  "text": "Poi scrive solo una parola: questo.",
+  "voice": "sofia"
+ },
+ "a-scuola.reading-6": {
+  "text": "Fa un piccolo disegno, dà il compito e va a mensa.",
+  "voice": "sofia"
+ },
+ "a-scuola.reading-7": {
+  "text": "Il giorno dopo il professore ride e dà i voti.",
+  "voice": "sofia"
+ },
+ "a-scuola.reading-8": {
+  "text": "Matteo ha un dieci! Ma il disegno è brutto, dice il professore.",
+  "voice": "sofia"
+ },
+ "la-mia-regione.nessuno": {
+  "text": "nessuno",
+  "voice": "marco"
+ },
+ "la-mia-regione.la-regione": {
+  "text": "la regione",
+  "voice": "marco"
+ },
+ "la-mia-regione.il-capoluogo": {
+  "text": "il capoluogo",
+  "voice": "marco"
+ },
+ "la-mia-regione.il-nord": {
+  "text": "il nord",
+  "voice": "marco"
+ },
+ "la-mia-regione.il-sud": {
+  "text": "il sud",
+  "voice": "giulia"
+ },
+ "la-mia-regione.s01": {
+  "text": "Non abitiamo più al nord.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.s02": {
+  "text": "Non c'è nessuno in piazza.",
+  "voice": "marco"
+ },
+ "la-mia-regione.s03": {
+  "text": "Nessuno conosce questo paese.",
+  "voice": "sofia"
+ },
+ "la-mia-regione.s04": {
+  "text": "Il capoluogo della Toscana è Firenze.",
+  "voice": "marco"
+ },
+ "la-mia-regione.s05": {
+  "text": "Nella nostra regione non nevica più.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.s06": {
+  "text": "Al sud fa molto caldo.",
+  "voice": "marco"
+ },
+ "la-mia-regione.la-bandiera": {
+  "text": "la bandiera",
+  "voice": "giulia"
+ },
+ "la-mia-regione.il-costume": {
+  "text": "il costume",
+  "voice": "sofia"
+ },
+ "la-mia-regione.labitante": {
+  "text": "l'abitante",
+  "voice": "sofia"
+ },
+ "la-mia-regione.la-corsa": {
+  "text": "la corsa",
+  "voice": "giulia"
+ },
+ "la-mia-regione.lusanza": {
+  "text": "l'usanza",
+  "voice": "sofia"
+ },
+ "la-mia-regione.s07": {
+  "text": "Carla porta il suo costume rosso.",
+  "voice": "sofia"
+ },
+ "la-mia-regione.s08": {
+  "text": "Paolo cerca la sua bandiera.",
+  "voice": "marco"
+ },
+ "la-mia-regione.s09": {
+  "text": "Gli abitanti amano la loro città.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.s10": {
+  "text": "Ogni paese ha le sue usanze.",
+  "voice": "sofia"
+ },
+ "la-mia-regione.s11": {
+  "text": "Suo nonno ha vinto la corsa.",
+  "voice": "marco"
+ },
+ "la-mia-regione.s12": {
+  "text": "Marta e Luca hanno perso la loro bandiera.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.laggiu": {
+  "text": "laggiù",
+  "voice": "marco"
+ },
+ "la-mia-regione.lassu": {
+  "text": "lassù",
+  "voice": "giulia"
+ },
+ "la-mia-regione.dappertutto": {
+  "text": "dappertutto",
+  "voice": "giulia"
+ },
+ "la-mia-regione.il-bidone": {
+  "text": "il bidone",
+  "voice": "marco"
+ },
+ "la-mia-regione.i-rifiuti": {
+  "text": "i rifiuti",
+  "voice": "giulia"
+ },
+ "la-mia-regione.s13": {
+  "text": "Il bidone giallo è laggiù.",
+  "voice": "marco"
+ },
+ "la-mia-regione.s14": {
+  "text": "Lassù c'è un vecchio castello.",
+  "voice": "sofia"
+ },
+ "la-mia-regione.s15": {
+  "text": "Ci sono rifiuti dappertutto.",
+  "voice": "marco"
+ },
+ "la-mia-regione.s16": {
+  "text": "Qui la gente è gentile.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.s17": {
+  "text": "Dove metto questi rifiuti?",
+  "voice": "marco"
+ },
+ "la-mia-regione.s18": {
+  "text": "Siamo andati là a piedi.",
+  "voice": "sofia"
+ },
+ "la-mia-regione.la-processione": {
+  "text": "la processione",
+  "voice": "giulia"
+ },
+ "la-mia-regione.il-natale": {
+  "text": "il Natale",
+  "voice": "marco"
+ },
+ "la-mia-regione.la-pasqua": {
+  "text": "la Pasqua",
+  "voice": "marco"
+ },
+ "la-mia-regione.la-maschera": {
+  "text": "la maschera",
+  "voice": "giulia"
+ },
+ "la-mia-regione.la-banda": {
+  "text": "la banda",
+  "voice": "giulia"
+ },
+ "la-mia-regione.s19": {
+  "text": "Stasera esco con mio cugino.",
+  "voice": "marco"
+ },
+ "la-mia-regione.s20": {
+  "text": "A che ora uscite da scuola?",
+  "voice": "marco"
+ },
+ "la-mia-regione.s21": {
+  "text": "La processione esce dalla chiesa.",
+  "voice": "sofia"
+ },
+ "la-mia-regione.s22": {
+  "text": "A carnevale i bambini escono con le maschere.",
+  "voice": "marco"
+ },
+ "la-mia-regione.s23": {
+  "text": "A Natale stiamo tutti a casa.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.s24": {
+  "text": "A Pasqua la banda suona in piazza.",
+  "voice": "marco"
+ },
+ "la-mia-regione.buttare": {
+  "text": "buttare",
+  "voice": "marco"
+ },
+ "la-mia-regione.riciclare": {
+  "text": "riciclare",
+  "voice": "sofia"
+ },
+ "la-mia-regione.la-plastica": {
+  "text": "la plastica",
+  "voice": "marco"
+ },
+ "la-mia-regione.il-vetro": {
+  "text": "il vetro",
+  "voice": "giulia"
+ },
+ "la-mia-regione.separare": {
+  "text": "separare",
+  "voice": "marco"
+ },
+ "la-mia-regione.s25": {
+  "text": "Separate la carta dalla plastica!",
+  "voice": "sofia"
+ },
+ "la-mia-regione.s26": {
+  "text": "Non buttate il vetro qui!",
+  "voice": "marco"
+ },
+ "la-mia-regione.s27": {
+  "text": "Puliamo insieme la spiaggia!",
+  "voice": "giulia"
+ },
+ "la-mia-regione.s28": {
+  "text": "Venite con noi!",
+  "voice": "marco"
+ },
+ "la-mia-regione.s29": {
+  "text": "Riciclate le bottiglie!",
+  "voice": "sofia"
+ },
+ "la-mia-regione.s30": {
+  "text": "Questa borsa è di plastica.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.la-strega": {
+  "text": "la strega",
+  "voice": "sofia"
+ },
+ "la-mia-regione.la-scopa": {
+  "text": "la scopa",
+  "voice": "giulia"
+ },
+ "la-mia-regione.la-calza": {
+  "text": "la calza",
+  "voice": "marco"
+ },
+ "la-mia-regione.il-carbone": {
+  "text": "il carbone",
+  "voice": "sofia"
+ },
+ "la-mia-regione.la-caramella": {
+  "text": "la caramella",
+  "voice": "giulia"
+ },
+ "la-mia-regione.il-tetto": {
+  "text": "il tetto",
+  "voice": "giulia"
+ },
+ "la-mia-regione.la-leggenda": {
+  "text": "la leggenda",
+  "voice": "marco"
+ },
+ "la-mia-regione.volare": {
+  "text": "volare",
+  "voice": "marco"
+ },
+ "la-mia-regione.cattivo": {
+  "text": "cattivo",
+  "voice": "giulia"
+ },
+ "la-mia-regione.gennaio": {
+  "text": "gennaio",
+  "voice": "marco"
+ },
+ "la-mia-regione.dialog-1": {
+  "text": "Buongiorno ragazzi, venite qui! Oggi puliamo la spiaggia.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.dialog-2": {
+  "text": "Che disastro! Ci sono rifiuti dappertutto.",
+  "voice": "marco"
+ },
+ "la-mia-regione.dialog-3": {
+  "text": "Sì, purtroppo. Prendete i guanti e separate tutto!",
+  "voice": "giulia"
+ },
+ "la-mia-regione.dialog-4": {
+  "text": "Dove buttiamo la plastica?",
+  "voice": "marco"
+ },
+ "la-mia-regione.dialog-5": {
+  "text": "Nel bidone giallo, laggiù. Il vetro va in quello verde.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.dialog-6": {
+  "text": "E di chi è questa borsa? Non vedo nessuno.",
+  "voice": "marco"
+ },
+ "la-mia-regione.dialog-7": {
+  "text": "È di Marco e Leo. Sono in acqua.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.dialog-8": {
+  "text": "Allora la loro borsa resta qui.",
+  "voice": "marco"
+ },
+ "la-mia-regione.dialog-9": {
+  "text": "Perfetto. E che cosa c'è in quel sacco?",
+  "voice": "giulia"
+ },
+ "la-mia-regione.dialog-10": {
+  "text": "Dodici bottiglie e una scarpa.",
+  "voice": "marco"
+ },
+ "la-mia-regione.dialog-11": {
+  "text": "Una scarpa? Ma è la mia! La cerco da un'ora!",
+  "voice": "giulia"
+ },
+ "la-mia-regione.story-1": {
+  "text": "Ogni estate nel paese di Gina c'è la corsa degli asini.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.story-2": {
+  "text": "Gli abitanti escono in piazza con le loro bandiere.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.story-3": {
+  "text": "Gina ha dodici anni e il suo asino si chiama Fulmine.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.story-4": {
+  "text": "Ma Fulmine non è più giovane e nessuno crede in lui.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.story-5": {
+  "text": "Pronti? Partite!",
+  "voice": "marco"
+ },
+ "la-mia-regione.story-6": {
+  "text": "Fulmine si ferma subito: per terra c'è una carota.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.story-7": {
+  "text": "Gli altri asini corrono, vedono un giardino e ci restano a mangiare.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.story-8": {
+  "text": "Fulmine finisce la carota, cammina piano e arriva primo.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.listening-1": {
+  "text": "Venite in Umbria, il cuore verde d'Italia!",
+  "voice": "sofia"
+ },
+ "la-mia-regione.listening-2": {
+  "text": "La nostra regione non ha il mare, ma ha un grande lago.",
+  "voice": "sofia"
+ },
+ "la-mia-regione.listening-3": {
+  "text": "Il capoluogo è Perugia, una città famosa per il cioccolato.",
+  "voice": "sofia"
+ },
+ "la-mia-regione.listening-4": {
+  "text": "A maggio, a Gubbio, c'è la Corsa dei Ceri.",
+  "voice": "sofia"
+ },
+ "la-mia-regione.listening-5": {
+  "text": "Gli abitanti portano in spalla tre enormi torri di legno.",
+  "voice": "sofia"
+ },
+ "la-mia-regione.listening-6": {
+  "text": "Lassù, sul monte, la gente li aspetta.",
+  "voice": "sofia"
+ },
+ "la-mia-regione.listening-7": {
+  "text": "Lasciate la macchina a casa e prendete il treno!",
+  "voice": "sofia"
+ },
+ "la-mia-regione.reading-1": {
+  "text": "In Italia le feste non finiscono a Natale.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.reading-2": {
+  "text": "La notte tra il cinque e il sei gennaio arriva la Befana.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.reading-3": {
+  "text": "È vecchia e brutta come una strega, ma è buona.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.reading-4": {
+  "text": "Vola sui tetti con la sua scopa ed entra dal camino.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.reading-5": {
+  "text": "I bambini buoni trovano caramelle nella calza.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.reading-6": {
+  "text": "Per i bambini cattivi c'è solo carbone, ma è di zucchero!",
+  "voice": "giulia"
+ },
+ "la-mia-regione.reading-7": {
+  "text": "Secondo la leggenda la Befana cerca ancora il bambino Gesù.",
+  "voice": "giulia"
+ },
+ "la-mia-regione.reading-8": {
+  "text": "Quest'anno Leo ha trovato del carbone e l'ha mangiato tutto.",
+  "voice": "giulia"
+ },
+ "amici.il-concerto": {
+  "text": "il concerto",
+  "voice": "marco"
+ },
+ "amici.il-cantante": {
+  "text": "il cantante",
+  "voice": "giulia"
+ },
+ "amici.il-palco": {
+  "text": "il palco",
+  "voice": "marco"
+ },
+ "amici.il-pubblico": {
+  "text": "il pubblico",
+  "voice": "giulia"
+ },
+ "amici.lapplauso": {
+  "text": "l'applauso",
+  "voice": "marco"
+ },
+ "amici.s01": {
+  "text": "Il concerto era già cominciato.",
+  "voice": "giulia"
+ },
+ "amici.s02": {
+  "text": "Avevo comprato i biglietti due mesi prima.",
+  "voice": "marco"
+ },
+ "amici.s03": {
+  "text": "Il cantante aveva dimenticato il testo.",
+  "voice": "sofia"
+ },
+ "amici.s04": {
+  "text": "Quando siamo arrivati, loro erano già usciti.",
+  "voice": "marco"
+ },
+ "amici.s05": {
+  "text": "Il pubblico ha fatto un lungo applauso.",
+  "voice": "giulia"
+ },
+ "amici.s06": {
+  "text": "Sul palco c'erano cinque musicisti.",
+  "voice": "marco"
+ },
+ "amici.veloce": {
+  "text": "veloce",
+  "voice": "giulia"
+ },
+ "amici.forte": {
+  "text": "forte",
+  "voice": "sofia"
+ },
+ "amici.probabilmente": {
+  "text": "probabilmente",
+  "voice": "sofia"
+ },
+ "amici.la-voce": {
+  "text": "la voce",
+  "voice": "marco"
+ },
+ "amici.chiaro": {
+  "text": "chiaro",
+  "voice": "sofia"
+ },
+ "amici.s07": {
+  "text": "Marta parla lentamente.",
+  "voice": "sofia"
+ },
+ "amici.s08": {
+  "text": "Mi ha risposto gentilmente.",
+  "voice": "marco"
+ },
+ "amici.s09": {
+  "text": "Abbiamo trovato facilmente la strada.",
+  "voice": "giulia"
+ },
+ "amici.s10": {
+  "text": "Probabilmente il treno è in ritardo.",
+  "voice": "sofia"
+ },
+ "amici.s11": {
+  "text": "Anna ha una voce chiara e forte.",
+  "voice": "marco"
+ },
+ "amici.s12": {
+  "text": "Non cantare così forte!",
+  "voice": "giulia"
+ },
+ "amici.la-moda": {
+  "text": "la moda",
+  "voice": "marco"
+ },
+ "amici.la-felpa": {
+  "text": "la felpa",
+  "voice": "sofia"
+ },
+ "amici.la-sfilata": {
+  "text": "la sfilata",
+  "voice": "giulia"
+ },
+ "amici.peggio": {
+  "text": "peggio",
+  "voice": "marco"
+ },
+ "amici.uguale": {
+  "text": "uguale",
+  "voice": "marco"
+ },
+ "amici.s13": {
+  "text": "La felpa è cara come la giacca.",
+  "voice": "marco"
+ },
+ "amici.s14": {
+  "text": "Non sono alto come te.",
+  "voice": "sofia"
+ },
+ "amici.s15": {
+  "text": "Questa sfilata è più bella di quella.",
+  "voice": "marco"
+ },
+ "amici.s16": {
+  "text": "La moda è importante come la musica.",
+  "voice": "giulia"
+ },
+ "amici.s17": {
+  "text": "Oggi ho cantato peggio di ieri.",
+  "voice": "marco"
+ },
+ "amici.s18": {
+  "text": "Le due felpe sono quasi uguali.",
+  "voice": "sofia"
+ },
+ "amici.lamicizia": {
+  "text": "l'amicizia",
+  "voice": "marco"
+ },
+ "amici.il-segreto": {
+  "text": "il segreto",
+  "voice": "marco"
+ },
+ "amici.fidarsi": {
+  "text": "fidarsi",
+  "voice": "giulia"
+ },
+ "amici.il-motivo": {
+  "text": "il motivo",
+  "voice": "sofia"
+ },
+ "amici.il-litigio": {
+  "text": "il litigio",
+  "voice": "marco"
+ },
+ "amici.s19": {
+  "text": "Luca è l'amico con cui gioco a tennis.",
+  "voice": "marco"
+ },
+ "amici.s20": {
+  "text": "Il libro di cui parli è mio.",
+  "voice": "marco"
+ },
+ "amici.s21": {
+  "text": "Questo è il bar dove ci siamo conosciuti.",
+  "voice": "sofia"
+ },
+ "amici.s22": {
+  "text": "Quello che mi racconti è un segreto.",
+  "voice": "marco"
+ },
+ "amici.s23": {
+  "text": "È un'amica di cui mi fido.",
+  "voice": "giulia"
+ },
+ "amici.s24": {
+  "text": "Nessuno conosce il motivo del litigio.",
+  "voice": "marco"
+ },
+ "amici.il-gusto": {
+  "text": "il gusto",
+  "voice": "sofia"
+ },
+ "amici.le-cuffie": {
+  "text": "le cuffie",
+  "voice": "sofia"
+ },
+ "amici.adorare": {
+  "text": "adorare",
+  "voice": "sofia"
+ },
+ "amici.antipatico": {
+  "text": "antipatico",
+  "voice": "giulia"
+ },
+ "amici.ladolescente": {
+  "text": "l'adolescente",
+  "voice": "marco"
+ },
+ "amici.s25": {
+  "text": "Queste cuffie sono per te.",
+  "voice": "sofia"
+ },
+ "amici.s26": {
+  "text": "A me piace il rock, a lei no.",
+  "voice": "marco"
+ },
+ "amici.s27": {
+  "text": "Vieni al concerto con noi?",
+  "voice": "giulia"
+ },
+ "amici.s28": {
+  "text": "Aspetto te, non lui.",
+  "voice": "marco"
+ },
+ "amici.s29": {
+  "text": "Gli adolescenti adorano questa cantante.",
+  "voice": "sofia"
+ },
+ "amici.s30": {
+  "text": "Abbiamo gusti molto diversi.",
+  "voice": "giulia"
+ },
+ "amici.la-batteria": {
+  "text": "la batteria",
+  "voice": "giulia"
+ },
+ "amici.il-volume": {
+  "text": "il volume",
+  "voice": "giulia"
+ },
+ "amici.gridare": {
+  "text": "gridare",
+  "voice": "sofia"
+ },
+ "amici.la-folla": {
+  "text": "la folla",
+  "voice": "giulia"
+ },
+ "amici.il-brano": {
+  "text": "il brano",
+  "voice": "giulia"
+ },
+ "amici.il-ritornello": {
+  "text": "il ritornello",
+  "voice": "sofia"
+ },
+ "amici.emozionato": {
+  "text": "emozionato",
+  "voice": "marco"
+ },
+ "amici.lo-strumento": {
+  "text": "lo strumento",
+  "voice": "marco"
+ },
+ "amici.il-garage": {
+  "text": "il garage",
+  "voice": "marco"
+ },
+ "amici.sconosciuto": {
+  "text": "sconosciuto",
+  "voice": "marco"
+ },
+ "amici.dialog-1": {
+  "text": "Ma dov'eri ieri sera? Ho aspettato un'ora!",
+  "voice": "sofia"
+ },
+ "amici.dialog-2": {
+  "text": "Scusa, avevo perso il treno.",
+  "voice": "marco"
+ },
+ "amici.dialog-3": {
+  "text": "E perché non rispondevi?",
+  "voice": "sofia"
+ },
+ "amici.dialog-4": {
+  "text": "Avevo lasciato il telefono a casa.",
+  "voice": "marco"
+ },
+ "amici.dialog-5": {
+  "text": "Capisco. Il concerto era già cominciato, e tu non c'eri!",
+  "voice": "sofia"
+ },
+ "amici.dialog-6": {
+  "text": "Mi dispiace. E com'era la cantante?",
+  "voice": "marco"
+ },
+ "amici.dialog-7": {
+  "text": "Fantastica! Dal vivo canta bene come nei video.",
+  "voice": "sofia"
+ },
+ "amici.dialog-8": {
+  "text": "Che fortuna! A me piace moltissimo.",
+  "voice": "marco"
+ },
+ "amici.dialog-9": {
+  "text": "Lo so. Per questo ho un regalo per te.",
+  "voice": "sofia"
+ },
+ "amici.dialog-10": {
+  "text": "Per me? Sei proprio gentile!",
+  "voice": "marco"
+ },
+ "amici.dialog-11": {
+  "text": "Due biglietti per sabato. Ma stavolta prendi il treno prima!",
+  "voice": "sofia"
+ },
+ "amici.story-1": {
+  "text": "Elisa aveva comprato una felpa gialla per la festa di Leo.",
+  "voice": "giulia"
+ },
+ "amici.story-2": {
+  "text": "Voleva essere diversa da tutti gli altri.",
+  "voice": "giulia"
+ },
+ "amici.story-3": {
+  "text": "Quando è arrivata, la musica era già cominciata.",
+  "voice": "giulia"
+ },
+ "amici.story-4": {
+  "text": "Ha aperto lentamente la porta e non ha creduto ai suoi occhi.",
+  "voice": "giulia"
+ },
+ "amici.story-5": {
+  "text": "Tutti portavano una felpa gialla come la sua!",
+  "voice": "giulia"
+ },
+ "amici.story-6": {
+  "text": "Finalmente! E dov'è il tuo cappello verde?",
+  "voice": "leo"
+ },
+ "amici.story-7": {
+  "text": "Nel messaggio Leo aveva scritto: festa dei limoni, tutti in giallo!",
+  "voice": "giulia"
+ },
+ "amici.story-8": {
+  "text": "Ma Elisa, come sempre, aveva letto solo l'ora.",
+  "voice": "giulia"
+ },
+ "amici.listening-1": {
+  "text": "Ciao! Ti racconto di Chiara, la mia migliore amica.",
+  "voice": "sofia"
+ },
+ "amici.listening-2": {
+  "text": "Ci siamo conosciute a un concerto a cui ero andata da sola.",
+  "voice": "sofia"
+ },
+ "amici.listening-3": {
+  "text": "Avevamo la stessa felpa e abbiamo riso tantissimo.",
+  "voice": "sofia"
+ },
+ "amici.listening-4": {
+  "text": "Lei parla velocemente, io invece lentamente.",
+  "voice": "sofia"
+ },
+ "amici.listening-5": {
+  "text": "A lei piace il rap, a me il jazz.",
+  "voice": "sofia"
+ },
+ "amici.listening-6": {
+  "text": "Una volta abbiamo litigato per un segreto che avevo raccontato.",
+  "voice": "sofia"
+ },
+ "amici.listening-7": {
+  "text": "Ma è l'unica persona di cui mi fido sempre.",
+  "voice": "sofia"
+ },
+ "amici.reading-1": {
+  "text": "Da ragazzi Enzo e i suoi amici suonavano in un garage.",
+  "voice": "giulia"
+ },
+ "amici.reading-2": {
+  "text": "Avevano trovato gli strumenti al mercato, e la batteria era fatta di pentole.",
+  "voice": "giulia"
+ },
+ "amici.reading-3": {
+  "text": "Il volume era altissimo e i vicini gridavano.",
+  "voice": "giulia"
+ },
+ "amici.reading-4": {
+  "text": "Un giorno la macchina di una cantante famosa si è fermata proprio lì davanti.",
+  "voice": "giulia"
+ },
+ "amici.reading-5": {
+  "text": "Ha ascoltato un brano e ha cantato con loro il ritornello.",
+  "voice": "giulia"
+ },
+ "amici.reading-6": {
+  "text": "Un mese dopo quei ragazzi sconosciuti erano sul palco con lei.",
+  "voice": "giulia"
+ },
+ "amici.reading-7": {
+  "text": "Enzo era molto emozionato e aveva dimenticato le pentole a casa.",
+  "voice": "giulia"
+ },
+ "amici.reading-8": {
+  "text": "Così la folla ha battuto le mani, ed era la batteria migliore del mondo.",
+  "voice": "giulia"
+ },
+ "amici.tell-1": {
+  "text": "Io e Chiara ci siamo conosciute a un concerto.",
+  "voice": "sofia"
+ },
+ "amici.tell-2": {
+  "text": "A me piace il jazz, a lei piace la moda.",
+  "voice": "sofia"
+ },
+ "amici.tell-3": {
+  "text": "È una persona con cui posso parlare di tutto.",
+  "voice": "sofia"
+ },
+ "in-sicilia.il-vulcano": {
+  "text": "il vulcano",
+  "voice": "marco"
+ },
+ "in-sicilia.la-costa": {
+  "text": "la costa",
+  "voice": "marco"
+ },
+ "in-sicilia.il-soggiorno": {
+  "text": "il soggiorno",
+  "voice": "giulia"
+ },
+ "in-sicilia.il-turista": {
+  "text": "il turista",
+  "voice": "marco"
+ },
+ "in-sicilia.lescursione": {
+  "text": "l'escursione",
+  "voice": "marco"
+ },
+ "in-sicilia.s01": {
+  "text": "Spero che il traghetto parta presto.",
+  "voice": "marco"
+ },
+ "in-sicilia.s02": {
+  "text": "Voglio che tu veda il vulcano.",
+  "voice": "giulia"
+ },
+ "in-sicilia.s03": {
+  "text": "Penso che molti turisti arrivino in agosto.",
+  "voice": "marco"
+ },
+ "in-sicilia.s04": {
+  "text": "Non credo che la guida parli tedesco.",
+  "voice": "sofia"
+ },
+ "in-sicilia.s05": {
+  "text": "Abbiamo camminato lungo la costa.",
+  "voice": "marco"
+ },
+ "in-sicilia.s06": {
+  "text": "Il nostro soggiorno in Sicilia è stato bellissimo.",
+  "voice": "giulia"
+ },
+ "in-sicilia.la-grotta": {
+  "text": "la grotta",
+  "voice": "giulia"
+ },
+ "in-sicilia.lo-scoglio": {
+  "text": "lo scoglio",
+  "voice": "marco"
+ },
+ "in-sicilia.la-tempesta": {
+  "text": "la tempesta",
+  "voice": "sofia"
+ },
+ "in-sicilia.il-bagnino": {
+  "text": "il bagnino",
+  "voice": "marco"
+ },
+ "in-sicilia.pericoloso": {
+  "text": "pericoloso",
+  "voice": "giulia"
+ },
+ "in-sicilia.s07": {
+  "text": "Spero che domani faccia bel tempo.",
+  "voice": "marco"
+ },
+ "in-sicilia.s08": {
+  "text": "Credo che la barca venga alle nove.",
+  "voice": "sofia"
+ },
+ "in-sicilia.s09": {
+  "text": "Il bagnino non vuole che andiate sugli scogli.",
+  "voice": "marco"
+ },
+ "in-sicilia.s10": {
+  "text": "Penso che tu possa vedere la grotta.",
+  "voice": "marco"
+ },
+ "in-sicilia.s11": {
+  "text": "È pericoloso nuotare durante la tempesta.",
+  "voice": "sofia"
+ },
+ "in-sicilia.s12": {
+  "text": "Spero che Anna stia meglio.",
+  "voice": "marco"
+ },
+ "in-sicilia.proteggere": {
+  "text": "proteggere",
+  "voice": "marco"
+ },
+ "in-sicilia.toccare": {
+  "text": "toccare",
+  "voice": "giulia"
+ },
+ "in-sicilia.la-riserva-naturale": {
+  "text": "la riserva naturale",
+  "voice": "giulia"
+ },
+ "in-sicilia.il-permesso": {
+  "text": "il permesso",
+  "voice": "marco"
+ },
+ "in-sicilia.sprecare": {
+  "text": "sprecare",
+  "voice": "sofia"
+ },
+ "in-sicilia.s13": {
+  "text": "Bisogna proteggere il mare.",
+  "voice": "giulia"
+ },
+ "in-sicilia.s14": {
+  "text": "Per entrare nella riserva occorre un permesso.",
+  "voice": "marco"
+ },
+ "in-sicilia.s15": {
+  "text": "Non bisogna toccare gli uccelli.",
+  "voice": "sofia"
+ },
+ "in-sicilia.s16": {
+  "text": "Per l'escursione occorrono tre ore.",
+  "voice": "marco"
+ },
+ "in-sicilia.s17": {
+  "text": "Non bisogna sprecare l'acqua.",
+  "voice": "giulia"
+ },
+ "in-sicilia.s18": {
+  "text": "La riserva naturale è aperta tutto l'anno.",
+  "voice": "marco"
+ },
+ "in-sicilia.la-granita": {
+  "text": "la granita",
+  "voice": "marco"
+ },
+ "in-sicilia.la-mandorla": {
+  "text": "la mandorla",
+  "voice": "marco"
+ },
+ "in-sicilia.il-pescatore": {
+  "text": "il pescatore",
+  "voice": "marco"
+ },
+ "in-sicilia.larancino": {
+  "text": "l'arancino",
+  "voice": "giulia"
+ },
+ "in-sicilia.il-dialetto": {
+  "text": "il dialetto",
+  "voice": "marco"
+ },
+ "in-sicilia.s19": {
+  "text": "In Sicilia si mangia la granita a colazione.",
+  "voice": "sofia"
+ },
+ "in-sicilia.s20": {
+  "text": "Dalla spiaggia si vedono le isole.",
+  "voice": "giulia"
+ },
+ "in-sicilia.s21": {
+  "text": "Qui si comprano gli arancini più buoni.",
+  "voice": "marco"
+ },
+ "in-sicilia.s22": {
+  "text": "In questo paese si parla ancora il dialetto.",
+  "voice": "sofia"
+ },
+ "in-sicilia.s23": {
+  "text": "Come si dice mandorla in tedesco?",
+  "voice": "marco"
+ },
+ "in-sicilia.s24": {
+  "text": "Il pescatore vende il pesce al porto.",
+  "voice": "giulia"
+ },
+ "in-sicilia.affollato": {
+  "text": "affollato",
+  "voice": "marco"
+ },
+ "in-sicilia.la-crociera": {
+  "text": "la crociera",
+  "voice": "marco"
+ },
+ "in-sicilia.lostello": {
+  "text": "l'ostello",
+  "voice": "marco"
+ },
+ "in-sicilia.qualcuno": {
+  "text": "qualcuno",
+  "voice": "marco"
+ },
+ "in-sicilia.vuoto": {
+  "text": "vuoto",
+  "voice": "sofia"
+ },
+ "in-sicilia.s25": {
+  "text": "Restiamo qui qualche giorno.",
+  "voice": "marco"
+ },
+ "in-sicilia.s26": {
+  "text": "Alcune spiagge sono molto affollate.",
+  "voice": "sofia"
+ },
+ "in-sicilia.s27": {
+  "text": "Alcuni turisti arrivano con una crociera.",
+  "voice": "marco"
+ },
+ "in-sicilia.s28": {
+  "text": "Non c'è nessuna camera libera.",
+  "voice": "giulia"
+ },
+ "in-sicilia.s29": {
+  "text": "Qualcuno ha chiamato l'ostello.",
+  "voice": "marco"
+ },
+ "in-sicilia.s30": {
+  "text": "A novembre le isole sono quasi vuote.",
+  "voice": "marco"
+ },
+ "in-sicilia.la-lava": {
+  "text": "la lava",
+  "voice": "marco"
+ },
+ "in-sicilia.leruzione": {
+  "text": "l'eruzione",
+  "voice": "sofia"
+ },
+ "in-sicilia.il-cratere": {
+  "text": "il cratere",
+  "voice": "marco"
+ },
+ "in-sicilia.la-cenere": {
+  "text": "la cenere",
+  "voice": "marco"
+ },
+ "in-sicilia.la-cima": {
+  "text": "la cima",
+  "voice": "marco"
+ },
+ "in-sicilia.la-scintilla": {
+  "text": "la scintilla",
+  "voice": "giulia"
+ },
+ "in-sicilia.il-marinaio": {
+  "text": "il marinaio",
+  "voice": "marco"
+ },
+ "in-sicilia.il-buio": {
+  "text": "il buio",
+  "voice": "sofia"
+ },
+ "in-sicilia.tremare": {
+  "text": "tremare",
+  "voice": "marco"
+ },
+ "in-sicilia.il-faro": {
+  "text": "il faro",
+  "voice": "marco"
+ },
+ "in-sicilia.dialog-1": {
+  "text": "Allora, andiamo in Sicilia! Che cosa vuoi vedere?",
+  "voice": "marco"
+ },
+ "in-sicilia.dialog-2": {
+  "text": "Prima di tutto il vulcano. Spero che si possa salire.",
+  "voice": "giulia"
+ },
+ "in-sicilia.dialog-3": {
+  "text": "Sì, ma bisogna andare con una guida.",
+  "voice": "marco"
+ },
+ "in-sicilia.dialog-4": {
+  "text": "Perché? È pericoloso?",
+  "voice": "giulia"
+ },
+ "in-sicilia.dialog-5": {
+  "text": "Qualche volta. L'Etna è ancora attivo. E dove dormiamo?",
+  "voice": "marco"
+ },
+ "in-sicilia.dialog-6": {
+  "text": "In un ostello vicino al mare.",
+  "voice": "giulia"
+ },
+ "in-sicilia.dialog-7": {
+  "text": "D'accordo. Preferisci una spiaggia famosa o una tranquilla?",
+  "voice": "marco"
+ },
+ "in-sicilia.dialog-8": {
+  "text": "Tranquilla. In agosto le altre sono troppo affollate.",
+  "voice": "giulia"
+ },
+ "in-sicilia.dialog-9": {
+  "text": "Giusto. E andiamo in treno, così proteggiamo l'ambiente.",
+  "voice": "marco"
+ },
+ "in-sicilia.dialog-10": {
+  "text": "In treno? Ma la Sicilia è un'isola!",
+  "voice": "giulia"
+ },
+ "in-sicilia.dialog-11": {
+  "text": "Sì, e si va in traghetto: il treno sale a bordo!",
+  "voice": "marco"
+ },
+ "in-sicilia.story-1": {
+  "text": "Una coppia di turisti vuole vedere la vera Sicilia.",
+  "voice": "giulia"
+ },
+ "in-sicilia.story-2": {
+  "text": "Al porto chiedono a un vecchio pescatore dove si mangia bene.",
+  "voice": "giulia"
+ },
+ "in-sicilia.story-3": {
+  "text": "Bisogna venire con me alle cinque di mattina.",
+  "voice": "marco"
+ },
+ "in-sicilia.story-4": {
+  "text": "Pensano che il pescatore conosca un posto segreto.",
+  "voice": "giulia"
+ },
+ "in-sicilia.story-5": {
+  "text": "La mattina dopo salgono sulla sua barca e lavorano per sei ore.",
+  "voice": "giulia"
+ },
+ "in-sicilia.story-6": {
+  "text": "Siamo stanchissimi! E il ristorante?",
+  "voice": "sofia"
+ },
+ "in-sicilia.story-7": {
+  "text": "Ecco il pesce, ecco il fuoco. Quando si ha fame, si mangia bene dappertutto!",
+  "voice": "marco"
+ },
+ "in-sicilia.story-8": {
+  "text": "I turisti non hanno mai mangiato così bene.",
+  "voice": "giulia"
+ },
+ "in-sicilia.listening-1": {
+  "text": "Benvenuti nella riserva naturale! Spero che abbiate scarpe comode.",
+  "voice": "sofia"
+ },
+ "in-sicilia.listening-2": {
+  "text": "L'escursione dura tre ore e bisogna restare sul sentiero.",
+  "voice": "sofia"
+ },
+ "in-sicilia.listening-3": {
+  "text": "Da qui si vedono le isole e, lassù, il vulcano.",
+  "voice": "sofia"
+ },
+ "in-sicilia.listening-4": {
+  "text": "Non toccate le piante: alcune sono molto rare.",
+  "voice": "sofia"
+ },
+ "in-sicilia.listening-5": {
+  "text": "Non c'è nessun bidone, quindi portate a casa i rifiuti.",
+  "voice": "sofia"
+ },
+ "in-sicilia.listening-6": {
+  "text": "Alle undici ci fermiamo vicino a una grotta.",
+  "voice": "sofia"
+ },
+ "in-sicilia.listening-7": {
+  "text": "Se siamo fortunati, vediamo qualche fenicottero!",
+  "voice": "sofia"
+ },
+ "in-sicilia.reading-1": {
+  "text": "Stromboli è una piccola isola a nord della Sicilia.",
+  "voice": "marco"
+ },
+ "in-sicilia.reading-2": {
+  "text": "Il suo vulcano è quasi sempre attivo, con piccole eruzioni ogni ora.",
+  "voice": "marco"
+ },
+ "in-sicilia.reading-3": {
+  "text": "Di notte si vedono le scintille rosse nel buio.",
+  "voice": "marco"
+ },
+ "in-sicilia.reading-4": {
+  "text": "Per questo i marinai lo chiamano da secoli il faro del Mediterraneo.",
+  "voice": "marco"
+ },
+ "in-sicilia.reading-5": {
+  "text": "Qualche volta la terra trema e cade un po' di cenere.",
+  "voice": "marco"
+ },
+ "in-sicilia.reading-6": {
+  "text": "Per salire verso il cratere bisogna andare con una guida.",
+  "voice": "marco"
+ },
+ "in-sicilia.reading-7": {
+  "text": "Fino alla cima non si arriva, perché è troppo pericoloso.",
+  "voice": "marco"
+ },
+ "in-sicilia.reading-8": {
+  "text": "Quando la lava scende in mare, alcuni turisti la guardano dalla barca.",
+  "voice": "marco"
+ },
+ "in-sicilia.tell-1": {
+  "text": "Mi piacerebbe andare in Sicilia in treno e in traghetto.",
+  "voice": "marco"
+ },
+ "in-sicilia.tell-2": {
+  "text": "Bisogna restare sui sentieri e portare a casa i rifiuti.",
+  "voice": "marco"
+ },
+ "in-sicilia.tell-3": {
+  "text": "Spero che le spiagge restino pulite.",
+  "voice": "marco"
+ },
+ "il-mio-futuro.il-diploma": {
+  "text": "il diploma",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.luniversita": {
+  "text": "l'università",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.la-patente": {
+  "text": "la patente",
+  "voice": "marco"
+ },
+ "il-mio-futuro.lesame": {
+  "text": "l'esame",
+  "voice": "marco"
+ },
+ "il-mio-futuro.dopo-che": {
+  "text": "dopo che",
+  "voice": "marco"
+ },
+ "il-mio-futuro.s01": {
+  "text": "Quando avrò finito la scuola, andrò all'estero.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.s02": {
+  "text": "Dopo che avrai preso la patente, potrai guidare.",
+  "voice": "marco"
+ },
+ "il-mio-futuro.s03": {
+  "text": "Appena saremo arrivati, vi telefoneremo.",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.s04": {
+  "text": "Tra un mese avrò fatto l'ultimo esame.",
+  "voice": "marco"
+ },
+ "il-mio-futuro.s05": {
+  "text": "Mia sorella studia medicina all'università.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.s06": {
+  "text": "Con questo diploma potrò lavorare in Italia.",
+  "voice": "marco"
+ },
+ "il-mio-futuro.il-colloquio": {
+  "text": "il colloquio",
+  "voice": "marco"
+ },
+ "il-mio-futuro.lo-stage": {
+  "text": "lo stage",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.la-ditta": {
+  "text": "la ditta",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.rifiutare": {
+  "text": "rifiutare",
+  "voice": "marco"
+ },
+ "il-mio-futuro.al-posto-tuo": {
+  "text": "al posto tuo",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.s07": {
+  "text": "Avrei fatto volentieri uno stage all'estero.",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.s08": {
+  "text": "Al posto tuo sarei andato al colloquio.",
+  "voice": "marco"
+ },
+ "il-mio-futuro.s09": {
+  "text": "Avresti potuto chiamarmi!",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.s10": {
+  "text": "Marta ha detto che sarebbe arrivata tardi.",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.s11": {
+  "text": "Non avrei mai rifiutato una proposta così buona.",
+  "voice": "marco"
+ },
+ "il-mio-futuro.s12": {
+  "text": "La ditta cerca due persone per l'estate.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.lallegato": {
+  "text": "l'allegato",
+  "voice": "marco"
+ },
+ "il-mio-futuro.il-curriculum": {
+  "text": "il curriculum",
+  "voice": "marco"
+ },
+ "il-mio-futuro.lofferta": {
+  "text": "l'offerta",
+  "voice": "marco"
+ },
+ "il-mio-futuro.spedire": {
+  "text": "spedire",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.il-certificato": {
+  "text": "il certificato",
+  "voice": "marco"
+ },
+ "il-mio-futuro.s13": {
+  "text": "Il curriculum? Te lo mando domani.",
+  "voice": "marco"
+ },
+ "il-mio-futuro.s14": {
+  "text": "Se Carla vuole l'allegato, glielo spedisco.",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.s15": {
+  "text": "Mi serve il certificato. Me lo dai?",
+  "voice": "marco"
+ },
+ "il-mio-futuro.s16": {
+  "text": "So la risposta, ma non ve la dico.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.s17": {
+  "text": "Puoi spedirmelo oggi?",
+  "voice": "marco"
+ },
+ "il-mio-futuro.s18": {
+  "text": "È un'offerta molto interessante.",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.laurearsi": {
+  "text": "laurearsi",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.iscriversi": {
+  "text": "iscriversi",
+  "voice": "marco"
+ },
+ "il-mio-futuro.il-volontariato": {
+  "text": "il volontariato",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.la-carriera": {
+  "text": "la carriera",
+  "voice": "marco"
+ },
+ "il-mio-futuro.assumere": {
+  "text": "assumere",
+  "voice": "marco"
+ },
+ "il-mio-futuro.s19": {
+  "text": "Dopo aver finito la scuola, farò volontariato.",
+  "voice": "marco"
+ },
+ "il-mio-futuro.s20": {
+  "text": "Dopo essere tornato a casa, ho letto la mail.",
+  "voice": "marco"
+ },
+ "il-mio-futuro.s21": {
+  "text": "Prima di iscriverti, leggi bene tutto.",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.s22": {
+  "text": "Dopo essersi laureata, Anna ha cambiato città.",
+  "voice": "marco"
+ },
+ "il-mio-futuro.s23": {
+  "text": "La ditta vuole assumere tre giovani.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.s24": {
+  "text": "Per lui la carriera non è tutto.",
+  "voice": "marco"
+ },
+ "il-mio-futuro.cordiale": {
+  "text": "cordiale",
+  "voice": "marco"
+ },
+ "il-mio-futuro.ringraziare": {
+  "text": "ringraziare",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.allegare": {
+  "text": "allegare",
+  "voice": "marco"
+ },
+ "il-mio-futuro.la-conoscenza": {
+  "text": "la conoscenza",
+  "voice": "marco"
+ },
+ "il-mio-futuro.la-lettera-di-presentazione": {
+  "text": "la lettera di presentazione",
+  "voice": "marco"
+ },
+ "il-mio-futuro.s25": {
+  "text": "Gentile Signora Conti, Le scrivo per lo stage.",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.s26": {
+  "text": "La ringrazio per la Sua risposta.",
+  "voice": "marco"
+ },
+ "il-mio-futuro.s27": {
+  "text": "Allego il mio curriculum e una lettera di presentazione.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.s28": {
+  "text": "Ho una buona conoscenza dell'inglese.",
+  "voice": "marco"
+ },
+ "il-mio-futuro.s29": {
+  "text": "Resto in attesa di una Sua risposta.",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.s30": {
+  "text": "Cordiali saluti, Marta Riva",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.la-famiglia-ospitante": {
+  "text": "la famiglia ospitante",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.badare": {
+  "text": "badare",
+  "voice": "marco"
+ },
+ "il-mio-futuro.ladulto": {
+  "text": "l'adulto",
+  "voice": "marco"
+ },
+ "il-mio-futuro.la-paghetta": {
+  "text": "la paghetta",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.la-fiducia": {
+  "text": "la fiducia",
+  "voice": "marco"
+ },
+ "il-mio-futuro.indipendente": {
+  "text": "indipendente",
+  "voice": "marco"
+ },
+ "il-mio-futuro.pigro": {
+  "text": "pigro",
+  "voice": "marco"
+ },
+ "il-mio-futuro.disordinato": {
+  "text": "disordinato",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.la-lavatrice": {
+  "text": "la lavatrice",
+  "voice": "marco"
+ },
+ "il-mio-futuro.la-regola": {
+  "text": "la regola",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.dialog-1": {
+  "text": "Buongiorno! Ha portato il Suo curriculum?",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.dialog-2": {
+  "text": "Gliel'ho spedito ieri per mail.",
+  "voice": "marco"
+ },
+ "il-mio-futuro.dialog-3": {
+  "text": "Ah, eccolo. Perché vuole fare uno stage da noi?",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.dialog-4": {
+  "text": "Dopo aver finito la scuola, vorrei lavorare qui.",
+  "voice": "marco"
+ },
+ "il-mio-futuro.dialog-5": {
+  "text": "Interessante. E quali lingue parla?",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.dialog-6": {
+  "text": "Tedesco, inglese e un po' d'italiano.",
+  "voice": "marco"
+ },
+ "il-mio-futuro.dialog-7": {
+  "text": "Benissimo. E che cosa farà quando avrà finito lo stage?",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.dialog-8": {
+  "text": "Mi iscriverò all'università.",
+  "voice": "marco"
+ },
+ "il-mio-futuro.dialog-9": {
+  "text": "Perfetto, La assumo! Ha qualche domanda?",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.dialog-10": {
+  "text": "Sì. Quanto guadagnerò?",
+  "voice": "marco"
+ },
+ "il-mio-futuro.dialog-11": {
+  "text": "Niente. Ma il caffè è ottimo!",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.story-1": {
+  "text": "Dopo aver scritto cinquanta lettere, Dario ha finalmente un colloquio.",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.story-2": {
+  "text": "Sul treno un signore anziano ha perso gli occhiali.",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.story-3": {
+  "text": "Dario avrebbe voluto leggere i suoi appunti, ma lo ha aiutato a cercarli.",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.story-4": {
+  "text": "Così è sceso alla fermata sbagliata ed è arrivato tardi.",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.story-5": {
+  "text": "Mi dispiace, il direttore non aspetta nessuno.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.story-6": {
+  "text": "Proprio in quel momento si è aperta una porta.",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.story-7": {
+  "text": "Lei? Senza i miei occhiali non avrei riconosciuto nessuno!",
+  "voice": "marco"
+ },
+ "il-mio-futuro.story-8": {
+  "text": "Era il signore del treno, e Dario ha avuto il lavoro.",
+  "voice": "giulia"
+ },
+ "il-mio-futuro.listening-1": {
+  "text": "Ciao! Tra sei mesi avrò finito l'università.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.listening-2": {
+  "text": "I miei genitori avrebbero preferito una carriera in banca.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.listening-3": {
+  "text": "Io invece sogno un piccolo ostello in campagna.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.listening-4": {
+  "text": "Gliel'ho detto domenica e mio padre non ha parlato per un'ora.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.listening-5": {
+  "text": "Poi mi ha chiesto chi avrebbe cucinato.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.listening-6": {
+  "text": "Adesso vuole venire a lavorare con me!",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.listening-7": {
+  "text": "Prima di decidere, però, farò uno stage in Germania.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.reading-1": {
+  "text": "Finita la scuola, Jana è andata a Padova per un anno.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.reading-2": {
+  "text": "Viveva con una famiglia ospitante e badava a due bambini.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.reading-3": {
+  "text": "A casa sua era sempre stata pigra e disordinata.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.reading-4": {
+  "text": "La lavatrice? Non l'aveva mai toccata prima.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.reading-5": {
+  "text": "Adesso era lei l'adulta, e le regole le faceva lei.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.reading-6": {
+  "text": "La famiglia aveva fiducia in lei e le dava una paghetta.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.reading-7": {
+  "text": "Dopo essere tornata a casa, Jana era molto più indipendente.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.reading-8": {
+  "text": "Sua madre non avrebbe mai creduto di trovare la cucina così pulita.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.tell-1": {
+  "text": "Tra due anni avrò finito la scuola.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.tell-2": {
+  "text": "Dopo aver preso il diploma, vorrei fare volontariato in Italia.",
+  "voice": "sofia"
+ },
+ "il-mio-futuro.tell-3": {
+  "text": "Da piccola avrei voluto fare la cantante, ma adesso mi interessano le lingue.",
+  "voice": "sofia"
+ },
+ "i-media.larticolo": {
+  "text": "l'articolo",
+  "voice": "sofia"
+ },
+ "i-media.pubblicare": {
+  "text": "pubblicare",
+  "voice": "sofia"
+ },
+ "i-media.il-giornalista": {
+  "text": "il giornalista",
+  "voice": "giulia"
+ },
+ "i-media.il-titolo": {
+  "text": "il titolo",
+  "voice": "sofia"
+ },
+ "i-media.la-rivista": {
+  "text": "la rivista",
+  "voice": "marco"
+ },
+ "i-media.s01": {
+  "text": "Questo articolo è stato scritto da una studentessa.",
+  "voice": "marco"
+ },
+ "i-media.s02": {
+  "text": "La rivista è letta da molti giovani.",
+  "voice": "sofia"
+ },
+ "i-media.s03": {
+  "text": "Le foto sono state pubblicate ieri.",
+  "voice": "marco"
+ },
+ "i-media.s04": {
+  "text": "Il titolo è stato cambiato tre volte.",
+  "voice": "giulia"
+ },
+ "i-media.s05": {
+  "text": "Da chi è stato fatto questo video?",
+  "voice": "marco"
+ },
+ "i-media.s06": {
+  "text": "Il giornalista ha fatto molte domande.",
+  "voice": "sofia"
+ },
+ "i-media.trasmettere": {
+  "text": "trasmettere",
+  "voice": "marco"
+ },
+ "i-media.la-puntata": {
+  "text": "la puntata",
+  "voice": "sofia"
+ },
+ "i-media.il-telegiornale": {
+  "text": "il telegiornale",
+  "voice": "sofia"
+ },
+ "i-media.lo-schermo": {
+  "text": "lo schermo",
+  "voice": "giulia"
+ },
+ "i-media.la-pubblicita": {
+  "text": "la pubblicità",
+  "voice": "sofia"
+ },
+ "i-media.s07": {
+  "text": "Il telegiornale viene trasmesso alle otto.",
+  "voice": "marco"
+ },
+ "i-media.s08": {
+  "text": "Le puntate vengono girate a Roma.",
+  "voice": "giulia"
+ },
+ "i-media.s09": {
+  "text": "La pubblicità viene pagata dalle aziende.",
+  "voice": "marco"
+ },
+ "i-media.s10": {
+  "text": "In questo negozio si riparano schermi.",
+  "voice": "marco"
+ },
+ "i-media.s11": {
+  "text": "La pubblicità interrompe sempre il film.",
+  "voice": "giulia"
+ },
+ "i-media.s12": {
+  "text": "Quando esce la prossima puntata?",
+  "voice": "marco"
+ },
+ "i-media.la-rete": {
+  "text": "la rete",
+  "voice": "marco"
+ },
+ "i-media.la-fonte": {
+  "text": "la fonte",
+  "voice": "marco"
+ },
+ "i-media.falso": {
+  "text": "falso",
+  "voice": "sofia"
+ },
+ "i-media.mentire": {
+  "text": "mentire",
+  "voice": "marco"
+ },
+ "i-media.controllare": {
+  "text": "controllare",
+  "voice": "sofia"
+ },
+ "i-media.s13": {
+  "text": "Penso che il giornalista abbia mentito.",
+  "voice": "sofia"
+ },
+ "i-media.s14": {
+  "text": "Credo che la notizia sia uscita ieri.",
+  "voice": "marco"
+ },
+ "i-media.s15": {
+  "text": "Non credo che abbiano controllato le fonti.",
+  "voice": "giulia"
+ },
+ "i-media.s16": {
+  "text": "So che questa foto è falsa.",
+  "voice": "marco"
+ },
+ "i-media.s17": {
+  "text": "In rete si trovano molte notizie false.",
+  "voice": "sofia"
+ },
+ "i-media.s18": {
+  "text": "Spero che tu non abbia creduto a quella storia.",
+  "voice": "marco"
+ },
+ "i-media.benche": {
+  "text": "benché",
+  "voice": "giulia"
+ },
+ "i-media.affinche": {
+  "text": "affinché",
+  "voice": "marco"
+ },
+ "i-media.a-meno-che-non": {
+  "text": "a meno che non",
+  "voice": "marco"
+ },
+ "i-media.il-marchio": {
+  "text": "il marchio",
+  "voice": "sofia"
+ },
+ "i-media.il-consumatore": {
+  "text": "il consumatore",
+  "voice": "marco"
+ },
+ "i-media.s19": {
+  "text": "Benché sia caro, lo comprano tutti.",
+  "voice": "giulia"
+ },
+ "i-media.s20": {
+  "text": "Ti spiego tutto affinché tu capisca.",
+  "voice": "sofia"
+ },
+ "i-media.s21": {
+  "text": "Vengo, a meno che non piova.",
+  "voice": "marco"
+ },
+ "i-media.s22": {
+  "text": "Anche se costa poco, è un buon telefono.",
+  "voice": "giulia"
+ },
+ "i-media.s23": {
+  "text": "Questo marchio è famoso in tutto il mondo.",
+  "voice": "marco"
+ },
+ "i-media.s24": {
+  "text": "I consumatori confrontano i prezzi.",
+  "voice": "sofia"
+ },
+ "i-media.spegnere": {
+  "text": "spegnere",
+  "voice": "giulia"
+ },
+ "i-media.la-dipendenza": {
+  "text": "la dipendenza",
+  "voice": "marco"
+ },
+ "i-media.influenzare": {
+  "text": "influenzare",
+  "voice": "sofia"
+ },
+ "i-media.condividere": {
+  "text": "condividere",
+  "voice": "marco"
+ },
+ "i-media.distrarsi": {
+  "text": "distrarsi",
+  "voice": "giulia"
+ },
+ "i-media.s25": {
+  "text": "Studiando con il telefono accanto, ti distrai.",
+  "voice": "marco"
+ },
+ "i-media.s26": {
+  "text": "Essendo stanca, ho spento il telefono.",
+  "voice": "giulia"
+ },
+ "i-media.s27": {
+  "text": "Ho imparato molto guardando film italiani.",
+  "voice": "marco"
+ },
+ "i-media.s28": {
+  "text": "Non condividere tutto quello che vedi.",
+  "voice": "sofia"
+ },
+ "i-media.s29": {
+  "text": "La dipendenza dal telefono è un problema serio.",
+  "voice": "marco"
+ },
+ "i-media.s30": {
+  "text": "I video possono influenzare la nostra opinione.",
+  "voice": "marco"
+ },
+ "i-media.il-cotone": {
+  "text": "il cotone",
+  "voice": "marco"
+ },
+ "i-media.letichetta": {
+  "text": "l'etichetta",
+  "voice": "sofia"
+ },
+ "i-media.usato": {
+  "text": "usato",
+  "voice": "marco"
+ },
+ "i-media.la-qualita": {
+  "text": "la qualità",
+  "voice": "sofia"
+ },
+ "i-media.il-litro": {
+  "text": "il litro",
+  "voice": "marco"
+ },
+ "i-media.cucire": {
+  "text": "cucire",
+  "voice": "sofia"
+ },
+ "i-media.il-consumo": {
+  "text": "il consumo",
+  "voice": "marco"
+ },
+ "i-media.durare": {
+  "text": "durare",
+  "voice": "sofia"
+ },
+ "i-media.sostenibile": {
+  "text": "sostenibile",
+  "voice": "giulia"
+ },
+ "i-media.il-commercio": {
+  "text": "il commercio",
+  "voice": "marco"
+ },
+ "i-media.dialog-1": {
+  "text": "Hai sentito? La pizza con l'ananas viene vietata!",
+  "voice": "marco"
+ },
+ "i-media.dialog-2": {
+  "text": "Davvero? Da chi è stata pubblicata la notizia?",
+  "voice": "giulia"
+ },
+ "i-media.dialog-3": {
+  "text": "Non lo so. L'ha condivisa un amico.",
+  "voice": "marco"
+ },
+ "i-media.dialog-4": {
+  "text": "Penso che lui non abbia controllato niente.",
+  "voice": "giulia"
+ },
+ "i-media.dialog-5": {
+  "text": "Ma il video è stato visto da un milione di persone!",
+  "voice": "marco"
+ },
+ "i-media.dialog-6": {
+  "text": "Benché sia famoso, può essere falso.",
+  "voice": "giulia"
+ },
+ "i-media.dialog-7": {
+  "text": "Aspetta, guardo la data. È uscito il primo aprile.",
+  "voice": "marco"
+ },
+ "i-media.dialog-8": {
+  "text": "Ecco! Leggendo la data, si capisce tutto.",
+  "voice": "giulia"
+ },
+ "i-media.dialog-9": {
+  "text": "Che vergogna! E io l'ho mandato a tutti!",
+  "voice": "marco"
+ },
+ "i-media.dialog-10": {
+  "text": "Allora scrivi a tutti che è uno scherzo.",
+  "voice": "giulia"
+ },
+ "i-media.dialog-11": {
+  "text": "Troppo tardi: mia nonna ha già comprato dodici ananas!",
+  "voice": "marco"
+ },
+ "i-media.story-1": {
+  "text": "La famiglia Serra ha deciso di passare una domenica senza telefoni.",
+  "voice": "giulia"
+ },
+ "i-media.story-2": {
+  "text": "I telefoni vengono chiusi in una scatola dalla madre.",
+  "voice": "giulia"
+ },
+ "i-media.story-3": {
+  "text": "Avendo molto tempo, giocano a carte e cucinano insieme.",
+  "voice": "giulia"
+ },
+ "i-media.story-4": {
+  "text": "Benché faccia freddo, fanno anche una lunga passeggiata.",
+  "voice": "giulia"
+ },
+ "i-media.story-5": {
+  "text": "Mamma, è stata la domenica più bella dell'anno!",
+  "voice": "sofia"
+ },
+ "i-media.story-6": {
+  "text": "La sera la scatola viene aperta: manca un telefono!",
+  "voice": "giulia"
+ },
+ "i-media.story-7": {
+  "text": "E manca anche il padre: è in bagno da un'ora.",
+  "voice": "giulia"
+ },
+ "i-media.story-8": {
+  "text": "Un momento! Sto solo controllando le previsioni del tempo!",
+  "voice": "marco"
+ },
+ "i-media.listening-1": {
+  "text": "Buonasera! Oggi parliamo di pubblicità e di giovani.",
+  "voice": "sofia"
+ },
+ "i-media.listening-2": {
+  "text": "Ogni giorno vediamo centinaia di annunci, spesso senza volerlo.",
+  "voice": "sofia"
+ },
+ "i-media.listening-3": {
+  "text": "Molti video vengono pagati dalle aziende, ma non si dice sempre.",
+  "voice": "marco"
+ },
+ "i-media.listening-4": {
+  "text": "Pensa che i ragazzi l'abbiano capito?",
+  "voice": "sofia"
+ },
+ "i-media.listening-5": {
+  "text": "Alcuni sì. Benché lo sappiano, però, comprano le stesse scarpe.",
+  "voice": "marco"
+ },
+ "i-media.listening-6": {
+  "text": "Il mio consiglio è semplice: aspettare tre giorni prima di comprare.",
+  "voice": "marco"
+ },
+ "i-media.listening-7": {
+  "text": "Grazie! E adesso, un po' di pubblicità!",
+  "voice": "sofia"
+ },
+ "i-media.reading-1": {
+  "text": "Questa maglietta costa cinque euro e viene da molto lontano.",
+  "voice": "marco"
+ },
+ "i-media.reading-2": {
+  "text": "Per il cotone sono stati usati più di duemila litri d'acqua.",
+  "voice": "marco"
+ },
+ "i-media.reading-3": {
+  "text": "È stata cucita in un paese e venduta in un altro.",
+  "voice": "marco"
+ },
+ "i-media.reading-4": {
+  "text": "Leggendo l'etichetta non si scopre quasi niente.",
+  "voice": "marco"
+ },
+ "i-media.reading-5": {
+  "text": "Benché la qualità sia bassa, il commercio funziona benissimo.",
+  "voice": "marco"
+ },
+ "i-media.reading-6": {
+  "text": "Molte magliette vengono portate solo poche volte.",
+  "voice": "marco"
+ },
+ "i-media.reading-7": {
+  "text": "Un consumo più sostenibile è possibile: comprare meno, meglio o usato.",
+  "voice": "marco"
+ },
+ "i-media.reading-8": {
+  "text": "La maglietta che dura di più è quella che hai già.",
+  "voice": "marco"
+ },
+ "i-media.tell-1": {
+  "text": "Ogni giorno guardo dei video e leggo le notizie in rete.",
+  "voice": "giulia"
+ },
+ "i-media.tell-2": {
+  "text": "Benché il telefono sia utile, la sera lo spengo.",
+  "voice": "giulia"
+ },
+ "i-media.tell-3": {
+  "text": "Secondo me bisogna controllare sempre le fonti.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.emigrare": {
+  "text": "emigrare",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.la-nave": {
+  "text": "la nave",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.il-secolo": {
+  "text": "il secolo",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.la-miseria": {
+  "text": "la miseria",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.lemigrante": {
+  "text": "l'emigrante",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.s01": {
+  "text": "Mio bisnonno partì con una nave.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.s02": {
+  "text": "Gli emigranti arrivarono in America.",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.s03": {
+  "text": "Fu un viaggio lungo e difficile.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.s04": {
+  "text": "Molti emigrarono per la miseria.",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.s05": {
+  "text": "Disse addio alla famiglia e salì sulla nave.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.s06": {
+  "text": "Questa casa ha più di un secolo.",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.lorigine": {
+  "text": "l'origine",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.il-cittadino": {
+  "text": "il cittadino",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.il-confine": {
+  "text": "il confine",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.lo-straniero": {
+  "text": "lo straniero",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.integrarsi": {
+  "text": "integrarsi",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.s07": {
+  "text": "Se avessi più tempo, imparerei anche il francese.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.s08": {
+  "text": "Se fossi in te, parlerei con lei.",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.s09": {
+  "text": "Se potessimo, vivremmo in Italia.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.s10": {
+  "text": "Volevo che tu conoscessi i miei cugini.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.s11": {
+  "text": "Oggi molti cittadini europei passano il confine senza controlli.",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.s12": {
+  "text": "Non è facile integrarsi in un nuovo paese.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.la-partenza": {
+  "text": "la partenza",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.laddio": {
+  "text": "l'addio",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.il-parente": {
+  "text": "il parente",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.il-destino": {
+  "text": "il destino",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.rimanere": {
+  "text": "rimanere",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.s13": {
+  "text": "Se avessi saputo la verità, non sarei partito.",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.s14": {
+  "text": "Se fosse rimasta, avrebbe trovato un lavoro.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.s15": {
+  "text": "Se mi avessi chiamato, sarei venuto alla stazione.",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.s16": {
+  "text": "Abbiamo molti parenti in Argentina.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.s17": {
+  "text": "L'addio alla stazione è stato triste.",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.s18": {
+  "text": "Forse era il nostro destino.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.la-meta": {
+  "text": "la metà",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.la-popolazione": {
+  "text": "la popolazione",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.per-cento": {
+  "text": "per cento",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.una-ventina": {
+  "text": "una ventina",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.la-maggioranza": {
+  "text": "la maggioranza",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.s19": {
+  "text": "Il venti per cento degli studenti parla due lingue.",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.s20": {
+  "text": "Due terzi della classe vengono da qui.",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.s21": {
+  "text": "La metà dei miei parenti vive all'estero.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.s22": {
+  "text": "Un quarto della popolazione lavora in città.",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.s23": {
+  "text": "Alla festa c'era una ventina di persone.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.s24": {
+  "text": "La maggioranza ha votato sì.",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.linventore": {
+  "text": "l'inventore",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.lo-scienziato": {
+  "text": "lo scienziato",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.lorgoglio": {
+  "text": "l'orgoglio",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.lambasciata": {
+  "text": "l'ambasciata",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.lunione-europea": {
+  "text": "l'Unione Europea",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.s25": {
+  "text": "Luca è un vecchio amico di mio padre.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.s26": {
+  "text": "Questo povero gatto ha perso la mamma.",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.s27": {
+  "text": "Era una famiglia povera, senza soldi.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.s28": {
+  "text": "Galileo è stato un grande scienziato.",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.s29": {
+  "text": "L'ambasciata tedesca si trova a Roma.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.s30": {
+  "text": "L'Italia è tra i fondatori dell'Unione Europea.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.il-pianoforte": {
+  "text": "il pianoforte",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.il-termine": {
+  "text": "il termine",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.la-banca": {
+  "text": "la banca",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.lopera": {
+  "text": "l'opera",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.il-legame": {
+  "text": "il legame",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.il-trattato": {
+  "text": "il trattato",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.diffondere": {
+  "text": "diffondere",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.listituto": {
+  "text": "l'istituto",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.il-milione": {
+  "text": "il milione",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.europeo": {
+  "text": "europeo",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.dialog-1": {
+  "text": "Guarda, una lettera di mio bisnonno, dall'Argentina!",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.dialog-2": {
+  "text": "Che bello! Quando partì?",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.dialog-3": {
+  "text": "Più di cento anni fa, con una vecchia nave.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.dialog-4": {
+  "text": "Era una famiglia povera?",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.dialog-5": {
+  "text": "Sì. La metà del paese emigrò con lui.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.dialog-6": {
+  "text": "E se fosse rimasto?",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.dialog-7": {
+  "text": "Se fosse rimasto, non avrebbe conosciuto la mia bisnonna.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.dialog-8": {
+  "text": "Allora oggi non saresti qui!",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.dialog-9": {
+  "text": "Esatto! Se avessi i soldi, andrei a Buenos Aires.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.dialog-10": {
+  "text": "Hai ancora parenti laggiù?",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.dialog-11": {
+  "text": "Una trentina! E a Natale mi scrivono tutti!",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.story-1": {
+  "text": "Nonno Ettore nacque in un paesino tra le montagne del Veneto.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.story-2": {
+  "text": "A vent'anni partì per la Germania con una valigia e una ricetta.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.story-3": {
+  "text": "Aprì una gelateria, ma nevicava e non venne nessuno.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.story-4": {
+  "text": "Se fossi rimasto a casa, almeno avrei avuto il sole!",
+  "voice": "marco"
+ },
+ "italiani-nel-mondo.story-5": {
+  "text": "Poi una bambina entrò e chiese una pallina al limone.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.story-6": {
+  "text": "Il giorno dopo tornò con una ventina di amici.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.story-7": {
+  "text": "Oggi la gelateria ha quasi settant'anni e la dirige la signora Karin.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.story-8": {
+  "text": "Quella bambina ero io. E uso ancora la sua ricetta!",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.listening-1": {
+  "text": "Benvenuti al museo dell'emigrazione, vicino al porto di Genova.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.listening-2": {
+  "text": "Tra l'Ottocento e il Novecento milioni di italiani lasciarono il loro paese.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.listening-3": {
+  "text": "Molti andarono in America, altri in Germania, in Svizzera o in Belgio.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.listening-4": {
+  "text": "Immaginate: se foste partiti voi, che cosa avreste portato?",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.listening-5": {
+  "text": "In questa valigia c'erano un vestito, una foto e un po' di terra.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.listening-6": {
+  "text": "Un ragazzo di sedici anni la portò con sé fino a New York.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.listening-7": {
+  "text": "Tra una ventina di minuti ci vediamo all'uscita!",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.reading-1": {
+  "text": "Negli anni Cinquanta sei paesi firmarono a Roma un trattato importante.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.reading-2": {
+  "text": "Così cominciò la storia dell'Unione Europea, e l'Italia ne fu tra i fondatori.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.reading-3": {
+  "text": "Il legame con la Germania è forte anche grazie a chi emigrò.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.reading-4": {
+  "text": "Oggi in Germania vivono centinaia di migliaia di italiani.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.reading-5": {
+  "text": "L'italiano è parlato da più di sessanta milioni di persone.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.reading-6": {
+  "text": "Anche la musica ha diffuso la lingua: opera e pianoforte sono termini italiani.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.reading-7": {
+  "text": "Perfino la parola tedesca per banca viene dall'italiano.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.reading-8": {
+  "text": "Chi vuole impararlo trova un istituto di cultura in molte città europee.",
+  "voice": "sofia"
+ },
+ "italiani-nel-mondo.tell-1": {
+  "text": "Se potessi vivere all'estero, andrei in Canada.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.tell-2": {
+  "text": "Porterei con me la moka e una foto della mia famiglia.",
+  "voice": "giulia"
+ },
+ "italiani-nel-mondo.tell-3": {
+  "text": "Mi mancherebbero i miei vecchi amici.",
+  "voice": "giulia"
+ },
  "exam-1.listening-1": {
   "text": "Ciao, sono Giulia! Hai tempo sabato sera?",
   "voice": "giulia"

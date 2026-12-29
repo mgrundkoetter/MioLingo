@@ -1,0 +1,373 @@
+id: growing-up
+title: "Freundschaft und erste Liebe"
+subtitle: "Über Gefühle reden, Streit erklären und Trost geben"
+stage: 3
+schoolOnly: true
+picture:
+  en: "Portobello Road in London"
+  de: "Die Portobello Road in London"
+  about: "Die Portobello Road liegt im Londoner Stadtteil Notting Hill und ist für ihre bunten Häuser bekannt. Samstags findet hier ein großer Markt für Antiquitäten statt. Jedes Jahr Ende August feiert das Viertel den Notting Hill Carnival, einen der größten Straßenkarnevals Europas."
+lessons:
+  - rule:
+      id: had-been-ing
+      title: "Schon eine Weile: had been waiting"
+      text:
+        - "Erzählst du von früher und etwas lief da schon eine Weile, nimmst du *had been* und -ing: *She had been waiting for an hour when he arrived.*"
+        - "*Had been* bleibt bei allen Personen gleich. „Nicht“ heißt *hadn't been*."
+      examples:
+        - { en: "We had been talking for hours.", de: "Wir hatten stundenlang geredet." }
+        - { en: "He was tired because he had been running.", de: "Er war müde, weil er gerannt war." }
+        - { en: "They hadn't been waiting for long.", de: "Sie hatten noch nicht lange gewartet." }
+      note: "*Had done* zeigt, was schon fertig war. *Had been doing* zeigt, was eine Weile gelaufen ist."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Was war in beiden Sätzen, als jemand dazukam?"
+      options:
+        - "Etwas lief schon eine Weile."
+        - "Etwas fing gerade erst an."
+        - "Etwas war verboten."
+    words:
+      - { id: couple, en: "couple", de: "Paar, Pärchen" }
+      - { id: crush, en: "crush", de: "Schwarm" }
+      - { id: to-fall-in-love, en: "to fall in love", de: "sich verlieben" }
+      - { id: to-argue, en: "to argue", de: "sich streiten" }
+      - { id: to-flirt, en: "to flirt", de: "flirten" }
+    sentences:
+      - { id: s01, en: "They had been arguing for an hour when I arrived.", de: "Sie hatten sich schon eine Stunde gestritten, als ich ankam.", alt: [ "When I arrived, they had been arguing for an hour." ], gap: [ "been", "be", "being" ], why: "Nach *had* steht die dritte Form von *be*.", rule: had-been-ing }
+      - { id: s02, en: "Ben fell in love on the first day of school.", de: "Ben hat sich am ersten Schultag verliebt.", alt: [ "On the first day of school Ben fell in love." ], gap: [ "in", "on", "at" ], why: "„Sich verlieben“ heißt *fall in love*.", rule: had-been-ing }
+      - { id: s03, en: "She had been waiting for ten minutes when he called.", de: "Sie hatte schon zehn Minuten gewartet, als er anrief.", alt: [ "When he called, she had been waiting for ten minutes." ], gap: [ "waiting", "waited", "wait" ], why: "Es lief schon eine Weile, also *had been* und -ing.", rule: had-been-ing }
+      - { id: s04, en: "The couple had been dancing all evening.", de: "Das Paar hatte den ganzen Abend getanzt.", gap: [ "had", "have", "has" ], why: "Es geht um eine Zeit vor einem Moment in der Vergangenheit, also *had*.", rule: had-been-ing }
+      - { id: s05, en: "My crush doesn't know my name.", de: "Mein Schwarm kennt meinen Namen nicht." }
+      - { id: s06, en: "He was only flirting with her.", de: "Er hat nur mit ihr geflirtet.", alt: [ "He was just flirting with her." ] }
+  - rule:
+      id: been-crying
+      title: "Man sieht es noch: You've been crying"
+      text:
+        - "Hat jemand gerade noch etwas getan und man merkt es ihm an, nimmst du *have been* oder *has been* und -ing: *Your eyes are red. Have you been crying?*"
+        - "Zählt nur, was fertig ist, bleibt es bei der dritten Form: *I've written three messages.*"
+      examples:
+        - { en: "You're wet! Have you been swimming?", de: "Du bist ja nass! Warst du schwimmen?" }
+        - { en: "She's been running.", de: "Sie ist gerade gerannt." }
+        - { en: "I've read the whole book.", de: "Ich habe das ganze Buch gelesen." }
+      note: "Steht eine Anzahl dabei, passt -ing nicht: *I've called him twice.*"
+    discover:
+      sentences: [ s07, s09 ]
+      q: "Beide Male sieht man jemandem etwas an. Mit welcher Form fragt oder erklärt man es?"
+      options:
+        - "Mit „have“ oder „has“, „been“ und -ing"
+        - "Mit der einfachen Vergangenheit"
+        - "Mit „will“"
+    words:
+      - { id: upset, en: "upset", de: "aufgebracht, traurig" }
+      - { id: jealous, en: "jealous", de: "eifersüchtig" }
+      - { id: to-blush, en: "to blush", de: "rot werden" }
+      - { id: to-gossip, en: "to gossip", de: "tratschen" }
+      - { id: to-chat, en: "to chat", de: "plaudern, chatten" }
+    sentences:
+      - { id: s07, en: "Your eyes are red. Have you been crying?", de: "Deine Augen sind rot. Hast du geweint?", gap: [ "crying", "cried", "cry" ], why: "Man sieht es noch, also *have been* und -ing.", rule: been-crying }
+      - { id: s08, en: "Why are you blushing?", de: "Warum wirst du rot?", gap: [ "blushing", "blush", "blushed" ], why: "Es passiert gerade jetzt, also mit -ing.", rule: been-crying }
+      - { id: s09, en: "He's tired because he has been playing football.", de: "Er ist müde, weil er Fußball gespielt hat.", alt: [ "Because he has been playing football, he's tired." ], gap: [ "been", "be", "was" ], why: "Zwischen *has* und der Form mit -ing steht *been*.", rule: been-crying }
+      - { id: s10, en: "She has written him three letters.", de: "Sie hat ihm drei Briefe geschrieben.", alt: [ "She has written three letters to him." ], gap: [ "written", "writing", "wrote" ], why: "Drei Briefe sind fertig, also die dritte Form.", rule: been-crying }
+      - { id: s11, en: "They have been gossiping about us again.", de: "Sie haben schon wieder über uns getratscht.", alt: [ "They have been gossiping about us once more." ] }
+      - { id: s12, en: "Are you jealous of my new friend?", de: "Bist du eifersüchtig auf meine neue Freundin?" }
+  - rule:
+      id: until-by-the-time
+      title: "Bis es so weit ist: until, by the time"
+      text:
+        - "*Until* heißt „bis“: Etwas dauert so lange an. *By the time* heißt „bis“ im Sinn von „wenn es so weit ist, ist es schon passiert“."
+        - "Nach beiden steht die Gegenwart, auch wenn du von später sprichst: *I'll wait until you call.*"
+      examples:
+        - { en: "I'll stay until you feel better.", de: "Ich bleibe, bis es dir besser geht." }
+        - { en: "By the time you get there, he'll be gone.", de: "Bis du dort bist, ist er weg." }
+        - { en: "Wait here until I come back.", de: "Warte hier, bis ich zurückkomme." }
+      note: "Es ist wie bei *if*: Das *will* steht nur im anderen Teil."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Beide Sätze handeln von später. Welche Zeit steht nach „until“ und „by the time“?"
+      options:
+        - "Die Gegenwart"
+        - "Die Zukunft mit „will“"
+        - "Die Vergangenheit"
+    words:
+      - { id: to-break-up, en: "to break up", de: "Schluss machen" }
+      - { id: to-make-up, en: "to make up", de: "sich vertragen" }
+      - { id: to-get-over, en: "to get over", de: "hinwegkommen über" }
+      - { id: to-text, en: "to text", de: "eine Nachricht schreiben" }
+      - { id: patience, en: "patience", de: "Geduld" }
+    sentences:
+      - { id: s13, en: "I'll wait until you call me.", de: "Ich warte, bis du mich anrufst.", alt: [ "I'll wait until you phone me.", "I'll wait till you call me." ], gap: [ "call", "called", "calling" ], why: "Nach *until* steht die Gegenwart, auch wenn es um später geht.", rule: until-by-the-time }
+      - { id: s14, en: "By the time you text him, he'll be asleep.", de: "Bis du ihm schreibst, schläft er schon.", alt: [ "He'll be asleep by the time you text him." ], gap: [ "time", "moment", "until" ], why: "„Bis“ im Sinn von „dann schon“ heißt *by the time*.", rule: until-by-the-time }
+      - { id: s15, en: "They broke up last week.", de: "Sie haben letzte Woche Schluss gemacht.", alt: [ "Last week they broke up." ], gap: [ "broke", "break", "broken" ], why: "*Last week* ist vorbei, also die Vergangenheit von *break*.", rule: until-by-the-time }
+      - { id: s16, en: "We won't go home until you make up.", de: "Wir gehen nicht nach Hause, bis ihr euch vertragt.", alt: [ "We won't go home till you make up." ], gap: [ "until", "by", "since" ], why: "Etwas dauert bis zu diesem Punkt, also *until*.", rule: until-by-the-time }
+      - { id: s17, en: "It takes time to get over a friend.", de: "Es dauert, bis man über einen Freund hinwegkommt.", alt: [ "It takes time to get over a girlfriend.", "It takes time to get over a boyfriend." ] }
+      - { id: s18, en: "You need a lot of patience with him.", de: "Mit ihm braucht man viel Geduld.", alt: [ "With him you need a lot of patience." ] }
+  - rule:
+      id: so-that
+      title: "Damit: so that"
+      text:
+        - "„Damit“ heißt *so that*. Danach kommt ein ganzer Satz mit einer Person: *I'll write it down so that you don't forget.*"
+        - "Oft steht *can* dabei, bei früher *could*: *She left so that he could sleep.*"
+      examples:
+        - { en: "Speak up so that we can hear you.", de: "Sprich lauter, damit wir dich hören können." }
+        - { en: "I called so that she wouldn't worry.", de: "Ich habe angerufen, damit sie sich keine Sorgen macht." }
+        - { en: "He whispered so that nobody could hear him.", de: "Er flüsterte, damit ihn niemand hören konnte." }
+      note: "Tut dieselbe Person beides, reicht *to*: *I went home to sleep.*"
+    discover:
+      sentences: [ s19, s21 ]
+      q: "Was folgt nach „so that“?"
+      options:
+        - "Eine Person und ein Verb"
+        - "Nur ein Verb mit -ing"
+        - "Nur ein Nomen"
+    words:
+      - { id: feelings, en: "feelings", de: "Gefühle" }
+      - { id: to-ignore, en: "to ignore", de: "ignorieren" }
+      - { id: to-calm-down, en: "to calm down", de: "sich beruhigen" }
+      - { id: to-embarrass, en: "to embarrass", de: "blamieren, in Verlegenheit bringen" }
+      - { id: secretly, en: "secretly", de: "heimlich" }
+    sentences:
+      - { id: s19, en: "Tell him so that he understands your feelings.", de: "Sag es ihm, damit er deine Gefühle versteht.", alt: [ "Tell him so that he can understand your feelings." ], gap: [ "that", "to", "for" ], why: "„Damit“ heißt *so that*.", rule: so-that }
+      - { id: s20, en: "Don't ignore her, talk to her!", de: "Ignorier sie nicht, rede mit ihr!", alt: [ "Don't ignore her, speak to her!" ], gap: [ "ignore", "ignoring", "ignored" ], why: "Nach *don't* steht die Grundform.", rule: so-that }
+      - { id: s21, en: "We left the room so that they could talk.", de: "Wir verließen das Zimmer, damit sie reden konnten.", alt: [ "We went out of the room so that they could talk." ], gap: [ "could", "can", "will" ], why: "*We left* ist vorbei, also *could*.", rule: so-that }
+      - { id: s22, en: "He secretly wrote her a letter.", de: "Er schrieb ihr heimlich einen Brief.", alt: [ "He secretly wrote a letter to her.", "Secretly he wrote her a letter." ] }
+      - { id: s23, en: "Go for a walk to calm down.", de: "Geh spazieren, um dich zu beruhigen.", gap: [ "to", "for", "that" ], why: "Dieselbe Person tut beides, da reicht *to*.", rule: so-that }
+      - { id: s24, en: "My dad always embarrasses me in front of my friends.", de: "Mein Vater blamiert mich immer vor meinen Freunden.", alt: [ "My father always embarrasses me in front of my friends." ] }
+  - rule:
+      id: get-angry
+      title: "Werden: get angry"
+      text:
+        - "Ändert sich ein Zustand, heißt „werden“ meist *get*: *get angry* (wütend werden), *get cold* (kalt werden)."
+        - "Läuft es gerade, sagst du *be getting*: *It's getting late.* Früher heißt es *got*: *She got jealous.*"
+      examples:
+        - { en: "I get nervous before exams.", de: "Vor Prüfungen werde ich nervös." }
+        - { en: "He got angry.", de: "Er wurde wütend." }
+        - { en: "It's getting dark.", de: "Es wird dunkel." }
+      note: "Bei Berufen und in ernsteren Texten steht *become*: *She became a doctor.*"
+    discover:
+      sentences: [ s25, s27 ]
+      q: "Welches Wort steht hier für „werden“?"
+      options:
+        - "„get“ in der passenden Form"
+        - "„will“"
+        - "„be“"
+    words:
+      - { id: nervous, en: "nervous", de: "nervös" }
+      - { id: adult, en: "adult", de: "Erwachsener, Erwachsene" }
+      - { id: teenager, en: "teenager", de: "Jugendlicher, Jugendliche" }
+      - { id: mature, en: "mature", de: "reif, erwachsen" }
+      - { id: confident, en: "confident", de: "selbstbewusst" }
+    sentences:
+      - { id: s25, en: "I always get nervous when I see her.", de: "Ich werde immer nervös, wenn ich sie sehe.", alt: [ "When I see her, I always get nervous." ], gap: [ "get", "will", "go" ], why: "„Nervös werden“ heißt *get nervous*.", rule: get-angry }
+      - { id: s26, en: "Teenagers often argue with their parents.", de: "Jugendliche streiten sich oft mit ihren Eltern.", gap: [ "argue", "argues", "arguing" ], why: "*Teenagers* ist Mehrzahl, also ohne -s.", rule: get-angry }
+      - { id: s27, en: "She's getting more confident every day.", de: "Sie wird jeden Tag selbstbewusster.", alt: [ "Every day she's getting more confident." ], gap: [ "getting", "get", "got" ], why: "Es ändert sich gerade, also *is getting*.", rule: get-angry }
+      - { id: s28, en: "Adults don't always understand us.", de: "Erwachsene verstehen uns nicht immer." }
+      - { id: s29, en: "He got jealous and left the party.", de: "Er wurde eifersüchtig und verließ die Party.", alt: [ "He became jealous and left the party." ], gap: [ "got", "get", "getting" ], why: "Die Party ist vorbei, also *got*.", rule: get-angry }
+      - { id: s30, en: "You're very mature for your age.", de: "Du bist sehr reif für dein Alter.", alt: [ "For your age you're very mature." ] }
+
+dialog:
+  title: "Liebeskummer auf der Parkbank"
+  setting: "Ben sitzt allein auf einer Bank im Park. Du setzt dich zu ihm."
+  partner: ben
+  turns:
+    - en: "Oh, hi. I didn't see you."
+      de: "Oh, hallo. Ich hab dich gar nicht gesehen."
+    - options:
+        - "You look upset. Have you been crying?"
+        - "You look upset. Have you been cry?"
+        - "You look upset. Do you been crying?"
+      de: "Du siehst traurig aus. Hast du geweint?"
+      why: "Man sieht es noch, also *have been* und -ing."
+    - en: "No! Well, yes. I've been arguing with my best friend."
+      de: "Nein! Na ja, doch. Ich hab mich mit meinem besten Freund gestritten."
+    - options:
+        - "Why? What happened?"
+        - "Why? What has happen?"
+        - "Why? What did happened?"
+      de: "Warum? Was ist passiert?"
+      why: "Du fragst nach etwas, das vorbei ist: *What happened?*"
+    - en: "He told everybody about my crush, so I got angry."
+      de: "Er hat allen von meinem Schwarm erzählt, da bin ich wütend geworden."
+    - options:
+        - "Talk to him so that he understands your feelings."
+        - "Talk to him that he understands your feelings."
+        - "Talk to him for he understands your feelings."
+      de: "Rede mit ihm, damit er deine Gefühle versteht."
+      why: "„Damit“ heißt *so that*."
+    - en: "You're right. I'll wait until he calms down."
+      de: "Du hast recht. Ich warte, bis er sich beruhigt."
+    - options:
+        - "Don't wait too long! Text him now."
+        - "Don't waiting too long! Text him now."
+        - "Don't wait too long! Text he now."
+      de: "Warte nicht zu lange! Schreib ihm jetzt."
+      why: "Nach *don't* steht die Grundform, „ihm“ heißt *him*."
+    - en: "All right. Oh no, look who's coming!"
+      de: "Na gut. Oh nein, schau mal, wer da kommt!"
+    - options:
+        - "Is that your friend?"
+        - "Are that your friend?"
+        - "Is that you friend?"
+      de: "Ist das dein Freund?"
+      why: "„Dein“ heißt *your*, und *that* ist Einzahl."
+    - en: "No, it's my crush! Quick, how's my hair?"
+      de: "Nein, das ist mein Schwarm! Schnell, wie sind meine Haare?"
+
+story:
+  title: "The first date"
+  lines:
+    - { en: "Ben had a date at the cinema, and this time he wasn't late.", de: "Ben hatte eine Verabredung im Kino, und diesmal war er nicht zu spät." }
+    - { en: "He had been practising in front of the mirror all morning.", de: "Den ganzen Vormittag hatte er vor dem Spiegel geübt." }
+    - { en: "When the film started, he had been waiting for an hour.", de: "Als der Film anfing, hatte er schon eine Stunde gewartet." }
+    - { en: "He was getting nervous, so he called Ruby.", de: "Er wurde langsam nervös, also rief er Ruby an." }
+    - { en: "She hasn't come! Is she still getting over her last boyfriend?", de: "Sie ist nicht gekommen! Trauert sie noch ihrem letzten Freund nach?", voice: ben }
+    - { en: "Calm down, Ben. What did she tell you?", de: "Beruhig dich, Ben. Was hat sie dir gesagt?", voice: ruby }
+    - { en: "She told me to be here on Saturday at six.", de: "Sie hat gesagt, ich soll am Samstag um sechs hier sein.", voice: ben }
+    - { en: "Ben, today is Friday.", de: "Ben, heute ist Freitag.", voice: ruby }
+  questions:
+    - q: "Was hatte Ben am Vormittag gemacht?"
+      options:
+        - "Vor dem Spiegel geübt"
+        - "Mit Ruby telefoniert"
+        - "Einen Film gesehen"
+    - q: "Wie lange hatte er schon gewartet?"
+      options:
+        - "Eine Stunde"
+        - "Zehn Minuten"
+        - "Den ganzen Tag"
+    - q: "Warum kam niemand?"
+      options:
+        - "Er war einen Tag zu früh da."
+        - "Sie war eifersüchtig."
+        - "Er stand vor dem falschen Kino."
+
+listening:
+  title: "Nachricht von Ruby"
+  setting: "Ruby hat dir eine Sprachnachricht geschickt."
+  figure: ruby
+  lines:
+    - { en: "Hi, it's Ruby. I've been trying to call you all day.", de: "Hi, hier ist Ruby. Ich versuche schon den ganzen Tag, dich anzurufen.", voice: ruby }
+    - { en: "Mia and Tom have broken up, and everybody is gossiping about it.", de: "Mia und Tom haben Schluss gemacht, und alle tratschen darüber.", voice: ruby }
+    - { en: "Mia has been crying, but she's getting better.", de: "Mia hat geweint, aber es geht ihr langsam besser.", voice: ruby }
+    - { en: "We're meeting at my house at five so that she isn't alone.", de: "Wir treffen uns um fünf bei mir, damit sie nicht allein ist.", voice: ruby }
+    - { en: "Please bring some cake, and don't ask her about Tom.", de: "Bring bitte Kuchen mit und frag sie nicht nach Tom.", voice: ruby }
+    - { en: "We won't start the film until you're here.", de: "Wir fangen mit dem Film nicht an, bis du da bist.", voice: ruby }
+    - { en: "So please don't be late like Ben!", de: "Also komm bitte nicht zu spät wie Ben!", voice: ruby }
+  gist:
+    q: "Worum geht es in der Nachricht?"
+    options:
+      - "Freunde wollen Mia nach einer Trennung trösten."
+      - "Mia und Tom feiern Geburtstag."
+      - "Ruby hat sich verliebt."
+  details:
+    - q: "Wann treffen sich alle?"
+      options:
+        - "Um fünf"
+        - "Um sechs"
+        - "Am Freitag"
+    - q: "Was sollst du mitbringen?"
+      options:
+        - "Kuchen"
+        - "Einen Film"
+        - "Taschentücher"
+    - q: "Was sollst du nicht tun?"
+      options:
+        - "Mia nach Tom fragen"
+        - "Mit Ben reden"
+        - "Ruby anrufen"
+  points:
+    - "Mia und Tom haben Schluss gemacht."
+    - "Mia hat geweint, aber es geht ihr besser."
+    - "Alle treffen sich um fünf bei Ruby."
+    - "Du sollst Kuchen mitbringen und nicht nach Tom fragen."
+
+reading:
+  title: "Letters from the sky"
+  words:
+    - { id: balcony, en: "balcony", de: "Balkon" }
+    - { id: ladder, en: "ladder", de: "Leiter" }
+    - { id: poem, en: "poem", de: "Gedicht" }
+    - { id: to-confess, en: "to confess", de: "gestehen" }
+    - { id: to-recognise, en: "to recognise", de: "erkennen, wiedererkennen" }
+    - { id: handwriting, en: "handwriting", de: "Handschrift" }
+    - { id: romantic, en: "romantic", de: "romantisch" }
+    - { id: paper-plane, en: "paper plane", de: "Papierflieger" }
+    - { id: moonlight, en: "moonlight", de: "Mondlicht" }
+    - { id: neighbourhood, en: "neighbourhood", de: "Nachbarschaft, Gegend" }
+  lines:
+    - { en: "When Rose was seventeen, a paper plane landed on her balcony.", de: "Als Rose siebzehn war, landete ein Papierflieger auf ihrem Balkon." }
+    - { en: "There was a romantic poem on it, but no name.", de: "Darauf stand ein romantisches Gedicht, aber kein Name." }
+    - { en: "A new poem arrived every evening, and Rose fell in love.", de: "Jeden Abend kam ein neues Gedicht, und Rose verliebte sich." }
+    - { en: "She looked at every letter in the neighbourhood until she recognised the handwriting.", de: "Sie sah sich jeden Brief in der Nachbarschaft an, bis sie die Handschrift erkannte." }
+    - { en: "It was Arthur, the baker's son.", de: "Es war Arthur, der Sohn des Bäckers." }
+    - { en: "One night he was standing on a ladder in the moonlight.", de: "Eines Nachts stand er im Mondlicht auf einer Leiter." }
+    - { en: "He blushed and confessed that the poems were for the girl next door.", de: "Er wurde rot und gestand, dass die Gedichte für das Mädchen von nebenan waren." }
+    - { en: "He was terrible at throwing, dear. But we were married for fifty years!", de: "Er konnte furchtbar schlecht werfen, mein Schatz. Aber wir waren fünfzig Jahre verheiratet!", voice: rose }
+  questions:
+    - q: "Was stand auf dem Papierflieger?"
+      options:
+        - "Ein Gedicht"
+        - "Ein Name"
+        - "Eine Adresse"
+    - q: "Wie fand Rose heraus, wer schrieb?"
+      options:
+        - "Sie erkannte die Handschrift."
+        - "Ein Nachbar verriet es ihr."
+        - "Er unterschrieb das letzte Gedicht."
+    - q: "Was gestand Arthur?"
+      options:
+        - "Die Gedichte waren für eine andere."
+        - "Er hatte die Gedichte abgeschrieben."
+        - "Er hatte Angst vor Leitern."
+
+tell:
+  title: "Eine gute Freundschaft"
+  task: "Erzähl von einem Freund oder einer Freundin und einem Streit."
+  voice: ruby
+  cues:
+    - { de: "Wie lange kennt ihr euch?", en: "We've known each other for …" }
+    - { de: "Worüber habt ihr gestritten?", en: "We argued because …" }
+    - { de: "Wie habt ihr euch vertragen?", en: "I talked to … so that …" }
+  lines:
+    - { en: "I've known my best friend for six years.", de: "Ich kenne meine beste Freundin seit sechs Jahren." }
+    - { en: "Once we argued because she had told my crush about me.", de: "Einmal haben wir uns gestritten, weil sie meinem Schwarm von mir erzählt hatte." }
+    - { en: "I got very angry. But I talked to her so that we could make up.", de: "Ich wurde sehr wütend. Aber ich habe mit ihr geredet, damit wir uns vertragen konnten." }
+
+literal:
+  dialog:
+    - "Oh, hi. Ich tat-nicht sehen dich."
+    - "Du schaust traurig. Hast du gewesen weinend?"
+    - "Nein! Nun, ja. Ich-habe gewesen streitend mit meinem besten Freund."
+    - "Warum? Was passierte?"
+    - "Er erzählte allen über meinen Schwarm, also ich wurde wütend."
+    - "Sprich zu ihm so dass er versteht deine Gefühle."
+    - "Du-bist richtig. Ich-werde warten bis er beruhigt sich."
+    - "Tue-nicht warten zu lange! Schreib ihm jetzt."
+    - "Alles richtig. Oh nein, schau wer-ist kommend!"
+    - "Ist das dein Freund?"
+    - "Nein, es-ist mein Schwarm! Schnell, wie-ist mein Haar?"
+  story:
+    - "Ben hatte eine Verabredung an dem Kino, und dieses Mal er war-nicht spät."
+    - "Er hatte gewesen übend in Front von dem Spiegel allen Morgen."
+    - "Als der Film begann, er hatte gewesen wartend für eine Stunde."
+    - "Er war werdend nervös, also er rief Ruby."
+    - "Sie hat-nicht gekommen! Ist sie noch bekommend über ihren letzten Freund?"
+    - "Beruhige dich, Ben. Was tat sie sagen dir?"
+    - "Sie sagte mir zu sein hier an Samstag um sechs."
+    - "Ben, heute ist Freitag."
+  listening:
+    - "Hi, es-ist Ruby. Ich-habe gewesen versuchend zu rufen dich allen Tag."
+    - "Mia und Tom haben gebrochen auf, und jeder ist tratschend über es."
+    - "Mia hat gewesen weinend, aber sie-ist werdend besser."
+    - "Wir-sind treffend an meinem Haus um fünf so dass sie ist-nicht allein."
+    - "Bitte bring etwas Kuchen, und tue-nicht fragen sie über Tom."
+    - "Wir werden-nicht starten den Film bis du-bist hier."
+    - "Also bitte tue-nicht sein spät wie Ben!"
+  reading:
+    - "Als Rose war siebzehn, ein Papier Flugzeug landete auf ihrem Balkon."
+    - "Dort war ein romantisches Gedicht auf ihm, aber kein Name."
+    - "Ein neues Gedicht kam-an jeden Abend, und Rose fiel in Liebe."
+    - "Sie schaute auf jeden Brief in der Nachbarschaft bis sie erkannte die Handschrift."
+    - "Es war Arthur, des Bäckers Sohn."
+    - "Eine Nacht er war stehend auf einer Leiter in dem Mondlicht."
+    - "Er errötete und gestand dass die Gedichte waren für das Mädchen nächste Tür."
+    - "Er war schrecklich in Werfen, Schatz. Aber wir waren verheiratet für fünfzig Jahre!"

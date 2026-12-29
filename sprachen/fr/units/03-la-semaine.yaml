@@ -2,7 +2,10 @@ id: la-semaine
 title: Eine Woche in der Schule
 subtitle: Über Fächer, Hobbys und Uhrzeiten sprechen
 stage: 1
-picture: { fr: La lavande en Provence, de: Lavendelfelder in der Provence }
+picture:
+  fr: "La lavande en Provence"
+  de: "Lavendelfelder in der Provence"
+  about: "Der Lavendel blüht in der Provence etwa von Mitte Juni bis Anfang August. Aus den Blüten gewinnt man Öl für Parfüm und Seife. Auch die Bienen mögen ihn, deshalb gibt es überall Lavendelhonig."
 lessons:
   - rule:
       id: faire

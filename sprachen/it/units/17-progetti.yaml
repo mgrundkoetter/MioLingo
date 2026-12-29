@@ -2,7 +2,10 @@ id: progetti
 title: Pläne
 subtitle: Über morgen, nächstes Jahr und Träume sprechen
 stage: 4
-picture: { it: Lo Stivale, de: "Italien, der Stiefel" }
+picture:
+  it: "Lo Stivale"
+  de: "Italien, der Stiefel"
+  about: "Italien sieht auf der Karte aus wie ein Stiefel, der gegen Sizilien tritt. Von den Alpen bis zur Südspitze Siziliens sind es rund 1.200 Kilometer. Mitten darin liegen zwei eigene Staaten, San Marino und der Vatikan."
 
 lessons:
   - rule:

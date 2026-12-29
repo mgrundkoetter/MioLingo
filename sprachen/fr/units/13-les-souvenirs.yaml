@@ -1,0 +1,321 @@
+id: les-souvenirs
+title: Erinnerungen
+subtitle: "Von früher erzählen und beschreiben, wie es war"
+stage: 4
+picture:
+  fr: "Le château Frontenac à Québec"
+  de: "Das Château Frontenac in Québec"
+  about: "Es sieht aus wie ein Schloss, war aber von Anfang an ein Hotel. Eine Eisenbahngesellschaft eröffnete es 1893, um reiche Reisende anzulocken. Québec ist außerdem berühmt für seine Altstadt, deren Stadtmauer bis heute steht."
+lessons:
+  - rule:
+      id: imparfait
+      title: "Wie es früher war: je parlais"
+      text:
+        - "Wie etwas früher war oder was man immer wieder tat, erzählst du mit dem *imparfait*. Es besteht aus einem einzigen Wort."
+        - "Nimm die Form mit *nous*, streich *-ons* und häng neue Endungen an: *nous parlons*, *je parlais*."
+      examples:
+        - { fr: "je parlais, tu parlais, il parlait", de: "ich sprach, du sprachst, er sprach" }
+        - { fr: "nous parlions, vous parliez", de: "wir sprachen, ihr spracht" }
+        - { fr: "ils parlaient", de: "sie sprachen" }
+        - { fr: "je faisais, je prenais, je finissais", de: "ich machte, ich nahm, ich beendete" }
+      note: "*Parlais*, *parlait* und *parlaient* klingen genau gleich. Geschrieben werden sie verschieden."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Beide Sätze erzählen von früher. Was ist anders als bei „j'ai joué“?"
+      options:
+        - "Das Verb besteht aus einem Wort."
+        - "„Avoir“ steht am Ende."
+        - "Es gibt keine Endung."
+    words:
+      - { id: un-enfant, fr: "un enfant", de: "ein Kind" }
+      - { id: le-jeu, fr: "le jeu", de: "das Spiel" }
+      - { id: la-campagne, fr: "la campagne", de: "das Land (nicht die Stadt)" }
+      - { id: raconter, fr: "raconter", de: "erzählen" }
+      - { id: le-souvenir, fr: "le souvenir", de: "die Erinnerung" }
+    sentences:
+      - { id: s01, fr: "Papi habitait à la campagne.", de: "Papi wohnte auf dem Land.", gap: [ "habitait", "habitais", "habitaient" ], why: "Papi ist ein *il*, also die Endung -ait.", rule: imparfait }
+      - { id: s02, fr: "Nous jouions dans la rue.", de: "Wir spielten auf der Straße.", alt: [ "On jouait dans la rue." ], gap: [ "jouions", "jouons", "jouiez" ], why: "Bei *nous* endet das *imparfait* auf -ions.", rule: imparfait }
+      - { id: s03, fr: "Je regardais la mer tous les soirs.", de: "Ich schaute jeden Abend aufs Meer.", alt: [ "Tous les soirs, je regardais la mer.", "Je regardais la mer chaque soir.", "Chaque soir, je regardais la mer." ], gap: [ "regardais", "regardait", "regardé" ], why: "Bei *je* endet das *imparfait* auf -ais.", rule: imparfait }
+      - { id: s04, fr: "Ma grand-mère racontait des histoires.", de: "Meine Großmutter erzählte Geschichten.", gap: [ "racontait", "racontais", "raconter" ], why: "Zu *elle* gehört die Endung -ait.", rule: imparfait }
+      - { id: s05, fr: "Tu faisais quels jeux ?", de: "Welche Spiele hast du gespielt?", alt: [ "Quels jeux est-ce que tu faisais ?", "Quels jeux faisais-tu ?", "Tu jouais à quels jeux ?", "À quels jeux est-ce que tu jouais ?", "À quels jeux jouais-tu ?" ] }
+      - { id: s06, fr: "C'est un beau souvenir.", de: "Das ist eine schöne Erinnerung.", gap: [ "beau", "belle", "bel" ], why: "*Souvenir* ist männlich, also *beau*.", rule: adjektive }
+  - rule:
+      id: imparfait-etre-avoir
+      title: "Ich war, ich hatte: j'étais, j'avais"
+      text:
+        - "*Être* ist als einziges Verb unregelmäßig: *j'étais*, *il était*. Die Endungen sind die gleichen."
+        - "*Avoir* geht ganz normal: *nous avons* wird zu *j'avais*."
+      examples:
+        - { fr: "j'étais, tu étais, elle était", de: "ich war, du warst, sie war" }
+        - { fr: "nous étions, vous étiez, ils étaient", de: "wir waren, ihr wart, sie waren" }
+        - { fr: "j'avais, il avait, nous avions", de: "ich hatte, er hatte, wir hatten" }
+        - { fr: "Il faisait froid.", de: "Es war kalt." }
+      note: "Mit *c'était* beschreibst du, wie etwas war: *C'était super !*"
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Welche Verben stecken in „étais“ und „avait“?"
+      options:
+        - "„Être“ und „avoir“"
+        - "„Aller“ und „venir“"
+        - "Beide Male „être“"
+    words:
+      - { id: sage, fr: "sage", de: "brav" }
+      - { id: les-cheveux, fr: "les cheveux", de: "die Haare" }
+      - { id: curieux, fr: "curieux", de: "neugierig" }
+      - { id: pauvre, fr: "pauvre", de: "arm" }
+      - { id: drole, fr: "drôle", de: "lustig" }
+    sentences:
+      - { id: s07, fr: "J'étais un enfant très curieux.", de: "Ich war ein sehr neugieriges Kind.", alt: [ "J'étais une enfant très curieuse." ], gap: [ "J'étais", "J'avais", "J'était" ], why: "„Ich war“ heißt *j'étais*.", rule: imparfait-etre-avoir }
+      - { id: s08, fr: "Papi avait les cheveux longs.", de: "Papi hatte lange Haare.", gap: [ "avait", "était", "avais" ], why: "„Er hatte“ heißt *il avait*.", rule: imparfait-etre-avoir }
+      - { id: s09, fr: "Nous n'étions pas sages.", de: "Wir waren nicht brav.", alt: [ "On n'était pas sages.", "On était pas sages.", "Nous étions pas sages." ], gap: [ "sages", "sage", "curieux" ], why: "*Nous* sind mehrere, also mit -s.", rule: adjektive }
+      - { id: s10, fr: "Sa famille était pauvre, mais heureuse.", de: "Seine Familie war arm, aber glücklich.", gap: [ "était", "étaient", "étais" ], why: "*Sa famille* ist eine *elle*, also *était*.", rule: imparfait-etre-avoir }
+      - { id: s11, fr: "C'était très drôle !", de: "Das war sehr lustig!", alt: [ "C'était super drôle !" ] }
+      - { id: s12, fr: "Vous aviez un chien ?", de: "Hattet ihr einen Hund?", alt: [ "Est-ce que vous aviez un chien ?", "Aviez-vous un chien ?" ], gap: [ "aviez", "étiez", "avez" ], why: "„Ihr hattet“ heißt *vous aviez*.", rule: imparfait-etre-avoir }
+  - rule:
+      id: il-y-avait
+      title: "Es gab: il y avait"
+      text:
+        - "Aus *il y a* wird in der Vergangenheit *il y avait*: es gab, da war, da waren."
+        - "Es bleibt in der Einzahl und Mehrzahl gleich. Nach der Verneinung steht *de*: *Il n'y avait pas de télévision.*"
+      examples:
+        - { fr: "Il y avait un cheval.", de: "Es gab ein Pferd." }
+        - { fr: "Il y avait beaucoup de neige.", de: "Es lag viel Schnee." }
+        - { fr: "Est-ce qu'il y avait des ordinateurs ?", de: "Gab es Computer?" }
+        - { fr: "Il n'y avait pas d'école.", de: "Es gab keine Schule." }
+      note: "*Il y a* mit einer Zeit heißt weiter „vor“: *Il y a cinquante ans, il y avait une usine ici.*"
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Eine Fabrik, viele Pferde: Ändert sich „il y avait“?"
+      options:
+        - "Nein, es bleibt gleich."
+        - "Ja, in der Mehrzahl kommt -ent dazu."
+        - "Ja, es richtet sich nach männlich und weiblich."
+    words:
+      - { id: une-usine, fr: "une usine", de: "eine Fabrik" }
+      - { id: le-cheval, fr: "le cheval", de: "das Pferd" }
+      - { id: la-television, fr: "la télévision", de: "der Fernseher, das Fernsehen" }
+      - { id: une-epicerie, fr: "une épicerie", de: "ein Lebensmittelladen" }
+      - { id: le-cirque, fr: "le cirque", de: "der Zirkus" }
+    sentences:
+      - { id: s13, fr: "Il y avait une usine ici.", de: "Hier gab es eine Fabrik.", alt: [ "Ici, il y avait une usine." ], gap: [ "avait", "était", "avaient" ], why: "„Es gab“ heißt *il y avait*.", rule: il-y-avait }
+      - { id: s14, fr: "Il y avait des chevaux dans la rue.", de: "Auf der Straße waren Pferde.", alt: [ "Dans la rue, il y avait des chevaux." ], gap: [ "avait", "avaient", "étaient" ], why: "*Il y avait* bleibt immer in der Einzahl.", rule: il-y-avait }
+      - { id: s15, fr: "Il n'y avait pas de télévision.", de: "Es gab keinen Fernseher.", alt: [ "Il y avait pas de télévision.", "Il n'y avait pas de télé." ], gap: [ "de", "une", "la" ], why: "Nach *pas* bleibt nur *de*.", rule: ne-pas }
+      - { id: s16, fr: "Dans l'épicerie, il y avait tout.", de: "Im Lebensmittelladen gab es alles.", alt: [ "Il y avait tout dans l'épicerie.", "À l'épicerie, il y avait tout." ] }
+      - { id: s17, fr: "Est-ce qu'il y avait un cirque ?", de: "Gab es einen Zirkus?", alt: [ "Il y avait un cirque ?", "Y avait-il un cirque ?" ], gap: [ "avait", "était", "eu" ], why: "„Gab es“ heißt *est-ce qu'il y avait*.", rule: il-y-avait }
+      - { id: s18, fr: "Le cheval de Papi s'appelait Tonnerre.", de: "Papis Pferd hieß Tonnerre.", gap: [ "s'appelait", "s'appelais", "s'appeler" ], why: "*Le cheval* ist ein *il*, also die Endung -ait.", rule: imparfait }
+  - rule:
+      id: gewohnheit
+      title: "Früher immer: d'habitude, souvent"
+      text:
+        - "Gewohnheiten von früher stehen im *imparfait*. Wörter wie *toujours* (immer), *souvent* (oft) und *d'habitude* (normalerweise) passen gut dazu."
+        - "„Als ich klein war“ heißt *quand j'étais petit*. Ein Mädchen sagt *petite*."
+      examples:
+        - { fr: "Quand j'étais petit, …", de: "Als ich klein war, … (ein Mann spricht)" }
+        - { fr: "Quand j'étais petite, …", de: "Als ich klein war, … (eine Frau spricht)" }
+        - { fr: "Avant, nous allions à l'école à pied.", de: "Früher gingen wir zu Fuß zur Schule." }
+        - { fr: "L'été, il nageait toujours.", de: "Im Sommer schwamm er immer." }
+      note: "*Souvent*, *toujours* und *parfois* stehen meist direkt hinter dem Verb: *Il chantait souvent.*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Geschah das einmal oder immer wieder?"
+      options:
+        - "Immer wieder"
+        - "Ein einziges Mal"
+        - "Noch nie"
+    words:
+      - { id: souvent, fr: "souvent", de: "oft" }
+      - { id: toujours, fr: "toujours", de: "immer" }
+      - { id: parfois, fr: "parfois", de: "manchmal" }
+      - { id: dhabitude, fr: "d'habitude", de: "normalerweise" }
+      - { id: la-luge, fr: "la luge", de: "der Schlitten" }
+    sentences:
+      - { id: s19, fr: "Quand j'étais petit, je faisais souvent de la luge.", de: "Als ich klein war, fuhr ich oft Schlitten.", alt: [ "Quand j'étais petite, je faisais souvent de la luge.", "Je faisais souvent de la luge quand j'étais petit.", "Je faisais souvent de la luge quand j'étais petite." ], gap: [ "faisais", "faisait", "fais" ], why: "Eine Gewohnheit von früher steht im *imparfait*. Zu *je* gehört -ais.", rule: gewohnheit }
+      - { id: s20, fr: "D'habitude, nous mangions à midi.", de: "Normalerweise aßen wir um zwölf.", alt: [ "Nous mangions d'habitude à midi.", "D'habitude, on mangeait à midi.", "On mangeait d'habitude à midi." ], gap: [ "mangions", "mangeons", "mangiez" ], why: "Bei *nous* endet das *imparfait* auf -ions.", rule: gewohnheit }
+      - { id: s21, fr: "Mon père chantait toujours dans la cuisine.", de: "Mein Vater sang immer in der Küche.", alt: [ "Dans la cuisine, mon père chantait toujours." ], gap: [ "chantait", "chantais", "chantaient" ], why: "*Mon père* ist ein *il*, also -ait.", rule: gewohnheit }
+      - { id: s22, fr: "Parfois, il pleuvait tout l'été.", de: "Manchmal regnete es den ganzen Sommer.", alt: [ "Il pleuvait parfois tout l'été." ], gap: [ "tout", "toute", "tous" ], why: "*Été* ist männlich und Einzahl, also *tout*.", rule: tout-chaque }
+      - { id: s23, fr: "Avant, j'avais peur du noir.", de: "Früher hatte ich Angst im Dunkeln.", alt: [ "J'avais peur du noir avant." ] }
+      - { id: s24, fr: "Ils allaient à l'école à pied.", de: "Sie gingen zu Fuß zur Schule.", alt: [ "Elles allaient à l'école à pied." ], gap: [ "allaient", "allait", "allions" ], why: "Bei *ils* endet das *imparfait* auf -aient.", rule: imparfait }
+  - rule:
+      id: rien-personne
+      title: "Niemand, nichts, jemand, etwas"
+      text:
+        - "*Personne* heißt „niemand“ und braucht *ne* wie *rien* (nichts): *Je ne vois personne.*"
+        - "Beide können auch vorn stehen. Dann folgt gleich *ne*: *Personne ne parle.*"
+      examples:
+        - { fr: "Rien ne marche.", de: "Nichts funktioniert." }
+        - { fr: "Il n'y avait personne.", de: "Da war niemand." }
+        - { fr: "quelqu'un", de: "jemand" }
+        - { fr: "quelque chose", de: "etwas" }
+      note: "Mit *pas* geht *personne* nicht zusammen. Es heißt *Je ne connais personne*, ohne *pas*."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "„Personne“ steht einmal hinten, einmal vorn. Was bleibt in beiden Sätzen?"
+      options:
+        - "Das „ne“ vor dem Verb"
+        - "Das „pas“"
+        - "Gar nichts"
+    words:
+      - { id: personne, fr: "personne", de: "niemand" }
+      - { id: quelqu-un, fr: "quelqu'un", de: "jemand" }
+      - { id: quelque-chose, fr: "quelque chose", de: "etwas" }
+      - { id: frapper, fr: "frapper", de: "klopfen, schlagen" }
+      - { id: vide, fr: "vide", de: "leer" }
+    sentences:
+      - { id: s25, fr: "Il n'y avait personne à la maison.", de: "Es war niemand zu Hause.", alt: [ "Il y avait personne à la maison.", "À la maison, il n'y avait personne." ], gap: [ "personne", "rien", "jamais" ], why: "„Niemand“ heißt *ne … personne*.", rule: rien-personne }
+      - { id: s26, fr: "Personne ne répondait.", de: "Niemand antwortete.", gap: [ "ne", "pas", "rien" ], why: "Auch wenn *personne* vorn steht, braucht das Verb *ne*.", rule: rien-personne }
+      - { id: s27, fr: "Quelqu'un frappe à la porte.", de: "Jemand klopft an die Tür.", alt: [ "On frappe à la porte." ], gap: [ "Quelqu'un", "Personne", "Quelque" ], why: "„Jemand“ heißt *quelqu'un*.", rule: rien-personne }
+      - { id: s28, fr: "J'ai entendu quelque chose.", de: "Ich habe etwas gehört.", alt: [ "Moi, j'ai entendu quelque chose." ] }
+      - { id: s29, fr: "La boîte était vide.", de: "Die Schachtel war leer.", gap: [ "était", "avait", "étais" ], why: "„War“ heißt bei *la boîte* *était*.", rule: imparfait-etre-avoir }
+      - { id: s30, fr: "Rien n'était cher.", de: "Nichts war teuer.", gap: [ "n'était", "était", "pas était" ], why: "*Rien* braucht *ne*, vor einem Vokal *n'*.", rule: rien-personne }
+
+dialog:
+  title: "Papi war auch mal klein"
+  setting: "Papi Henri zeigt dir in Québec die Stadt, in der sein Bruder lebt. Dabei erzählt er von früher."
+  partner: henri
+  turns:
+    - { fr: "Quand j'étais petit, mon frère et moi, nous étions toujours ensemble.", de: "Als ich klein war, waren mein Bruder und ich immer zusammen." }
+    - options: [ "Vous habitiez où ?", "Vous habitez où ?", "Vous avez habité où demain ?" ]
+      de: "Wo habt ihr gewohnt?"
+      why: "Es geht um früher, also *vous habitiez*."
+    - { fr: "À la campagne. Il y avait une rivière derrière la maison.", de: "Auf dem Land. Hinter dem Haus war ein Fluss." }
+    - options: [ "Et vous aviez une télévision ?", "Et vous étiez une télévision ?", "Et vous avez une télévision hier ?" ]
+      de: "Und hattet ihr einen Fernseher?"
+      why: "„Ihr hattet“ heißt *vous aviez*."
+    - { fr: "Non, personne n'avait de télévision. Nous jouions dehors.", de: "Nein, niemand hatte einen Fernseher. Wir spielten draußen." }
+    - options: [ "Tu étais un enfant sage ?", "Tu avais un enfant sage ?", "Tu étais une usine sage ?" ]
+      de: "Warst du ein braves Kind?"
+      why: "„Du warst“ heißt *tu étais*."
+    - { fr: "Euh… Un jour, le cheval du voisin était dans notre cuisine.", de: "Äh … Eines Tages war das Pferd des Nachbarn in unserer Küche." }
+    - options: [ "Quoi ? Et qu'est-ce qu'il faisait là ?", "Quoi ? Et qu'est-ce qu'il faisais là ?", "Quoi ? Et qu'est-ce qu'il a faisait là ?" ]
+      de: "Was? Und was machte es dort?"
+      why: "*Le cheval* ist ein *il*, also *faisait*."
+    - { fr: "Il mangeait la tarte de ma mère. Et c'est mon frère qui avait la clé !", de: "Es fraß die Tarte meiner Mutter. Und mein Bruder hatte den Schlüssel!" }
+
+story:
+  title: "La luge de Papi"
+  lines:
+    - { fr: "Quand Papi était petit, il y avait beaucoup de neige.", de: "Als Papi klein war, lag viel Schnee." }
+    - { fr: "Tous les enfants avaient une luge, mais pas lui.", de: "Alle Kinder hatten einen Schlitten, nur er nicht." }
+    - { fr: "Alors, il prenait la porte de l'armoire de sa mère.", de: "Also nahm er die Tür vom Schrank seiner Mutter." }
+    - { fr: "Elle était très rapide !", de: "Sie war sehr schnell!", voice: henri }
+    - { fr: "Le soir, il mettait la porte à sa place, et personne ne voyait rien.", de: "Abends brachte er die Tür an ihren Platz zurück, und niemand merkte etwas." }
+    - { fr: "Mais dans l'armoire, les robes étaient toujours pleines de neige.", de: "Aber im Schrank waren die Kleider immer voller Schnee." }
+    - { fr: "Et ta mère, elle ne disait rien ?", de: "Und deine Mutter, hat sie nichts gesagt?", voice: lea }
+    - { fr: "Si. À Noël, elle m'a donné une vraie luge !", de: "Doch. An Weihnachten hat sie mir einen echten Schlitten geschenkt!", voice: henri }
+  questions:
+    - q: "Was fehlte Papi als Kind?"
+      options: [ "Ein Schlitten", "Ein Mantel", "Ein Pferd" ]
+    - q: "Womit fuhr er den Berg hinunter?"
+      options: [ "Mit einer Schranktür", "Mit einem Koffer", "Mit einem Stuhl" ]
+    - q: "Woran merkte seine Mutter es?"
+      options: [ "An den Kleidern voller Schnee", "An der kaputten Tür", "An seinen nassen Haaren" ]
+
+listening:
+  title: "Führung durch die Altstadt"
+  setting: "Du machst in Québec eine Stadtführung mit. Die Führerin bleibt auf einem Platz stehen."
+  lines:
+    - { fr: "Bienvenue dans la vieille ville de Québec !", de: "Willkommen in der Altstadt von Québec!", voice: laurent }
+    - { fr: "Il y a cent ans, cette place était très différente.", de: "Vor hundert Jahren war dieser Platz ganz anders.", voice: laurent }
+    - { fr: "Il y avait une épicerie et une petite usine de chaussures.", de: "Es gab einen Lebensmittelladen und eine kleine Schuhfabrik.", voice: laurent }
+    - { fr: "Les gens venaient au marché avec leurs chevaux.", de: "Die Leute kamen mit ihren Pferden auf den Markt.", voice: laurent }
+    - { fr: "En hiver, le fleuve était blanc, et les enfants y jouaient.", de: "Im Winter war der Fluss weiß, und die Kinder spielten darauf.", voice: laurent }
+    - { fr: "Le château que vous voyez là-haut était déjà un hôtel.", de: "Das Schloss, das Sie dort oben sehen, war schon damals ein Hotel.", voice: laurent }
+    - { fr: "Mais une chambre coûtait trois dollars !", de: "Aber ein Zimmer kostete drei Dollar!", voice: laurent }
+  gist:
+    q: "Worum geht es?"
+    options: [ "Wie der Platz früher aussah", "Wo man heute gut einkauft", "Wie man zum Schloss kommt" ]
+  details:
+    - q: "Was gab es früher am Platz?"
+      options: [ "Einen Laden und eine Schuhfabrik", "Ein Kino und einen Zirkus", "Zwei Schulen" ]
+    - q: "Wo spielten die Kinder im Winter?"
+      options: [ "Auf dem Fluss", "Im Schloss", "In der Fabrik" ]
+    - q: "Was kostete ein Zimmer im Schloss?"
+      options: [ "Drei Dollar", "Dreizehn Dollar", "Hundert Dollar" ]
+  points:
+    - "Vor hundert Jahren sah der Platz ganz anders aus."
+    - "Es gab einen Lebensmittelladen und eine Schuhfabrik."
+    - "Die Leute kamen mit Pferden zum Markt."
+    - "Im Winter spielten die Kinder auf dem Fluss."
+    - "Das Schloss war schon ein Hotel, ein Zimmer kostete drei Dollar."
+
+tell:
+  title: "Als ich klein war"
+  task: "Erzähl, wie es war, als du klein warst."
+  voice: laurent
+  cues:
+    - { de: "Wo hast du gewohnt?", fr: "Quand j'étais petit / petite, j'habitais …" }
+    - { de: "Wie warst du?", fr: "J'étais …, j'avais …" }
+    - { de: "Was hast du oft gemacht?", fr: "Je jouais souvent …" }
+  lines:
+    - { fr: "Quand j'étais petite, j'habitais à la campagne.", de: "Als ich klein war, wohnte ich auf dem Land." }
+    - { fr: "J'avais les cheveux très longs et j'étais curieuse.", de: "Ich hatte sehr lange Haare und war neugierig." }
+    - { fr: "Je jouais souvent dans le jardin avec mon frère.", de: "Ich spielte oft mit meinem Bruder im Garten." }
+    - { fr: "Il n'y avait pas de télévision, mais nous avions un cheval.", de: "Es gab keinen Fernseher, aber wir hatten ein Pferd." }
+
+reading:
+  title: "Le loup de la forêt"
+  words:
+    - { id: la-foret, fr: "la forêt", de: "der Wald" }
+    - { id: un-loup, fr: "un loup", de: "ein Wolf" }
+    - { id: la-lune, fr: "la lune", de: "der Mond" }
+    - { id: le-traineau, fr: "le traîneau", de: "der Pferdeschlitten" }
+    - { id: la-cheminee, fr: "la cheminée", de: "der Kamin, der Schornstein" }
+    - { id: hurler, fr: "hurler", de: "heulen" }
+    - { id: briller, fr: "briller", de: "leuchten, glänzen" }
+    - { id: un-oncle, fr: "un oncle", de: "ein Onkel" }
+    - { id: le-feu, fr: "le feu", de: "das Feuer" }
+    - { id: une-oreille, fr: "une oreille", de: "ein Ohr" }
+  lines:
+    - { fr: "Quand Henri avait dix ans, il passait l'hiver chez son oncle au Canada.", de: "Als Henri zehn war, verbrachte er den Winter bei seinem Onkel in Kanada." }
+    - { fr: "La maison était dans la forêt, loin de la ville.", de: "Das Haus lag im Wald, weit weg von der Stadt." }
+    - { fr: "Ils y allaient en traîneau.", de: "Sie fuhren mit dem Pferdeschlitten dorthin." }
+    - { fr: "Le soir, le feu brillait dans la cheminée.", de: "Abends leuchtete das Feuer im Kamin." }
+    - { fr: "Dehors, un loup hurlait sous la lune.", de: "Draußen heulte ein Wolf unter dem Mond." }
+    - { fr: "Henri mettait toujours un coussin sur ses oreilles.", de: "Henri legte sich immer ein Kissen auf die Ohren." }
+    - { fr: "Tu as peur du loup ? C'est ta tante qui chante !", de: "Hast du Angst vor dem Wolf? Das ist deine Tante, die singt!", voice: malik }
+    - { fr: "Henri n'avait plus peur, mais il gardait le coussin.", de: "Henri hatte keine Angst mehr, aber das Kissen behielt er." }
+  questions:
+    - q: "Wo lag das Haus des Onkels?"
+      options: [ "Im Wald", "Am Meer", "In der Stadt" ]
+    - q: "Was tat Henri abends?"
+      options: [ "Er legte sich ein Kissen auf die Ohren.", "Er ging in den Wald.", "Er machte das Feuer aus." ]
+    - q: "Wer heulte in Wirklichkeit?"
+      options: [ "Die Tante", "Ein Hund", "Der Wind" ]
+
+literal:
+  dialog:
+    - "Als ich-war klein, mein Bruder und ich, wir waren immer zusammen."
+    - "Ihr wohntet wo?"
+    - "Zu dem Land. Es dort hatte einen Fluss hinter dem Haus."
+    - "Und ihr hattet einen Fernseher?"
+    - "Nein, niemand nicht-hatte von Fernseher. Wir spielten draußen."
+    - "Du warst ein Kind brav?"
+    - "Äh… Einen Tag, das Pferd vom Nachbarn war in unserer Küche."
+    - "Was? Und was-ist-es das-es machte da?"
+    - "Es aß die Tarte von meiner Mutter. Und das-ist mein Bruder der hatte den Schlüssel!"
+  story:
+    - "Als Papi war klein, es dort hatte viel von Schnee."
+    - "Alle die Kinder hatten einen Schlitten, aber nicht er."
+    - "Also, er nahm die Tür von dem-Schrank von seiner Mutter."
+    - "Sie war sehr schnell!"
+    - "Den Abend, er stellte die Tür an ihren Platz, und niemand nicht sah nichts."
+    - "Aber in dem-Schrank, die Kleider waren immer voll von Schnee."
+    - "Und deine Mutter, sie nicht sagte nichts?"
+    - "Doch. An Weihnachten, sie mir-hat gegeben einen echten Schlitten!"
+  listening:
+    - "Willkommen in der alten Stadt von Québec!"
+    - "Es dort hat hundert Jahre, dieser Platz war sehr verschieden."
+    - "Es dort hatte einen Lebensmittelladen und eine kleine Fabrik von Schuhen."
+    - "Die Leute kamen zum Markt mit ihren Pferden."
+    - "In Winter, der Strom war weiß, und die Kinder dort spielten."
+    - "Das Schloss das Sie sehen dort-oben war schon ein Hotel."
+    - "Aber ein Zimmer kostete drei Dollars!"
+  reading:
+    - "Als Henri hatte zehn Jahre, er verbrachte den-Winter bei seinem Onkel in Kanada."
+    - "Das Haus war in dem Wald, weit von der Stadt."
+    - "Sie dorthin gingen in Pferdeschlitten."
+    - "Den Abend, das Feuer leuchtete in dem Kamin."
+    - "Draußen, ein Wolf heulte unter dem Mond."
+    - "Henri legte immer ein Kissen auf seine Ohren."
+    - "Du hast Angst vor-dem Wolf? Das-ist deine Tante die singt!"
+    - "Henri nicht-hatte mehr Angst, aber er behielt das Kissen."

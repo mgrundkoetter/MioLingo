@@ -1,0 +1,373 @@
+id: our-planet
+title: "Unsere Umwelt"
+subtitle: "Über Umweltprobleme sprechen und sagen, was getan wird und getan werden muss"
+stage: 3
+schoolOnly: true
+picture:
+  en: "The Eden Project in Cornwall"
+  de: "Das Eden Project in Cornwall"
+  about: "In den riesigen Kuppeln wachsen Pflanzen aus aller Welt, in einer davon ein tropischer Regenwald. Das Eden Project wurde 2001 in einer ehemaligen Tongrube in Cornwall eröffnet. Die Hülle der Kuppeln besteht aus leichter Folie statt aus Glas."
+lessons:
+  - rule:
+      id: passive-perfect
+      title: "Es ist gemacht worden: has been done"
+      text:
+        - "Etwas ist passiert und du sagst nicht, wer es war: Dann nimmst du *has been* oder *have been* und die dritte Form: *The beach has been cleaned.*"
+        - "„Worden“ heißt hier *been*. Wann es genau war, spielt keine Rolle."
+      examples:
+        - { en: "The river has been cleaned.", de: "Der Fluss ist gereinigt worden." }
+        - { en: "Many trees have been planted.", de: "Viele Bäume sind gepflanzt worden." }
+        - { en: "Nothing has been done yet.", de: "Bis jetzt ist nichts getan worden." }
+      note: "Steht eine Zeit wie *last year* dabei, heißt es *was* oder *were*: *It was cleaned last year.*"
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Welches Wort steht zwischen „have“ oder „has“ und der dritten Form?"
+      options:
+        - "„been“"
+        - "„is“"
+        - "„being“"
+    words:
+      - { id: species, en: "species", de: "Art (Tiere, Pflanzen)" }
+      - { id: climate, en: "climate", de: "Klima" }
+      - { id: oil, en: "oil", de: "Öl" }
+      - { id: to-pollute, en: "to pollute", de: "verschmutzen" }
+      - { id: to-cut-down, en: "to cut down", de: "fällen" }
+    sentences:
+      - { id: s01, en: "Half of the forest has been cut down.", de: "Die Hälfte des Waldes ist abgeholzt worden.", alt: [ "Half the forest has been cut down." ], gap: [ "been", "be", "being" ], why: "„Worden“ heißt hier *been*.", rule: passive-perfect }
+      - { id: s02, en: "The climate is changing fast.", de: "Das Klima verändert sich schnell.", alt: [ "The climate is changing quickly." ], gap: [ "changing", "change", "changed" ], why: "Es läuft gerade, also mit -ing.", rule: passive-perfect }
+      - { id: s03, en: "These beaches have been polluted with oil.", de: "Diese Strände sind mit Öl verschmutzt worden.", alt: [ "These beaches have been polluted by oil." ], gap: [ "have", "has", "are" ], why: "*Beaches* ist Mehrzahl, also *have been*.", rule: passive-perfect }
+      - { id: s04, en: "A new species has been discovered in the lake.", de: "Im See ist eine neue Art entdeckt worden.", alt: [ "In the lake a new species has been discovered." ], gap: [ "discovered", "discover", "discovering" ], why: "Nach *has been* steht die dritte Form.", rule: passive-perfect }
+      - { id: s05, en: "Has the river ever been cleaned?", de: "Ist der Fluss jemals gereinigt worden?" }
+      - { id: s06, en: "The factory polluted the river for years.", de: "Die Fabrik hat den Fluss jahrelang verschmutzt.", alt: [ "For years the factory polluted the river." ] }
+  - rule:
+      id: passive-modal
+      title: "Es muss getan werden: must be done"
+      text:
+        - "Nach *can*, *must*, *should* und *will* steht *be* und die dritte Form: *It must be done*, es muss getan werden."
+        - "*Be* ändert sich dabei nie."
+      examples:
+        - { en: "Glass can be recycled.", de: "Glas kann recycelt werden." }
+        - { en: "The animals must be protected.", de: "Die Tiere müssen geschützt werden." }
+        - { en: "It will be finished soon.", de: "Es wird bald fertiggestellt." }
+      note: "Mit „nicht“: *It can't be used again. It shouldn't be thrown away.*"
+    discover:
+      sentences: [ s07, s09 ]
+      q: "Was steht nach „can“ und „must“, wenn etwas getan wird?"
+      options:
+        - "„be“ und die dritte Form"
+        - "„is“ und die Grundform"
+        - "„been“ und -ing"
+    words:
+      - { id: waste, en: "waste", de: "Abfall" }
+      - { id: poison, en: "poison", de: "Gift" }
+      - { id: to-reduce, en: "to reduce", de: "verringern" }
+      - { id: to-reuse, en: "to reuse", de: "wiederverwenden" }
+      - { id: solar-panel, en: "solar panel", de: "Solarmodul" }
+    sentences:
+      - { id: s07, en: "This bottle can be reused.", de: "Diese Flasche kann wiederverwendet werden.", alt: [ "You can reuse this bottle." ], gap: [ "be", "is", "been" ], why: "Nach *can* steht *be*.", rule: passive-modal }
+      - { id: s08, en: "Solar panels turn light into energy.", de: "Solarmodule verwandeln Licht in Energie.", gap: [ "turn", "turns", "turning" ], why: "*Solar panels* ist Mehrzahl, also ohne -s.", rule: passive-modal }
+      - { id: s09, en: "Waste must be reduced.", de: "Der Abfall muss verringert werden.", alt: [ "We must reduce waste." ], gap: [ "reduced", "reduce", "reducing" ], why: "Nach *must be* steht die dritte Form.", rule: passive-modal }
+      - { id: s10, en: "Poison mustn't be thrown into the river.", de: "Gift darf nicht in den Fluss geworfen werden.", alt: [ "Poison must not be thrown into the river." ], gap: [ "thrown", "threw", "throw" ], why: "Nach *be* steht die dritte Form, hier *thrown*.", rule: passive-modal }
+      - { id: s11, en: "The old school will be repaired in summer.", de: "Die alte Schule wird im Sommer repariert.", alt: [ "In summer the old school will be repaired.", "The old school will be repaired in the summer." ] }
+      - { id: s12, en: "We've got solar panels on our roof.", de: "Wir haben Solarmodule auf unserem Dach.", alt: [ "There are solar panels on our roof." ] }
+  - rule:
+      id: passive-progressive
+      title: "Es wird gerade gemacht: is being done"
+      text:
+        - "Passiert es in diesem Moment oder zurzeit, nimmst du *is being* oder *are being* und die dritte Form: *A school is being built.*"
+        - "Mit *was being* war es früher gerade im Gange."
+      examples:
+        - { en: "The bridge is being repaired.", de: "Die Brücke wird gerade repariert." }
+        - { en: "Trees are being planted.", de: "Es werden gerade Bäume gepflanzt." }
+        - { en: "The road was being cleaned.", de: "Die Straße wurde gerade gereinigt." }
+      note: "Vergleiche: *Bread is made here* heißt: jeden Tag. *Bread is being made* heißt: jetzt gerade."
+    discover:
+      sentences: [ s13, s15 ]
+      q: "Beides passiert gerade. Welches Wort zeigt das?"
+      options:
+        - "„being“"
+        - "„been“"
+        - "„be“"
+    words:
+      - { id: wind-turbine, en: "wind turbine", de: "Windrad" }
+      - { id: ocean, en: "ocean", de: "Ozean" }
+      - { id: glacier, en: "glacier", de: "Gletscher" }
+      - { id: to-melt, en: "to melt", de: "schmelzen" }
+      - { id: to-plant, en: "to plant", de: "pflanzen" }
+    sentences:
+      - { id: s13, en: "A wind turbine is being built on the hill.", de: "Auf dem Hügel wird gerade ein Windrad gebaut.", alt: [ "On the hill a wind turbine is being built." ], gap: [ "being", "been", "be" ], why: "Es passiert gerade, also *is being*.", rule: passive-progressive }
+      - { id: s14, en: "The glaciers are melting.", de: "Die Gletscher schmelzen.", gap: [ "melting", "melt", "melted" ], why: "Es läuft gerade, also mit -ing.", rule: passive-progressive }
+      - { id: s15, en: "New trees are being planted in the park.", de: "Im Park werden gerade neue Bäume gepflanzt.", alt: [ "In the park new trees are being planted." ], gap: [ "planted", "plant", "planting" ], why: "Nach *being* steht die dritte Form.", rule: passive-progressive }
+      - { id: s16, en: "Is the beach being cleaned at the moment?", de: "Wird der Strand gerade gereinigt?", alt: [ "At the moment, is the beach being cleaned?" ] }
+      - { id: s17, en: "The ocean is getting warmer.", de: "Der Ozean wird wärmer.", alt: [ "The oceans are getting warmer." ] }
+      - { id: s18, en: "The roof was being repaired when it rained.", de: "Das Dach wurde gerade repariert, als es regnete.", alt: [ "When it rained, the roof was being repaired." ], gap: [ "was", "is", "has" ], why: "*It rained* ist vorbei, also *was being*.", rule: passive-progressive }
+  - rule:
+      id: passive-two-objects
+      title: "Mir wurde gegeben: I was given"
+      text:
+        - "*Give*, *show*, *offer* und *send* haben oft zwei Ergänzungen: wem und was. Im Englischen darf die Person vorn stehen: *I was given a prize.*"
+        - "Aus „mir“ wird dabei *I*, aus „ihr“ *she*: *She was shown the garden.*"
+      examples:
+        - { en: "I was given a map.", de: "Mir wurde eine Karte gegeben." }
+        - { en: "We were shown a film.", de: "Uns wurde ein Film gezeigt." }
+        - { en: "He was offered a job.", de: "Ihm wurde eine Stelle angeboten." }
+      note: "Kommt die Sache nach vorn, steht *to* vor der Person: *A prize was given to me.*"
+    discover:
+      sentences: [ s19, s21 ]
+      q: "Auf Deutsch steht hier „uns“ und „mir“. Was steht im Englischen vorn?"
+      options:
+        - "„we“ und „I“"
+        - "„us“ und „me“"
+        - "„our“ und „my“"
+    words:
+      - { id: volunteer, en: "volunteer", de: "Freiwilliger, Freiwillige" }
+      - { id: award, en: "award", de: "Auszeichnung" }
+      - { id: seed, en: "seed", de: "Samen" }
+      - { id: leaflet, en: "leaflet", de: "Broschüre, Flugblatt" }
+      - { id: to-offer, en: "to offer", de: "anbieten" }
+    sentences:
+      - { id: s19, en: "We were given seeds for the garden.", de: "Uns wurden Samen für den Garten gegeben.", alt: [ "Seeds for the garden were given to us." ], gap: [ "We", "Us", "Our" ], why: "Die Person steht vorn, also *we*.", rule: passive-two-objects }
+      - { id: s20, en: "The volunteers clean the beach every Sunday.", de: "Die Freiwilligen reinigen jeden Sonntag den Strand.", alt: [ "Every Sunday the volunteers clean the beach." ] }
+      - { id: s21, en: "I was offered a job on a farm.", de: "Mir wurde eine Stelle auf einem Bauernhof angeboten.", alt: [ "A job on a farm was offered to me." ], gap: [ "was", "had", "did" ], why: "„Wurde angeboten“ heißt *was offered*.", rule: passive-two-objects }
+      - { id: s22, en: "Ruby was shown the solar panels.", de: "Ruby wurden die Solarmodule gezeigt.", alt: [ "The solar panels were shown to Ruby." ], gap: [ "shown", "showed", "showing" ], why: "Nach *was* steht hier die dritte Form *shown*.", rule: passive-two-objects }
+      - { id: s23, en: "Our school won an award for its garden.", de: "Unsere Schule hat eine Auszeichnung für ihren Garten gewonnen.", alt: [ "Our school won an award for the garden." ] }
+      - { id: s24, en: "Every visitor was given a leaflet.", de: "Jeder Besucher bekam eine Broschüre.", alt: [ "A leaflet was given to every visitor.", "Each visitor was given a leaflet." ], gap: [ "given", "gave", "giving" ], why: "Nach *was* steht die dritte Form von *give*.", rule: passive-two-objects }
+  - rule:
+      id: passive-preposition
+      title: "Das kleine Wort bleibt: is looked after"
+      text:
+        - "Viele Verben haben ein festes kleines Wort: *look after*, *laugh at*, *deal with*. Wird etwas getan, bleibt dieses Wort direkt hinter dem Verb: *The dogs are looked after.*"
+        - "Du darfst es nicht weglassen, auch wenn es am Ende steht."
+      examples:
+        - { en: "The baby is looked after.", de: "Man kümmert sich um das Baby." }
+        - { en: "He was laughed at.", de: "Er wurde ausgelacht." }
+        - { en: "The problem was dealt with.", de: "Man hat sich um das Problem gekümmert." }
+      note: "Kommt noch *by* dazu, stehen zwei kleine Wörter nebeneinander: *They're looked after by my aunt.*"
+    discover:
+      sentences: [ s25, s27 ]
+      q: "Wo stehen „after“ und „at“?"
+      options:
+        - "Direkt hinter dem Verb"
+        - "Ganz am Anfang"
+        - "Vor „is“ oder „was“"
+    words:
+      - { id: to-look-after, en: "to look after", de: "sich kümmern um" }
+      - { id: to-laugh-at, en: "to laugh at", de: "auslachen" }
+      - { id: to-deal-with, en: "to deal with", de: "sich befassen mit" }
+      - { id: to-get-rid-of, en: "to get rid of", de: "loswerden" }
+      - { id: to-rely-on, en: "to rely on", de: "sich verlassen auf" }
+    sentences:
+      - { id: s25, en: "The seals are looked after by volunteers.", de: "Um die Robben kümmern sich Freiwillige.", alt: [ "Volunteers look after the seals." ], gap: [ "after", "for", "at" ], why: "„Sich kümmern um“ heißt *look after*, und *after* bleibt stehen.", rule: passive-preposition }
+      - { id: s26, en: "We must get rid of the plastic.", de: "Wir müssen das Plastik loswerden.", alt: [ "We have to get rid of the plastic." ], gap: [ "rid", "out", "away" ], why: "„Loswerden“ heißt *get rid of*.", rule: passive-preposition }
+      - { id: s27, en: "At first the idea was laughed at.", de: "Zuerst wurde die Idee belächelt.", gap: [ "laughed", "laugh", "laughing" ], why: "Nach *was* steht die dritte Form.", rule: passive-preposition }
+      - { id: s28, en: "This problem must be dealt with now.", de: "Um dieses Problem muss man sich jetzt kümmern.", alt: [ "We must deal with this problem now." ], gap: [ "with", "by", "for" ], why: "Es heißt *deal with*, und *with* bleibt stehen.", rule: passive-preposition }
+      - { id: s29, en: "You can rely on me.", de: "Du kannst dich auf mich verlassen.", alt: [ "You can count on me." ] }
+      - { id: s30, en: "Who looks after your dogs?", de: "Wer kümmert sich um deine Hunde?", alt: [ "Who takes care of your dogs?" ] }
+
+dialog:
+  title: "Aufräumen am Strand"
+  setting: "Eure Klasse hilft einen Tag lang am Strand. Mr Khan verteilt die Aufgaben."
+  partner: khan
+  turns:
+    - en: "Good morning! Have you been given gloves?"
+      de: "Guten Morgen! Hast du Handschuhe bekommen?"
+    - options:
+        - "Yes, and I was given a big bag."
+        - "Yes, and me was given a big bag."
+        - "Yes, and I was give a big bag."
+      de: "Ja, und mir wurde ein großer Sack gegeben."
+      why: "Die Person steht vorn, also *I was given*."
+    - en: "Good. This beach hasn't been cleaned for years."
+      de: "Gut. Dieser Strand ist seit Jahren nicht gereinigt worden."
+    - options:
+        - "Can the bottles be recycled?"
+        - "Can the bottles is recycled?"
+        - "Can the bottles been recycled?"
+      de: "Können die Flaschen recycelt werden?"
+      why: "Nach *can* steht *be* und die dritte Form."
+    - en: "Yes, put them in the green bin."
+      de: "Ja, leg sie in die grüne Tonne."
+    - options:
+        - "And who looks after the injured birds?"
+        - "And who looks for the injured birds after?"
+        - "And who looking after the injured birds?"
+      de: "Und wer kümmert sich um die verletzten Vögel?"
+      why: "„Sich kümmern um“ heißt *look after*."
+    - en: "They're looked after by the vet over there."
+      de: "Um die kümmert sich die Tierärztin dort drüben."
+    - options:
+        - "Mr Khan, look! Something is being washed onto the beach!"
+        - "Mr Khan, look! Something is been washed onto the beach!"
+        - "Mr Khan, look! Something is be washed onto the beach!"
+      de: "Herr Khan, schauen Sie! Da wird gerade etwas an den Strand gespült!"
+      why: "Es passiert gerade, also *is being*."
+    - en: "Is it a whale? No, it's made of wood."
+      de: "Ist es ein Wal? Nein, es ist aus Holz."
+    - options:
+        - "I think it's a guitar!"
+        - "I think it's an guitar!"
+        - "I think it are a guitar!"
+      de: "Ich glaube, das ist eine Gitarre!"
+      why: "Vor *guitar* steht *a*, denn das Wort beginnt mit einem g."
+    - en: "My old one! I threw it off a ferry in 1998. Everything comes back."
+      de: "Meine alte! Die habe ich 1998 von einer Fähre geworfen. Alles kommt zurück."
+
+story:
+  title: "The tree that had to stay"
+  lines:
+    - { en: "An old tree in Ben's street was going to be cut down.", de: "Ein alter Baum in Bens Straße sollte gefällt werden." }
+    - { en: "It's two hundred years old! It must be protected!", de: "Er ist zweihundert Jahre alt! Er muss geschützt werden!", voice: ben }
+    - { en: "He wrote leaflets, but he was laughed at by the neighbours.", de: "Er schrieb Flugblätter, aber die Nachbarn lachten ihn aus." }
+    - { en: "So he climbed the tree with a blanket and ten sandwiches.", de: "Also kletterte er mit einer Decke und zehn Sandwiches auf den Baum." }
+    - { en: "On the third day the workers arrived, and Ben closed his eyes.", de: "Am dritten Tag kamen die Arbeiter, und Ben machte die Augen zu." }
+    - { en: "You can come down, Ben. Haven't you been told?", de: "Du kannst runterkommen, Ben. Hat man es dir nicht gesagt?", voice: khan }
+    - { en: "The tree was saved two days ago. We're only here for the lamp!", de: "Der Baum wurde vor zwei Tagen gerettet. Wir sind nur wegen der Lampe hier!", voice: khan }
+    - { en: "Ben stayed until evening, because he still had three sandwiches.", de: "Ben blieb bis zum Abend, denn er hatte noch drei Sandwiches." }
+  questions:
+    - q: "Was sollte mit dem Baum passieren?"
+      options:
+        - "Er sollte gefällt werden."
+        - "Er sollte verkauft werden."
+        - "Er sollte geschmückt werden."
+    - q: "Was nahm Ben mit auf den Baum?"
+      options:
+        - "Eine Decke und Sandwiches"
+        - "Ein Zelt und Wasser"
+        - "Seine beiden Hunde"
+    - q: "Warum waren die Arbeiter da?"
+      options:
+        - "Wegen einer Lampe"
+        - "Wegen des Baums"
+        - "Um Ben zu verhaften"
+
+listening:
+  title: "Umweltnachrichten im Radio"
+  setting: "Du hörst morgens die Lokalnachrichten. Eine Sprecherin liest vor."
+  lines:
+    - { en: "Good morning. Here is the green news from your region.", de: "Guten Morgen. Hier sind die grünen Nachrichten aus Ihrer Region.", voice: ruby }
+    - { en: "Ten wind turbines are being built near the coast.", de: "In Küstennähe werden gerade zehn Windräder gebaut.", voice: ruby }
+    - { en: "They will be finished in October.", de: "Im Oktober sollen sie fertig werden.", voice: ruby }
+    - { en: "A rare species of frog has been found in Green Lake.", de: "Im Green Lake ist eine seltene Froschart gefunden worden.", voice: ruby }
+    - { en: "Swimming is not allowed until the frogs have left.", de: "Baden ist nicht erlaubt, bis die Frösche weg sind.", voice: ruby }
+    - { en: "And a school in Bristol was given an award for its garden.", de: "Und eine Schule in Bristol hat für ihren Garten eine Auszeichnung bekommen.", voice: ruby }
+    - { en: "The award is made of old bottles, of course.", de: "Die Auszeichnung ist natürlich aus alten Flaschen.", voice: ruby }
+  gist:
+    q: "Worum geht es in den Nachrichten?"
+    options:
+      - "Um Umwelt und Natur in der Region"
+      - "Um das Wetter am Wochenende"
+      - "Um Unfälle auf der Straße"
+  details:
+    - q: "Was wird an der Küste gebaut?"
+      options:
+        - "Windräder"
+        - "Hotels"
+        - "Ein Hafen"
+    - q: "Was wurde im See gefunden?"
+      options:
+        - "Eine seltene Froschart"
+        - "Altes Öl"
+        - "Ein Schiff"
+    - q: "Woraus ist die Auszeichnung?"
+      options:
+        - "Aus alten Flaschen"
+        - "Aus Holz"
+        - "Aus Gold"
+  points:
+    - "An der Küste werden zehn Windräder gebaut."
+    - "Im Oktober sind sie fertig."
+    - "Im See wurde eine seltene Froschart gefunden."
+    - "Baden ist dort verboten."
+    - "Eine Schule bekam eine Auszeichnung für ihren Garten."
+
+reading:
+  title: "A rainforest in Cornwall"
+  words:
+    - { id: pit, en: "pit", de: "Grube" }
+    - { id: clay, en: "clay", de: "Ton, Lehm" }
+    - { id: soil, en: "soil", de: "Erde, Boden" }
+    - { id: dome, en: "dome", de: "Kuppel" }
+    - { id: tropical, en: "tropical", de: "tropisch" }
+    - { id: waterfall, en: "waterfall", de: "Wasserfall" }
+    - { id: banana, en: "banana", de: "Banane" }
+    - { id: visitor, en: "visitor", de: "Besucher, Besucherin" }
+    - { id: greenhouse, en: "greenhouse", de: "Gewächshaus" }
+    - { id: humid, en: "humid", de: "feucht (Luft)" }
+  lines:
+    - { en: "For more than a hundred years clay was dug out of a pit in Cornwall.", de: "Mehr als hundert Jahre lang wurde in Cornwall aus einer Grube Ton gegraben." }
+    - { en: "In the end there was only a big, ugly hole.", de: "Am Ende war da nur noch ein großes, hässliches Loch." }
+    - { en: "Today huge domes stand there, and they are used as greenhouses.", de: "Heute stehen dort riesige Kuppeln, die als Gewächshäuser genutzt werden." }
+    - { en: "There was no good soil, so it was made from waste.", de: "Es gab keine gute Erde, also wurde sie aus Abfall hergestellt." }
+    - { en: "In the tropical dome it's hot and humid.", de: "In der tropischen Kuppel ist es heiß und feucht." }
+    - { en: "Visitors can see bananas and walk past a waterfall.", de: "Besucher können Bananen sehen und an einem Wasserfall vorbeigehen." }
+    - { en: "It's January, and I'm taking off my coat!", de: "Es ist Januar, und ich ziehe meinen Mantel aus!", voice: ruby }
+    - { en: "Can I be left here until spring?", de: "Könnt ihr mich bis zum Frühling hierlassen?", voice: ben }
+  questions:
+    - q: "Was war früher an diesem Ort?"
+      options:
+        - "Eine Tongrube"
+        - "Ein Wald"
+        - "Ein Flughafen"
+    - q: "Woraus wurde die Erde gemacht?"
+      options:
+        - "Aus Abfall"
+        - "Aus Glas"
+        - "Aus Sand vom Strand"
+    - q: "Wie ist es in der tropischen Kuppel?"
+      options:
+        - "Heiß und feucht"
+        - "Kalt und dunkel"
+        - "Trocken und windig"
+
+tell:
+  title: "Was wir für die Umwelt tun"
+  task: "Erzähl, was an deiner Schule oder in deinem Ort für die Umwelt getan wird."
+  voice: khan
+  cues:
+    - { de: "Was ist schon getan worden?", en: "… has been …" }
+    - { de: "Was wird gerade gemacht?", en: "… is being …" }
+    - { de: "Was muss noch getan werden?", en: "… must be …" }
+  lines:
+    - { en: "At our school fifty trees have been planted.", de: "An unserer Schule sind fünfzig Bäume gepflanzt worden." }
+    - { en: "At the moment solar panels are being put on the roof.", de: "Gerade werden Solarmodule auf das Dach gebaut." }
+    - { en: "But a lot more must be done. Too much paper is still thrown away.", de: "Aber es muss noch viel mehr getan werden. Es wird noch zu viel Papier weggeworfen." }
+
+literal:
+  dialog:
+    - "Guten Morgen! Hast du gewesen gegeben Handschuhe?"
+    - "Ja, und ich war gegeben einen großen Sack."
+    - "Gut. Dieser Strand hat-nicht gewesen gereinigt für Jahre."
+    - "Können die Flaschen sein recycelt?"
+    - "Ja, leg sie in die grüne Tonne."
+    - "Und wer schaut nach den verletzten Vögeln?"
+    - "Sie-sind geschaut nach von dem Tierarzt über dort."
+    - "Herr Khan, schau! Etwas ist seiend gewaschen auf den Strand!"
+    - "Ist es ein Wal? Nein, es-ist gemacht von Holz."
+    - "Ich denke es-ist eine Gitarre!"
+    - "Meine alte eine! Ich warf sie von einer Fähre in 1998. Alles kommt zurück."
+  story:
+    - "Ein alter Baum in Bens Straße war gehend zu sein geschnitten hinunter."
+    - "Es-ist zwei hundert Jahre alt! Es muss sein geschützt!"
+    - "Er schrieb Flugblätter, aber er war gelacht über von den Nachbarn."
+    - "Also er kletterte den Baum mit einer Decke und zehn Sandwiches."
+    - "An dem dritten Tag die Arbeiter kamen-an, und Ben schloss seine Augen."
+    - "Du kannst kommen hinunter, Ben. Hast-nicht du gewesen gesagt?"
+    - "Der Baum war gerettet zwei Tage her. Wir-sind nur hier für die Lampe!"
+    - "Ben blieb bis Abend, weil er noch hatte drei Sandwiches."
+  listening:
+    - "Guten Morgen. Hier ist die grüne Neuigkeit von Ihrer Region."
+    - "Zehn Wind Räder sind seiend gebaut nahe der Küste."
+    - "Sie werden sein beendet in Oktober."
+    - "Eine seltene Art von Frosch hat gewesen gefunden in Grün See."
+    - "Schwimmen ist nicht erlaubt bis die Frösche haben verlassen."
+    - "Und eine Schule in Bristol war gegeben eine Auszeichnung für ihren Garten."
+    - "Die Auszeichnung ist gemacht von alten Flaschen, von Kurs."
+  reading:
+    - "Für mehr als ein hundert Jahre Ton war gegraben hinaus von einer Grube in Cornwall."
+    - "In dem Ende dort war nur ein großes, hässliches Loch."
+    - "Heute riesige Kuppeln stehen dort, und sie sind benutzt als Gewächshäuser."
+    - "Dort war keine gute Erde, also sie war gemacht aus Abfall."
+    - "In der tropischen Kuppel es-ist heiß und feucht."
+    - "Besucher können sehen Bananen und gehen vorbei einem Wasserfall."
+    - "Es-ist Januar, und ich-bin nehmend ab meinen Mantel!"
+    - "Kann ich sein gelassen hier bis Frühling?"

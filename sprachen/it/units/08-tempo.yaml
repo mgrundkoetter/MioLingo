@@ -2,7 +2,10 @@ id: tempo
 title: Wetter und Jahreszeiten
 subtitle: Wetter, Monate und Pläne
 stage: 1
-picture: { it: Il Vesuvio, de: Der Vesuv bei Neapel }
+picture:
+  it: "Il Vesuvio"
+  de: "Der Vesuv bei Neapel"
+  about: "Der Vesuv ist rund 1.280 Meter hoch und liegt gleich neben Neapel. Im Jahr 79 begrub er die Stadt Pompeji unter Asche. Zuletzt brach er 1944 aus und wird seitdem genau überwacht."
 
 lessons:
   - rule:

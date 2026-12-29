@@ -1,0 +1,373 @@
+id: italiani-nel-mondo
+title: "Italiener in der Welt"
+subtitle: "Von Auswanderung erzählen und Bedingungen ausdrücken"
+stage: 4
+schoolOnly: true
+picture:
+  it: "La Lanterna di Genova"
+  de: "Der Leuchtturm von Genua"
+  about: "Die Lanterna ist 77 Meter hoch und bekam 1543 ihre heutige Form. Sie ist das Wahrzeichen von Genua und noch immer in Betrieb. Vom Hafen darunter fuhren unzählige Auswanderer mit dem Schiff nach Amerika."
+lessons:
+  - rule:
+      id: passato-remoto
+      title: "Wie im Buch: arrivò, partirono"
+      text:
+        - "In Romanen, Märchen und Geschichtsbüchern steht eine eigene Vergangenheit aus nur einem Wort. Du musst sie vor allem erkennen."
+        - "„Er“ oder „sie“ endet meist auf *-ò, -é* oder *-ì*: *arrivò, partì*. In der Mehrzahl endet es auf *-rono*: *arrivarono, partirono*."
+      examples:
+        - { it: "Emigrò in Argentina.", de: "Er wanderte nach Argentinien aus." }
+        - { it: "Partirono di notte.", de: "Sie fuhren nachts los." }
+        - { it: "Fu un re famoso.", de: "Er war ein berühmter König." }
+      note: "Oft sind es kurze Formen: *fu* (war), *ebbe* (hatte), *fece* (machte), *disse* (sagte), *vide* (sah), *nacque* (wurde geboren)."
+    discover:
+      sentences: [ s02, s04 ]
+      q: "Woran erkennst du hier, dass es mehrere Leute sind?"
+      options:
+        - "An der Endung -rono"
+        - "An der Endung -ò"
+        - "Am Wort davor allein"
+    words:
+      - { id: emigrare, it: "emigrare", de: "auswandern" }
+      - { id: la-nave, it: "la nave", de: "das Schiff" }
+      - { id: il-secolo, it: "il secolo", de: "das Jahrhundert" }
+      - { id: la-miseria, it: "la miseria", de: "das Elend" }
+      - { id: lemigrante, it: "l'emigrante", de: "der Auswanderer" }
+    sentences:
+      - { id: s01, it: "Mio bisnonno partì con una nave.", de: "Mein Urgroßvater fuhr mit einem Schiff fort.", alt: [ "Mio bisnonno è partito con una nave." ], gap: [ "partì", "parto", "partirono" ], why: "Es ist eine Person und lange vorbei, also *partì*.", rule: passato-remoto }
+      - { id: s02, it: "Gli emigranti arrivarono in America.", de: "Die Auswanderer kamen in Amerika an.", alt: [ "Gli emigranti sono arrivati in America." ], gap: [ "arrivarono", "arrivò", "arrivare" ], why: "Es sind mehrere, also *arrivarono*.", rule: passato-remoto }
+      - { id: s03, it: "Fu un viaggio lungo e difficile.", de: "Es war eine lange und schwierige Reise.", alt: [ "È stato un viaggio lungo e difficile." ], gap: [ "Fu", "Furono", "Sarà" ], why: "*Fu* heißt „war“, *furono* „waren“.", rule: passato-remoto }
+      - { id: s04, it: "Molti emigrarono per la miseria.", de: "Viele wanderten wegen des Elends aus.", alt: [ "Molti sono emigrati per la miseria." ] }
+      - { id: s05, it: "Disse addio alla famiglia e salì sulla nave.", de: "Er verabschiedete sich von der Familie und stieg auf das Schiff.", alt: [ "Ha detto addio alla famiglia ed è salito sulla nave." ] }
+      - { id: s06, it: "Questa casa ha più di un secolo.", de: "Dieses Haus ist über hundert Jahre alt." }
+  - rule:
+      id: congiuntivo-imperfetto
+      title: "Wenn ich könnte: se potessi"
+      text:
+        - "Stellst du dir etwas nur vor, steht nach *se* eine Form mit doppeltem s: *se avessi, se potessi*. Im anderen Teil steht „würde“: *andrei*."
+        - "Die Endungen sind *-ssi, -ssi, -sse, -ssimo, -ste, -ssero*. Unregelmäßig ist *essere*: *se fossi*, „wenn ich wäre“."
+      examples:
+        - { it: "Se avessi tempo, verrei.", de: "Wenn ich Zeit hätte, würde ich kommen." }
+        - { it: "Se fossimo ricchi, viaggeremmo.", de: "Wenn wir reich wären, würden wir reisen." }
+        - { it: "Se parlasse tedesco, capirebbe.", de: "Wenn er Deutsch spräche, würde er es verstehen." }
+      note: "Dieselbe Form steht nach *volevo che* und *pensavo che*: *Volevo che tu venissi*, „ich wollte, dass du kommst“."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Welche Formen stehen hier nach „se“?"
+      options:
+        - "„avessi“ und „fossi“"
+        - "„imparerei“ und „parlerei“"
+        - "Immer die Grundform"
+    words:
+      - { id: lorigine, it: "l'origine", de: "die Herkunft" }
+      - { id: il-cittadino, it: "il cittadino", de: "der Bürger" }
+      - { id: il-confine, it: "il confine", de: "die Grenze" }
+      - { id: lo-straniero, it: "lo straniero", de: "der Ausländer" }
+      - { id: integrarsi, it: "integrarsi", de: "sich einleben" }
+    sentences:
+      - { id: s07, it: "Se avessi più tempo, imparerei anche il francese.", de: "Wenn ich mehr Zeit hätte, würde ich auch Französisch lernen.", alt: [ "Imparerei anche il francese se avessi più tempo." ], gap: [ "avessi", "avrei", "avrò" ], why: "Nach *se* steht *avessi*, nicht *avrei*.", rule: congiuntivo-imperfetto }
+      - { id: s08, it: "Se fossi in te, parlerei con lei.", de: "Wenn ich du wäre, würde ich mit ihr reden.", alt: [ "Parlerei con lei se fossi in te." ], gap: [ "fossi", "sarei", "sono" ], why: "Nach *se* steht *fossi*, nicht *sarei*.", rule: congiuntivo-imperfetto }
+      - { id: s09, it: "Se potessimo, vivremmo in Italia.", de: "Wenn wir könnten, würden wir in Italien leben.", alt: [ "Vivremmo in Italia, se potessimo." ], gap: [ "vivremmo", "vivessimo", "viviamo" ], why: "„Wir würden leben“ heißt *vivremmo*.", rule: congiuntivo-imperfetto }
+      - { id: s10, it: "Volevo che tu conoscessi i miei cugini.", de: "Ich wollte, dass du meine Cousins kennenlernst." }
+      - { id: s11, it: "Oggi molti cittadini europei passano il confine senza controlli.", de: "Heute überqueren viele europäische Bürger die Grenze ohne Kontrollen." }
+      - { id: s12, it: "Non è facile integrarsi in un nuovo paese.", de: "Es ist nicht leicht, sich in einem neuen Land einzuleben.", alt: [ "Integrarsi in un nuovo paese non è facile." ] }
+  - rule:
+      id: se-avessi-saputo
+      title: "Wenn ich gewusst hätte: se avessi saputo"
+      text:
+        - "Ist die Gelegenheit vorbei, steht nach *se* die Form *avessi* oder *fossi* plus Partizip: *se avessi saputo*, „wenn ich gewusst hätte“."
+        - "Im anderen Teil steht „hätte“ oder „wäre“, also *avrei* oder *sarei* plus Partizip: *sarei venuto*."
+      examples:
+        - { it: "Se avessi saputo, sarei venuta.", de: "Wenn ich es gewusst hätte, wäre ich gekommen." }
+        - { it: "Se fosse rimasto, ci saremmo conosciuti.", de: "Wenn er geblieben wäre, hätten wir uns kennengelernt." }
+        - { it: "Se avessimo aspettato, avremmo perso la nave.", de: "Wenn wir gewartet hätten, hätten wir das Schiff verpasst." }
+      note: "Wirkt es bis heute nach, steht im anderen Teil das einfache „würde“: *Se fosse partito, oggi vivrebbe a New York.*"
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Kann man an dem, was hier steht, noch etwas ändern?"
+      options:
+        - "Nein, es ist vorbei."
+        - "Ja, jederzeit."
+        - "Ja, aber erst morgen."
+    words:
+      - { id: la-partenza, it: "la partenza", de: "die Abreise" }
+      - { id: laddio, it: "l'addio", de: "der Abschied" }
+      - { id: il-parente, it: "il parente", de: "der Verwandte" }
+      - { id: il-destino, it: "il destino", de: "das Schicksal" }
+      - { id: rimanere, it: "rimanere", de: "bleiben" }
+    sentences:
+      - { id: s13, it: "Se avessi saputo la verità, non sarei partito.", de: "Wenn ich die Wahrheit gewusst hätte, wäre ich nicht weggefahren.", alt: [ "Se avessi saputo la verità, non sarei partita.", "Non sarei partito se avessi saputo la verità.", "Non sarei partita se avessi saputo la verità." ], gap: [ "avessi", "avrei", "fossi" ], why: "Nach *se* steht *avessi*, und *sapere* geht mit *avere*.", rule: se-avessi-saputo }
+      - { id: s14, it: "Se fosse rimasta, avrebbe trovato un lavoro.", de: "Wenn sie geblieben wäre, hätte sie eine Arbeit gefunden.", alt: [ "Avrebbe trovato un lavoro se fosse rimasta." ], gap: [ "fosse", "avesse", "sarebbe" ], why: "*Rimanere* geht mit *essere*, nach *se* also *fosse*.", rule: se-avessi-saputo }
+      - { id: s15, it: "Se mi avessi chiamato, sarei venuto alla stazione.", de: "Wenn du mich angerufen hättest, wäre ich zum Bahnhof gekommen.", alt: [ "Se mi avessi chiamata, sarei venuta alla stazione.", "Sarei venuto alla stazione se mi avessi chiamato.", "Sarei venuta alla stazione se mi avessi chiamata." ], gap: [ "sarei", "avrei", "fossi" ], why: "„Ich wäre gekommen“ heißt *sarei venuto*.", rule: se-avessi-saputo }
+      - { id: s16, it: "Abbiamo molti parenti in Argentina.", de: "Wir haben viele Verwandte in Argentinien." }
+      - { id: s17, it: "L'addio alla stazione è stato triste.", de: "Der Abschied am Bahnhof war traurig." }
+      - { id: s18, it: "Forse era il nostro destino.", de: "Vielleicht war es unser Schicksal." }
+  - rule:
+      id: prozent-bruch
+      title: "Mengen in Zahlen: il dieci per cento, un terzo"
+      text:
+        - "Vor Prozenten steht ein Artikel: *il dieci per cento*. Das Verb steht meist in der Einzahl."
+        - "Bei Brüchen nimmst du die Wörter von „dritter“ und „vierter“: *un terzo, due terzi, un quarto*. „Die Hälfte“ heißt *la metà*."
+      examples:
+        - { it: "il venti per cento degli abitanti", de: "zwanzig Prozent der Einwohner" }
+        - { it: "due terzi della classe", de: "zwei Drittel der Klasse" }
+        - { it: "una decina di persone", de: "etwa zehn Leute" }
+      note: "Ungefähre Mengen enden auf -ina: *una decina, una ventina, una trentina*. „Etwa hundert“ heißt *un centinaio*."
+    discover:
+      sentences: [ s20, s22 ]
+      q: "Hier stehen „terzi“ und „quarto“ und nicht „tre“ und „quattro“. Was für Zahlwörter sind das?"
+      options:
+        - "Wörter wie „dritter“ und „vierter“"
+        - "Wörter wie „drei“ und „vier“"
+        - "Wörter wie „dreimal“ und „viermal“"
+    words:
+      - { id: la-meta, it: "la metà", de: "die Hälfte" }
+      - { id: la-popolazione, it: "la popolazione", de: "die Bevölkerung" }
+      - { id: per-cento, it: "per cento", de: "Prozent" }
+      - { id: una-ventina, it: "una ventina", de: "etwa zwanzig" }
+      - { id: la-maggioranza, it: "la maggioranza", de: "die Mehrheit" }
+    sentences:
+      - { id: s19, it: "Il venti per cento degli studenti parla due lingue.", de: "Zwanzig Prozent der Schüler sprechen zwei Sprachen.", alt: [ "Il venti per cento degli studenti parlano due lingue." ], gap: [ "Il", "I", "La" ], why: "Vor Prozenten steht *il*.", rule: prozent-bruch }
+      - { id: s20, it: "Due terzi della classe vengono da qui.", de: "Zwei Drittel der Klasse kommen von hier.", alt: [ "Due terzi della classe sono di qui." ], gap: [ "terzi", "tre", "terzo" ], why: "Es sind zwei Drittel, also Mehrzahl: *terzi*.", rule: prozent-bruch }
+      - { id: s21, it: "La metà dei miei parenti vive all'estero.", de: "Die Hälfte meiner Verwandten lebt im Ausland.", alt: [ "Metà dei miei parenti vive all'estero." ], gap: [ "metà", "mezza", "mezzo" ], why: "„Die Hälfte von“ heißt *la metà di*.", rule: prozent-bruch }
+      - { id: s22, it: "Un quarto della popolazione lavora in città.", de: "Ein Viertel der Bevölkerung arbeitet in der Stadt.", gap: [ "quarto", "quattro", "quarta" ], why: "„Ein Viertel“ heißt *un quarto*.", rule: prozent-bruch }
+      - { id: s23, it: "Alla festa c'era una ventina di persone.", de: "Auf dem Fest waren etwa zwanzig Leute.", alt: [ "Alla festa c'erano una ventina di persone.", "C'era una ventina di persone alla festa." ] }
+      - { id: s24, it: "La maggioranza ha votato sì.", de: "Die Mehrheit hat mit Ja gestimmt." }
+  - rule:
+      id: adjektiv-stellung
+      title: "Vorn oder hinten: un vecchio amico"
+      text:
+        - "Manche Adjektive ändern mit dem Platz ihre Bedeutung. Nach dem Hauptwort meinst du sie wörtlich: *un uomo povero* hat kein Geld."
+        - "Vor dem Hauptwort sind sie übertragen gemeint: *Un pover'uomo* tut dir leid, *un grand'uomo* ist ein bedeutender Mann."
+      examples:
+        - { it: "un vecchio amico", de: "ein langjähriger Freund" }
+        - { it: "un amico vecchio", de: "ein Freund, der alt ist" }
+        - { it: "una cara amica", de: "eine liebe Freundin" }
+      note: "*Grande* wird vorn oft kürzer: *un gran successo*, „ein großer Erfolg“. *Un libro caro* ist ein teures Buch."
+    discover:
+      sentences: [ s26, s27 ]
+      q: "Einmal steht „povero“ vorn, einmal „povera“ hinten. Wann geht es ums Geld?"
+      options:
+        - "Wenn es hinten steht"
+        - "Wenn es vorn steht"
+        - "In beiden Sätzen"
+    words:
+      - { id: linventore, it: "l'inventore", de: "der Erfinder" }
+      - { id: lo-scienziato, it: "lo scienziato", de: "der Wissenschaftler" }
+      - { id: lorgoglio, it: "l'orgoglio", de: "der Stolz" }
+      - { id: lambasciata, it: "l'ambasciata", de: "die Botschaft" }
+      - { id: lunione-europea, it: "l'Unione Europea", de: "die Europäische Union" }
+    sentences:
+      - { id: s25, it: "Luca è un vecchio amico di mio padre.", de: "Luca ist ein langjähriger Freund meines Vaters.", gap: [ "vecchio", "vecchi", "caro" ], why: "„Langjährig“ heißt vor dem Hauptwort *vecchio*.", rule: adjektiv-stellung }
+      - { id: s26, it: "Questo povero gatto ha perso la mamma.", de: "Diese arme Katze hat ihre Mutter verloren.", gap: [ "povero", "ricco", "poveri" ], why: "Die Katze tut dir leid, also *povero* vor dem Hauptwort.", rule: adjektiv-stellung }
+      - { id: s27, it: "Era una famiglia povera, senza soldi.", de: "Es war eine arme Familie ohne Geld.", gap: [ "povera", "povere", "povero" ], why: "*Famiglia* ist weiblich. Hinten geht es wirklich ums Geld.", rule: adjektiv-stellung }
+      - { id: s28, it: "Galileo è stato un grande scienziato.", de: "Galileo war ein bedeutender Wissenschaftler.", alt: [ "Galileo fu un grande scienziato.", "Galileo era un grande scienziato." ] }
+      - { id: s29, it: "L'ambasciata tedesca si trova a Roma.", de: "Die deutsche Botschaft befindet sich in Rom.", alt: [ "L'ambasciata tedesca è a Roma." ] }
+      - { id: s30, it: "L'Italia è tra i fondatori dell'Unione Europea.", de: "Italien gehört zu den Gründern der Europäischen Union.", alt: [ "L'Italia è uno dei fondatori dell'Unione Europea." ] }
+
+dialog:
+  title: "Ein Brief aus Argentinien"
+  setting: "Giulia hat auf dem Dachboden einen alten Brief gefunden und zeigt ihn dir."
+  partner: giulia
+  turns:
+    - it: "Guarda, una lettera di mio bisnonno, dall'Argentina!"
+      de: "Schau mal, ein Brief von meinem Urgroßvater, aus Argentinien!"
+    - options:
+        - "Che bello! Quando partì?"
+        - "Che bello! Quando partirono lui?"
+        - "Che bello! Quando piovve lui?"
+      de: "Wie schön! Wann ist er weggegangen?"
+      why: "*Partì* heißt „er ging fort“."
+    - it: "Più di cento anni fa, con una vecchia nave."
+      de: "Vor über hundert Jahren, mit einem alten Schiff."
+    - options:
+        - "Era una famiglia povera?"
+        - "Era una povera nave?"
+        - "Era una famiglia povere?"
+      de: "War es eine arme Familie?"
+      why: "Du fragst, ob die Familie kein Geld hatte."
+    - it: "Sì. La metà del paese emigrò con lui."
+      de: "Ja. Die Hälfte des Dorfes wanderte mit ihm aus."
+    - options:
+        - "E se fosse rimasto?"
+        - "E se sarebbe rimasto?"
+        - "E se avesse rimasto?"
+      de: "Und wenn er geblieben wäre?"
+      why: "*Rimanere* geht mit *essere*, nach *se* also *fosse rimasto*."
+    - it: "Se fosse rimasto, non avrebbe conosciuto la mia bisnonna."
+      de: "Wenn er geblieben wäre, hätte er meine Urgroßmutter nicht kennengelernt."
+    - options:
+        - "Allora oggi non saresti qui!"
+        - "Allora oggi non fossi qui!"
+        - "Allora oggi non saresti partenza!"
+      de: "Dann wärst du heute nicht hier!"
+      why: "Im zweiten Teil steht „würde“, also *saresti*."
+    - it: "Esatto! Se avessi i soldi, andrei a Buenos Aires."
+      de: "Genau! Wenn ich das Geld hätte, würde ich nach Buenos Aires fliegen."
+    - options:
+        - "Hai ancora parenti laggiù?"
+        - "Hai ancora secoli laggiù?"
+        - "Hai ancora fame laggiù?"
+      de: "Hast du dort noch Verwandte?"
+      why: "Es geht um Giulias Familie."
+    - it: "Una trentina! E a Natale mi scrivono tutti!"
+      de: "Etwa dreißig! Und an Weihnachten schreiben mir alle!"
+
+story:
+  title: "La pallina al limone"
+  lines:
+    - { it: "Nonno Ettore nacque in un paesino tra le montagne del Veneto.", de: "Opa Ettore wurde in einem kleinen Bergdorf in Venetien geboren." }
+    - { it: "A vent'anni partì per la Germania con una valigia e una ricetta.", de: "Mit zwanzig ging er mit einem Koffer und einem Rezept nach Deutschland." }
+    - { it: "Aprì una gelateria, ma nevicava e non venne nessuno.", de: "Er eröffnete eine Eisdiele, aber es schneite und niemand kam." }
+    - { it: "Se fossi rimasto a casa, almeno avrei avuto il sole!", de: "Wäre ich zu Hause geblieben, hätte ich wenigstens Sonne gehabt!", voice: marco }
+    - { it: "Poi una bambina entrò e chiese una pallina al limone.", de: "Dann kam ein Mädchen herein und bat um eine Kugel Zitrone." }
+    - { it: "Il giorno dopo tornò con una ventina di amici.", de: "Am nächsten Tag kam sie mit etwa zwanzig Freunden zurück." }
+    - { it: "Oggi la gelateria ha quasi settant'anni e la dirige la signora Karin.", de: "Heute ist die Eisdiele fast siebzig Jahre alt, und Frau Karin leitet sie." }
+    - { it: "Quella bambina ero io. E uso ancora la sua ricetta!", de: "Das Mädchen von damals war ich. Und ich nehme noch immer sein Rezept!", voice: giulia }
+  questions:
+    - q: "Warum kam am Anfang niemand?"
+      options:
+        - "Es schneite."
+        - "Das Eis war zu teuer."
+        - "Die Eisdiele war versteckt."
+    - q: "Was tat das Mädchen am nächsten Tag?"
+      options:
+        - "Es brachte viele Freunde mit."
+        - "Es brachte sein Geld zurück."
+        - "Es fuhr nach Italien."
+    - q: "Wer leitet die Eisdiele heute?"
+      options:
+        - "Das Mädchen von damals"
+        - "Ettores Sohn"
+        - "Ein Freund aus Venetien"
+
+listening:
+  title: "Im Auswanderermuseum"
+  setting: "Du besuchst in Genua ein Museum über Auswanderung. Die Führerin begrüßt die Gruppe."
+  lines:
+    - { it: "Benvenuti al museo dell'emigrazione, vicino al porto di Genova.", de: "Willkommen im Museum der Auswanderung, in der Nähe des Hafens von Genua.", voice: sofia }
+    - { it: "Tra l'Ottocento e il Novecento milioni di italiani lasciarono il loro paese.", de: "Im 19. und 20. Jahrhundert verließen Millionen Italiener ihr Land.", voice: sofia }
+    - { it: "Molti andarono in America, altri in Germania, in Svizzera o in Belgio.", de: "Viele gingen nach Amerika, andere nach Deutschland, in die Schweiz oder nach Belgien.", voice: sofia }
+    - { it: "Immaginate: se foste partiti voi, che cosa avreste portato?", de: "Stellt euch vor: Wenn ihr fortgegangen wärt, was hättet ihr mitgenommen?", voice: sofia }
+    - { it: "In questa valigia c'erano un vestito, una foto e un po' di terra.", de: "In diesem Koffer waren ein Anzug, ein Foto und etwas Erde.", voice: sofia }
+    - { it: "Un ragazzo di sedici anni la portò con sé fino a New York.", de: "Ein sechzehnjähriger Junge nahm ihn mit bis nach New York.", voice: sofia }
+    - { it: "Tra una ventina di minuti ci vediamo all'uscita!", de: "In etwa zwanzig Minuten sehen wir uns am Ausgang!", voice: sofia }
+  gist:
+    q: "Worum geht es im Museum?"
+    options:
+      - "Um Italiener, die ihr Land verließen"
+      - "Um den Bau des Hafens"
+      - "Um berühmte Schiffe"
+  details:
+    - q: "Was war in dem Koffer?"
+      options:
+        - "Ein Anzug, ein Foto und Erde"
+        - "Geld und ein Pass"
+        - "Bücher und Briefe"
+    - q: "Wem gehörte der Koffer?"
+      options:
+        - "Einem Jungen von sechzehn Jahren"
+        - "Einer Lehrerin"
+        - "Einem Seemann"
+    - q: "Wann trifft sich die Gruppe wieder?"
+      options:
+        - "In etwa zwanzig Minuten"
+        - "In einer Stunde"
+        - "Um zwanzig Uhr"
+  points:
+    - "Millionen Italiener verließen im 19. und 20. Jahrhundert ihr Land."
+    - "Viele gingen nach Amerika, andere nach Deutschland, Belgien oder in die Schweiz."
+    - "In einem Koffer sind ein Anzug, ein Foto und etwas Erde."
+    - "Er gehörte einem Jungen, der nach New York fuhr."
+    - "In etwa zwanzig Minuten trifft man sich am Ausgang."
+
+reading:
+  title: "L'italiano nel mondo"
+  words:
+    - { id: il-pianoforte, it: "il pianoforte", de: "das Klavier" }
+    - { id: il-termine, it: "il termine", de: "der Begriff" }
+    - { id: la-banca, it: "la banca", de: "die Bank (für Geld)" }
+    - { id: lopera, it: "l'opera", de: "die Oper" }
+    - { id: il-legame, it: "il legame", de: "die Verbindung" }
+    - { id: il-trattato, it: "il trattato", de: "das Abkommen" }
+    - { id: diffondere, it: "diffondere", de: "verbreiten" }
+    - { id: listituto, it: "l'istituto", de: "das Institut" }
+    - { id: il-milione, it: "il milione", de: "die Million" }
+    - { id: europeo, it: "europeo", de: "europäisch" }
+  lines:
+    - { it: "Negli anni Cinquanta sei paesi firmarono a Roma un trattato importante.", de: "In den Fünfzigerjahren unterzeichneten sechs Länder in Rom ein wichtiges Abkommen." }
+    - { it: "Così cominciò la storia dell'Unione Europea, e l'Italia ne fu tra i fondatori.", de: "So begann die Geschichte der Europäischen Union, und Italien gehörte zu den Gründern." }
+    - { it: "Il legame con la Germania è forte anche grazie a chi emigrò.", de: "Die Verbindung zu Deutschland ist auch dank derer stark, die auswanderten." }
+    - { it: "Oggi in Germania vivono centinaia di migliaia di italiani.", de: "Heute leben in Deutschland Hunderttausende Italiener." }
+    - { it: "L'italiano è parlato da più di sessanta milioni di persone.", de: "Italienisch wird von über sechzig Millionen Menschen gesprochen." }
+    - { it: "Anche la musica ha diffuso la lingua: opera e pianoforte sono termini italiani.", de: "Auch die Musik hat die Sprache verbreitet: Oper und Pianoforte sind italienische Begriffe." }
+    - { it: "Perfino la parola tedesca per banca viene dall'italiano.", de: "Sogar das deutsche Wort „Bank“ kommt aus dem Italienischen." }
+    - { it: "Chi vuole impararlo trova un istituto di cultura in molte città europee.", de: "Wer es lernen will, findet in vielen europäischen Städten ein Kulturinstitut." }
+  questions:
+    - q: "Was geschah in den Fünfzigerjahren in Rom?"
+      options:
+        - "Sechs Länder unterzeichneten ein Abkommen."
+        - "Die erste Oper wurde aufgeführt."
+        - "Italien führte den Euro ein."
+    - q: "Wie viele Menschen sprechen Italienisch?"
+      options:
+        - "Über sechzig Millionen"
+        - "Etwa sechs Millionen"
+        - "Sechzehn Millionen"
+    - q: "Woher kommen Wörter wie Oper und Pianoforte?"
+      options:
+        - "Aus dem Italienischen"
+        - "Aus dem Deutschen"
+        - "Aus dem Französischen"
+
+tell:
+  title: "Wenn ich fortginge"
+  task: "Erzähl, wohin du gehen würdest, wenn du im Ausland leben könntest."
+  voice: giulia
+  cues:
+    - { de: "Wohin würdest du gehen?", it: "Se potessi vivere all'estero, andrei …" }
+    - { de: "Was würdest du mitnehmen?", it: "Porterei con me …" }
+    - { de: "Was würde dir fehlen?", it: "Mi mancherebbe …" }
+  lines:
+    - { it: "Se potessi vivere all'estero, andrei in Canada.", de: "Wenn ich im Ausland leben könnte, würde ich nach Kanada gehen." }
+    - { it: "Porterei con me la moka e una foto della mia famiglia.", de: "Ich würde meine Espressokanne und ein Foto meiner Familie mitnehmen." }
+    - { it: "Mi mancherebbero i miei vecchi amici.", de: "Meine alten Freunde würden mir fehlen." }
+
+literal:
+  dialog:
+    - "Schau, ein Brief von meinem Urgroßvater, von-dem-Argentinien!"
+    - "Welches Schöne! Wann ging-fort?"
+    - "Mehr von hundert Jahre vor, mit einem alten Schiff."
+    - "War eine Familie arme?"
+    - "Ja. Die Hälfte des Dorfes wanderte-aus mit ihm."
+    - "Und wenn wäre geblieben?"
+    - "Wenn wäre geblieben, nicht hätte kennengelernt die meine Urgroßmutter."
+    - "Dann heute nicht wärst hier!"
+    - "Genau! Wenn hätte die Gelder, würde-gehen nach Buenos Aires."
+    - "Hast noch Verwandte dort-unten?"
+    - "Eine Dreißigzahl! Und an Weihnachten mir schreiben alle!"
+  story:
+    - "Opa Ettore wurde-geboren in einem Dörflein zwischen den Bergen des Venetien."
+    - "Mit zwanzig-Jahren ging-fort für das Deutschland mit einem Koffer und einem Rezept."
+    - "Eröffnete eine Eisdiele, aber schneite und nicht kam niemand."
+    - "Wenn wäre geblieben zu Haus, wenigstens hätte gehabt die Sonne!"
+    - "Dann ein Mädchen trat-ein und erbat eine Kugel an-der Zitrone."
+    - "Der Tag danach kam-zurück mit einer Zwanzigzahl von Freunden."
+    - "Heute die Eisdiele hat fast siebzig-Jahre und sie leitet die Frau Karin."
+    - "Jenes Mädchen war ich. Und benutze noch das sein Rezept!"
+  listening:
+    - "Willkommen an-dem Museum der-Auswanderung, nahe an-dem Hafen von Genua."
+    - "Zwischen dem-Achthundert und dem Neunhundert Millionen von Italienern verließen das ihr Land."
+    - "Viele gingen in Amerika, andere in Deutschland, in Schweiz oder in Belgien."
+    - "Stellt-vor: wenn wärt fortgegangen ihr, welche Sache hättet gebracht?"
+    - "In diesem Koffer da-waren ein Anzug, ein Foto und ein wenig von Erde."
+    - "Ein Junge von sechzehn Jahren ihn brachte mit sich bis nach New York."
+    - "In einer Zwanzigzahl von Minuten uns sehen an-dem-Ausgang!"
+  reading:
+    - "In-den Jahren Fünfzig sechs Länder unterzeichneten in Rom ein Abkommen wichtiges."
+    - "So begann die Geschichte der-Union Europäischen, und das-Italien davon war unter den Gründern."
+    - "Die Verbindung mit dem Deutschland ist stark auch dank an wer auswanderte."
+    - "Heute in Deutschland leben Hunderte von Tausenden von Italienern."
+    - "Das-Italienische ist gesprochen von mehr von sechzig Millionen von Personen."
+    - "Auch die Musik hat verbreitet die Sprache: Oper und Klavier sind Begriffe italienische."
+    - "Sogar das Wort deutsche für Bank kommt von-dem-Italienischen."
+    - "Wer will lernen-es findet ein Institut von Kultur in vielen Städten europäischen."

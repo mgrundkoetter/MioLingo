@@ -2,7 +2,10 @@ id: vestiti
 title: Kleidung und Farben
 subtitle: Beschreiben, vergleichen, aussuchen
 stage: 1
-picture: { it: Il carnevale di Venezia, de: Der Karneval in Venedig }
+picture:
+  it: "Il carnevale di Venezia"
+  de: "Der Karneval in Venedig"
+  about: "Beim Karneval in Venedig trugen früher Reiche und Arme Masken, und niemand wusste, wer vor ihm stand. Nach dem Ende der Republik Venedig 1797 verschwand das Fest fast ganz. Erst seit 1979 wird es wieder groß gefeiert."
 
 lessons:
   - rule:

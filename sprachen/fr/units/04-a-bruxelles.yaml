@@ -2,7 +2,10 @@ id: a-bruxelles
 title: Ausflug nach Brüssel
 subtitle: Nach dem Weg fragen und unterwegs sein
 stage: 2
-picture: { fr: La Grand-Place de Bruxelles, de: Die Grand-Place in Brüssel }
+picture:
+  fr: "La Grand-Place de Bruxelles"
+  de: "Die Grand-Place in Brüssel"
+  about: "1695 zerstörten französische Kanonen den Platz fast ganz. In wenigen Jahren bauten die Handwerker und Händler ihn wieder auf, schöner als zuvor. Alle zwei Jahre liegt hier im August ein riesiger Teppich aus Blumen."
 lessons:
   - rule:
       id: prendre

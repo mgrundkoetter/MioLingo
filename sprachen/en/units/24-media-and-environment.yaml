@@ -1,0 +1,360 @@
+id: media-and-environment
+title: "Medien, Arbeit und Umwelt"
+subtitle: "Telefonieren, über Berufe reden und Anleitungen geben"
+stage: 2
+schoolOnly: true
+picture:
+  en: "The London Eye"
+  de: "Das London Eye"
+  about: "Das Riesenrad an der Themse ist 135 Meter hoch und hat 32 Kabinen, eine für jeden Stadtbezirk von London. Eine Runde dauert etwa eine halbe Stunde. Eigentlich sollte es nach dem Jahr 2000 nur wenige Jahre stehen bleiben."
+lessons:
+  - rule:
+      id: on-the-phone
+      title: "Am Telefon: This is Ruby"
+      text:
+        - "Am Telefon stellst du dich mit *This is …* oder *It's …* vor, nicht mit *I am …*."
+        - "Willst du jemand anderen sprechen, fragst du *May I speak to …, please?*"
+      examples:
+        - { en: "Hello, this is Ben.", de: "Hallo, hier ist Ben." }
+        - { en: "May I speak to Ruby, please?", de: "Kann ich bitte Ruby sprechen?" }
+        - { en: "Can I take a message?", de: "Soll ich etwas ausrichten?" }
+      note: "*Hold on* heißt am Telefon „Bleib dran“."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Wie sagt man am Telefon, wer man ist?"
+      options:
+        - "Mit „this is“"
+        - "Mit „I have“"
+        - "Mit „here is me“"
+    words:
+      - { id: message, en: "message", de: "Nachricht" }
+      - { id: to-speak-to, en: "to speak to", de: "mit jemandem sprechen" }
+      - { id: number, en: "number", de: "Nummer" }
+      - { id: later, en: "later", de: "später" }
+      - { id: wrong, en: "wrong", de: "falsch" }
+    sentences:
+      - { id: s01, en: "Hello, this is Ben.", de: "Hallo, hier ist Ben.", alt: [ "Hello, it's Ben.", "Hello, it is Ben." ], gap: [ "this", "here", "I" ], why: "Am Telefon stellst du dich mit *this is* vor.", rule: on-the-phone }
+      - { id: s02, en: "May I speak to Ruby, please?", de: "Kann ich bitte Ruby sprechen?", alt: [ "Can I speak to Ruby, please?", "Could I speak to Ruby, please?" ], gap: [ "speak", "speaking", "spoke" ], why: "Nach *may* steht die Grundform.", rule: on-the-phone }
+      - { id: s03, en: "Can I leave a message?", de: "Kann ich eine Nachricht hinterlassen?", alt: [ "Could I leave a message?", "May I leave a message?" ] }
+      - { id: s04, en: "I'll call again later.", de: "Ich rufe später noch einmal an.", alt: [ "I will call again later." ] }
+      - { id: s05, en: "Sorry, you have the wrong number.", de: "Tut mir leid, Sie haben die falsche Nummer.", alt: [ "Sorry, you've got the wrong number.", "Sorry, wrong number." ] }
+      - { id: s06, en: "She isn't at home at the moment.", de: "Sie ist gerade nicht zu Hause.", alt: [ "She's not at home at the moment." ], gap: [ "isn't", "doesn't", "hasn't" ], why: "„Zu Hause sein“ heißt *be at home*, also *isn't*.", rule: on-the-phone }
+  - rule:
+      id: jobs-a-an
+      title: "Berufe: She's a doctor"
+      text:
+        - "Vor einem Beruf steht im Englischen *a* oder *an*: *She's a doctor.* Im Deutschen fehlt das Wort."
+        - "Vor einem gesprochenen Selbstlaut heißt es *an*: *an engineer*, *an actor*."
+      examples:
+        - { en: "My dad is a teacher.", de: "Mein Vater ist Lehrer." }
+        - { en: "She's an engineer.", de: "Sie ist Ingenieurin." }
+        - { en: "I want to be a pilot.", de: "Ich möchte Pilot werden." }
+      note: "Nach dem Beruf fragst du mit *What do you do?* oder *What's your job?*"
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Was steht im Englischen vor dem Beruf?"
+      options:
+        - "„a“ oder „an“"
+        - "Nichts"
+        - "„the“"
+    words:
+      - { id: job, en: "job", de: "Beruf, Arbeit" }
+      - { id: engineer, en: "engineer", de: "Ingenieur, Ingenieurin" }
+      - { id: firefighter, en: "firefighter", de: "Feuerwehrmann, Feuerwehrfrau" }
+      - { id: hospital, en: "hospital", de: "Krankenhaus" }
+      - { id: office, en: "office", de: "Büro" }
+    sentences:
+      - { id: s07, en: "My mum is an engineer.", de: "Meine Mutter ist Ingenieurin.", alt: [ "My mother is an engineer." ], gap: [ "an", "a", "the" ], why: "*Engineer* beginnt mit einem Selbstlaut, also *an*.", rule: jobs-a-an }
+      - { id: s08, en: "He wants to be a firefighter.", de: "Er möchte Feuerwehrmann werden.", gap: [ "a", "an", "the" ], why: "Vor einem Beruf steht *a*.", rule: jobs-a-an }
+      - { id: s09, en: "What's your job?", de: "Was sind Sie von Beruf?", alt: [ "What is your job?", "What do you do?" ] }
+      - { id: s10, en: "She works in a big hospital.", de: "Sie arbeitet in einem großen Krankenhaus.", gap: [ "works", "work", "working" ], why: "Bei *she* bekommt das Verb ein -s.", rule: jobs-a-an }
+      - { id: s11, en: "My uncle works in an office.", de: "Mein Onkel arbeitet in einem Büro.", gap: [ "an", "a", "the" ], why: "*Office* beginnt mit einem Selbstlaut, also *an*.", rule: jobs-a-an }
+      - { id: s12, en: "Is your dad a cook?", de: "Ist dein Vater Koch?", alt: [ "Is your father a cook?", "Is your dad a chef?" ] }
+  - rule:
+      id: make-or-do
+      title: "Machen: make oder do?"
+      text:
+        - "*Make* passt, wenn dabei etwas entsteht: *make a cake*, *make a poster*."
+        - "*Do* passt zu Aufgaben und Arbeit: *do the shopping*, *do your homework*."
+      examples:
+        - { en: "She makes breakfast.", de: "Sie macht Frühstück." }
+        - { en: "He does the housework.", de: "Er macht die Hausarbeit." }
+        - { en: "We did an exercise.", de: "Wir haben eine Übung gemacht." }
+      note: "Ein paar Ausdrücke lernst du am besten auswendig: *make a mistake*, *make a phone call*, *do sport*, *make your bed*."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Bei „make“ entsteht etwas. Was ist bei „do“ anders?"
+      options:
+        - "Es geht um eine Aufgabe."
+        - "Es geht um etwas zu essen."
+        - "Es ist schon fertig."
+    words:
+      - { id: housework, en: "housework", de: "Hausarbeit" }
+      - { id: to-do-the-shopping, en: "to do the shopping", de: "einkaufen gehen" }
+      - { id: washing, en: "washing", de: "Wäsche" }
+      - { id: dishwasher, en: "dishwasher", de: "Spülmaschine" }
+      - { id: to-empty, en: "to empty", de: "ausleeren" }
+    sentences:
+      - { id: s13, en: "I make breakfast on Sundays.", de: "Sonntags mache ich Frühstück.", alt: [ "On Sundays I make breakfast." ], gap: [ "make", "do", "have" ], why: "Dabei entsteht etwas, also *make*.", rule: make-or-do }
+      - { id: s14, en: "Dad does the shopping.", de: "Papa geht einkaufen.", gap: [ "does", "makes", "has" ], why: "Einkaufen ist eine Aufgabe, also *do*.", rule: make-or-do }
+      - { id: s15, en: "Who does the housework at home?", de: "Wer macht bei euch die Hausarbeit?", gap: [ "does", "makes", "is" ], why: "Hausarbeit ist eine Aufgabe, also *do*.", rule: make-or-do }
+      - { id: s16, en: "Could you empty the dishwasher, please?", de: "Könntest du bitte die Spülmaschine ausräumen?", alt: [ "Could you please empty the dishwasher?", "Can you empty the dishwasher, please?" ] }
+      - { id: s17, en: "He made three mistakes.", de: "Er hat drei Fehler gemacht.", gap: [ "made", "did", "had" ], why: "„Einen Fehler machen“ heißt *make a mistake*.", rule: make-or-do }
+      - { id: s18, en: "My brother never does the washing.", de: "Mein Bruder macht nie die Wäsche." }
+  - rule:
+      id: to-purpose
+      title: "Um zu: to save water"
+      text:
+        - "„Um zu“ heißt im Englischen einfach *to*. Danach steht die Grundform."
+        - "So erklärst du, wozu etwas gut ist: *Click here to save the file.*"
+      examples:
+        - { en: "I'm saving money to buy a bike.", de: "Ich spare, um ein Fahrrad zu kaufen." }
+        - { en: "We cycle to help the environment.", de: "Wir fahren Rad, um der Umwelt zu helfen." }
+      note: "*For to* gibt es nicht. *For* steht nur vor einem Nomen: *for school*."
+    discover:
+      sentences: [ s19, s21 ]
+      q: "Wie sagt das Englische „um … zu“?"
+      options:
+        - "Nur mit „to“"
+        - "Mit „for to“"
+        - "Mit „because“"
+    words:
+      - { id: computer, en: "computer", de: "Computer" }
+      - { id: file, en: "file", de: "Datei" }
+      - { id: to-print, en: "to print", de: "drucken" }
+      - { id: rubbish, en: "rubbish", de: "Müll" }
+      - { id: energy, en: "energy", de: "Energie" }
+    sentences:
+      - { id: s19, en: "Click here to print the file.", de: "Klicke hier, um die Datei zu drucken.", gap: [ "print", "printing", "prints" ], why: "Nach *to* steht hier die Grundform.", rule: to-purpose }
+      - { id: s20, en: "I use my computer every day.", de: "Ich benutze meinen Computer jeden Tag.", alt: [ "Every day I use my computer." ] }
+      - { id: s21, en: "We turn off the lights to save energy.", de: "Wir schalten das Licht aus, um Energie zu sparen.", alt: [ "To save energy, we turn off the lights." ], gap: [ "to", "for", "that" ], why: "„Um … zu“ heißt *to*.", rule: to-purpose }
+      - { id: s22, en: "They went to the beach to collect rubbish.", de: "Sie gingen zum Strand, um Müll zu sammeln.", gap: [ "collect", "collecting", "collected" ], why: "Nach *to* steht die Grundform.", rule: to-purpose }
+      - { id: s23, en: "There is too much rubbish in the sea.", de: "Es gibt zu viel Müll im Meer.", alt: [ "There's too much rubbish in the sea." ], gap: [ "much", "many", "lot" ], why: "*Rubbish* kann man nicht zählen, also *much*.", rule: to-purpose }
+      - { id: s24, en: "I called him to say thank you.", de: "Ich habe ihn angerufen, um Danke zu sagen." }
+  - rule:
+      id: first-then-finally
+      title: "Zuerst, dann, zum Schluss"
+      text:
+        - "Eine Anleitung ordnest du mit *first*, *then*, *next*, *after that* und *finally*."
+        - "Diese Wörter stehen am Satzanfang. Danach geht es ganz normal weiter, ohne dass sich etwas umdreht."
+      examples:
+        - { en: "First, wash your hands.", de: "Wasch dir zuerst die Hände." }
+        - { en: "Then we cut the paper.", de: "Dann schneiden wir das Papier." }
+        - { en: "Finally, open the box.", de: "Öffne zum Schluss die Schachtel." }
+      note: "Im Deutschen steht nach „dann“ das Verb, im Englischen die Person: *Then I go.*"
+    discover:
+      sentences: [ s25, s27 ]
+      q: "„Then we fold it“: Was steht direkt nach „then“?"
+      options:
+        - "Die Person"
+        - "Das Verb"
+        - "Die Uhrzeit"
+    words:
+      - { id: next, en: "next", de: "als Nächstes" }
+      - { id: finally, en: "finally", de: "zum Schluss, endlich" }
+      - { id: paper, en: "paper", de: "Papier" }
+      - { id: glue, en: "glue", de: "Klebstoff" }
+      - { id: to-recycle, en: "to recycle", de: "wiederverwerten" }
+    sentences:
+      - { id: s25, en: "First, find some old paper.", de: "Such zuerst altes Papier.", alt: [ "First find some old paper." ], gap: [ "First", "Finally", "Last" ], why: "Es ist der Anfang der Anleitung, also *first*.", rule: first-then-finally }
+      - { id: s26, en: "Next, cut the bottle carefully.", de: "Schneide als Nächstes vorsichtig die Flasche durch.", alt: [ "Next cut the bottle carefully." ], gap: [ "carefully", "careful", "care" ], why: "Es beschreibt, wie du schneidest, also mit -ly.", rule: first-then-finally }
+      - { id: s27, en: "Then we use the glue.", de: "Dann benutzen wir den Klebstoff." }
+      - { id: s28, en: "After that, wait for ten minutes.", de: "Warte danach zehn Minuten.", alt: [ "After that wait for ten minutes.", "After that, wait ten minutes." ] }
+      - { id: s29, en: "Finally, paint it green.", de: "Mal es zum Schluss grün an.", alt: [ "Finally paint it green." ], gap: [ "Finally", "First", "Never" ], why: "Es ist der letzte Schritt, also *finally*.", rule: first-then-finally }
+      - { id: s30, en: "We always recycle our bottles.", de: "Wir geben unsere Flaschen immer zum Recycling." }
+
+dialog:
+  title: "Ein Anruf bei Ben"
+  setting: "Du rufst bei Ben zu Hause an, aber seine Oma geht ans Telefon."
+  partner: rose
+  turns:
+    - en: "Hello? Who's calling, please?"
+      de: "Hallo? Wer ist da, bitte?"
+    - options:
+        - "Hello, this is Ben's classmate."
+        - "Hello, I have Ben's classmate."
+        - "Hello, here am I, Ben's classmate."
+      de: "Hallo, hier ist jemand aus Bens Klasse."
+      why: "Am Telefon stellst du dich mit *this is* vor."
+    - en: "Hello, dear! What can I do for you?"
+      de: "Hallo, mein Schatz! Was kann ich für dich tun?"
+    - options:
+        - "May I speak to Ben, please?"
+        - "May I speaking to Ben, please?"
+        - "May I print Ben, please?"
+      de: "Kann ich bitte mit Ben sprechen?"
+      why: "Nach *may* steht die Grundform."
+    - en: "He isn't here. He's doing the shopping."
+      de: "Er ist nicht da. Er kauft gerade ein."
+    - options:
+        - "Can I leave a message?"
+        - "Can I leave a mistake?"
+        - "Can I live in a message?"
+      de: "Kann ich eine Nachricht hinterlassen?"
+      why: "*Leave a message* heißt „eine Nachricht hinterlassen“."
+    - en: "Of course. First, I need a pen. OK, go on!"
+      de: "Natürlich. Zuerst brauche ich einen Stift. In Ordnung, leg los!"
+    - options:
+        - "We're meeting at the river to collect rubbish."
+        - "We're meeting at the river to make rubbish."
+        - "We're meeting at the river for to collect."
+      de: "Wir treffen uns am Fluss, um Müll zu sammeln."
+      why: "„Um … zu“ heißt *to*."
+    - en: "What a good idea! When?"
+      de: "Was für eine gute Idee! Wann?"
+    - options:
+        - "On Saturday from ten to twelve."
+        - "On Saturday from ten and twelve."
+        - "On Saturday during ten to twelve."
+      de: "Am Samstag von zehn bis zwölf."
+      why: "„Von … bis“ heißt *from … to*."
+    - en: "I'll tell him. And I'm coming too, with my big gloves!"
+      de: "Ich sage es ihm. Und ich komme auch, mit meinen großen Handschuhen!"
+
+story:
+  title: "The robot and the housework"
+  lines:
+    - { en: "Ruby hated housework, so she built a robot.", de: "Ruby hasste Hausarbeit, also baute sie einen Roboter." }
+    - { en: "First, empty the dishwasher. Then do the washing!", de: "Räum zuerst die Spülmaschine aus. Mach dann die Wäsche!", voice: ruby }
+    - { en: "The robot worked quickly and quietly all day.", de: "Der Roboter arbeitete den ganzen Tag schnell und leise." }
+    - { en: "But it put the plates in the washing machine.", de: "Aber er steckte die Teller in die Waschmaschine." }
+    - { en: "Then it put the socks in the dishwasher.", de: "Dann steckte er die Socken in die Spülmaschine." }
+    - { en: "Oh no! You made a big mistake!", de: "Oh nein! Du hast einen großen Fehler gemacht!", voice: ruby }
+    - { en: "The robot wrote a message on its screen.", de: "Der Roboter schrieb eine Nachricht auf seinen Bildschirm." }
+    - { en: "Turn me off to save energy, and do it yourself!", de: "Schalte mich aus, um Energie zu sparen, und mach es selbst!", voice: khan }
+  questions:
+    - q: "Warum baut Ruby einen Roboter?"
+      options:
+        - "Sie mag keine Hausarbeit."
+        - "Es ist eine Hausaufgabe."
+        - "Ben wünscht sich einen."
+    - q: "Was macht der Roboter mit den Socken?"
+      options:
+        - "Er steckt sie in die Spülmaschine."
+        - "Er wirft sie weg."
+        - "Er steckt sie in die Waschmaschine."
+    - q: "Was schlägt der Roboter am Ende vor?"
+      options:
+        - "Ruby soll es selbst machen."
+        - "Ruby soll neue Teller kaufen."
+        - "Ben soll helfen."
+
+listening:
+  title: "Radio für die Umwelt"
+  setting: "Im Schulradio läuft eine Sendung. Ben gibt Tipps."
+  figure: ben
+  lines:
+    - { en: "Hello, this is Ben on School Radio!", de: "Hallo, hier ist Ben vom Schulradio!", voice: ben }
+    - { en: "Today I've got three ideas to help the environment.", de: "Heute habe ich drei Ideen, um der Umwelt zu helfen.", voice: ben }
+    - { en: "First, turn off your computer after school.", de: "Schaltet zuerst nach der Schule den Computer aus.", voice: ben }
+    - { en: "Next, bring your own bottle and don't buy plastic.", de: "Bringt als Nächstes eure eigene Flasche mit und kauft kein Plastik.", voice: ben }
+    - { en: "Finally, come to school by bike and not by car.", de: "Kommt zum Schluss mit dem Rad zur Schule und nicht mit dem Auto.", voice: ben }
+    - { en: "My mum is an engineer, and she cycles to work every day.", de: "Meine Mutter ist Ingenieurin und fährt jeden Tag mit dem Rad zur Arbeit.", voice: ben }
+    - { en: "Do you have more ideas? Send me a message!", de: "Habt ihr noch mehr Ideen? Schickt mir eine Nachricht!", voice: ben }
+  gist:
+    q: "Worum geht es in der Sendung?"
+    options:
+      - "Um Tipps für die Umwelt"
+      - "Um neue Computer"
+      - "Um einen Fahrradunfall"
+  details:
+    - q: "Was sollst du nach der Schule tun?"
+      options:
+        - "Den Computer ausschalten"
+        - "Eine Flasche kaufen"
+        - "Müll sammeln"
+    - q: "Was ist Bens Mutter von Beruf?"
+      options:
+        - "Ingenieurin"
+        - "Lehrerin"
+        - "Ärztin"
+    - q: "Wie kommt sie zur Arbeit?"
+      options:
+        - "Mit dem Rad"
+        - "Mit dem Auto"
+        - "Mit dem Bus"
+  points:
+    - "Ben gibt im Schulradio drei Tipps."
+    - "Computer nach der Schule ausschalten."
+    - "Eine eigene Flasche mitbringen und kein Plastik kaufen."
+    - "Mit dem Rad zur Schule kommen."
+    - "Bens Mutter ist Ingenieurin und fährt mit dem Rad zur Arbeit."
+
+reading:
+  title: "The plastic whale"
+  words:
+    - { id: whale, en: "whale", de: "Wal" }
+    - { id: plastic, en: "plastic", de: "Plastik" }
+    - { id: artist, en: "artist", de: "Künstler, Künstlerin" }
+    - { id: metre, en: "metre", de: "Meter" }
+    - { id: to-stand, en: "to stand", de: "stehen" }
+    - { id: to-throw, en: "to throw", de: "werfen" }
+    - { id: sand, en: "sand", de: "Sand" }
+    - { id: bin, en: "bin", de: "Mülleimer" }
+    - { id: reporter, en: "reporter", de: "Reporter, Reporterin" }
+    - { id: clever, en: "clever", de: "klug" }
+  lines:
+    - { en: "A big whale was standing on the beach in Brighton.", de: "Am Strand von Brighton stand ein großer Wal." }
+    - { en: "It was six metres long, but it wasn't real.", de: "Er war sechs Meter lang, aber nicht echt." }
+    - { en: "An artist made it to show a problem.", de: "Eine Künstlerin hatte ihn gebaut, um ein Problem zu zeigen." }
+    - { en: "First, she collected plastic in the sand.", de: "Zuerst sammelte sie im Sand Plastik." }
+    - { en: "Then she used two thousand bottles to build the whale.", de: "Dann benutzte sie zweitausend Flaschen, um den Wal zu bauen." }
+    - { en: "A reporter asked: Why is its mouth open?", de: "Ein Reporter fragte: Warum ist sein Maul offen?" }
+    - { en: "It's a bin, the artist said. Please throw your bottles in!", de: "Es ist ein Mülleimer, sagte die Künstlerin. Werfen Sie bitte Ihre Flaschen hinein!" }
+    - { en: "What a clever whale! After a week it was full.", de: "Was für ein kluger Wal! Nach einer Woche war er voll." }
+  questions:
+    - q: "Woraus ist der Wal?"
+      options:
+        - "Aus Plastikflaschen"
+        - "Aus Sand"
+        - "Aus Papier"
+    - q: "Warum hat die Künstlerin ihn gebaut?"
+      options:
+        - "Um auf ein Problem aufmerksam zu machen"
+        - "Um Geld zu verdienen"
+        - "Um Kinder zu erschrecken"
+    - q: "Warum ist sein Maul offen?"
+      options:
+        - "Es ist ein Mülleimer."
+        - "Er singt."
+        - "Er ist kaputt."
+
+literal:
+  dialog:
+    - "Hallo? Wer-ist anrufend, bitte?"
+    - "Hallo, dies ist Bens Mitschulkind."
+    - "Hallo, Schatz! Was kann ich tun für dich?"
+    - "Darf ich sprechen zu Ben, bitte?"
+    - "Er ist-nicht hier. Er-ist tuend das Einkaufen."
+    - "Kann ich lassen eine Nachricht?"
+    - "Von Kurs. Zuerst, ich brauche einen Stift. OK, geh weiter!"
+    - "Wir-sind treffend an dem Fluss zu sammeln Müll."
+    - "Was eine gute Idee! Wann?"
+    - "An Samstag von zehn zu zwölf."
+    - "Ich-werde erzählen ihm. Und ich-bin kommend auch, mit meinen großen Handschuhen!"
+  story:
+    - "Ruby hasste Hausarbeit, also sie baute einen Roboter."
+    - "Zuerst, leere die Spülmaschine. Dann tu die Wäsche!"
+    - "Der Roboter arbeitete schnell und leise ganzen Tag."
+    - "Aber es steckte die Teller in die Wasch Maschine."
+    - "Dann es steckte die Socken in die Spülmaschine."
+    - "Oh nein! Du machtest einen großen Fehler!"
+    - "Der Roboter schrieb eine Nachricht auf seinen Bildschirm."
+    - "Dreh mich aus zu sparen Energie, und tu es selbst!"
+  listening:
+    - "Hallo, dies ist Ben auf Schul Radio!"
+    - "Heute ich-habe bekommen drei Ideen zu helfen der Umwelt."
+    - "Zuerst, dreh aus deinen Computer nach Schule."
+    - "Nächstes, bringe deine eigene Flasche und tu-nicht kaufen Plastik."
+    - "Schließlich, komm zu Schule per Rad und nicht per Auto."
+    - "Meine Mama ist eine Ingenieurin, und sie radelt zu Arbeit jeden Tag."
+    - "Tust du haben mehr Ideen? Schicke mir eine Nachricht!"
+  reading:
+    - "Ein großer Wal war stehend auf dem Strand in Brighton."
+    - "Es war sechs Meter lang, aber es war-nicht echt."
+    - "Eine Künstlerin machte es zu zeigen ein Problem."
+    - "Zuerst, sie sammelte Plastik in dem Sand."
+    - "Dann sie benutzte zwei tausend Flaschen zu bauen den Wal."
+    - "Ein Reporter fragte: Warum ist sein Mund offen?"
+    - "Es-ist ein Mülleimer, die Künstlerin sagte. Bitte werfen Ihre Flaschen hinein!"
+    - "Was ein kluger Wal! Nach einer Woche es war voll."

@@ -16,6 +16,10 @@ const progressSchema = z.object({
 
   /** Tag, an dem der Test einer Stufe zuerst bestanden wurde */
   exams: z.record(z.string(), day).optional(),
+
+  /** Gewählter Lernpfad und das Thema, das gerade im Unterricht dran ist */
+  path: z.string().optional(),
+  topic: z.string().optional(),
 })
 
 export type Progress = z.infer<typeof progressSchema>

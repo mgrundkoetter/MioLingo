@@ -1,0 +1,323 @@
+id: le-temps
+title: Wetter und Jahreszeiten
+subtitle: "Über Wetter, Monate und Ausflüge sprechen"
+stage: 3
+picture:
+  fr: "Le château de Chillon"
+  de: "Schloss Chillon am Genfersee"
+  about: "Das Schloss steht auf einem Felsen direkt am Ufer des Genfersees und wurde schon im 12. Jahrhundert erwähnt. Im Keller saß ein Mann vier Jahre gefangen, der Legende nach an eine Säule gekettet. Der Dichter Lord Byron schrieb darüber ein berühmtes Gedicht."
+lessons:
+  - rule:
+      id: wetter
+      title: "Wie ist das Wetter?"
+      text:
+        - "Das Wetter „macht“ im Französischen etwas: *Il fait beau* (es ist schön), *Il fait froid* (es ist kalt)."
+        - "Für Sonne, Wind und Nebel nimmst du *il y a*: *Il y a du vent.* Für Regen und Schnee gibt es eigene Verben: *il pleut*, *il neige*."
+      examples:
+        - { fr: "Quel temps fait-il ?", de: "Wie ist das Wetter?" }
+        - { fr: "Il fait chaud.", de: "Es ist warm." }
+        - { fr: "Il fait dix degrés.", de: "Es sind zehn Grad." }
+        - { fr: "Il y a du soleil.", de: "Die Sonne scheint." }
+        - { fr: "Il pleut.", de: "Es regnet." }
+      note: "*Il fait froid* sagst du über das Wetter. Ist dir selbst kalt, sagst du *J'ai froid*. Für gestern merkst du dir *il a plu* und *il a neigé*."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "„Es ist schön“, „es ist windig“: Welche Wörter stehen im Französischen für „es ist“?"
+      options:
+        - "Einmal „il fait“, einmal „il y a“"
+        - "Beide Male „il est“"
+        - "Gar keine"
+    words:
+      - { id: le-soleil, fr: "le soleil", de: "die Sonne" }
+      - { id: le-vent, fr: "le vent", de: "der Wind" }
+      - { id: la-neige, fr: "la neige", de: "der Schnee" }
+      - { id: un-orage, fr: "un orage", de: "ein Gewitter" }
+      - { id: le-lac, fr: "le lac", de: "der See" }
+    sentences:
+      - { id: s01, fr: "Aujourd'hui, il fait beau.", de: "Heute ist schönes Wetter.", alt: [ "Il fait beau aujourd'hui." ], gap: [ "fait", "est", "a" ], why: "Beim Wetter steht *il fait*.", rule: wetter }
+      - { id: s02, fr: "Il pleut encore !", de: "Es regnet immer noch!" }
+      - { id: s03, fr: "Il y a du vent sur le lac.", de: "Auf dem See ist es windig.", alt: [ "Sur le lac, il y a du vent.", "Il fait du vent sur le lac.", "Sur le lac, il fait du vent." ], gap: [ "a", "est", "fait" ], why: "*Vent* ist ein Ding, also *il y a du vent*.", rule: wetter }
+      - { id: s04, fr: "Il fait froid et il neige.", de: "Es ist kalt, und es schneit.", alt: [ "Il neige et il fait froid." ], gap: [ "froid", "froide", "froids" ], why: "Bei *il fait* bleibt das Wort immer gleich.", rule: wetter }
+      - { id: s05, fr: "Un orage arrive !", de: "Ein Gewitter kommt!", alt: [ "Il y a un orage qui arrive !", "Voilà un orage !" ] }
+      - { id: s06, fr: "Il y a beaucoup de neige.", de: "Es liegt viel Schnee.", gap: [ "de", "du", "de la" ], why: "Nach *beaucoup* steht nur *de*.", rule: mengen }
+  - rule:
+      id: datum
+      title: "Im Mai, im Sommer, am dritten"
+      text:
+        - "Ein Datum nennst du mit *le* und der Zahl: *le trois mai*. Nur der Erste heißt *le premier*."
+        - "Vor Monaten steht *en*: *en juin*. Vor Jahreszeiten auch, nur der Frühling hat *au*: *au printemps*."
+      examples:
+        - { fr: "janvier, février, mars, avril", de: "Januar, Februar, März, April" }
+        - { fr: "mai, juin, juillet, août", de: "Mai, Juni, Juli, August" }
+        - { fr: "septembre, octobre, novembre, décembre", de: "September, Oktober, November, Dezember" }
+        - { fr: "le premier juin", de: "am ersten Juni" }
+        - { fr: "en hiver, en été, en automne", de: "im Winter, im Sommer, im Herbst" }
+      note: "Das Datum braucht kein Wort für „am“, *le* genügt. Monate und Wochentage schreibst du klein."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "„Am“ und „im“: Wie sagt man das hier?"
+      options:
+        - "„Le“ vor dem Tag, „en“ vor dem Monat"
+        - "Beide Male „en“"
+        - "Beide Male „le“"
+    words:
+      - { id: un-anniversaire, fr: "un anniversaire", de: "ein Geburtstag" }
+      - { id: le-printemps, fr: "le printemps", de: "der Frühling" }
+      - { id: un-ete, fr: "un été", de: "ein Sommer" }
+      - { id: un-automne, fr: "un automne", de: "ein Herbst" }
+      - { id: un-hiver, fr: "un hiver", de: "ein Winter" }
+    sentences:
+      - { id: s07, fr: "Mon anniversaire est le trois mai.", de: "Mein Geburtstag ist am dritten Mai.", alt: [ "Mon anniversaire, c'est le trois mai." ], gap: [ "le", "au", "en" ], why: "Vor dem Tag steht nur *le*.", rule: datum }
+      - { id: s08, fr: "En août, il fait très chaud.", de: "Im August ist es sehr heiß.", alt: [ "Il fait très chaud en août.", "Au mois d'août, il fait très chaud." ], gap: [ "En", "Le", "Au" ], why: "Vor Monaten steht *en*.", rule: datum }
+      - { id: s09, fr: "J'adore le printemps.", de: "Ich liebe den Frühling." }
+      - { id: s10, fr: "En hiver, nous restons à la maison.", de: "Im Winter bleiben wir zu Hause.", alt: [ "Nous restons à la maison en hiver.", "En hiver, on reste à la maison.", "On reste à la maison en hiver." ], gap: [ "En", "Au", "Dans" ], why: "Vor *hiver* steht *en*. Nur der Frühling hat *au*.", rule: datum }
+      - { id: s11, fr: "L'école commence le premier septembre.", de: "Die Schule fängt am ersten September an.", alt: [ "Le premier septembre, l'école commence." ], gap: [ "premier", "première", "un" ], why: "Der Erste im Monat heißt *le premier*.", rule: datum }
+      - { id: s12, fr: "Au printemps, il pleut beaucoup.", de: "Im Frühling regnet es viel.", alt: [ "Il pleut beaucoup au printemps." ], gap: [ "Au", "En", "À" ], why: "*Printemps* beginnt mit einem Konsonanten, deshalb *au*.", rule: datum }
+  - rule:
+      id: sortir-partir
+      title: "Rausgehen, losfahren: sortir, partir"
+      text:
+        - "*Sortir* (rausgehen), *partir* (losfahren) und *dormir* (schlafen) gehen gleich. In der Einzahl fällt der letzte Buchstabe des Stamms weg: *je sors*, *je pars*, *je dors*."
+        - "In der Mehrzahl ist er wieder da: *nous sortons*, *nous partons*, *nous dormons*."
+      examples:
+        - { fr: "je sors, tu sors, il sort", de: "ich gehe raus, du gehst raus, er geht raus" }
+        - { fr: "nous sortons, vous sortez, ils sortent", de: "wir gehen raus, ihr geht raus, sie gehen raus" }
+        - { fr: "je pars, nous partons", de: "ich fahre los, wir fahren los" }
+        - { fr: "je dors, nous dormons", de: "ich schlafe, wir schlafen" }
+      note: "In der Vergangenheit steht *sortir* wie *partir* mit *être*: *Elle est sortie.*"
+    discover:
+      sentences: [ s13, s14 ]
+      q: "„Sortir“ hat ein t im Stamm. In welchem Satz fehlt es?"
+      options:
+        - "Bei „je“, in der Einzahl"
+        - "Bei „nous“, in der Mehrzahl"
+        - "In keinem"
+    words:
+      - { id: sortir, fr: "sortir", de: "rausgehen, ausgehen" }
+      - { id: le-manteau, fr: "le manteau", de: "der Mantel" }
+      - { id: le-bonnet, fr: "le bonnet", de: "die Mütze" }
+      - { id: la-nuit, fr: "la nuit", de: "die Nacht" }
+      - { id: le-parc, fr: "le parc", de: "der Park" }
+    sentences:
+      - { id: s13, fr: "Je sors avec le chien.", de: "Ich gehe mit dem Hund raus.", gap: [ "sors", "sort", "sortes" ], why: "Zu *je* gehört *sors*.", rule: sortir-partir }
+      - { id: s14, fr: "Nous sortons ce soir.", de: "Wir gehen heute Abend aus.", alt: [ "Ce soir, nous sortons.", "On sort ce soir.", "Ce soir, on sort." ], gap: [ "sortons", "sorons", "sortez" ], why: "In der Mehrzahl ist das t wieder da: *nous sortons*.", rule: sortir-partir }
+      - { id: s15, fr: "Il fait froid, prends ton manteau !", de: "Es ist kalt, nimm deinen Mantel!", alt: [ "Il fait froid, mets ton manteau !" ] }
+      - { id: s16, fr: "Vous partez à quelle heure ?", de: "Um wie viel Uhr fahrt ihr los?", alt: [ "À quelle heure est-ce que vous partez ?", "À quelle heure partez-vous ?", "À quelle heure vous partez ?" ], gap: [ "partez", "partons", "part" ], why: "Zu *vous* gehört *partez*.", rule: sortir-partir }
+      - { id: s17, fr: "La nuit, le chat dort sur mon bonnet.", de: "Nachts schläft die Katze auf meiner Mütze.", alt: [ "Le chat dort sur mon bonnet la nuit." ], gap: [ "dort", "dors", "dorment" ], why: "*Le chat* ist ein *il*, also *dort*.", rule: sortir-partir }
+      - { id: s18, fr: "Léa est sortie dans le parc.", de: "Léa ist in den Park gegangen.", alt: [ "Léa est allée au parc.", "Léa est allée dans le parc." ], gap: [ "sortie", "sorti", "sortir" ], why: "Mit *être* passt sich das Partizip an. Léa ist eine *elle*, also mit -e.", rule: passe-compose-etre }
+  - rule:
+      id: en-train-de
+      title: "Gerade dabei: être en train de"
+      text:
+        - "Willst du betonen, dass jemand gerade etwas tut, sagst du *être en train de* und die Grundform: *Je suis en train de manger.*"
+        - "Oft genügt auch die normale Gegenwart: *Je mange.*"
+      examples:
+        - { fr: "Il est en train de jouer.", de: "Er spielt gerade." }
+        - { fr: "Nous sommes en train de manger.", de: "Wir essen gerade." }
+        - { fr: "Je suis en train d'écouter de la musique.", de: "Ich höre gerade Musik." }
+      note: "Mit dem Zug hat das nichts zu tun, auch wenn *le train* so geschrieben wird."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "„En train de“ steht in beiden Sätzen. Was heißt es?"
+      options:
+        - "Gerade dabei sein"
+        - "Mit dem Zug fahren"
+        - "Bald etwas tun"
+    words:
+      - { id: courir, fr: "courir", de: "rennen" }
+      - { id: rire, fr: "rire", de: "lachen" }
+      - { id: pleurer, fr: "pleurer", de: "weinen" }
+      - { id: neiger, fr: "neiger", de: "schneien" }
+      - { id: le-nuage, fr: "le nuage", de: "die Wolke" }
+    sentences:
+      - { id: s19, fr: "Je suis en train de manger.", de: "Ich esse gerade.", gap: [ "de", "à", "du" ], why: "Nach *en train* steht *de* und die Grundform.", rule: en-train-de }
+      - { id: s20, fr: "Il est en train de neiger.", de: "Es schneit gerade.", alt: [ "Il neige." ], gap: [ "neiger", "neige", "neigé" ], why: "Nach *en train de* steht die Grundform.", rule: en-train-de }
+      - { id: s21, fr: "Les enfants sont en train de courir.", de: "Die Kinder rennen gerade.", gap: [ "sont", "ont", "vont" ], why: "„Gerade dabei sein“ heißt *être en train de*.", rule: en-train-de }
+      - { id: s22, fr: "Pourquoi est-ce que tu pleures ?", de: "Warum weinst du?", alt: [ "Pourquoi tu pleures ?", "Pourquoi pleures-tu ?", "Tu pleures pourquoi ?" ], gap: [ "pleures", "pleure", "pleurez" ], why: "Bei *tu* endet das Verb auf -es.", rule: verben-er }
+      - { id: s23, fr: "Malik est tombé dans la neige, et Léa rit.", de: "Malik ist in den Schnee gefallen, und Léa lacht.", gap: [ "est", "a", "es" ], why: "*Tomber* steht mit *être*.", rule: passe-compose-etre }
+      - { id: s24, fr: "Il y a des nuages, mais il ne pleut pas.", de: "Es gibt Wolken, aber es regnet nicht.", alt: [ "Il y a des nuages, mais il pleut pas." ] }
+  - rule:
+      id: tout-chaque
+      title: "Jeder, alle, ganz: chaque, tout"
+      text:
+        - "*Chaque* heißt „jeder“ und bleibt immer gleich: *chaque jour*, *chaque nuit*."
+        - "*Tout* heißt mit *le* oder *la* „der ganze“, in der Mehrzahl „alle“. Es passt sich an: *tout*, *toute*, *tous*, *toutes*."
+      examples:
+        - { fr: "chaque été", de: "jeden Sommer" }
+        - { fr: "tout le temps", de: "die ganze Zeit" }
+        - { fr: "toute la nuit", de: "die ganze Nacht" }
+        - { fr: "tous les jours", de: "jeden Tag" }
+        - { fr: "toutes les filles", de: "alle Mädchen" }
+      note: "„Jeden Tag“ kannst du auf zwei Arten sagen: *chaque jour* oder *tous les jours*."
+    discover:
+      sentences: [ s25, s27 ]
+      q: "„Toute la nuit“ und „tous les jours“: Was fällt dir auf?"
+      options:
+        - "„Tout“ richtet sich nach dem Wort dahinter."
+        - "„Tout“ steht immer am Ende."
+        - "Nach „tout“ fehlt der Artikel."
+    words:
+      - { id: chaque, fr: "chaque", de: "jeder" }
+      - { id: le-ski, fr: "le ski", de: "das Skifahren" }
+      - { id: la-saison, fr: "la saison", de: "die Jahreszeit" }
+      - { id: le-degre, fr: "le degré", de: "der Grad" }
+      - { id: le-ciel, fr: "le ciel", de: "der Himmel" }
+    sentences:
+      - { id: s25, fr: "Il a plu toute la nuit.", de: "Es hat die ganze Nacht geregnet.", alt: [ "Toute la nuit, il a plu." ], gap: [ "toute", "tout", "toutes" ], why: "*Nuit* ist weiblich, also *toute*.", rule: tout-chaque }
+      - { id: s26, fr: "Chaque hiver, nous faisons du ski.", de: "Jeden Winter fahren wir Ski.", alt: [ "Nous faisons du ski chaque hiver.", "Chaque hiver, on fait du ski.", "On fait du ski chaque hiver.", "Tous les hivers, nous faisons du ski.", "Tous les hivers, on fait du ski." ], gap: [ "Chaque", "Tous", "Tout" ], why: "Vor der Einzahl ohne Artikel steht *chaque*.", rule: tout-chaque }
+      - { id: s27, fr: "Je sors tous les jours.", de: "Ich gehe jeden Tag raus.", alt: [ "Je sors chaque jour.", "Tous les jours, je sors.", "Chaque jour, je sors." ], gap: [ "tous", "tout", "toutes" ], why: "*Les jours* ist männlich und Mehrzahl, also *tous*.", rule: tout-chaque }
+      - { id: s28, fr: "L'été est ma saison préférée.", de: "Der Sommer ist meine Lieblingsjahreszeit.", alt: [ "Ma saison préférée est l'été.", "Ma saison préférée, c'est l'été.", "L'été, c'est ma saison préférée." ], gap: [ "ma", "mon", "mes" ], why: "*Saison* ist weiblich, also *ma*.", rule: possessiv }
+      - { id: s29, fr: "Le ciel est bleu et il fait vingt degrés.", de: "Der Himmel ist blau, und es sind zwanzig Grad.", alt: [ "Il fait vingt degrés et le ciel est bleu." ], gap: [ "fait", "est", "a" ], why: "Auch die Temperatur steht mit *il fait*.", rule: wetter }
+      - { id: s30, fr: "Toutes les fenêtres sont fermées.", de: "Alle Fenster sind zu.", gap: [ "Toutes", "Tous", "Toute" ], why: "*Les fenêtres* ist weiblich und Mehrzahl, also *toutes*.", rule: tout-chaque }
+
+dialog:
+  title: "Ein Ausflug bei jedem Wetter"
+  setting: "Madame Laurent plant mit der Klasse einen Ausflug zum Schloss Chillon. Sie ruft dich an."
+  partner: laurent
+  turns:
+    - { fr: "Bonjour ! Je suis en train de préparer notre voyage. Quel temps fait-il chez vous ?", de: "Guten Tag! Ich bereite gerade unsere Reise vor. Wie ist das Wetter bei euch?" }
+    - options: [ "Il pleut et il y a du vent.", "Il pleut et il est du vent.", "Il pleure et il y a du vent." ]
+      de: "Es regnet und ist windig."
+      why: "*Il pleut* heißt „es regnet“, *il pleure* „er weint“."
+    - { fr: "Oh là là ! Demain, il va faire beau. Vous avez un manteau ?", de: "Oje! Morgen wird es schön. Habt ihr einen Mantel?" }
+    - options: [ "Oui, et j'ai aussi un bonnet.", "Oui, et j'ai aussi un orage.", "Oui, et je suis aussi un bonnet." ]
+      de: "Ja, und ich habe auch eine Mütze."
+      why: "Zum Mantel passt eine Mütze, *un bonnet*."
+    - { fr: "Très bien. Nous partons à huit heures.", de: "Sehr gut. Wir fahren um acht Uhr los." }
+    - options: [ "Malik dort encore à huit heures !", "Malik dormir encore à huit heures !", "Malik dors encore à huit heures !" ]
+      de: "Um acht schläft Malik noch!"
+      why: "Malik ist ein *il*, also *dort*."
+    - { fr: "Encore ? Chaque jour, c'est la même histoire !", de: "Immer noch? Jeden Tag die gleiche Geschichte!" }
+    - options: [ "Oui, il est en retard tous les jours.", "Oui, il est en retard toute les jours.", "Oui, il est en retard chaque les jours." ]
+      de: "Ja, er ist jeden Tag zu spät."
+      why: "*Les jours* ist männlich und Mehrzahl, also *tous*."
+    - { fr: "Alors, pour Malik, nous partons à sept heures et demie !", de: "Dann fahren wir für Malik um halb acht!" }
+
+story:
+  title: "L'anniversaire de Malik"
+  lines:
+    - { fr: "Aujourd'hui, c'est le dix juin, et c'est l'anniversaire de Malik.", de: "Heute ist der zehnte Juni, und Malik hat Geburtstag." }
+    - { fr: "Il fait beau et tous ses copains sont au bord du lac.", de: "Es ist schönes Wetter, und alle seine Freunde sind am See." }
+    - { fr: "Regardez, j'ai un gâteau avec treize fraises !", de: "Seht mal, ich habe einen Kuchen mit dreizehn Erdbeeren!", voice: lea }
+    - { fr: "Mais le ciel est noir, et il y a du vent.", de: "Aber der Himmel ist schwarz, und es ist windig." }
+    - { fr: "Vite ! Un orage arrive !", de: "Schnell! Ein Gewitter kommt!", voice: malik }
+    - { fr: "Les enfants courent avec le gâteau sous un grand parapluie.", de: "Die Kinder rennen mit dem Kuchen unter einem großen Regenschirm." }
+    - { fr: "Maintenant, ils sont tous dans la voiture de madame Laurent.", de: "Jetzt sind alle im Auto von Frau Laurent." }
+    - { fr: "C'est mon meilleur anniversaire ! Mais qui est assis sur le gâteau ?", de: "Das ist mein bester Geburtstag! Aber wer sitzt auf dem Kuchen?", voice: malik }
+  questions:
+    - q: "Wo wird gefeiert?"
+      options: [ "Am See", "Im Schwimmbad", "Bei Papi" ]
+    - q: "Was stört das Fest?"
+      options: [ "Ein Gewitter", "Ein Hund", "Zu viel Sonne" ]
+    - q: "Was ist am Ende mit dem Kuchen?"
+      options: [ "Jemand sitzt darauf.", "Er ist verbrannt.", "Er ist in den See gefallen." ]
+
+listening:
+  title: "Der Wetterbericht"
+  setting: "Du bist am Genfersee und hörst morgens den Wetterbericht im Radio."
+  lines:
+    - { fr: "Bonjour ! Voici le temps pour ce samedi dix-huit avril.", de: "Guten Morgen! Hier ist das Wetter für Samstag, den achtzehnten April.", voice: henri }
+    - { fr: "Ce matin, il y a du soleil, mais il fait froid.", de: "Heute Morgen scheint die Sonne, aber es ist kalt.", voice: henri }
+    - { fr: "À Genève, il fait six degrés.", de: "In Genf sind es sechs Grad.", voice: henri }
+    - { fr: "Cet après-midi, le vent arrive sur le lac.", de: "Am Nachmittag kommt Wind auf dem See auf.", voice: henri }
+    - { fr: "Ne sortez pas en bateau aujourd'hui !", de: "Fahren Sie heute nicht mit dem Boot hinaus!", voice: henri }
+    - { fr: "Ce soir, il va pleuvoir toute la nuit.", de: "Ab heute Abend regnet es die ganze Nacht.", voice: henri }
+    - { fr: "Demain, il va neiger en montagne. Bonne journée !", de: "Morgen schneit es in den Bergen. Einen schönen Tag!", voice: henri }
+  gist:
+    q: "Wie wird das Wetter an diesem Samstag?"
+    options: [ "Erst sonnig und kalt, später Wind und Regen", "Den ganzen Tag warm und sonnig", "Schnee schon am Morgen" ]
+  details:
+    - q: "Wie viel Grad sind es in Genf?"
+      options: [ "Sechs", "Sechzehn", "Zehn" ]
+    - q: "Was soll man heute nicht tun?"
+      options: [ "Mit dem Boot hinausfahren", "In die Berge gehen", "Im Park spazieren" ]
+    - q: "Wo schneit es morgen?"
+      options: [ "In den Bergen", "Am See", "In Genf" ]
+  points:
+    - "Es ist Samstag, der achtzehnte April."
+    - "Am Morgen scheint die Sonne, aber es ist kalt."
+    - "Am Nachmittag wird es auf dem See windig."
+    - "In der Nacht regnet es."
+    - "Morgen schneit es in den Bergen."
+
+tell:
+  title: "Meine Lieblingsjahreszeit"
+  task: "Erzähl, welche Jahreszeit du magst und was du dann machst."
+  voice: lea
+  cues:
+    - { de: "Welche Jahreszeit magst du?", fr: "J'aime …, ma saison préférée est …" }
+    - { de: "Wie ist das Wetter?", fr: "Il fait …, il y a …" }
+    - { de: "Was machst du dann jeden Tag?", fr: "Tous les jours, je …" }
+  lines:
+    - { fr: "Ma saison préférée est l'été.", de: "Meine Lieblingsjahreszeit ist der Sommer." }
+    - { fr: "Il fait chaud et il y a beaucoup de soleil.", de: "Es ist warm, und die Sonne scheint viel." }
+    - { fr: "Mon anniversaire est en juillet.", de: "Ich habe im Juli Geburtstag." }
+    - { fr: "Tous les jours, je sors avec mes copines.", de: "Ich gehe jeden Tag mit meinen Freundinnen raus." }
+
+reading:
+  title: "La nuit au château"
+  words:
+    - { id: le-brouillard, fr: "le brouillard", de: "der Nebel" }
+    - { id: la-tempete, fr: "la tempête", de: "der Sturm" }
+    - { id: le-fantome, fr: "le fantôme", de: "das Gespenst" }
+    - { id: le-bruit, fr: "le bruit", de: "das Geräusch, der Lärm" }
+    - { id: la-porte, fr: "la porte", de: "die Tür" }
+    - { id: la-bougie, fr: "la bougie", de: "die Kerze" }
+    - { id: trembler, fr: "trembler", de: "zittern" }
+    - { id: le-mur, fr: "le mur", de: "die Mauer, die Wand" }
+    - { id: le-roi, fr: "le roi", de: "der König" }
+    - { id: blanc, fr: "blanc", de: "weiß" }
+  lines:
+    - { fr: "En novembre, la classe visite le château de Chillon.", de: "Im November besichtigt die Klasse das Schloss Chillon." }
+    - { fr: "Il y a du brouillard sur le lac, et une tempête arrive.", de: "Auf dem See liegt Nebel, und ein Sturm kommt." }
+    - { fr: "Madame Laurent lit l'histoire d'un vieux roi.", de: "Madame Laurent liest die Geschichte von einem alten König vor." }
+    - { fr: "Puis, il y a un bruit derrière la porte.", de: "Dann ist hinter der Tür ein Geräusch." }
+    - { fr: "Léa prend une bougie. Sa main tremble.", de: "Léa nimmt eine Kerze. Ihre Hand zittert." }
+    - { fr: "Elle voit un grand fantôme blanc sur le mur !", de: "Sie sieht ein großes weißes Gespenst an der Wand!" }
+    - { fr: "Au secours ! Je suis dans le rideau !", de: "Hilfe! Ich stecke im Vorhang!", voice: malik }
+    - { fr: "Le fantôme s'appelle Malik.", de: "Das Gespenst heißt Malik." }
+  questions:
+    - q: "Wie ist das Wetter?"
+      options: [ "Neblig und stürmisch", "Sonnig und warm", "Es schneit." ]
+    - q: "Was nimmt Léa in die Hand?"
+      options: [ "Eine Kerze", "Eine Lampe", "Ein Buch" ]
+    - q: "Wer ist das Gespenst?"
+      options: [ "Malik in einem Vorhang", "Madame Laurent", "Ein alter König" ]
+
+literal:
+  dialog:
+    - "Guten-Tag! Ich bin im Gange zu vorbereiten unsere Reise. Welches Wetter macht-es bei euch?"
+    - "Es regnet und es dort hat welchen Wind."
+    - "Oh da da! Morgen, es wird machen schön. Ihr habt einen Mantel?"
+    - "Ja, und ich-habe auch eine Mütze."
+    - "Sehr gut. Wir fahren-los um acht Uhr."
+    - "Malik schläft noch um acht Uhr!"
+    - "Noch? Jeden Tag, das-ist die gleiche Geschichte!"
+    - "Ja, er ist in Verspätung alle die Tage."
+    - "Also, für Malik, wir fahren-los um sieben Uhr und halbe!"
+  story:
+    - "Heute, das-ist der zehn Juni, und das-ist der-Geburtstag von Malik."
+    - "Es macht schön und alle seine Freunde sind am Rand vom See."
+    - "Seht-an, ich-habe einen Kuchen mit dreizehn Erdbeeren!"
+    - "Aber der Himmel ist schwarz, und es dort hat welchen Wind."
+    - "Schnell! Ein Gewitter kommt-an!"
+    - "Die Kinder rennen mit dem Kuchen unter einem großen Regenschirm."
+    - "Jetzt, sie sind alle in dem Auto von Frau Laurent."
+    - "Das-ist mein bester Geburtstag! Aber wer ist gesetzt auf den Kuchen?"
+  listening:
+    - "Guten-Tag! Hier-ist das Wetter für diesen Samstag achtzehn April."
+    - "Diesen Morgen, es dort hat welche Sonne, aber es macht kalt."
+    - "In Genf, es macht sechs Grad."
+    - "Diesen Nachmittag, der Wind kommt-an auf dem See."
+    - "Nicht gehen-Sie-raus (nicht) in Boot heute!"
+    - "Diesen Abend, es wird regnen ganze die Nacht."
+    - "Morgen, es wird schneien in Gebirge. Guten Tagesverlauf!"
+  reading:
+    - "In November, die Klasse besichtigt das Schloss von Chillon."
+    - "Es dort hat welchen Nebel auf dem See, und ein Sturm kommt-an."
+    - "Frau Laurent liest die-Geschichte von-einem alten König."
+    - "Dann, es dort hat ein Geräusch hinter der Tür."
+    - "Léa nimmt eine Kerze. Ihre Hand zittert."
+    - "Sie sieht ein großes Gespenst weiß auf der Wand!"
+    - "Zu-der Hilfe! Ich bin in dem Vorhang!"
+    - "Das Gespenst sich-nennt Malik."

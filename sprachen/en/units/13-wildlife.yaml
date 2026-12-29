@@ -1,0 +1,304 @@
+id: wildlife
+title: "Tiere und Natur"
+subtitle: "Beschreiben, was gemacht wird, und über Natur sprechen"
+stage: 4
+picture:
+  en: "Uluru"
+  de: "Der Uluru im roten Zentrum Australiens"
+  about: "Der Uluru ist ein einziger Felsen, 348 Meter hoch, und der größte Teil liegt unter der Erde. Für die Anangu, die hier seit sehr langer Zeit leben, ist er heilig. Seit 2019 darf deshalb niemand mehr hinaufklettern."
+lessons:
+  - rule:
+      id: passive-present
+      title: "Es wird gemacht: is made"
+      text:
+        - "Manchmal ist wichtig, was passiert, und nicht, wer es tut. Dann nimmst du *am, are, is* und die dritte Form: *Koalas are protected.*"
+        - "Das deutsche „werden“ heißt hier *be*. Wer es tut, nennst du mit *by*: *by the farmer*."
+      examples:
+        - { en: "English is spoken here.", de: "Hier wird Englisch gesprochen." }
+        - { en: "The animals are fed at six.", de: "Die Tiere werden um sechs gefüttert." }
+        - { en: "Is it made of wood?", de: "Ist es aus Holz gemacht?" }
+        - { en: "It isn't used any more.", de: "Es wird nicht mehr benutzt." }
+      note: "*Become* heißt „werden“ im Sinn von „sich verändern“: *He became a teacher.* Hier passt es nie."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Wer hier etwas tut, steht nicht im Satz. Woraus besteht das Verb?"
+      options: [ "Aus „is“ oder „are“ und der dritten Form", "Aus „has“ und der dritten Form", "Aus „is“ und einem Verb mit „-ing“" ]
+    words:
+      - { id: kangaroo, en: "kangaroo", de: "Känguru" }
+      - { id: to-call, en: "to call", de: "nennen, rufen" }
+      - { id: to-protect, en: "to protect", de: "schützen" }
+      - { id: to-speak, en: "to speak", de: "sprechen" }
+      - { id: insect, en: "insect", de: "Insekt" }
+    sentences:
+      - { id: s01, en: "These animals are protected.", de: "Diese Tiere werden geschützt.", alt: [ "These animals are being protected." ], gap: [ "protected", "protect", "protecting" ], why: "Nach *are* steht hier die dritte Form.", rule: passive-present }
+      - { id: s02, en: "What is this called in English?", de: "Wie heißt das auf Englisch?", alt: [ "What's that called in English?", "What is it called in English?", "What do you call this in English?" ], gap: [ "called", "call", "calling" ], why: "„Wird genannt“ heißt *is called*.", rule: passive-present }
+      - { id: s03, en: "English is spoken in Australia.", de: "In Australien wird Englisch gesprochen.", alt: [ "In Australia English is spoken.", "They speak English in Australia.", "People speak English in Australia." ], gap: [ "spoken", "spoke", "speaking" ], why: "Die dritte Form von *speak* heißt *spoken*.", rule: passive-present }
+      - { id: s04, en: "The insects are eaten by birds.", de: "Die Insekten werden von Vögeln gefressen.", alt: [ "The insects get eaten by birds.", "Birds eat the insects." ], gap: [ "by", "from", "of" ], why: "Wer es tut, steht mit *by*.", rule: passive-present }
+      - { id: s05, en: "Are the kangaroos fed every day?", de: "Werden die Kängurus jeden Tag gefüttert?", alt: [ "Do the kangaroos get fed every day?" ], gap: [ "fed", "feed", "feeding" ], why: "Nach *are* steht die dritte Form: *feed, fed, fed*.", rule: passive-present }
+      - { id: s06, en: "A kangaroo can be bigger than a man.", de: "Ein Känguru kann größer sein als ein Mann.", alt: [ "A kangaroo can be taller than a man.", "Kangaroos can be bigger than a man." ], gap: [ "be", "is", "being" ], why: "Nach *can* steht die Grundform, hier *be*.", rule: can-must }
+  - rule:
+      id: passive-past
+      title: "Es wurde gemacht: was made"
+      text:
+        - "Für früher änderst du nur *be*: Aus *is found* wird *was found*, aus *are found* wird *were found*."
+        - "Fragen und „nicht“ gehen wie sonst mit *was* und *were*: *Was it found? It wasn't found.*"
+      examples:
+        - { en: "The rock was discovered by a farmer.", de: "Der Felsen wurde von einem Bauern entdeckt." }
+        - { en: "When was it built?", de: "Wann wurde es gebaut?" }
+        - { en: "They were not invited.", de: "Sie wurden nicht eingeladen." }
+      note: "„Ich bin geboren“ heißt immer *I was born*, nie *I am born*."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Beide Sätze sagen, was früher mit etwas gemacht wurde. Woran siehst du, dass es vorbei ist?"
+      options: [ "An „was“ und „were“", "An der dritten Form", "An „by“" ]
+    words:
+      - { id: to-save, en: "to save", de: "retten" }
+      - { id: to-discover, en: "to discover", de: "entdecken" }
+      - { id: to-destroy, en: "to destroy", de: "zerstören" }
+      - { id: century, en: "century", de: "Jahrhundert" }
+      - { id: painting, en: "painting", de: "Gemälde, Malerei" }
+    sentences:
+      - { id: s07, en: "The cave was discovered by a farmer.", de: "Die Höhle wurde von einem Bauern entdeckt.", alt: [ "The cave was found by a farmer.", "A farmer discovered the cave." ], gap: [ "was", "has", "did" ], why: "Vor der dritten Form steht hier *was*.", rule: passive-past }
+      - { id: s08, en: "The paintings were made a long time ago.", de: "Die Malereien wurden vor langer Zeit gemacht.", alt: [ "The paintings were done a long time ago.", "The paintings were made long ago.", "A long time ago the paintings were made." ], gap: [ "were", "was", "have" ], why: "*The paintings* sind mehrere, also *were*.", rule: passive-past }
+      - { id: s09, en: "Two hundred koalas were saved.", de: "Zweihundert Koalas wurden gerettet.", alt: [ "Two hundred koalas were rescued." ], gap: [ "saved", "save", "saving" ], why: "Nach *were* steht hier die dritte Form.", rule: passive-past }
+      - { id: s10, en: "When was this bridge built?", de: "Wann wurde diese Brücke gebaut?", alt: [ "When was this bridge constructed?" ], gap: [ "was", "did", "has" ], why: "Es geht darum, was gemacht wurde, also *was* und die dritte Form.", rule: passive-past }
+      - { id: s11, en: "The forest was destroyed by a fire.", de: "Der Wald wurde von einem Feuer zerstört.", alt: [ "The forest was destroyed by fire.", "A fire destroyed the forest." ], gap: [ "by", "from", "with" ], why: "Der Verursacher steht mit *by*.", rule: passive-past }
+      - { id: s12, en: "My grandma was born in the last century.", de: "Meine Oma wurde im letzten Jahrhundert geboren.", alt: [ "My grandma was born last century.", "My grandmother was born in the last century." ], gap: [ "was", "is", "has" ], why: "„Geboren sein“ heißt immer *was born*.", rule: passive-past }
+  - rule:
+      id: the-or-nothing
+      title: "Mit oder ohne the"
+      text:
+        - "Redest du über etwas im Allgemeinen, lässt du *the* weg: *I like animals. Life is short.* Im Deutschen steht oft „die“ oder „das“."
+        - "Meinst du etwas Bestimmtes, sagst du *the*: *The animals in this park are wild.*"
+      examples:
+        - { en: "Nature is beautiful.", de: "Die Natur ist schön." }
+        - { en: "Snakes are shy.", de: "Schlangen sind scheu." }
+        - { en: "The snake in my shoe is not shy.", de: "Die Schlange in meinem Schuh ist nicht scheu." }
+        - { en: "We go to school by bus.", de: "Wir fahren mit dem Bus zur Schule." }
+      note: "Bei Dingen, die es nur einmal gibt, steht *the*: *the sun, the moon, the sky*. Bei den meisten Ländern steht nichts, aber es heißt *the USA*."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Einmal steht „the“ vor den Krokodilen, einmal nicht. Woran liegt das?"
+      options: [ "Einmal geht es um alle, einmal um ganz bestimmte.", "Einmal sind es mehr als im anderen Satz.", "„The“ steht nur am Satzanfang." ]
+    words:
+      - { id: nature, en: "nature", de: "Natur" }
+      - { id: crocodile, en: "crocodile", de: "Krokodil" }
+      - { id: spider, en: "spider", de: "Spinne" }
+      - { id: moon, en: "moon", de: "Mond" }
+      - { id: sun, en: "sun", de: "Sonne" }
+    sentences:
+      - { id: s13, en: "Crocodiles are dangerous.", de: "Krokodile sind gefährlich." }
+      - { id: s14, en: "The crocodiles in this river are asleep.", de: "Die Krokodile in diesem Fluss schlafen.", alt: [ "The crocodiles in this river are sleeping." ], gap: [ "The", "A", "Every" ], why: "Es sind ganz bestimmte Krokodile, also *the*.", rule: the-or-nothing }
+      - { id: s15, en: "We must protect nature.", de: "Wir müssen die Natur schützen.", alt: [ "We have to protect nature.", "We've got to protect nature.", "We need to protect nature." ] }
+      - { id: s16, en: "The moon is brighter than the stars.", de: "Der Mond ist heller als die Sterne.", gap: [ "brighter", "bright", "brightest" ], why: "Beim Vergleichen kommt -er dazu.", rule: comparative }
+      - { id: s17, en: "She isn't afraid of spiders.", de: "Sie hat keine Angst vor Spinnen.", alt: [ "She's not scared of spiders.", "She isn't scared of spiders.", "She doesn't fear spiders." ], gap: [ "of", "for", "before" ], why: "„Angst vor“ heißt *afraid of*. Ohne *the*, denn es geht um alle Spinnen.", rule: the-or-nothing }
+      - { id: s18, en: "The sun rises at six o'clock.", de: "Die Sonne geht um sechs Uhr auf.", alt: [ "The sun comes up at six o'clock.", "The sun rises at six." ], gap: [ "rises", "rise", "rising" ], why: "*The sun* ist ein *it*, also mit -s.", rule: simple-present }
+  - rule:
+      id: whose-where
+      title: "Dessen, deren, wo: whose, where"
+      text:
+        - "*Whose* verbindet einen Menschen oder ein Tier mit dem, was dazugehört: *a man whose dog can sing*, ein Mann, dessen Hund singen kann."
+        - "Bei Orten nimmst du *where*: *the place where I live*."
+      examples:
+        - { en: "a girl whose brother is famous", de: "ein Mädchen, dessen Bruder berühmt ist" }
+        - { en: "the town where we met", de: "die Stadt, in der wir uns getroffen haben" }
+        - { en: "Whose bag is this?", de: "Wessen Tasche ist das?" }
+      note: "*Whose* und *who's* klingen gleich. *Who's* ist kurz für *who is* oder *who has*."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Einmal geht es um etwas, das jemandem gehört, einmal um einen Ort. Welches Wort passt wozu?"
+      options: [ "„Whose“ zum Gehören, „where“ zum Ort", "„Where“ zum Gehören, „whose“ zum Ort", "Beide passen immer" ]
+    words:
+      - { id: whose, en: "whose", de: "wessen, dessen, deren" }
+      - { id: place, en: "place", de: "Ort" }
+      - { id: owner, en: "owner", de: "Besitzer, Besitzerin" }
+      - { id: to-grow-up, en: "to grow up", de: "aufwachsen" }
+      - { id: tail, en: "tail", de: "Schwanz" }
+    sentences:
+      - { id: s19, en: "We met a farmer whose dog can swim.", de: "Wir haben einen Bauern getroffen, dessen Hund schwimmen kann.", alt: [ "We've met a farmer whose dog can swim." ], gap: [ "whose", "who", "which" ], why: "Der Hund gehört dem Bauern, also *whose*.", rule: whose-where }
+      - { id: s20, en: "This is the place where I grew up.", de: "Das ist der Ort, an dem ich aufgewachsen bin.", alt: [ "This is the place that I grew up in.", "That's the place where I grew up.", "This is where I grew up.", "This is the place I grew up in.", "It's the place where I grew up." ], gap: [ "where", "which", "whose" ], why: "Es geht um einen Ort, also *where*.", rule: whose-where }
+      - { id: s21, en: "Whose hat is this?", de: "Wessen Hut ist das?", alt: [ "Whose hat is that?", "Whose is this hat?", "Who does this hat belong to?" ], gap: [ "Whose", "Who", "Which" ], why: "„Wessen“ heißt *whose*.", rule: whose-where }
+      - { id: s22, en: "I saw an animal whose tail was longer than its body.", de: "Ich habe ein Tier gesehen, dessen Schwanz länger war als sein Körper.", alt: [ "I've seen an animal whose tail was longer than its body." ], gap: [ "whose", "where", "which" ], why: "Der Schwanz gehört zum Tier, also *whose*.", rule: whose-where }
+      - { id: s23, en: "The owner of the shop is very friendly.", de: "Die Besitzerin des Ladens ist sehr freundlich.", alt: [ "The shop owner is very friendly.", "The shop's owner is very friendly.", "The owner of the shop is really friendly.", "The owner of the shop is very nice." ] }
+      - { id: s24, en: "The park where we camped was very quiet.", de: "Der Park, in dem wir gezeltet haben, war sehr ruhig.", alt: [ "The park that we camped in was very quiet.", "The park in which we camped was very quiet.", "The park we camped in was very quiet." ], gap: [ "where", "who", "whose" ], why: "Es geht um einen Ort, also *where*.", rule: whose-where }
+  - rule:
+      id: each-every-all
+      title: "Jeder, alle, ganz"
+      text:
+        - "*Every* und *each* heißen beide „jeder“ und stehen mit der Einzahl: *every bird*. *Each* betont den einzelnen."
+        - "*All* heißt „alle“ und steht mit der Mehrzahl: *all birds*. „Der ganze“ heißt *the whole*."
+      examples:
+        - { en: "every day", de: "jeden Tag" }
+        - { en: "each of us", de: "jeder von uns" }
+        - { en: "all the animals", de: "alle Tiere" }
+        - { en: "the whole night", de: "die ganze Nacht" }
+      note: "*Every day* heißt „jeden Tag“, *all day* „den ganzen Tag“."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Einmal steht „bird“, einmal „birds“. Was steuert das?"
+      options: [ "Nach „every“ steht die Einzahl, nach „all“ die Mehrzahl.", "Nach „all“ steht die Einzahl.", "Es hängt davon ab, wie groß die Vögel sind." ]
+    words:
+      - { id: each, en: "each", de: "jeder (einzelne)" }
+      - { id: every, en: "every", de: "jeder" }
+      - { id: all, en: "all", de: "alle" }
+      - { id: whole, en: "whole", de: "ganz" }
+      - { id: feather, en: "feather", de: "Feder" }
+    sentences:
+      - { id: s25, en: "Every bird has got its own song.", de: "Jeder Vogel hat sein eigenes Lied.", alt: [ "Every bird has its own song.", "Each bird has got its own song.", "Each bird has its own song." ], gap: [ "Every", "All", "Both" ], why: "Dahinter steht die Einzahl *bird*, also *every*.", rule: each-every-all }
+      - { id: s26, en: "All the birds are singing.", de: "Alle Vögel singen gerade.", alt: [ "All of the birds are singing.", "All birds are singing." ], gap: [ "All", "Every", "Each" ], why: "Dahinter steht die Mehrzahl, also *all*.", rule: each-every-all }
+      - { id: s27, en: "We were awake the whole night.", de: "Wir waren die ganze Nacht wach.", alt: [ "We were awake all night.", "We've been awake the whole night.", "We were awake all night long." ], gap: [ "whole", "all", "every" ], why: "Zwischen *the* und der Sache steht *whole*.", rule: each-every-all }
+      - { id: s28, en: "Each of us found a feather.", de: "Jeder von uns hat eine Feder gefunden.", alt: [ "Every one of us found a feather.", "Each of us has found a feather.", "We each found a feather." ], gap: [ "Each", "Every", "Whole" ], why: "Vor *of us* steht *each*.", rule: each-every-all }
+      - { id: s29, en: "The feathers are used for hats.", de: "Die Federn werden für Hüte benutzt.", alt: [ "The feathers are used to make hats." ], gap: [ "used", "use", "using" ], why: "Nach *are* steht hier die dritte Form.", rule: passive-present }
+      - { id: s30, en: "I've read the whole book.", de: "Ich habe das ganze Buch gelesen.", alt: [ "I read the whole book.", "I've read all of the book.", "I've read the entire book." ], gap: [ "whole", "all", "every" ], why: "Zwischen *the* und der Sache steht *whole*.", rule: each-every-all }
+
+dialog:
+  title: "Besuch beim Tierarzt"
+  setting: "In einer Tierklinik im Outback hilft Mr Khan heute beim Füttern. Du schaust vorbei."
+  partner: khan
+  turns:
+    - { en: "Shh! She's just gone to sleep.", de: "Psst! Sie ist gerade eingeschlafen." }
+    - options: [ "Oh, a little kangaroo! What is she called?", "Oh, a little kangaroo! What does she call?", "Oh, a little kangaroo! How is she calling?" ]
+      de: "Oh, ein kleines Känguru! Wie heißt sie?"
+      why: "„Wird genannt“ heißt *is called*."
+    - { en: "Matilda. She was found next to the road last week.", de: "Matilda. Sie wurde letzte Woche neben der Straße gefunden." }
+    - options: [ "Was she hurt?", "Did she was hurt?", "Has she hurts?" ]
+      de: "Wurde sie verletzt?"
+      why: "Es geht darum, was mit ihr geschah: *was* und die dritte Form."
+    - { en: "No, but she was cold. She is fed every three hours, day and night.", de: "Nein, aber ihr war kalt. Sie wird alle drei Stunden gefüttert, Tag und Nacht." }
+    - options: [ "Were you awake the whole night?", "Were you awake every night long?", "Were you awake the all night?" ]
+      de: "Waren Sie die ganze Nacht wach?"
+      why: "„Die ganze Nacht“ heißt *the whole night*."
+    - { en: "Yes, and now I feel like an old koala.", de: "Ja, und jetzt fühle ich mich wie ein alter Koala." }
+    - options: [ "Whose bag is this? It's moving!", "Who's bag is this? It's moving!", "Whom bag is this? It's moving!" ]
+      de: "Wessen Tasche ist das? Sie bewegt sich!"
+      why: "„Wessen“ heißt *whose*. *Who's* steht für *who is*."
+    - { en: "Mine! She sleeps in it because it's warm and dark.", de: "Meine! Sie schläft darin, weil es warm und dunkel ist." }
+    - options: [ "And where are your books?", "And whose are your books?", "And where your books are?" ]
+      de: "Und wo sind Ihre Bücher?"
+      why: "Nach einem Ort fragst du mit *where*."
+    - { en: "She ate them. Every page. I've never had such a good pupil!", de: "Sie hat sie gefressen. Jede Seite. Ich hatte noch nie so eine gute Schülerin!" }
+
+story:
+  title: "The bird who loved blue"
+  lines:
+    - { en: "In Australia there is a bird which is called a bowerbird.", de: "In Australien gibt es einen Vogel, der Laubenvogel heißt." }
+    - { en: "He builds a small house and collects blue things for it.", de: "Er baut ein kleines Haus und sammelt dafür blaue Dinge." }
+    - { en: "One morning my blue pen was gone.", de: "Eines Morgens war mein blauer Stift weg." }
+    - { en: "Then Ben's blue toothbrush was stolen.", de: "Dann wurde Bens blaue Zahnbürste gestohlen." }
+    - { en: "Whose idea was this? Give it back!", de: "Wessen Idee war das? Gib sie zurück!", voice: ben }
+    - { en: "We searched the whole camp, but nothing was found.", de: "Wir durchsuchten das ganze Lager, aber nichts wurde gefunden." }
+    - { en: "Behind the kitchen we saw a bird whose house was full of blue things.", de: "Hinter der Küche sahen wir einen Vogel, dessen Haus voller blauer Dinge war." }
+    - { en: "He looked at us and danced.", de: "Er schaute uns an und tanzte." }
+    - { en: "A female bird was watching him, so we didn't take anything.", de: "Eine Vogeldame schaute ihm zu, also nahmen wir nichts mit." }
+    - { en: "Now Ben has got a red toothbrush.", de: "Jetzt hat Ben eine rote Zahnbürste." }
+  questions:
+    - { q: "Was sammelt der Vogel?", options: [ "Blaue Dinge", "Zahnbürsten", "Federn" ] }
+    - { q: "Was wurde Ben gestohlen?", options: [ "Seine Zahnbürste", "Sein Stift", "Sein Hut" ] }
+    - { q: "Warum nahmen sie nichts zurück?", options: [ "Der Vogel wollte gerade eine Vogeldame beeindrucken.", "Sie hatten Angst vor ihm.", "Das Haus war leer." ] }
+
+listening:
+  title: "Führung am Uluru"
+  setting: "Ihr steht am Uluru. Eine Führerin erzählt etwas über den Felsen."
+  lines:
+    - { en: "Good morning! The rock which you can see is called Uluru.", de: "Guten Morgen! Der Felsen, den ihr sehen könnt, heißt Uluru.", voice: ruby }
+    - { en: "It belongs to the Anangu, whose families have lived here for thousands of years.", de: "Er gehört den Anangu, deren Familien seit Tausenden von Jahren hier leben.", voice: ruby }
+    - { en: "There are caves where you can see very old paintings.", de: "Es gibt Höhlen, in denen man sehr alte Malereien sehen kann.", voice: ruby }
+    - { en: "Climbing was banned in 2019.", de: "Das Klettern wurde 2019 verboten.", voice: ruby }
+    - { en: "Please don't touch the paintings, because they are easily destroyed.", de: "Bitte fasst die Malereien nicht an, denn sie werden leicht zerstört.", voice: ruby }
+    - { en: "The whole walk is ten kilometres, and there isn't much shade.", de: "Der ganze Weg ist zehn Kilometer lang, und es gibt nicht viel Schatten.", voice: ruby }
+    - { en: "Each of you needs a hat and two bottles of water.", de: "Jeder von euch braucht einen Hut und zwei Flaschen Wasser.", voice: ruby }
+  gist: { q: "Worum geht es?", options: [ "Um einen berühmten Felsen und die Regeln dort", "Um eine Tierklinik", "Um einen Kletterkurs" ] }
+  details:
+    - { q: "Wem gehört der Uluru?", options: [ "Den Anangu", "Einem Bauern", "Einem Museum" ] }
+    - { q: "Was ist seit 2019 verboten?", options: [ "Hinaufzuklettern", "Zu fotografieren", "Zu wandern" ] }
+    - { q: "Was braucht jeder?", options: [ "Einen Hut und zwei Flaschen Wasser", "Eine Karte und ein Seil", "Eine Lampe" ] }
+  points:
+    - "Der Felsen gehört den Anangu, die dort seit Tausenden von Jahren leben."
+    - "In den Höhlen gibt es sehr alte Malereien."
+    - "Klettern ist seit 2019 nicht mehr erlaubt."
+    - "Der Weg ist zehn Kilometer lang und hat wenig Schatten."
+    - "Jeder braucht einen Hut und zwei Flaschen Wasser."
+
+tell:
+  title: "Ein Tier, das ich mag"
+  task: "Beschreib ein Tier und erzähl, wo es lebt und was es besonders macht."
+  voice: rose
+  cues:
+    - { de: "Welches Tier ist es?", en: "It's an animal which …" }
+    - { de: "Wo lebt es, was frisst es?", en: "It lives in places where …" }
+    - { de: "Wird es geschützt?", en: "It is protected by …" }
+  lines:
+    - { en: "My favourite animal is the koala. It lives in places where there are a lot of trees.", de: "Mein Lieblingstier ist der Koala. Er lebt an Orten, wo es viele Bäume gibt." }
+    - { en: "Koalas sleep nearly the whole day, and each of them eats only one kind of leaf.", de: "Koalas schlafen fast den ganzen Tag, und jeder frisst nur eine Art von Blättern." }
+    - { en: "Many forests were destroyed by fire, but today koalas are protected.", de: "Viele Wälder wurden durch Feuer zerstört, aber heute werden Koalas geschützt." }
+
+reading:
+  title: "Matilda goes home"
+  words:
+    - { id: pouch, en: "pouch", de: "Beutel" }
+    - { id: vet, en: "vet", de: "Tierarzt, Tierärztin" }
+    - { id: to-weigh, en: "to weigh", de: "wiegen" }
+    - { id: to-release, en: "to release", de: "freilassen" }
+    - { id: bush, en: "bush", de: "Busch, Buschland" }
+    - { id: to-jump, en: "to jump", de: "springen" }
+    - { id: injured, en: "injured", de: "verletzt" }
+    - { id: orphan, en: "orphan", de: "Waise" }
+    - { id: scales, en: "scales", de: "Waage" }
+    - { id: to-whistle, en: "to whistle", de: "pfeifen" }
+  lines:
+    - { en: "Matilda was an orphan. Her mother was hit by a lorry.", de: "Matilda war eine Waise. Ihre Mutter wurde von einem Lastwagen angefahren." }
+    - { en: "The baby was found in the pouch. She was cold, but she wasn't injured.", de: "Das Baby wurde im Beutel gefunden. Es fror, aber es war nicht verletzt." }
+    - { en: "Every morning she was put on the scales by the vet.", de: "Jeden Morgen wurde sie von der Tierärztin auf die Waage gesetzt." }
+    - { en: "When she weighed five kilos, she jumped over the kitchen table.", de: "Als sie fünf Kilo wog, sprang sie über den Küchentisch." }
+    - { en: "She's ready. We're going to release her on Friday.", de: "Sie ist so weit. Am Freitag lassen wir sie frei.", voice: rose }
+    - { en: "We drove to a place in the bush where other kangaroos live.", de: "Wir fuhren zu einem Ort im Busch, wo andere Kängurus leben." }
+    - { en: "Matilda looked at the trees, and then she looked at us.", de: "Matilda sah die Bäume an, und dann sah sie uns an." }
+    - { en: "Mr Khan whistled, and she was gone.", de: "Herr Khan pfiff, und weg war sie." }
+    - { en: "All of us cried a little, but Mr Khan used the whole box of tissues.", de: "Wir weinten alle ein bisschen, aber Herr Khan brauchte die ganze Schachtel Taschentücher." }
+  questions:
+    - { q: "Wo wurde Matilda gefunden?", options: [ "Im Beutel ihrer Mutter", "Unter einem Tisch", "In einer Schule" ] }
+    - { q: "Woran merkten sie, dass Matilda so weit war?", options: [ "Sie sprang über den Küchentisch.", "Sie lief weg.", "Sie pfiff." ] }
+    - { q: "Wohin wurde sie gebracht?", options: [ "In den Busch zu anderen Kängurus", "In einen Zoo", "Auf eine Farm" ] }
+
+literal:
+  dialog:
+    - "Psst! Sie-ist gerade gegangen zu Schlaf."
+    - "Oh, ein kleines Känguru! Wie ist sie genannt?"
+    - "Matilda. Sie wurde gefunden nächst zu der Straße letzte Woche."
+    - "Wurde sie verletzt?"
+    - "Nein, aber sie war kalt. Sie wird gefüttert jede drei Stunden, Tag und Nacht."
+    - "Waren Sie wach die ganze Nacht?"
+    - "Ja, und jetzt ich fühle wie ein alter Koala."
+    - "Wessen Tasche ist dies? Sie-ist bewegend!"
+    - "Meine! Sie schläft in ihr weil es-ist warm und dunkel."
+    - "Und wo sind Ihre Bücher?"
+    - "Sie fraß sie. Jede Seite. Ich-habe nie gehabt so eine gute Schülerin!"
+  story:
+    - "In Australien dort ist ein Vogel der ist genannt ein Laubenvogel."
+    - "Er baut ein kleines Haus und sammelt blaue Dinge für es."
+    - "Einen Morgen mein blauer Stift war weg."
+    - "Dann Bens blaue Zahnbürste wurde gestohlen."
+    - "Wessen Idee war dies? Gib sie zurück!"
+    - "Wir durchsuchten das ganze Lager, aber nichts wurde gefunden."
+    - "Hinter der Küche wir sahen einen Vogel dessen Haus war voll von blauen Dingen."
+    - "Er schaute auf uns und tanzte."
+    - "Ein weiblicher Vogel war zuschauend ihm, also wir taten-nicht nehmen etwas."
+    - "Jetzt Ben hat bekommen eine rote Zahnbürste."
+  listening:
+    - "Guten Morgen! Der Felsen den ihr könnt sehen ist genannt Uluru."
+    - "Er gehört zu den Anangu, deren Familien haben gelebt hier für Tausende von Jahren."
+    - "Dort sind Höhlen wo du kannst sehen sehr alte Malereien."
+    - "Klettern wurde verboten in 2019."
+    - "Bitte tut-nicht anfassen die Malereien, weil sie sind leicht zerstört."
+    - "Der ganze Weg ist zehn Kilometer, und dort ist-nicht viel Schatten."
+    - "Jeder von euch braucht einen Hut und zwei Flaschen von Wasser."
+  reading:
+    - "Matilda war eine Waise. Ihre Mutter wurde getroffen von einem Lastwagen."
+    - "Das Baby wurde gefunden in dem Beutel. Sie war kalt, aber sie war-nicht verletzt."
+    - "Jeden Morgen sie wurde gesetzt auf die Waage von der Tierärztin."
+    - "Als sie wog fünf Kilos, sie sprang über den Küchen Tisch."
+    - "Sie-ist bereit. Wir-sind gehend zu freilassen sie an Freitag."
+    - "Wir fuhren zu einem Ort in dem Busch wo andere Kängurus leben."
+    - "Matilda schaute auf die Bäume, und dann sie schaute auf uns."
+    - "Herr Khan pfiff, und sie war weg."
+    - "Alle von uns weinten ein wenig, aber Herr Khan benutzte die ganze Schachtel von Taschentüchern."

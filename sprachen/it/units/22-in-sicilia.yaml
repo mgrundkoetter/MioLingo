@@ -1,0 +1,373 @@
+id: in-sicilia
+title: "In Sizilien"
+subtitle: "Eine Reise planen, Wünsche äußern und die Natur schützen"
+stage: 3
+schoolOnly: true
+picture:
+  it: "Le saline di Trapani"
+  de: "Die Salinen von Trapani"
+  about: "Zwischen Trapani und Marsala gewinnt man Salz aus Meerwasser, nur mit Sonne und Wind. Die Windmühlen pumpten früher das Wasser und mahlten das Salz. Die weißen Salzhaufen deckt man mit Dachziegeln ab, und im flachen Wasser rasten Flamingos."
+lessons:
+  - rule:
+      id: congiuntivo
+      title: "Ich hoffe, dass: spero che"
+      text:
+        - "Nach *spero che, voglio che* und *penso che* steht der Congiuntivo. Dabei tauschen die Endungen: Verben auf -are bekommen -i, alle anderen -a."
+        - "Ich, du und er sind gleich: *che io parli, che tu parli, che lui parli*. Dann folgen *parliamo, parliate, parlino*."
+      examples:
+        - { it: "Spero che il treno arrivi presto.", de: "Ich hoffe, dass der Zug bald kommt." }
+        - { it: "Voglio che tu prenda il traghetto.", de: "Ich will, dass du die Fähre nimmst." }
+        - { it: "Penso che capiscano tutto.", de: "Ich denke, dass sie alles verstehen." }
+      note: "Geht es in beiden Teilen um dieselbe Person, bleibt es bei *di*: *Spero di arrivare presto.*"
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Die Verben heißen „partire“ und „vedere“. Welche Endung haben sie hier?"
+      options:
+        - "-a"
+        - "-e"
+        - "-i"
+    words:
+      - { id: il-vulcano, it: "il vulcano", de: "der Vulkan" }
+      - { id: la-costa, it: "la costa", de: "die Küste" }
+      - { id: il-soggiorno, it: "il soggiorno", de: "der Aufenthalt" }
+      - { id: il-turista, it: "il turista", de: "der Tourist" }
+      - { id: lescursione, it: "l'escursione", de: "die Wanderung, der Ausflug" }
+    sentences:
+      - { id: s01, it: "Spero che il traghetto parta presto.", de: "Ich hoffe, dass die Fähre bald abfährt.", gap: [ "parta", "parte", "parto" ], why: "Nach *spero che* wird *parte* zu *parta*.", rule: congiuntivo }
+      - { id: s02, it: "Voglio che tu veda il vulcano.", de: "Ich will, dass du den Vulkan siehst.", gap: [ "veda", "vedi", "vede" ], why: "Nach *voglio che* wird *vedi* zu *veda*.", rule: congiuntivo }
+      - { id: s03, it: "Penso che molti turisti arrivino in agosto.", de: "Ich denke, dass viele Touristen im August kommen.", alt: [ "Penso che molti turisti arrivino ad agosto.", "Penso che in agosto arrivino molti turisti." ], gap: [ "arrivino", "arrivano", "arrivi" ], why: "Es sind viele, nach *penso che* also *arrivino*.", rule: congiuntivo }
+      - { id: s04, it: "Non credo che la guida parli tedesco.", de: "Ich glaube nicht, dass die Reiseführerin Deutsch spricht.", gap: [ "parli", "parla", "parlano" ], why: "Nach *credo che* wird *parla* zu *parli*.", rule: congiuntivo }
+      - { id: s05, it: "Abbiamo camminato lungo la costa.", de: "Wir sind die Küste entlanggelaufen." }
+      - { id: s06, it: "Il nostro soggiorno in Sicilia è stato bellissimo.", de: "Unser Aufenthalt in Sizilien war wunderschön." }
+  - rule:
+      id: congiuntivo-unregelmaessig
+      title: "Unregelmäßig: faccia, vada, venga"
+      text:
+        - "Viele Formen baust du aus der Ich-Form: *faccio, faccia* und *vengo, venga* und *vado, vada*. Genauso gehen *possa, dica, esca*."
+        - "Auch sie gelten für ich, du und er. Für „sie“ hängst du -no an: *facciano, vadano, possano*."
+      examples:
+        - { it: "Spero che faccia bel tempo.", de: "Ich hoffe, dass schönes Wetter ist." }
+        - { it: "Vuole che io vada con lui.", de: "Er will, dass ich mit ihm gehe." }
+        - { it: "Credo che possano venire.", de: "Ich glaube, dass sie kommen können." }
+      note: "Einige lernst du einzeln: *stia* (stare), *dia* (dare), *sappia* (sapere)."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Aus welcher Form sind „faccia“ und „venga“ gebaut?"
+      options:
+        - "Aus der Ich-Form: faccio, vengo"
+        - "Aus der Grundform: fare, venire"
+        - "Aus der Vergangenheit: fatto, venuto"
+    words:
+      - { id: la-grotta, it: "la grotta", de: "die Grotte" }
+      - { id: lo-scoglio, it: "lo scoglio", de: "der Felsen im Meer" }
+      - { id: la-tempesta, it: "la tempesta", de: "der Sturm" }
+      - { id: il-bagnino, it: "il bagnino", de: "der Bademeister" }
+      - { id: pericoloso, it: "pericoloso", de: "gefährlich" }
+    sentences:
+      - { id: s07, it: "Spero che domani faccia bel tempo.", de: "Ich hoffe, dass morgen schönes Wetter ist.", alt: [ "Spero che faccia bel tempo domani.", "Spero che domani sia bel tempo." ], gap: [ "faccia", "fa", "faccio" ], why: "Nach *spero che* wird *fa* zu *faccia*.", rule: congiuntivo-unregelmaessig }
+      - { id: s08, it: "Credo che la barca venga alle nove.", de: "Ich glaube, dass das Boot um neun kommt.", gap: [ "venga", "viene", "vengo" ], why: "Nach *credo che* wird *viene* zu *venga*.", rule: congiuntivo-unregelmaessig }
+      - { id: s09, it: "Il bagnino non vuole che andiate sugli scogli.", de: "Der Bademeister will nicht, dass ihr auf die Felsen geht.", gap: [ "andiate", "andate", "vadano" ], why: "Bei „ihr“ heißt es nach *vuole che* *andiate*.", rule: congiuntivo-unregelmaessig }
+      - { id: s10, it: "Penso che tu possa vedere la grotta.", de: "Ich denke, dass du die Grotte sehen kannst.", gap: [ "possa", "puoi", "posso" ], why: "Nach *penso che* wird *puoi* zu *possa*.", rule: congiuntivo-unregelmaessig }
+      - { id: s11, it: "È pericoloso nuotare durante la tempesta.", de: "Es ist gefährlich, während des Sturms zu schwimmen.", alt: [ "Nuotare durante la tempesta è pericoloso." ] }
+      - { id: s12, it: "Spero che Anna stia meglio.", de: "Ich hoffe, dass es Anna besser geht." }
+  - rule:
+      id: bisogna
+      title: "Man muss, man braucht: bisogna, occorre"
+      text:
+        - "„Man muss“ heißt *bisogna*. Es gibt nur diese eine Form, danach steht das Verb in der Grundform."
+        - "Vor einem Hauptwort nimmst du *occorre*, „man braucht“, bei mehreren Dingen *occorrono*. Das klingt etwas förmlich."
+      examples:
+        - { it: "Bisogna partire presto.", de: "Man muss früh losfahren." }
+        - { it: "Occorre un documento.", de: "Man braucht einen Ausweis." }
+        - { it: "Occorrono due ore.", de: "Man braucht zwei Stunden." }
+      note: "Nennst du eine Person, folgt *che* mit dem Congiuntivo: *Bisogna che tu parta.*"
+    discover:
+      sentences: [ s13, s15 ]
+      q: "Was steht nach „bisogna“?"
+      options:
+        - "Ein Verb in der Grundform"
+        - "Ein Hauptwort"
+        - "Ein Verb in der Ich-Form"
+    words:
+      - { id: proteggere, it: "proteggere", de: "schützen" }
+      - { id: toccare, it: "toccare", de: "berühren" }
+      - { id: la-riserva-naturale, it: "la riserva naturale", de: "das Naturschutzgebiet" }
+      - { id: il-permesso, it: "il permesso", de: "die Erlaubnis" }
+      - { id: sprecare, it: "sprecare", de: "verschwenden" }
+    sentences:
+      - { id: s13, it: "Bisogna proteggere il mare.", de: "Man muss das Meer schützen.", gap: [ "Bisogna", "Occorrono", "Bisogno" ], why: "„Man muss“ heißt *bisogna*.", rule: bisogna }
+      - { id: s14, it: "Per entrare nella riserva occorre un permesso.", de: "Um das Schutzgebiet zu betreten, braucht man eine Erlaubnis.", alt: [ "Occorre un permesso per entrare nella riserva." ], gap: [ "occorre", "occorrono", "bisogna" ], why: "Es ist eine Sache, also *occorre*. *Bisogna* steht vor Verben.", rule: bisogna }
+      - { id: s15, it: "Non bisogna toccare gli uccelli.", de: "Man darf die Vögel nicht berühren.", gap: [ "toccare", "tocca", "toccato" ], why: "Nach *bisogna* steht die Grundform.", rule: bisogna }
+      - { id: s16, it: "Per l'escursione occorrono tre ore.", de: "Für die Wanderung braucht man drei Stunden.", alt: [ "Occorrono tre ore per l'escursione.", "Per l'escursione ci vogliono tre ore." ], gap: [ "occorrono", "occorre", "bisogna" ], why: "*Ore* ist Mehrzahl, also *occorrono*.", rule: bisogna }
+      - { id: s17, it: "Non bisogna sprecare l'acqua.", de: "Man darf kein Wasser verschwenden." }
+      - { id: s18, it: "La riserva naturale è aperta tutto l'anno.", de: "Das Naturschutzgebiet ist das ganze Jahr geöffnet." }
+  - rule:
+      id: si-man
+      title: "Man: si mangia, si vedono"
+      text:
+        - "„Man“ heißt *si* und steht vor dem Verb: *Qui si vive bene.*"
+        - "Folgen mehrere Dinge, steht auch das Verb in der Mehrzahl: *Si vedono le isole*, „man sieht die Inseln“."
+      examples:
+        - { it: "Come si dice?", de: "Wie sagt man?" }
+        - { it: "In Sicilia si mangia bene.", de: "In Sizilien isst man gut." }
+        - { it: "Qui si vendono arance.", de: "Hier verkauft man Orangen." }
+      note: "Adjektive stehen nach *si è* in der Mehrzahl: *Quando si è stanchi, si dorme bene.*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Einmal steht „si mangia“, einmal „si vedono“. Woran liegt das?"
+      options:
+        - "Daran, ob eine Sache folgt oder mehrere"
+        - "Daran, wie viele Leute etwas tun"
+        - "Daran, wann es passiert"
+    words:
+      - { id: la-granita, it: "la granita", de: "das halbgefrorene Wassereis" }
+      - { id: la-mandorla, it: "la mandorla", de: "die Mandel" }
+      - { id: il-pescatore, it: "il pescatore", de: "der Fischer" }
+      - { id: larancino, it: "l'arancino", de: "die gefüllte Reiskugel" }
+      - { id: il-dialetto, it: "il dialetto", de: "der Dialekt" }
+    sentences:
+      - { id: s19, it: "In Sicilia si mangia la granita a colazione.", de: "In Sizilien isst man Granita zum Frühstück.", alt: [ "In Sicilia a colazione si mangia la granita.", "A colazione in Sicilia si mangia la granita." ], gap: [ "si", "ci", "se" ], why: "„Man“ heißt *si*.", rule: si-man }
+      - { id: s20, it: "Dalla spiaggia si vedono le isole.", de: "Vom Strand aus sieht man die Inseln.", alt: [ "Si vedono le isole dalla spiaggia." ], gap: [ "vedono", "vede", "vedere" ], why: "*Isole* ist Mehrzahl, also *vedono*.", rule: si-man }
+      - { id: s21, it: "Qui si comprano gli arancini più buoni.", de: "Hier kauft man die besten Arancini.", alt: [ "Qui si comprano i migliori arancini.", "Qui si comprano gli arancini migliori." ], gap: [ "comprano", "compra", "comprare" ], why: "*Arancini* ist Mehrzahl, also *comprano*.", rule: si-man }
+      - { id: s22, it: "In questo paese si parla ancora il dialetto.", de: "In diesem Dorf spricht man noch Dialekt.", alt: [ "Si parla ancora il dialetto in questo paese.", "In questo paese si parla ancora dialetto." ], gap: [ "parla", "parlano", "parlare" ], why: "Es ist ein Dialekt, also *parla*.", rule: si-man }
+      - { id: s23, it: "Come si dice mandorla in tedesco?", de: "Was heißt „mandorla“ auf Deutsch?", alt: [ "In tedesco come si dice mandorla?" ] }
+      - { id: s24, it: "Il pescatore vende il pesce al porto.", de: "Der Fischer verkauft den Fisch am Hafen.", alt: [ "Il pescatore vende pesce al porto." ] }
+  - rule:
+      id: qualche-alcuni
+      title: "Einige: qualche und alcuni"
+      text:
+        - "Beide heißen „einige“ oder „ein paar“. Nach *qualche* steht immer die Einzahl: *qualche giorno*, „ein paar Tage“."
+        - "*Alcuni* und *alcune* stehen mit der Mehrzahl: *alcuni giorni, alcune spiagge*."
+      examples:
+        - { it: "qualche volta", de: "manchmal" }
+        - { it: "alcune persone", de: "einige Leute" }
+        - { it: "nessun problema", de: "kein Problem" }
+      note: "„Kein einziger“ endet wie *un*: *nessun turista, nessuna barca*. Vor dem Verb steht dann *non*: *Non c'è nessuna barca.*"
+    discover:
+      sentences: [ s25 ]
+      q: "Es geht um mehrere Tage. Was steht trotzdem nach „qualche“?"
+      options:
+        - "Die Einzahl"
+        - "Die Mehrzahl"
+        - "Ein Verb"
+    words:
+      - { id: affollato, it: "affollato", de: "überfüllt" }
+      - { id: la-crociera, it: "la crociera", de: "die Kreuzfahrt" }
+      - { id: lostello, it: "l'ostello", de: "die Jugendherberge" }
+      - { id: qualcuno, it: "qualcuno", de: "jemand" }
+      - { id: vuoto, it: "vuoto", de: "leer" }
+    sentences:
+      - { id: s25, it: "Restiamo qui qualche giorno.", de: "Wir bleiben ein paar Tage hier.", alt: [ "Restiamo qui alcuni giorni.", "Restiamo qualche giorno qui.", "Restiamo qui per qualche giorno." ], gap: [ "qualche", "alcuni", "alcune" ], why: "*Giorno* ist Einzahl, also *qualche*.", rule: qualche-alcuni }
+      - { id: s26, it: "Alcune spiagge sono molto affollate.", de: "Einige Strände sind sehr überfüllt.", gap: [ "Alcune", "Qualche", "Alcuni" ], why: "*Spiagge* ist weiblich und Mehrzahl, also *alcune*.", rule: qualche-alcuni }
+      - { id: s27, it: "Alcuni turisti arrivano con una crociera.", de: "Einige Touristen kommen mit einer Kreuzfahrt.", gap: [ "Alcuni", "Qualche", "Alcune" ], why: "*Turisti* ist männlich und Mehrzahl, also *alcuni*.", rule: qualche-alcuni }
+      - { id: s28, it: "Non c'è nessuna camera libera.", de: "Es ist kein einziges Zimmer frei.", gap: [ "nessuna", "nessun", "alcune" ], why: "*Camera* ist weiblich, also *nessuna*.", rule: qualche-alcuni }
+      - { id: s29, it: "Qualcuno ha chiamato l'ostello.", de: "Jemand hat in der Jugendherberge angerufen.", alt: [ "Qualcuno ha telefonato all'ostello." ] }
+      - { id: s30, it: "A novembre le isole sono quasi vuote.", de: "Im November sind die Inseln fast leer.", alt: [ "In novembre le isole sono quasi vuote.", "Le isole sono quasi vuote a novembre." ] }
+
+dialog:
+  title: "Wohin auf Sizilien?"
+  setting: "Marco plant eine Reise nach Sizilien und fragt nach deinen Wünschen."
+  partner: marco
+  turns:
+    - it: "Allora, andiamo in Sicilia! Che cosa vuoi vedere?"
+      de: "Also, wir fahren nach Sizilien! Was willst du sehen?"
+    - options:
+        - "Prima di tutto il vulcano. Spero che si possa salire."
+        - "Prima di tutto il vulcano. Spero che si può salire."
+        - "Prima di tutto il vulcano. Spero che si possa salgo."
+      de: "Zuallererst den Vulkan. Ich hoffe, dass man hinaufkann."
+      why: "Nach *spero che* wird *può* zu *possa*."
+    - it: "Sì, ma bisogna andare con una guida."
+      de: "Ja, aber man muss mit einem Führer gehen."
+    - options:
+        - "Perché? È pericoloso?"
+        - "Perché? È vuoto?"
+        - "Perché? È un ostello?"
+      de: "Warum? Ist es gefährlich?"
+      why: "Einen Führer braucht man, wo es gefährlich ist."
+    - it: "Qualche volta. L'Etna è ancora attivo. E dove dormiamo?"
+      de: "Manchmal. Der Ätna ist noch aktiv. Und wo schlafen wir?"
+    - options:
+        - "In un ostello vicino al mare."
+        - "In un arancino vicino al mare."
+        - "In una tempesta vicino al mare."
+      de: "In einer Jugendherberge am Meer."
+      why: "Dort kann man übernachten."
+    - it: "D'accordo. Preferisci una spiaggia famosa o una tranquilla?"
+      de: "Einverstanden. Magst du lieber einen berühmten oder einen ruhigen Strand?"
+    - options:
+        - "Tranquilla. In agosto le altre sono troppo affollate."
+        - "Tranquilla. In agosto le altre sono troppo simpatiche."
+        - "Tranquilla. In agosto le altre sono troppo vuote."
+      de: "Einen ruhigen. Im August sind die anderen zu voll."
+      why: "*Affollato* heißt „überfüllt“."
+    - it: "Giusto. E andiamo in treno, così proteggiamo l'ambiente."
+      de: "Richtig. Und wir fahren mit dem Zug, so schützen wir die Umwelt."
+    - options:
+        - "In treno? Ma la Sicilia è un'isola!"
+        - "In treno? Ma la Sicilia è un dialetto!"
+        - "In treno? Ma la Sicilia è un treno!"
+      de: "Mit dem Zug? Aber Sizilien ist eine Insel!"
+      why: "Du wunderst dich, weil Wasser dazwischenliegt."
+    - it: "Sì, e si va in traghetto: il treno sale a bordo!"
+      de: "Ja, und man nimmt die Fähre: Der Zug fährt mit an Bord!"
+
+story:
+  title: "Il ristorante segreto"
+  lines:
+    - { it: "Una coppia di turisti vuole vedere la vera Sicilia.", de: "Ein Touristenpaar will das echte Sizilien sehen." }
+    - { it: "Al porto chiedono a un vecchio pescatore dove si mangia bene.", de: "Am Hafen fragen sie einen alten Fischer, wo man gut isst." }
+    - { it: "Bisogna venire con me alle cinque di mattina.", de: "Man muss um fünf Uhr morgens mit mir kommen.", voice: marco }
+    - { it: "Pensano che il pescatore conosca un posto segreto.", de: "Sie denken, dass der Fischer einen geheimen Ort kennt." }
+    - { it: "La mattina dopo salgono sulla sua barca e lavorano per sei ore.", de: "Am nächsten Morgen steigen sie in sein Boot und arbeiten sechs Stunden lang." }
+    - { it: "Siamo stanchissimi! E il ristorante?", de: "Wir sind todmüde! Und das Restaurant?", voice: sofia }
+    - { it: "Ecco il pesce, ecco il fuoco. Quando si ha fame, si mangia bene dappertutto!", de: "Hier ist der Fisch, hier das Feuer. Wenn man Hunger hat, isst man überall gut!", voice: marco }
+    - { it: "I turisti non hanno mai mangiato così bene.", de: "So gut haben die Touristen noch nie gegessen." }
+  questions:
+    - q: "Was wollen die Touristen vom Fischer wissen?"
+      options:
+        - "Wo man gut isst"
+        - "Wo das Boot abfährt"
+        - "Was der Fisch kostet"
+    - q: "Was müssen sie dafür tun?"
+      options:
+        - "Früh aufstehen und mitarbeiten"
+        - "Viel Geld bezahlen"
+        - "Einen Berg hinaufsteigen"
+    - q: "Wo liegt das geheime Restaurant?"
+      options:
+        - "Es gibt keins, sie essen am Feuer."
+        - "Auf einer kleinen Insel"
+        - "Im Haus des Fischers"
+
+listening:
+  title: "Regeln im Naturschutzgebiet"
+  setting: "Du wanderst in Sizilien durch ein Naturschutzgebiet. Vor dem Start spricht die Führerin."
+  lines:
+    - { it: "Benvenuti nella riserva naturale! Spero che abbiate scarpe comode.", de: "Willkommen im Naturschutzgebiet! Ich hoffe, ihr habt bequeme Schuhe an.", voice: sofia }
+    - { it: "L'escursione dura tre ore e bisogna restare sul sentiero.", de: "Die Wanderung dauert drei Stunden, und man muss auf dem Weg bleiben.", voice: sofia }
+    - { it: "Da qui si vedono le isole e, lassù, il vulcano.", de: "Von hier sieht man die Inseln und dort oben den Vulkan.", voice: sofia }
+    - { it: "Non toccate le piante: alcune sono molto rare.", de: "Fasst die Pflanzen nicht an: Einige sind sehr selten.", voice: sofia }
+    - { it: "Non c'è nessun bidone, quindi portate a casa i rifiuti.", de: "Es gibt keine einzige Mülltonne, also nehmt den Müll mit nach Hause.", voice: sofia }
+    - { it: "Alle undici ci fermiamo vicino a una grotta.", de: "Um elf machen wir an einer Grotte Halt.", voice: sofia }
+    - { it: "Se siamo fortunati, vediamo qualche fenicottero!", de: "Wenn wir Glück haben, sehen wir ein paar Flamingos!", voice: sofia }
+  gist:
+    q: "Was hörst du?"
+    options:
+      - "Hinweise für eine Wanderung"
+      - "Einen Wetterbericht"
+      - "Werbung für eine Kreuzfahrt"
+  details:
+    - q: "Wie lange dauert die Wanderung?"
+      options:
+        - "Drei Stunden"
+        - "Zwei Stunden"
+        - "Einen halben Tag"
+    - q: "Was soll man mit dem Müll machen?"
+      options:
+        - "Mit nach Hause nehmen"
+        - "In die Tonne werfen"
+        - "An der Grotte sammeln"
+    - q: "Welche Tiere sieht man vielleicht?"
+      options:
+        - "Flamingos"
+        - "Delfine"
+        - "Esel"
+  points:
+    - "Die Wanderung dauert drei Stunden."
+    - "Man muss auf dem Weg bleiben."
+    - "Die Pflanzen darf man nicht anfassen."
+    - "Den Müll nimmt man mit nach Hause."
+    - "Um elf ist Halt an einer Grotte."
+
+reading:
+  title: "Il faro del Mediterraneo"
+  words:
+    - { id: la-lava, it: "la lava", de: "die Lava" }
+    - { id: leruzione, it: "l'eruzione", de: "der Ausbruch" }
+    - { id: il-cratere, it: "il cratere", de: "der Krater" }
+    - { id: la-cenere, it: "la cenere", de: "die Asche" }
+    - { id: la-cima, it: "la cima", de: "der Gipfel" }
+    - { id: la-scintilla, it: "la scintilla", de: "der Funke" }
+    - { id: il-marinaio, it: "il marinaio", de: "der Seemann" }
+    - { id: il-buio, it: "il buio", de: "die Dunkelheit" }
+    - { id: tremare, it: "tremare", de: "zittern, beben" }
+    - { id: il-faro, it: "il faro", de: "der Leuchtturm" }
+  lines:
+    - { it: "Stromboli è una piccola isola a nord della Sicilia.", de: "Stromboli ist eine kleine Insel nördlich von Sizilien." }
+    - { it: "Il suo vulcano è quasi sempre attivo, con piccole eruzioni ogni ora.", de: "Ihr Vulkan ist fast immer aktiv, mit kleinen Ausbrüchen jede Stunde." }
+    - { it: "Di notte si vedono le scintille rosse nel buio.", de: "Nachts sieht man die roten Funken in der Dunkelheit." }
+    - { it: "Per questo i marinai lo chiamano da secoli il faro del Mediterraneo.", de: "Deshalb nennen ihn die Seeleute seit Jahrhunderten den Leuchtturm des Mittelmeers." }
+    - { it: "Qualche volta la terra trema e cade un po' di cenere.", de: "Manchmal bebt die Erde und es fällt etwas Asche." }
+    - { it: "Per salire verso il cratere bisogna andare con una guida.", de: "Um in Richtung Krater hinaufzusteigen, muss man mit einem Führer gehen." }
+    - { it: "Fino alla cima non si arriva, perché è troppo pericoloso.", de: "Bis zum Gipfel kommt man nicht, weil es zu gefährlich ist." }
+    - { it: "Quando la lava scende in mare, alcuni turisti la guardano dalla barca.", de: "Wenn die Lava ins Meer fließt, sehen einige Touristen vom Boot aus zu." }
+  questions:
+    - q: "Wo liegt Stromboli?"
+      options:
+        - "Nördlich von Sizilien"
+        - "Südlich von Sizilien"
+        - "Vor Venedig"
+    - q: "Warum heißt der Vulkan „Leuchtturm“?"
+      options:
+        - "Nachts leuchten seine Funken."
+        - "Auf dem Gipfel steht ein Turm."
+        - "Er ist weiß gestrichen."
+    - q: "Wie kommt man in Richtung Krater?"
+      options:
+        - "Nur mit einem Führer"
+        - "Mit dem Bus"
+        - "Mit einem Boot"
+
+tell:
+  title: "Reisen und Natur"
+  task: "Erzähl von einer Reise, die du gern machen würdest, und wie man dabei die Natur schützt."
+  voice: marco
+  cues:
+    - { de: "Wohin würdest du gern reisen?", it: "Mi piacerebbe andare in …" }
+    - { de: "Was muss man beachten?", it: "Bisogna …, non si deve …" }
+    - { de: "Was hoffst du?", it: "Spero che …" }
+  lines:
+    - { it: "Mi piacerebbe andare in Sicilia in treno e in traghetto.", de: "Ich würde gern mit Zug und Fähre nach Sizilien fahren." }
+    - { it: "Bisogna restare sui sentieri e portare a casa i rifiuti.", de: "Man muss auf den Wegen bleiben und den Müll mit nach Hause nehmen." }
+    - { it: "Spero che le spiagge restino pulite.", de: "Ich hoffe, dass die Strände sauber bleiben." }
+
+literal:
+  dialog:
+    - "Also, gehen in Sizilien! Welche Sache willst sehen?"
+    - "Zuerst von allem den Vulkan. Hoffe dass man könne hinaufsteigen."
+    - "Ja, aber man-muss gehen mit einem Führer."
+    - "Warum? Ist gefährlich?"
+    - "Einiges Mal. Der-Ätna ist noch aktiv. Und wo schlafen?"
+    - "In einer Jugendherberge nahe an-dem Meer."
+    - "Einverstanden. Ziehst-vor einen Strand berühmten oder einen ruhigen?"
+    - "Ruhigen. In August die anderen sind zu überfüllte."
+    - "Richtig. Und gehen in Zug, so schützen die-Umwelt."
+    - "In Zug? Aber das Sizilien ist eine-Insel!"
+    - "Ja, und man geht in Fähre: der Zug steigt an Bord!"
+  story:
+    - "Ein Paar von Touristen will sehen das wahre Sizilien."
+    - "An-dem Hafen fragen an einen alten Fischer wo man isst gut."
+    - "Man-muss kommen mit mir um-die fünf von Morgen."
+    - "Denken dass der Fischer kenne einen Ort geheimen."
+    - "Der Morgen danach steigen auf-das sein Boot und arbeiten für sechs Stunden."
+    - "Sind sehr-müde! Und das Restaurant?"
+    - "Hier der Fisch, hier das Feuer. Wenn man hat Hunger, man isst gut überall!"
+    - "Die Touristen nicht haben nie gegessen so gut."
+  listening:
+    - "Willkommen in-dem Schutzgebiet natürlichen! Hoffe dass habt Schuhe bequeme."
+    - "Die-Wanderung dauert drei Stunden und man-muss bleiben auf-dem Weg."
+    - "Von hier man sieht die Inseln und, dort-oben, den Vulkan."
+    - "Nicht berührt die Pflanzen: einige sind sehr seltene."
+    - "Nicht da-ist keine Tonne, also bringt zu Haus die Abfälle."
+    - "Um-die elf uns halten nahe an einer Grotte."
+    - "Wenn sind glückliche, sehen einigen Flamingo!"
+  reading:
+    - "Stromboli ist eine kleine Insel an Norden des Siziliens."
+    - "Der ihr Vulkan ist fast immer aktiv, mit kleinen Ausbrüchen jede Stunde."
+    - "Von Nacht man sieht die Funken roten in-der Dunkelheit."
+    - "Für dieses die Seeleute ihn nennen seit Jahrhunderten den Leuchtturm des Mittelmeers."
+    - "Einiges Mal die Erde zittert und fällt ein wenig von Asche."
+    - "Um hinaufzusteigen in-Richtung den Krater man-muss gehen mit einem Führer."
+    - "Bis an-den Gipfel nicht man kommt, weil ist zu gefährlich."
+    - "Wenn die Lava steigt-hinab in Meer, einige Touristen sie schauen von-dem Boot."

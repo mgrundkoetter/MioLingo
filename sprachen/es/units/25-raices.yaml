@@ -1,0 +1,375 @@
+id: raices
+title: "Feste und Wurzeln"
+subtitle: "Über Bräuche, Familie und ein Land in Hispanoamerika sprechen"
+stage: 4
+schoolOnly: true
+picture:
+  es: "Las calles de Cartagena de Indias"
+  de: "Die Altstadt von Cartagena in Kolumbien"
+  about: "Die Hafenstadt an der Karibik wurde 1533 gegründet. Gegen Piraten baute man rund elf Kilometer Mauern und Bastionen, ein großer Teil steht noch heute. An den bunten Häusern hängen Balkone aus Holz voller Blumen."
+lessons:
+  - rule:
+      id: relativ-subjuntivo
+      title: "Jemand, der: busco a alguien que sepa"
+      text:
+        - "Gibt es die Person oder das Ding wirklich, steht das normale Verb: *Tengo un amigo que baila.*"
+        - "Suchst du noch und weißt nicht, ob du es findest, steht die Wunschform: *Busco a alguien que baile.* Genauso ist es nach *no hay nadie que* und *¿hay alguien que …?*"
+      examples:
+        - { es: "Conozco a una chica que habla quechua.", de: "Ich kenne ein Mädchen, das Quechua spricht." }
+        - { es: "Busco a alguien que hable quechua.", de: "Ich suche jemanden, der Quechua spricht." }
+        - { es: "¿Hay algo que te guste?", de: "Gibt es etwas, das dir gefällt?" }
+      note: "Vor *alguien* und *nadie* steht *a*, wenn sie zu Verben wie *buscar* gehören: *Busco a alguien*."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Einmal steht „toque“, einmal „toca“. Wann steht „toca“?"
+      options:
+        - "Wenn es die Person wirklich gibt"
+        - "Wenn man die Person noch sucht"
+        - "Wenn es um eine Trompete geht"
+    words:
+      - { id: el-baile, es: "el baile", de: "der Tanz" }
+      - { id: el-disfraz, es: "el disfraz", de: "das Kostüm, die Verkleidung" }
+      - { id: el-tambor, es: "el tambor", de: "die Trommel" }
+      - { id: la-trompeta, es: "la trompeta", de: "die Trompete" }
+      - { id: el-desfile, es: "el desfile", de: "der Umzug, die Parade" }
+    sentences:
+      - { id: s01, es: "Busco a alguien que toque el tambor.", de: "Ich suche jemanden, der Trommel spielt.", gap: [ "toque", "toca", "tocar" ], why: "Du suchst noch, also die Wunschform.", rule: relativ-subjuntivo }
+      - { id: s02, es: "Tengo un amigo que toca la trompeta.", de: "Ich habe einen Freund, der Trompete spielt.", alt: [ "Tengo una amiga que toca la trompeta." ], gap: [ "toca", "toque", "tocar" ], why: "Den Freund gibt es wirklich, also das normale Verb.", rule: relativ-subjuntivo }
+      - { id: s03, es: "No hay nadie que conozca este baile.", de: "Es gibt niemanden, der diesen Tanz kennt.", gap: [ "conozca", "conoce", "conocer" ], why: "Nach *no hay nadie que* steht die Wunschform.", rule: relativ-subjuntivo }
+      - { id: s04, es: "Necesito un disfraz que no sea caro.", de: "Ich brauche ein Kostüm, das nicht teuer ist.", gap: [ "sea", "es", "ser" ], why: "Du hast es noch nicht gefunden, also *sea*.", rule: relativ-subjuntivo }
+      - { id: s05, es: "El desfile empieza a las seis.", de: "Der Umzug beginnt um sechs." }
+      - { id: s06, es: "¿Hay alguien que tenga un tambor?", de: "Gibt es jemanden, der eine Trommel hat?", alt: [ "¿Hay alguien con un tambor?" ] }
+  - rule:
+      id: subjuntivo-perfekt
+      title: "Hoffentlich ist er angekommen: espero que haya llegado"
+      text:
+        - "Hoffst du oder freust du dich über etwas, das schon passiert ist, nimmst du *haya* und das Partizip: *Espero que haya llegado*, „ich hoffe, er ist angekommen“."
+        - "Die Formen sind *haya, hayas, haya, hayamos, hayáis, hayan*. Sie stehen dort, wo auch sonst die Wunschform steht: nach *espero que*, *no creo que*, *me alegro de que*."
+      examples:
+        - { es: "Espero que te haya gustado.", de: "Ich hoffe, es hat dir gefallen." }
+        - { es: "No creo que hayan salido.", de: "Ich glaube nicht, dass sie weggegangen sind." }
+        - { es: "¡Qué bien que hayas venido!", de: "Wie schön, dass du gekommen bist!" }
+      note: "Der Unterschied liegt in der Zeit: *Espero que llegue* (dass er noch kommt), *Espero que haya llegado* (dass er schon da ist)."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Geht es um etwas, das noch kommt, oder um etwas, das schon passiert ist?"
+      options:
+        - "Es ist schon passiert."
+        - "Es kommt noch."
+        - "Es passiert jeden Tag."
+    words:
+      - { id: alegrarse, es: "alegrarse", de: "sich freuen" }
+      - { id: emigrar, es: "emigrar", de: "auswandern" }
+      - { id: la-raiz, es: "la raíz", de: "die Wurzel" }
+      - { id: el-pariente, es: "el pariente", de: "der Verwandte" }
+      - { id: el-bisabuelo, es: "el bisabuelo", de: "der Urgroßvater" }
+    sentences:
+      - { id: s07, es: "Espero que hayas dormido bien.", de: "Ich hoffe, du hast gut geschlafen.", alt: [ "Ojalá hayas dormido bien." ], gap: [ "hayas", "has", "habías" ], why: "Nach *espero que* steht *hayas*.", rule: subjuntivo-perfekt }
+      - { id: s08, es: "Me alegro de que hayáis venido.", de: "Ich freue mich, dass ihr gekommen seid.", alt: [ "Me alegra que hayáis venido.", "Me alegro de que vinierais." ], gap: [ "hayáis", "habéis", "habíais" ], why: "Nach *me alegro de que* steht *hayáis*.", rule: subjuntivo-perfekt }
+      - { id: s09, es: "No creo que mi bisabuelo haya emigrado solo.", de: "Ich glaube nicht, dass mein Urgroßvater allein ausgewandert ist.", alt: [ "No creo que mi bisabuelo emigrara solo." ], gap: [ "haya", "ha", "había" ], why: "Nach *no creo que* steht *haya*.", rule: subjuntivo-perfekt }
+      - { id: s10, es: "Es una pena que se haya perdido la carta.", de: "Es ist schade, dass der Brief verloren gegangen ist.", alt: [ "Es una lástima que se haya perdido la carta." ] }
+      - { id: s11, es: "Tengo parientes en Colombia.", de: "Ich habe Verwandte in Kolumbien.", alt: [ "En Colombia tengo parientes." ] }
+      - { id: s12, es: "Mi familia tiene raíces en Galicia.", de: "Meine Familie hat Wurzeln in Galicien." }
+  - rule:
+      id: lo-que
+      title: "Das, was: lo que, los que"
+      text:
+        - "„Das, was“ oder kurz „was“ heißt mitten im Satz *lo que*: *Lo que dices es verdad*, „was du sagst, ist wahr“."
+        - "Sind Menschen oder bestimmte Dinge gemeint, heißt es *el que*, *la que*, *los que* oder *las que*: *Los que viven aquí*, „die, die hier wohnen“."
+      examples:
+        - { es: "No sé lo que quiere.", de: "Ich weiß nicht, was er will." }
+        - { es: "Eso es lo que me gusta.", de: "Das ist es, was mir gefällt." }
+        - { es: "La que canta es mi tía.", de: "Die, die singt, ist meine Tante." }
+      note: "„Alles, was“ heißt *todo lo que*. *Qué* mit Akzent gehört zu Fragen: *¿Qué dices?*"
+    discover:
+      sentences: [ s13, s15 ]
+      q: "Einmal steht „lo que“, einmal „los que“. Welches meint Menschen?"
+      options:
+        - "„los que“"
+        - "„lo que“"
+        - "Keins von beiden"
+    words:
+      - { id: mezclar, es: "mezclar", de: "mischen" }
+      - { id: el-ritmo, es: "el ritmo", de: "der Rhythmus" }
+      - { id: la-herencia, es: "la herencia", de: "das Erbe" }
+      - { id: africano, es: "africano", de: "afrikanisch" }
+      - { id: indigena, es: "indígena", de: "indigen" }
+    sentences:
+      - { id: s13, es: "Lo que dices es verdad.", de: "Was du sagst, ist wahr.", alt: [ "Es verdad lo que dices." ], gap: [ "Lo", "El", "Qué" ], why: "„Das, was“ heißt *lo que*.", rule: lo-que }
+      - { id: s14, es: "No entiendo lo que canta.", de: "Ich verstehe nicht, was sie singt.", alt: [ "No entiendo qué canta." ], gap: [ "lo", "el", "la" ], why: "Gemeint ist kein bestimmtes Ding, also *lo que*.", rule: lo-que }
+      - { id: s15, es: "Los que viven aquí bailan cumbia.", de: "Die, die hier wohnen, tanzen Cumbia.", alt: [ "La gente que vive aquí baila cumbia.", "Quienes viven aquí bailan cumbia." ], gap: [ "Los", "Lo", "El" ], why: "Es geht um mehrere Menschen, also *los que*.", rule: lo-que }
+      - { id: s16, es: "Me gusta todo lo que cocinas.", de: "Mir schmeckt alles, was du kochst.", alt: [ "Todo lo que cocinas me gusta." ], gap: [ "lo", "la", "el" ], why: "„Alles, was“ heißt *todo lo que*.", rule: lo-que }
+      - { id: s17, es: "La cumbia mezcla ritmos africanos, indígenas y españoles.", de: "Die Cumbia mischt afrikanische, indigene und spanische Rhythmen." }
+      - { id: s18, es: "La música es parte de nuestra herencia.", de: "Die Musik ist Teil unseres Erbes." }
+  - rule:
+      id: donde-quieras
+      title: "Wo du willst, bis er kommt: donde quieras, hasta que venga"
+      text:
+        - "Ist noch offen, wo oder wie etwas geschieht, steht die Wunschform: *donde quieras* (wo du willst), *como quieras* (wie du willst)."
+        - "Auch nach *hasta que* (bis) steht sie, wenn es noch nicht so weit ist: *Espera hasta que venga.*"
+        - "Bei Tatsachen bleibt das normale Verb: *Vivo donde quiero. Esperé hasta que vino.*"
+      examples:
+        - { es: "Siéntate donde puedas.", de: "Setz dich hin, wo du kannst." }
+        - { es: "Come lo que quieras.", de: "Iss, was du willst." }
+        - { es: "No salgo hasta que pare la lluvia.", de: "Ich gehe nicht raus, bis der Regen aufhört." }
+      note: "Nach *antes de que* (bevor) steht immer die Wunschform: *antes de que llegue*."
+    discover:
+      sentences: [ s20, s22 ]
+      q: "Ist das, was nach „hasta que“ steht, schon passiert?"
+      options:
+        - "Nein, es kommt erst noch."
+        - "Ja, es war gestern."
+        - "Ja, es ist gerade vorbei."
+    words:
+      - { id: la-hamaca, es: "la hamaca", de: "die Hängematte" }
+      - { id: la-muralla, es: "la muralla", de: "die Stadtmauer" }
+      - { id: el-atardecer, es: "el atardecer", de: "der Sonnenuntergang" }
+      - { id: charlar, es: "charlar", de: "plaudern" }
+      - { id: tropical, es: "tropical", de: "tropisch" }
+    sentences:
+      - { id: s19, es: "Podemos quedar donde quieras.", de: "Wir können uns treffen, wo du willst.", alt: [ "Podemos quedar donde tú quieras." ], gap: [ "quieras", "querrás", "querer" ], why: "Der Ort ist noch offen, also die Wunschform.", rule: donde-quieras }
+      - { id: s20, es: "Nos quedamos hasta que se ponga el sol.", de: "Wir bleiben, bis die Sonne untergeht.", alt: [ "Nos quedaremos hasta que se ponga el sol." ], gap: [ "ponga", "pone", "pondrá" ], why: "Die Sonne geht erst noch unter, also *ponga*.", rule: donde-quieras }
+      - { id: s21, es: "Hazlo como quieras.", de: "Mach es, wie du willst.", alt: [ "Hazlo como tú quieras." ], gap: [ "quieras", "querrás", "querías" ], why: "Wie du es machst, ist noch offen, also die Wunschform.", rule: donde-quieras }
+      - { id: s22, es: "Espera aquí hasta que vuelva.", de: "Warte hier, bis ich zurückkomme.", alt: [ "Espérame aquí hasta que vuelva." ], gap: [ "vuelva", "vuelvo", "volveré" ], why: "Das Zurückkommen liegt noch vor euch, also *vuelva*.", rule: donde-quieras }
+      - { id: s23, es: "Charlamos en la hamaca hasta la noche.", de: "Wir plaudern bis zum Abend in der Hängematte.", alt: [ "Charlamos hasta la noche en la hamaca." ] }
+      - { id: s24, es: "Desde la muralla se ve el atardecer.", de: "Von der Stadtmauer aus sieht man den Sonnenuntergang.", alt: [ "El atardecer se ve desde la muralla." ] }
+  - rule:
+      id: betonung
+      title: "Meine Oma, die liebe ich: a mi abuela la quiero"
+      text:
+        - "Was dir wichtig ist, kannst du an den Anfang stellen. Ein kleines Wort nimmt es vor dem Verb wieder auf: *La carta la escribió mi abuela*, „den Brief hat meine Oma geschrieben“."
+        - "*Lo*, *la*, *los* oder *las* richtet sich nach dem, was vorn steht. Bei Menschen kommt *a* davor: *A Mateo lo conozco bien.*"
+        - "In der normalen Reihenfolge fehlt das kleine Wort: *Quiero a mi abuela.*"
+      examples:
+        - { es: "El café lo tomo sin azúcar.", de: "Den Kaffee trinke ich ohne Zucker." }
+        - { es: "A mis primos los veo en verano.", de: "Meine Cousins sehe ich im Sommer." }
+        - { es: "Las flores las trae Javier.", de: "Die Blumen bringt Javier mit." }
+    discover:
+      sentences: [ s25, s27 ]
+      q: "Vorn stehen „mi abuela“ und „el acordeón“. Welche kleinen Wörter nehmen sie vor dem Verb wieder auf?"
+      options:
+        - "„la“ und „lo“"
+        - "„a“ und „de“"
+        - "„mi“ und „el“"
+    words:
+      - { id: la-prima, es: "la prima", de: "die Cousine" }
+      - { id: la-arepa, es: "la arepa", de: "der Maisfladen" }
+      - { id: el-acordeon, es: "el acordeón", de: "das Akkordeon" }
+      - { id: heredar, es: "heredar", de: "erben" }
+      - { id: el-apellido, es: "el apellido", de: "der Nachname" }
+    sentences:
+      - { id: s25, es: "A mi abuela la quiero mucho.", de: "Meine Oma habe ich sehr lieb.", alt: [ "Quiero mucho a mi abuela.", "A mi abuela la quiero muchísimo." ], gap: [ "la", "lo", "las" ], why: "*Abuela* steht vorn und ist weiblich, also *la*.", rule: betonung }
+      - { id: s26, es: "Las arepas las hace mi prima.", de: "Die Maisfladen macht meine Cousine.", alt: [ "Mi prima hace las arepas." ], gap: [ "las", "los", "la" ], why: "*Arepas* ist weiblich und Mehrzahl, also *las*.", rule: betonung }
+      - { id: s27, es: "El acordeón lo heredé de mi abuelo.", de: "Das Akkordeon habe ich von meinem Großvater geerbt.", alt: [ "Heredé el acordeón de mi abuelo." ], gap: [ "lo", "la", "los" ], why: "*Acordeón* ist männlich, also *lo*.", rule: betonung }
+      - { id: s28, es: "Ese apellido no lo conozco.", de: "Den Nachnamen kenne ich nicht.", alt: [ "No conozco ese apellido." ], gap: [ "lo", "la", "los" ], why: "*Apellido* ist männlich, also *lo*.", rule: betonung }
+      - { id: s29, es: "Mi prima vive en Cartagena.", de: "Meine Cousine lebt in Cartagena." }
+      - { id: s30, es: "¿De dónde viene tu apellido?", de: "Woher kommt dein Nachname?" }
+
+dialog:
+  title: "Auf der Suche nach dem Onkel"
+  setting: "Du bist mit Carmen in Cartagena in Kolumbien. Ihr Onkel ist vor langer Zeit hierher ausgewandert, und du hilfst ihr suchen."
+  partner: carmen
+  turns:
+    - es: "Busco a alguien que conozca a la familia Ortega."
+      de: "Ich suche jemanden, der die Familie Ortega kennt."
+    - options:
+        - "Espero que no se hayan mudado."
+        - "Espero que no se han mudado."
+        - "Espero que no se haya mudado ellos."
+      de: "Ich hoffe, dass sie nicht umgezogen sind."
+      why: "Nach *espero que* steht *hayan*, weil es mehrere sind."
+    - es: "Mi tío emigró en mil novecientos cincuenta y dos."
+      de: "Mein Onkel ist 1952 ausgewandert."
+    - options:
+        - "Lo que necesitamos es una dirección."
+        - "El que necesitamos es una dirección."
+        - "Qué necesitamos es una dirección."
+      de: "Was wir brauchen, ist eine Adresse."
+      why: "„Das, was“ heißt *lo que*."
+    - es: "Solo tengo una foto. La foto la hizo mi madre."
+      de: "Ich habe nur ein Foto. Das Foto hat meine Mutter gemacht."
+    - options:
+        - "¡Espere! Esa casa la he visto hoy."
+        - "¡Espere! Esa casa lo he visto hoy."
+        - "¡Espere! Esa casa le he visto hoy."
+      de: "Warten Sie! Das Haus habe ich heute gesehen."
+      why: "*Casa* ist weiblich, also *la*."
+    - es: "¿De verdad? ¡Vamos antes de que se haga de noche!"
+      de: "Wirklich? Gehen wir, bevor es dunkel wird!"
+    - options:
+        - "Vamos como usted quiera, a pie o en taxi."
+        - "Vamos como usted querrá, a pie o en taxi."
+        - "Vamos como usted querer, a pie o en taxi."
+      de: "Wir gehen, wie Sie wollen, zu Fuß oder mit dem Taxi."
+      why: "Es ist noch offen, also *quiera*."
+    - es: "En taxi. Mire, ¡en esa puerta pone Ortega!"
+      de: "Mit dem Taxi. Schauen Sie, an der Tür steht Ortega!"
+    - options:
+        - "Me alegro de que los haya encontrado."
+        - "Me alegro de que los ha encontrado."
+        - "Me alegro de que los había encontrado."
+      de: "Ich freue mich, dass Sie sie gefunden haben."
+      why: "Nach *me alegro de que* steht *haya*."
+    - es: "¡Y huele a café! Lo que yo digo: buena familia."
+      de: "Und es riecht nach Kaffee! Ich sag's ja: eine gute Familie."
+
+story:
+  title: "Un rey con mucha voz"
+  lines:
+    - { es: "El cinco de enero, los Reyes Magos llegan a Sevilla.", de: "Am fünften Januar kommen die Heiligen Drei Könige nach Sevilla." }
+    - { es: "Este año falta un rey, y buscan a alguien que tenga barba.", de: "Dieses Jahr fehlt ein König, und man sucht jemanden mit Bart." }
+    - { es: "¡Javier! No hay nadie que hable tanto como tú.", de: "Javier! Es gibt niemanden, der so viel redet wie du.", voice: lucia }
+    - { es: "Javier se pone una barba blanca y tira caramelos a los niños.", de: "Javier setzt sich einen weißen Bart auf und wirft den Kindern Bonbons zu." }
+    - { es: "Una niña le grita algo desde la calle.", de: "Ein Mädchen ruft ihm von der Straße aus etwas zu." }
+    - { es: "¡Rey, espero que hayas leído mi carta!", de: "König, ich hoffe, du hast meinen Brief gelesen!", voice: lucia }
+    - { es: "¡Claro! Esa carta la leí dos veces.", de: "Klar! Den Brief habe ich zweimal gelesen.", voice: javier }
+    - { es: "Entonces, ¡no cantes más cuando mi abuela va en tu taxi!", de: "Dann sing nicht mehr, wenn meine Oma in deinem Taxi fährt!", voice: lucia }
+  questions:
+    - q: "Warum sucht man jemanden?"
+      options:
+        - "Ein König fehlt."
+        - "Die Bonbons sind weg."
+        - "Das Taxi ist kaputt."
+    - q: "Was wirft Javier den Kindern zu?"
+      options:
+        - "Bonbons"
+        - "Briefe"
+        - "Blumen"
+    - q: "Was wünscht sich das Mädchen?"
+      options:
+        - "Dass Javier im Taxi nicht mehr singt"
+        - "Dass sie ein Taxi bekommt"
+        - "Dass Javier lauter singt"
+
+listening:
+  title: "Mateo bei den Fallas"
+  setting: "Mateo besucht seine Eltern in Valencia und schickt dir vom Fest eine Sprachnachricht."
+  figure: mateo
+  lines:
+    - { es: "¡Hola! Estoy en Valencia y casi no oigo nada.", de: "Hallo! Ich bin in Valencia und höre fast nichts.", voice: mateo }
+    - { es: "Son las Fallas, y todos los días hay petardos a las dos.", de: "Es sind die Fallas, und jeden Tag gibt es um zwei Uhr Böller.", voice: mateo }
+    - { es: "En cada barrio se construyen figuras enormes de madera y cartón.", de: "In jedem Viertel werden riesige Figuren aus Holz und Pappe gebaut.", voice: mateo }
+    - { es: "Las figuras se ríen de los políticos y de los famosos.", de: "Die Figuren machen sich über Politiker und Stars lustig.", voice: mateo }
+    - { es: "El diecinueve de marzo las queman por la noche.", de: "Am neunzehnten März werden sie nachts verbrannt.", voice: mateo }
+    - { es: "Los bomberos no se van hasta que el fuego está apagado.", de: "Die Feuerwehr geht nicht weg, bis das Feuer gelöscht ist.", voice: mateo }
+    - { es: "Espero que hayas visto mis fotos. ¡El próximo año vienes conmigo!", de: "Ich hoffe, du hast meine Fotos gesehen. Nächstes Jahr kommst du mit!", voice: mateo }
+  gist:
+    q: "Worüber spricht Mateo?"
+    options:
+      - "Über ein lautes Fest mit Figuren und Feuer"
+      - "Über einen Brand im Viertel"
+      - "Über eine Ausstellung im Museum"
+  details:
+    - q: "Woraus sind die Figuren?"
+      options:
+        - "Aus Holz und Pappe"
+        - "Aus Stein"
+        - "Aus Brot"
+    - q: "Was passiert am neunzehnten März?"
+      options:
+        - "Die Figuren werden verbrannt."
+        - "Die Figuren werden verkauft."
+        - "Das Fest beginnt."
+    - q: "Was hat Mateo dir geschickt?"
+      options:
+        - "Fotos"
+        - "Eine Figur"
+        - "Eine Eintrittskarte"
+  points:
+    - "Mateo ist bei den Fallas in Valencia."
+    - "Jeden Tag um zwei Uhr gibt es laute Böller."
+    - "In jedem Viertel stehen riesige Figuren aus Holz und Pappe."
+    - "Die Figuren machen sich über Politiker und Stars lustig."
+    - "Am neunzehnten März werden sie verbrannt."
+
+reading:
+  title: "Colombia, un país con dos mares"
+  words:
+    - { id: el-oceano, es: "el océano", de: "der Ozean" }
+    - { id: la-cordillera, es: "la cordillera", de: "die Gebirgskette" }
+    - { id: la-selva, es: "la selva", de: "der Urwald" }
+    - { id: diverso, es: "diverso", de: "vielfältig" }
+    - { id: la-orquidea, es: "la orquídea", de: "die Orchidee" }
+    - { id: la-esmeralda, es: "la esmeralda", de: "der Smaragd" }
+    - { id: exportar, es: "exportar", de: "exportieren" }
+    - { id: el-escritor, es: "el escritor", de: "der Schriftsteller" }
+    - { id: la-victima, es: "la víctima", de: "das Opfer" }
+    - { id: la-paz, es: "la paz", de: "der Frieden" }
+  lines:
+    - { es: "Colombia es el único país de Sudamérica con costa en dos océanos.", de: "Kolumbien ist das einzige Land Südamerikas mit Küsten an zwei Ozeanen." }
+    - { es: "La cordillera de los Andes cruza el país, y en el sur hay selva.", de: "Die Gebirgskette der Anden durchzieht das Land, und im Süden gibt es Urwald." }
+    - { es: "La naturaleza es muy diversa, y la flor nacional es una orquídea.", de: "Die Natur ist sehr vielfältig, und die Nationalblume ist eine Orchidee." }
+    - { es: "El café y las esmeraldas los exporta a todo el mundo.", de: "Kaffee und Smaragde exportiert es in die ganze Welt." }
+    - { es: "De allí era también el escritor Gabriel García Márquez.", de: "Von dort kam auch der Schriftsteller Gabriel García Márquez." }
+    - { es: "Durante más de cincuenta años hubo un conflicto con muchas víctimas.", de: "Über fünfzig Jahre lang gab es einen bewaffneten Konflikt mit vielen Opfern." }
+    - { es: "En dos mil dieciséis se firmó un acuerdo de paz.", de: "2016 wurde ein Friedensabkommen unterschrieben." }
+    - { es: "Lo que más desea la gente es que la paz dure.", de: "Was sich die Menschen am meisten wünschen, ist, dass der Frieden hält." }
+  questions:
+    - q: "Was hat in Südamerika nur Kolumbien?"
+      options:
+        - "Küsten an zwei Ozeanen"
+        - "Einen Urwald"
+        - "Einen Teil der Anden"
+    - q: "Was exportiert das Land?"
+      options:
+        - "Kaffee und Smaragde"
+        - "Orchideen und Wein"
+        - "Gold und Olivenöl"
+    - q: "Was geschah 2016?"
+      options:
+        - "Man unterschrieb ein Friedensabkommen."
+        - "Der Konflikt begann."
+        - "García Márquez wurde geboren."
+
+tell:
+  title: "Ein Fest in meiner Familie"
+  task: "Erzähl von einem Fest oder Brauch: Was macht ihr, was magst du daran, was wünschst du dir fürs nächste Mal?"
+  voice: lucia
+  cues:
+    - { de: "Wer macht was?", es: "La comida la prepara …" }
+    - { de: "Was gefällt dir?", es: "Lo que más me gusta es …" }
+    - { de: "Was wünschst du dir?", es: "Espero que …" }
+  lines:
+    - { es: "En Navidad, la cena la prepara mi abuela.", de: "An Weihnachten bereitet meine Großmutter das Abendessen zu." }
+    - { es: "Lo que más me gusta es cantar con mis primas.", de: "Am besten gefällt mir das Singen mit meinen Cousinen." }
+    - { es: "Busco una canción que todavía no conozcan.", de: "Ich suche ein Lied, das sie noch nicht kennen." }
+
+literal:
+  dialog:
+    - "Ich-suche zu jemandem der kenne zu der Familie Ortega."
+    - "Ich-hoffe dass nicht sich sie-haben umgezogen."
+    - "Mein Onkel wanderte-aus in tausend neunhundert fünfzig und zwei."
+    - "Das was wir-brauchen ist eine Adresse."
+    - "Nur ich-habe ein Foto. Das Foto es machte meine Mutter."
+    - "Warten-Sie! Dieses Haus es ich-habe gesehen heute."
+    - "Von Wahrheit? Gehen-wir vorher von dass sich mache von Nacht!"
+    - "Wir-gehen wie Sie wollen, zu Fuß oder in Taxi."
+    - "In Taxi. Schauen-Sie, an dieser Tür stellt Ortega!"
+    - "Mich ich-freue von dass sie Sie-haben gefunden."
+    - "Und riecht nach Kaffee! Das was ich sage: gute Familie."
+  story:
+    - "Der fünf von Januar, die Könige Magier kommen nach Sevilla."
+    - "Dieses Jahr fehlt ein König, und sie-suchen zu jemandem der habe Bart."
+    - "Javier! Nicht es-gibt niemanden der rede so-viel wie du."
+    - "Javier sich setzt einen Bart weißen und wirft Bonbons zu den Kindern."
+    - "Ein Mädchen ihm schreit etwas von der Straße."
+    - "König, ich-hoffe dass du-habest gelesen meinen Brief!"
+    - "Klar! Diesen Brief ihn ich-las zwei Male."
+    - "Dann, nicht singst mehr wenn meine Oma fährt in deinem Taxi!"
+  listening:
+    - "Hallo! Ich-bin in Valencia und fast nicht ich-höre nichts."
+    - "Es-sind die Fallas, und alle die Tage es-gibt Böller um die zwei."
+    - "In jedem Viertel sich bauen Figuren riesige aus Holz und Pappe."
+    - "Die Figuren sich lachen von den Politikern und von den Berühmten."
+    - "Der neunzehn von März sie sie-verbrennen durch die Nacht."
+    - "Die Feuerwehrleute nicht sich gehen bis dass das Feuer ist gelöscht."
+    - "Ich-hoffe dass du-habest gesehen meine Fotos. Das nächste Jahr du-kommst mit-mir!"
+  reading:
+    - "Kolumbien ist das einzige Land von Südamerika mit Küste an zwei Ozeanen."
+    - "Die Gebirgskette von den Anden durchquert das Land, und in dem Süden es-gibt Urwald."
+    - "Die Natur ist sehr vielfältig, und die Blume nationale ist eine Orchidee."
+    - "Den Kaffee und die Smaragde sie es-exportiert zu all der Welt."
+    - "Von dort war auch der Schriftsteller Gabriel García Márquez."
+    - "Während mehr als fünfzig Jahren es-gab einen Konflikt mit vielen Opfern."
+    - "In zwei tausend sechzehn sich unterschrieb ein Abkommen von Frieden."
+    - "Das was mehr wünscht die Leute ist dass der Frieden dauere."

@@ -12,7 +12,7 @@ export type Score = { skill: Skill; right: number; total: number; passed: boolea
 export const EXAM_RATE = 0.7
 
 export const isExamOpen = (units: Unit[], stage: number, progress: Progress) =>
-  units.filter((u) => u.stage === stage).every((u) => u.lessons.every((l) => progress.lessons[l.id]))
+  units.filter((u) => u.stage === stage && !u.schoolOnly).every((u) => u.lessons.every((l) => progress.lessons[l.id]))
 
 /** Übersprungenes zählt als falsch. */
 export const examScores = (skills: Skills, results: Record<string, boolean>): Score[] =>

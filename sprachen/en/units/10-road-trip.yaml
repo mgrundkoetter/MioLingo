@@ -1,0 +1,303 @@
+id: road-trip
+title: "Unterwegs im Auto"
+subtitle: "Von Reisen erzählen, Wege beschreiben und nach Entfernungen fragen"
+stage: 3
+picture:
+  en: "Monument Valley"
+  de: "Monument Valley im Westen der USA"
+  about: "Die roten Felsen stehen an der Grenze zwischen Utah und Arizona und sind bis zu 300 Meter hoch. Das Land gehört zum Gebiet der Navajo. Viele kennen das Tal aus alten Westernfilmen, die hier gedreht wurden."
+lessons:
+  - rule:
+      id: for-since
+      title: "Seit wann? for, since"
+      text:
+        - "Für etwas, das immer noch so ist, nimmst du *have* und die dritte Form: *I have lived here for two years.* Auf Deutsch steht da die Gegenwart."
+        - "*For* nennt die Dauer, *since* den Anfang: *for two hours, since two o'clock*."
+      examples:
+        - { en: "I've known him for years.", de: "Ich kenne ihn seit Jahren." }
+        - { en: "She's been ill since Monday.", de: "Sie ist seit Montag krank." }
+        - { en: "How long have you been here?", de: "Wie lange bist du schon hier?" }
+      note: "Frag dich: Zähle ich die Zeit? Dann *for*. Nenne ich einen Punkt im Kalender oder auf der Uhr? Dann *since*."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Beide Male sagst du im Deutschen „seit“. Warum steht einmal „for“ und einmal „since“?"
+      options: [ "„Zwei Stunden“ ist eine Dauer, „Montag“ ein Anfang.", "„For“ steht nur bei Orten.", "„Since“ steht nur in der Mehrzahl." ]
+    words:
+      - { id: since, en: "since", de: "seit (Zeitpunkt)" }
+      - { id: petrol-station, en: "petrol station", de: "Tankstelle" }
+      - { id: to-rent, en: "to rent", de: "mieten" }
+      - { id: motorway, en: "motorway", de: "Autobahn" }
+      - { id: desert, en: "desert", de: "Wüste" }
+    sentences:
+      - { id: s01, en: "We've been in the desert for two hours.", de: "Wir sind seit zwei Stunden in der Wüste.", alt: [ "For two hours we've been in the desert." ], gap: [ "for", "since", "ago" ], why: "„Zwei Stunden“ ist eine Dauer, also *for*.", rule: for-since }
+      - { id: s02, en: "We've had this car since Monday.", de: "Wir haben dieses Auto seit Montag.", alt: [ "Since Monday we've had this car.", "We've had the car since Monday." ], gap: [ "since", "for", "ago" ], why: "Montag ist der Anfang, also *since*.", rule: for-since }
+      - { id: s03, en: "How long have you known Ruby?", de: "Wie lange kennst du Ruby schon?", alt: [ "How long have you known Ruby for?" ], gap: [ "known", "knew", "know" ], why: "Nach *have* steht die dritte Form: *know, knew, known*.", rule: for-since }
+      - { id: s04, en: "I haven't seen a petrol station for an hour.", de: "Ich habe seit einer Stunde keine Tankstelle gesehen.", alt: [ "I haven't seen a petrol station in an hour.", "I haven't seen a gas station for an hour.", "I've seen no petrol station for an hour.", "For an hour I haven't seen a petrol station." ], gap: [ "for", "since", "ago" ], why: "„Eine Stunde“ ist eine Dauer, also *for*.", rule: for-since }
+      - { id: s05, en: "The motorway is closed.", de: "Die Autobahn ist gesperrt.", alt: [ "The motorway's closed.", "The highway is closed." ] }
+      - { id: s06, en: "We rented the car a week ago.", de: "Wir haben das Auto vor einer Woche gemietet.", alt: [ "A week ago we rented the car.", "We hired the car a week ago." ], gap: [ "rented", "rent", "renting" ], why: "Mit *ago* steht die einfache Vergangenheit.", rule: perfect-or-past }
+  - rule:
+      id: enjoy-ing
+      title: "Gern tun: enjoy doing"
+      text:
+        - "Nach einigen Verben steht das nächste Verb mit -ing, zum Beispiel nach *enjoy* (genießen), *finish* (fertig sein) und *mind* (etwas dagegen haben)."
+        - "Nach *like* und *love* geht es auch: *I like swimming.*"
+      examples:
+        - { en: "I enjoy reading.", de: "Ich lese gern." }
+        - { en: "She has finished eating.", de: "Sie ist mit dem Essen fertig." }
+        - { en: "Do you mind waiting?", de: "Macht es dir etwas aus zu warten?" }
+        - { en: "We love singing.", de: "Wir singen sehr gern." }
+      note: "Auch nach *without*, *for* und anderen kleinen Wörtern steht -ing: *without waiting*, ohne zu warten."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Hier stehen immer zwei Verben hintereinander. Was fällt dir am zweiten auf?"
+      options: [ "Es endet auf „-ing“.", "Es steht in der Vergangenheit.", "Davor steht „to“." ]
+    words:
+      - { id: to-enjoy, en: "to enjoy", de: "genießen" }
+      - { id: to-mind, en: "to mind", de: "etwas dagegen haben" }
+      - { id: to-hike, en: "to hike", de: "wandern" }
+      - { id: to-finish, en: "to finish", de: "fertig machen" }
+      - { id: sunrise, en: "sunrise", de: "Sonnenaufgang" }
+    sentences:
+      - { id: s07, en: "I enjoy hiking in the mountains.", de: "Ich wandere gern in den Bergen.", alt: [ "I like hiking in the mountains.", "I love hiking in the mountains.", "I enjoy walking in the mountains." ], gap: [ "hiking", "hike", "to hike" ], why: "Nach *enjoy* steht das Verb mit -ing.", rule: enjoy-ing }
+      - { id: s08, en: "Do you mind opening the window?", de: "Macht es dir etwas aus, das Fenster zu öffnen?", alt: [ "Would you mind opening the window?" ], gap: [ "opening", "open", "opened" ], why: "Nach *mind* steht das Verb mit -ing.", rule: enjoy-ing }
+      - { id: s09, en: "We finished packing at midnight.", de: "Wir waren um Mitternacht mit dem Packen fertig.", alt: [ "At midnight we finished packing.", "We finished packing by midnight." ], gap: [ "packing", "pack", "packed" ], why: "Nach *finish* steht das Verb mit -ing.", rule: enjoy-ing }
+      - { id: s10, en: "My dad hates driving in the dark.", de: "Mein Vater hasst es, im Dunkeln zu fahren.", alt: [ "My dad hates driving at night.", "My dad hates to drive in the dark.", "My father hates driving in the dark." ], gap: [ "hates", "hate", "hating" ], why: "*My dad* ist ein *he*, also mit -s.", rule: simple-present }
+      - { id: s11, en: "He left without saying goodbye.", de: "Er ist gegangen, ohne sich zu verabschieden.", alt: [ "He went without saying goodbye.", "He has left without saying goodbye.", "He's gone without saying goodbye." ], gap: [ "saying", "say", "said" ], why: "Nach *without* steht das Verb mit -ing.", rule: enjoy-ing }
+      - { id: s12, en: "Have you ever seen the sunrise in the desert?", de: "Hast du schon einmal den Sonnenaufgang in der Wüste gesehen?", alt: [ "Have you ever seen a sunrise in the desert?", "Have you ever seen the desert sunrise?", "Have you ever seen the sun rise in the desert?" ], gap: [ "ever", "never", "ago" ], why: "In der Frage heißt „schon einmal“ *ever*.", rule: ever-never }
+  - rule:
+      id: want-to
+      title: "Wollen und hoffen: want to do"
+      text:
+        - "Nach anderen Verben steht *to* mit der Grundform: *want to, decide to, try to, hope to*."
+        - "Auch das Ziel einer Handlung nennst du so: *I'm here to help* heißt „ich bin hier, um zu helfen“."
+      examples:
+        - { en: "I want to sleep.", de: "Ich will schlafen." }
+        - { en: "She decided to stay.", de: "Sie beschloss zu bleiben." }
+        - { en: "We hope to win.", de: "Wir hoffen zu gewinnen." }
+        - { en: "He went out to buy milk.", de: "Er ging raus, um Milch zu kaufen." }
+      note: "*Want* mag kein -ing: *I want to go*. *Enjoy* mag kein *to*: *I enjoy going*. Lern solche Verben am besten gleich mit ihrem Partner."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Wie wird das zweite Verb hier angeschlossen?"
+      options: [ "Mit „to“ und der Grundform", "Mit „-ing“", "Direkt, ohne etwas dazwischen" ]
+    words:
+      - { id: to-want, en: "to want", de: "wollen" }
+      - { id: to-decide, en: "to decide", de: "entscheiden, beschließen" }
+      - { id: to-try, en: "to try", de: "versuchen" }
+      - { id: to-hope, en: "to hope", de: "hoffen" }
+      - { id: to-turn, en: "to turn", de: "abbiegen" }
+    sentences:
+      - { id: s13, en: "I want to see the sunrise.", de: "Ich will den Sonnenaufgang sehen.", alt: [ "I'd like to see the sunrise." ], gap: [ "see", "seeing", "saw" ], why: "Nach *want to* steht die Grundform.", rule: want-to }
+      - { id: s14, en: "We decided to stay for another night.", de: "Wir haben beschlossen, noch eine Nacht zu bleiben.", alt: [ "We've decided to stay for another night.", "We decided to stay another night.", "We've decided to stay another night.", "We decided to stay one more night." ], gap: [ "stay", "staying", "stayed" ], why: "Nach *decided to* steht die Grundform.", rule: want-to }
+      - { id: s15, en: "Ben is trying to read the map.", de: "Ben versucht gerade, die Karte zu lesen.", gap: [ "trying", "try", "tries" ], why: "Es passiert gerade: *is* und -ing.", rule: progressive }
+      - { id: s16, en: "They stopped to buy some water.", de: "Sie haben angehalten, um Wasser zu kaufen.", alt: [ "They stopped to buy water.", "They've stopped to buy some water." ], gap: [ "buy", "buying", "bought" ], why: "„Um zu kaufen“ heißt *to buy*.", rule: want-to }
+      - { id: s17, en: "Turn left at the petrol station.", de: "Bieg an der Tankstelle links ab.", alt: [ "At the petrol station turn left.", "Turn left at the gas station." ], gap: [ "Turn", "Turns", "Turning" ], why: "Eine Anweisung steht in der Grundform.", rule: imperative }
+      - { id: s18, en: "She hopes to visit us again soon.", de: "Sie hofft, uns bald wieder zu besuchen.", alt: [ "She hopes to see us again soon.", "She hopes to visit us again before long." ], gap: [ "visit", "visiting", "visits" ], why: "Nach *hopes to* steht die Grundform.", rule: want-to }
+  - rule:
+      id: way-prepositions
+      title: "Durch, über, entlang, vorbei"
+      text:
+        - "Vier kleine Wörter für den Weg: *through* (durch), *across* (quer über), *along* (entlang) und *past* (vorbei an)."
+        - "Sie stehen immer vor dem Ort, auch wenn es im Deutschen andersherum ist: *along the river*, den Fluss entlang."
+      examples:
+        - { en: "through the forest", de: "durch den Wald" }
+        - { en: "across the street", de: "über die Straße" }
+        - { en: "along the beach", de: "den Strand entlang" }
+        - { en: "past the school", de: "an der Schule vorbei" }
+      note: "*Through* geht mitten hinein und wieder hinaus. *Across* führt von einer Seite zur anderen."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Im Deutschen heißt es „den Fluss entlang“. Wo steht „along“?"
+      options: [ "Vor dem Ort", "Hinter dem Ort", "Am Satzanfang" ]
+    words:
+      - { id: through, en: "through", de: "durch" }
+      - { id: across, en: "across", de: "über, quer durch" }
+      - { id: along, en: "along", de: "entlang" }
+      - { id: past, en: "past", de: "vorbei an" }
+      - { id: valley, en: "valley", de: "Tal" }
+    sentences:
+      - { id: s19, en: "We drove along the river.", de: "Wir sind den Fluss entlanggefahren.", alt: [ "We've driven along the river." ], gap: [ "along", "across", "between" ], why: "Der Weg führt neben dem Fluss her, also *along*.", rule: way-prepositions }
+      - { id: s20, en: "The road goes through a deep valley.", de: "Die Straße führt durch ein tiefes Tal.", alt: [ "The road leads through a deep valley.", "The street goes through a deep valley." ], gap: [ "through", "past", "along" ], why: "Hinein und wieder hinaus heißt *through*.", rule: way-prepositions }
+      - { id: s21, en: "A horse ran across the road.", de: "Ein Pferd ist über die Straße gerannt.", alt: [ "A horse ran across the street.", "A horse has run across the road." ], gap: [ "across", "along", "through" ], why: "Von einer Seite zur anderen heißt *across*.", rule: way-prepositions }
+      - { id: s22, en: "Go past the school and turn right.", de: "Geh an der Schule vorbei und bieg rechts ab.", alt: [ "Walk past the school and turn right.", "Walk past the school and then turn right.", "Go past the school and then turn right." ], gap: [ "past", "through", "across" ], why: "„Vorbei an“ heißt *past*.", rule: way-prepositions }
+      - { id: s23, en: "I want to walk across the bridge.", de: "Ich will über die Brücke gehen.", alt: [ "I want to go across the bridge.", "I want to cross the bridge.", "I'd like to walk across the bridge." ], gap: [ "to", "for", "and" ], why: "Nach *want* steht *to* mit der Grundform.", rule: want-to }
+      - { id: s24, en: "Can you see the farm in the valley?", de: "Kannst du den Bauernhof im Tal sehen?", alt: [ "Do you see the farm in the valley?" ], gap: [ "Can", "Are", "Have" ], why: "„Kannst du“ heißt *can you*.", rule: can-must }
+  - rule:
+      id: how-far
+      title: "Wie weit, wie lange, wie oft?"
+      text:
+        - "*How* verbindet sich mit vielen Wörtern zu einer Frage: *how far* (wie weit), *how long* (wie lange), *how often* (wie oft)."
+        - "Danach geht es weiter wie bei jeder Frage, also mit *is*, *do*, *did* oder *have*."
+      examples:
+        - { en: "How far is it?", de: "Wie weit ist es?" }
+        - { en: "How long did you wait?", de: "Wie lange hast du gewartet?" }
+        - { en: "How often do you swim?", de: "Wie oft gehst du schwimmen?" }
+        - { en: "once, twice, three times a week", de: "einmal, zweimal, dreimal pro Woche" }
+      note: "Entfernungen sagst du mit *it's*: *It's ten miles to the beach.* Eine Meile sind ungefähr 1,6 Kilometer."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Beide Fragen beginnen mit demselben Wort. Was macht den Unterschied?"
+      options: [ "Das Wort hinter „how“", "Das Wort am Satzende", "Die Stimme beim Sprechen" ]
+    words:
+      - { id: far, en: "far", de: "weit" }
+      - { id: mile, en: "mile", de: "Meile" }
+      - { id: often, en: "often", de: "oft" }
+      - { id: to-last, en: "to last", de: "dauern" }
+      - { id: crossroads, en: "crossroads", de: "Kreuzung" }
+    sentences:
+      - { id: s25, en: "How far is it to the next town?", de: "Wie weit ist es bis zur nächsten Stadt?", alt: [ "How far is the next town?", "How far away is the next town?" ], gap: [ "far", "long", "often" ], why: "„Wie weit“ heißt *how far*.", rule: how-far }
+      - { id: s26, en: "How often do you visit your aunt?", de: "Wie oft besuchst du deine Tante?", alt: [ "How often do you see your aunt?" ], gap: [ "often", "far", "much" ], why: "„Wie oft“ heißt *how often*.", rule: how-far }
+      - { id: s27, en: "How long does the film last?", de: "Wie lange dauert der Film?", alt: [ "How long is the film?", "How long does the movie last?" ], gap: [ "long", "far", "often" ], why: "„Wie lange“ heißt *how long*.", rule: how-far }
+      - { id: s28, en: "It's fifty miles to the motorway.", de: "Bis zur Autobahn sind es fünfzig Meilen.", alt: [ "The motorway is fifty miles away.", "It's fifty miles to the highway." ] }
+      - { id: s29, en: "I go hiking twice a month.", de: "Ich gehe zweimal im Monat wandern.", alt: [ "Twice a month I go hiking.", "I hike twice a month.", "I go hiking two times a month." ], gap: [ "twice", "two", "second" ], why: "„Zweimal“ heißt *twice*.", rule: how-far }
+      - { id: s30, en: "Go straight on at the crossroads.", de: "Geh an der Kreuzung geradeaus.", alt: [ "At the crossroads go straight on.", "Go straight ahead at the crossroads.", "Walk straight on at the crossroads." ], gap: [ "Go", "Goes", "Going" ], why: "Eine Anweisung steht in der Grundform.", rule: imperative }
+
+dialog:
+  title: "Die letzte Tankstelle"
+  setting: "Ihr fahrt mit Rose durch die Wüste. Rose sitzt am Steuer, du hast die Karte."
+  partner: rose
+  turns:
+    - { en: "How far is it to the next petrol station, dear?", de: "Wie weit ist es bis zur nächsten Tankstelle, mein Schatz?" }
+    - options: [ "It's another forty miles.", "It gives another forty miles.", "It lasts forty often." ]
+      de: "Es sind noch vierzig Meilen."
+      why: "Entfernungen sagst du mit *it's*."
+    - { en: "Oh dear. We haven't got enough petrol. How long have we been in this desert?", de: "Oje. Wir haben nicht genug Benzin. Wie lange sind wir schon in dieser Wüste?" }
+    - options: [ "For three hours.", "Since three hours.", "Three hours ago." ]
+      de: "Seit drei Stunden."
+      why: "„Drei Stunden“ ist eine Dauer, also *for*."
+    - { en: "It feels like three days! Do you mind opening the window?", de: "Es fühlt sich an wie drei Tage! Macht es dir etwas aus, das Fenster aufzumachen?" }
+    - options: [ "No problem. Look, there's a farm over there!", "No problem. Look, it gives a farm over there!", "No problem. Look, there are farm over there!" ]
+      de: "Kein Problem. Schau, dort drüben ist eine Farm!"
+      why: "„Da ist“ heißt *there is*, kurz *there's*."
+    - { en: "Wonderful! How do we get there?", de: "Wunderbar! Wie kommen wir dorthin?" }
+    - options: [ "We have to drive along the river.", "We have to drive the river along.", "We have to drive between the river." ]
+      de: "Wir müssen den Fluss entlangfahren."
+      why: "„Den Fluss entlang“ heißt *along the river*, *along* steht vor dem Ort."
+    - { en: "And then? I don't want to turn around again.", de: "Und dann? Ich will nicht noch einmal umdrehen." }
+    - options: [ "Then across the bridge and past the trees.", "Then through the bridge and past the trees.", "Then across the bridge and the trees past." ]
+      de: "Dann über die Brücke und an den Bäumen vorbei."
+      why: "Von einer Seite zur anderen: *across*. „Vorbei an“: *past*."
+    - { en: "You're a better guide than my phone. If they have tea, we'll stay for the night!", de: "Du kennst dich besser aus als mein Handy. Wenn sie Tee haben, bleiben wir über Nacht!" }
+
+story:
+  title: "Ben reads the map"
+  lines:
+    - { en: "We rented a big red car and drove west.", de: "Wir mieteten ein großes rotes Auto und fuhren nach Westen." }
+    - { en: "Ben wanted to read the map.", de: "Ben wollte die Karte lesen." }
+    - { en: "Go past the big rock, turn left and drive along the river!", de: "Fahr an dem großen Felsen vorbei, bieg links ab und fahr den Fluss entlang!", voice: ben }
+    - { en: "One hour later we saw a big rock and a river.", de: "Eine Stunde später sahen wir einen großen Felsen und einen Fluss." }
+    - { en: "Two hours later we saw a big rock and a river again.", de: "Zwei Stunden später sahen wir wieder einen großen Felsen und einen Fluss." }
+    - { en: "Ben, how often have we been here?", de: "Ben, wie oft waren wir schon hier?", voice: rose }
+    - { en: "Three times. But every time the rock is more beautiful!", de: "Dreimal. Aber jedes Mal ist der Felsen schöner!", voice: ben }
+    - { en: "He was right. The sun was going down, and the whole valley was red.", de: "Er hatte recht. Die Sonne ging gerade unter, und das ganze Tal war rot." }
+    - { en: "We've travelled a lot since then, but that was our best wrong turn.", de: "Wir sind seitdem viel gereist, aber das war unser schönster Umweg." }
+  questions:
+    - { q: "Wer las die Karte?", options: [ "Ben", "Rose", "Ruby" ] }
+    - { q: "Was passierte immer wieder?", options: [ "Sie kamen zum selben Felsen zurück.", "Das Auto ging kaputt.", "Sie verloren die Karte." ] }
+    - { q: "Wie endete der Tag?", options: [ "Sie sahen einen schönen Sonnenuntergang.", "Sie schliefen im Auto.", "Sie fielen in den Fluss." ] }
+
+listening:
+  title: "Verkehrsfunk"
+  setting: "Ihr seid mit dem Auto unterwegs. Im Radio kommen die Verkehrsmeldungen."
+  lines:
+    - { en: "Good afternoon! Here is the traffic news.", de: "Guten Tag! Hier sind die Verkehrsmeldungen.", voice: khan }
+    - { en: "The motorway to Las Vegas has been closed since two o'clock.", de: "Die Autobahn nach Las Vegas ist seit zwei Uhr gesperrt.", voice: khan }
+    - { en: "A lorry has lost its load, and there are oranges on the road.", de: "Ein Lastwagen hat seine Ladung verloren, und auf der Straße liegen Orangen.", voice: khan }
+    - { en: "Drive through the valley and turn left at the second crossroads.", de: "Fahren Sie durch das Tal und biegen Sie an der zweiten Kreuzung links ab.", voice: khan }
+    - { en: "It's thirty miles longer, but it's a beautiful road.", de: "Das sind dreißig Meilen mehr, aber es ist eine schöne Straße.", voice: khan }
+    - { en: "There isn't a petrol station for ninety miles, so check your car.", de: "Neunzig Meilen lang gibt es keine Tankstelle, also prüfen Sie Ihr Auto.", voice: khan }
+    - { en: "And please don't stop to eat the oranges!", de: "Und halten Sie bitte nicht an, um die Orangen zu essen!", voice: khan }
+  gist: { q: "Worum geht es?", options: [ "Um eine gesperrte Autobahn und einen Umweg", "Um ein neues Restaurant an der Straße", "Um das Wetter in Las Vegas" ] }
+  details:
+    - { q: "Seit wann ist die Autobahn gesperrt?", options: [ "Seit zwei Uhr", "Seit zwei Stunden", "Seit gestern" ] }
+    - { q: "Was liegt auf der Straße?", options: [ "Orangen", "Steine", "Schnee" ] }
+    - { q: "Worauf sollen die Fahrer achten?", options: [ "Neunzig Meilen lang kommt keine Tankstelle.", "Es gibt keine Kreuzung.", "Die Brücke ist geschlossen." ] }
+  points:
+    - "Die Autobahn nach Las Vegas ist seit zwei Uhr gesperrt."
+    - "Ein Lastwagen hat Orangen verloren."
+    - "Man soll durch das Tal fahren und an der zweiten Kreuzung links abbiegen."
+    - "Der Umweg ist dreißig Meilen länger."
+    - "Neunzig Meilen lang gibt es keine Tankstelle."
+
+tell:
+  title: "Meine Reise"
+  task: "Erzähl von einer Reise oder einem Ausflug."
+  voice: rose
+  cues:
+    - { de: "Wohin wolltest du?", en: "We wanted to go to …" }
+    - { de: "Wie weit und wie lange?", en: "It was … miles / It took … hours" }
+    - { de: "Was hat dir gefallen?", en: "I enjoyed …" }
+  lines:
+    - { en: "Last summer we wanted to see the sea, so we rented a small car.", de: "Letzten Sommer wollten wir das Meer sehen, also haben wir ein kleines Auto gemietet." }
+    - { en: "It was two hundred miles, and we drove for five hours.", de: "Es waren zweihundert Meilen, und wir sind fünf Stunden gefahren." }
+    - { en: "I enjoyed walking along the beach, but I didn't enjoy sleeping in the car!", de: "Es war schön, am Strand entlangzugehen, aber im Auto zu schlafen war nicht schön!" }
+
+reading:
+  title: "A flat tyre"
+  words:
+    - { id: lorry, en: "lorry", de: "Lastwagen" }
+    - { id: to-break-down, en: "to break down", de: "eine Panne haben" }
+    - { id: snake, en: "snake", de: "Schlange" }
+    - { id: shade, en: "shade", de: "Schatten (vor der Sonne)" }
+    - { id: heat, en: "heat", de: "Hitze" }
+    - { id: tyre, en: "tyre", de: "Reifen" }
+    - { id: to-lend, en: "to lend", de: "leihen" }
+    - { id: sunset, en: "sunset", de: "Sonnenuntergang" }
+    - { id: rock, en: "rock", de: "Felsen" }
+    - { id: toolbox, en: "toolbox", de: "Werkzeugkasten" }
+  lines:
+    - { en: "We have been on the road since seven o'clock.", de: "Wir sind seit sieben Uhr unterwegs." }
+    - { en: "At noon we heard a loud bang. It was a tyre.", de: "Am Mittag hörten wir einen lauten Knall. Es war ein Reifen." }
+    - { en: "There was no shade, and the heat was terrible.", de: "Es gab keinen Schatten, und die Hitze war furchtbar." }
+    - { en: "Ben sat down on a rock. The rock moved. It was a snake!", de: "Ben setzte sich auf einen Felsen. Der Felsen bewegte sich. Es war eine Schlange!" }
+    - { en: "I've never seen him run so fast.", de: "Ich habe ihn noch nie so schnell rennen sehen." }
+    - { en: "After an hour a lorry stopped, and a woman lent us her toolbox.", de: "Nach einer Stunde hielt ein Lastwagen, und eine Frau lieh uns ihren Werkzeugkasten." }
+    - { en: "Cars often break down here, so I always carry two boxes of cold water.", de: "Hier bleiben oft Autos liegen, deshalb habe ich immer zwei Kisten kaltes Wasser dabei.", voice: rose }
+    - { en: "We repaired the tyre and watched the sunset together.", de: "Wir reparierten den Reifen und schauten zusammen den Sonnenuntergang an." }
+    - { en: "Ben watched it from the roof of the car.", de: "Ben schaute ihn vom Dach des Autos aus an." }
+  questions:
+    - { q: "Warum mussten sie anhalten?", options: [ "Ein Reifen war kaputt.", "Sie hatten Hunger.", "Die Straße war gesperrt." ] }
+    - { q: "Worauf saß Ben?", options: [ "Auf einer Schlange", "Auf einem Reifen", "Auf einem Werkzeugkasten" ] }
+    - { q: "Wer hat geholfen?", options: [ "Eine Frau mit einem Lastwagen", "Ein Mann von der Tankstelle", "Niemand" ] }
+
+literal:
+  dialog:
+    - "Wie weit ist es zu der nächsten Tank Stelle, Schatz?"
+    - "Es-ist weitere vierzig Meilen."
+    - "Oh je. Wir haben-nicht bekommen genug Benzin. Wie lange haben wir gewesen in dieser Wüste?"
+    - "Für drei Stunden."
+    - "Es fühlt wie drei Tage! Tust du dagegen-haben öffnend das Fenster?"
+    - "Kein Problem. Schau, dort-ist eine Farm über dort!"
+    - "Wunderbar! Wie tun wir gelangen dorthin?"
+    - "Wir haben zu fahren entlang den Fluss."
+    - "Und dann? Ich tue-nicht wollen zu drehen herum wieder."
+    - "Dann über die Brücke und vorbei-an den Bäumen."
+    - "Du-bist ein besserer Führer als mein Handy. Wenn sie haben Tee, wir-werden bleiben für die Nacht!"
+  story:
+    - "Wir mieteten ein großes rotes Auto und fuhren westwärts."
+    - "Ben wollte zu lesen die Karte."
+    - "Geh vorbei-an dem großen Felsen, bieg links und fahre entlang den Fluss!"
+    - "Eine Stunde später wir sahen einen großen Felsen und einen Fluss."
+    - "Zwei Stunden später wir sahen einen großen Felsen und einen Fluss wieder."
+    - "Ben, wie oft haben wir gewesen hier?"
+    - "Drei Mal. Aber jedes Mal der Felsen ist mehr schön!"
+    - "Er war richtig. Die Sonne war gehend unter, und das ganze Tal war rot."
+    - "Wir-haben gereist eine Menge seit damals, aber das war unsere beste falsche Abzweigung."
+  listening:
+    - "Guten Nachmittag! Hier ist die Verkehrs Nachricht."
+    - "Die Autobahn zu Las Vegas hat gewesen geschlossen seit zwei Uhr."
+    - "Ein Lastwagen hat verloren seine Ladung, und dort sind Orangen auf der Straße."
+    - "Fahre durch das Tal und bieg links an der zweiten Kreuzung."
+    - "Es-ist dreißig Meilen länger, aber es-ist eine schöne Straße."
+    - "Dort ist-nicht eine Tank Stelle für neunzig Meilen, also prüfe dein Auto."
+    - "Und bitte tu-nicht anhalten zu essen die Orangen!"
+  reading:
+    - "Wir haben gewesen auf der Straße seit sieben Uhr."
+    - "An Mittag wir hörten einen lauten Knall. Es war ein Reifen."
+    - "Dort war kein Schatten, und die Hitze war schrecklich."
+    - "Ben setzte nieder auf einen Felsen. Der Felsen bewegte. Es war eine Schlange!"
+    - "Ich-habe nie gesehen ihn rennen so schnell."
+    - "Nach einer Stunde ein Lastwagen hielt, und eine Frau lieh uns ihren Werkzeug-Kasten."
+    - "Autos oft brechen nieder hier, also ich immer trage zwei Kisten von kaltem Wasser."
+    - "Wir reparierten den Reifen und schauten den Sonnenuntergang zusammen."
+    - "Ben schaute ihn von dem Dach von dem Auto."

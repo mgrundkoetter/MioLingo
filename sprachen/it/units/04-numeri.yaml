@@ -2,7 +2,10 @@ id: numeri
 title: Zahlen und Uhrzeit
 subtitle: Zählen, Uhrzeiten nennen, sich verabreden
 stage: 1
-picture: { it: La torre di Pisa, de: Der Schiefe Turm von Pisa }
+picture:
+  it: "La torre di Pisa"
+  de: "Der Schiefe Turm von Pisa"
+  about: "Der Turm ist der Glockenturm des Doms von Pisa und fast 56 Meter hoch. Er neigte sich schon während des Baus im 12. Jahrhundert, weil der Boden zu weich ist. Um 2000 richteten Fachleute ihn um gut 40 Zentimeter auf, damit er nicht umfällt."
 lessons:
   - rule:
       id: quel

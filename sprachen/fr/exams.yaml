@@ -85,3 +85,93 @@
       - { fr: "Bonjour ! Cette tasse coûte combien ?", de: "Guten Tag! Wie viel kostet diese Tasse?" }
       - { fr: "Le livre est moins cher que la tasse.", de: "Das Buch ist billiger als die Tasse." }
       - { fr: "D'accord, je le prends. Merci et au revoir !", de: "Okay, ich nehme es. Danke und auf Wiedersehen!" }
+
+- stage: 3
+  listening:
+    title: Le grand retour
+    setting: Papi Henri ist gerade von einer Bergtour zurückgekommen. Er schickt dir eine Sprachnachricht.
+    figure: henri
+    voice: henri
+    lines:
+      - { fr: "Bonjour, c'est Henri ! Je viens de rentrer de la montagne.", de: "Guten Tag, hier ist Henri! Ich bin gerade aus den Bergen zurückgekommen." }
+      - { fr: "Je me suis levé à cinq heures, et je suis monté au plus haut glacier du pays.", de: "Ich bin um fünf Uhr aufgestanden und zum höchsten Gletscher des Landes hinaufgestiegen." }
+      - { fr: "En haut, il y a une cabane. J'y ai mangé une soupe trop salée.", de: "Oben ist eine Hütte. Dort habe ich eine zu salzige Suppe gegessen." }
+      - { fr: "J'ai rencontré une dame qui travaille à la pharmacie de mon village.", de: "Ich habe eine Dame getroffen, die in der Apotheke in meinem Dorf arbeitet." }
+      - { fr: "Mon sac à dos ? Je l'ai oublié là-haut, avec mes clés !", de: "Mein Rucksack? Ich habe ihn dort oben vergessen, mit meinen Schlüsseln!" }
+      - { fr: "Maintenant, j'ai mal aux jambes et je suis devant ma porte.", de: "Jetzt tun mir die Beine weh, und ich stehe vor meiner Tür." }
+      - { fr: "Il pleut, et j'ai besoin d'un thé. Tu es chez toi ?", de: "Es regnet, und ich brauche einen Tee. Bist du zu Hause?" }
+    questions:
+      - { q: "Wo war Papi?", options: [ "Auf dem höchsten Gletscher", "Im Museum", "Am See" ] }
+      - { q: "Wen hat er getroffen?", options: [ "Eine Dame aus der Apotheke", "Seinen Briefträger", "Einen Arzt" ] }
+      - { q: "Was hat er vergessen?", options: [ "Den Rucksack mit den Schlüsseln", "Die Landkarte", "Seinen Mantel" ] }
+      - { q: "Warum meldet er sich bei dir?", options: [ "Er kommt nicht in sein Haus.", "Er braucht ein Rezept.", "Er sucht die Hütte." ] }
+  writing:
+    task: Erzähl von einer Reise oder einem besonderen Tag. Fünf oder sechs Sätze genügen.
+    voice: lea
+    points:
+      - "Ich habe mindestens vier Dinge in der Vergangenheit erzählt."
+      - "Ich habe die Vergangenheit einmal mit *avoir* und einmal mit *être* gebildet."
+      - "Ich habe zwei Sätze mit *qui*, *que* oder *parce que* verbunden."
+    lines:
+      - { fr: "En juillet, je suis allée en Suisse avec mes parents.", de: "Im Juli bin ich mit meinen Eltern in die Schweiz gefahren." }
+      - { fr: "Nous avons dormi dans une cabane qui n'a pas de douche.", de: "Wir haben in einer Hütte geschlafen, die keine Dusche hat." }
+      - { fr: "Je me suis levée très tôt et j'ai vu les plus belles montagnes du pays.", de: "Ich bin sehr früh aufgestanden und habe die schönsten Berge des Landes gesehen." }
+      - { fr: "Mon père n'est pas venu parce qu'il a eu mal au dos.", de: "Mein Vater ist nicht mitgekommen, weil er Rückenschmerzen hatte." }
+      - { fr: "Il est resté au village et il a mangé trois fondues.", de: "Er ist im Dorf geblieben und hat drei Fondues gegessen." }
+  speaking:
+    task: "Du bist krank. Ruf in der Schule oder bei der Arbeit an. Sag, was dir fehlt, seit wann, und was du jetzt machst."
+    voice: malik
+    points:
+      - "Ich habe gegrüßt und gesagt, was mir wehtut."
+      - "Ich habe mit *depuis* gesagt, seit wann."
+      - "Ich habe gesagt, was ich brauche oder heute mache."
+    lines:
+      - { fr: "Bonjour, c'est Malik. Je ne peux pas venir aujourd'hui.", de: "Guten Tag, hier ist Malik. Ich kann heute nicht kommen." }
+      - { fr: "J'ai mal à la gorge et je tousse depuis hier soir.", de: "Ich habe Halsschmerzen und huste seit gestern Abend." }
+      - { fr: "J'ai besoin de dormir, donc je reste au lit.", de: "Ich muss schlafen, also bleibe ich im Bett." }
+
+- stage: 4
+  listening:
+    title: Une nuit au phare
+    setting: Léa ist wieder in Kanada und meldet sich mit einer langen Sprachnachricht.
+    figure: lea
+    voice: lea
+    lines:
+      - { fr: "Salut, c'est Léa ! Il faut que je te raconte ma soirée.", de: "Hallo, hier ist Léa! Ich muss dir von meinem Abend erzählen." }
+      - { fr: "Hier, je marchais avec Malik près du phare quand il a commencé à neiger.", de: "Gestern war ich mit Malik beim Leuchtturm unterwegs, als es anfing zu schneien." }
+      - { fr: "Nous avions oublié nos manteaux, et le dernier bus était déjà parti.", de: "Wir hatten unsere Mäntel vergessen, und der letzte Bus war schon weg." }
+      - { fr: "Heureusement, il y avait quelqu'un dans la petite maison à côté.", de: "Zum Glück war jemand in dem kleinen Haus nebenan." }
+      - { fr: "Une vieille dame nous a offert de la soupe et nous a parlé de son enfance.", de: "Eine alte Dame hat uns Suppe angeboten und uns von ihrer Kindheit erzählt." }
+      - { fr: "Quand elle était petite, elle vivait seule ici avec son père et vingt chats.", de: "Als sie klein war, lebte sie hier allein mit ihrem Vater und zwanzig Katzen." }
+      - { fr: "Elle voudrait que nous revenions en été. Si tu étais là, je t'emmènerais !", de: "Sie möchte, dass wir im Sommer wiederkommen. Wenn du da wärst, würde ich dich mitnehmen!" }
+    questions:
+      - { q: "Was passierte, als Léa und Malik unterwegs waren?", options: [ "Es fing an zu schneien.", "Der Leuchtturm ging aus.", "Sie verpassten das Schiff." ] }
+      - { q: "Warum kamen sie nicht nach Hause?", options: [ "Der letzte Bus war schon weg.", "Sie hatten kein Geld.", "Malik war verletzt." ] }
+      - { q: "Wie lebte die Dame als Kind?", options: [ "Mit ihrem Vater und zwanzig Katzen", "Mit vielen Geschwistern in der Stadt", "Bei ihrer Großmutter auf dem Land" ] }
+      - { q: "Was wünscht sich die Dame?", options: [ "Dass die beiden im Sommer wiederkommen", "Dass sie die Suppe bezahlen", "Dass sie eine Katze mitnehmen" ] }
+  writing:
+    task: Schreib einem Freund oder einer Freundin von früher und von deinen Plänen. Sechs Sätze genügen.
+    voice: malik
+    points:
+      - "Ich habe mit dem *imparfait* beschrieben, wie etwas früher war."
+      - "Ich habe von einem Ereignis im *passé composé* erzählt."
+      - "Ich habe einen Plan in der Zukunft und einen Wunsch mit *je voudrais que* oder *si* genannt."
+    lines:
+      - { fr: "Quand j'étais petit, nous passions toujours l'été chez Papi.", de: "Als ich klein war, verbrachten wir den Sommer immer bei Papi." }
+      - { fr: "Il y avait un vieux bateau dont j'avais peur.", de: "Da war ein altes Boot, vor dem ich Angst hatte." }
+      - { fr: "Un jour, Léa m'a emmené sur l'eau, et j'ai adoré ça.", de: "Eines Tages hat Léa mich mit aufs Wasser genommen, und ich fand es toll." }
+      - { fr: "L'année prochaine, j'achèterai mon propre bateau.", de: "Nächstes Jahr kaufe ich mir mein eigenes Boot." }
+      - { fr: "Si j'avais assez d'argent, je partirais demain.", de: "Wenn ich genug Geld hätte, würde ich morgen losfahren." }
+      - { fr: "Je voudrais que tu viennes avec moi !", de: "Ich möchte, dass du mitkommst!" }
+  speaking:
+    task: "Eine Freundin will ans Meer ziehen und fragt dich um Rat. Sag deine Meinung, gib ihr einen Rat und sag, was du an ihrer Stelle tun würdest."
+    voice: laurent
+    points:
+      - "Ich habe meine Meinung mit *je trouve que* oder *à mon avis* gesagt."
+      - "Ich habe mit *tu devrais* oder *il faut que* einen Rat gegeben."
+      - "Ich habe gesagt, was ich an ihrer Stelle tun würde."
+    lines:
+      - { fr: "Je trouve que c'est une très bonne idée.", de: "Ich finde, das ist eine sehr gute Idee." }
+      - { fr: "Mais tu devrais d'abord louer un petit appartement.", de: "Aber du solltest erst einmal eine kleine Wohnung mieten." }
+      - { fr: "Il faut que tu saches si tu aimes la mer en hiver.", de: "Du musst wissen, ob du das Meer im Winter magst." }
+      - { fr: "À ta place, je resterais trois mois avant de décider.", de: "An deiner Stelle würde ich drei Monate bleiben, bevor ich mich entscheide." }

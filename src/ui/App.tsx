@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
-import { examAudio, exams, figures, unitAudio, unitItems, units } from '../content'
+import { examAudio, exams, figures, paths, unitAudio, unitItems, units } from '../content'
 import { toDay } from '../core/dates'
 import { examScores, isExamOpen } from '../core/exam'
+import { choosePath, chooseTopic, courseOf, pathOf } from '../core/path'
 import { finishSession, finishSprint, grade, PASS_RATE, passExam, skipUnits } from '../core/progress'
 import { seeded } from '../core/random'
 import { answered, firstTry, type Run } from '../core/run'
@@ -15,6 +16,7 @@ import { PlacementView } from './PlacementView'
 import { SessionView } from './SessionView'
 import { SprintView } from './SprintView'
 import { SettingsView } from './SettingsView'
+import { TopicsView } from './TopicsView'
 import { UnitView } from './UnitView'
 import { useHash, useToday, useUpdates } from './hooks'
 
@@ -31,8 +33,9 @@ export function App() {
 
   useEffect(() => saveProgress(progress), [progress])
 
+  const path = pathOf(paths, progress)
   const openExams = exams.filter((e) => isExamOpen(units, e.stage, progress))
-  const kept = [...unitsToKeep(units, progress), ...openExams].map((part) => part.id).join()
+  const kept = [...unitsToKeep(units, progress, courseOf(path, progress)), ...openExams].map((part) => part.id).join()
   useEffect(() => {
     const ids = kept.split(',')
     const keep = () => {
@@ -68,7 +71,7 @@ export function App() {
   const start = (mode: SessionMode) => {
     unlockAudio()
     keepStorage()
-    const next = buildSession(units, progress, toDay(new Date()), mode, seeded(Date.now()))
+    const next = buildSession(units, progress, toDay(new Date()), mode, seeded(Date.now()), courseOf(path, progress))
     if (next.steps.length) setSession(next)
   }
 
@@ -79,13 +82,14 @@ export function App() {
   }
 
   const unit = units.find((u) => hash === `#/einheit/${u.id}`)
-  const atHome = !session && !sprinting && !placing && !result && !unit && hash !== '#/einstellungen' && hash !== '#/hoeren'
+  const atHome = !session && !sprinting && !placing && !result && !unit && hash !== '#/einstellungen' && hash !== '#/hoeren' && hash !== '#/themen'
   useUpdates(atHome)
 
   if (session) {
     return (
       <SessionView
         session={session}
+        strict={path.id === 'school'}
         onGrade={(id, correct) => !session.test && itemIds.has(id) && setProgress((p) => grade(p, id, correct, toDay(new Date())))}
         onExercisesDone={() => setProgress((p) => finishSession(p, session.lesson ? [session.lesson.id] : [], toDay(new Date())))}
         onQuit={() => {
@@ -118,9 +122,11 @@ export function App() {
     }
     return (
       <PlacementView
+        units={path.units}
+        strict={path.id === 'school'}
         progress={progress}
         onPlace={(entry, results) => {
-          setProgress((p) => skipUnits(p, units.slice(0, entry), results, toDay(new Date())))
+          setProgress((p) => skipUnits(p, path.units.slice(0, entry), results, toDay(new Date())))
           close()
         }}
         onClose={close}
@@ -134,7 +140,20 @@ export function App() {
 
   if (unit) return <UnitView unit={unit} progress={progress} onStart={start} />
   if (hash === '#/hoeren') return <ListenView progress={progress} />
-  if (hash === '#/einstellungen') return <SettingsView progress={progress} today={today} onReplace={setProgress} onPlacement={startPlacing} />
+  if (hash === '#/themen') {
+    return (
+      <TopicsView
+        path={path}
+        progress={progress}
+        onStart={start}
+        onChoose={(topic) => {
+          setProgress((p) => chooseTopic(p, topic))
+          location.hash = '#/'
+        }}
+      />
+    )
+  }
+  if (hash === '#/einstellungen') return <SettingsView progress={progress} today={today} onReplace={setProgress} onPlacement={startPlacing} onPath={(id) => setProgress((p) => choosePath(p, id))} />
 
   return (
     <HomeView
@@ -142,6 +161,10 @@ export function App() {
       today={today}
       onStart={start}
       onPlacement={startPlacing}
+      onSchool={() => {
+        setProgress((p) => choosePath(p, 'school'))
+        location.hash = '#/themen'
+      }}
       onSprint={() => {
         unlockAudio()
         window.scrollTo(0, 0)

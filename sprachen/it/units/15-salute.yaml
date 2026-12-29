@@ -2,7 +2,10 @@ id: salute
 title: Gesundheit
 subtitle: Beschwerden, Ratschläge und Apotheke
 stage: 3
-picture: { it: Le colline toscane, de: Die Hügel der Toskana }
+picture:
+  it: "Le colline toscane"
+  de: "Die Hügel der Toskana"
+  about: "So sieht es im Val d'Orcia südlich von Siena aus. Zypressen säumen die Wege zu den Höfen, auf den Hügeln wachsen Wein und Weizen. Schon die Maler der Renaissance nahmen diese Landschaft als Vorbild."
 
 lessons:
   - rule:

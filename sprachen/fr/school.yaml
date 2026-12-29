@@ -1,0 +1,140 @@
+# Der Schulpfad folgt den Themen und der Grammatik des Lehrplans. Er nutzt vorhandene Einheiten
+# und ergänzt eigene für das, was dort fehlt. Diese stehen nicht im Reisepfad.
+title: Schule, Klasse 6 bis 10
+source:
+  title: Lehrplan Gymnasium Sachsen, Französisch
+  url: https://www.schulportal.sachsen.de/lplandb/
+note: Die Klassen gelten für Französisch als zweite Fremdsprache ab Klasse 6.
+# Unter diesen Namen kennt man die Themen aus dem Unterricht. `lessons` nennt Lektionen oder ganze Einheiten.
+grades:
+  - title: Klasse 6
+    units: [ bonjour, chez-papi, la-semaine, ma-famille, a-bruxelles ]
+    grammar:
+      - { id: etre-avoir, title: "être und avoir", lessons: [ bonjour/1, bonjour/4 ] }
+      - { id: verbes-er, title: "Verben auf -er", lessons: [ bonjour/2 ] }
+      - { id: verbes-dre, title: "Verben auf -dre", lessons: [ ma-famille/4 ] }
+      - { id: verbes-irreguliers, title: "aller, faire, prendre", lessons: [ chez-papi/2, la-semaine/1, a-bruxelles/1 ] }
+      - { id: verbes-modaux, title: "pouvoir, vouloir, devoir, il faut", lessons: [ la-semaine/5, a-bruxelles/5 ] }
+      - { id: articles, title: "Artikel: le, la, les, un, une", lessons: [ bonjour/3 ] }
+      - { id: article-partitif, title: "Teilungsartikel: du, de la, des", lessons: [ chez-papi/3 ] }
+      - { id: a-de-article, title: "à und de mit Artikel: au, du", lessons: [ chez-papi/2, a-bruxelles/4 ] }
+      - { id: possessifs, title: "Possessivbegleiter: mon, notre", lessons: [ chez-papi/1, la-semaine/4 ] }
+      - { id: adjectifs, title: "Adjektive: Formen und Stellung", lessons: [ chez-papi/4, ma-famille/5 ] }
+      - { id: negation, title: "Verneinung: ne … pas", lessons: [ bonjour/5 ] }
+      - { id: questions, title: "Fragen: Intonation, est-ce que", lessons: [ la-semaine/2 ] }
+      - { id: quel, title: "Fragebegleiter: quel, quelle", lessons: [ ma-famille/1 ] }
+      - { id: nombres, title: "Zahlen, Ordnungszahlen, Uhrzeit", lessons: [ ma-famille/2, ma-famille/3, la-semaine/3 ] }
+      - { id: imperatif, title: "impératif", lessons: [ a-bruxelles/2 ] }
+      - { id: futur-compose, title: "futur composé: aller und Infinitiv", lessons: [ chez-papi/5 ] }
+      - { id: pays, title: "Länder und Städte: en, au, à", lessons: [ a-bruxelles/3 ] }
+    themes:
+      - { id: se-presenter, title: "Sich vorstellen", lessons: [ bonjour ] }
+      - { id: famille, title: "Familie", lessons: [ chez-papi/1, ma-famille/2, ma-famille/3 ] }
+      - { id: animaux, title: "Haustiere", lessons: [ ma-famille/1, ma-famille/4 ] }
+      - { id: vetements, title: "Kleidung", lessons: [ ma-famille/5 ] }
+      - { id: loisirs, title: "Freizeit und Ferien", lessons: [ chez-papi, la-semaine/1 ] }
+      - { id: ecole, title: "Schule", lessons: [ la-semaine ] }
+      - { id: en-ville, title: "Stadt und Weg", lessons: [ a-bruxelles ] }
+
+  - title: Klasse 7
+    units: [ a-bruges, les-cadeaux, en-route, la-cuisine, le-temps, la-maison ]
+    grammar:
+      - { id: passe-compose-avoir, title: "passé composé mit avoir", lessons: [ a-bruges/1, a-bruges/2 ] }
+      - { id: passe-compose-etre, title: "passé composé mit être", lessons: [ a-bruges/3, la-montagne/1 ] }
+      - { id: negation-passe, title: "ne … rien, jamais, plus, que", lessons: [ a-bruges/4, la-sante/2 ] }
+      - { id: verbes-ir, title: "Verben auf -ir", lessons: [ les-cadeaux/3, le-temps/3 ] }
+      - { id: verbes-reflechis, title: "Reflexive Verben", lessons: [ la-maison/1 ] }
+      - { id: autres-verbes, title: "venir, boire, mettre, dire, lire", lessons: [ en-route/2, la-cuisine/1, le-travail/2 ] }
+      - { id: infinitif-a-de, title: "Verben mit à oder de und Infinitiv", lessons: [ en-route/4 ] }
+      - { id: quantites, title: "Mengenangaben mit de", lessons: [ les-cadeaux/1, la-cuisine/3 ] }
+      - { id: pluriel, title: "Plural der Nomen: -s, -x, -aux", lessons: [ en-route/3 ] }
+      - { id: demonstratifs, title: "Demonstrativbegleiter: ce, cette", lessons: [ les-cadeaux/2 ] }
+      - { id: comparaison, title: "Steigerung der Adjektive", lessons: [ les-cadeaux/4, la-montagne/2 ] }
+      - { id: pronoms-objet, title: "Objektpronomen: le, me, lui", lessons: [ les-cadeaux/5, la-cuisine/4, la-cuisine/5 ] }
+      - { id: tout, title: "tout und chaque", lessons: [ le-temps/5 ] }
+      - { id: qui-que, title: "Relativsätze: qui, que, où", lessons: [ le-travail/3, la-nature/5 ] }
+      - { id: cause-temps, title: "Nebensätze: quand, parce que", lessons: [ en-route/5, le-travail/4 ] }
+      - { id: temps-lieu, title: "Zeit: avant, après, depuis, il y a", lessons: [ a-bruges/5, la-maison/3, la-maison/4 ] }
+    themes:
+      - { id: voyage-scolaire, title: "Von einem Ausflug erzählen", lessons: [ a-bruges ] }
+      - { id: achats, title: "Einkaufen und Geschenke", lessons: [ les-cadeaux ] }
+      - { id: transports, title: "Verkehrsmittel", lessons: [ en-route/1, en-route/4, en-route/5 ] }
+      - { id: regions, title: "Frankreichs Regionen", lessons: [ en-route/2, en-route/3 ] }
+      - { id: repas, title: "Essen und Trinken", lessons: [ la-cuisine ] }
+      - { id: meteo, title: "Wetter und Jahreszeiten", lessons: [ le-temps ] }
+      - { id: logement, title: "Wohnung und Tagesablauf", lessons: [ la-maison ] }
+
+  - title: Klasse 8
+    units: [ la-montagne, la-sante, le-travail, les-souvenirs, l-echange ]
+    grammar:
+      - { id: imparfait, title: "imparfait", lessons: [ les-souvenirs/1, les-souvenirs/2, les-souvenirs/3, les-souvenirs/4 ] }
+      - { id: y-en, title: "Adverbialpronomen: y und en", lessons: [ la-maison/2, la-cuisine/2, l-echange/5 ] }
+      - { id: pronoms-passe, title: "Pronomen im passé composé", lessons: [ la-montagne/4 ] }
+      - { id: pronoms-imperatif, title: "Pronomen beim impératif", lessons: [ la-sante/3 ] }
+      - { id: inversion, title: "Inversionsfrage", lessons: [ l-echange/1 ] }
+      - { id: lequel, title: "Interrogativpronomen: lequel, qui", lessons: [ l-echange/2 ] }
+      - { id: bon-bien, title: "bon und bien, meilleur und mieux", lessons: [ la-sante/4 ] }
+      - { id: adverbes-comparaison, title: "Steigerung der Adverbien", lessons: [ l-echange/3 ] }
+      - { id: grands-nombres, title: "Große Zahlen und Ordnungszahlen", lessons: [ l-echange/4 ] }
+      - { id: savoir-connaitre, title: "savoir und connaître", lessons: [ le-travail/1 ] }
+      - { id: rien-personne, title: "rien, personne, quelqu'un", lessons: [ les-souvenirs/5 ] }
+      - { id: venir-de, title: "venir de, être en train de", lessons: [ la-montagne/5, le-temps/4 ] }
+      - { id: pronoms-possessifs, title: "Possessivpronomen: le mien", lessons: [ la-maison/5 ] }
+    themes:
+      - { id: vacances, title: "Reisen und Ferienorte", lessons: [ la-montagne ] }
+      - { id: sante, title: "Körper und Gesundheit", lessons: [ la-sante ] }
+      - { id: metiers, title: "Berufe", lessons: [ le-travail ] }
+      - { id: autrefois, title: "Leben früher", lessons: [ les-souvenirs ] }
+      - { id: echange, title: "Schüleraustausch und Schulalltag", lessons: [ l-echange ] }
+
+  - title: Klasse 9
+    units: [ les-histoires, les-projets, la-nature, la-planete ]
+    grammar:
+      - { id: imparfait-ou-pc, title: "imparfait oder passé composé", lessons: [ les-histoires/1, les-histoires/2 ] }
+      - { id: plus-que-parfait, title: "plus-que-parfait", lessons: [ les-histoires/3 ] }
+      - { id: futur-simple, title: "futur simple", lessons: [ les-projets/1, les-projets/2, les-projets/5 ] }
+      - { id: futur-anterieur, title: "futur antérieur", lessons: [ la-planete/1 ] }
+      - { id: conditionnel, title: "conditionnel présent", lessons: [ la-nature/1, la-nature/2 ] }
+      - { id: si-reel, title: "Realer Bedingungssatz: si", lessons: [ les-projets/4 ] }
+      - { id: si-irreel, title: "Irrealer Bedingungssatz: Gegenwart", lessons: [ la-nature/3 ] }
+      - { id: adverbes, title: "Adverbien auf -ment", lessons: [ la-nature/4 ] }
+      - { id: comparer-quantites, title: "Mengen vergleichen: autant de", lessons: [ la-planete/3 ] }
+      - { id: infinitif, title: "Infinitiv nach sans, au lieu de", lessons: [ la-planete/2 ] }
+      - { id: faire-infinitif, title: "faire und Infinitiv", lessons: [ la-planete/5 ] }
+      - { id: duree, title: "Zeitangaben: dans, pendant, en", lessons: [ les-projets/3 ] }
+    themes:
+      - { id: raconter, title: "Geschichten erzählen", lessons: [ les-histoires ] }
+      - { id: projets, title: "Pläne und Reisen", lessons: [ les-projets ] }
+      - { id: reves, title: "Wünsche und Träume", lessons: [ la-nature ] }
+      - { id: environnement, title: "Umweltschutz", lessons: [ la-planete/1, la-planete/2, la-planete/4, la-planete/5 ] }
+      - { id: ville-campagne, title: "Leben in Stadt und Land", lessons: [ la-planete/3 ] }
+      - { id: conseils, title: "Vorschläge und Rat", lessons: [ la-planete/4, au-revoir/4 ] }
+
+  - title: Klasse 10
+    units: [ les-opinions, au-revoir, mon-avenir, les-medias, la-francophonie ]
+    grammar:
+      - { id: subjonctif, title: "subjonctif présent", lessons: [ les-opinions/3, les-opinions/4, au-revoir/3, la-francophonie/2 ] }
+      - { id: conjonctions, title: "pour que, avant que, bien que", lessons: [ au-revoir/5, la-francophonie/4 ] }
+      - { id: discours-indirect, title: "Indirekte Rede und Frage", lessons: [ les-opinions/2, les-medias/4 ] }
+      - { id: gerondif, title: "gérondif", lessons: [ au-revoir/2 ] }
+      - { id: participe-present, title: "participe présent", lessons: [ mon-avenir/1 ] }
+      - { id: infinitif-passe, title: "avant de, après avoir", lessons: [ la-maison/3, mon-avenir/2 ] }
+      - { id: conditionnel-passe, title: "conditionnel passé", lessons: [ mon-avenir/3 ] }
+      - { id: si-passe, title: "Irrealer Bedingungssatz: Vorzeit", lessons: [ mon-avenir/4 ] }
+      - { id: passif, title: "Passiv: présent, passé composé", lessons: [ les-medias/1, les-medias/2 ] }
+      - { id: mise-en-relief, title: "mise en relief: c'est … qui, que", lessons: [ les-medias/3 ] }
+      - { id: indefinis, title: "Indefinitpronomen: chacun, aucun", lessons: [ les-medias/5, les-souvenirs/5 ] }
+      - { id: pronoms-demonstratifs, title: "Demonstrativpronomen: celui, celle", lessons: [ les-histoires/5 ] }
+      - { id: dont, title: "Relativpronomen: où, dont", lessons: [ la-nature/5 ] }
+      - { id: relatifs-preposition, title: "Relativsätze mit Präposition", lessons: [ la-francophonie/1 ] }
+      - { id: deux-pronoms, title: "Zwei Pronomen: je te le donne", lessons: [ au-revoir/1 ] }
+      - { id: fractions, title: "Bruchzahlen und Prozent", lessons: [ la-francophonie/3 ] }
+    themes:
+      - { id: donner-son-avis, title: "Seine Meinung sagen", lessons: [ les-opinions ] }
+      - { id: amitie, title: "Freundschaft und Abschied", lessons: [ au-revoir ] }
+      - { id: avenir, title: "Berufspläne und Lebenswege", lessons: [ mon-avenir/1, mon-avenir/2, mon-avenir/3, mon-avenir/4 ] }
+      - { id: candidature, title: "Bewerbung und offizieller Brief", lessons: [ mon-avenir/1, mon-avenir/5 ] }
+      - { id: medias, title: "Medien und soziale Netzwerke", lessons: [ les-medias ] }
+      - { id: outre-mer, title: "La Réunion, ein Überseedépartement", lessons: [ la-francophonie/1, la-francophonie/3, la-francophonie/4 ] }
+      - { id: cliches, title: "Vorurteile und Klischees", lessons: [ la-francophonie/2 ] }
+      - { id: francophonie, title: "Französisch in der Welt", lessons: [ la-francophonie/5 ] }

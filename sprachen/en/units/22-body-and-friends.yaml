@@ -1,0 +1,357 @@
+id: body-and-friends
+title: "Gesundheit und Freundschaft"
+subtitle: "Sagen, was wehtut, um Hilfe bitten und Streit lösen"
+stage: 1
+schoolOnly: true
+picture:
+  en: "The Giant's Causeway"
+  de: "Der Giant's Causeway"
+  about: "Rund 40 000 Säulen aus Basalt stehen an der Küste von Nordirland. Sie entstanden vor etwa 60 Millionen Jahren, als Lava abkühlte. Der Sage nach hat ein Riese namens Finn McCool den Weg gebaut, um nach Schottland zu laufen."
+lessons:
+  - rule:
+      id: it-hurts
+      title: "Es tut weh: my arm hurts"
+      text:
+        - "Tut dir ein Körperteil weh, sagst du *My arm hurts.* Bei mehreren fällt das -s weg: *My legs hurt.*"
+        - "Für Kopf, Bauch und Zähne gibt es eigene Wörter mit *-ache*: *a headache*, *a stomach ache*, *toothache*."
+      examples:
+        - { en: "My back hurts.", de: "Mein Rücken tut weh." }
+        - { en: "My feet hurt.", de: "Meine Füße tun weh." }
+        - { en: "I've got a headache.", de: "Ich habe Kopfschmerzen." }
+      note: "Körperteile stehen im Englischen mit *my*, *your* oder *his*, nicht mit *the*: *I washed my hands.*"
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Einmal steht „hurts“, einmal „hurt“. Woran liegt das?"
+      options:
+        - "Daran, ob ein Körperteil wehtut oder mehrere"
+        - "Daran, wie stark es wehtut"
+        - "Daran, ob es vorbei ist"
+    words:
+      - { id: arm, en: "arm", de: "Arm" }
+      - { id: back, en: "back", de: "Rücken" }
+      - { id: stomach, en: "stomach", de: "Bauch, Magen" }
+      - { id: head, en: "head", de: "Kopf" }
+      - { id: finger, en: "finger", de: "Finger" }
+    sentences:
+      - { id: s01, en: "My arm hurts.", de: "Mein Arm tut weh.", gap: [ "hurts", "hurt", "hurting" ], why: "Es ist ein Arm, also mit -s.", rule: it-hurts }
+      - { id: s02, en: "My fingers hurt.", de: "Meine Finger tun weh.", gap: [ "hurt", "hurts", "hurting" ], why: "Es sind mehrere Finger, also ohne -s.", rule: it-hurts }
+      - { id: s03, en: "Does your back hurt?", de: "Tut dein Rücken weh?", gap: [ "hurt", "hurts", "hurting" ], why: "Nach *does* steht die Grundform.", rule: it-hurts }
+      - { id: s04, en: "I've got a stomach ache.", de: "Ich habe Bauchschmerzen.", alt: [ "I have got a stomach ache.", "I have a stomach ache." ] }
+      - { id: s05, en: "He broke his arm last week.", de: "Er hat sich letzte Woche den Arm gebrochen.", alt: [ "Last week he broke his arm." ], gap: [ "his", "the", "him" ], why: "Bei Körperteilen steht, wem sie gehören, also *his*.", rule: it-hurts }
+      - { id: s06, en: "Put your hands on your head!", de: "Leg die Hände auf den Kopf!" }
+  - rule:
+      id: may
+      title: "Darf ich? May I …?"
+      text:
+        - "Mit *May I …?* bittest du höflich um Erlaubnis. *Can I …?* geht auch, klingt aber lockerer."
+        - "Die Antwort lautet *Yes, you may.* oder *No, you may not.* Danach steht immer die Grundform."
+      examples:
+        - { en: "May I come in?", de: "Darf ich hereinkommen?" }
+        - { en: "May I use your pen?", de: "Darf ich deinen Stift benutzen?" }
+        - { en: "You may sit down now.", de: "Du darfst dich jetzt hinsetzen." }
+      note: "*May* bekommt nie ein -s: *She may go home.*"
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Was steht nach „may“ und der Person?"
+      options:
+        - "Das Verb in der Grundform"
+        - "Das Verb mit „to“"
+        - "Das Verb mit „-ing“"
+    words:
+      - { id: doctor, en: "doctor", de: "Arzt, Ärztin" }
+      - { id: chemists, en: "chemist's", de: "Apotheke" }
+      - { id: to-come-in, en: "to come in", de: "hereinkommen" }
+      - { id: to-sit-down, en: "to sit down", de: "sich hinsetzen" }
+      - { id: toilet, en: "toilet", de: "Toilette" }
+    sentences:
+      - { id: s07, en: "May I sit down, please?", de: "Darf ich mich bitte hinsetzen?", alt: [ "Can I sit down, please?", "May I please sit down?" ] }
+      - { id: s08, en: "May I open the window?", de: "Darf ich das Fenster öffnen?", alt: [ "Can I open the window?" ], gap: [ "open", "opening", "opened" ], why: "Nach *may* steht die Grundform.", rule: may }
+      - { id: s09, en: "You may go to the toilet now.", de: "Du darfst jetzt auf die Toilette gehen.", alt: [ "You can go to the toilet now." ], gap: [ "go", "goes", "going" ], why: "Nach *may* steht die Grundform.", rule: may }
+      - { id: s10, en: "She may go home now.", de: "Sie darf jetzt nach Hause gehen.", alt: [ "She can go home now." ], gap: [ "may", "mays", "is" ], why: "*May* bekommt nie ein -s.", rule: may }
+      - { id: s11, en: "The doctor is in room two.", de: "Die Ärztin ist in Zimmer zwei.", alt: [ "The doctor's in room two." ] }
+      - { id: s12, en: "Is there a chemist's near here?", de: "Gibt es hier in der Nähe eine Apotheke?", alt: [ "Is there a pharmacy near here?" ] }
+  - rule:
+      id: could-you
+      title: "Um Hilfe bitten: Could you …?"
+      text:
+        - "*Could you …?* heißt „Könntest du …?“ und ist höflicher als *Can you …?*"
+        - "Danach steht die Grundform. Mit *please* am Ende klingt es noch netter."
+      examples:
+        - { en: "Could you help me, please?", de: "Könntest du mir bitte helfen?" }
+        - { en: "Could you open the door?", de: "Könnten Sie die Tür öffnen?" }
+      note: "Du kannst *Of course* oder *Sorry, I can't* antworten."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Warum sagt man „could you“ und nicht „can you“?"
+      options:
+        - "Es klingt höflicher."
+        - "Es ist schon vorbei."
+        - "Es geht um mehrere Leute."
+    words:
+      - { id: to-speak-up, en: "to speak up", de: "lauter sprechen" }
+      - { id: minute, en: "minute", de: "Minute" }
+      - { id: problem, en: "problem", de: "Problem" }
+      - { id: of-course, en: "of course", de: "natürlich" }
+      - { id: to-call-back, en: "to call back", de: "zurückrufen" }
+    sentences:
+      - { id: s13, en: "Could you help me, please?", de: "Könntest du mir bitte helfen?", alt: [ "Could you please help me?", "Can you help me, please?" ], gap: [ "help", "helping", "helped" ], why: "Nach *could you* steht die Grundform.", rule: could-you }
+      - { id: s14, en: "Could you speak up, please?", de: "Könntest du bitte lauter sprechen?", alt: [ "Could you please speak up?", "Could you speak louder, please?" ] }
+      - { id: s15, en: "Could you wait a minute?", de: "Könntest du kurz warten?", alt: [ "Can you wait a minute?" ], gap: [ "wait", "waits", "waiting" ], why: "Nach *could you* steht die Grundform.", rule: could-you }
+      - { id: s16, en: "Of course I can help you.", de: "Natürlich kann ich dir helfen." }
+      - { id: s17, en: "What's the problem?", de: "Was ist das Problem?", alt: [ "What is the problem?" ] }
+      - { id: s18, en: "Could you call back later?", de: "Könntest du später zurückrufen?", alt: [ "Can you call back later?" ], gap: [ "Could", "May", "Are" ], why: "Du bittest jemanden um etwas, also *could you*.", rule: could-you }
+  - rule:
+      id: who-did
+      title: "Wer hat wen? Who called you?"
+      text:
+        - "Fragst du, wer etwas getan hat, steht *who* wie eine Person vor dem Verb: *Who called you?* Ein *did* brauchst du nicht."
+        - "Fragst du, wen jemand meint, brauchst du *did*: *Who did you call?*"
+      examples:
+        - { en: "Who helped you?", de: "Wer hat dir geholfen?" }
+        - { en: "Who did you help?", de: "Wem hast du geholfen?" }
+        - { en: "What happened?", de: "Was ist passiert?" }
+      note: "Probe: Lautet die Antwort *Ben did*, dann steht in der Frage kein *did*."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Nur in einer Frage steht „did“. Wann fehlt es?"
+      options:
+        - "Wenn man fragt, wer etwas getan hat"
+        - "Wenn man fragt, wen jemand meint"
+        - "Wenn die Frage kurz ist"
+    words:
+      - { id: to-start-a-fight, en: "to start a fight", de: "einen Streit anfangen" }
+      - { id: to-shout-at, en: "to shout at", de: "anschreien" }
+      - { id: angry, en: "angry", de: "wütend" }
+      - { id: sad, en: "sad", de: "traurig" }
+      - { id: to-push, en: "to push", de: "schubsen" }
+    sentences:
+      - { id: s19, en: "Who started the fight?", de: "Wer hat den Streit angefangen?", gap: [ "started", "did start", "start" ], why: "Du fragst, wer es war, also ohne *did*.", rule: who-did }
+      - { id: s20, en: "Who did you see?", de: "Wen hast du gesehen?", gap: [ "did", "does", "are" ], why: "Du fragst, wen jemand gesehen hat, also mit *did*.", rule: who-did }
+      - { id: s21, en: "Why are you so sad?", de: "Warum bist du so traurig?" }
+      - { id: s22, en: "Who pushed you?", de: "Wer hat dich geschubst?", gap: [ "pushed", "did push", "push" ], why: "Du fragst, wer es war, also ohne *did*.", rule: who-did }
+      - { id: s23, en: "He shouted at me.", de: "Er hat mich angeschrien." }
+      - { id: s24, en: "My friend was very angry.", de: "Mein Freund war sehr wütend." }
+  - rule:
+      id: each-other
+      title: "Einander: each other"
+      text:
+        - "*Each other* heißt „einander“ oder „sich gegenseitig“. Einer tut es dem anderen und umgekehrt."
+        - "Im Deutschen steht oft nur „uns“ oder „sich“. Im Englischen brauchst du dann *each other*."
+      examples:
+        - { en: "We help each other.", de: "Wir helfen uns gegenseitig." }
+        - { en: "They like each other.", de: "Sie mögen sich." }
+      note: "*They know them* heißt, dass sie andere Leute kennen. *They know each other* heißt, dass sie sich kennen."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Wer hilft in „We help each other“ wem?"
+      options:
+        - "Jeder hilft dem anderen."
+        - "Alle helfen einer Person."
+        - "Jeder hilft sich selbst."
+    words:
+      - { id: friendship, en: "friendship", de: "Freundschaft" }
+      - { id: to-talk, en: "to talk", de: "reden" }
+      - { id: to-listen-to, en: "to listen to", de: "jemandem zuhören" }
+      - { id: important, en: "important", de: "wichtig" }
+      - { id: kind, en: "kind", de: "nett, lieb" }
+    sentences:
+      - { id: s25, en: "Good friends help each other.", de: "Gute Freunde helfen sich gegenseitig.", gap: [ "each", "every", "all" ], why: "Jeder hilft dem anderen, das heißt *each other*.", rule: each-other }
+      - { id: s26, en: "We talk to each other every day.", de: "Wir reden jeden Tag miteinander.", alt: [ "Every day we talk to each other." ], gap: [ "each", "every", "both" ], why: "„Miteinander“ heißt hier *to each other*.", rule: each-other }
+      - { id: s27, en: "Please listen to me.", de: "Hör mir bitte zu.", alt: [ "Listen to me, please." ] }
+      - { id: s28, en: "They don't like each other.", de: "Sie mögen sich nicht.", gap: [ "don't", "aren't", "doesn't" ], why: "Vor der Grundform *like* steht bei *they* das Wort *don't*.", rule: each-other }
+      - { id: s29, en: "She is always kind to me.", de: "Sie ist immer nett zu mir.", alt: [ "She's always kind to me." ] }
+      - { id: s30, en: "Friendship is very important.", de: "Freundschaft ist sehr wichtig." }
+
+dialog:
+  title: "Streit auf dem Schulhof"
+  setting: "Ruby sitzt allein auf einer Bank und sieht traurig aus. Du setzt dich zu ihr."
+  partner: ruby
+  turns:
+    - en: "Oh, hi. You can sit down."
+      de: "Oh, hallo. Du kannst dich hinsetzen."
+    - options:
+        - "What's the problem? Are you sad?"
+        - "What's the chemist's? Are you sad?"
+        - "What's the time? Are you Sunday?"
+      de: "Was ist los? Bist du traurig?"
+      why: "Du siehst, dass sie traurig ist, und fragst nach dem Grund."
+    - en: "Ben shouted at me, and I shouted at him."
+      de: "Ben hat mich angeschrien und ich ihn."
+    - options:
+        - "Who started the fight?"
+        - "Who did start the fight?"
+        - "Who does the fight start?"
+      de: "Wer hat mit dem Streit angefangen?"
+      why: "Du fragst, wer es war, also ohne *did*."
+    - en: "I don't know. I broke his ruler, but it was an accident!"
+      de: "Ich weiß nicht. Ich habe sein Lineal zerbrochen, aber es war ein Versehen!"
+    - options:
+        - "Did you say sorry?"
+        - "Did you said sorry?"
+        - "Did you eat sorry?"
+      de: "Hast du dich entschuldigt?"
+      why: "Nach *did* steht die Grundform."
+    - en: "No, I didn't. He was so angry."
+      de: "Nein. Er war so wütend."
+    - options:
+        - "Let's go to him. You can talk to each other."
+        - "Let's go to him. You can push each other."
+        - "Let's go to him. You can talk to the ruler."
+      de: "Lass uns zu ihm gehen. Ihr könnt miteinander reden."
+      why: "Du willst, dass sie sich vertragen."
+    - en: "OK. Could you come with me?"
+      de: "In Ordnung. Könntest du mitkommen?"
+    - options:
+        - "Of course! Look, he's coming to us."
+        - "Of course! Look, he comes from Ireland."
+        - "Of course! Look, he's a new ruler."
+      de: "Natürlich! Schau, er kommt zu uns."
+      why: "Es passiert gerade, also *he's coming*."
+    - en: "And he's got two ice creams. One is for me!"
+      de: "Und er hat zwei Eis. Eins ist für mich!"
+
+story:
+  title: "The very ill teacher"
+  lines:
+    - { en: "Mr Khan went to the doctor on Monday morning.", de: "Herr Khan ging am Montagmorgen zur Ärztin." }
+    - { en: "My head hurts, my back hurts and my fingers hurt.", de: "Mein Kopf tut weh, mein Rücken tut weh und meine Finger tun weh.", voice: khan }
+    - { en: "May I see your hands, please?", de: "Darf ich bitte Ihre Hände sehen?", voice: ruby }
+    - { en: "The doctor looked at his red fingers.", de: "Die Ärztin schaute sich seine roten Finger an." }
+    - { en: "What did you do at the weekend?", de: "Was haben Sie am Wochenende gemacht?", voice: ruby }
+    - { en: "I played the guitar for ten hours.", de: "Ich habe zehn Stunden Gitarre gespielt.", voice: khan }
+    - { en: "The doctor gave him a small box from the chemist's.", de: "Die Ärztin gab ihm eine kleine Schachtel aus der Apotheke." }
+    - { en: "It wasn't medicine. It was for his neighbours' ears!", de: "Es war keine Medizin. Es war für die Ohren seiner Nachbarn!" }
+  questions:
+    - q: "Was tut Herrn Khan weh?"
+      options:
+        - "Kopf, Rücken und Finger"
+        - "Nur der Kopf"
+        - "Bauch und Beine"
+    - q: "Warum hat er Schmerzen?"
+      options:
+        - "Er hat zu lange Gitarre gespielt."
+        - "Er ist hingefallen."
+        - "Er hat zu viel korrigiert."
+    - q: "Was ist wohl in der Schachtel?"
+      options:
+        - "Ohrstöpsel"
+        - "Tabletten"
+        - "Gitarrensaiten"
+
+listening:
+  title: "In der Apotheke"
+  setting: "Du wartest in einer Apotheke und hörst dem Gespräch vor dir zu."
+  lines:
+    - { en: "Good morning! Could you help me, please?", de: "Guten Morgen! Könnten Sie mir bitte helfen?", voice: khan }
+    - { en: "Of course. What's the problem?", de: "Natürlich. Was ist denn los?", voice: rose }
+    - { en: "My son's stomach hurts, and he didn't sleep.", de: "Meinem Sohn tut der Bauch weh und er hat nicht geschlafen.", voice: khan }
+    - { en: "Oh dear. What did he eat yesterday?", de: "Ach herrje. Was hat er gestern gegessen?", voice: rose }
+    - { en: "He was at a party. He ate six pieces of cake!", de: "Er war auf einer Party. Er hat sechs Stück Kuchen gegessen!", voice: khan }
+    - { en: "Then he must drink a lot of tea and stay in bed today.", de: "Dann muss er viel Tee trinken und heute im Bett bleiben.", voice: rose }
+    - { en: "And no more cake, please!", de: "Und bitte keinen Kuchen mehr!", voice: rose }
+  gist:
+    q: "Warum ist der Mann in der Apotheke?"
+    options:
+      - "Sein Sohn hat Bauchschmerzen."
+      - "Er selbst hat Kopfschmerzen."
+      - "Er sucht eine Ärztin."
+  details:
+    - q: "Wo war der Sohn gestern?"
+      options:
+        - "Auf einer Party"
+        - "In der Schule"
+        - "Beim Arzt"
+    - q: "Wie viele Stücke Kuchen hat er gegessen?"
+      options:
+        - "Sechs"
+        - "Sieben"
+        - "Zwei"
+    - q: "Was soll er heute tun?"
+      options:
+        - "Tee trinken und im Bett bleiben"
+        - "Zum Arzt gehen"
+        - "Spazieren gehen"
+  points:
+    - "Dem Sohn tut der Bauch weh."
+    - "Er war gestern auf einer Party und aß sechs Stück Kuchen."
+    - "Er soll viel Tee trinken."
+    - "Er soll heute im Bett bleiben."
+
+reading:
+  title: "The new boy"
+  words:
+    - { id: silly, en: "silly", de: "albern" }
+    - { id: bully, en: "bully", de: "Mobber, Mobberin" }
+    - { id: to-be-afraid, en: "to be afraid", de: "Angst haben" }
+    - { id: nickname, en: "nickname", de: "Spitzname" }
+    - { id: corner, en: "corner", de: "Ecke" }
+    - { id: courage, en: "courage", de: "Mut" }
+    - { id: to-stand-up, en: "to stand up", de: "aufstehen (vom Stuhl)" }
+    - { id: together, en: "together", de: "zusammen" }
+    - { id: to-nod, en: "to nod", de: "nicken" }
+    - { id: to-smile, en: "to smile", de: "lächeln" }
+  lines:
+    - { en: "Sam was new at school, and he had no friends.", de: "Sam war neu an der Schule und hatte keine Freunde." }
+    - { en: "He always sat in the corner, alone at lunch.", de: "Er saß beim Mittagessen immer allein in der Ecke." }
+    - { en: "Two bullies gave him a silly nickname.", de: "Zwei Mobber gaben ihm einen albernen Spitznamen." }
+    - { en: "Many pupils saw it, but they were afraid.", de: "Viele Schüler sahen es, aber sie hatten Angst." }
+    - { en: "Then Ruby stood up and took her plate.", de: "Dann stand Ruby auf und nahm ihren Teller." }
+    - { en: "May I sit here? she asked, and Sam nodded.", de: "Darf ich hier sitzen?, fragte sie, und Sam nickte." }
+    - { en: "Ben followed her, and soon twelve pupils sat together.", de: "Ben folgte ihr und bald saßen zwölf Schüler zusammen." }
+    - { en: "The bullies went away, and Sam smiled for the first time.", de: "Die Mobber gingen weg und Sam lächelte zum ersten Mal." }
+  questions:
+    - q: "Wo saß Sam in der Mittagspause?"
+      options:
+        - "Allein in der Ecke"
+        - "Neben Ruby"
+        - "Auf dem Schulhof"
+    - q: "Warum half ihm zuerst niemand?"
+      options:
+        - "Die anderen hatten Angst."
+        - "Niemand hat es gesehen."
+        - "Sam wollte keine Hilfe."
+    - q: "Was machte Ruby?"
+      options:
+        - "Sie setzte sich zu ihm."
+        - "Sie rief den Lehrer."
+        - "Sie schrie die Mobber an."
+
+literal:
+  dialog:
+    - "Oh, hallo. Du kannst sitzen nieder."
+    - "Was-ist das Problem? Bist du traurig?"
+    - "Ben schrie an mich, und ich schrie an ihn."
+    - "Wer begann den Streit?"
+    - "Ich tue-nicht wissen. Ich zerbrach sein Lineal, aber es war ein Unfall!"
+    - "Tatest du sagen Entschuldigung?"
+    - "Nein, ich tat-nicht. Er war so wütend."
+    - "Lass-uns gehen zu ihm. Du kannst reden zu jedem anderen."
+    - "OK. Könntest du kommen mit mir?"
+    - "Von Kurs! Schau, er-ist kommend zu uns."
+    - "Und er-hat bekommen zwei Eis Cremes. Eins ist für mich!"
+  story:
+    - "Herr Khan ging zu dem Arzt an Montag Morgen."
+    - "Mein Kopf schmerzt, mein Rücken schmerzt und meine Finger schmerzen."
+    - "Darf ich sehen Ihre Hände, bitte?"
+    - "Der Arzt schaute auf seine roten Finger."
+    - "Was taten Sie tun an dem Wochenende?"
+    - "Ich spielte die Gitarre für zehn Stunden."
+    - "Der Arzt gab ihm eine kleine Schachtel von der Apotheke."
+    - "Es war-nicht Medizin. Es war für seiner Nachbarn Ohren!"
+  listening:
+    - "Guten Morgen! Könnten Sie helfen mir, bitte?"
+    - "Von Kurs. Was-ist das Problem?"
+    - "Meines Sohnes Bauch schmerzt, und er tat-nicht schlafen."
+    - "Oh je. Was tat er essen gestern?"
+    - "Er war an einer Party. Er aß sechs Stücke von Kuchen!"
+    - "Dann er muss trinken eine Menge von Tee und bleiben in Bett heute."
+    - "Und nicht mehr Kuchen, bitte!"
+  reading:
+    - "Sam war neu an Schule, und er hatte keine Freunde."
+    - "Er immer saß in der Ecke, allein an Mittagessen."
+    - "Zwei Mobber gaben ihm einen albernen Spitznamen."
+    - "Viele Schüler sahen es, aber sie waren ängstlich."
+    - "Dann Ruby stand auf und nahm ihren Teller."
+    - "Darf ich sitzen hier? sie fragte, und Sam nickte."
+    - "Ben folgte ihr, und bald zwölf Schüler saßen zusammen."
+    - "Die Mobber gingen weg, und Sam lächelte für das erste Mal."

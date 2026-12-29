@@ -1,0 +1,302 @@
+id: dreams
+title: "Was wäre, wenn"
+subtitle: "Träumen, wünschen und Rat geben"
+stage: 4
+picture:
+  en: "The Twelve Apostles"
+  de: "Die Zwölf Apostel an der Great Ocean Road"
+  about: "Wind und Wellen haben diese Felsen aus der Küste gewaschen. Zwölf waren es nie, der Name klang nur gut. 2005 stürzte einer von ihnen ins Meer. Früher hieß die Gruppe „Die Sau und ihre Ferkel“."
+lessons:
+  - rule:
+      id: would-could
+      title: "Ich würde, ich könnte: would, could"
+      text:
+        - "*Would* und die Grundform heißen „würde“: *I would travel*, kurz *I'd travel*. „Nicht“ heißt *wouldn't*."
+        - "*Could* heißt nicht nur „konnte“, sondern auch „könnte“: *We could go to the beach.*"
+      examples:
+        - { en: "I'd love to come.", de: "Ich würde sehr gern kommen." }
+        - { en: "She wouldn't like it.", de: "Es würde ihr nicht gefallen." }
+        - { en: "What would you do?", de: "Was würdest du tun?" }
+        - { en: "We could take the train.", de: "Wir könnten den Zug nehmen." }
+      note: "Das *'d* kennst du von *I'd like*. Es ist dasselbe *would*: „ich würde mögen“."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Beide Sätze beschreiben etwas, das nur gedacht ist. Welches Wort zeigt das?"
+      options: [ "„would“ und „could“", "„live“ und „travel“", "„in“ und „to“" ]
+    words:
+      - { id: to-imagine, en: "to imagine", de: "sich vorstellen" }
+      - { id: to-travel, en: "to travel", de: "reisen" }
+      - { id: dream, en: "dream", de: "Traum" }
+      - { id: rich, en: "rich", de: "reich" }
+      - { id: future, en: "future", de: "Zukunft" }
+    sentences:
+      - { id: s01, en: "I would live in a lighthouse.", de: "Ich würde in einem Leuchtturm wohnen.", alt: [ "I'd live in a lighthouse." ], gap: [ "live", "lived", "living" ], why: "Nach *would* steht die Grundform.", rule: would-could }
+      - { id: s02, en: "What would you do in my place?", de: "Was würdest du an meiner Stelle tun?", alt: [ "What would you do if you were me?" ], gap: [ "would", "will", "are" ], why: "„Würdest du“ heißt *would you*.", rule: would-could }
+      - { id: s03, en: "We could travel to Tasmania.", de: "Wir könnten nach Tasmanien reisen.", alt: [ "We could go to Tasmania." ], gap: [ "could", "can", "are" ], why: "„Wir könnten“ heißt *we could*.", rule: would-could }
+      - { id: s04, en: "Imagine a world without school!", de: "Stell dir eine Welt ohne Schule vor!", gap: [ "Imagine", "Imagines", "Imagining" ], why: "Eine Aufforderung steht in der Grundform.", rule: imperative }
+      - { id: s05, en: "I would never forget such a dream.", de: "So einen Traum würde ich nie vergessen.", alt: [ "I'd never forget a dream like that.", "I would never forget a dream like this." ], gap: [ "forget", "forgot", "forgetting" ], why: "Nach *would* steht die Grundform, auch mit *never* dazwischen.", rule: would-could }
+      - { id: s06, en: "Nobody knows the future.", de: "Niemand kennt die Zukunft.", alt: [ "No one knows the future." ], gap: [ "knows", "know", "knowing" ], why: "*Nobody* steht mit der Einzahl, also mit -s.", rule: something-anything }
+  - rule:
+      id: if-would
+      title: "Wenn ich reich wäre: if, would"
+      text:
+        - "Für etwas, das nur ausgedacht ist, steht nach *if* die Vergangenheit und im anderen Teil *would*: *If I had a boat, I would sail.*"
+        - "Es geht trotzdem um jetzt. Die Vergangenheit zeigt nur: Es ist nicht wirklich so."
+      examples:
+        - { en: "If I had time, I'd help you.", de: "Wenn ich Zeit hätte, würde ich dir helfen." }
+        - { en: "If he asked me, I'd say yes.", de: "Wenn er mich fragen würde, würde ich Ja sagen." }
+        - { en: "What would you do if you won?", de: "Was würdest du tun, wenn du gewinnen würdest?" }
+      note: "Vergleiche: *If I win, I'll buy a boat* heißt: Es kann gut sein. *If I won, I'd buy a boat* heißt: Es ist eher ein Traum."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Die Sätze handeln von etwas Ausgedachtem. Was steht direkt nach „if“?"
+      options: [ "Ein Verb in der Vergangenheit", "„would“", "„will“" ]
+    words:
+      - { id: prize, en: "prize", de: "Preis, Gewinn" }
+      - { id: to-spend, en: "to spend", de: "ausgeben, verbringen" }
+      - { id: to-share, en: "to share", de: "teilen" }
+      - { id: poor, en: "poor", de: "arm" }
+      - { id: to-change, en: "to change", de: "ändern, sich verändern" }
+    sentences:
+      - { id: s07, en: "If I won the prize, I would share it.", de: "Wenn ich den Preis gewinnen würde, würde ich ihn teilen.", alt: [ "I would share the prize if I won it.", "I would share it if I won the prize." ], gap: [ "won", "win", "would win" ], why: "Nach *if* steht hier die Vergangenheit: *win, won*.", rule: if-would }
+      - { id: s08, en: "If we had more money, we would travel more.", de: "Wenn wir mehr Geld hätten, würden wir mehr reisen.", alt: [ "We would travel more if we had more money." ], gap: [ "had", "have", "would have" ], why: "Nach *if* steht hier die Vergangenheit: *have, had*.", rule: if-would }
+      - { id: s09, en: "What would you change if you could?", de: "Was würdest du ändern, wenn du könntest?", alt: [ "If you could, what would you change?" ], gap: [ "could", "can", "will" ], why: "Nach *if* steht hier *could*, die Vergangenheit von *can*.", rule: if-would }
+      - { id: s10, en: "I wouldn't spend it on clothes.", de: "Ich würde es nicht für Kleidung ausgeben.", alt: [ "I wouldn't spend it on clothing." ], gap: [ "spend", "spent", "spending" ], why: "Nach *wouldn't* steht die Grundform.", rule: would-could }
+      - { id: s11, en: "If she knew the answer, she would tell us.", de: "Wenn sie die Antwort wüsste, würde sie es uns sagen.", alt: [ "She would tell us if she knew the answer." ], gap: [ "knew", "knows", "know" ], why: "Nach *if* steht hier die Vergangenheit: *know, knew*.", rule: if-would }
+      - { id: s12, en: "My aunt was poor when she was young.", de: "Meine Tante war arm, als sie jung war.", alt: [ "When she was young, my aunt was poor.", "When my aunt was young, she was poor.", "My aunt was poor when she was a girl." ] }
+  - rule:
+      id: if-i-were-you
+      title: "An deiner Stelle: if I were you"
+      text:
+        - "*If I were you, I would …* ist ein fertiger Baustein für Ratschläge: „an deiner Stelle würde ich …“."
+        - "Bei *be* nimmt man in solchen Sätzen gern *were* für alle: *if I were, if he were, if it were*."
+      examples:
+        - { en: "If I were you, I'd wait.", de: "An deiner Stelle würde ich warten." }
+        - { en: "If she were here, she'd laugh.", de: "Wenn sie hier wäre, würde sie lachen." }
+        - { en: "If I were taller, I'd play basketball.", de: "Wenn ich größer wäre, würde ich Basketball spielen." }
+      note: "*If I was* hörst du auch oft, besonders beim Sprechen. *If I were you* bleibt aber immer *were*."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Sonst heißt es „I was“. Was steht hier nach „if I“?"
+      options: [ "„were“", "„am“", "„would“" ]
+    words:
+      - { id: instead, en: "instead", de: "stattdessen" }
+      - { id: to-apologise, en: "to apologise", de: "sich entschuldigen" }
+      - { id: argument, en: "argument", de: "Streit" }
+      - { id: honest, en: "honest", de: "ehrlich" }
+      - { id: to-trust, en: "to trust", de: "vertrauen" }
+    sentences:
+      - { id: s13, en: "If I were you, I would apologise.", de: "An deiner Stelle würde ich mich entschuldigen.", alt: [ "I would apologise if I were you.", "If I were you, I'd say sorry.", "In your place I would apologise.", "If I were you, I would apologize." ], gap: [ "were", "am", "would" ], why: "Der Baustein heißt immer *if I were you*.", rule: if-i-were-you }
+      - { id: s14, en: "If he were honest, I would trust him.", de: "Wenn er ehrlich wäre, würde ich ihm vertrauen.", alt: [ "I would trust him if he were honest.", "If he was honest, I would trust him.", "I would trust him if he was honest." ], gap: [ "trust", "trusted", "trusting" ], why: "Nach *would* steht die Grundform.", rule: if-i-were-you }
+      - { id: s15, en: "What should I do instead?", de: "Was soll ich stattdessen tun?", alt: [ "What shall I do instead?", "Instead, what should I do?" ], gap: [ "instead", "although", "unless" ], why: "„Stattdessen“ heißt *instead*.", rule: if-i-were-you }
+      - { id: s16, en: "They had an argument last night.", de: "Sie hatten gestern Abend Streit.", alt: [ "They had a fight last night.", "Last night they had an argument.", "They argued last night.", "They had an argument yesterday evening." ], gap: [ "had", "have", "has" ], why: "Es war gestern, also Vergangenheit.", rule: past-irregular }
+      - { id: s17, en: "If it weren't so late, we could talk.", de: "Wenn es nicht so spät wäre, könnten wir reden.", alt: [ "We could talk if it weren't so late.", "If it wasn't so late, we could talk.", "We could talk if it wasn't so late." ], gap: [ "weren't", "isn't", "won't" ], why: "Es ist nur gedacht, also *weren't*.", rule: if-i-were-you }
+      - { id: s18, en: "To be honest, I forgot your birthday.", de: "Um ehrlich zu sein, habe ich deinen Geburtstag vergessen.", alt: [ "To be honest, I've forgotten your birthday.", "To be honest, I forgot about your birthday." ], gap: [ "honest", "honestly", "truth" ], why: "Nach *be* steht das einfache Wort ohne -ly.", rule: if-i-were-you }
+  - rule:
+      id: i-wish
+      title: "Ich wünschte: I wish"
+      text:
+        - "Nach *I wish* steht die Vergangenheit, obwohl du von jetzt sprichst: *I wish I had a dog*, ich wünschte, ich hätte einen Hund."
+        - "Es ist wie bei *if*: Die Vergangenheit zeigt, dass es nicht so ist."
+      examples:
+        - { en: "I wish I knew his name.", de: "Ich wünschte, ich wüsste seinen Namen." }
+        - { en: "I wish it were summer.", de: "Ich wünschte, es wäre Sommer." }
+        - { en: "I wish I could fly.", de: "Ich wünschte, ich könnte fliegen." }
+      note: "Gute Wünsche sagst du anders: *I hope you have a nice day* oder *Have a nice day!*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Hier wünscht sich jemand etwas für jetzt. In welcher Zeit steht das Verb nach „I wish“?"
+      options: [ "In der Vergangenheit", "In der Gegenwart", "In der Zukunft" ]
+    words:
+      - { id: to-wish, en: "to wish", de: "wünschen" }
+      - { id: patient, en: "patient", de: "geduldig" }
+      - { id: shy, en: "shy", de: "schüchtern" }
+      - { id: garden, en: "garden", de: "Garten" }
+      - { id: language, en: "language", de: "Sprache" }
+    sentences:
+      - { id: s19, en: "I wish we had a garden.", de: "Ich wünschte, wir hätten einen Garten.", alt: [ "I wish that we had a garden." ], gap: [ "had", "have", "will have" ], why: "Nach *I wish* steht die Vergangenheit.", rule: i-wish }
+      - { id: s20, en: "I wish I weren't so shy.", de: "Ich wünschte, ich wäre nicht so schüchtern.", alt: [ "I wish I wasn't so shy.", "I wish that I weren't so shy." ], gap: [ "weren't", "aren't", "won't" ], why: "Nach *I wish* steht die Vergangenheit, bei *be* meist *were*.", rule: i-wish }
+      - { id: s21, en: "I wish I could speak every language.", de: "Ich wünschte, ich könnte jede Sprache sprechen.", alt: [ "I wish I could speak all languages.", "I wish that I could speak every language." ], gap: [ "could", "can", "will" ], why: "Aus *can* wird nach *I wish* *could*.", rule: i-wish }
+      - { id: s22, en: "She wishes she were older.", de: "Sie wünscht sich, sie wäre älter.", alt: [ "She wishes she was older.", "She wishes that she were older." ], gap: [ "wishes", "wish", "wishing" ], why: "*She* braucht die Endung -es.", rule: simple-present }
+      - { id: s23, en: "If I were more patient, I would learn the guitar.", de: "Wenn ich geduldiger wäre, würde ich Gitarre lernen.", alt: [ "I would learn the guitar if I were more patient.", "If I was more patient, I would learn the guitar.", "If I were more patient, I would learn to play the guitar.", "If I were more patient, I would learn guitar." ], gap: [ "were", "am", "would" ], why: "Es ist nur gedacht, also *were*.", rule: if-i-were-you }
+      - { id: s24, en: "Every language has got its own rules.", de: "Jede Sprache hat ihre eigenen Regeln.", alt: [ "Every language has its own rules.", "Each language has its own rules.", "Each language has got its own rules." ], gap: [ "Every", "All", "Both" ], why: "Dahinter steht die Einzahl, also *every*.", rule: each-every-all }
+  - rule:
+      id: would-rather
+      title: "Lieber: I'd rather, I prefer"
+      text:
+        - "„Ich würde lieber“ heißt *I'd rather*, danach steht die Grundform ohne *to*: *I'd rather stay.*"
+        - "Was du allgemein lieber magst, sagst du mit *prefer … to*: *I prefer tea to coffee.*"
+      examples:
+        - { en: "I'd rather walk.", de: "Ich würde lieber laufen." }
+        - { en: "Would you rather eat now or later?", de: "Würdest du lieber jetzt oder später essen?" }
+        - { en: "She prefers cats to dogs.", de: "Sie mag Katzen lieber als Hunde." }
+        - { en: "I'd rather not say.", de: "Das möchte ich lieber nicht sagen." }
+      note: "„Als“ heißt nach *rather* *than*, aber nach *prefer* *to*: *I'd rather read than run.*"
+    discover:
+      sentences: [ s25, s27 ]
+      q: "In beiden Sätzen mag jemand etwas lieber. Wie heißt „als“?"
+      options: [ "Einmal „than“, einmal „to“", "Beide Male „than“", "Beide Male „as“" ]
+    words:
+      - { id: rather, en: "rather", de: "lieber, eher" }
+      - { id: to-prefer, en: "to prefer", de: "lieber mögen, bevorzugen" }
+      - { id: alone, en: "alone", de: "allein" }
+      - { id: crowded, en: "crowded", de: "überfüllt, voll" }
+      - { id: inside, en: "inside", de: "drinnen, hinein" }
+    sentences:
+      - { id: s25, en: "I'd rather go hiking than swim.", de: "Ich würde lieber wandern als schwimmen.", alt: [ "I would rather hike than swim.", "I'd rather go hiking than swimming." ], gap: [ "than", "to", "as" ], why: "Nach *rather* heißt „als“ *than*.", rule: would-rather }
+      - { id: s26, en: "Would you rather stay inside?", de: "Würdest du lieber drinnen bleiben?", alt: [ "Would you prefer to stay inside?", "Would you rather stay indoors?" ], gap: [ "stay", "staying", "to stay" ], why: "Nach *rather* steht die Grundform ohne *to*.", rule: would-rather }
+      - { id: s27, en: "He prefers the desert to the sea.", de: "Er mag die Wüste lieber als das Meer.", alt: [ "He likes the desert better than the sea.", "He likes the desert more than the sea." ], gap: [ "to", "than", "as" ], why: "Nach *prefer* heißt „als“ *to*.", rule: would-rather }
+      - { id: s28, en: "I would rather not go alone.", de: "Ich würde lieber nicht allein gehen.", alt: [ "I'd prefer not to go alone." ], gap: [ "not", "don't", "no" ], why: "„Lieber nicht“ heißt *rather not*.", rule: would-rather }
+      - { id: s29, en: "The beach is too crowded for me.", de: "Der Strand ist mir zu voll.", alt: [ "The beach is too full for me.", "For me the beach is too crowded." ], gap: [ "too", "enough", "much" ], why: "„Zu voll“ heißt *too crowded*.", rule: too-enough }
+      - { id: s30, en: "Which do you prefer, tea or juice?", de: "Was magst du lieber, Tee oder Saft?", alt: [ "What do you prefer, tea or juice?", "Do you prefer tea or juice?", "Which do you like better, tea or juice?", "What do you like better, tea or juice?" ], gap: [ "do", "are", "have" ], why: "Fragen mit einem normalen Verb brauchen *do*.", rule: do-does }
+
+dialog:
+  title: "Wenn wir im Lotto gewinnen"
+  setting: "Du sitzt mit Ben an der Great Ocean Road und schaust auf die Zwölf Apostel. Ben hat ein Los gekauft."
+  partner: ben
+  turns:
+    - { en: "What would you do if we won a million dollars?", de: "Was würdest du tun, wenn wir eine Million Dollar gewinnen würden?" }
+    - options: [ "I'd buy a house with a garden.", "I bought a house with a garden.", "I'd to buy a house with a garden." ]
+      de: "Ich würde ein Haus mit Garten kaufen."
+      why: "„Ich würde“ heißt *I'd*, danach steht die Grundform."
+    - { en: "Boring! I'd rather buy an island.", de: "Langweilig! Ich würde lieber eine Insel kaufen." }
+    - options: [ "Wouldn't you be lonely there?", "Won't you lonely there?", "Wouldn't you are lonely there?" ]
+      de: "Wärst du dort nicht einsam?"
+      why: "Nach *wouldn't you* steht die Grundform *be*."
+    - { en: "I'd take my dogs. And Grandma, if she promised to cook.", de: "Ich würde meine Hunde mitnehmen. Und Oma, wenn sie versprechen würde zu kochen." }
+    - options: [ "And what about me?", "And what is by me?", "And what for I?" ]
+      de: "Und was ist mit mir?"
+      why: "„Was ist mit …?“ heißt *What about …?*"
+    - { en: "If you were nice to me, you could visit me on Sundays.", de: "Wenn du nett zu mir wärst, könntest du mich sonntags besuchen." }
+    - options: [ "I wish I had better friends!", "I wish I have better friends!", "I wish I would better friends!" ]
+      de: "Ich wünschte, ich hätte bessere Freunde!"
+      why: "Nach *I wish* steht die Vergangenheit."
+    - { en: "Ha! Wait, they're reading out the numbers! Seven, eleven, thirty!", de: "Ha! Warte, sie lesen die Zahlen vor! Sieben, elf, dreißig!" }
+    - options: [ "If I were you, I'd look at the ticket.", "If I am you, I look at the ticket.", "If I were you, I looked at the ticket." ]
+      de: "An deiner Stelle würde ich mal nach dem Los schauen."
+      why: "Rat gibst du mit *If I were you, I'd …*"
+    - { en: "We've won! Oh. Two dollars. Would you rather have an ice cream or a very small island?", de: "Wir haben gewonnen! Oh. Zwei Dollar. Hättest du lieber ein Eis oder eine sehr kleine Insel?" }
+
+story:
+  title: "Three wishes for Mr Khan"
+  lines:
+    - { en: "It had been a terrible day, and Mr Khan was sitting alone on the beach.", de: "Es war ein furchtbarer Tag gewesen, und Herr Khan saß allein am Strand." }
+    - { en: "I wish I were twelve again!", de: "Ich wünschte, ich wäre wieder zwölf!", voice: khan }
+    - { en: "Ruby and Ben heard him and had an idea.", de: "Ruby und Ben hörten ihn und hatten eine Idee." }
+    - { en: "If you were twelve, what would you do today?", de: "Wenn Sie zwölf wären, was würden Sie heute tun?", voice: ruby }
+    - { en: "I'd eat chips for breakfast, I'd build a castle, and I wouldn't do any homework!", de: "Ich würde Pommes frühstücken, eine Burg bauen und keine Hausaufgaben machen!", voice: khan }
+    - { en: "One hour later they had built the biggest sandcastle in Australia.", de: "Eine Stunde später hatten sie die größte Sandburg Australiens gebaut." }
+    - { en: "They shared a huge bag of chips and watched the sunset.", de: "Sie teilten sich eine riesige Tüte Pommes und schauten sich den Sonnenuntergang an." }
+    - { en: "And the homework, Mr Khan? You said that you wouldn't do any!", de: "Und die Hausaufgaben, Herr Khan? Sie haben gesagt, dass Sie keine machen würden!", voice: ben }
+    - { en: "That's right. So nobody has to do any tomorrow!", de: "Stimmt. Also muss morgen niemand welche machen!", voice: khan }
+  questions:
+    - { q: "Was wünscht sich Mr Khan?", options: [ "Wieder zwölf zu sein", "Ein Haus am Strand", "Mehr Zeit zum Kochen" ] }
+    - { q: "Was haben sie zusammen gemacht?", options: [ "Eine Sandburg gebaut", "Hausaufgaben gemacht", "Ein Boot gemietet" ] }
+    - { q: "Was gilt für morgen?", options: [ "Niemand muss Hausaufgaben machen.", "Alle bekommen Pommes.", "Die Schule fällt aus." ] }
+
+listening:
+  title: "Umfrage am Strand"
+  setting: "Eine Reporterin vom Radio fragt Leute am Strand, was sie mit viel Geld tun würden. Rose antwortet."
+  figure: rose
+  lines:
+    - { en: "What would I do if I were rich? That's a difficult question.", de: "Was ich tun würde, wenn ich reich wäre? Das ist eine schwierige Frage.", voice: rose }
+    - { en: "I wouldn't buy a bigger house. I'd rather have a smaller one!", de: "Ich würde kein größeres Haus kaufen. Ich hätte lieber ein kleineres!", voice: rose }
+    - { en: "I would travel for a year and learn a new language.", de: "Ich würde ein Jahr lang reisen und eine neue Sprache lernen.", voice: rose }
+    - { en: "My grandson wishes he had a horse, so I'd buy him one.", de: "Mein Enkel wünscht sich ein Pferd, also würde ich ihm eins kaufen.", voice: rose }
+    - { en: "And I'd share the rest with people who are poor.", de: "Und den Rest würde ich mit Menschen teilen, die arm sind.", voice: rose }
+    - { en: "But if I were you, I wouldn't wait for a million dollars.", de: "Aber an Ihrer Stelle würde ich nicht auf eine Million Dollar warten.", voice: rose }
+    - { en: "Life is short, dear. Go swimming today!", de: "Das Leben ist kurz, meine Liebe. Gehen Sie heute schwimmen!", voice: rose }
+  gist: { q: "Worüber spricht Rose?", options: [ "Was sie tun würde, wenn sie reich wäre", "Was sie gestern gekauft hat", "Wie sie reich geworden ist" ] }
+  details:
+    - { q: "Was würde Rose nicht kaufen?", options: [ "Ein größeres Haus", "Ein Pferd", "Ein Boot" ] }
+    - { q: "Wie lange würde sie reisen?", options: [ "Ein Jahr", "Einen Monat", "Zehn Jahre" ] }
+    - { q: "Was rät sie am Ende?", options: [ "Heute schwimmen zu gehen", "Geld zu sparen", "Ein Los zu kaufen" ] }
+  points:
+    - "Rose würde kein größeres Haus kaufen."
+    - "Sie würde ein Jahr reisen und eine Sprache lernen."
+    - "Für Ben würde sie ein Pferd kaufen."
+    - "Den Rest würde sie mit armen Menschen teilen."
+    - "Sie rät, nicht auf das Geld zu warten."
+
+tell:
+  title: "Mein Traumleben"
+  task: "Erzähl, was du tun würdest, wenn alles möglich wäre."
+  voice: ruby
+  cues:
+    - { de: "Wo würdest du leben?", en: "I'd live … because …" }
+    - { de: "Was würdest du jeden Tag tun?", en: "If I …, I would …" }
+    - { de: "Was wünschst du dir für jetzt?", en: "I wish I …" }
+  lines:
+    - { en: "If I could live anywhere, I'd live near the sea.", de: "Wenn ich überall leben könnte, würde ich am Meer leben." }
+    - { en: "I would get up late, play football on the beach and learn a new language every year.", de: "Ich würde spät aufstehen, am Strand Fußball spielen und jedes Jahr eine neue Sprache lernen." }
+    - { en: "I wish I had more time. But I'd rather live now than only dream!", de: "Ich wünschte, ich hätte mehr Zeit. Aber ich lebe lieber jetzt, als nur zu träumen!" }
+
+reading:
+  title: "The genie in the teapot"
+  words:
+    - { id: genie, en: "genie", de: "Flaschengeist" }
+    - { id: teapot, en: "teapot", de: "Teekanne" }
+    - { id: to-rub, en: "to rub", de: "reiben" }
+    - { id: to-appear, en: "to appear", de: "erscheinen" }
+    - { id: to-disappear, en: "to disappear", de: "verschwinden" }
+    - { id: invisible, en: "invisible", de: "unsichtbar" }
+    - { id: palace, en: "palace", de: "Palast" }
+    - { id: servant, en: "servant", de: "Diener, Dienerin" }
+    - { id: to-regret, en: "to regret", de: "bereuen" }
+    - { id: sausage, en: "sausage", de: "Würstchen" }
+  lines:
+    - { en: "Ben found an old teapot on the beach and rubbed it.", de: "Ben fand am Strand eine alte Teekanne und rieb daran." }
+    - { en: "A tired genie appeared. You've got three wishes, but be quick!", de: "Ein müder Flaschengeist erschien. Du hast drei Wünsche, aber mach schnell!" }
+    - { en: "I wish I were invisible!", de: "Ich wünschte, ich wäre unsichtbar!", voice: ben }
+    - { en: "Ben disappeared, and a dog walked right into him.", de: "Ben verschwand, und ein Hund lief direkt in ihn hinein." }
+    - { en: "For his second wish he asked for a palace with a hundred servants.", de: "Als zweiten Wunsch wollte er einen Palast mit hundert Dienern." }
+    - { en: "But the servants couldn't see him, so nobody brought him any food.", de: "Aber die Diener konnten ihn nicht sehen, also brachte ihm niemand etwas zu essen." }
+    - { en: "If I were you, I would think carefully about the last wish.", de: "An deiner Stelle würde ich gut über den letzten Wunsch nachdenken.", voice: rose }
+    - { en: "Ben was so hungry that he didn't think at all. I wish I had a sausage!", de: "Ben war so hungrig, dass er überhaupt nicht nachdachte. Ich wünschte, ich hätte ein Würstchen!" }
+    - { en: "He has never regretted it. It was a very good sausage.", de: "Er hat es nie bereut. Es war ein sehr gutes Würstchen." }
+  questions:
+    - { q: "Was war Bens erster Wunsch?", options: [ "Unsichtbar zu sein", "Ein Palast", "Ein Hund" ] }
+    - { q: "Warum bekam er im Palast nichts zu essen?", options: [ "Niemand konnte ihn sehen.", "Es gab keine Küche.", "Die Diener schliefen." ] }
+    - { q: "Was wünschte er sich zuletzt?", options: [ "Ein Würstchen", "Wieder sichtbar zu sein", "Noch drei Wünsche" ] }
+
+literal:
+  dialog:
+    - "Was würdest du tun wenn wir gewannen eine Million Dollar?"
+    - "Ich-würde kaufen ein Haus mit einem Garten."
+    - "Langweilig! Ich-würde lieber kaufen eine Insel."
+    - "Würdest-nicht du sein einsam dort?"
+    - "Ich-würde nehmen meine Hunde. Und Oma, wenn sie versprach zu kochen."
+    - "Und was über mich?"
+    - "Wenn du warst nett zu mir, du könntest besuchen mich an Sonntagen."
+    - "Ich wünsche ich hatte bessere Freunde!"
+    - "Ha! Warte, sie-sind lesend aus die Nummern! Sieben, elf, dreißig!"
+    - "Wenn ich wäre du, ich-würde schauen auf das Los."
+    - "Wir-haben gewonnen! Oh. Zwei Dollar. Würdest du lieber haben ein Eis Creme oder eine sehr kleine Insel?"
+  story:
+    - "Es hatte gewesen ein schrecklicher Tag, und Herr Khan war sitzend allein an dem Strand."
+    - "Ich wünsche ich wäre zwölf wieder!"
+    - "Ruby und Ben hörten ihn und hatten eine Idee."
+    - "Wenn Sie wären zwölf, was würden Sie tun heute?"
+    - "Ich-würde essen Pommes für Frühstück, ich-würde bauen eine Burg, und ich würde-nicht tun irgendwelche Hausaufgaben!"
+    - "Eine Stunde später sie hatten gebaut die größte Sandburg in Australien."
+    - "Sie teilten eine riesige Tüte von Pommes und schauten den Sonnenuntergang."
+    - "Und die Hausaufgaben, Herr Khan? Sie sagten dass Sie würden-nicht tun welche!"
+    - "Das-ist richtig. Also niemand hat zu tun welche morgen!"
+  listening:
+    - "Was würde ich tun wenn ich wäre reich? Das-ist eine schwierige Frage."
+    - "Ich würde-nicht kaufen ein größeres Haus. Ich-würde lieber haben ein kleineres eines!"
+    - "Ich würde reisen für ein Jahr und lernen eine neue Sprache."
+    - "Mein Enkel wünscht er hatte ein Pferd, also ich-würde kaufen ihm eines."
+    - "Und ich-würde teilen den Rest mit Leuten die sind arm."
+    - "Aber wenn ich wäre du, ich würde-nicht warten auf eine Million Dollar."
+    - "Leben ist kurz, Schatz. Geh schwimmend heute!"
+  reading:
+    - "Ben fand eine alte Tee-Kanne an dem Strand und rieb sie."
+    - "Ein müder Flaschengeist erschien. Du-hast bekommen drei Wünsche, aber sei schnell!"
+    - "Ich wünsche ich wäre unsichtbar!"
+    - "Ben verschwand, und ein Hund lief direkt in ihn."
+    - "Für seinen zweiten Wunsch er bat um einen Palast mit einem hundert Dienern."
+    - "Aber die Diener konnten-nicht sehen ihn, also niemand brachte ihm irgendwelches Essen."
+    - "Wenn ich wäre du, ich würde denken sorgfältig über den letzten Wunsch."
+    - "Ben war so hungrig dass er tat-nicht denken im Geringsten. Ich wünsche ich hatte ein Würstchen!"
+    - "Er hat nie bereut es. Es war ein sehr gutes Würstchen."

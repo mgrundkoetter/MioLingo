@@ -20,8 +20,8 @@ export function checkAnswer(given: string, accepted: readonly string[]): Verdict
   return 'wrong'
 }
 
-/** Ob die Antwort gilt, hängt bei fehlenden Akzenten von der Sprache ab. */
-export const isAccepted = (verdict: Verdict) => verdict === 'correct' || (verdict === 'accent' && !language.strictSpelling)
+/** Ob die Antwort gilt, hängt bei fehlenden Zeichen von der Sprache ab. Der Schulpfad ist immer streng. */
+export const isAccepted = (verdict: Verdict, strict = language.strictSpelling) => verdict === 'correct' || (verdict === 'accent' && !strict)
 
 /** Substantive werden mit Artikel gelernt und abgefragt. */
 export const needsArticle = ({ kind, text }: { kind: string; text: string }) => kind === 'word' && language.hasArticle(text)

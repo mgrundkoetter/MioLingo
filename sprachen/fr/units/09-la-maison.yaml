@@ -1,0 +1,322 @@
+id: la-maison
+title: Wohnen und Tagesablauf
+subtitle: "Räume beschreiben und vom Morgen bis zum Abend erzählen"
+stage: 3
+picture:
+  fr: "La ville de Gruyères"
+  de: "Das Städtchen Greyerz"
+  about: "Aus dieser Gegend kommt der Käse, der so heißt wie die Stadt: Gruyère, auf Deutsch Greyerzer. Im Wappen steht ein Kranich, auf Französisch *grue*. Autos müssen vor dem Städtchen parken."
+lessons:
+  - rule:
+      id: reflexiv
+      title: "Sich waschen, sich anziehen"
+      text:
+        - "Manche Verben haben ein „sich“ dabei: *se laver* (sich waschen). Es wechselt mit der Person: *je me*, *tu te*, *il se*, *nous nous*, *vous vous*, *ils se*."
+        - "Viele davon haben im Deutschen kein „sich“: *se lever* (aufstehen), *se coucher* (ins Bett gehen)."
+      examples:
+        - { fr: "je me lève", de: "ich stehe auf" }
+        - { fr: "tu te laves", de: "du wäschst dich" }
+        - { fr: "il s'habille", de: "er zieht sich an" }
+        - { fr: "nous nous couchons", de: "wir gehen ins Bett" }
+        - { fr: "ils ne se lèvent pas", de: "sie stehen nicht auf" }
+      note: "Bei *se lever* bekommt das e in der Mitte einen Akzent, wenn die Endung stumm ist: *je me lève*, aber *nous nous levons*."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Welches kleine Wort gehört in beiden Sätzen zum Verb?"
+      options:
+        - "„Me“ und „se“, also „mich“ und „sich“"
+        - "„À“ und „heures“"
+        - "„Je“ und „elle“"
+    words:
+      - { id: se-lever, fr: "se lever", de: "aufstehen" }
+      - { id: se-laver, fr: "se laver", de: "sich waschen" }
+      - { id: s-habiller, fr: "s'habiller", de: "sich anziehen" }
+      - { id: se-coucher, fr: "se coucher", de: "ins Bett gehen" }
+      - { id: le-reveil, fr: "le réveil", de: "der Wecker" }
+    sentences:
+      - { id: s01, fr: "Je me lève à sept heures.", de: "Ich stehe um sieben Uhr auf.", alt: [ "À sept heures, je me lève." ], gap: [ "me", "se", "te" ], why: "Zu *je* gehört *me*.", rule: reflexiv }
+      - { id: s02, fr: "Elle se couche très tard.", de: "Sie geht sehr spät ins Bett.", alt: [ "Elle va au lit très tard.", "Elle va se coucher très tard." ], gap: [ "se", "te", "me" ], why: "Zu *elle* gehört *se*.", rule: reflexiv }
+      - { id: s03, fr: "Tu te laves avec de l'eau froide ?", de: "Wäschst du dich mit kaltem Wasser?", alt: [ "Est-ce que tu te laves avec de l'eau froide ?", "Tu te laves à l'eau froide ?", "Est-ce que tu te laves à l'eau froide ?" ], gap: [ "te", "se", "me" ], why: "Zu *tu* gehört *te*.", rule: reflexiv }
+      - { id: s04, fr: "Nous nous habillons vite.", de: "Wir ziehen uns schnell an.", alt: [ "On s'habille vite." ], gap: [ "habillons", "habiller", "habillez" ], why: "Bei *nous* endet das Verb auf -ons. Das zweite *nous* heißt „uns“.", rule: reflexiv }
+      - { id: s05, fr: "Malik n'écoute pas son réveil.", de: "Malik hört nicht auf seinen Wecker.", alt: [ "Malik écoute pas son réveil." ] }
+      - { id: s06, fr: "Les enfants se lèvent.", de: "Die Kinder stehen auf.", gap: [ "se", "les", "leur" ], why: "Auch in der Mehrzahl heißt „sich“ *se*.", rule: reflexiv }
+  - rule:
+      id: y
+      title: "Dort und dorthin: y"
+      text:
+        - "*Y* heißt „dort“ oder „dorthin“. Es ersetzt einen Ort, den alle schon kennen: *Tu vas à Paris ? – Oui, j'y vais.*"
+        - "Es steht wie *le* und *en* direkt vor dem Verb. Bei zwei Verben steht es vor der Grundform: *Je veux y aller.*"
+      examples:
+        - { fr: "J'y vais.", de: "Ich gehe hin." }
+        - { fr: "Nous y mangeons.", de: "Wir essen dort." }
+        - { fr: "Elle n'y est pas.", de: "Sie ist nicht dort." }
+        - { fr: "On y va !", de: "Los geht's!" }
+      note: "Das *y* in *il y a* ist das gleiche Wort. Wörtlich heißt es „es hat dort“."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Es geht um die Küche und um Freiburg. Welches Wort steht für den Ort?"
+      options:
+        - "„Y“"
+        - "„En“"
+        - "„Vais“"
+    words:
+      - { id: la-cuisine, fr: "la cuisine", de: "die Küche" }
+      - { id: la-chambre, fr: "la chambre", de: "das Schlafzimmer" }
+      - { id: le-salon, fr: "le salon", de: "das Wohnzimmer" }
+      - { id: la-salle-de-bains, fr: "la salle de bains", de: "das Badezimmer" }
+      - { id: un-escalier, fr: "un escalier", de: "eine Treppe" }
+    sentences:
+      - { id: s07, fr: "La cuisine ? J'y vais.", de: "Die Küche? Ich gehe hin.", alt: [ "La cuisine ? Moi, j'y vais." ], gap: [ "J'y", "J'en", "Je la" ], why: "„Dorthin“ heißt *y*. Davor steht *j'*.", rule: y }
+      - { id: s08, fr: "Fribourg ? Nous y allons demain.", de: "Freiburg? Wir fahren morgen hin.", alt: [ "Fribourg ? Demain, nous y allons.", "Fribourg ? On y va demain.", "Fribourg ? Demain, on y va." ], gap: [ "y", "en", "la" ], why: "Ein Ort wird zu *y*.", rule: y }
+      - { id: s09, fr: "La salle de bains est à côté de ma chambre.", de: "Das Badezimmer ist neben meinem Zimmer.", gap: [ "ma", "mon", "mes" ], why: "*Chambre* ist weiblich, also *ma*.", rule: possessiv }
+      - { id: s10, fr: "Mon chat est dans le salon. Il y dort.", de: "Meine Katze ist im Wohnzimmer. Sie schläft dort.", gap: [ "y", "en", "le" ], why: "„Dort“ heißt *y*.", rule: y }
+      - { id: s11, fr: "Tu veux y aller aussi ?", de: "Willst du auch hingehen?", alt: [ "Est-ce que tu veux y aller aussi ?", "Tu veux aussi y aller ?", "Veux-tu y aller aussi ?" ], gap: [ "y", "en", "là" ], why: "Bei zwei Verben steht *y* vor der Grundform.", rule: y }
+      - { id: s12, fr: "Attention, l'escalier est dangereux !", de: "Vorsicht, die Treppe ist gefährlich!" }
+  - rule:
+      id: avant-apres
+      title: "Vorher und nachher"
+      text:
+        - "*Avant* (vor) und *après* (nach) stehen vor einer Zeit oder einem Ereignis: *avant midi*, *après le film*."
+        - "Vor einem Verb heißt „bevor“ *avant de*: *avant de manger*, bevor ich esse. Das geht, wenn die Person gleich bleibt."
+      examples:
+        - { fr: "avant le petit-déjeuner", de: "vor dem Frühstück" }
+        - { fr: "après l'école", de: "nach der Schule" }
+        - { fr: "avant de partir", de: "bevor wir losfahren" }
+        - { fr: "Et après ?", de: "Und danach?" }
+      note: "*Avant* und *après* gelten für die Zeit. „Vor dem Haus“ heißt *devant la maison*, „hinter dem Haus“ *derrière la maison*."
+    discover:
+      sentences: [ s13, s15 ]
+      q: "Einmal steht „avant de“, einmal nur „avant“. Woran liegt das?"
+      options:
+        - "„De“ steht, wenn ein Verb folgt."
+        - "„De“ steht nur am Abend."
+        - "„De“ steht bei „je“."
+    words:
+      - { id: la-douche, fr: "la douche", de: "die Dusche" }
+      - { id: ranger, fr: "ranger", de: "aufräumen" }
+      - { id: la-vaisselle, fr: "la vaisselle", de: "das Geschirr" }
+      - { id: nettoyer, fr: "nettoyer", de: "putzen" }
+      - { id: le-soir, fr: "le soir", de: "der Abend" }
+    sentences:
+      - { id: s13, fr: "Range ta chambre avant de sortir !", de: "Räum dein Zimmer auf, bevor du rausgehst!", alt: [ "Avant de sortir, range ta chambre !" ], gap: [ "de", "du", "à" ], why: "Vor einem Verb heißt es *avant de*.", rule: avant-apres }
+      - { id: s14, fr: "Après le dîner, je fais la vaisselle.", de: "Nach dem Abendessen spüle ich das Geschirr.", alt: [ "Je fais la vaisselle après le dîner.", "Après le dîner, je lave la vaisselle." ], gap: [ "Après", "Avant", "Derrière" ], why: "„Nach“ heißt bei der Zeit *après*.", rule: avant-apres }
+      - { id: s15, fr: "Je prends une douche avant le petit-déjeuner.", de: "Ich dusche vor dem Frühstück.", alt: [ "Avant le petit-déjeuner, je prends une douche.", "Je me douche avant le petit-déjeuner.", "Avant le petit-déjeuner, je me douche." ], gap: [ "avant", "devant", "derrière" ], why: "„Vor“ heißt bei der Zeit *avant*. *Devant* gilt für Orte.", rule: avant-apres }
+      - { id: s16, fr: "Papi nettoie la cuisine tous les jours.", de: "Papi putzt jeden Tag die Küche.", alt: [ "Tous les jours, Papi nettoie la cuisine.", "Papi nettoie la cuisine chaque jour.", "Chaque jour, Papi nettoie la cuisine." ], gap: [ "tous", "tout", "toutes" ], why: "*Les jours* ist männlich und Mehrzahl, also *tous*.", rule: tout-chaque }
+      - { id: s17, fr: "Et après, qu'est-ce que tu fais ?", de: "Und was machst du danach?", alt: [ "Et qu'est-ce que tu fais après ?", "Et après, tu fais quoi ?", "Et tu fais quoi après ?", "Et après, que fais-tu ?" ], gap: [ "fais", "fait", "faites" ], why: "Zu *tu* gehört *fais*.", rule: faire }
+      - { id: s18, fr: "Le soir, je lis dans mon lit.", de: "Abends lese ich im Bett.", alt: [ "Je lis dans mon lit le soir.", "Le soir, je lis au lit." ] }
+  - rule:
+      id: depuis
+      title: "Seit: depuis"
+      text:
+        - "*Depuis* heißt „seit“. Es passt zu einem Zeitpunkt (*depuis lundi*) und zu einer Dauer (*depuis deux ans*)."
+        - "Was bis heute andauert, steht wie im Deutschen in der Gegenwart: *J'habite ici depuis un an.*"
+      examples:
+        - { fr: "depuis ce matin", de: "seit heute Morgen" }
+        - { fr: "depuis trois jours", de: "seit drei Tagen" }
+        - { fr: "Depuis quand ?", de: "Seit wann?" }
+      note: "Ist etwas schon vorbei, nimmst du *pendant*: *Nous avons joué pendant une heure.*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "„Seit einem Jahr“, „seit gestern“: In welcher Zeit steht das Verb?"
+      options:
+        - "In der Gegenwart, wie im Deutschen"
+        - "In der Vergangenheit mit „avoir“"
+        - "In der Grundform"
+    words:
+      - { id: un-appartement, fr: "un appartement", de: "eine Wohnung" }
+      - { id: demenager, fr: "déménager", de: "umziehen" }
+      - { id: le-quartier, fr: "le quartier", de: "das Stadtviertel" }
+      - { id: un-immeuble, fr: "un immeuble", de: "ein Wohnhaus" }
+      - { id: depuis, fr: "depuis", de: "seit" }
+    sentences:
+      - { id: s19, fr: "J'habite ici depuis un an.", de: "Ich wohne seit einem Jahr hier.", alt: [ "Depuis un an, j'habite ici.", "J'habite ici depuis une année." ], gap: [ "depuis", "pendant", "avant" ], why: "„Seit“ heißt *depuis*.", rule: depuis }
+      - { id: s20, fr: "Il pleut depuis hier.", de: "Es regnet seit gestern.", alt: [ "Depuis hier, il pleut." ], gap: [ "pleut", "pleure", "plu" ], why: "Was noch andauert, steht in der Gegenwart: *il pleut*.", rule: depuis }
+      - { id: s21, fr: "Notre appartement est petit, mais très joli.", de: "Unsere Wohnung ist klein, aber sehr hübsch.", gap: [ "petit", "petite", "petits" ], why: "*Appartement* ist männlich, also ohne -e.", rule: adjektive }
+      - { id: s22, fr: "Depuis quand est-ce que tu attends ?", de: "Seit wann wartest du?", alt: [ "Tu attends depuis quand ?", "Depuis quand attends-tu ?", "Depuis quand tu attends ?" ], gap: [ "Depuis", "Pendant", "Après" ], why: "„Seit wann“ heißt *depuis quand*.", rule: depuis }
+      - { id: s23, fr: "Nous avons déménagé il y a deux mois.", de: "Wir sind vor zwei Monaten umgezogen.", alt: [ "Il y a deux mois, nous avons déménagé.", "On a déménagé il y a deux mois.", "Il y a deux mois, on a déménagé." ], gap: [ "avons", "sommes", "avez" ], why: "*Déménager* steht im Französischen mit *avoir*.", rule: passe-compose }
+      - { id: s24, fr: "J'aime mon quartier.", de: "Ich mag mein Viertel.", alt: [ "J'aime bien mon quartier." ] }
+  - rule:
+      id: a-moi
+      title: "Meins und deins: à moi, le mien"
+      text:
+        - "„Das gehört mir“ heißt *C'est à moi*. Nach *à* stehen *moi*, *toi*, *lui*, *elle*, *nous*, *vous*, *eux* und *elles*."
+        - "„Meiner, meine“ heißt *le mien* und *la mienne*, „deiner, deine“ *le tien* und *la tienne*. Es richtet sich nach dem Ding."
+      examples:
+        - { fr: "Ce livre est à lui.", de: "Dieses Buch gehört ihm." }
+        - { fr: "C'est à qui ?", de: "Wem gehört das?" }
+        - { fr: "ton lit et le mien", de: "dein Bett und meins" }
+        - { fr: "ma chaise et la tienne", de: "mein Stuhl und deiner" }
+      note: "In der Mehrzahl heißt es *les miens*, *les miennes*, *les tiens*, *les tiennes*."
+    discover:
+      sentences: [ s25, s27 ]
+      q: "Einmal steht „la“, einmal „le“. Wonach richtet sich das?"
+      options:
+        - "Nach dem Ding, nicht nach der Person"
+        - "Danach, ob ein Mädchen spricht"
+        - "Nach der Uhrzeit"
+    words:
+      - { id: le-lit, fr: "le lit", de: "das Bett" }
+      - { id: la-chaise, fr: "la chaise", de: "der Stuhl" }
+      - { id: une-armoire, fr: "une armoire", de: "ein Schrank" }
+      - { id: la-couverture, fr: "la couverture", de: "die Decke" }
+      - { id: le-coussin, fr: "le coussin", de: "das Kissen" }
+    sentences:
+      - { id: s25, fr: "Cette couverture est la mienne !", de: "Diese Decke ist meine!", alt: [ "Cette couverture est à moi !", "Cette couverture, c'est la mienne !" ], gap: [ "mienne", "mien", "tienne" ], why: "*Couverture* ist weiblich, also *la mienne*.", rule: a-moi }
+      - { id: s26, fr: "Ce coussin est à toi ?", de: "Gehört dieses Kissen dir?", alt: [ "Est-ce que ce coussin est à toi ?", "C'est ton coussin ?", "Ce coussin est-il à toi ?" ], gap: [ "toi", "tu", "te" ], why: "Nach *à* steht *toi*.", rule: a-moi }
+      - { id: s27, fr: "Mon lit est plus grand que le tien.", de: "Mein Bett ist größer als deins.", gap: [ "tien", "tienne", "mien" ], why: "*Lit* ist männlich, also *le tien*.", rule: a-moi }
+      - { id: s28, fr: "L'armoire est à nous.", de: "Der Schrank gehört uns.", alt: [ "Cette armoire est à nous." ], gap: [ "nous", "notre", "on" ], why: "Nach *à* steht *nous*.", rule: a-moi }
+      - { id: s29, fr: "Il y a un chat sur ma chaise.", de: "Auf meinem Stuhl ist eine Katze.", alt: [ "Sur ma chaise, il y a un chat." ] }
+      - { id: s30, fr: "Je mets les livres dans l'armoire.", de: "Ich stelle die Bücher in den Schrank.", alt: [ "Je range les livres dans l'armoire." ], gap: [ "mets", "met", "mettre" ], why: "Zu *je* gehört *mets*.", rule: boire-mettre }
+
+dialog:
+  title: "Das neue Zimmer"
+  setting: "Léas Familie macht in Greyerz Ferien in einer großen Wohnung. Léa zeigt dir alles."
+  partner: lea
+  turns:
+    - { fr: "Bienvenue ! Voici le salon. La cuisine est à droite.", de: "Willkommen! Das ist das Wohnzimmer. Rechts ist die Küche." }
+    - options: [ "Et où est la salle de bains ?", "Et où est la vaisselle de bains ?", "Et où est le chocolat ?" ]
+      de: "Und wo ist das Badezimmer?"
+      why: "*La salle de bains* ist das Badezimmer."
+    - { fr: "En haut. On y va ?", de: "Oben. Gehen wir hin?" }
+    - options: [ "Oui, allons-y !", "Oui, allons en !", "Oui, allez dormir !" ]
+      de: "Ja, los!"
+      why: "*Y* steht für den Ort, also *allons-y*."
+    - { fr: "Et voici notre chambre. Ce lit est à moi.", de: "Und das ist unser Zimmer. Dieses Bett gehört mir." }
+    - options: [ "Et le mien est où ?", "Et la mienne est où ?", "Et les miens est où ?" ]
+      de: "Und wo ist meins?"
+      why: "*Lit* ist männlich, also *le mien*."
+    - { fr: "À côté de la fenêtre. Tu te lèves à quelle heure ?", de: "Neben dem Fenster. Um wie viel Uhr stehst du auf?" }
+    - options: [ "Je me lève tard, avant midi.", "Je se lève tard, avant midi.", "Je me lève tard, devant midi." ]
+      de: "Ich stehe spät auf, vor zwölf."
+      why: "Zu *je* gehört *me*, und bei der Zeit heißt „vor“ *avant*."
+    - { fr: "Oh là là ! Mon chien se lève à cinq heures, et il dort dans ton lit !", de: "Oje! Mein Hund steht um fünf Uhr auf, und er schläft in deinem Bett!" }
+
+story:
+  title: "Le réveil de Malik"
+  lines:
+    - { fr: "Malik se lève trop tard tous les jours.", de: "Malik steht jeden Tag zu spät auf." }
+    - { fr: "Alors, Léa lui donne un vieux réveil.", de: "Deshalb gibt Léa ihm einen alten Wecker." }
+    - { fr: "Il est très fort. Tu ne dois pas le mettre à côté de ton lit !", de: "Er ist sehr laut. Du darfst ihn nicht neben dein Bett stellen!", voice: lea }
+    - { fr: "Le soir, Malik met le réveil dans l'armoire.", de: "Am Abend stellt Malik den Wecker in den Schrank." }
+    - { fr: "Il se couche et il dort très bien.", de: "Er geht ins Bett und schläft sehr gut." }
+    - { fr: "À six heures, tout l'immeuble se lève.", de: "Um sechs steht das ganze Haus auf." }
+    - { fr: "La voisine chante, les chiens courent dans l'escalier.", de: "Die Nachbarin singt, die Hunde rennen durchs Treppenhaus." }
+    - { fr: "Et Malik ? Il dort encore.", de: "Und Malik? Er schläft noch." }
+  questions:
+    - q: "Was schenkt Léa Malik?"
+      options: [ "Einen Wecker", "Eine Decke", "Einen Schrank" ]
+    - q: "Wo landet das Geschenk am Abend?"
+      options: [ "Im Schrank", "Unter dem Bett", "Bei der Nachbarin" ]
+    - q: "Wer wird um sechs wach?"
+      options: [ "Alle im Haus, nur Malik nicht", "Nur Malik", "Niemand" ]
+
+listening:
+  title: "Ein Tag bei Papi"
+  setting: "Papi Henri erzählt am Telefon, wie sein Tag aussieht."
+  figure: henri
+  lines:
+    - { fr: "Je me lève à six heures, avant le soleil.", de: "Ich stehe um sechs auf, vor der Sonne.", voice: henri }
+    - { fr: "Je prends une douche et je m'habille.", de: "Ich dusche und ziehe mich an.", voice: henri }
+    - { fr: "Après le petit-déjeuner, je vais au jardin et j'y reste jusqu'à midi.", de: "Nach dem Frühstück gehe ich in den Garten und bleibe dort bis zwölf.", voice: henri }
+    - { fr: "L'après-midi, je dors un peu dans le salon.", de: "Am Nachmittag schlafe ich ein bisschen im Wohnzimmer.", voice: henri }
+    - { fr: "Depuis un an, je fais aussi de la musique.", de: "Seit einem Jahr mache ich auch Musik.", voice: henri }
+    - { fr: "Mes voisins ont déménagé.", de: "Meine Nachbarn sind umgezogen.", voice: henri }
+    - { fr: "Et le soir, je me couche à dix heures.", de: "Und abends gehe ich um zehn ins Bett.", voice: henri }
+  gist:
+    q: "Worüber spricht Papi?"
+    options: [ "Über seinen Tagesablauf", "Über seine neue Wohnung", "Über seine Reisepläne" ]
+  details:
+    - q: "Wo ist er am Vormittag?"
+      options: [ "Im Garten", "Im Wohnzimmer", "Auf dem Markt" ]
+    - q: "Was macht er seit einem Jahr?"
+      options: [ "Musik", "Sport", "Einen Kochkurs" ]
+    - q: "Was haben die Nachbarn getan?"
+      options: [ "Sie sind umgezogen.", "Sie haben mitgespielt.", "Sie haben geklingelt." ]
+  points:
+    - "Papi steht um sechs auf."
+    - "Nach dem Frühstück ist er bis mittags im Garten."
+    - "Am Nachmittag schläft er ein bisschen."
+    - "Seit einem Jahr macht er Musik, und die Nachbarn sind umgezogen."
+    - "Um zehn geht er ins Bett."
+
+tell:
+  title: "Mein Tag"
+  task: "Erzähl, wie dein Tag aussieht, vom Aufstehen bis zum Abend."
+  voice: malik
+  cues:
+    - { de: "Wann stehst du auf?", fr: "Je me lève à …" }
+    - { de: "Was machst du danach?", fr: "Après …, je …" }
+    - { de: "Wann gehst du ins Bett?", fr: "Le soir, je me couche à …" }
+  lines:
+    - { fr: "Je me lève à sept heures et je prends une douche.", de: "Ich stehe um sieben auf und dusche." }
+    - { fr: "Après le petit-déjeuner, je vais à l'école à vélo.", de: "Nach dem Frühstück fahre ich mit dem Rad zur Schule." }
+    - { fr: "Le soir, je mange avec mes parents et je fais la vaisselle.", de: "Abends esse ich mit meinen Eltern und spüle." }
+    - { fr: "Je me couche à dix heures.", de: "Um zehn gehe ich ins Bett." }
+
+reading:
+  title: "Un bruit dans le grenier"
+  words:
+    - { id: le-grenier, fr: "le grenier", de: "der Dachboden" }
+    - { id: la-souris, fr: "la souris", de: "die Maus" }
+    - { id: la-valise, fr: "la valise", de: "der Koffer" }
+    - { id: la-poussiere, fr: "la poussière", de: "der Staub" }
+    - { id: le-tapis, fr: "le tapis", de: "der Teppich" }
+    - { id: le-miroir, fr: "le miroir", de: "der Spiegel" }
+    - { id: le-trou, fr: "le trou", de: "das Loch" }
+    - { id: gratter, fr: "gratter", de: "kratzen" }
+    - { id: silencieux, fr: "silencieux", de: "still" }
+    - { id: un-tiroir, fr: "un tiroir", de: "eine Schublade" }
+  lines:
+    - { fr: "Depuis trois nuits, Léa entend un bruit dans le grenier.", de: "Seit drei Nächten hört Léa ein Geräusch auf dem Dachboden." }
+    - { fr: "Quelque chose gratte sous le tapis.", de: "Etwas kratzt unter dem Teppich." }
+    - { fr: "Elle y monte avant de se coucher.", de: "Sie geht hinauf, bevor sie ins Bett geht." }
+    - { fr: "Il y a un vieux miroir et beaucoup de poussière.", de: "Da sind ein alter Spiegel und viel Staub." }
+    - { fr: "Maintenant, tout est silencieux.", de: "Jetzt ist alles still." }
+    - { fr: "Dans une valise, il y a un trou.", de: "In einem Koffer ist ein Loch." }
+    - { fr: "Une souris y dort sur les chaussettes de Papi.", de: "Eine Maus schläft dort auf Papis Socken." }
+    - { fr: "Léa pose un morceau de fromage dans un tiroir. Bonne nuit, petite souris !", de: "Léa legt ein Stück Käse in eine Schublade. Gute Nacht, kleine Maus!" }
+  questions:
+    - q: "Seit wann hört Léa das Geräusch?"
+      options: [ "Seit drei Nächten", "Seit einer Woche", "Seit gestern" ]
+    - q: "Was sieht sie auf dem Dachboden?"
+      options: [ "Einen Spiegel und viel Staub", "Ein Gespenst", "Zwei Betten" ]
+    - q: "Wer wohnt im Koffer?"
+      options: [ "Eine Maus", "Eine Katze", "Papis Hund" ]
+
+literal:
+  dialog:
+    - "Willkommen! Hier-ist das Wohnzimmer. Die Küche ist zu rechts."
+    - "Und wo ist das Zimmer von Bädern?"
+    - "In oben. Man dorthin geht?"
+    - "Ja, gehen-wir-dorthin!"
+    - "Und hier-ist unser Zimmer. Dieses Bett ist zu mir."
+    - "Und das meine ist wo?"
+    - "An Seite von dem Fenster. Du dich erhebst um welche Uhr?"
+    - "Ich mich erhebe spät, vor Mittag."
+    - "Oh da da! Mein Hund sich erhebt um fünf Uhr, und er schläft in deinem Bett!"
+  story:
+    - "Malik sich erhebt zu spät alle die Tage."
+    - "Also, Léa ihm gibt einen alten Wecker."
+    - "Er ist sehr stark. Du nicht darfst (nicht) ihn stellen an Seite von deinem Bett!"
+    - "Den Abend, Malik stellt den Wecker in den-Schrank."
+    - "Er sich legt-hin und er schläft sehr gut."
+    - "Um sechs Uhr, all das-Haus sich erhebt."
+    - "Die Nachbarin singt, die Hunde rennen in der-Treppe."
+    - "Und Malik? Er schläft noch."
+  listening:
+    - "Ich mich erhebe um sechs Uhr, vor der Sonne."
+    - "Ich nehme eine Dusche und ich mich-ankleide."
+    - "Nach dem Frühstück, ich gehe zum Garten und ich-dort bleibe bis-zu Mittag."
+    - "Den-Nachmittag, ich schlafe ein bisschen in dem Wohnzimmer."
+    - "Seit einem Jahr, ich mache auch von der Musik."
+    - "Meine Nachbarn haben umgezogen."
+    - "Und den Abend, ich mich lege-hin um zehn Uhr."
+  reading:
+    - "Seit drei Nächten, Léa hört ein Geräusch in dem Dachboden."
+    - "Irgendein Ding kratzt unter dem Teppich."
+    - "Sie dorthin steigt vor zu sich hinlegen."
+    - "Es dort hat einen alten Spiegel und viel von Staub."
+    - "Jetzt, alles ist still."
+    - "In einem Koffer, es dort hat ein Loch."
+    - "Eine Maus dort schläft auf den Socken von Papi."
+    - "Léa legt ein Stück von Käse in eine Schublade. Gute Nacht, kleine Maus!"

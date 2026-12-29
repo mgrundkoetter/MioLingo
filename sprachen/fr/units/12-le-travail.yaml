@@ -1,0 +1,319 @@
+id: le-travail
+title: Arbeit und Schule
+subtitle: "Über Berufe, Aufgaben und Kollegen sprechen"
+stage: 3
+picture:
+  fr: "La vieille ville de Fribourg"
+  de: "Die Altstadt von Freiburg im Üechtland"
+  about: "In Freiburg spricht man Französisch und Deutsch, der Fluss heißt Sarine oder Saane. Eine kleine Standseilbahn verbindet Unterstadt und Oberstadt. Sie fährt seit 1899 ohne Motor, angetrieben mit dem Abwasser der Stadt."
+lessons:
+  - rule:
+      id: savoir-connaitre
+      title: "Zweimal kennen: savoir, connaître"
+      text:
+        - "*Savoir* heißt „wissen“ und „können“, wenn man etwas gelernt hat: *Je sais nager.*"
+        - "*Connaître* heißt „kennen“ und braucht immer einen Menschen oder ein Ding: *Je connais Léa.*"
+      examples:
+        - { fr: "je sais, tu sais, il sait", de: "ich weiß, du weißt, er weiß" }
+        - { fr: "nous savons, vous savez, ils savent", de: "wir wissen, ihr wisst, sie wissen" }
+        - { fr: "je connais, tu connais, il connaît", de: "ich kenne, du kennst, er kennt" }
+        - { fr: "nous connaissons, vous connaissez, ils connaissent", de: "wir kennen, ihr kennt, sie kennen" }
+      note: "„Ich kann schwimmen“ heißt *je sais nager*, weil du es gelernt hast. *Je peux nager* heißt, dass es gerade geht, zum Beispiel weil das Schwimmbad offen ist."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Einmal geht es um eine Antwort, einmal um einen Menschen. Welches Verb passt zum Menschen?"
+      options:
+        - "„Connaître“"
+        - "„Savoir“"
+        - "Beide passen immer."
+    words:
+      - { id: savoir, fr: "savoir", de: "wissen" }
+      - { id: connaitre, fr: "connaître", de: "kennen" }
+      - { id: la-reponse, fr: "la réponse", de: "die Antwort" }
+      - { id: un-ordinateur, fr: "un ordinateur", de: "ein Computer" }
+      - { id: travailler, fr: "travailler", de: "arbeiten" }
+    sentences:
+      - { id: s01, fr: "Je ne sais pas la réponse.", de: "Ich weiß die Antwort nicht.", alt: [ "Je sais pas la réponse.", "Je ne connais pas la réponse.", "Je connais pas la réponse." ], gap: [ "sais", "sait", "savons" ], why: "Zu *je* gehört *sais*.", rule: savoir-connaitre }
+      - { id: s02, fr: "Tu connais ma collègue ?", de: "Kennst du meine Kollegin?", alt: [ "Est-ce que tu connais ma collègue ?", "Connais-tu ma collègue ?" ], gap: [ "connais", "sais", "connaît" ], why: "Einen Menschen „kennt“ man, also *connaître*. Zu *tu* gehört *connais*.", rule: savoir-connaitre }
+      - { id: s03, fr: "Elle sait parler trois langues.", de: "Sie kann drei Sprachen sprechen.", alt: [ "Elle parle trois langues." ], gap: [ "sait", "connaît", "sais" ], why: "Was man gelernt hat, steht mit *savoir*.", rule: savoir-connaitre }
+      - { id: s04, fr: "Nous connaissons bien cette ville.", de: "Wir kennen diese Stadt gut.", alt: [ "On connaît bien cette ville." ], gap: [ "connaissons", "connaît", "savons" ], why: "Eine Stadt „kennt“ man. Zu *nous* gehört *connaissons*.", rule: savoir-connaitre }
+      - { id: s05, fr: "Mon ordinateur ne marche plus.", de: "Mein Computer funktioniert nicht mehr.", alt: [ "Mon ordinateur marche plus.", "Mon ordinateur ne fonctionne plus." ], gap: [ "plus", "que", "jamais" ], why: "„Nicht mehr“ heißt *ne … plus*.", rule: ne-plus-que }
+      - { id: s06, fr: "Mon père travaille le samedi.", de: "Mein Vater arbeitet samstags.", alt: [ "Le samedi, mon père travaille." ] }
+  - rule:
+      id: dire-lire-ecrire
+      title: "Sagen, lesen, schreiben"
+      text:
+        - "*Dire* (sagen), *lire* (lesen) und *écrire* (schreiben) sind in der Einzahl gleich gebaut: *je dis*, *je lis*, *j'écris*."
+        - "In der Mehrzahl kommt ein Konsonant dazu: *nous disons*, *nous lisons*, *nous écrivons*."
+      examples:
+        - { fr: "je dis, tu dis, elle dit", de: "ich sage, du sagst, sie sagt" }
+        - { fr: "vous dites, vous lisez, vous écrivez", de: "ihr sagt, ihr lest, ihr schreibt" }
+        - { fr: "ils disent, ils lisent, ils écrivent", de: "sie sagen, sie lesen, sie schreiben" }
+        - { fr: "j'ai dit, j'ai lu, j'ai écrit", de: "ich habe gesagt, gelesen, geschrieben" }
+      note: "*Vous dites* ist die Ausnahme, genau wie *vous faites* und *vous êtes*."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Welcher Buchstabe kommt bei „nous“ dazu?"
+      options:
+        - "Ein v: „écrivons“"
+        - "Ein s: „écrisons“"
+        - "Keiner"
+    words:
+      - { id: dire, fr: "dire", de: "sagen" }
+      - { id: ecrire, fr: "écrire", de: "schreiben" }
+      - { id: le-journal, fr: "le journal", de: "die Zeitung" }
+      - { id: le-mot, fr: "le mot", de: "das Wort" }
+      - { id: une-erreur, fr: "une erreur", de: "ein Fehler" }
+    sentences:
+      - { id: s07, fr: "J'écris un message à ma collègue.", de: "Ich schreibe meiner Kollegin eine Nachricht.", gap: [ "J'écris", "J'écrit", "J'écrire" ], why: "Zu *je* gehört die Endung -s.", rule: dire-lire-ecrire }
+      - { id: s08, fr: "Nous écrivons un mot au tableau.", de: "Wir schreiben ein Wort an die Tafel.", alt: [ "On écrit un mot au tableau." ], gap: [ "écrivons", "écrisons", "écrivez" ], why: "Bei *nous* kommt ein v dazu: *écrivons*.", rule: dire-lire-ecrire }
+      - { id: s09, fr: "Papi lit le journal tous les matins.", de: "Papi liest jeden Morgen die Zeitung.", alt: [ "Tous les matins, Papi lit le journal.", "Papi lit le journal chaque matin.", "Chaque matin, Papi lit le journal." ], gap: [ "lit", "lis", "lire" ], why: "Papi ist ein *il*, also *lit*.", rule: dire-lire-ecrire }
+      - { id: s10, fr: "Qu'est-ce que vous dites ?", de: "Was sagt ihr?", alt: [ "Vous dites quoi ?", "Que dites-vous ?" ], gap: [ "dites", "disez", "disent" ], why: "*Vous dites* ist eine Ausnahme wie *vous faites*.", rule: dire-lire-ecrire }
+      - { id: s11, fr: "Il y a une erreur dans ce mot.", de: "In diesem Wort ist ein Fehler.", alt: [ "Dans ce mot, il y a une erreur.", "Il y a une faute dans ce mot." ] }
+      - { id: s12, fr: "Elle m'a écrit une lettre.", de: "Sie hat mir einen Brief geschrieben.", gap: [ "écrit", "écrire", "écrivé" ], why: "*Écrit* ist das Partizip von *écrire*.", rule: partizipien }
+  - rule:
+      id: qui-que
+      title: "Der Mann, der … und den …: qui, que"
+      text:
+        - "Mit *qui* und *que* hängst du einen Satz an. Es ist egal, ob du von Menschen oder Dingen sprichst."
+        - "*Qui* tut etwas, danach kommt gleich ein Verb. Vor *que* steht das, was jemand sieht oder tut, danach kommt eine Person."
+      examples:
+        - { fr: "une collègue qui chante", de: "eine Kollegin, die singt" }
+        - { fr: "un film que j'aime", de: "ein Film, den ich mag" }
+        - { fr: "le livre qui est sur la table", de: "das Buch, das auf dem Tisch liegt" }
+        - { fr: "la dame qu'il connaît", de: "die Dame, die er kennt" }
+      note: "Vor einem Vokal wird *que* zu *qu'*. *Qui* bleibt immer, wie es ist. Ein Komma setzt du hier nicht."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Was steht direkt hinter „qui“ und was hinter „que“?"
+      options:
+        - "Hinter „qui“ ein Verb, hinter „que“ eine Person"
+        - "Hinter „qui“ eine Person, hinter „que“ ein Verb"
+        - "Hinter beiden ein Verb"
+    words:
+      - { id: le-collegue, fr: "le collègue", de: "der Kollege" }
+      - { id: le-bureau, fr: "le bureau", de: "das Büro, der Schreibtisch" }
+      - { id: gagner, fr: "gagner", de: "gewinnen, verdienen" }
+      - { id: le-client, fr: "le client", de: "der Kunde" }
+      - { id: une-equipe, fr: "une équipe", de: "ein Team" }
+    sentences:
+      - { id: s13, fr: "J'ai un collègue qui rit tout le temps.", de: "Ich habe einen Kollegen, der die ganze Zeit lacht.", alt: [ "J'ai un collègue qui rit toujours." ], gap: [ "qui", "que", "qu'il" ], why: "Der Kollege tut etwas, danach kommt gleich das Verb. Also *qui*.", rule: qui-que }
+      - { id: s14, fr: "C'est un travail que j'aime.", de: "Das ist eine Arbeit, die ich mag.", alt: [ "C'est un travail que j'aime bien." ], gap: [ "que", "qui", "quoi" ], why: "Danach kommt eine Person (*je*), also *que*.", rule: qui-que }
+      - { id: s15, fr: "La cliente qui est au téléphone parle vite.", de: "Die Kundin, die am Telefon ist, spricht schnell.", gap: [ "qui", "que", "qu'elle" ], why: "Nach dem Wörtchen kommt gleich ein Verb, also *qui*.", rule: qui-que }
+      - { id: s16, fr: "Notre équipe a gagné !", de: "Unser Team hat gewonnen!", gap: [ "Notre", "Nos", "Nous" ], why: "*Équipe* steht in der Einzahl, also *notre*.", rule: notre-votre }
+      - { id: s17, fr: "Où est la lettre que tu as écrite ?", de: "Wo ist der Brief, den du geschrieben hast?", alt: [ "Elle est où, la lettre que tu as écrite ?", "Où est la lettre que t'as écrite ?" ], gap: [ "que", "qui", "qu'" ], why: "Danach kommt eine Person (*tu*), also *que*.", rule: qui-que }
+      - { id: s18, fr: "Mon bureau est à côté de la fenêtre.", de: "Mein Schreibtisch steht neben dem Fenster." }
+  - rule:
+      id: weil-also
+      title: "Weil, also, aber"
+      text:
+        - "*Parce que* heißt „weil“. Das Verb bleibt vorn, anders als im Deutschen: *Je reste ici parce que je suis malade.*"
+        - "*Donc* und *alors* heißen „also“ und nennen die Folge, *mais* heißt „aber“."
+      examples:
+        - { fr: "parce qu'il pleut", de: "weil es regnet" }
+        - { fr: "Je suis malade, donc je reste au lit.", de: "Ich bin krank, also bleibe ich im Bett." }
+        - { fr: "Il est tard, alors je pars.", de: "Es ist spät, also gehe ich." }
+        - { fr: "à cause de la pluie", de: "wegen des Regens" }
+      note: "Auf *Pourquoi ?* antwortest du mit *Parce que …*. Vor einem Vokal wird es zu *parce qu'*."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Was nennt „parce que“, was nennt „donc“?"
+      options:
+        - "„Parce que“ den Grund, „donc“ die Folge"
+        - "Beide nennen den Grund."
+        - "„Donc“ den Grund, „parce que“ die Folge"
+    words:
+      - { id: parce-que, fr: "parce que", de: "weil" }
+      - { id: donc, fr: "donc", de: "also" }
+      - { id: la-reunion, fr: "la réunion", de: "die Besprechung" }
+      - { id: occupe, fr: "occupé", de: "beschäftigt" }
+      - { id: en-retard, fr: "en retard", de: "zu spät, verspätet" }
+    sentences:
+      - { id: s19, fr: "Je suis en retard parce que le bus n'est pas venu.", de: "Ich bin zu spät, weil der Bus nicht gekommen ist.", alt: [ "Je suis en retard parce que le bus est pas venu." ] }
+      - { id: s20, fr: "Elle est malade, donc elle reste à la maison.", de: "Sie ist krank, also bleibt sie zu Hause.", alt: [ "Elle est malade, alors elle reste à la maison.", "Elle est malade, donc elle reste chez elle.", "Elle est malade, alors elle reste chez elle." ], gap: [ "donc", "mais", "puis" ], why: "Zu Hause bleiben ist die Folge, also *donc*.", rule: weil-also }
+      - { id: s21, fr: "La réunion commence à neuf heures.", de: "Die Besprechung fängt um neun Uhr an.", alt: [ "À neuf heures, la réunion commence." ] }
+      - { id: s22, fr: "Je t'aide parce que tu es occupé.", de: "Ich helfe dir, weil du beschäftigt bist.", alt: [ "Je t'aide parce que tu es occupée." ] }
+      - { id: s23, fr: "Il est tard, mais Léa travaille encore.", de: "Es ist spät, aber Léa arbeitet noch.", alt: [ "Il est tard, mais Léa est encore en train de travailler." ], gap: [ "mais", "donc", "parce que" ], why: "„Aber“ heißt *mais*.", rule: weil-also }
+      - { id: s24, fr: "Pourquoi est-ce que vous êtes en retard ?", de: "Warum seid ihr zu spät?", alt: [ "Pourquoi vous êtes en retard ?", "Pourquoi êtes-vous en retard ?", "Vous êtes en retard pourquoi ?" ] }
+  - rule:
+      id: berufe
+      title: "Berufe: Il est cuisinier"
+      text:
+        - "Einen Beruf nennst du nach *être* ohne Artikel, wie im Deutschen: *Elle est professeure*, sie ist Lehrerin."
+        - "Nach *c'est* steht dagegen *un* oder *une*: *C'est un bon médecin.*"
+      examples:
+        - { fr: "Je suis cuisinier.", de: "Ich bin Koch." }
+        - { fr: "Elle est cuisinière.", de: "Sie ist Köchin." }
+        - { fr: "C'est un acteur.", de: "Das ist ein Schauspieler." }
+        - { fr: "Il veut devenir pompier.", de: "Er will Feuerwehrmann werden." }
+      note: "Viele Berufe haben eine weibliche Form: *acteur*, *actrice*, *vendeur*, *vendeuse*, *infirmier*, *infirmière*."
+    discover:
+      sentences: [ s25, s27 ]
+      q: "Einmal steht „un“ vor dem Beruf, einmal nicht. Wann steht es?"
+      options:
+        - "Nach „c'est“"
+        - "Nach „il est“"
+        - "Nur bei Männern"
+    words:
+      - { id: le-metier, fr: "le métier", de: "der Beruf" }
+      - { id: le-cuisinier, fr: "le cuisinier", de: "der Koch" }
+      - { id: une-infirmiere, fr: "une infirmière", de: "eine Krankenschwester" }
+      - { id: un-acteur, fr: "un acteur", de: "ein Schauspieler" }
+      - { id: le-facteur, fr: "le facteur", de: "der Briefträger" }
+    sentences:
+      - { id: s25, fr: "Son frère est cuisinier.", de: "Ihr Bruder ist Koch.", gap: [ "cuisinier", "un cuisinier", "le cuisinier" ], why: "Nach *est* steht der Beruf ohne Artikel.", rule: berufe }
+      - { id: s26, fr: "Tu fais quel métier ?", de: "Was bist du von Beruf?", alt: [ "Quel métier est-ce que tu fais ?", "Quel est ton métier ?", "Quel métier fais-tu ?", "Tu fais quoi comme métier ?", "Quel métier tu fais ?" ] }
+      - { id: s27, fr: "C'est un très bon acteur.", de: "Das ist ein sehr guter Schauspieler.", gap: [ "C'est", "Elle est", "Il est" ], why: "Vor *un* steht *c'est*.", rule: berufe }
+      - { id: s28, fr: "Ma mère est infirmière.", de: "Meine Mutter ist Krankenschwester.", gap: [ "infirmière", "infirmier", "infirmières" ], why: "Es geht um eine Frau, also die weibliche Form.", rule: berufe }
+      - { id: s29, fr: "Le facteur qui vient chez nous a peur du chien.", de: "Der Briefträger, der zu uns kommt, hat Angst vor dem Hund.", gap: [ "qui", "que", "qu'il" ], why: "Der Briefträger tut etwas, danach kommt das Verb: *qui*.", rule: qui-que }
+      - { id: s30, fr: "C'est le métier que je préfère.", de: "Das ist der Beruf, der mir am besten gefällt.", alt: [ "C'est mon métier préféré." ], gap: [ "que", "qui", "quoi" ], why: "Danach kommt eine Person (*je*), also *que*.", rule: qui-que }
+
+dialog:
+  title: "Ein Tag im Büro"
+  setting: "Du hilfst Madame Laurent eine Woche im Schulbüro in Freiburg. Heute ist viel los."
+  partner: laurent
+  turns:
+    - { fr: "Bonjour ! Vous êtes en retard aujourd'hui.", de: "Guten Morgen! Sie sind heute zu spät." }
+    - options: [ "Oui, parce que le bus n'est pas venu.", "Oui, donc le bus n'est pas venu.", "Oui, mais je suis le bus." ]
+      de: "Ja, weil der Bus nicht gekommen ist."
+      why: "Du nennst den Grund, also *parce que*."
+    - { fr: "Ce n'est pas grave. Vous connaissez monsieur Favre ?", de: "Das ist nicht schlimm. Kennen Sie Herrn Favre?" }
+    - options: [ "Non, je ne le connais pas.", "Non, je ne le sais pas.", "Non, je ne la connais pas." ]
+      de: "Nein, ich kenne ihn nicht."
+      why: "Einen Menschen „kennt“ man: *connaître*."
+    - { fr: "C'est le facteur qui vient tous les matins. Il adore parler.", de: "Das ist der Briefträger, der jeden Morgen kommt. Er redet sehr gern." }
+    - options: [ "D'accord. Qu'est-ce que je dois faire ?", "D'accord. Qu'est-ce que je dois fait ?", "D'accord. Qui je dois faire ?" ]
+      de: "Gut. Was soll ich tun?"
+      why: "Nach *dois* steht die Grundform *faire*."
+    - { fr: "Écrivez un message aux parents, s'il vous plaît. Sans erreur !", de: "Schreiben Sie bitte eine Nachricht an die Eltern. Ohne Fehler!" }
+    - options: [ "Voici le message que j'ai écrit.", "Voici le message qui j'ai écrit.", "Voici le message que j'ai mangé." ]
+      de: "Hier ist die Nachricht, die ich geschrieben habe."
+      why: "Danach kommt eine Person (*je*), also *que*."
+    - { fr: "Très bien ! Mais je m'appelle Laurent, pas Croissant.", de: "Sehr gut! Aber ich heiße Laurent, nicht Croissant." }
+
+story:
+  title: "Le facteur de Papi"
+  lines:
+    - { fr: "Papi connaît tous les gens de son village.", de: "Papi kennt alle Leute in seinem Dorf." }
+    - { fr: "Un nouveau facteur arrive. Il a peur du chien, donc il reste devant la porte du jardin.", de: "Ein neuer Briefträger kommt. Er hat Angst vor dem Hund, also bleibt er vor dem Gartentor." }
+    - { fr: "J'ai une lettre qui est pour vous !", de: "Ich habe einen Brief, der für Sie ist!", voice: malik }
+    - { fr: "Il est très gentil ! Donnez-lui la lettre !", de: "Er ist ganz lieb! Geben Sie ihm den Brief!", voice: henri }
+    - { fr: "Le chien prend la lettre et il la donne à Papi.", de: "Der Hund nimmt den Brief und gibt ihn Papi." }
+    - { fr: "Maintenant, le chien va au bureau de poste tous les matins.", de: "Jetzt geht der Hund jeden Morgen zur Post." }
+    - { fr: "C'est lui qui travaille, et c'est moi qui lis le journal !", de: "Er arbeitet, und ich lese die Zeitung!", voice: malik }
+  questions:
+    - q: "Warum bleibt der Briefträger draußen?"
+      options: [ "Er hat Angst vor dem Hund.", "Er ist zu spät.", "Das Tor ist zu." ]
+    - q: "Wer bringt Papi den Brief?"
+      options: [ "Der Hund", "Léa", "Der Briefträger" ]
+    - q: "Was macht der Briefträger jetzt morgens?"
+      options: [ "Er liest Zeitung.", "Er spielt mit dem Hund.", "Er schreibt Briefe." ]
+
+listening:
+  title: "Berufe-Radio"
+  setting: "Malik interviewt für das Schulradio seine Tante."
+  lines:
+    - { fr: "Bonjour ! Je m'appelle Nadia et je suis infirmière.", de: "Guten Tag! Ich heiße Nadia und bin Krankenschwester.", voice: laurent }
+    - { fr: "Je travaille à Fribourg, dans une équipe de douze personnes.", de: "Ich arbeite in Freiburg, in einem Team von zwölf Leuten.", voice: laurent }
+    - { fr: "Je connais tous les médecins qui travaillent avec moi.", de: "Ich kenne alle Ärzte, die mit mir arbeiten.", voice: laurent }
+    - { fr: "Je travaille souvent la nuit, donc je dors le jour.", de: "Ich arbeite oft nachts, also schlafe ich tagsüber.", voice: laurent }
+    - { fr: "C'est difficile parce que mes voisins font beaucoup de bruit.", de: "Das ist schwierig, weil meine Nachbarn viel Lärm machen.", voice: laurent }
+    - { fr: "Mais c'est un métier que j'adore.", de: "Aber es ist ein Beruf, den ich liebe.", voice: laurent }
+    - { fr: "Hier, un enfant m'a donné un dessin. C'est mon plus beau cadeau !", de: "Gestern hat mir ein Kind eine Zeichnung gegeben. Das ist mein schönstes Geschenk!", voice: laurent }
+  gist:
+    q: "Worüber spricht Nadia?"
+    options: [ "Über ihren Beruf", "Über ihren Umzug", "Über einen Arztbesuch" ]
+  details:
+    - q: "Wie groß ist ihr Team?"
+      options: [ "Zwölf Leute", "Zwei Leute", "Zwanzig Leute" ]
+    - q: "Warum schläft sie tagsüber schlecht?"
+      options: [ "Die Nachbarn sind laut.", "Ihr Bett ist zu klein.", "Das Telefon klingelt." ]
+    - q: "Was hat ihr ein Kind geschenkt?"
+      options: [ "Eine Zeichnung", "Schokolade", "Einen Brief" ]
+  points:
+    - "Nadia ist Krankenschwester in Freiburg."
+    - "Sie arbeitet in einem Team von zwölf Leuten."
+    - "Sie arbeitet oft nachts und schläft am Tag."
+    - "Ihre Nachbarn machen viel Lärm."
+    - "Ein Kind hat ihr eine Zeichnung geschenkt."
+
+tell:
+  title: "Mein Beruf oder meine Schule"
+  task: "Erzähl, was du machst, mit wem und warum du es magst."
+  voice: laurent
+  cues:
+    - { de: "Was bist du?", fr: "Je suis …" }
+    - { de: "Mit wem arbeitest du?", fr: "J'ai un collègue qui …" }
+    - { de: "Was gefällt dir und warum?", fr: "J'aime …, parce que …" }
+  lines:
+    - { fr: "Je suis professeure dans une grande école.", de: "Ich bin Lehrerin an einer großen Schule." }
+    - { fr: "J'ai un collègue qui raconte de bonnes histoires.", de: "Ich habe einen Kollegen, der gute Geschichten erzählt." }
+    - { fr: "J'aime mon métier parce que les élèves sont drôles.", de: "Ich mag meinen Beruf, weil die Schüler lustig sind." }
+    - { fr: "Le soir, je lis leurs devoirs, donc je me couche tard.", de: "Abends lese ich ihre Hausaufgaben, also gehe ich spät ins Bett." }
+
+reading:
+  title: "Un jour chez les pompiers"
+  words:
+    - { id: le-pompier, fr: "le pompier", de: "der Feuerwehrmann" }
+    - { id: un-incendie, fr: "un incendie", de: "ein Brand" }
+    - { id: une-echelle, fr: "une échelle", de: "eine Leiter" }
+    - { id: le-stage, fr: "le stage", de: "das Praktikum" }
+    - { id: le-casque, fr: "le casque", de: "der Helm" }
+    - { id: le-camion, fr: "le camion", de: "der Lastwagen" }
+    - { id: la-sirene, fr: "la sirène", de: "die Sirene" }
+    - { id: sauver, fr: "sauver", de: "retten" }
+    - { id: le-toit, fr: "le toit", de: "das Dach" }
+    - { id: courageux, fr: "courageux", de: "mutig" }
+  lines:
+    - { fr: "Malik fait un stage chez les pompiers de Fribourg.", de: "Malik macht ein Praktikum bei der Feuerwehr in Freiburg." }
+    - { fr: "Il porte un casque qui est trop grand.", de: "Er trägt einen Helm, der zu groß ist." }
+    - { fr: "Tout à coup, la sirène sonne et le camion part.", de: "Auf einmal heult die Sirene, und der Wagen fährt los." }
+    - { fr: "Ce n'est pas un incendie. Un chat est sur un toit et il ne peut plus descendre.", de: "Es ist kein Brand. Eine Katze sitzt auf einem Dach und kann nicht mehr herunter." }
+    - { fr: "Malik, tu es courageux ? Monte !", de: "Malik, bist du mutig? Steig hinauf!", voice: henri }
+    - { fr: "Malik monte à l'échelle, et le chat le regarde.", de: "Malik steigt die Leiter hinauf, und die Katze schaut ihn an." }
+    - { fr: "Puis, le chat descend tout seul.", de: "Dann klettert die Katze ganz allein hinunter." }
+    - { fr: "Maintenant, les pompiers doivent sauver Malik !", de: "Jetzt muss die Feuerwehr Malik retten!" }
+  questions:
+    - q: "Wo macht Malik ein Praktikum?"
+      options: [ "Bei der Feuerwehr", "In einem Zoo", "Bei der Post" ]
+    - q: "Was ist auf dem Dach?"
+      options: [ "Eine Katze", "Ein Brand", "Ein Vogel" ]
+    - q: "Wer braucht am Ende Hilfe?"
+      options: [ "Malik", "Die Katze", "Der Fahrer" ]
+
+literal:
+  dialog:
+    - "Guten-Tag! Sie sind in Verspätung heute."
+    - "Ja, weil dass der Bus nicht-ist (nicht) gekommen."
+    - "Das nicht-ist (nicht) schlimm. Sie kennen Herrn Favre?"
+    - "Nein, ich nicht ihn kenne (nicht)."
+    - "Das-ist der Briefträger der kommt alle die Morgen. Er liebt reden."
+    - "Einverstanden. Was-ist-es das ich muss machen?"
+    - "Schreiben-Sie eine Nachricht an-die Eltern, wenn-es Ihnen gefällt. Ohne Fehler!"
+    - "Hier-ist die Nachricht die ich-habe geschrieben."
+    - "Sehr gut! Aber ich mich-nenne Laurent, nicht Croissant."
+  story:
+    - "Papi kennt alle die Leute von seinem Dorf."
+    - "Ein neuer Briefträger kommt-an. Er hat Angst vor-dem Hund, also er bleibt vor der Tür vom Garten."
+    - "Ich-habe einen Brief der ist für Sie!"
+    - "Er ist sehr lieb! Geben-Sie-ihm den Brief!"
+    - "Der Hund nimmt den Brief und er ihn gibt zu Papi."
+    - "Jetzt, der Hund geht zum Büro von Post alle die Morgen."
+    - "Das-ist er der arbeitet, und das-ist ich der lese die Zeitung!"
+  listening:
+    - "Guten-Tag! Ich mich-nenne Nadia und ich bin Krankenschwester."
+    - "Ich arbeite in Freiburg, in einem Team von zwölf Personen."
+    - "Ich kenne alle die Ärzte die arbeiten mit mir."
+    - "Ich arbeite oft die Nacht, also ich schlafe den Tag."
+    - "Das-ist schwierig, weil dass meine Nachbarn machen viel von Lärm."
+    - "Aber das-ist ein Beruf den ich-liebe."
+    - "Gestern, ein Kind mir-hat gegeben eine Zeichnung. Das-ist mein mehr schönes Geschenk!"
+  reading:
+    - "Malik macht ein Praktikum bei den Feuerwehrmännern von Freiburg."
+    - "Er trägt einen Helm der ist zu groß."
+    - "Ganz auf-einen Schlag, die Sirene klingelt und der Lastwagen fährt-los."
+    - "Das nicht-ist (nicht) ein Brand. Eine Katze ist auf einem Dach und sie nicht kann mehr hinuntergehen."
+    - "Malik, du bist mutig? Steig-hinauf!"
+    - "Malik steigt zu der-Leiter, und die Katze ihn anschaut."
+    - "Dann, die Katze geht-hinunter ganz allein."
+    - "Jetzt, die Feuerwehrmänner müssen retten Malik!"

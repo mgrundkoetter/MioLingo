@@ -1,0 +1,374 @@
+id: il-mio-futuro
+title: "Meine Zukunft"
+subtitle: "Pläne nach der Schule, Bewerbung und förmliche Briefe"
+stage: 4
+schoolOnly: true
+picture:
+  it: "Il Bosco Verticale"
+  de: "Der Bosco Verticale in Mailand"
+  about: "Der „senkrechte Wald“ besteht aus zwei Wohntürmen, der höhere misst gut 110 Meter. Auf den Balkonen wachsen rund 800 Bäume und Tausende Sträucher. Der Architekt Stefano Boeri hat ihn entworfen, seit 2014 wohnen dort Menschen."
+lessons:
+  - rule:
+      id: futur-zwei
+      title: "Wenn ich fertig bin: avrò finito"
+      text:
+        - "Ist in der Zukunft etwas schon abgeschlossen, bevor das Nächste beginnt, nimmst du *avrò* oder *sarò* plus Partizip."
+        - "Das steht oft nach *quando, appena* und *dopo che*: *Quando avrò finito, ti chiamerò*, „wenn ich fertig bin, rufe ich dich an“."
+      examples:
+        - { it: "avrò mangiato", de: "ich werde gegessen haben" }
+        - { it: "sarò partito", de: "ich werde abgereist sein" }
+        - { it: "Dopo che avrò studiato, uscirò.", de: "Nachdem ich gelernt habe, gehe ich aus." }
+      note: "Auch Vermutungen klingen so: *Sarà già arrivato*, „er ist wohl schon angekommen“."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Was ist hier zuerst abgeschlossen?"
+      options:
+        - "Das, was nach „quando“ und „appena“ steht"
+        - "Das, was im anderen Teil steht"
+        - "Beides endet gleichzeitig."
+    words:
+      - { id: il-diploma, it: "il diploma", de: "das Abschlusszeugnis" }
+      - { id: luniversita, it: "l'università", de: "die Universität" }
+      - { id: la-patente, it: "la patente", de: "der Führerschein" }
+      - { id: lesame, it: "l'esame", de: "die Prüfung" }
+      - { id: dopo-che, it: "dopo che", de: "nachdem" }
+    sentences:
+      - { id: s01, it: "Quando avrò finito la scuola, andrò all'estero.", de: "Wenn ich mit der Schule fertig bin, gehe ich ins Ausland.", alt: [ "Andrò all'estero quando avrò finito la scuola." ], gap: [ "avrò", "sarò", "avevo" ], why: "*Finire la scuola* steht mit *avere*, also *avrò*.", rule: futur-zwei }
+      - { id: s02, it: "Dopo che avrai preso la patente, potrai guidare.", de: "Nachdem du den Führerschein gemacht hast, darfst du fahren.", alt: [ "Potrai guidare dopo che avrai preso la patente." ], gap: [ "avrai", "sarai", "avresti" ], why: "*Prendere* steht mit *avere*, also *avrai*.", rule: futur-zwei }
+      - { id: s03, it: "Appena saremo arrivati, vi telefoneremo.", de: "Sobald wir angekommen sind, rufen wir euch an.", alt: [ "Appena saremo arrivate, vi telefoneremo.", "Vi telefoneremo appena saremo arrivati.", "Vi telefoneremo appena saremo arrivate." ], gap: [ "saremo", "avremo", "eravamo" ], why: "*Arrivare* steht mit *essere*, also *saremo*.", rule: futur-zwei }
+      - { id: s04, it: "Tra un mese avrò fatto l'ultimo esame.", de: "In einem Monat werde ich die letzte Prüfung gemacht haben.", alt: [ "Avrò fatto l'ultimo esame tra un mese." ] }
+      - { id: s05, it: "Mia sorella studia medicina all'università.", de: "Meine Schwester studiert Medizin an der Universität." }
+      - { id: s06, it: "Con questo diploma potrò lavorare in Italia.", de: "Mit diesem Abschluss werde ich in Italien arbeiten können." }
+  - rule:
+      id: konditional-vergangen
+      title: "Ich hätte gern: avrei voluto"
+      text:
+        - "Für etwas, das nicht passiert ist, nimmst du *avrei* oder *sarei* plus Partizip: *avrei comprato*, „ich hätte gekauft“."
+        - "*Sarei* steht bei denselben Verben wie *sono*: *sarei andato*, „ich wäre gegangen“."
+      examples:
+        - { it: "Avrei preferito un altro lavoro.", de: "Ich hätte eine andere Arbeit vorgezogen." }
+        - { it: "Saremmo venuti volentieri.", de: "Wir wären gern gekommen." }
+        - { it: "Avresti dovuto dirmelo!", de: "Du hättest es mir sagen sollen!" }
+      note: "Auch das steht so: *Ha detto che sarebbe venuto*, „er hat gesagt, er würde kommen“."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Ist das, was diese Personen sagen, wirklich passiert?"
+      options:
+        - "Nein, es ist nicht dazu gekommen."
+        - "Ja, gestern."
+        - "Ja, es passiert gerade."
+    words:
+      - { id: il-colloquio, it: "il colloquio", de: "das Vorstellungsgespräch" }
+      - { id: lo-stage, it: "lo stage", de: "das Praktikum" }
+      - { id: la-ditta, it: "la ditta", de: "der Betrieb" }
+      - { id: rifiutare, it: "rifiutare", de: "ablehnen" }
+      - { id: al-posto-tuo, it: "al posto tuo", de: "an deiner Stelle" }
+    sentences:
+      - { id: s07, it: "Avrei fatto volentieri uno stage all'estero.", de: "Ich hätte gern ein Praktikum im Ausland gemacht.", alt: [ "Mi sarebbe piaciuto fare uno stage all'estero.", "Avrei fatto uno stage all'estero volentieri." ], gap: [ "Avrei", "Sarei", "Sarò" ], why: "*Fare* steht mit *avere*, also *avrei*.", rule: konditional-vergangen }
+      - { id: s08, it: "Al posto tuo sarei andato al colloquio.", de: "An deiner Stelle wäre ich zum Vorstellungsgespräch gegangen.", alt: [ "Al posto tuo sarei andata al colloquio." ], gap: [ "sarei", "avrei", "avrò" ], why: "*Andare* steht mit *essere*, also *sarei*.", rule: konditional-vergangen }
+      - { id: s09, it: "Avresti potuto chiamarmi!", de: "Du hättest mich anrufen können!", alt: [ "Mi avresti potuto chiamare!", "Avresti potuto telefonarmi!", "Potevi chiamarmi!" ], gap: [ "Avresti", "Saresti", "Avrai" ], why: "„Du hättest gekonnt“ heißt *avresti potuto*.", rule: konditional-vergangen }
+      - { id: s10, it: "Marta ha detto che sarebbe arrivata tardi.", de: "Marta hat gesagt, sie würde spät kommen.", alt: [ "Marta ha detto che sarebbe arrivata in ritardo." ], gap: [ "sarebbe", "avrebbe", "sarei" ], why: "*Arrivare* steht mit *essere*, also *sarebbe*.", rule: konditional-vergangen }
+      - { id: s11, it: "Non avrei mai rifiutato una proposta così buona.", de: "Einen so guten Vorschlag hätte ich nie abgelehnt." }
+      - { id: s12, it: "La ditta cerca due persone per l'estate.", de: "Der Betrieb sucht zwei Leute für den Sommer." }
+  - rule:
+      id: me-lo-glielo
+      title: "Es mir, es ihm: me lo, glielo"
+      text:
+        - "Treffen zwei kleine Pronomen zusammen, steht erst die Person, dann die Sache. Aus *mi, ti, ci, vi* wird *me, te, ce, ve*: *Me lo dai?*"
+        - "*Gli* und *le* verschmelzen mit der Sache zu einem Wort: *Glielo dico* heißt „ich sage es ihm“ und „ich sage es ihr“."
+      examples:
+        - { it: "Te la mando subito.", de: "Ich schicke sie dir sofort." }
+        - { it: "Ve li spiego.", de: "Ich erkläre sie euch." }
+        - { it: "Gliele ho date.", de: "Ich habe sie ihm gegeben." }
+      note: "An die Grundform hängst du beide an: *Puoi mandarmelo?* heißt „Kannst du es mir schicken?“"
+    discover:
+      sentences: [ s13, s15 ]
+      q: "Aus „ti“ und „mi“ wird hier „te“ und „me“. Was steht direkt danach?"
+      options:
+        - "Das Wort für die Sache: „lo“"
+        - "Das Verb"
+        - "Das Wort „non“"
+    words:
+      - { id: lallegato, it: "l'allegato", de: "der Anhang" }
+      - { id: il-curriculum, it: "il curriculum", de: "der Lebenslauf" }
+      - { id: lofferta, it: "l'offerta", de: "das Angebot" }
+      - { id: spedire, it: "spedire", de: "verschicken" }
+      - { id: il-certificato, it: "il certificato", de: "das Zertifikat" }
+    sentences:
+      - { id: s13, it: "Il curriculum? Te lo mando domani.", de: "Der Lebenslauf? Ich schicke ihn dir morgen.", alt: [ "Il curriculum? Domani te lo mando." ], gap: [ "Te", "Ti", "Tu" ], why: "Vor *lo* wird *ti* zu *te*.", rule: me-lo-glielo }
+      - { id: s14, it: "Se Carla vuole l'allegato, glielo spedisco.", de: "Wenn Carla den Anhang will, schicke ich ihn ihr.", gap: [ "glielo", "gliela", "gliele" ], why: "*L'allegato* ist männlich, also *-lo*.", rule: me-lo-glielo }
+      - { id: s15, it: "Mi serve il certificato. Me lo dai?", de: "Ich brauche das Zertifikat. Gibst du es mir?", alt: [ "Ho bisogno del certificato. Me lo dai?" ], gap: [ "Me", "Ti", "Ci" ], why: "Vor *lo* wird *mi* zu *me*.", rule: me-lo-glielo }
+      - { id: s16, it: "So la risposta, ma non ve la dico.", de: "Ich weiß die Antwort, aber ich sage sie euch nicht.", gap: [ "ve", "vi", "voi" ], why: "Vor *la* wird *vi* zu *ve*.", rule: me-lo-glielo }
+      - { id: s17, it: "Puoi spedirmelo oggi?", de: "Kannst du es mir heute schicken?", alt: [ "Me lo puoi spedire oggi?", "Puoi mandarmelo oggi?", "Me lo puoi mandare oggi?", "Oggi puoi spedirmelo?" ] }
+      - { id: s18, it: "È un'offerta molto interessante.", de: "Das ist ein sehr interessantes Angebot." }
+  - rule:
+      id: dopo-aver
+      title: "Nachdem ich gegessen habe: dopo aver mangiato"
+      text:
+        - "Tut dieselbe Person erst das eine und dann das andere, sagst du *dopo aver* oder *dopo essere* plus Partizip."
+        - "Das ist kürzer als ein ganzer Satz. Für „bevor“ kennst du schon *prima di* mit der Grundform."
+      examples:
+        - { it: "Dopo aver mangiato, studio.", de: "Nach dem Essen lerne ich." }
+        - { it: "Dopo essere tornata, ha dormito.", de: "Nachdem sie zurückgekommen war, hat sie geschlafen." }
+        - { it: "Prima di uscire, ti chiamo.", de: "Bevor ich gehe, rufe ich dich an." }
+      note: "In Texten steht oft nur das Partizip: *Finita la scuola, sono partito*, „nach dem Ende der Schule bin ich losgefahren“."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Wer handelt in den beiden Teilen des Satzes?"
+      options:
+        - "Beide Male dieselbe Person"
+        - "Zwei verschiedene Personen"
+        - "Das bleibt offen."
+    words:
+      - { id: laurearsi, it: "laurearsi", de: "das Studium abschließen" }
+      - { id: iscriversi, it: "iscriversi", de: "sich anmelden" }
+      - { id: il-volontariato, it: "il volontariato", de: "die Freiwilligenarbeit" }
+      - { id: la-carriera, it: "la carriera", de: "die Karriere" }
+      - { id: assumere, it: "assumere", de: "einstellen" }
+    sentences:
+      - { id: s19, it: "Dopo aver finito la scuola, farò volontariato.", de: "Nachdem ich die Schule beendet habe, werde ich Freiwilligenarbeit machen.", alt: [ "Farò volontariato dopo aver finito la scuola.", "Dopo avere finito la scuola, farò volontariato." ], gap: [ "aver", "essere", "ho" ], why: "*Finire la scuola* steht mit *avere*, also *dopo aver*.", rule: dopo-aver }
+      - { id: s20, it: "Dopo essere tornato a casa, ho letto la mail.", de: "Nachdem ich nach Hause gekommen war, habe ich die Mail gelesen.", alt: [ "Dopo essere tornata a casa, ho letto la mail.", "Ho letto la mail dopo essere tornato a casa.", "Ho letto la mail dopo essere tornata a casa." ], gap: [ "essere", "aver", "sono" ], why: "*Tornare* steht mit *essere*, also *dopo essere*.", rule: dopo-aver }
+      - { id: s21, it: "Prima di iscriverti, leggi bene tutto.", de: "Bevor du dich anmeldest, lies alles gut durch.", alt: [ "Leggi bene tutto prima di iscriverti." ], gap: [ "di", "che", "da" ], why: "„Bevor“ mit der Grundform heißt *prima di*.", rule: dopo-aver }
+      - { id: s22, it: "Dopo essersi laureata, Anna ha cambiato città.", de: "Nachdem Anna ihr Studium abgeschlossen hatte, ist sie in eine andere Stadt gezogen.", alt: [ "Anna ha cambiato città dopo essersi laureata." ] }
+      - { id: s23, it: "La ditta vuole assumere tre giovani.", de: "Der Betrieb will drei junge Leute einstellen." }
+      - { id: s24, it: "Per lui la carriera non è tutto.", de: "Für ihn ist die Karriere nicht alles.", alt: [ "La carriera per lui non è tutto." ] }
+  - rule:
+      id: formeller-brief
+      title: "Förmlich schreiben: Gentile Signora"
+      text:
+        - "Förmliche Mails und Briefe beginnen mit *Gentile Signora* oder *Gentile Signor* und dem Namen. Am Ende steht *Cordiali saluti*."
+        - "Dazwischen siezt du. *Le scrivo* heißt „ich schreibe Ihnen“, *La ringrazio* heißt „ich danke Ihnen“."
+      examples:
+        - { it: "Gentile Signor Bianchi,", de: "Sehr geehrter Herr Bianchi," }
+        - { it: "Le scrivo per l'offerta di lavoro.", de: "Ich schreibe Ihnen wegen des Stellenangebots." }
+        - { it: "Distinti saluti", de: "Mit freundlichen Grüßen (sehr förmlich)" }
+      note: "*Le, La* und *Suo* schreibt man dabei oft groß. Ohne Namen beginnst du mit *Gentili Signore e Signori*."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Woran erkennst du die höfliche Anrede?"
+      options:
+        - "„Le“ und „La“ sind großgeschrieben."
+        - "Am Ende steht ein Ausrufezeichen."
+        - "Das Wort „tu“ steht im Satz."
+    words:
+      - { id: cordiale, it: "cordiale", de: "herzlich" }
+      - { id: ringraziare, it: "ringraziare", de: "danken" }
+      - { id: allegare, it: "allegare", de: "beifügen" }
+      - { id: la-conoscenza, it: "la conoscenza", de: "die Kenntnis" }
+      - { id: la-lettera-di-presentazione, it: "la lettera di presentazione", de: "das Anschreiben" }
+    sentences:
+      - { id: s25, it: "Gentile Signora Conti, Le scrivo per lo stage.", de: "Sehr geehrte Frau Conti, ich schreibe Ihnen wegen des Praktikums.", gap: [ "Le", "La", "Lei" ], why: "„Ihnen“ heißt *Le*.", rule: formeller-brief }
+      - { id: s26, it: "La ringrazio per la Sua risposta.", de: "Ich danke Ihnen für Ihre Antwort.", gap: [ "La", "Le", "Lei" ], why: "Bei *ringraziare* fragst du „wen?“, also *La*.", rule: formeller-brief }
+      - { id: s27, it: "Allego il mio curriculum e una lettera di presentazione.", de: "Ich füge meinen Lebenslauf und ein Anschreiben bei.", alt: [ "Le allego il mio curriculum e una lettera di presentazione.", "In allegato trova il mio curriculum e una lettera di presentazione." ] }
+      - { id: s28, it: "Ho una buona conoscenza dell'inglese.", de: "Ich habe gute Englischkenntnisse." }
+      - { id: s29, it: "Resto in attesa di una Sua risposta.", de: "Ich warte auf eine Antwort von Ihnen." }
+      - { id: s30, it: "Cordiali saluti, Marta Riva", de: "Mit freundlichen Grüßen, Marta Riva", alt: [ "Distinti saluti, Marta Riva" ], gap: [ "saluti", "baci", "grazie" ], why: "Förmlich endest du mit *Cordiali saluti*.", rule: formeller-brief }
+
+dialog:
+  title: "Das Vorstellungsgespräch"
+  setting: "Giulia übt mit dir ein Vorstellungsgespräch. Sie spielt die Chefin und siezt dich."
+  partner: giulia
+  turns:
+    - it: "Buongiorno! Ha portato il Suo curriculum?"
+      de: "Guten Tag! Haben Sie Ihren Lebenslauf mitgebracht?"
+    - options:
+        - "Gliel'ho spedito ieri per mail."
+        - "Gliela spedisco ieri per mail."
+        - "Me l'ho spedito ieri per mail."
+      de: "Ich habe ihn Ihnen gestern per Mail geschickt."
+      why: "*Glielo* heißt auch „ihn Ihnen“. Vor *ho* wird es zu *gliel'*."
+    - it: "Ah, eccolo. Perché vuole fare uno stage da noi?"
+      de: "Ah, da ist er. Warum möchten Sie bei uns ein Praktikum machen?"
+    - options:
+        - "Dopo aver finito la scuola, vorrei lavorare qui."
+        - "Dopo essere finito la scuola, vorrei lavorare qui."
+        - "Dopo aver finito la scuola, vorrei lavorare ieri."
+      de: "Nach der Schule würde ich gern hier arbeiten."
+      why: "*Finire la scuola* steht mit *avere*, also *dopo aver finito*."
+    - it: "Interessante. E quali lingue parla?"
+      de: "Interessant. Und welche Sprachen sprechen Sie?"
+    - options:
+        - "Tedesco, inglese e un po' d'italiano."
+        - "Tedesco, inglese e un po' di vento."
+        - "Un curriculum, una penna e un po' di sale."
+      de: "Deutsch, Englisch und ein bisschen Italienisch."
+      why: "Sie fragt nach Sprachen."
+    - it: "Benissimo. E che cosa farà quando avrà finito lo stage?"
+      de: "Sehr gut. Und was machen Sie, wenn Sie mit dem Praktikum fertig sind?"
+    - options:
+        - "Mi iscriverò all'università."
+        - "Mi iscriverò alla febbre."
+        - "Mi sono iscritto tra un anno."
+      de: "Ich werde mich an der Universität einschreiben."
+      why: "Es geht um die Zukunft, also *iscriverò*."
+    - it: "Perfetto, La assumo! Ha qualche domanda?"
+      de: "Perfekt, ich stelle Sie ein! Haben Sie Fragen?"
+    - options:
+        - "Sì. Quanto guadagnerò?"
+        - "Sì. Quanto nevicherà?"
+        - "Sì. Quanto ho guadagnato domani?"
+      de: "Ja. Wie viel werde ich verdienen?"
+      why: "Bei einer Stelle fragst du nach dem Lohn."
+    - it: "Niente. Ma il caffè è ottimo!"
+      de: "Nichts. Aber der Kaffee ist ausgezeichnet!"
+
+story:
+  title: "Gli occhiali"
+  lines:
+    - { it: "Dopo aver scritto cinquanta lettere, Dario ha finalmente un colloquio.", de: "Nachdem Dario fünfzig Briefe geschrieben hat, hat er endlich ein Vorstellungsgespräch." }
+    - { it: "Sul treno un signore anziano ha perso gli occhiali.", de: "Im Zug hat ein älterer Herr seine Brille verloren." }
+    - { it: "Dario avrebbe voluto leggere i suoi appunti, ma lo ha aiutato a cercarli.", de: "Dario hätte gern seine Notizen gelesen, aber er half ihm beim Suchen." }
+    - { it: "Così è sceso alla fermata sbagliata ed è arrivato tardi.", de: "So ist er an der falschen Haltestelle ausgestiegen und zu spät gekommen." }
+    - { it: "Mi dispiace, il direttore non aspetta nessuno.", de: "Tut mir leid, der Direktor wartet auf niemanden.", voice: sofia }
+    - { it: "Proprio in quel momento si è aperta una porta.", de: "Genau in diesem Moment ging eine Tür auf." }
+    - { it: "Lei? Senza i miei occhiali non avrei riconosciuto nessuno!", de: "Sie? Ohne meine Brille hätte ich niemanden erkannt!", voice: marco }
+    - { it: "Era il signore del treno, e Dario ha avuto il lavoro.", de: "Es war der Herr aus dem Zug, und Dario bekam die Stelle." }
+  questions:
+    - q: "Was hatte der Herr im Zug verloren?"
+      options:
+        - "Seine Brille"
+        - "Seine Fahrkarte"
+        - "Sein Telefon"
+    - q: "Warum kam Dario zu spät?"
+      options:
+        - "Er stieg an der falschen Haltestelle aus."
+        - "Der Zug fiel aus."
+        - "Er hatte verschlafen."
+    - q: "Wer war der Herr aus dem Zug?"
+      options:
+        - "Der Direktor"
+        - "Darios Großvater"
+        - "Ein anderer Bewerber"
+
+listening:
+  title: "Sofias Plan"
+  setting: "Sofia schickt dir eine Sprachnachricht. Sie hat eine Entscheidung getroffen."
+  figure: sofia
+  lines:
+    - { it: "Ciao! Tra sei mesi avrò finito l'università.", de: "Hallo! In sechs Monaten bin ich mit dem Studium fertig.", voice: sofia }
+    - { it: "I miei genitori avrebbero preferito una carriera in banca.", de: "Meinen Eltern wäre eine Karriere in der Bank lieber gewesen.", voice: sofia }
+    - { it: "Io invece sogno un piccolo ostello in campagna.", de: "Ich dagegen träume von einer kleinen Herberge auf dem Land.", voice: sofia }
+    - { it: "Gliel'ho detto domenica e mio padre non ha parlato per un'ora.", de: "Ich habe es ihnen am Sonntag gesagt, und mein Vater hat eine Stunde lang nicht geredet.", voice: sofia }
+    - { it: "Poi mi ha chiesto chi avrebbe cucinato.", de: "Dann hat er mich gefragt, wer dort kochen würde.", voice: sofia }
+    - { it: "Adesso vuole venire a lavorare con me!", de: "Jetzt will er mitkommen und mit mir arbeiten!", voice: sofia }
+    - { it: "Prima di decidere, però, farò uno stage in Germania.", de: "Bevor ich mich entscheide, mache ich aber ein Praktikum in Deutschland.", voice: sofia }
+  gist:
+    q: "Worum geht es in der Nachricht?"
+    options:
+      - "Um Sofias Pläne nach dem Studium"
+      - "Um eine Reise mit den Eltern"
+      - "Um eine schwere Prüfung"
+  details:
+    - q: "Was hätten sich die Eltern gewünscht?"
+      options:
+        - "Eine Karriere in der Bank"
+        - "Ein Studium im Ausland"
+        - "Ein eigenes Restaurant"
+    - q: "Wie reagierte der Vater am Ende?"
+      options:
+        - "Er will mitarbeiten."
+        - "Er ist noch immer böse."
+        - "Er gibt ihr Geld."
+    - q: "Was macht Sofia als Nächstes?"
+      options:
+        - "Ein Praktikum in Deutschland"
+        - "Eine Herberge kaufen"
+        - "Einen Kochkurs"
+  points:
+    - "In sechs Monaten ist Sofia mit dem Studium fertig."
+    - "Die Eltern hätten eine Karriere in der Bank lieber gesehen."
+    - "Sofia träumt von einer kleinen Herberge auf dem Land."
+    - "Der Vater will jetzt mitarbeiten."
+    - "Vorher macht sie ein Praktikum in Deutschland."
+
+reading:
+  title: "Un anno a Padova"
+  words:
+    - { id: la-famiglia-ospitante, it: "la famiglia ospitante", de: "die Gastfamilie" }
+    - { id: badare, it: "badare", de: "aufpassen" }
+    - { id: ladulto, it: "l'adulto", de: "der Erwachsene" }
+    - { id: la-paghetta, it: "la paghetta", de: "das Taschengeld" }
+    - { id: la-fiducia, it: "la fiducia", de: "das Vertrauen" }
+    - { id: indipendente, it: "indipendente", de: "selbstständig" }
+    - { id: pigro, it: "pigro", de: "faul" }
+    - { id: disordinato, it: "disordinato", de: "unordentlich" }
+    - { id: la-lavatrice, it: "la lavatrice", de: "die Waschmaschine" }
+    - { id: la-regola, it: "la regola", de: "die Regel" }
+  lines:
+    - { it: "Finita la scuola, Jana è andata a Padova per un anno.", de: "Nach dem Schulabschluss ging Jana für ein Jahr nach Padua." }
+    - { it: "Viveva con una famiglia ospitante e badava a due bambini.", de: "Sie lebte bei einer Gastfamilie und passte auf zwei Kinder auf." }
+    - { it: "A casa sua era sempre stata pigra e disordinata.", de: "Zu Hause war sie immer faul und unordentlich gewesen." }
+    - { it: "La lavatrice? Non l'aveva mai toccata prima.", de: "Die Waschmaschine? Die hatte sie vorher nie angefasst." }
+    - { it: "Adesso era lei l'adulta, e le regole le faceva lei.", de: "Jetzt war sie die Erwachsene, und die Regeln machte sie." }
+    - { it: "La famiglia aveva fiducia in lei e le dava una paghetta.", de: "Die Familie vertraute ihr und gab ihr ein Taschengeld." }
+    - { it: "Dopo essere tornata a casa, Jana era molto più indipendente.", de: "Als Jana wieder zu Hause war, war sie viel selbstständiger." }
+    - { it: "Sua madre non avrebbe mai creduto di trovare la cucina così pulita.", de: "Ihre Mutter hätte nie geglaubt, die Küche so sauber vorzufinden." }
+  questions:
+    - q: "Was machte Jana in Padua?"
+      options:
+        - "Sie passte auf Kinder auf."
+        - "Sie studierte an der Universität."
+        - "Sie arbeitete in einem Café."
+    - q: "Wie war Jana früher zu Hause?"
+      options:
+        - "Faul und unordentlich"
+        - "Fleißig und still"
+        - "Selbstständig"
+    - q: "Worüber staunt die Mutter?"
+      options:
+        - "Die Küche ist sauber."
+        - "Jana spricht nur Italienisch."
+        - "Jana hat gekündigt."
+
+tell:
+  title: "Nach der Schule"
+  task: "Erzähl, was du nach der Schule vorhast."
+  voice: sofia
+  cues:
+    - { de: "Wann bist du fertig?", it: "Tra … anni avrò finito …" }
+    - { de: "Was kommt danach?", it: "Dopo aver finito …, vorrei …" }
+    - { de: "Was wolltest du früher werden?", it: "Da piccolo / piccola avrei voluto …" }
+  lines:
+    - { it: "Tra due anni avrò finito la scuola.", de: "In zwei Jahren bin ich mit der Schule fertig." }
+    - { it: "Dopo aver preso il diploma, vorrei fare volontariato in Italia.", de: "Nach dem Abschluss würde ich gern in Italien Freiwilligenarbeit machen." }
+    - { it: "Da piccola avrei voluto fare la cantante, ma adesso mi interessano le lingue.", de: "Als Kind wäre ich gern Sängerin geworden, aber jetzt interessieren mich Sprachen." }
+
+literal:
+  dialog:
+    - "Guten-Tag! Haben gebracht den Ihren Lebenslauf?"
+    - "Ihnen-ihn-habe geschickt gestern per Mail."
+    - "Ah, hier-ihn. Warum wollen machen ein Praktikum bei uns?"
+    - "Nach haben beendet die Schule, möchte arbeiten hier."
+    - "Interessant. Und welche Sprachen sprechen?"
+    - "Deutsch, Englisch und ein wenig von-Italienisch."
+    - "Sehr-gut. Und welche Sache werden-machen wenn werden-haben beendet das Praktikum?"
+    - "Mich werde-einschreiben an-der-Universität."
+    - "Perfekt, Sie stelle-ein! Haben einige Frage?"
+    - "Ja. Wie-viel werde-verdienen?"
+    - "Nichts. Aber der Kaffee ist ausgezeichnet!"
+  story:
+    - "Nach haben geschrieben fünfzig Briefe, Dario hat endlich ein Gespräch."
+    - "Auf-dem Zug ein Herr älterer hat verloren die Brille."
+    - "Dario hätte gewollt lesen die seine Notizen, aber ihn hat geholfen zu suchen-sie."
+    - "So ist ausgestiegen an-der Haltestelle falschen und ist angekommen spät."
+    - "Mir tut-leid, der Direktor nicht erwartet niemanden."
+    - "Genau in jenem Moment sich ist geöffnet eine Tür."
+    - "Sie? Ohne die meine Brille nicht hätte erkannt niemanden!"
+    - "War der Herr von-dem Zug, und Dario hat bekommen die Arbeit."
+  listening:
+    - "Hallo! In sechs Monaten werde-haben beendet die-Universität."
+    - "Die meine Eltern hätten bevorzugt eine Karriere in Bank."
+    - "Ich dagegen träume eine kleine Herberge in Land."
+    - "Ihnen-es-habe gesagt Sonntag und mein Vater nicht hat gesprochen für eine-Stunde."
+    - "Dann mich hat gefragt wer hätte gekocht."
+    - "Jetzt will kommen zu arbeiten mit mir!"
+    - "Bevor zu entscheiden, aber, werde-machen ein Praktikum in Deutschland."
+  reading:
+    - "Beendet die Schule, Jana ist gegangen nach Padua für ein Jahr."
+    - "Lebte mit einer Familie gastgebenden und passte-auf an zwei Kinder."
+    - "Zu Haus ihrem war immer gewesen faul und unordentlich."
+    - "Die Waschmaschine? Nicht sie-hatte nie berührt vorher."
+    - "Jetzt war sie die-Erwachsene, und die Regeln sie machte sie."
+    - "Die Familie hatte Vertrauen in sie und ihr gab ein Taschengeld."
+    - "Nach sein zurückgekehrt zu Haus, Jana war viel mehr selbstständig."
+    - "Ihre Mutter nicht hätte nie geglaubt zu finden die Küche so saubere."

@@ -1,0 +1,373 @@
+id: i-media
+title: "Medien"
+subtitle: "Nachrichten prüfen, über Werbung und Konsum reden"
+stage: 4
+schoolOnly: true
+picture:
+  it: "La Fontana di Trevi"
+  de: "Der Trevi-Brunnen in Rom"
+  about: "Der Brunnen wurde 1762 fertig und ist rund 26 Meter hoch. Durch das Kino wurde er weltberühmt: 1960 steigt Anita Ekberg in *La dolce vita* in sein Wasser. Die Münzen, die Besucher hineinwerfen, bekommt die Caritas."
+lessons:
+  - rule:
+      id: passiv-essere
+      title: "Das Passiv: è scritto da"
+      text:
+        - "Manchmal ist wichtig, was geschieht, und nicht, wer es tut. Dann nimmst du *essere* plus Partizip: *L'articolo è letto da molti.*"
+        - "Das Partizip richtet sich nach der Sache. Wer es tut, steht nach *da*. In der Vergangenheit heißt es *è stato* oder *è stata*."
+      examples:
+        - { it: "Il film è amato dai giovani.", de: "Der Film wird von jungen Leuten geliebt." }
+        - { it: "La foto è stata fatta ieri.", de: "Das Foto wurde gestern gemacht." }
+        - { it: "I video sono fatti da ragazzi.", de: "Die Videos werden von Jugendlichen gemacht." }
+      note: "Bei *è stata* passen sich beide Wörter an: *La mail è stata scritta*, *le mail sono state scritte*."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Was steht nach „da“?"
+      options:
+        - "Wer etwas tut"
+        - "Wann etwas geschieht"
+        - "Wo etwas geschieht"
+    words:
+      - { id: larticolo, it: "l'articolo", de: "der Artikel" }
+      - { id: pubblicare, it: "pubblicare", de: "veröffentlichen" }
+      - { id: il-giornalista, it: "il giornalista", de: "der Journalist" }
+      - { id: il-titolo, it: "il titolo", de: "die Überschrift" }
+      - { id: la-rivista, it: "la rivista", de: "die Zeitschrift" }
+    sentences:
+      - { id: s01, it: "Questo articolo è stato scritto da una studentessa.", de: "Dieser Artikel wurde von einer Schülerin geschrieben.", gap: [ "da", "di", "per" ], why: "Wer es getan hat, steht nach *da*.", rule: passiv-essere }
+      - { id: s02, it: "La rivista è letta da molti giovani.", de: "Die Zeitschrift wird von vielen jungen Leuten gelesen.", alt: [ "La rivista viene letta da molti giovani." ], gap: [ "letta", "letto", "leggere" ], why: "*Rivista* ist weiblich, also *letta*.", rule: passiv-essere }
+      - { id: s03, it: "Le foto sono state pubblicate ieri.", de: "Die Fotos wurden gestern veröffentlicht.", alt: [ "Ieri sono state pubblicate le foto." ], gap: [ "state", "stato", "stati" ], why: "*Foto* ist hier weiblich und Mehrzahl, also *state*.", rule: passiv-essere }
+      - { id: s04, it: "Il titolo è stato cambiato tre volte.", de: "Die Überschrift wurde dreimal geändert." }
+      - { id: s05, it: "Da chi è stato fatto questo video?", de: "Von wem wurde dieses Video gemacht?", alt: [ "Questo video da chi è stato fatto?" ], gap: [ "stato", "stata", "stati" ], why: "*Video* ist männlich, also *stato*.", rule: passiv-essere }
+      - { id: s06, it: "Il giornalista ha fatto molte domande.", de: "Der Journalist hat viele Fragen gestellt." }
+  - rule:
+      id: passiv-venire
+      title: "Wird gemacht: viene fatto, si fa"
+      text:
+        - "Statt *è* kannst du *viene* nehmen: *Viene letto*, „es wird gelesen“. So ist klar, dass etwas geschieht und nicht schon fertig ist."
+        - "Noch kürzer geht es mit *si*, wenn du niemanden nennst: *Si vendono giornali*, „es werden Zeitungen verkauft“."
+      examples:
+        - { it: "Il film viene trasmesso stasera.", de: "Der Film wird heute Abend gesendet." }
+        - { it: "Le notizie vengono controllate.", de: "Die Nachrichten werden überprüft." }
+        - { it: "Qui si gira un film.", de: "Hier wird ein Film gedreht." }
+      note: "In der Vergangenheit mit *stato* geht nur *essere*: *È stato letto.*"
+    discover:
+      sentences: [ s07, s08 ]
+      q: "„Viene“ heißt hier nicht „kommt“. Was heißt es?"
+      options:
+        - "„wird“"
+        - "„will“"
+        - "„war“"
+    words:
+      - { id: trasmettere, it: "trasmettere", de: "senden, übertragen" }
+      - { id: la-puntata, it: "la puntata", de: "die Folge" }
+      - { id: il-telegiornale, it: "il telegiornale", de: "die Fernsehnachrichten" }
+      - { id: lo-schermo, it: "lo schermo", de: "der Bildschirm" }
+      - { id: la-pubblicita, it: "la pubblicità", de: "die Werbung" }
+    sentences:
+      - { id: s07, it: "Il telegiornale viene trasmesso alle otto.", de: "Die Nachrichten werden um acht gesendet.", alt: [ "Il telegiornale è trasmesso alle otto.", "Alle otto viene trasmesso il telegiornale." ], gap: [ "viene", "vengono", "ha" ], why: "*Telegiornale* ist Einzahl, also *viene*.", rule: passiv-venire }
+      - { id: s08, it: "Le puntate vengono girate a Roma.", de: "Die Folgen werden in Rom gedreht.", alt: [ "Le puntate sono girate a Roma.", "Le puntate si girano a Roma." ], gap: [ "vengono", "viene", "hanno" ], why: "*Puntate* ist Mehrzahl, also *vengono*.", rule: passiv-venire }
+      - { id: s09, it: "La pubblicità viene pagata dalle aziende.", de: "Die Werbung wird von den Firmen bezahlt.", alt: [ "La pubblicità è pagata dalle aziende." ], gap: [ "pagata", "pagato", "pagare" ], why: "*Pubblicità* ist weiblich, also *pagata*.", rule: passiv-venire }
+      - { id: s10, it: "In questo negozio si riparano schermi.", de: "In diesem Laden werden Bildschirme repariert.", alt: [ "Si riparano schermi in questo negozio.", "In questo negozio vengono riparati schermi." ], gap: [ "riparano", "ripara", "riparare" ], why: "*Schermi* ist Mehrzahl, also *riparano*.", rule: passiv-venire }
+      - { id: s11, it: "La pubblicità interrompe sempre il film.", de: "Die Werbung unterbricht immer den Film." }
+      - { id: s12, it: "Quando esce la prossima puntata?", de: "Wann kommt die nächste Folge heraus?", alt: [ "Quando uscirà la prossima puntata?", "La prossima puntata quando esce?" ] }
+  - rule:
+      id: congiuntivo-passato
+      title: "Ich glaube, er hat gelogen: abbia detto"
+      text:
+        - "Vermutest du etwas über die Vergangenheit, steht nach *penso che* und *credo che* die Form *abbia* oder *sia* plus Partizip."
+        - "*Abbia* ersetzt *ha*, *sia* ersetzt *è*: *Credo che abbia sbagliato. Credo che sia partito.*"
+      examples:
+        - { it: "Penso che abbiano copiato.", de: "Ich denke, dass sie abgeschrieben haben." }
+        - { it: "Non credo che l'abbia visto.", de: "Ich glaube nicht, dass er es gesehen hat." }
+        - { it: "Spero che siate arrivati bene.", de: "Ich hoffe, ihr seid gut angekommen." }
+      note: "Nach *so che* und *è vero che* bleibt alles normal, denn da bist du sicher: *So che ha mentito.*"
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Wann ist das passiert, was hier vermutet wird?"
+      options:
+        - "Vorher, in der Vergangenheit"
+        - "Gerade in diesem Moment"
+        - "Es kommt erst noch."
+    words:
+      - { id: la-rete, it: "la rete", de: "das Netz" }
+      - { id: la-fonte, it: "la fonte", de: "die Quelle" }
+      - { id: falso, it: "falso", de: "falsch, gefälscht" }
+      - { id: mentire, it: "mentire", de: "lügen" }
+      - { id: controllare, it: "controllare", de: "überprüfen" }
+    sentences:
+      - { id: s13, it: "Penso che il giornalista abbia mentito.", de: "Ich denke, dass der Journalist gelogen hat.", gap: [ "abbia", "ha", "sia" ], why: "Nach *penso che* wird *ha* zu *abbia*.", rule: congiuntivo-passato }
+      - { id: s14, it: "Credo che la notizia sia uscita ieri.", de: "Ich glaube, dass die Nachricht gestern herauskam.", gap: [ "sia", "è", "abbia" ], why: "Nach *credo che* wird *è* zu *sia*.", rule: congiuntivo-passato }
+      - { id: s15, it: "Non credo che abbiano controllato le fonti.", de: "Ich glaube nicht, dass sie die Quellen überprüft haben.", gap: [ "abbiano", "hanno", "siano" ], why: "Nach *credo che* wird *hanno* zu *abbiano*.", rule: congiuntivo-passato }
+      - { id: s16, it: "So che questa foto è falsa.", de: "Ich weiß, dass dieses Foto gefälscht ist.", gap: [ "è", "sia", "abbia" ], why: "*So che* drückt Sicherheit aus, also bleibt *è*.", rule: congiuntivo-passato }
+      - { id: s17, it: "In rete si trovano molte notizie false.", de: "Im Netz findet man viele falsche Nachrichten.", alt: [ "Si trovano molte notizie false in rete." ] }
+      - { id: s18, it: "Spero che tu non abbia creduto a quella storia.", de: "Ich hoffe, dass du diese Geschichte nicht geglaubt hast." }
+  - rule:
+      id: benche-affinche
+      title: "Obwohl, damit: benché, affinché"
+      text:
+        - "Einige Verbindungswörter verlangen immer den Congiuntivo: *benché* (obwohl), *affinché* (damit) und *a meno che non* (es sei denn)."
+        - "Dahinter steht also *sia, abbia, faccia* statt *è, ha, fa*: *Benché sia tardi, guarda un video.*"
+      examples:
+        - { it: "benché sia caro", de: "obwohl es teuer ist" }
+        - { it: "affinché tutti capiscano", de: "damit alle verstehen" }
+        - { it: "a meno che non piova", de: "es sei denn, es regnet" }
+      note: "Nach *anche se* (auch wenn, obwohl) bleibt alles normal. Tut dieselbe Person beides, reicht *per*: *Lavoro per guadagnare.*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Das normale „è“ und „capisci“ fehlen hier. Was steht stattdessen?"
+      options:
+        - "Der Congiuntivo: sia, capisca"
+        - "Die Zukunft: sarà, capirai"
+        - "Die Vergangenheit: era, capivi"
+    words:
+      - { id: benche, it: "benché", de: "obwohl" }
+      - { id: affinche, it: "affinché", de: "damit" }
+      - { id: a-meno-che-non, it: "a meno che non", de: "es sei denn" }
+      - { id: il-marchio, it: "il marchio", de: "die Marke" }
+      - { id: il-consumatore, it: "il consumatore", de: "der Verbraucher" }
+    sentences:
+      - { id: s19, it: "Benché sia caro, lo comprano tutti.", de: "Obwohl es teuer ist, kaufen es alle.", alt: [ "Lo comprano tutti, benché sia caro." ], gap: [ "sia", "è", "sarà" ], why: "Nach *benché* steht *sia* statt *è*.", rule: benche-affinche }
+      - { id: s20, it: "Ti spiego tutto affinché tu capisca.", de: "Ich erkläre dir alles, damit du es verstehst.", alt: [ "Ti spiego tutto perché tu capisca." ], gap: [ "capisca", "capisci", "capire" ], why: "Nach *affinché* wird *capisci* zu *capisca*.", rule: benche-affinche }
+      - { id: s21, it: "Vengo, a meno che non piova.", de: "Ich komme, es sei denn, es regnet.", alt: [ "Verrò, a meno che non piova." ], gap: [ "piova", "piove", "piovere" ], why: "Nach *a meno che non* wird *piove* zu *piova*.", rule: benche-affinche }
+      - { id: s22, it: "Anche se costa poco, è un buon telefono.", de: "Obwohl es wenig kostet, ist es ein gutes Telefon.", alt: [ "È un buon telefono, anche se costa poco.", "Benché costi poco, è un buon telefono." ], gap: [ "costa", "costi", "costare" ], why: "Nach *anche se* bleibt alles normal, also *costa*.", rule: benche-affinche }
+      - { id: s23, it: "Questo marchio è famoso in tutto il mondo.", de: "Diese Marke ist auf der ganzen Welt berühmt." }
+      - { id: s24, it: "I consumatori confrontano i prezzi.", de: "Die Verbraucher vergleichen die Preise." }
+  - rule:
+      id: gerundium-kurz
+      title: "Kürzer sagen: leggendo, essendo"
+      text:
+        - "Die Form auf -ando oder -endo kennst du von *sto leggendo*. Allein ersetzt sie einen ganzen Satzteil mit „während“, „weil“, „wenn“ oder „indem“."
+        - "Dabei handelt dieselbe Person wie im Rest des Satzes: *Leggendo si impara*, „wenn man liest, lernt man“."
+      examples:
+        - { it: "Mangiando guardo la TV.", de: "Beim Essen sehe ich fern." }
+        - { it: "Essendo malato, resto a casa.", de: "Weil ich krank bin, bleibe ich zu Hause." }
+        - { it: "Avendo tempo, leggo di più.", de: "Wenn ich Zeit habe, lese ich mehr." }
+      note: "Kleine Pronomen hängst du hinten an: *vedendolo*, „als ich ihn sah“."
+    discover:
+      sentences: [ s26, s27 ]
+      q: "Was ersetzen „essendo“ und „guardando“?"
+      options:
+        - "Einen Satzteil mit „weil“ oder „indem“"
+        - "Die Person, um die es geht"
+        - "Eine Uhrzeit"
+    words:
+      - { id: spegnere, it: "spegnere", de: "ausschalten" }
+      - { id: la-dipendenza, it: "la dipendenza", de: "die Sucht" }
+      - { id: influenzare, it: "influenzare", de: "beeinflussen" }
+      - { id: condividere, it: "condividere", de: "teilen" }
+      - { id: distrarsi, it: "distrarsi", de: "sich ablenken lassen" }
+    sentences:
+      - { id: s25, it: "Studiando con il telefono accanto, ti distrai.", de: "Wenn du mit dem Handy neben dir lernst, lässt du dich ablenken.", alt: [ "Ti distrai studiando con il telefono accanto." ], gap: [ "Studiando", "Studiato", "Studiare" ], why: "„Wenn du lernst“ sagst du kurz mit *studiando*.", rule: gerundium-kurz }
+      - { id: s26, it: "Essendo stanca, ho spento il telefono.", de: "Weil ich müde war, habe ich das Handy ausgeschaltet.", alt: [ "Essendo stanco, ho spento il telefono." ], gap: [ "Essendo", "Essere", "Stato" ], why: "„Weil ich war“ sagst du kurz mit *essendo*.", rule: gerundium-kurz }
+      - { id: s27, it: "Ho imparato molto guardando film italiani.", de: "Ich habe viel gelernt, indem ich italienische Filme gesehen habe.", alt: [ "Guardando film italiani ho imparato molto." ], gap: [ "guardando", "guardato", "guardare" ], why: "„Indem ich sah“ sagst du kurz mit *guardando*.", rule: gerundium-kurz }
+      - { id: s28, it: "Non condividere tutto quello che vedi.", de: "Teile nicht alles, was du siehst.", alt: [ "Non condividere tutto ciò che vedi." ] }
+      - { id: s29, it: "La dipendenza dal telefono è un problema serio.", de: "Handysucht ist ein ernstes Problem." }
+      - { id: s30, it: "I video possono influenzare la nostra opinione.", de: "Videos können unsere Meinung beeinflussen." }
+
+dialog:
+  title: "Eine unglaubliche Nachricht"
+  setting: "Marco hat im Netz ein Video gesehen und ist entsetzt."
+  partner: marco
+  turns:
+    - it: "Hai sentito? La pizza con l'ananas viene vietata!"
+      de: "Hast du gehört? Pizza mit Ananas wird verboten!"
+    - options:
+        - "Davvero? Da chi è stata pubblicata la notizia?"
+        - "Davvero? Da chi è stata mangiata la notizia?"
+        - "Davvero? Da chi è stato pubblicato la notizia?"
+      de: "Wirklich? Von wem wurde die Nachricht veröffentlicht?"
+      why: "*Notizia* ist weiblich, also *è stata pubblicata*."
+    - it: "Non lo so. L'ha condivisa un amico."
+      de: "Ich weiß nicht. Ein Freund hat sie geteilt."
+    - options:
+        - "Penso che lui non abbia controllato niente."
+        - "Penso che lui non ha controllato niente."
+        - "Penso che lui non sia controllato niente."
+      de: "Ich glaube, er hat nichts überprüft."
+      why: "Nach *penso che* wird *ha* zu *abbia*."
+    - it: "Ma il video è stato visto da un milione di persone!"
+      de: "Aber das Video wurde von einer Million Menschen gesehen!"
+    - options:
+        - "Benché sia famoso, può essere falso."
+        - "Benché è famoso, può essere falso."
+        - "Benché sia famoso, può essere stanco."
+      de: "Obwohl es bekannt ist, kann es falsch sein."
+      why: "Nach *benché* steht *sia*."
+    - it: "Aspetta, guardo la data. È uscito il primo aprile."
+      de: "Warte, ich schaue auf das Datum. Es ist am ersten April erschienen."
+    - options:
+        - "Ecco! Leggendo la data, si capisce tutto."
+        - "Ecco! Letto la data, si capisce tutto."
+        - "Ecco! Leggendo la ricetta, si capisce tutto."
+      de: "Na bitte! Wenn man das Datum liest, versteht man alles."
+      why: "„Wenn man liest“ sagst du kurz mit *leggendo*."
+    - it: "Che vergogna! E io l'ho mandato a tutti!"
+      de: "Wie peinlich! Und ich habe es an alle geschickt!"
+    - options:
+        - "Allora scrivi a tutti che è uno scherzo."
+        - "Allora scrivi a tutti che è uno schermo."
+        - "Allora scrivendo a tutti che è uno scherzo."
+      de: "Dann schreib allen, dass es ein Scherz ist."
+      why: "*Lo scherzo* ist der Scherz, *lo schermo* der Bildschirm."
+    - it: "Troppo tardi: mia nonna ha già comprato dodici ananas!"
+      de: "Zu spät: Meine Oma hat schon zwölf Ananas gekauft!"
+
+story:
+  title: "Una domenica senza telefono"
+  lines:
+    - { it: "La famiglia Serra ha deciso di passare una domenica senza telefoni.", de: "Familie Serra hat beschlossen, einen Sonntag ohne Handys zu verbringen." }
+    - { it: "I telefoni vengono chiusi in una scatola dalla madre.", de: "Die Handys werden von der Mutter in eine Schachtel gesperrt." }
+    - { it: "Avendo molto tempo, giocano a carte e cucinano insieme.", de: "Weil sie viel Zeit haben, spielen sie Karten und kochen zusammen." }
+    - { it: "Benché faccia freddo, fanno anche una lunga passeggiata.", de: "Obwohl es kalt ist, machen sie auch einen langen Spaziergang." }
+    - { it: "Mamma, è stata la domenica più bella dell'anno!", de: "Mama, das war der schönste Sonntag des Jahres!", voice: sofia }
+    - { it: "La sera la scatola viene aperta: manca un telefono!", de: "Am Abend wird die Schachtel geöffnet: Es fehlt ein Handy!" }
+    - { it: "E manca anche il padre: è in bagno da un'ora.", de: "Und auch der Vater fehlt: Er ist seit einer Stunde im Bad." }
+    - { it: "Un momento! Sto solo controllando le previsioni del tempo!", de: "Moment! Ich schaue nur nach dem Wetterbericht!", voice: marco }
+  questions:
+    - q: "Was macht die Familie mit den Handys?"
+      options:
+        - "Sie kommen in eine Schachtel."
+        - "Sie werden verkauft."
+        - "Sie bleiben im Auto."
+    - q: "Wie findet die Tochter den Tag?"
+      options:
+        - "Wunderschön"
+        - "Langweilig"
+        - "Zu kalt"
+    - q: "Warum bleibt der Vater so lange im Bad?"
+      options:
+        - "Er benutzt heimlich sein Handy."
+        - "Ihm ist schlecht."
+        - "Er sucht die Schachtel."
+
+listening:
+  title: "Radiosendung über Werbung"
+  setting: "Im Radio spricht eine Moderatorin mit einem Fachmann über Werbung."
+  lines:
+    - { it: "Buonasera! Oggi parliamo di pubblicità e di giovani.", de: "Guten Abend! Heute sprechen wir über Werbung und Jugendliche.", voice: sofia }
+    - { it: "Ogni giorno vediamo centinaia di annunci, spesso senza volerlo.", de: "Jeden Tag sehen wir Hunderte Anzeigen, oft ohne es zu wollen.", voice: sofia }
+    - { it: "Molti video vengono pagati dalle aziende, ma non si dice sempre.", de: "Viele Videos werden von Firmen bezahlt, aber das wird nicht immer gesagt.", voice: marco }
+    - { it: "Pensa che i ragazzi l'abbiano capito?", de: "Glauben Sie, dass die Jugendlichen das verstanden haben?", voice: sofia }
+    - { it: "Alcuni sì. Benché lo sappiano, però, comprano le stesse scarpe.", de: "Einige ja. Aber obwohl sie es wissen, kaufen sie dieselben Schuhe.", voice: marco }
+    - { it: "Il mio consiglio è semplice: aspettare tre giorni prima di comprare.", de: "Mein Rat ist einfach: drei Tage warten, bevor man etwas kauft.", voice: marco }
+    - { it: "Grazie! E adesso, un po' di pubblicità!", de: "Danke! Und jetzt etwas Werbung!", voice: sofia }
+  gist:
+    q: "Worum geht es im Gespräch?"
+    options:
+      - "Um den Einfluss von Werbung"
+      - "Um einen neuen Film"
+      - "Um den Preis von Handys"
+  details:
+    - q: "Wer bezahlt viele der Videos?"
+      options:
+        - "Firmen"
+        - "Die Zuschauer"
+        - "Der Staat"
+    - q: "Was rät der Fachmann?"
+      options:
+        - "Vor dem Kauf drei Tage warten"
+        - "Keine Videos mehr ansehen"
+        - "Nur im Laden kaufen"
+    - q: "Was kommt direkt nach dem Gespräch?"
+      options:
+        - "Werbung"
+        - "Musik"
+        - "Der Wetterbericht"
+  points:
+    - "Jeden Tag sehen wir Hunderte Anzeigen."
+    - "Viele Videos werden von Firmen bezahlt."
+    - "Einige Jugendliche wissen das und kaufen trotzdem."
+    - "Der Rat ist, vor dem Kauf drei Tage zu warten."
+    - "Danach kommt Werbung."
+
+reading:
+  title: "Il viaggio di una maglietta"
+  words:
+    - { id: il-cotone, it: "il cotone", de: "die Baumwolle" }
+    - { id: letichetta, it: "l'etichetta", de: "das Etikett" }
+    - { id: usato, it: "usato", de: "gebraucht" }
+    - { id: la-qualita, it: "la qualità", de: "die Qualität" }
+    - { id: il-litro, it: "il litro", de: "der Liter" }
+    - { id: cucire, it: "cucire", de: "nähen" }
+    - { id: il-consumo, it: "il consumo", de: "der Verbrauch, Konsum" }
+    - { id: durare, it: "durare", de: "dauern, halten" }
+    - { id: sostenibile, it: "sostenibile", de: "nachhaltig" }
+    - { id: il-commercio, it: "il commercio", de: "der Handel" }
+  lines:
+    - { it: "Questa maglietta costa cinque euro e viene da molto lontano.", de: "Dieses T-Shirt kostet fünf Euro und kommt von sehr weit her." }
+    - { it: "Per il cotone sono stati usati più di duemila litri d'acqua.", de: "Für die Baumwolle wurden mehr als zweitausend Liter Wasser verbraucht." }
+    - { it: "È stata cucita in un paese e venduta in un altro.", de: "Es wurde in einem Land genäht und in einem anderen verkauft." }
+    - { it: "Leggendo l'etichetta non si scopre quasi niente.", de: "Wenn man das Etikett liest, erfährt man fast nichts." }
+    - { it: "Benché la qualità sia bassa, il commercio funziona benissimo.", de: "Obwohl die Qualität niedrig ist, läuft der Handel bestens." }
+    - { it: "Molte magliette vengono portate solo poche volte.", de: "Viele T-Shirts werden nur wenige Male getragen." }
+    - { it: "Un consumo più sostenibile è possibile: comprare meno, meglio o usato.", de: "Nachhaltiger Konsum ist möglich: weniger, besser oder gebraucht kaufen." }
+    - { it: "La maglietta che dura di più è quella che hai già.", de: "Das T-Shirt, das am längsten hält, ist das, das du schon hast." }
+  questions:
+    - q: "Wofür wurden über zweitausend Liter Wasser gebraucht?"
+      options:
+        - "Für die Baumwolle"
+        - "Für das Etikett"
+        - "Für den Transport"
+    - q: "Was erfährt man auf dem Etikett?"
+      options:
+        - "Fast nichts"
+        - "Den Namen der Näherin"
+        - "Den Wasserverbrauch"
+    - q: "Was rät der Text?"
+      options:
+        - "Weniger, besser oder gebraucht kaufen"
+        - "Nur teure Marken kaufen"
+        - "T-Shirts selbst nähen"
+
+tell:
+  title: "Ich und mein Handy"
+  task: "Erzähl, wie du Medien nutzt und was du davon hältst."
+  voice: giulia
+  cues:
+    - { de: "Was nutzt du?", it: "Ogni giorno guardo …, leggo …" }
+    - { de: "Was stört dich?", it: "Benché sia utile, …" }
+    - { de: "Worauf sollte man achten?", it: "Bisogna controllare …" }
+  lines:
+    - { it: "Ogni giorno guardo dei video e leggo le notizie in rete.", de: "Jeden Tag sehe ich Videos und lese die Nachrichten im Netz." }
+    - { it: "Benché il telefono sia utile, la sera lo spengo.", de: "Obwohl das Handy nützlich ist, schalte ich es abends aus." }
+    - { it: "Secondo me bisogna controllare sempre le fonti.", de: "Meiner Meinung nach muss man immer die Quellen überprüfen." }
+
+literal:
+  dialog:
+    - "Hast gehört? Die Pizza mit der-Ananas wird verboten!"
+    - "Wirklich? Von wem ist worden veröffentlicht die Nachricht?"
+    - "Nicht es weiß. Sie-hat geteilt ein Freund."
+    - "Denke dass er nicht habe überprüft nichts."
+    - "Aber das Video ist worden gesehen von einer Million von Personen!"
+    - "Obwohl sei berühmt, kann sein falsch."
+    - "Warte, schaue das Datum. Ist erschienen der erste April."
+    - "Hier! Lesend das Datum, man versteht alles."
+    - "Welche Scham! Und ich es-habe geschickt an alle!"
+    - "Dann schreib an alle dass ist ein Scherz."
+    - "Zu spät: meine Oma hat schon gekauft zwölf Ananas!"
+  story:
+    - "Die Familie Serra hat beschlossen zu verbringen einen Sonntag ohne Telefone."
+    - "Die Telefone werden geschlossen in eine Schachtel von-der Mutter."
+    - "Habend viel Zeit, spielen an Karten und kochen zusammen."
+    - "Obwohl mache Kälte, machen auch einen langen Spaziergang."
+    - "Mama, ist gewesen der Sonntag mehr schöne des-Jahres!"
+    - "Den Abend die Schachtel wird geöffnet: fehlt ein Telefon!"
+    - "Und fehlt auch der Vater: ist in Bad seit einer-Stunde."
+    - "Ein Moment! Bin nur überprüfend die Vorhersagen des Wetters!"
+  listening:
+    - "Guten-Abend! Heute sprechen von Werbung und von Jungen."
+    - "Jeden Tag sehen Hunderte von Anzeigen, oft ohne wollen-es."
+    - "Viele Videos werden bezahlt von-den Firmen, aber nicht man sagt immer."
+    - "Denken dass die Jungen es-haben verstanden?"
+    - "Einige ja. Obwohl es wissen, aber, kaufen die selben Schuhe."
+    - "Der mein Rat ist einfach: warten drei Tage vorher zu kaufen."
+    - "Danke! Und jetzt, ein wenig von Werbung!"
+  reading:
+    - "Dieses T-Shirt kostet fünf Euro und kommt von sehr weit."
+    - "Für die Baumwolle sind worden gebraucht mehr von zweitausend Litern von-Wasser."
+    - "Ist worden genäht in einem Land und verkauft in einem anderen."
+    - "Lesend das-Etikett nicht man entdeckt fast nichts."
+    - "Obwohl die Qualität sei niedrig, der Handel funktioniert sehr-gut."
+    - "Viele T-Shirts werden getragen nur wenige Male."
+    - "Ein Konsum mehr nachhaltiger ist möglich: kaufen weniger, besser oder gebraucht."
+    - "Das T-Shirt das dauert von mehr ist jenes das hast schon."

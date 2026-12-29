@@ -1,0 +1,373 @@
+id: big-cities
+title: "Leben in der Großstadt"
+subtitle: "Städte vorstellen, von Zuwanderung erzählen und Dinge näher erklären"
+stage: 3
+schoolOnly: true
+picture:
+  en: "Toronto and the CN Tower"
+  de: "Toronto mit dem CN Tower"
+  about: "Der CN Tower ist gut 553 Meter hoch und war mehr als dreißig Jahre lang das höchste frei stehende Bauwerk der Welt. Toronto ist die größte Stadt Kanadas. Etwa die Hälfte der Menschen dort wurde in einem anderen Land geboren."
+lessons:
+  - rule:
+      id: contact-clauses
+      title: "Ohne who und which: the film I saw"
+      text:
+        - "Folgt nach *who*, *which* oder *that* gleich eine neue Person, darfst du das Wort weglassen: *the film which I saw* wird zu *the film I saw*."
+        - "Folgt direkt ein Verb, muss es bleiben: *the man who lives here*."
+      examples:
+        - { en: "The flat we saw was tiny.", de: "Die Wohnung, die wir gesehen haben, war winzig." }
+        - { en: "She's the girl I told you about.", de: "Sie ist das Mädchen, von dem ich dir erzählt habe." }
+        - { en: "Is this the bus you take?", de: "Ist das der Bus, den du nimmst?" }
+      note: "Kleine Wörter wie *about* oder *with* bleiben am Ende stehen: *the boy I live with*."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Im Deutschen steht nach dem Komma „die“. Was steht im Englischen direkt nach „flat“ und „people“?"
+      options:
+        - "Gleich die nächste Person"
+        - "„who“"
+        - "„what“"
+    words:
+      - { id: flat, en: "flat", de: "Wohnung" }
+      - { id: rent, en: "rent", de: "Miete" }
+      - { id: landlord, en: "landlord", de: "Vermieter" }
+      - { id: suburb, en: "suburb", de: "Vorort" }
+      - { id: rooftop, en: "rooftop", de: "Dach (von oben)" }
+    sentences:
+      - { id: s01, en: "The flat we rented was very small.", de: "Die Wohnung, die wir gemietet haben, war sehr klein.", alt: [ "The flat that we rented was very small.", "The flat which we rented was very small." ], gap: [ "we", "who", "what" ], why: "*We* ist die neue Person, *which* darf wegfallen.", rule: contact-clauses }
+      - { id: s02, en: "The rent is lower in the suburbs.", de: "Die Miete ist in den Vororten niedriger.", alt: [ "In the suburbs the rent is lower." ] }
+      - { id: s03, en: "The people I met in Toronto were friendly.", de: "Die Leute, die ich in Toronto kennengelernt habe, waren freundlich.", alt: [ "The people who I met in Toronto were friendly.", "The people that I met in Toronto were friendly." ], gap: [ "I", "which", "me" ], why: "Die neue Person ist *I*, und *who* darf wegfallen.", rule: contact-clauses }
+      - { id: s04, en: "The landlord who lives downstairs is very strict.", de: "Der Vermieter, der unten wohnt, ist sehr streng.", alt: [ "The landlord that lives downstairs is very strict." ], gap: [ "who", "which", "he" ], why: "Danach kommt gleich das Verb, also muss *who* bleiben.", rule: contact-clauses }
+      - { id: s05, en: "Is that the rooftop you told me about?", de: "Ist das das Dach, von dem du mir erzählt hast?", alt: [ "Is that the rooftop that you told me about?" ], gap: [ "about", "from", "of" ], why: "„Erzählen von“ heißt *tell about*, und *about* bleibt am Ende.", rule: contact-clauses }
+      - { id: s06, en: "We watched the sunset from the rooftop.", de: "Wir haben uns vom Dach aus den Sonnenuntergang angeschaut.", alt: [ "From the rooftop we watched the sunset." ] }
+  - rule:
+      id: non-defining
+      title: "Nur nebenbei: my aunt, who lives in Leeds, …"
+      text:
+        - "Manchmal erzählst du nur etwas nebenbei. Ohne diesen Teil weiß man trotzdem, wer gemeint ist. Dann stehen Kommas: *My mum, who is a nurse, works at night.*"
+        - "Hier heißt es immer *who* oder *which*. *That* geht nicht, und weglassen darfst du es auch nicht."
+      examples:
+        - { en: "Toronto, which is in Canada, is huge.", de: "Toronto, das in Kanada liegt, ist riesig." }
+        - { en: "My uncle, who is a cook, came from India.", de: "Mein Onkel, der Koch ist, kam aus Indien." }
+        - { en: "Mr Khan, who I like a lot, teaches maths.", de: "Herr Khan, den ich sehr mag, unterrichtet Mathe." }
+      note: "Ohne Komma sagt der Zusatz, wer gemeint ist: *The aunt who lives in Leeds is a nurse* – die andere nicht."
+    discover:
+      sentences: [ s07, s09 ]
+      q: "Lass den Teil zwischen den Kommas weg. Was passiert?"
+      options:
+        - "Man weiß immer noch, wer oder was gemeint ist."
+        - "Der Satz hat kein Verb mehr."
+        - "Der Satz wird zur Frage."
+    words:
+      - { id: immigrant, en: "immigrant", de: "Einwanderer, Einwanderin" }
+      - { id: to-settle, en: "to settle", de: "sich niederlassen" }
+      - { id: community, en: "community", de: "Gemeinschaft" }
+      - { id: district, en: "district", de: "Stadtteil" }
+      - { id: diverse, en: "diverse", de: "vielfältig" }
+    sentences:
+      - { id: s07, en: "My grandfather, who was born in India, settled in London.", de: "Mein Großvater, der in Indien geboren wurde, ließ sich in London nieder.", alt: [ "My grandad, who was born in India, settled in London." ], gap: [ "who", "which", "that" ], why: "Es geht um einen Menschen, und nach einem Komma steht nie *that*.", rule: non-defining }
+      - { id: s08, en: "Our district is very diverse.", de: "Unser Stadtteil ist sehr vielfältig." }
+      - { id: s09, en: "Chinatown, which has a big gate, is my favourite district.", de: "Chinatown, das ein großes Tor hat, ist mein Lieblingsviertel.", gap: [ "which", "that", "who" ], why: "Es geht um einen Ort, und nach einem Komma steht nie *that*.", rule: non-defining }
+      - { id: s10, en: "Many immigrants work in hospitals.", de: "Viele Einwanderer arbeiten in Krankenhäusern.", alt: [ "A lot of immigrants work in hospitals.", "Many immigrants work in a hospital." ], gap: [ "work", "works", "working" ], why: "*Immigrants* ist Mehrzahl, also ohne -s.", rule: non-defining }
+      - { id: s11, en: "Ruby's neighbour, whose family comes from Jamaica, is a singer.", de: "Rubys Nachbarin, deren Familie aus Jamaika kommt, ist Sängerin.", gap: [ "whose", "who", "which" ], why: "„Deren Familie“ heißt *whose family*.", rule: non-defining }
+      - { id: s12, en: "The community helps new families.", de: "Die Gemeinschaft hilft neuen Familien." }
+  - rule:
+      id: uncountable
+      title: "Ohne Mehrzahl: advice, furniture"
+      text:
+        - "Einige Wörter kann man im Englischen nicht zählen, obwohl es im Deutschen geht: *information, advice, news, furniture, homework*."
+        - "Sie haben kein *a* und keine Mehrzahl. Das Verb steht mit der Einzahl: *The news is good.* Willst du zählen, sagst du *a piece of*: *a piece of advice*."
+      examples:
+        - { en: "The information is wrong.", de: "Die Informationen sind falsch." }
+        - { en: "That's a good piece of advice.", de: "Das ist ein guter Rat." }
+        - { en: "There isn't much furniture.", de: "Es gibt nicht viele Möbel." }
+      note: "*News* endet auf -s und ist trotzdem Einzahl: *The news is …*"
+    discover:
+      sentences: [ s13, s15 ]
+      q: "Im Deutschen sind „Möbel“ und „Nachrichten“ Mehrzahl. Welches Verb steht im Englischen?"
+      options:
+        - "„is“ oder „was“ wie bei einer Sache"
+        - "„are“ oder „were“ wie bei vielen"
+        - "Gar keins"
+    words:
+      - { id: furniture, en: "furniture", de: "Möbel" }
+      - { id: knowledge, en: "knowledge", de: "Wissen" }
+      - { id: equipment, en: "equipment", de: "Ausrüstung" }
+      - { id: progress, en: "progress", de: "Fortschritt" }
+      - { id: litter, en: "litter", de: "herumliegender Müll" }
+    sentences:
+      - { id: s13, en: "The furniture was cheap.", de: "Die Möbel waren billig.", gap: [ "was", "were", "are" ], why: "*Furniture* kann man nicht zählen, also *was*.", rule: uncountable }
+      - { id: s14, en: "There's too much litter in the streets.", de: "In den Straßen liegt zu viel Müll.", alt: [ "There is too much litter on the streets.", "In the streets there's too much litter." ], gap: [ "much", "many", "few" ], why: "*Litter* kann man nicht zählen, also *much*.", rule: uncountable }
+      - { id: s15, en: "The news is good today.", de: "Die Nachrichten sind heute gut.", alt: [ "Today the news is good." ], gap: [ "is", "are", "were" ], why: "*News* ist im Englischen Einzahl.", rule: uncountable }
+      - { id: s16, en: "She gave me a piece of advice.", de: "Sie gab mir einen Rat.", alt: [ "She gave me some advice." ], gap: [ "piece", "part", "pair" ], why: "Einen einzelnen Rat nennt man *a piece of advice*.", rule: uncountable }
+      - { id: s17, en: "You're making good progress.", de: "Du machst gute Fortschritte." }
+      - { id: s18, en: "His knowledge of the city is amazing.", de: "Sein Wissen über die Stadt ist erstaunlich." }
+  - rule:
+      id: british-american
+      title: "Zweimal Englisch: flat oder apartment?"
+      text:
+        - "In den USA heißen manche Dinge anders als in Großbritannien. Eine Wohnung ist dort *an apartment*, ein Lift *an elevator* und der Herbst *fall*."
+        - "Auch die Schreibung unterscheidet sich etwas: *colour, centre, travelling* sind britisch, *color, center, traveling* amerikanisch."
+      examples:
+        - { en: "British: I live in a flat. American: I live in an apartment.", de: "Ich wohne in einer Wohnung." }
+        - { en: "British: Take the lift. American: Take the elevator.", de: "Nimm den Aufzug." }
+        - { en: "British: my favourite colour. American: my favorite color.", de: "meine Lieblingsfarbe" }
+      note: "Beides ist richtig. Bleib in einem Text aber bei einer Art. In dieser App schreibst du britisch."
+    discover:
+      sentences: [ s19, s21 ]
+      q: "Beide Sätze erklären Wörter. Was unterscheidet sich zwischen den USA und Großbritannien?"
+      options:
+        - "Das Wort für dieselbe Sache"
+        - "Die Bedeutung des ganzen Satzes"
+        - "Die Reihenfolge im Satz"
+    words:
+      - { id: apartment, en: "apartment", de: "Wohnung (amerikanisch)" }
+      - { id: elevator, en: "elevator", de: "Aufzug (amerikanisch)" }
+      - { id: autumn, en: "autumn", de: "Herbst" }
+      - { id: sidewalk, en: "sidewalk", de: "Gehweg (amerikanisch)" }
+      - { id: vacation, en: "vacation", de: "Urlaub (amerikanisch)" }
+    sentences:
+      - { id: s19, en: "Americans call a flat an apartment.", de: "Amerikaner nennen eine Wohnung „apartment“.", gap: [ "an", "a", "the" ], why: "*Apartment* beginnt mit einem Vokal, also *an*.", rule: british-american }
+      - { id: s20, en: "The best time to visit New York is autumn.", de: "Die beste Zeit für einen Besuch in New York ist der Herbst.", alt: [ "Autumn is the best time to visit New York." ] }
+      - { id: s21, en: "In New York a lift is called an elevator.", de: "In New York heißt ein Aufzug „elevator“.", alt: [ "A lift is called an elevator in New York." ], gap: [ "called", "call", "calling" ], why: "„Heißt“ ist hier „wird genannt“, also *is* und die dritte Form.", rule: british-american }
+      - { id: s22, en: "Don't cycle on the sidewalk!", de: "Fahr nicht auf dem Gehweg Rad!", alt: [ "Don't ride your bike on the sidewalk!" ], gap: [ "on", "in", "at" ], why: "„Auf dem Gehweg“ heißt *on the sidewalk*.", rule: british-american }
+      - { id: s23, en: "My American cousin is on vacation.", de: "Mein amerikanischer Cousin ist im Urlaub.", gap: [ "on", "in", "at" ], why: "„Im Urlaub“ heißt *on vacation*, britisch *on holiday*.", rule: british-american }
+      - { id: s24, en: "Her apartment is on the tenth floor.", de: "Ihre Wohnung ist im zehnten Stock." }
+  - rule:
+      id: state-verbs
+      title: "Nie mit -ing: know, own, seem"
+      text:
+        - "Manche Verben beschreiben keinen Vorgang, sondern einen Zustand: *know, own, belong, need, seem, mean, believe*. Sie stehen fast nie mit -ing, auch wenn es jetzt gerade so ist."
+        - "Also *I know him now*, nie *I'm knowing him*."
+      examples:
+        - { en: "I don't understand you.", de: "Ich verstehe dich nicht." }
+        - { en: "This bag belongs to me.", de: "Diese Tasche gehört mir." }
+        - { en: "She seems nice.", de: "Sie scheint nett zu sein." }
+      note: "*Think* und *have* können beides: *I think it's good* (Meinung), aber *I'm thinking* (ich denke gerade nach)."
+    discover:
+      sentences: [ s25, s27 ]
+      q: "Beide Sätze gelten jetzt gerade. Welche Form steht trotzdem da?"
+      options:
+        - "Die einfache Gegenwart"
+        - "„is“ und -ing"
+        - "Die Vergangenheit"
+    words:
+      - { id: to-own, en: "to own", de: "besitzen" }
+      - { id: to-seem, en: "to seem", de: "scheinen" }
+      - { id: to-mean, en: "to mean", de: "bedeuten, meinen" }
+      - { id: to-contain, en: "to contain", de: "enthalten" }
+      - { id: homeless, en: "homeless", de: "obdachlos" }
+    sentences:
+      - { id: s25, en: "What does this sign mean?", de: "Was bedeutet dieses Schild?", gap: [ "mean", "means", "meaning" ], why: "Nach *does* steht die Grundform.", rule: state-verbs }
+      - { id: s26, en: "He owns three houses in the city.", de: "Er besitzt drei Häuser in der Stadt.", alt: [ "In the city he owns three houses.", "He has three houses in the city." ], gap: [ "owns", "owning", "own" ], why: "Besitzen ist ein Zustand, also ohne -ing und bei *he* mit -s.", rule: state-verbs }
+      - { id: s27, en: "The city seems friendly at night.", de: "Die Stadt wirkt nachts freundlich.", alt: [ "At night the city seems friendly." ], gap: [ "friendly", "friend", "friends" ], why: "Nach *seem* steht eine Eigenschaft.", rule: state-verbs }
+      - { id: s28, en: "The box contains old photos.", de: "Die Kiste enthält alte Fotos.", alt: [ "There are old photos in the box." ] }
+      - { id: s29, en: "We cook for homeless people every winter.", de: "Wir kochen jeden Winter für Obdachlose.", alt: [ "Every winter we cook for homeless people.", "We cook for the homeless every winter." ] }
+      - { id: s30, en: "I need your help now.", de: "Ich brauche jetzt deine Hilfe.", alt: [ "Now I need your help." ], gap: [ "need", "needing", "needs" ], why: "*Need* steht fast nie mit -ing, auch bei *now*.", rule: state-verbs }
+
+dialog:
+  title: "Wohnungssuche in London"
+  setting: "Deine Familie zieht nach London. Du schaust dir mit deinen Eltern eine Wohnung an. Der Vermieter öffnet."
+  partner: khan
+  turns:
+    - en: "Welcome! This is the flat I told your mother about."
+      de: "Willkommen! Das ist die Wohnung, von der ich deiner Mutter erzählt habe."
+    - options:
+        - "Thank you. It seems very bright."
+        - "Thank you. It's seeming very bright."
+        - "Thank you. It seems very brightly."
+      de: "Danke. Sie wirkt sehr hell."
+      why: "*Seem* steht nie mit -ing, danach kommt eine Eigenschaft."
+    - en: "The furniture is new, and the rent is only two thousand pounds."
+      de: "Die Möbel sind neu, und die Miete beträgt nur zweitausend Pfund."
+    - options:
+        - "A week or a month?"
+        - "The week or the month?"
+        - "A weekly or monthly?"
+      de: "In der Woche oder im Monat?"
+      why: "„Pro Woche“ heißt einfach *a week*."
+    - en: "A month, of course! And the neighbours are lovely."
+      de: "Im Monat natürlich! Und die Nachbarn sind reizend."
+    - options:
+        - "Who are the people who live upstairs?"
+        - "Who are the people live upstairs?"
+        - "Who are the people which live upstairs?"
+      de: "Wer sind die Leute, die oben wohnen?"
+      why: "Danach kommt gleich das Verb, also muss *who* bleiben."
+    - en: "That's Mrs Bell, who teaches music."
+      de: "Das ist Frau Bell, sie unterrichtet Musik."
+    - options:
+        - "Music? What does she play?"
+        - "Music? What is she play?"
+        - "Music? What does she plays?"
+      de: "Musik? Was spielt sie?"
+      why: "Nach *does* steht die Grundform."
+    - en: "The drums. But only until midnight."
+      de: "Schlagzeug. Aber nur bis Mitternacht."
+    - options:
+        - "Can you give us a piece of advice?"
+        - "Can you give us an advice?"
+        - "Can you give us some advices?"
+      de: "Können Sie uns einen Rat geben?"
+      why: "*Advice* hat kein *a* und keine Mehrzahl."
+    - en: "Yes. Learn the guitar, and play louder than her!"
+      de: "Ja. Lern Gitarre und spiel lauter als sie!"
+
+story:
+  title: "Stuck in the elevator"
+  lines:
+    - { en: "Ben's cousin, who lives in New York, invited him for a week.", de: "Bens Cousine, die in New York lebt, lud ihn für eine Woche ein." }
+    - { en: "Her apartment was on the fortieth floor, and the elevator stopped on the way.", de: "Ihre Wohnung lag im vierzigsten Stock, und der Aufzug blieb unterwegs stehen." }
+    - { en: "The people I met this morning were stuck for three hours!", de: "Die Leute, die ich heute Morgen getroffen habe, steckten drei Stunden fest!", voice: ben }
+    - { en: "An old woman, whose bag smelled wonderful, offered him some soup.", de: "Eine alte Frau, deren Tasche herrlich duftete, bot ihm Suppe an." }
+    - { en: "A man who was carrying a guitar began to play.", de: "Ein Mann, der eine Gitarre trug, fing an zu spielen." }
+    - { en: "They talked about the countries they had come from.", de: "Sie redeten über die Länder, aus denen sie gekommen waren." }
+    - { en: "After an hour the door opened, and nobody wanted to leave.", de: "Nach einer Stunde ging die Tür auf, und niemand wollte gehen." }
+    - { en: "This is the best party I've ever been to!", de: "Das ist die beste Party, auf der ich je war!", voice: ben }
+  questions:
+    - q: "Wo wohnt die Cousine?"
+      options:
+        - "Im vierzigsten Stock"
+        - "Im vierten Stock"
+        - "In einem Vorort"
+    - q: "Was machte der Mann mit der Gitarre?"
+      options:
+        - "Er begann zu spielen."
+        - "Er verkaufte sie."
+        - "Er reparierte den Aufzug."
+    - q: "Wie fand Ben die Stunde im Aufzug?"
+      options:
+        - "Wie eine tolle Party"
+        - "Sehr langweilig"
+        - "Furchtbar gefährlich"
+
+listening:
+  title: "Podcast über Toronto"
+  setting: "In einem Reise-Podcast stellt eine Frau ihre Stadt vor."
+  lines:
+    - { en: "Hello from Toronto, the biggest city in Canada!", de: "Hallo aus Toronto, der größten Stadt Kanadas!", voice: ruby }
+    - { en: "About half of the people who live here were born in another country.", de: "Etwa die Hälfte der Menschen, die hier leben, wurde in einem anderen Land geboren.", voice: ruby }
+    - { en: "My parents, who came from Portugal, settled here in 1975.", de: "Meine Eltern, die aus Portugal kamen, ließen sich 1975 hier nieder.", voice: ruby }
+    - { en: "The district I like best is Kensington Market.", de: "Am liebsten mag ich den Stadtteil Kensington Market.", voice: ruby }
+    - { en: "You can eat food from all over the world there.", de: "Dort kann man Essen aus der ganzen Welt essen.", voice: ruby }
+    - { en: "But the city isn't perfect. The rent is high, and many people are homeless.", de: "Aber die Stadt ist nicht perfekt. Die Mieten sind hoch, und viele Menschen sind obdachlos.", voice: ruby }
+    - { en: "And one last piece of advice: bring a warm coat!", de: "Und noch ein letzter Rat: Bringt einen warmen Mantel mit!", voice: ruby }
+  gist:
+    q: "Worum geht es im Podcast?"
+    options:
+      - "Um das Leben in Toronto"
+      - "Um eine Reise nach Portugal"
+      - "Um Kochen für Gäste"
+  details:
+    - q: "Woher kamen die Eltern der Sprecherin?"
+      options:
+        - "Aus Portugal"
+        - "Aus Indien"
+        - "Aus England"
+    - q: "Was sagt sie über die Miete?"
+      options:
+        - "Sie ist hoch."
+        - "Sie ist gesunken."
+        - "Sie ist überall gleich."
+    - q: "Was soll man mitbringen?"
+      options:
+        - "Einen warmen Mantel"
+        - "Viel Geld"
+        - "Einen Stadtplan"
+  points:
+    - "Toronto ist die größte Stadt Kanadas."
+    - "Etwa die Hälfte der Leute ist im Ausland geboren."
+    - "Ihre Eltern kamen aus Portugal."
+    - "In Kensington Market gibt es Essen aus aller Welt."
+    - "Die Miete ist hoch und viele sind obdachlos."
+
+reading:
+  title: "The shop on the corner"
+  words:
+    - { id: to-emigrate, en: "to emigrate", de: "auswandern" }
+    - { id: border, en: "border", de: "Grenze" }
+    - { id: accent, en: "accent", de: "Akzent" }
+    - { id: bakery, en: "bakery", de: "Bäckerei" }
+    - { id: dumpling, en: "dumpling", de: "Teigtasche" }
+    - { id: spice, en: "spice", de: "Gewürz" }
+    - { id: generation, en: "generation", de: "Generation" }
+    - { id: multicultural, en: "multicultural", de: "multikulturell" }
+    - { id: citizenship, en: "citizenship", de: "Staatsbürgerschaft" }
+    - { id: proud, en: "proud", de: "stolz" }
+  lines:
+    - { en: "Mr Khan's parents, who had emigrated from Pakistan, opened a bakery in Leeds.", de: "Die Eltern von Herrn Khan, die aus Pakistan ausgewandert waren, eröffneten in Leeds eine Bäckerei." }
+    - { en: "They had crossed many borders with two suitcases and a box of spices.", de: "Sie hatten mit zwei Koffern und einer Kiste Gewürze viele Grenzen überquert." }
+    - { en: "At first some people laughed at their accent, and nobody bought their bread.", de: "Anfangs lachten manche Leute über ihren Akzent, und niemand kaufte ihr Brot." }
+    - { en: "Then the Polish woman who lived next door asked for some pepper.", de: "Dann bat die Polin, die nebenan wohnte, um etwas Pfeffer." }
+    - { en: "She paid with dumplings, and a week later they were selling them together.", de: "Sie bezahlte mit Teigtaschen, und eine Woche später verkauften sie sie gemeinsam." }
+    - { en: "The day they got their British citizenship, everybody ate for nothing.", de: "An dem Tag, an dem sie die britische Staatsbürgerschaft bekamen, aßen alle umsonst.", voice: khan }
+    - { en: "Today the third generation runs the shop in a multicultural district.", de: "Heute führt die dritte Generation den Laden in einem multikulturellen Viertel." }
+    - { en: "They're proud of everything I do, but they never let me near the oven.", de: "Sie sind auf alles stolz, was ich tue, aber sie lassen mich nie an den Ofen.", voice: khan }
+  questions:
+    - q: "Woher kamen die Eltern von Mr Khan?"
+      options:
+        - "Aus Pakistan"
+        - "Aus Polen"
+        - "Aus Kanada"
+    - q: "Womit bezahlte die Nachbarin?"
+      options:
+        - "Mit Teigtaschen"
+        - "Mit Pfeffer"
+        - "Mit Blumen"
+    - q: "Wer führt den Laden heute?"
+      options:
+        - "Die dritte Generation der Familie"
+        - "Mr Khan allein"
+        - "Die Nachbarin"
+
+tell:
+  title: "Stadt oder Land?"
+  task: "Erzähl, wo du lieber leben möchtest und was dafür und dagegen spricht."
+  voice: rose
+  cues:
+    - { de: "Was ist gut an der Großstadt?", en: "The best thing about a big city is …" }
+    - { de: "Was ist schwierig?", en: "There's too much …" }
+    - { de: "Wo möchtest du leben?", en: "The place I'd like to live in is …" }
+  lines:
+    - { en: "The best thing about a big city is the people you meet there.", de: "Das Beste an einer Großstadt sind die Menschen, die man dort trifft." }
+    - { en: "But there's too much traffic, and the rent is very high.", de: "Aber es gibt zu viel Verkehr, und die Miete ist sehr hoch." }
+    - { en: "The place I'd like to live in is a small town near the sea with a fast train to London.", de: "Der Ort, an dem ich leben möchte, ist eine kleine Stadt am Meer mit einem schnellen Zug nach London." }
+
+literal:
+  dialog:
+    - "Willkommen! Dies ist die Wohnung ich sagte deiner Mutter über."
+    - "Danke dir. Es scheint sehr hell."
+    - "Die Möbel ist neu, und die Miete ist nur zwei tausend Pfund."
+    - "Eine Woche oder einen Monat?"
+    - "Einen Monat, von Kurs! Und die Nachbarn sind lieb."
+    - "Wer sind die Leute die leben oben?"
+    - "Das-ist Frau Bell, die unterrichtet Musik."
+    - "Musik? Was tut sie spielen?"
+    - "Die Trommeln. Aber nur bis Mitternacht."
+    - "Können Sie geben uns ein Stück von Rat?"
+    - "Ja. Lerne die Gitarre, und spiele lauter als sie!"
+  story:
+    - "Bens Cousine, die lebt in New York, lud-ein ihn für eine Woche."
+    - "Ihre Wohnung war auf dem vierzigsten Boden, und der Aufzug stoppte auf dem Weg."
+    - "Die Leute ich traf diesen Morgen waren steckend für drei Stunden!"
+    - "Eine alte Frau, deren Tasche roch wunderbar, bot-an ihm etwas Suppe."
+    - "Ein Mann der war tragend eine Gitarre begann zu spielen."
+    - "Sie redeten über die Länder sie hatten gekommen von."
+    - "Nach einer Stunde die Tür öffnete, und niemand wollte zu gehen."
+    - "Dies ist die beste Party ich-habe jemals gewesen zu!"
+  listening:
+    - "Hallo von Toronto, der größten Stadt in Kanada!"
+    - "Ungefähr Hälfte von den Leuten die leben hier waren geboren in einem-anderen Land."
+    - "Meine Eltern, die kamen von Portugal, ließen-sich-nieder hier in 1975."
+    - "Der Stadtteil ich mag am-besten ist Kensington Markt."
+    - "Du kannst essen Essen von all über der Welt dort."
+    - "Aber die Stadt ist-nicht perfekt. Die Miete ist hoch, und viele Leute sind obdachlos."
+    - "Und ein letztes Stück von Rat: bringt einen warmen Mantel!"
+  reading:
+    - "Herrn Khans Eltern, die hatten ausgewandert von Pakistan, öffneten eine Bäckerei in Leeds."
+    - "Sie hatten überquert viele Grenzen mit zwei Koffern und einer Kiste von Gewürzen."
+    - "Zu zuerst einige Leute lachten über ihren Akzent, und niemand kaufte ihr Brot."
+    - "Dann die polnische Frau die lebte nächste Tür bat um etwas Pfeffer."
+    - "Sie zahlte mit Teigtaschen, und eine Woche später sie waren verkaufend sie zusammen."
+    - "Den Tag sie bekamen ihre britische Staatsbürgerschaft, jeder aß für nichts."
+    - "Heute die dritte Generation führt den Laden in einem multikulturellen Stadtteil."
+    - "Sie-sind stolz von allem ich tue, aber sie niemals lassen mich nahe dem Ofen."

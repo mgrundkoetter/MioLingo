@@ -1,0 +1,374 @@
+id: amici
+title: "Freunde"
+subtitle: "Von Freundschaft, Musik und Mode erzählen und vergleichen"
+stage: 3
+schoolOnly: true
+picture:
+  it: "L'Arena di Verona"
+  de: "Die Arena von Verona"
+  about: "Die Arena ist ein römisches Amphitheater aus dem 1. Jahrhundert und steht mitten in der Stadt. Seit 1913 werden hier im Sommer Opern gespielt, die erste war *Aida* von Giuseppe Verdi. Auch viele Popstars treten hier unter freiem Himmel auf."
+lessons:
+  - rule:
+      id: trapassato
+      title: "Was vorher war: avevo visto"
+      text:
+        - "Erzählst du von früher und gehst noch einen Schritt weiter zurück, nimmst du *avevo* statt *ho* und *ero* statt *sono*."
+        - "Das Partizip bleibt gleich: *avevo mangiato* heißt „ich hatte gegessen“, *ero andato* heißt „ich war gegangen“."
+      examples:
+        - { it: "Avevo già visto il film.", de: "Ich hatte den Film schon gesehen." }
+        - { it: "Eravamo arrivati tardi.", de: "Wir waren spät angekommen." }
+        - { it: "Anna era appena uscita.", de: "Anna war gerade weggegangen." }
+      note: "*Cominciare* und *finire* stehen mit *essere*, wenn etwas von selbst anfängt oder endet: *Il film era finito.*"
+    discover:
+      sentences: [ s04 ]
+      q: "Was ist hier zuerst passiert?"
+      options:
+        - "Die anderen sind gegangen."
+        - "Wir sind angekommen."
+        - "Beides zur gleichen Zeit"
+    words:
+      - { id: il-concerto, it: "il concerto", de: "das Konzert" }
+      - { id: il-cantante, it: "il cantante", de: "der Sänger" }
+      - { id: il-palco, it: "il palco", de: "die Bühne" }
+      - { id: il-pubblico, it: "il pubblico", de: "das Publikum" }
+      - { id: lapplauso, it: "l'applauso", de: "der Applaus" }
+    sentences:
+      - { id: s01, it: "Il concerto era già cominciato.", de: "Das Konzert hatte schon begonnen.", alt: [ "Il concerto era già iniziato." ], gap: [ "era", "sarà", "aveva" ], why: "*Cominciare* steht hier mit *essere*, also *era*.", rule: trapassato }
+      - { id: s02, it: "Avevo comprato i biglietti due mesi prima.", de: "Ich hatte die Karten zwei Monate vorher gekauft.", alt: [ "Due mesi prima avevo comprato i biglietti." ], gap: [ "Avevo", "Ero", "Sono" ], why: "*Comprare* steht mit *avere*, also *avevo*.", rule: trapassato }
+      - { id: s03, it: "Il cantante aveva dimenticato il testo.", de: "Der Sänger hatte den Text vergessen.", gap: [ "aveva", "era", "è" ], why: "*Dimenticare* steht mit *avere*, also *aveva*.", rule: trapassato }
+      - { id: s04, it: "Quando siamo arrivati, loro erano già usciti.", de: "Als wir ankamen, waren sie schon gegangen.", alt: [ "Quando siamo arrivate, loro erano già usciti.", "Quando siamo arrivati, erano già usciti.", "Quando siamo arrivate, erano già usciti." ], gap: [ "erano", "avevano", "hanno" ], why: "*Uscire* steht mit *essere*, also *erano*.", rule: trapassato }
+      - { id: s05, it: "Il pubblico ha fatto un lungo applauso.", de: "Das Publikum hat lange applaudiert." }
+      - { id: s06, it: "Sul palco c'erano cinque musicisti.", de: "Auf der Bühne standen fünf Musiker.", alt: [ "C'erano cinque musicisti sul palco." ] }
+  - rule:
+      id: adverb-mente
+      title: "Wie man etwas tut: -mente"
+      text:
+        - "Willst du sagen, wie jemand etwas tut, hängst du *-mente* an die weibliche Form: *lenta, lentamente*."
+        - "Endet das Adjektiv auf -e, bleibt es dabei: *veloce, velocemente*. Nach -le und -re fällt das e weg: *facile, facilmente*."
+      examples:
+        - { it: "Parla chiaramente.", de: "Er spricht deutlich." }
+        - { it: "Normalmente esco alle sette.", de: "Normalerweise gehe ich um sieben aus dem Haus." }
+        - { it: "Ha risposto gentilmente.", de: "Sie hat freundlich geantwortet." }
+      note: "Einige kurze Wörter bleiben, wie sie sind: *parlare piano* (leise), *cantare forte* (laut), *andare dritto* (geradeaus)."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Was beschreiben „lentamente“ und „gentilmente“?"
+      options:
+        - "Wie jemand etwas tut"
+        - "Wie jemand aussieht"
+        - "Wann jemand etwas tut"
+    words:
+      - { id: veloce, it: "veloce", de: "schnell" }
+      - { id: forte, it: "forte", de: "stark, laut" }
+      - { id: probabilmente, it: "probabilmente", de: "wahrscheinlich" }
+      - { id: la-voce, it: "la voce", de: "die Stimme" }
+      - { id: chiaro, it: "chiaro", de: "klar, hell" }
+    sentences:
+      - { id: s07, it: "Marta parla lentamente.", de: "Marta spricht langsam.", alt: [ "Marta parla piano." ], gap: [ "lentamente", "lenta", "lento" ], why: "Es beschreibt, wie Marta spricht, also mit *-mente*.", rule: adverb-mente }
+      - { id: s08, it: "Mi ha risposto gentilmente.", de: "Er hat mir freundlich geantwortet.", alt: [ "Lui mi ha risposto gentilmente.", "Mi ha risposto in modo gentile." ], gap: [ "gentilmente", "gentile", "gentili" ], why: "Es beschreibt, wie er antwortet, also mit *-mente*.", rule: adverb-mente }
+      - { id: s09, it: "Abbiamo trovato facilmente la strada.", de: "Wir haben den Weg leicht gefunden.", alt: [ "Abbiamo trovato la strada facilmente." ], gap: [ "facilmente", "facile", "facili" ], why: "Es beschreibt, wie ihr ihn gefunden habt, also mit *-mente*.", rule: adverb-mente }
+      - { id: s10, it: "Probabilmente il treno è in ritardo.", de: "Wahrscheinlich hat der Zug Verspätung.", alt: [ "Il treno è probabilmente in ritardo.", "Il treno probabilmente è in ritardo." ] }
+      - { id: s11, it: "Anna ha una voce chiara e forte.", de: "Anna hat eine klare, kräftige Stimme.", alt: [ "Anna ha una voce forte e chiara." ] }
+      - { id: s12, it: "Non cantare così forte!", de: "Sing nicht so laut!" }
+  - rule:
+      id: cosi-come
+      title: "So … wie: così … come"
+      text:
+        - "Ist etwas gleich, sagst du *così … come*. Das *così* lässt man oft weg: *alto come Paolo*, „so groß wie Paolo“."
+        - "Bei einem Unterschied bleibt es bei *più … di* und *meno … di*."
+      examples:
+        - { it: "Leo è simpatico come suo zio.", de: "Leo ist so nett wie sein Onkel." }
+        - { it: "Il film non è così bello come il libro.", de: "Der Film ist nicht so schön wie das Buch." }
+        - { it: "tanto caro quanto bello", de: "so teuer wie schön" }
+      note: "Ein paar Vergleiche haben eigene Wörter: *maggiore* (älter), *minore* (jünger) und *peggio* (schlechter, beim Tun)."
+    discover:
+      sentences: [ s13, s15 ]
+      q: "Wann steht „come“, wann „di“?"
+      options:
+        - "„Come“, wenn beides gleich ist, „di“ bei einem Unterschied"
+        - "„Come“ bei Dingen, „di“ bei Menschen"
+        - "„Come“ am Anfang, „di“ am Ende"
+    words:
+      - { id: la-moda, it: "la moda", de: "die Mode" }
+      - { id: la-felpa, it: "la felpa", de: "das Sweatshirt" }
+      - { id: la-sfilata, it: "la sfilata", de: "die Modenschau" }
+      - { id: peggio, it: "peggio", de: "schlechter" }
+      - { id: uguale, it: "uguale", de: "gleich" }
+    sentences:
+      - { id: s13, it: "La felpa è cara come la giacca.", de: "Das Sweatshirt ist so teuer wie die Jacke.", alt: [ "La felpa è così cara come la giacca.", "La felpa è tanto cara quanto la giacca.", "La felpa è cara quanto la giacca." ], gap: [ "come", "di", "che" ], why: "Beides kostet gleich viel, also *come*.", rule: cosi-come }
+      - { id: s14, it: "Non sono alto come te.", de: "Ich bin nicht so groß wie du.", alt: [ "Non sono alta come te.", "Non sono così alto come te.", "Non sono così alta come te." ], gap: [ "come", "di", "più" ], why: "„So … wie“ heißt *come*.", rule: cosi-come }
+      - { id: s15, it: "Questa sfilata è più bella di quella.", de: "Diese Modenschau ist schöner als die da.", gap: [ "di", "come", "quanto" ], why: "Es ist ein Unterschied, also *più … di*.", rule: cosi-come }
+      - { id: s16, it: "La moda è importante come la musica.", de: "Mode ist so wichtig wie Musik.", alt: [ "La moda è così importante come la musica.", "La moda è importante quanto la musica." ], gap: [ "come", "più", "meno" ], why: "Beides ist gleich wichtig, also *come*.", rule: cosi-come }
+      - { id: s17, it: "Oggi ho cantato peggio di ieri.", de: "Heute habe ich schlechter gesungen als gestern." }
+      - { id: s18, it: "Le due felpe sono quasi uguali.", de: "Die beiden Sweatshirts sind fast gleich." }
+  - rule:
+      id: relativ-cui
+      title: "Mit dem, von der: cui"
+      text:
+        - "Steht vor „dem“ oder „der“ ein Wort wie „mit“ oder „von“, wird aus *che* ein *cui*: *l'amico con cui studio*, „der Freund, mit dem ich lerne“."
+        - "*Cui* ändert sich nie. Bei Orten geht auch *dove*: *il bar dove ci vediamo*."
+      examples:
+        - { it: "la ragazza di cui parlo", de: "das Mädchen, von dem ich spreche" }
+        - { it: "il motivo per cui rido", de: "der Grund, warum ich lache" }
+        - { it: "la città in cui vivo", de: "die Stadt, in der ich lebe" }
+      note: "„Das, was“ heißt *quello che* oder *ciò che*: *Quello che dici è vero.*"
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Was steht direkt vor „cui“?"
+      options:
+        - "Ein kleines Wort wie „con“ oder „di“"
+        - "Immer ein Name"
+        - "Das Verb"
+    words:
+      - { id: lamicizia, it: "l'amicizia", de: "die Freundschaft" }
+      - { id: il-segreto, it: "il segreto", de: "das Geheimnis" }
+      - { id: fidarsi, it: "fidarsi", de: "vertrauen" }
+      - { id: il-motivo, it: "il motivo", de: "der Grund" }
+      - { id: il-litigio, it: "il litigio", de: "der Streit" }
+    sentences:
+      - { id: s19, it: "Luca è l'amico con cui gioco a tennis.", de: "Luca ist der Freund, mit dem ich Tennis spiele.", gap: [ "cui", "che", "chi" ], why: "Nach *con* steht *cui*.", rule: relativ-cui }
+      - { id: s20, it: "Il libro di cui parli è mio.", de: "Das Buch, von dem du sprichst, gehört mir.", alt: [ "Il libro di cui stai parlando è mio." ], gap: [ "cui", "che", "quello" ], why: "Nach *di* steht *cui*.", rule: relativ-cui }
+      - { id: s21, it: "Questo è il bar dove ci siamo conosciuti.", de: "Das ist die Bar, in der wir uns kennengelernt haben.", alt: [ "Questo è il bar in cui ci siamo conosciuti.", "Questo è il bar dove ci siamo conosciute.", "Questo è il bar in cui ci siamo conosciute." ], gap: [ "dove", "che", "cui" ], why: "Es ist ein Ort, also *dove*. *Cui* braucht *in* davor.", rule: relativ-cui }
+      - { id: s22, it: "Quello che mi racconti è un segreto.", de: "Was du mir erzählst, ist ein Geheimnis.", alt: [ "Ciò che mi racconti è un segreto." ] }
+      - { id: s23, it: "È un'amica di cui mi fido.", de: "Sie ist eine Freundin, der ich vertraue." }
+      - { id: s24, it: "Nessuno conosce il motivo del litigio.", de: "Niemand kennt den Grund für den Streit." }
+  - rule:
+      id: betonte-pronomen
+      title: "Mit mir, für dich: con me, per te"
+      text:
+        - "Nach Wörtern wie *con, per, di* und *a* stehen andere Formen: *me, te, lui, lei, noi, voi, loro*."
+        - "Du nimmst sie auch, um jemanden hervorzuheben: *Cerco te, non lui.* Ohne Betonung heißt es *ti cerco*."
+      examples:
+        - { it: "Vieni con me?", de: "Kommst du mit mir?" }
+        - { it: "Questo regalo è per te.", de: "Dieses Geschenk ist für dich." }
+        - { it: "Come me!", de: "Wie ich!" }
+      note: "Bei *piacere* zeigst du so Gegensätze: *A me piace il rap, a lei no.*"
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Was steht hier vor „te“ und „me“?"
+      options:
+        - "Ein kleines Wort wie „per“ oder „a“"
+        - "Ein Verb"
+        - "Ein Artikel"
+    words:
+      - { id: il-gusto, it: "il gusto", de: "der Geschmack" }
+      - { id: le-cuffie, it: "le cuffie", de: "die Kopfhörer" }
+      - { id: adorare, it: "adorare", de: "sehr gern mögen" }
+      - { id: antipatico, it: "antipatico", de: "unsympathisch" }
+      - { id: ladolescente, it: "l'adolescente", de: "der Jugendliche" }
+    sentences:
+      - { id: s25, it: "Queste cuffie sono per te.", de: "Diese Kopfhörer sind für dich.", gap: [ "te", "ti", "tu" ], why: "Nach *per* steht *te*.", rule: betonte-pronomen }
+      - { id: s26, it: "A me piace il rock, a lei no.", de: "Mir gefällt Rock, ihr nicht.", alt: [ "A me piace il rock e a lei no." ], gap: [ "me", "mi", "io" ], why: "Nach *a* steht *me*.", rule: betonte-pronomen }
+      - { id: s27, it: "Vieni al concerto con noi?", de: "Kommst du mit uns zum Konzert?", alt: [ "Vieni con noi al concerto?" ], gap: [ "noi", "ci", "nostro" ], why: "Nach *con* steht *noi*.", rule: betonte-pronomen }
+      - { id: s28, it: "Aspetto te, non lui.", de: "Ich warte auf dich, nicht auf ihn.", gap: [ "te", "ti", "tu" ], why: "Du betonst die Person, also *te*.", rule: betonte-pronomen }
+      - { id: s29, it: "Gli adolescenti adorano questa cantante.", de: "Die Jugendlichen lieben diese Sängerin." }
+      - { id: s30, it: "Abbiamo gusti molto diversi.", de: "Wir haben einen ganz verschiedenen Geschmack." }
+
+dialog:
+  title: "Das verpasste Konzert"
+  setting: "Du wolltest mit Sofia in Verona ein Konzert hören, bist aber nie angekommen. Am nächsten Tag ruft sie an."
+  partner: sofia
+  turns:
+    - it: "Ma dov'eri ieri sera? Ho aspettato un'ora!"
+      de: "Wo warst du denn gestern Abend? Ich habe eine Stunde gewartet!"
+    - options:
+        - "Scusa, avevo perso il treno."
+        - "Scusa, avevo vinto il treno."
+        - "Scusa, ero perso il treno."
+      de: "Entschuldige, ich hatte den Zug verpasst."
+      why: "„Ich hatte verpasst“ heißt *avevo perso*."
+    - it: "E perché non rispondevi?"
+      de: "Und warum bist du nicht rangegangen?"
+    - options:
+        - "Avevo lasciato il telefono a casa."
+        - "Ero lasciato il telefono a casa."
+        - "Avevo lasciato la casa al telefono."
+      de: "Ich hatte das Handy zu Hause gelassen."
+      why: "*Lasciare* steht mit *avere*, also *avevo lasciato*."
+    - it: "Capisco. Il concerto era già cominciato, e tu non c'eri!"
+      de: "Verstehe. Das Konzert hatte schon angefangen, und du warst nicht da!"
+    - options:
+        - "Mi dispiace. E com'era la cantante?"
+        - "Mi dispiace. E com'era la lavagna?"
+        - "Mi dispiace. E com'era la febbre?"
+      de: "Es tut mir leid. Und wie war die Sängerin?"
+      why: "Ihr sprecht über das Konzert."
+    - it: "Fantastica! Dal vivo canta bene come nei video."
+      de: "Fantastisch! Live singt sie so gut wie in den Videos."
+    - options:
+        - "Che fortuna! A me piace moltissimo."
+        - "Che fortuna! A mi piace moltissimo."
+        - "Che fortuna! A io piace moltissimo."
+      de: "Was für ein Glück! Ich mag sie unheimlich gern."
+      why: "Nach *a* steht *me*."
+    - it: "Lo so. Per questo ho un regalo per te."
+      de: "Ich weiß. Deshalb habe ich ein Geschenk für dich."
+    - options:
+        - "Per me? Sei proprio gentile!"
+        - "Per mi? Sei proprio gentile!"
+        - "Per me? Sei proprio gentilmente!"
+      de: "Für mich? Das ist wirklich lieb von dir!"
+      why: "Nach *per* steht *me*, nach *sei* das einfache Adjektiv."
+    - it: "Due biglietti per sabato. Ma stavolta prendi il treno prima!"
+      de: "Zwei Karten für Samstag. Aber nimm diesmal den Zug davor!"
+
+story:
+  title: "La felpa gialla"
+  lines:
+    - { it: "Elisa aveva comprato una felpa gialla per la festa di Leo.", de: "Elisa hatte für Leos Party ein gelbes Sweatshirt gekauft." }
+    - { it: "Voleva essere diversa da tutti gli altri.", de: "Sie wollte anders sein als alle anderen." }
+    - { it: "Quando è arrivata, la musica era già cominciata.", de: "Als sie ankam, hatte die Musik schon angefangen." }
+    - { it: "Ha aperto lentamente la porta e non ha creduto ai suoi occhi.", de: "Sie öffnete langsam die Tür und traute ihren Augen nicht." }
+    - { it: "Tutti portavano una felpa gialla come la sua!", de: "Alle trugen ein gelbes Sweatshirt wie ihres!" }
+    - { it: "Finalmente! E dov'è il tuo cappello verde?", de: "Endlich! Und wo ist dein grüner Hut?", voice: leo }
+    - { it: "Nel messaggio Leo aveva scritto: festa dei limoni, tutti in giallo!", de: "In der Nachricht hatte Leo geschrieben: „Zitronenparty, alle in Gelb!“" }
+    - { it: "Ma Elisa, come sempre, aveva letto solo l'ora.", de: "Aber Elisa hatte wie immer nur die Uhrzeit gelesen." }
+  questions:
+    - q: "Warum hatte Elisa das Sweatshirt gekauft?"
+      options:
+        - "Sie wollte anders sein als alle."
+        - "Es war im Angebot."
+        - "Leo hatte es sich gewünscht."
+    - q: "Was sieht Elisa, als sie die Tür öffnet?"
+      options:
+        - "Alle tragen Gelb."
+        - "Niemand ist da."
+        - "Alle tragen Blau."
+    - q: "Was hatte Elisa in der Nachricht übersehen?"
+      options:
+        - "Das Motto der Party"
+        - "Die Uhrzeit"
+        - "Die Adresse"
+
+listening:
+  title: "Sofia und Chiara"
+  setting: "Sofia schickt dir eine Sprachnachricht über ihre beste Freundin."
+  figure: sofia
+  lines:
+    - { it: "Ciao! Ti racconto di Chiara, la mia migliore amica.", de: "Hallo! Ich erzähle dir von Chiara, meiner besten Freundin.", voice: sofia }
+    - { it: "Ci siamo conosciute a un concerto a cui ero andata da sola.", de: "Wir haben uns auf einem Konzert kennengelernt, zu dem ich allein gegangen war.", voice: sofia }
+    - { it: "Avevamo la stessa felpa e abbiamo riso tantissimo.", de: "Wir hatten das gleiche Sweatshirt an und haben wahnsinnig gelacht.", voice: sofia }
+    - { it: "Lei parla velocemente, io invece lentamente.", de: "Sie spricht schnell, ich dagegen langsam.", voice: sofia }
+    - { it: "A lei piace il rap, a me il jazz.", de: "Ihr gefällt Rap, mir Jazz.", voice: sofia }
+    - { it: "Una volta abbiamo litigato per un segreto che avevo raccontato.", de: "Einmal haben wir uns wegen eines Geheimnisses gestritten, das ich weitererzählt hatte.", voice: sofia }
+    - { it: "Ma è l'unica persona di cui mi fido sempre.", de: "Aber sie ist der einzige Mensch, dem ich immer vertraue.", voice: sofia }
+  gist:
+    q: "Worum geht es in der Nachricht?"
+    options:
+      - "Um eine enge Freundschaft"
+      - "Um einen verlorenen Pullover"
+      - "Um Pläne für ein Konzert"
+  details:
+    - q: "Wo haben sich die beiden kennengelernt?"
+      options:
+        - "Auf einem Konzert"
+        - "In der Schule"
+        - "Im Hotel"
+    - q: "Worüber mussten sie lachen?"
+      options:
+        - "Sie trugen das gleiche Sweatshirt."
+        - "Der Sänger hatte den Text vergessen."
+        - "Sofia war im falschen Saal."
+    - q: "Warum gab es einmal Streit?"
+      options:
+        - "Sofia hatte ein Geheimnis weitererzählt."
+        - "Chiara war zu spät gekommen."
+        - "Sie mochten verschiedene Musik."
+  points:
+    - "Die beiden haben sich auf einem Konzert kennengelernt."
+    - "Sie trugen das gleiche Sweatshirt."
+    - "Chiara spricht schnell, Sofia langsam."
+    - "Chiara mag Rap, Sofia mag Jazz."
+    - "Einmal haben sie wegen eines Geheimnisses gestritten."
+
+reading:
+  title: "La band del garage"
+  words:
+    - { id: la-batteria, it: "la batteria", de: "das Schlagzeug" }
+    - { id: il-volume, it: "il volume", de: "die Lautstärke" }
+    - { id: gridare, it: "gridare", de: "schreien" }
+    - { id: la-folla, it: "la folla", de: "die Menge" }
+    - { id: il-brano, it: "il brano", de: "das Musikstück" }
+    - { id: il-ritornello, it: "il ritornello", de: "der Refrain" }
+    - { id: emozionato, it: "emozionato", de: "aufgeregt" }
+    - { id: lo-strumento, it: "lo strumento", de: "das Instrument" }
+    - { id: il-garage, it: "il garage", de: "die Garage" }
+    - { id: sconosciuto, it: "sconosciuto", de: "unbekannt" }
+  lines:
+    - { it: "Da ragazzi Enzo e i suoi amici suonavano in un garage.", de: "Als Jugendliche spielten Enzo und seine Freunde in einer Garage." }
+    - { it: "Avevano trovato gli strumenti al mercato, e la batteria era fatta di pentole.", de: "Die Instrumente hatten sie auf dem Markt gefunden, und das Schlagzeug bestand aus Töpfen." }
+    - { it: "Il volume era altissimo e i vicini gridavano.", de: "Die Lautstärke war enorm und die Nachbarn schrien." }
+    - { it: "Un giorno la macchina di una cantante famosa si è fermata proprio lì davanti.", de: "Eines Tages blieb das Auto einer berühmten Sängerin genau davor stehen." }
+    - { it: "Ha ascoltato un brano e ha cantato con loro il ritornello.", de: "Sie hörte sich ein Stück an und sang mit ihnen den Refrain." }
+    - { it: "Un mese dopo quei ragazzi sconosciuti erano sul palco con lei.", de: "Einen Monat später standen diese unbekannten Jungen mit ihr auf der Bühne." }
+    - { it: "Enzo era molto emozionato e aveva dimenticato le pentole a casa.", de: "Enzo war sehr aufgeregt und hatte die Töpfe zu Hause vergessen." }
+    - { it: "Così la folla ha battuto le mani, ed era la batteria migliore del mondo.", de: "Also klatschte die Menge in die Hände, und das war das beste Schlagzeug der Welt." }
+  questions:
+    - q: "Woraus bestand das Schlagzeug?"
+      options:
+        - "Aus Töpfen"
+        - "Aus Kisten"
+        - "Aus alten Reifen"
+    - q: "Wie lernten sie die Sängerin kennen?"
+      options:
+        - "Ihr Auto blieb vor der Garage stehen."
+        - "Sie wohnte nebenan."
+        - "Sie schrieben ihr einen Brief."
+    - q: "Wer ersetzte am Ende das Schlagzeug?"
+      options:
+        - "Das Publikum"
+        - "Die Sängerin"
+        - "Ein Nachbar"
+
+tell:
+  title: "Ein besonderer Mensch"
+  task: "Erzähl von jemandem, dem du vertraust."
+  voice: sofia
+  cues:
+    - { de: "Woher kennt ihr euch?", it: "Ci siamo conosciuti a …" }
+    - { de: "Was mögt ihr?", it: "A me piace …, a lui / a lei …" }
+    - { de: "Was macht ihn oder sie besonders?", it: "È una persona con cui …" }
+  lines:
+    - { it: "Io e Chiara ci siamo conosciute a un concerto.", de: "Chiara und ich haben uns auf einem Konzert kennengelernt." }
+    - { it: "A me piace il jazz, a lei piace la moda.", de: "Mir gefällt Jazz, ihr gefällt Mode." }
+    - { it: "È una persona con cui posso parlare di tutto.", de: "Sie ist ein Mensch, mit dem ich über alles reden kann." }
+
+literal:
+  dialog:
+    - "Aber wo-warst gestern Abend? Habe gewartet eine-Stunde!"
+    - "Entschuldige, hatte verloren den Zug."
+    - "Und warum nicht antwortetest?"
+    - "Hatte gelassen das Telefon zu Haus."
+    - "Verstehe. Das Konzert war schon begonnen, und du nicht da-warst!"
+    - "Mir tut-leid. Und wie-war die Sängerin?"
+    - "Fantastisch! Von-dem Lebenden singt gut wie in-den Videos."
+    - "Welches Glück! An mir gefällt sehr-viel."
+    - "Es weiß. Für dieses habe ein Geschenk für dich."
+    - "Für mich? Bist wirklich freundlich!"
+    - "Zwei Karten für Samstag. Aber diesmal nimm den Zug vorher!"
+  story:
+    - "Elisa hatte gekauft ein Sweatshirt gelbes für das Fest von Leo."
+    - "Wollte sein verschieden von allen den anderen."
+    - "Als ist angekommen, die Musik war schon begonnen."
+    - "Hat geöffnet langsam die Tür und nicht hat geglaubt an-die ihre Augen."
+    - "Alle trugen ein Sweatshirt gelbes wie das ihre!"
+    - "Endlich! Und wo-ist der dein Hut grüne?"
+    - "In-der Nachricht Leo hatte geschrieben: Fest der Zitronen, alle in Gelb!"
+    - "Aber Elisa, wie immer, hatte gelesen nur die-Stunde."
+  listening:
+    - "Hallo! Dir erzähle von Chiara, die meine beste Freundin."
+    - "Uns sind kennengelernt an einem Konzert zu dem war gegangen von allein."
+    - "Hatten das gleiche Sweatshirt und haben gelacht sehr-viel."
+    - "Sie spricht schnell, ich dagegen langsam."
+    - "An ihr gefällt der Rap, an mir der Jazz."
+    - "Ein Mal haben gestritten wegen einem Geheimnis das hatte erzählt."
+    - "Aber ist die-einzige Person von der mir vertraue immer."
+  reading:
+    - "Als Jungen Enzo und die seine Freunde spielten in einer Garage."
+    - "Hatten gefunden die Instrumente an-dem Markt, und das Schlagzeug war gemacht aus Töpfen."
+    - "Die Lautstärke war sehr-hoch und die Nachbarn schrien."
+    - "Ein Tag das Auto von einer Sängerin berühmten sich ist angehalten genau dort davor."
+    - "Hat gehört ein Stück und hat gesungen mit ihnen den Refrain."
+    - "Ein Monat danach jene Jungen unbekannten waren auf-der Bühne mit ihr."
+    - "Enzo war sehr aufgeregt und hatte vergessen die Töpfe zu Haus."
+    - "So die Menge hat geschlagen die Hände, und war das Schlagzeug beste der Welt."

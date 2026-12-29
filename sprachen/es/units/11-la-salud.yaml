@@ -1,0 +1,302 @@
+id: la-salud
+title: "Gesundheit"
+subtitle: "Sagen, was wehtut, Rat geben und zum Arzt gehen"
+stage: 3
+picture:
+  es: "El lago Titicaca"
+  de: "Der Titicacasee"
+  about: "Der Titicacasee liegt auf über 3.800 Metern zwischen Peru und Bolivien. Die Uros leben hier auf Inseln, die sie selbst aus Schilf bauen. Unten verfault das Schilf, deshalb legen sie oben immer neues nach."
+lessons:
+  - rule:
+      id: doler
+      title: "Mir tut etwas weh: me duele"
+      text:
+        - "*Doler* geht wie *gustar*: *Me duele la cabeza*, wörtlich „mir schmerzt der Kopf“."
+        - "Tun mehrere Dinge weh, heißt es *duelen*: *Me duelen los pies.*"
+      examples:
+        - { es: "me duele la mano", de: "mir tut die Hand weh" }
+        - { es: "te duelen los ojos", de: "dir tun die Augen weh" }
+        - { es: "le duele un diente", de: "ihm tut ein Zahn weh" }
+        - { es: "¿Qué te duele?", de: "Was tut dir weh?" }
+      note: "Bei Körperteilen steht der Artikel, nicht „mein“: *Me duele la cabeza*, nicht „mi cabeza“."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Einmal steht „duele“, einmal „duelen“. Woran liegt das?"
+      options: [ "Es tut ein Ding weh oder mehrere.", "Es spricht eine Person oder mehrere.", "Einmal ist es gestern passiert." ]
+    words:
+      - { id: doler, es: "doler", de: "wehtun" }
+      - { id: la-cabeza, es: "la cabeza", de: "der Kopf" }
+      - { id: el-estomago, es: "el estómago", de: "der Magen" }
+      - { id: la-garganta, es: "la garganta", de: "der Hals (innen)" }
+      - { id: la-espalda, es: "la espalda", de: "der Rücken" }
+    sentences:
+      - { id: s01, es: "Me duele la cabeza.", de: "Mir tut der Kopf weh.", alt: [ "Tengo dolor de cabeza.", "A mí me duele la cabeza.", "Yo tengo dolor de cabeza." ], gap: [ "duele", "duelen", "duelo" ], why: "Es ist ein Kopf, also Einzahl: *duele*.", rule: doler }
+      - { id: s02, es: "Me duelen los pies.", de: "Mir tun die Füße weh.", alt: [ "A mí me duelen los pies." ], gap: [ "duelen", "duele", "dolemos" ], why: "Es sind zwei Füße, also Mehrzahl: *duelen*.", rule: doler }
+      - { id: s03, es: "A Carmen le duele la espalda.", de: "Carmen tut der Rücken weh.", alt: [ "Le duele la espalda a Carmen.", "Carmen tiene dolor de espalda." ], gap: [ "le", "la", "se" ], why: "Auch wenn Carmen genannt ist, bleibt *le* stehen.", rule: doler }
+      - { id: s04, es: "¿Te duele la garganta?", de: "Tut dir der Hals weh?", alt: [ "¿Tienes dolor de garganta?", "¿A ti te duele la garganta?" ], gap: [ "Te", "Tu", "Se" ], why: "„Dir“ heißt *te*.", rule: doler }
+      - { id: s05, es: "He comido demasiado y me duele el estómago.", de: "Ich habe zu viel gegessen, und mir tut der Magen weh.", alt: [ "He comido demasiado y me duele la barriga.", "Comí demasiado y me duele el estómago.", "Yo he comido demasiado y me duele el estómago.", "He comido demasiado y tengo dolor de estómago." ], gap: [ "comido", "comiendo", "comer" ], why: "Nach *he* steht das Partizip: *comido*.", rule: perfekt }
+      - { id: s06, es: "¿Qué te pasa?", de: "Was ist los mit dir?", alt: [ "¿Qué tienes?" ], gap: [ "te", "tú", "tu" ], why: "„Dir“ heißt *te*, wörtlich „was passiert dir?“", rule: gustar }
+  - rule:
+      id: aufforderung-kurz
+      title: "Kurze Aufforderungen: ten, haz, ve"
+      text:
+        - "Acht häufige Verben haben für „du“ eine eigene kurze Form. Vier kennst du schon: *ve*, *ven*, *haz*, *pon*."
+        - "Dazu kommen *ten* (hab), *di* (sag), *sal* (geh hinaus) und *sé* (sei)."
+      examples:
+        - { es: "¡Ten cuidado!", de: "Pass auf!" }
+        - { es: "¡Di algo!", de: "Sag etwas!" }
+        - { es: "¡Sal de aquí!", de: "Geh hier raus!" }
+        - { es: "¡Sé bueno!", de: "Sei brav!" }
+      note: "*Ve* heißt „geh“, aber auch „sieh“. Was gemeint ist, zeigt der Satz: *Ve al médico* (geh zum Arzt)."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "„Haz“ kommt von „hacer“, „ven“ von „venir“. Was ist mit der Endung passiert?"
+      options: [ "Sie ist ganz weggefallen.", "Sie ist länger geworden.", "Sie endet auf -r." ]
+    words:
+      - { id: la-farmacia, es: "la farmacia", de: "die Apotheke" }
+      - { id: la-pastilla, es: "la pastilla", de: "die Tablette" }
+      - { id: respirar, es: "respirar", de: "atmen" }
+      - { id: la-pausa, es: "la pausa", de: "die Pause" }
+      - { id: la-altura, es: "la altura", de: "die Höhe" }
+    sentences:
+      - { id: s07, es: "¡Haz una pausa!", de: "Mach eine Pause!", alt: [ "¡Haz un descanso!", "¡Descansa un poco!" ], gap: [ "Haz", "Haces", "Hace" ], why: "*Hacer* ist unregelmäßig: „Mach!“ heißt *haz*.", rule: aufforderung-kurz }
+      - { id: s08, es: "Ven conmigo a la farmacia.", de: "Komm mit mir zur Apotheke.", alt: [ "Ven a la farmacia conmigo." ], gap: [ "Ven", "Vienes", "Viene" ], why: "*Venir* ist unregelmäßig: „Komm!“ heißt *ven*.", rule: aufforderung-kurz }
+      - { id: s09, es: "¡Ten cuidado con la altura!", de: "Pass auf mit der Höhe!", alt: [ "¡Cuidado con la altura!" ], gap: [ "Ten", "Tienes", "Tiene" ], why: "*Tener* ist unregelmäßig: „Hab!“ heißt *ten*.", rule: aufforderung-kurz }
+      - { id: s10, es: "Di dónde te duele.", de: "Sag, wo es dir wehtut.", alt: [ "Dime dónde te duele.", "Di dónde te hace daño." ], gap: [ "duele", "duelen", "doler" ], why: "„Es“ ist Einzahl, also *duele*.", rule: doler }
+      - { id: s11, es: "Respira despacio, por favor.", de: "Atme bitte langsam.", alt: [ "Por favor, respira despacio.", "Respira lentamente, por favor." ], gap: [ "Respira", "Respiras", "Respirar" ], why: "Regelmäßige Verben nehmen die Form ohne -s.", rule: aufforderung }
+      - { id: s12, es: "Esta pastilla se toma con agua.", de: "Diese Tablette nimmt man mit Wasser.", alt: [ "Se toma esta pastilla con agua.", "Esta pastilla se toma con un vaso de agua." ], gap: [ "se", "te", "le" ], why: "„Man“ heißt *se*.", rule: se-man }
+  - rule:
+      id: aufforderung-pronomen
+      title: "Nimm es, setz dich: tómalo, siéntate"
+      text:
+        - "Bei einer Aufforderung hängen die kleinen Wörter hinten am Verb: *Tómalo*, „nimm es“."
+        - "Das gilt auch für „dich“: *Siéntate*, „setz dich“. Die Betonung bleibt, wo sie war, deshalb steht oft ein Akzent."
+      examples:
+        - { es: "Llámame.", de: "Ruf mich an." }
+        - { es: "Cómpralo.", de: "Kauf es." }
+        - { es: "Quédate en casa.", de: "Bleib zu Hause." }
+        - { es: "Dímelo.", de: "Sag es mir." }
+      note: "Im normalen Satz stehen sie weiter vorne: *Lo tomas* (du nimmst es), aber *¡Tómalo!* (nimm es!)."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Wo stehen „te“ und „la“ bei einer Aufforderung?"
+      options: [ "Hinten am Verb", "Vor dem Verb", "Sie fallen weg." ]
+    words:
+      - { id: sentarse, es: "sentarse", de: "sich setzen" }
+      - { id: relajarse, es: "relajarse", de: "sich entspannen" }
+      - { id: el-te, es: "el té", de: "der Tee" }
+      - { id: el-seguro, es: "el seguro", de: "die Versicherung" }
+      - { id: el-hombro, es: "el hombro", de: "die Schulter" }
+    sentences:
+      - { id: s13, es: "Siéntate, por favor.", de: "Setz dich, bitte.", alt: [ "Por favor, siéntate." ], gap: [ "Siéntate", "Siéntame", "Sentarse" ], why: "„Dich“ heißt *te* und hängt hinten am Verb.", rule: aufforderung-pronomen }
+      - { id: s14, es: "¿La pastilla? Tómala después de comer.", de: "Die Tablette? Nimm sie nach dem Essen.", alt: [ "¿La pastilla? Tómatela después de comer.", "¿La pastilla? Tómala después de la comida." ], gap: [ "Tómala", "Tómalo", "Tómale" ], why: "*Pastilla* ist weiblich, also *la*.", rule: aufforderung-pronomen }
+      - { id: s15, es: "Llámame si necesitas algo.", de: "Ruf mich an, wenn du etwas brauchst.", alt: [ "Si necesitas algo, llámame." ], gap: [ "Llámame", "Llámate", "Llamas" ], why: "„Mich“ heißt *me* und hängt hinten am Verb.", rule: aufforderung-pronomen }
+      - { id: s16, es: "Quédate en la cama hasta mañana.", de: "Bleib bis morgen im Bett.", alt: [ "Quédate hasta mañana en la cama." ], gap: [ "hasta", "desde", "antes" ], why: "„Bis“ heißt *hasta*.", rule: desde-hasta }
+      - { id: s17, es: "Me duele el hombro desde ayer.", de: "Mir tut seit gestern die Schulter weh.", alt: [ "Desde ayer me duele el hombro." ], gap: [ "Me", "Mi", "Yo" ], why: "„Mir“ heißt *me*.", rule: doler }
+      - { id: s18, es: "Bebe este té y relájate.", de: "Trink diesen Tee und entspann dich.", alt: [ "Tómate este té y relájate.", "Toma este té y relájate." ], gap: [ "este", "esta", "estos" ], why: "*Té* ist männlich, also *este*.", rule: este-ese }
+  - rule:
+      id: bueno-bien
+      title: "Gut und gut: bueno, bien"
+      text:
+        - "*Bueno* beschreibt ein Ding oder einen Menschen und passt sich an: *una buena idea*. *Bien* sagt, wie jemand etwas tut oder wie es geht: *Duermo bien.*"
+        - "Vor einem männlichen Wort wird *bueno* zu *buen* und *malo* zu *mal*: *un buen médico*."
+      examples:
+        - { es: "un buen consejo", de: "ein guter Rat" }
+        - { es: "Estoy bien.", de: "Mir geht es gut." }
+        - { es: "mejor", de: "besser" }
+        - { es: "peor", de: "schlechter, schlimmer" }
+      note: "*Mejor* und *peor* gelten für beides: *un café mejor*, *Hoy duermo mejor.*"
+    discover:
+      sentences: [ s20, s22 ]
+      q: "Einmal steht „buen“, einmal „bien“. Welches Wort beschreibt den Arzt?"
+      options: [ "„Buen“", "„Bien“", "Beide sagen das Gleiche." ]
+    words:
+      - { id: el-medico, es: "el médico", de: "der Arzt" }
+      - { id: sano, es: "sano", de: "gesund" }
+      - { id: peor, es: "peor", de: "schlechter, schlimmer" }
+      - { id: malo, es: "malo", de: "schlecht, schlimm" }
+      - { id: la-rodilla, es: "la rodilla", de: "das Knie" }
+    sentences:
+      - { id: s19, es: "Hoy me siento mejor.", de: "Heute fühle ich mich besser.", alt: [ "Me siento mejor hoy.", "Hoy estoy mejor.", "Hoy yo me siento mejor." ], gap: [ "mejor", "bueno", "buen" ], why: "„Besser“ heißt *mejor*.", rule: bueno-bien }
+      - { id: s20, es: "Conozco a un buen médico.", de: "Ich kenne einen guten Arzt.", alt: [ "Conozco un buen médico.", "Yo conozco a un buen médico.", "Yo conozco un buen médico." ], gap: [ "buen", "bien", "bueno" ], why: "Vor einem männlichen Wort wird *bueno* zu *buen*.", rule: bueno-bien }
+      - { id: s21, es: "La rodilla está peor que ayer.", de: "Das Knie ist schlimmer als gestern.", alt: [ "La rodilla está hoy peor que ayer.", "Hoy la rodilla está peor que ayer." ], gap: [ "que", "como", "de" ], why: "Nach *peor* heißt „als“ *que*.", rule: vergleich }
+      - { id: s22, es: "He dormido muy bien.", de: "Ich habe sehr gut geschlafen.", alt: [ "Dormí muy bien.", "Yo he dormido muy bien.", "Yo dormí muy bien." ], gap: [ "bien", "bueno", "buen" ], why: "Du sagst, wie du geschlafen hast, also *bien*.", rule: bueno-bien }
+      - { id: s23, es: "La fruta es buena para el estómago.", de: "Obst ist gut für den Magen.", alt: [ "La fruta es buena para la barriga." ], gap: [ "buena", "bueno", "bien" ], why: "*Fruta* ist weiblich, also *buena*.", rule: bueno-bien }
+      - { id: s24, es: "Todos mis hijos están sanos.", de: "Alle meine Kinder sind gesund.", alt: [ "Mis hijos están todos sanos." ], gap: [ "Todos", "Todo", "Cada" ], why: "Es sind mehrere, also *todos*.", rule: todo-cada }
+  - rule:
+      id: desde-hace
+      title: "Seit gestern, seit zwei Tagen"
+      text:
+        - "„Seit“ heißt *desde*, wenn du einen Zeitpunkt nennst: *desde ayer*, *desde el lunes*."
+        - "Nennst du eine Dauer, heißt es *desde hace*: *desde hace dos días*. Das Verb steht wie im Deutschen in der Gegenwart."
+      examples:
+        - { es: "desde las ocho", de: "seit acht Uhr" }
+        - { es: "desde hace una hora", de: "seit einer Stunde" }
+        - { es: "¿Desde cuándo?", de: "Seit wann?" }
+      note: "*Hace dos días* ohne *desde* heißt „vor zwei Tagen“: *Hace dos días fui al médico.*"
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Einmal steht „desde“, einmal „desde hace“. Wann kommt „hace“ dazu?"
+      options: [ "Bei einer Dauer wie „drei Tage“", "Bei einem Zeitpunkt wie „Montag“", "Wenn etwas vorbei ist" ]
+    words:
+      - { id: la-fiebre, es: "la fiebre", de: "das Fieber" }
+      - { id: la-tos, es: "la tos", de: "der Husten" }
+      - { id: resfriado, es: "resfriado", de: "erkältet" }
+      - { id: el-dentista, es: "el dentista", de: "der Zahnarzt" }
+      - { id: el-dolor, es: "el dolor", de: "der Schmerz" }
+    sentences:
+      - { id: s25, es: "Tengo tos desde el lunes.", de: "Ich habe seit Montag Husten.", alt: [ "Desde el lunes tengo tos.", "Yo tengo tos desde el lunes.", "Yo desde el lunes tengo tos." ], gap: [ "desde", "hace", "hasta" ], why: "Montag ist ein Zeitpunkt, also nur *desde*.", rule: desde-hace }
+      - { id: s26, es: "Lucía tiene fiebre desde hace tres días.", de: "Lucía hat seit drei Tagen Fieber.", alt: [ "Desde hace tres días Lucía tiene fiebre.", "Lucía lleva tres días con fiebre.", "Hace tres días que Lucía tiene fiebre." ], gap: [ "hace", "hay", "son" ], why: "Drei Tage sind eine Dauer, also *desde hace*.", rule: desde-hace }
+      - { id: s27, es: "¿Desde cuándo tienes este dolor?", de: "Seit wann hast du diese Schmerzen?", alt: [ "¿Desde cuándo te duele?", "¿Desde cuándo tienes estos dolores?" ], gap: [ "Desde", "Hasta", "De" ], why: "„Seit“ heißt *desde*.", rule: desde-hace }
+      - { id: s28, es: "Mateo está resfriado otra vez.", de: "Mateo ist schon wieder erkältet.", alt: [ "Mateo vuelve a estar resfriado.", "Otra vez está resfriado Mateo.", "Mateo otra vez está resfriado." ], gap: [ "está", "es", "tiene" ], why: "Erkältet ist er gerade, also *estar*.", rule: ser-estar }
+      - { id: s29, es: "Tengo que ir al dentista.", de: "Ich muss zum Zahnarzt gehen.", alt: [ "Debo ir al dentista.", "Yo tengo que ir al dentista.", "Yo debo ir al dentista." ], gap: [ "al", "el", "a" ], why: "*Dentista* ist hier ein Mann. Aus *a* und *el* wird *al*.", rule: ir }
+      - { id: s30, es: "Hace una semana fui al médico.", de: "Vor einer Woche war ich beim Arzt.", alt: [ "Fui al médico hace una semana.", "Hace una semana estuve en el médico.", "Estuve en el médico hace una semana." ], gap: [ "Hace", "Desde", "Hay" ], why: "„Vor“ heißt *hace*, ohne *desde*.", rule: zeitangaben }
+
+dialog:
+  title: "Die Luft ist dünn"
+  setting: "Ihr seid am Titicacasee, fast viertausend Meter hoch. Carmen sitzt blass auf einer Bank."
+  partner: carmen
+  turns:
+    - { es: "¡Ay! Me siento muy mal.", de: "Oje! Ich fühle mich sehr schlecht." }
+    - options: [ "¿Qué te duele, Carmen?", "¿Qué te duelen, Carmen?", "¿Qué tu duele, Carmen?" ]
+      de: "Was tut dir weh, Carmen?"
+      why: "„Dir“ heißt *te*, und *qué* ist Einzahl."
+    - { es: "La cabeza. Y no puedo respirar bien.", de: "Der Kopf. Und ich kann nicht gut atmen." }
+    - options: [ "¿Desde cuándo?", "¿Hasta cuándo?", "¿Hace cuándo?" ]
+      de: "Seit wann?"
+      why: "„Seit“ heißt *desde*."
+    - { es: "Desde esta mañana. Pero no necesito un médico.", de: "Seit heute Morgen. Aber ich brauche keinen Arzt." }
+    - options: [ "Es la altura. Siéntate y bebe agua.", "Es la altura. Te sientas y bebes agua.", "Es la altura. Siéntame y bebe agua." ]
+      de: "Das ist die Höhe. Setz dich und trink Wasser."
+      why: "Bei einer Aufforderung hängt *te* hinten am Verb."
+    - { es: "Cariño, llevo una hora sentada.", de: "Schatz, ich sitze schon seit einer Stunde." }
+    - options: [ "Entonces toma este té. Es bueno para el dolor.", "Entonces toma este té. Es bien para el dolor.", "Entonces tomas este té. Es buen para el dolor." ]
+      de: "Dann trink diesen Tee. Er ist gut gegen die Schmerzen."
+      why: "Der Tee ist ein Ding, also *bueno*."
+    - { es: "Mmm. Ya estoy un poco mejor.", de: "Mmm. Mir geht es schon etwas besser." }
+    - options: [ "¡Qué bien! Quédate aquí con Javier.", "¡Qué bien! Quédame aquí con Javier.", "¡Qué bien! Quedas aquí con Javier." ]
+      de: "Wie schön! Bleib hier bei Javier."
+      why: "„Bleib“ heißt *quédate*."
+    - { es: "¿Con Javier? ¡Entonces me vuelve a doler la cabeza!", de: "Bei Javier? Dann tut mir der Kopf gleich wieder weh!" }
+
+story:
+  title: "Javier va al médico"
+  lines:
+    - { es: "Javier está en la cama y dice que está muy enfermo.", de: "Javier liegt im Bett und sagt, dass er sehr krank ist." }
+    - { es: "Me duele todo: la cabeza, la espalda, los pies y el pelo.", de: "Mir tut alles weh: der Kopf, der Rücken, die Füße und die Haare.", voice: javier }
+    - { es: "¿El pelo? Javier, ve al médico.", de: "Die Haare? Javier, geh zum Arzt.", voice: lucia }
+    - { es: "El médico le mira la garganta y los ojos.", de: "Der Arzt schaut ihm in den Hals und in die Augen." }
+    - { es: "Respira. Muy bien. ¿Desde cuándo te duele?", de: "Atme mal. Sehr gut. Seit wann tut es dir weh?", voice: mateo }
+    - { es: "Desde hace una hora. Hoy tenemos que subir una montaña.", de: "Seit einer Stunde. Heute müssen wir auf einen Berg steigen.", voice: javier }
+    - { es: "Ah, ya entiendo. Tengo el remedio perfecto.", de: "Ah, ich verstehe schon. Ich habe das perfekte Mittel.", voice: mateo }
+    - { es: "El médico escribe algo y Javier lo lee: subir una montaña.", de: "Der Arzt schreibt etwas auf, und Javier liest es: auf einen Berg steigen." }
+  questions:
+    - { q: "Was tut Javier angeblich weh?", options: [ "Alles", "Nur die Füße", "Der Magen" ] }
+    - { q: "Seit wann ist er krank?", options: [ "Seit einer Stunde", "Seit drei Tagen", "Seit Montag" ] }
+    - { q: "Was verschreibt ihm der Arzt?", options: [ "Eine Bergwanderung", "Tabletten", "Einen Tag im Bett" ] }
+
+listening:
+  title: "Anruf in der Praxis"
+  setting: "Lucía ist krank und hat dem Arzt auf den Anrufbeantworter gesprochen."
+  figure: lucia
+  lines:
+    - { es: "Buenos días, doctor. Soy Lucía Moreno.", de: "Guten Morgen, Herr Doktor. Hier ist Lucía Moreno.", voice: lucia }
+    - { es: "Tengo fiebre desde hace dos días y mucha tos.", de: "Ich habe seit zwei Tagen Fieber und starken Husten.", voice: lucia }
+    - { es: "También me duele la garganta, sobre todo por la noche.", de: "Mir tut auch der Hals weh, vor allem nachts.", voice: lucia }
+    - { es: "He tomado una pastilla, pero no estoy mejor.", de: "Ich habe eine Tablette genommen, aber mir geht es nicht besser.", voice: lucia }
+    - { es: "Hoy no puedo ir, porque estoy muy cansada.", de: "Heute kann ich nicht kommen, weil ich sehr müde bin.", voice: lucia }
+    - { es: "¿Tiene una cita libre mañana antes de las doce?", de: "Haben Sie morgen vor zwölf einen Termin frei?", voice: lucia }
+    - { es: "Mi número es el seis, uno, dos, cuatro, cero, tres.", de: "Meine Nummer ist sechs, eins, zwei, vier, null, drei.", voice: lucia }
+  gist: { q: "Was möchte Lucía?", options: [ "Einen Termin beim Arzt", "Neue Tabletten bestellen", "Einen Termin absagen" ] }
+  details:
+    - { q: "Seit wann hat sie Fieber?", options: [ "Seit zwei Tagen", "Seit gestern", "Seit einer Woche" ] }
+    - { q: "Warum kommt sie heute nicht?", options: [ "Sie ist zu müde.", "Sie muss arbeiten.", "Die Praxis ist geschlossen." ] }
+    - { q: "Wann möchte sie den Termin?", options: [ "Morgen vor zwölf", "Morgen nach zwölf", "Heute Nachmittag" ] }
+  points:
+    - "Lucía hat seit zwei Tagen Fieber und Husten."
+    - "Ihr tut der Hals weh, vor allem nachts."
+    - "Eine Tablette hat nicht geholfen."
+    - "Heute ist sie zu müde, um zu kommen."
+    - "Sie möchte morgen vor zwölf einen Termin."
+
+tell:
+  title: "Beim Arzt"
+  task: "Du bist beim Arzt. Erzähl, was dir fehlt."
+  voice: carmen
+  cues:
+    - { de: "Was tut dir weh?", es: "Me duele …, me duelen …" }
+    - { de: "Seit wann?", es: "Desde ayer, desde hace …" }
+    - { de: "Was hast du schon gemacht?", es: "He tomado …, he dormido …" }
+  lines:
+    - { es: "Buenos días, doctor. Me duelen la rodilla y la espalda.", de: "Guten Tag, Herr Doktor. Mir tun das Knie und der Rücken weh." }
+    - { es: "Me duelen desde hace una semana, y por la noche estoy peor.", de: "Sie tun mir seit einer Woche weh, und nachts ist es schlimmer." }
+    - { es: "He tomado té y he dormido mucho, pero todavía no estoy bien.", de: "Ich habe Tee getrunken und viel geschlafen, aber mir geht es noch nicht gut." }
+
+reading:
+  title: "Las islas que se mueven"
+  words:
+    - { id: la-isla, es: "la isla", de: "die Insel" }
+    - { id: la-cana, es: "la caña", de: "das Schilf" }
+    - { id: el-hospital, es: "el hospital", de: "das Krankenhaus" }
+    - { id: la-enfermera, es: "la enfermera", de: "die Krankenschwester" }
+    - { id: la-venda, es: "la venda", de: "der Verband" }
+    - { id: la-barca, es: "la barca", de: "der Kahn" }
+    - { id: flotar, es: "flotar", de: "schwimmen, treiben" }
+    - { id: profundo, es: "profundo", de: "tief" }
+    - { id: caerse, es: "caerse", de: "hinfallen" }
+    - { id: la-rana, es: "la rana", de: "der Frosch" }
+  lines:
+    - { es: "En el lago Titicaca hay islas de caña que flotan.", de: "Auf dem Titicacasee gibt es Inseln aus Schilf, die schwimmen." }
+    - { es: "Mateo está allí desde hace dos días.", de: "Mateo ist seit zwei Tagen dort." }
+    - { es: "Esta mañana ha visto una rana muy grande.", de: "Heute Morgen hat er einen sehr großen Frosch gesehen." }
+    - { es: "La ha seguido y se ha caído al agua.", de: "Er ist ihm gefolgt und ins Wasser gefallen." }
+    - { es: "¡Ayuda! ¡No sé nadar!", de: "Hilfe! Ich kann nicht schwimmen!", voice: mateo }
+    - { es: "Una mujer llega en una barca y se ríe.", de: "Eine Frau kommt in einem Kahn und lacht." }
+    - { es: "Es enfermera y trabaja en el hospital de la ciudad.", de: "Sie ist Krankenschwester und arbeitet im Krankenhaus der Stadt." }
+    - { es: "Le pone una venda en la rodilla y le da un té.", de: "Sie legt ihm einen Verband ums Knie und gibt ihm einen Tee." }
+    - { es: "Levántate, Mateo. Aquí el agua no es profunda.", de: "Steh auf, Mateo. Hier ist das Wasser nicht tief.", voice: lucia }
+  questions:
+    - { q: "Woraus sind die Inseln?", options: [ "Aus Schilf", "Aus Stein", "Aus Sand" ] }
+    - { q: "Warum fällt Mateo ins Wasser?", options: [ "Er folgt einem Frosch.", "Er will schwimmen.", "Der Kahn ist kaputt." ] }
+    - { q: "Warum war die Lage nicht gefährlich?", options: [ "Das Wasser ist nicht tief.", "Mateo kann gut schwimmen.", "Lucía hält ihn fest." ] }
+
+literal:
+  dialog:
+    - "Oje! Mich ich-fühle sehr schlecht."
+    - "Was dir schmerzt, Carmen?"
+    - "Der Kopf. Und nicht ich-kann atmen gut."
+    - "Seit wann?"
+    - "Seit diesem Morgen. Aber nicht ich-brauche einen Arzt."
+    - "Es-ist die Höhe. Setz-dich und trink Wasser."
+    - "Schatz, ich-trage eine Stunde gesetzt."
+    - "Dann nimm diesen Tee. Er-ist gut für den Schmerz."
+    - "Mmm. Schon ich-bin ein bisschen besser."
+    - "Wie gut! Bleib-dich hier mit Javier."
+    - "Mit Javier? Dann mir kehrt-zurück zu schmerzen der Kopf!"
+  story:
+    - "Javier ist in dem Bett und sagt dass er-ist sehr krank."
+    - "Mir schmerzt alles: der Kopf, der Rücken, die Füße und das Haar."
+    - "Das Haar? Javier, geh zum Arzt."
+    - "Der Arzt ihm schaut den Hals und die Augen."
+    - "Atme. Sehr gut. Seit wann dir es-schmerzt?"
+    - "Seit es-macht eine Stunde. Heute wir-haben zu besteigen einen Berg."
+    - "Ah, schon ich-verstehe. Ich-habe das Mittel perfekt."
+    - "Der Arzt schreibt etwas und Javier es liest: besteigen einen Berg."
+  listening:
+    - "Gute Tage, Doktor. Ich-bin Lucía Moreno."
+    - "Ich-habe Fieber seit es-macht zwei Tage und viel Husten."
+    - "Auch mir schmerzt der Hals, über alles durch die Nacht."
+    - "Ich-habe genommen eine Tablette, aber nicht ich-bin besser."
+    - "Heute nicht ich-kann gehen, weil ich-bin sehr müde."
+    - "Sie-haben einen Termin frei morgen vor von den zwölf?"
+    - "Meine Nummer ist die sechs, eins, zwei, vier, null, drei."
+  reading:
+    - "In dem See Titicaca es-gibt Inseln aus Schilf die schwimmen."
+    - "Mateo ist dort seit es-macht zwei Tage."
+    - "Diesen Morgen er-hat gesehen einen Frosch sehr groß."
+    - "Ihn er-hat gefolgt und sich hat gefallen zum Wasser."
+    - "Hilfe! Nicht ich-kann schwimmen!"
+    - "Eine Frau kommt-an in einem Kahn und sich lacht."
+    - "Sie-ist Krankenschwester und arbeitet in dem Krankenhaus von der Stadt."
+    - "Ihm legt einen Verband an dem Knie und ihm gibt einen Tee."
+    - "Erhebe-dich, Mateo. Hier das Wasser nicht ist tief."
