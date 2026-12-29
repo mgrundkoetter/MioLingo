@@ -13,7 +13,7 @@ MioLingo is a personal PWA for practising Italian on an iPhone, focused on liste
 - `npm run audio` creates missing or changed clips, transcribes each take, repeats bad ones and removes orphans (Apple Silicon only, needs `uv` and `ffmpeg`, about 2 seconds per clip)
 - `npm run audio:check -- al-bar` transcribes existing clips again and lists mismatches. Record a bad take again with `npm run audio -- al-bar.s01`. Some mismatches on single words are recogniser errors.
 
-Pushing to `main` deploys once the `check` and `e2e` jobs pass.
+Pushing to `main` deploys once the `check` and `e2e` jobs pass. A merge that brings exactly the tree its pull request already tested skips `e2e`.
 
 ## Architecture
 
