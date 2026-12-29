@@ -1,6 +1,7 @@
 import { language } from '../language'
 import versions from 'virtual:audio-versions'
 import { joinClips } from '../core/mp3'
+import { audioStore } from './languages'
 
 // iOS gibt ein Audio-Element erst nach einer Berührung frei. Deshalb spielt
 // ein einziges Element alles ab, und unlockAudio läuft beim Sitzungsstart.
@@ -8,7 +9,7 @@ import { joinClips } from '../core/mp3'
 const SILENCE =
   'data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQIAAACAgA=='
 
-const STORE = `${language.storage}-audio`
+const STORE = audioStore(language)
 
 const player = new Audio()
 

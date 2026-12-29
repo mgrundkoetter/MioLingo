@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test'
 import { button, solver } from './solve'
 
-const ITALIAN = '/MioLingo/'
+const ITALIAN = '/MioLingo/it/'
 
 const PACKS = [
   { code: 'en', app: 'MyLingo', path: '/MioLingo/en/', storage: 'mylingo', greeting: /Good (morning|evening)!/, done: 'Well done!', word: 'classmate', first: 'my-school', second: 'Meine Schule, Lektion 2' },
@@ -28,15 +28,6 @@ for (const { code, app, path, storage, greeting, done, word, first, second } of 
     await page.getByRole('link', { name: app }).click()
     await expect(page).toHaveTitle(app)
     await expect(page.getByText(second)).toBeVisible()
-  })
-
-  test(`Die italienische App lässt die Adresse von ${app} in Ruhe`, async ({ page }) => {
-    await page.goto(ITALIAN)
-    await page.evaluate(() => navigator.serviceWorker.ready.then(() => undefined))
-    await page.reload()
-    await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true)
-    await page.goto(path)
-    await expect(page).toHaveTitle(app)
   })
 
   test(`${app} lehnt das Backup einer anderen Sprache ab`, async ({ page }) => {
@@ -80,13 +71,15 @@ test('Im Französischen kommt ein Wort ohne Akzent noch einmal', async ({ page }
   await expect(page.getByRole('heading', { name: 'Richtig', exact: true })).toBeVisible()
 })
 
-test('In der installierten App führen die Adressen der anderen Sprachen zu Safari', async ({ page }) => {
-  await page.addInitScript(() => {
-    const original = window.matchMedia.bind(window)
-    window.matchMedia = (query) => (query.includes('standalone') ? ({ ...original(query), matches: true } as MediaQueryList) : original(query))
-  })
+test('Einstellungen für das Gerät gelten in allen Sprachen', async ({ page }) => {
+  await page.goto(ITALIAN)
+  await page.evaluate(() => localStorage.setItem('miolingo.antworten', 'bestätigen'))
   await page.goto(`${ITALIAN}#/einstellungen`)
-  for (const { app, path } of PACKS) {
-    await expect(page.getByRole('link', { name: app })).toHaveAttribute('href', `x-safari-http://localhost:4173${path}`)
-  }
+  await page.reload()
+  const box = page.getByRole('checkbox', { name: /Prüfen|bestätigen/i })
+  await expect(box).toBeChecked()
+  await box.uncheck()
+  await box.check()
+  await page.goto(`${PACKS[0]!.path}#/einstellungen`)
+  await expect(box).toBeChecked()
 })

@@ -20,11 +20,11 @@ let version = 1
 /** Ein eigener Server, der eine neue Version veröffentlichen kann, ohne die anderen Tests zu stören. */
 test.beforeAll(async () => {
   server = createServer(async (request, response) => {
-    const path = new URL(request.url!, 'http://localhost').pathname.replace('/MioLingo/', '') || 'index.html'
+    const path = new URL(request.url!, 'http://localhost').pathname.replace('/MioLingo/', '').replace(/(^|\/)$/, '$1index.html')
     try {
       const body = await readFile(`dist/${path}`)
       response.setHeader('Content-Type', TYPES[extname(path)] ?? 'application/octet-stream')
-      response.end(path === 'sw.js' ? `${body.toString()}\n// ${version}` : body)
+      response.end(path === 'it/sw.js' ? `${body.toString()}\n// ${version}` : body)
     } catch {
       response.writeHead(404).end()
     }
@@ -38,7 +38,7 @@ const isMarked = (page: Page) => page.evaluate(() => 'marked' in window).catch((
 
 test('eine neue Version unterbricht keine Übung', async ({ page: playing, context }) => {
   await context.addInitScript((json) => localStorage.setItem('miolingo.progress', json), JSON.stringify(progress))
-  const url = `http://localhost:${(server.address() as AddressInfo).port}/MioLingo/`
+  const url = `http://localhost:${(server.address() as AddressInfo).port}/MioLingo/it/`
   await playing.goto(url)
   await playing.evaluate(() => navigator.serviceWorker.ready.then(() => undefined))
   await playing.reload()

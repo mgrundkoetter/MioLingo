@@ -4,13 +4,10 @@ import { readdirSync, readFileSync } from 'node:fs'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 import { defineConfig } from 'vitest/config'
-import { appOf, code, languages, packDir, parseContent } from './tools/pack.mjs'
+import { appOf, code, packDir, parseContent } from './tools/pack.mjs'
 
 const app = appOf()
 const pack = packDir()
-
-/** Andere Sprachen unterhalb der eigenen Adresse haben ihren eigenen Service Worker. */
-const nested = languages.map((language) => appOf(language).path).filter((path) => path !== app.path && path.startsWith(app.path))
 
 /** Zählt von selbst weiter, zum Beispiel 2026.12.28-38e040e. */
 const version = execFileSync('git', ['log', '-1', '--format=%cd-%h', '--date=format:%Y.%m.%d', '--abbrev=7'], { encoding: 'utf8' }).trim()
@@ -36,9 +33,16 @@ const audioVersions = {
   },
 }
 
+/** Manifest und Symbol kommen von der Startseite, damit aus jeder Sprache dieselbe App installiert wird. */
 const page = {
   name: 'page',
-  transformIndexHtml: (html: string) => html.replaceAll('%NAME%', app.name).replaceAll('%DESCRIPTION%', app.description).replaceAll('%COLOR%', app.color),
+  transformIndexHtml: (html: string) => ({
+    html: html.replaceAll('%NAME%', app.name).replaceAll('%DESCRIPTION%', app.description).replaceAll('%COLOR%', app.color),
+    tags: [
+      { tag: 'link', attrs: { rel: 'manifest', href: '/MioLingo/manifest.webmanifest' } },
+      { tag: 'link', attrs: { rel: 'apple-touch-icon', href: '/MioLingo/fliese-180.png' } },
+    ],
+  }),
 }
 
 export default defineConfig({
@@ -46,7 +50,7 @@ export default defineConfig({
   define: { __VERSION__: JSON.stringify(version) },
   publicDir: `${pack}public`,
   resolve: { alias: { '#sprache': pack.slice(0, -1) } },
-  build: { outDir: code === 'it' ? 'dist' : `dist/${code}` },
+  build: { outDir: `dist/${code}` },
   plugins: [
     yaml,
     page,
@@ -54,27 +58,12 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'prompt',
-      manifest: {
-        name: app.name,
-        short_name: app.name,
-        description: app.description,
-        lang: 'de',
-        display: 'standalone',
-        orientation: 'any',
-        background_color: app.color,
-        theme_color: app.color,
-        icons: [
-          { src: 'fliese-192.png', sizes: '192x192', type: 'image/png' },
-          { src: 'fliese-512.png', sizes: '512x512', type: 'image/png' },
-          { src: 'fliese-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
-        ],
-      },
+      manifest: false,
       workbox: {
         globPatterns: ['**/*.{js,css,html,woff2,png,svg}'],
 
         // Lädt nur, wer die Bewertung der Aussprache einschaltet.
         globIgnores: ['**/ort-wasm*'],
-        navigateFallbackDenylist: nested.map((path) => new RegExp(`^${path}`)),
       },
     }),
   ],

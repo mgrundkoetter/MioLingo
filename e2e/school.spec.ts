@@ -37,7 +37,7 @@ test('Schulpfad: ein Thema vor der Klassenarbeit üben', async ({ page }) => {
 })
 
 for (const [path, storage, grade, topic] of [
-  ['/MioLingo/', 'miolingo', 'Klasse 8', 'trapassato prossimo'],
+  ['/MioLingo/it/', 'miolingo', 'Klasse 8', 'trapassato prossimo'],
   ['/MioLingo/fr/', 'monlingo', 'Klasse 8', 'imparfait'],
   ['/MioLingo/es/', 'milingo', 'Klasse 6', 'Ordnungszahlen'],
 ] as const) {

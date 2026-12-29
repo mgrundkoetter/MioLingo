@@ -1,11 +1,6 @@
-import { language } from '../language'
-
-const KEY = `${language.storage}.antworten`
+import { isSet, set } from './setting'
 
 /** Auswahlfragen werten erst nach „Prüfen“, bis dahin lässt sich die Antwort ändern. */
-export const isAnswerConfirmed = () => localStorage.getItem(KEY) === 'bestätigen'
+export const isAnswerConfirmed = () => isSet('antworten', 'bestätigen')
 
-export function confirmAnswers(on: boolean) {
-  if (on) localStorage.setItem(KEY, 'bestätigen')
-  else localStorage.removeItem(KEY)
-}
+export const confirmAnswers = (on: boolean) => set('antworten', on ? 'bestätigen' : 'aus')
