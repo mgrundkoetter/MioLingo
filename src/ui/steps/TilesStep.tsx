@@ -4,9 +4,9 @@ import type { Step } from '../../core/session'
 import { Player } from '../controls'
 import { WordTiles } from './WordTiles'
 
-type Props = { step: Extract<Step, { type: 'tiles' }>; checked: boolean; onCheck: (verdict: Verdict) => void }
+type Props = { step: Extract<Step, { type: 'tiles' }>; checked: boolean; action?: string; onCheck: (verdict: Verdict) => void }
 
-export function TilesStep({ step: { item, tiles, prompt }, checked, onCheck }: Props) {
+export function TilesStep({ step: { item, tiles, prompt }, checked, action = 'Prüfen', onCheck }: Props) {
   const [chosen, setChosen] = useState<number[]>([])
   const submit = () => onCheck(checkAnswer(chosen.map((i) => tiles[i]).join(' '), [item.text, ...item.alt]))
 
@@ -23,7 +23,7 @@ export function TilesStep({ step: { item, tiles, prompt }, checked, onCheck }: P
 
         {!checked && (
           <button className="btn primary bottom" disabled={!chosen.length} onClick={submit}>
-            Prüfen
+            {action}
           </button>
         )}
       </div>

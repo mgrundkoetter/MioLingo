@@ -3,7 +3,7 @@ import type { Verdict } from '../../core/answer'
 import type { Step } from '../../core/session'
 import { language } from '../../language'
 
-type Props = { step: Extract<Step, { type: 'gap' }>; checked: boolean; onCheck: (verdict: Verdict) => void }
+type Props = { step: Extract<Step, { type: 'gap' }>; checked: boolean; action?: string; onCheck: (verdict: Verdict) => void }
 
 const LETTER = /[\p{L}']/u
 
@@ -20,7 +20,7 @@ function splitAt(sentence: string, word: string): [string, string] {
   return [sentence, '']
 }
 
-export function GapStep({ step: { item, options }, checked, onCheck }: Props) {
+export function GapStep({ step: { item, options }, checked, action = 'Prüfen', onCheck }: Props) {
   const [choice, setChoice] = useState<string>()
   const answer = item.gap![0]!
   const [before, after] = splitAt(item.text, answer)
@@ -49,7 +49,7 @@ export function GapStep({ step: { item, options }, checked, onCheck }: Props) {
 
         {!checked && (
           <button className="btn primary bottom" disabled={!choice} onClick={() => onCheck(choice === answer ? 'correct' : 'wrong')}>
-            Prüfen
+            {action}
           </button>
         )}
       </div>

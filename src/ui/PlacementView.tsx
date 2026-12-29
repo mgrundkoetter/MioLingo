@@ -56,9 +56,9 @@ export function PlacementView({ units, strict, progress, onPlace, onClose }: Pro
 
       <div className="step" key={`${step.item.id}-${listening}`}>
         {step.type === 'gap' ? (
-          <GapStep step={step} checked={false} onCheck={(v) => answer(isAccepted(v, strict || undefined))} />
+          <GapStep step={step} checked={false} action="Weiter" onCheck={(v) => answer(isAccepted(v, strict || undefined))} />
         ) : (
-          <TilesStep step={step} checked={false} onCheck={(v) => answer(isAccepted(v, strict || undefined))} />
+          <TilesStep step={step} checked={false} action="Weiter" onCheck={(v) => answer(isAccepted(v, strict || undefined))} />
         )}
       </div>
 

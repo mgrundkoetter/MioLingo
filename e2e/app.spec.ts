@@ -1022,8 +1022,8 @@ test('Einstufung aus den Einstellungen überspringt Einheiten', async ({ page })
       await button(page, 'Kann gerade nicht hören').click()
       await expect(heading).toHaveText('Übersetze den Satz')
     }
-    if ((await heading.textContent()) === 'Was fehlt?') await answerGap(page)
-    else await answerTiles(page)
+    if ((await heading.textContent()) === 'Was fehlt?') await answerGap(page, 'Weiter')
+    else await answerTiles(page, 'Weiter')
     await expect(page.locator('.feedback')).toHaveCount(0)
   }
   expect(heard).toBe(1)
