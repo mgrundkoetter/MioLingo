@@ -49,7 +49,7 @@ export function solver(language: string) {
   }
 
   /** Baut den Satz und tippt auf „Prüfen“. */
-  async function answerTiles(page: Page) {
+  async function answerTiles(page: Page, submit = 'Prüfen') {
     const pool = await page.locator('.pool button').allTextContents()
     const lower = pool.map((t) => t.toLowerCase())
     const prompt = page.locator('.prompt .phrase')
@@ -61,7 +61,7 @@ export function solver(language: string) {
     for (const token of tokens(sentence.text)) {
       await page.locator('.pool button:enabled').filter({ hasText: new RegExp(`^${token}$`, 'i') }).first().click()
     }
-    await button(page, 'Prüfen').click()
+    await button(page, submit).click()
   }
 
   async function solveTiles(page: Page) {
@@ -70,10 +70,10 @@ export function solver(language: string) {
     await button(page, 'Weiter').click()
   }
 
-  async function answerGap(page: Page) {
+  async function answerGap(page: Page, submit = 'Prüfen') {
     const german = await page.locator('.prompt p').last().textContent()
     await button(page, find(page, sentencesOf, (s) => s.de === german && !!s.gap).gap![0]!).click()
-    await button(page, 'Prüfen').click()
+    await button(page, submit).click()
   }
 
   async function solveGap(page: Page) {
