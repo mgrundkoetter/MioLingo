@@ -1,5 +1,5 @@
 import { addDays } from '../src/core/dates'
-import { deleteSchema, listSchema, reportSchema, weekStart } from '../src/core/leaderboard'
+import { deleteSchema, listSchema, renameSchema, reportSchema, weekStart } from '../src/core/leaderboard'
 
 type Statement = { bind(...values: unknown[]): Statement; run(): Promise<unknown>; all<T>(): Promise<{ results: T[] }> }
 
@@ -51,12 +51,23 @@ async function list(body: unknown, device: string, { DB }: Env) {
   return Response.json(results.map((entry) => ({ ...entry, own: !!entry.own })))
 }
 
+/** Alles, was zu einem Gerät gespeichert ist */
+async function own(_: unknown, device: string, { DB }: Env) {
+  const { results } = await DB.prepare('SELECT group_code AS "group", language, week, level, name, pairs FROM results WHERE device = ?1 ORDER BY week, language, level').bind(device).all()
+  return Response.json(results)
+}
+
+async function rename(body: unknown, device: string, { DB }: Env) {
+  await DB.prepare('UPDATE results SET name = ?2 WHERE device = ?1').bind(device, renameSchema.parse(body).name).run()
+  return new Response(null, { status: 204 })
+}
+
 async function remove(_: unknown, device: string, { DB }: Env) {
   await DB.prepare('DELETE FROM results WHERE device = ?1').bind(device).run()
   return new Response(null, { status: 204 })
 }
 
-const ACTIONS: Record<string, typeof report> = { '/melden': report, '/liste': list, '/loeschen': remove }
+const ACTIONS: Record<string, typeof report> = { '/melden': report, '/liste': list, '/auskunft': own, '/umbenennen': rename, '/loeschen': remove }
 
 async function answer(request: Request, env: Env): Promise<Response> {
   const action = ACTIONS[new URL(request.url).pathname]

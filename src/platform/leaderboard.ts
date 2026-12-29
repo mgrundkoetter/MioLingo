@@ -62,6 +62,22 @@ export async function loadEntries({ device, group }: Member): Promise<Entry[]> {
   return entriesSchema.parse(await response.json())
 }
 
+/** Alles, was der Dienst zu diesem Gerät gespeichert hat */
+export async function ownEntries({ device }: Member): Promise<unknown> {
+  const response = await post('auskunft', { device })
+  if (!response.ok) throw new Error(`Rangliste: ${response.status}`)
+  return response.json()
+}
+
+export async function rename(member: Member, name: string): Promise<Member> {
+  await sending.catch(() => {})
+  const response = await post('umbenennen', { device: member.device, name })
+  if (!response.ok) throw new Error(`Rangliste: ${response.status}`)
+  const renamed = { ...member, name }
+  localStorage.setItem(MEMBER, JSON.stringify(renamed))
+  return renamed
+}
+
 /** Löscht zuerst beim Dienst. Klappt das nicht, bleibt die Teilnahme bestehen, sonst wären die Einträge nicht mehr löschbar. */
 export async function leave({ device }: Member) {
   await sending.catch(() => {})

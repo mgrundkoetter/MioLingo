@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { readFileSync } from 'node:fs'
 import { button } from './solve'
 
 const SERVICE = 'http://localhost:8787'
@@ -21,6 +22,7 @@ async function fakeService(page: Page) {
     const action = new URL(route.request().url()).pathname.slice(1)
     service.calls.push({ action, body: route.request().postDataJSON() })
     const headers = { 'Access-Control-Allow-Origin': '*' }
+    if (action === 'auskunft') return route.fulfill({ headers, json: [{ name: 'Anna', pairs: 1 }] })
     if (action !== 'liste') return route.fulfill({ status: 204, headers })
     const own = service.calls.filter((c) => c.action === 'melden').map(({ body }) => ({ name: body.name, level: body.level, pairs: body.pairs, own: true }))
     return route.fulfill({ headers, json: [{ name: 'Ben', level: 1, pairs: 40, own: false }, { name: 'Cleo', level: 3, pairs: 20, own: false }, ...own.slice(-1)] })
@@ -72,9 +74,27 @@ test('Gruppe beitreten, Ergebnis melden, verlassen', async ({ page }) => {
   await expect(page.getByText('ließen sich nicht löschen')).toBeVisible()
   service.online = true
   await button(page, 'Verlassen und meine Einträge löschen').click()
-  await expect(page.getByLabel('Spitzname')).toBeVisible()
+  await expect(button(page, 'Gruppe gründen')).toBeVisible()
   expect(service.calls.at(-1)!.action).toBe('loeschen')
   expect(await page.evaluate(() => localStorage.getItem('lingo.rangliste'))).toBeNull()
+})
+
+test('Eigene Daten sichern und Spitznamen ändern', async ({ page }) => {
+  const service = await fakeService(page)
+  await page.addInitScript(() => Object.assign(navigator, { canShare: () => false }))
+  await joinGroup(page, 'ABCD-EFGH')
+  const download = page.waitForEvent('download')
+  await button(page, 'Meine Daten sichern').click()
+  const file = await (await download).path()
+  expect(JSON.parse(readFileSync(file, 'utf8'))).toEqual({ name: 'Anna', group: 'ABCDEFGH', entries: [{ name: 'Anna', pairs: 1 }] })
+
+  await expect(button(page, 'Spitznamen ändern')).toBeDisabled()
+  await page.getByLabel('Spitzname').fill('Änni')
+  await button(page, 'Spitznamen ändern').click()
+  await expect(page.getByText('Dein Spitzname ist geändert.')).toBeVisible()
+  expect(service.calls.find((c) => c.action === 'umbenennen')!.body).toMatchObject({ name: 'Änni' })
+  await page.reload()
+  await expect(page.getByLabel('Spitzname')).toHaveValue('Änni')
 })
 
 test('Ohne Verbindung wartet das Ergebnis', async ({ page }) => {

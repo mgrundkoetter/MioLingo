@@ -38,6 +38,7 @@ export const memberSchema = z.object({ device, group: z.string().regex(GROUP), n
 export const reportSchema = z.object({ ...memberSchema.shape, ...resultSchema.shape })
 export const listSchema = z.object({ device, group: memberSchema.shape.group, language, week })
 export const deleteSchema = z.object({ device })
+export const renameSchema = z.object({ device, name: nameSchema })
 
 const entrySchema = z.object({ name: z.string(), level: z.number(), pairs: z.number(), own: z.boolean() })
 export const entriesSchema = z.array(entrySchema)

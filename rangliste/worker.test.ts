@@ -58,6 +58,22 @@ describe('Rangliste', () => {
     expect(database.prepare('SELECT name FROM results').all()).toEqual([{ name: 'Ben' }])
   })
 
+  it('gibt nur die eigenen Einträge heraus', async () => {
+    await post('/melden', result)
+    await post('/melden', { ...result, group: 'HGFEDCBA', language: 'en' })
+    await post('/melden', { ...result, device: BEN, name: 'Ben' })
+    const { device: _, ...entry } = result
+    expect(await (await post('/auskunft', { device: ANNA })).json()).toEqual([{ ...entry, group: 'HGFEDCBA', language: 'en' }, entry])
+  })
+
+  it('benennt nur die eigenen Einträge um', async () => {
+    await post('/melden', result)
+    await post('/melden', { ...result, device: BEN, name: 'Ben' })
+    expect((await post('/umbenennen', { device: ANNA, name: '<b>' })).status).toBe(400)
+    expect((await post('/umbenennen', { device: ANNA, name: 'Änni' })).status).toBe(204)
+    expect(database.prepare('SELECT name FROM results ORDER BY name').all()).toEqual([{ name: 'Ben' }, { name: 'Änni' }])
+  })
+
   it.each([
     [{ pairs: 151 }],
     [{ pairs: 0 }],

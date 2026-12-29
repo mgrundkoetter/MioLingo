@@ -4,7 +4,7 @@ import type { Day } from '../core/dates'
 import { pathOf } from '../core/path'
 import { firstOpenUnit } from '../core/session'
 import { belongsTo, emptyProgress, parseProgress, type Progress } from '../core/progress'
-import { exportProgress } from '../platform/storage'
+import { saveJson } from '../platform/storage'
 import { BackLink } from './controls'
 import { AnswerSettings } from './AnswerSettings'
 import { LanguageSettings } from './LanguageSettings'
@@ -52,7 +52,7 @@ export function SettingsView({ progress, today, onReplace, onPlacement, onPath }
     setPlace('backup')
     setPending(undefined)
     setMessage('')
-    return exportProgress(progress, `${language.storage}-${today}.json`).catch(() => setMessage('Das Backup ließ sich nicht sichern.'))
+    return saveJson(progress, `${language.storage}-${today}.json`).catch(() => setMessage('Das Backup ließ sich nicht sichern.'))
   }
 
   const notice = (at: Place) => (

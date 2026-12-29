@@ -3,9 +3,12 @@ import { units } from '../content'
 import { levelOf, MAX_NAME, nameSchema, newGroup, readGroup, showGroup, type Member } from '../core/leaderboard'
 import type { Progress } from '../core/progress'
 import { sprintWords } from '../core/sprint'
-import { contact, createCode, join, leave, membership } from '../platform/leaderboard'
+import { contact, createCode, join, leave, membership, ownEntries, rename } from '../platform/leaderboard'
+import { saveJson } from '../platform/storage'
 import { BackLink } from './controls'
 import { Ranking } from './Ranking'
+
+const NAME_RULE = 'Der Spitzname darf nur Buchstaben, Ziffern, Leerzeichen und einfache Satzzeichen enthalten.'
 
 export function LeaderboardView({ progress }: { progress: Progress }) {
   const [member, setMember] = useState(membership)
@@ -15,7 +18,7 @@ export function LeaderboardView({ progress }: { progress: Progress }) {
         <BackLink />
         <h1>Rangliste im Paare-Sprint</h1>
       </header>
-      {member ? <Group member={member} level={levelOf(sprintWords(units, progress).length)} onLeave={() => setMember(undefined)} /> : <Join onJoin={setMember} />}
+      {member ? <Group member={member} level={levelOf(sprintWords(units, progress).length)} onChange={setMember} /> : <Join onJoin={setMember} />}
       <Privacy />
     </main>
   )
@@ -30,7 +33,7 @@ function Join({ onJoin }: { onJoin: (member: Member) => void }) {
     event.preventDefault()
     const valid = nameSchema.safeParse(name)
     const group = code.trim() ? readGroup(code) : newGroup(createCode())
-    if (!valid.success) return setError('Der Spitzname darf nur Buchstaben, Ziffern, Leerzeichen und einfache Satzzeichen enthalten.')
+    if (!valid.success) return setError(NAME_RULE)
     if (!group) return setError('Der Code stimmt nicht. Er hat acht Zeichen, zum Beispiel ABCD-2345.')
     onJoin(join(valid.data, group))
   }
@@ -57,7 +60,8 @@ function Join({ onJoin }: { onJoin: (member: Member) => void }) {
   )
 }
 
-function Group({ member, level, onLeave }: { member: Member; level: number; onLeave: () => void }) {
+function Group({ member, level, onChange }: { member: Member; level: number; onChange: (member?: Member) => void }) {
+  const [name, setName] = useState(member.name)
   const [message, setMessage] = useState('')
   const code = showGroup(member.group)
 
@@ -70,8 +74,26 @@ function Group({ member, level, onLeave }: { member: Member; level: number; onLe
     )
   }
 
+  const changeName = (event: FormEvent) => {
+    event.preventDefault()
+    const valid = nameSchema.safeParse(name)
+    if (!valid.success) return setMessage(NAME_RULE)
+    void rename(member, valid.data).then(
+      (renamed) => {
+        onChange(renamed)
+        setMessage('Dein Spitzname ist geändert.')
+      },
+      () => setMessage('Der Spitzname ließ sich nicht ändern. Prüfe deine Verbindung und versuch es noch einmal.'),
+    )
+  }
+
+  const save = () =>
+    ownEntries(member)
+      .then((entries) => saveJson({ name: member.name, group: member.group, entries }, 'rangliste-meine-daten.json'))
+      .catch(() => setMessage('Deine Daten ließen sich nicht sichern. Prüfe deine Verbindung und versuch es noch einmal.'))
+
   const quit = () =>
-    leave(member).then(onLeave, () => setMessage('Deine Einträge ließen sich nicht löschen. Prüfe deine Verbindung und versuch es noch einmal.'))
+    leave(member).then(() => onChange(), () => setMessage('Deine Einträge ließen sich nicht löschen. Prüfe deine Verbindung und versuch es noch einmal.'))
 
   return (
     <>
@@ -87,6 +109,18 @@ function Group({ member, level, onLeave }: { member: Member; level: number; onLe
         </p>
         <button className="btn" onClick={() => void invite()}>
           Freunde einladen
+        </button>
+        <form className="column" lang="de" onSubmit={changeName}>
+          <label>
+            Spitzname
+            <input type="text" value={name} maxLength={MAX_NAME} autoComplete="off" required onChange={(e) => setName(e.target.value)} />
+          </label>
+          <button className="btn" disabled={name.trim() === member.name}>
+            Spitznamen ändern
+          </button>
+        </form>
+        <button className="btn" onClick={() => void save()}>
+          Meine Daten sichern
         </button>
         <button className="btn" onClick={() => void quit()}>
           Verlassen und meine Einträge löschen
@@ -105,7 +139,8 @@ const Privacy = () => (
       <p>Gespeichert werden Spitzname, Code der Gruppe, Sprache, Woche, Wortschatzklasse, dein bestes Ergebnis und die Prüfsumme einer zufälligen Kennung. Wer den Code kennt, sieht Spitznamen und Ergebnisse. Dein übriger Lernstand bleibt auf dem Gerät.</p>
       <p>Die Daten liegen bei Cloudflare in einer Datenbank in der EU. Cloudflare verarbeitet beim Aufruf auch deine IP-Adresse, dabei kann sie in die USA gelangen. Der Dienst selbst speichert sie nicht.</p>
       <p>Einträge verschwinden spätestens gut zwei Wochen nach dem Ende ihrer Woche. Mit „Verlassen und meine Einträge löschen“ widerrufst du deine Einwilligung, und alles wird sofort gelöscht. In den automatischen Sicherungen von Cloudflare bleibt es noch bis zu sieben Tage. Tu das, bevor du die App löschst, denn die Kennung liegt nur auf deinem Gerät.</p>
-      <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung und Übertragung deiner Daten und kannst dich bei einer Datenschutzbehörde beschweren.</p>
+      <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung und Übertragung deiner Daten. Am schnellsten geht das hier in der App: „Meine Daten sichern“ gibt dir alles, was gespeichert ist, als Datei. Deinen Spitznamen kannst du ändern und alle Einträge löschen.</p>
+      <p>Per E-Mail lässt sich ein Eintrag meist nicht zuordnen, denn der Dienst kennt weder deinen Namen noch deine Adresse. Du kannst dich außerdem bei einer Datenschutzbehörde beschweren.</p>
     </div>
   </details>
 )

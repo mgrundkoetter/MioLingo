@@ -27,6 +27,8 @@ Alle per `POST` mit JSON im Text. Ohne eigenen `Content-Type` spart sich der Bro
 |---|---|---|
 | `/melden` | `device`, `group`, `name`, `language`, `week`, `level`, `pairs` | 204 |
 | `/liste` | `device`, `group`, `language`, `week` | Einträge der Woche |
+| `/auskunft` | `device` | alle Einträge des Geräts |
+| `/umbenennen` | `device`, `name` | 204, alle Einträge des Geräts tragen den neuen Namen |
 | `/loeschen` | `device` | 204, alle Einträge des Geräts sind weg |
 
 ## Schutz und Grenzen
