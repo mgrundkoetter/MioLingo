@@ -24,8 +24,9 @@ export function keepStorage() {
 }
 
 /** Auf dem iPhone über das Teilen-Menü, sonst als Download. */
-export async function exportProgress(progress: Progress, name: string) {
-  const file = new File([JSON.stringify(progress)], name, { type: 'application/json' })
+/** Öffnet das Teilen-Menü, sonst lädt der Browser die Datei herunter. */
+export async function saveJson(data: unknown, name: string) {
+  const file = new File([JSON.stringify(data)], name, { type: 'application/json' })
   if (navigator.canShare?.({ files: [file] })) {
     await navigator.share({ files: [file] }).catch((error: unknown) => {
       if (!(error instanceof DOMException && error.name === 'AbortError')) throw error

@@ -12,6 +12,9 @@
     "test": "vitest run && SPRACHE=en vitest run src/content sprachen/en && SPRACHE=fr vitest run src/content sprachen/fr && SPRACHE=es vitest run src/content sprachen/es",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
+    "rangliste:dev": "npx wrangler@4 d1 migrations apply lingo-rangliste --local --config rangliste/wrangler.jsonc && npx wrangler@4 dev --config rangliste/wrangler.jsonc --port 8787 --var ORIGINS:http://localhost:5173",
+    "rangliste:anlegen": "npx wrangler@4 d1 create lingo-rangliste --jurisdiction=eu",
+    "rangliste:deploy": "npx wrangler@4 d1 migrations apply lingo-rangliste --remote --config rangliste/wrangler.jsonc && npx wrangler@4 deploy --config rangliste/wrangler.jsonc",
     "audio": "uv run tools/audio/generate.py",
     "audio:check": "uv run tools/audio/check.py"
   },

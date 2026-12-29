@@ -68,5 +68,5 @@ export default defineConfig({
     }),
   ],
   worker: { format: 'es' },
-  test: { include: ['src/**/*.test.ts', `sprachen/${code}/*.test.ts`] },
+  test: { include: ['src/**/*.test.ts', 'rangliste/*.test.ts', `sprachen/${code}/*.test.ts`] },
 })

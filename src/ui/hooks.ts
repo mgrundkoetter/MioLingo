@@ -16,18 +16,16 @@ export function useToday() {
   return today
 }
 
-export function useHash() {
-  const [hash, setHash] = useState(() => window.location.hash)
-  useEffect(() => {
-    const update = () => {
-      setHash(window.location.hash)
-      window.scrollTo(0, 0)
-    }
-    window.addEventListener('hashchange', update)
-    return () => window.removeEventListener('hashchange', update)
-  }, [])
-  return hash
+function watchHash(changed: () => void) {
+  const update = () => {
+    changed()
+    window.scrollTo(0, 0)
+  }
+  window.addEventListener('hashchange', update)
+  return () => window.removeEventListener('hashchange', update)
 }
+
+export const useHash = () => useSyncExternalStore(watchHash, () => window.location.hash)
 
 /**
  * Sucht bei jedem Öffnen nach einer neuen Version und lädt sie, sobald `idle` gilt.
