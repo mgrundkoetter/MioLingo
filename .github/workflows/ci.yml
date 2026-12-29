@@ -17,6 +17,31 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+    outputs:
+      tested: ${{ steps.plan.outputs.tested }}
+      playwright: ${{ steps.plan.outputs.playwright }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 2
+          filter: blob:none
+
+      # Bringt ein Merge genau den Stand auf main, den der Pull Request schon geprüft hat, entfallen die Browser-Tests.
+      - id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "playwright=$(node -p "require('./package-lock.json').packages['node_modules/@playwright/test'].version")" >> "$GITHUB_OUTPUT"
+          if [ "$GITHUB_EVENT_NAME" = push ] && head=$(git rev-parse --verify --quiet HEAD^2) && git diff --quiet HEAD^2 HEAD; then
+            passed=$(gh run list --workflow ci.yml --event pull_request --commit "$head" --status success --json databaseId --jq length || echo 0)
+            if [ "$passed" -gt 0 ]; then echo "tested=true" >> "$GITHUB_OUTPUT"; fi
+          fi
+
   check:
     runs-on: ubuntu-latest
     steps:
@@ -35,20 +60,28 @@ jobs:
           path: dist
 
   e2e:
+    needs: plan
+    if: needs.plan.outputs.tested != 'true'
     runs-on: ubuntu-latest
+
+    # Das Image enthält WebKit samt Systempaketen, ihr einzelner Download dauert manchmal viele Minuten.
+    container: mcr.microsoft.com/playwright:v${{ needs.plan.outputs.playwright }}-noble
+    timeout-minutes: 15
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4]
+        shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
     steps:
       - uses: actions/checkout@v7
+
+      # Im Container gehört der Ordner einem anderen Benutzer, der Build fragt git nach der Version.
+      - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
       - uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: npm
       - run: npm ci
-      - run: npx playwright install --with-deps webkit
-      - run: npm run test:e2e -- --shard=${{ matrix.shard }}/4
+      - run: npm run test:e2e -- --shard=${{ matrix.shard }}/${{ strategy.job-total }}
       - uses: actions/upload-artifact@v7
         if: failure()
         with:
@@ -56,8 +89,10 @@ jobs:
           path: test-results
 
   deploy:
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
-    needs: [check, e2e]
+    if: >-
+      !cancelled() && github.ref == 'refs/heads/main' && github.event_name == 'push' && needs.check.result == 'success'
+      && (needs.e2e.result == 'success' || needs.plan.outputs.tested == 'true')
+    needs: [plan, check, e2e]
     runs-on: ubuntu-latest
     permissions:
       pages: write
