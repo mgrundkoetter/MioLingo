@@ -4,7 +4,7 @@
 |---|---|---|---|
 | **MioLingo** | **MyLingo** | **MonLingo** | **MiLingo** |
 
-MioLingo hilft dir, jeden Tag ein bisschen Italienisch zu üben. Englisch, Französisch und Spanisch stecken in derselben App. Sie ist für das iPhone gemacht, nutzt auf dem iPad den ganzen Platz und legt den Schwerpunkt auf Hören und Sprechen. Sie ist kostenlos, ohne Anmeldung und ohne Werbung.
+MioLingo hilft dir, jeden Tag ein bisschen Italienisch, Englisch, Französisch oder Spanisch zu üben. Alle vier Sprachen stecken in einer App, und du lädst nur, was du lernen willst. Sie ist für das iPhone gemacht, nutzt auf dem iPad den ganzen Platz und legt den Schwerpunkt auf Hören und Sprechen. Sie ist kostenlos, ohne Anmeldung und ohne Werbung.
 
 <p>
   <img src="docs/start.png" width="24%" alt="Startseite mit der nächsten Lektion und dem Knopf „Sitzung starten“">
@@ -60,9 +60,19 @@ Du hast 90 Sekunden, um so viele Wortpaare wie möglich zu finden. Gespielt wird
 
 Für Platin musst du jede Sekunde ein Paar treffen, das schaffen nur die Schnellsten. Die App merkt sich deinen Rekord und zeigt dir, wie viele Paare bis zur nächsten Stufe fehlen.
 
+### Rangliste mit Freunden
+
+<p>
+  <img src="docs/rangliste.png" width="24%" alt="Rangliste der Woche mit Spitznamen, Flaggen und gefundenen Paaren">
+</p>
+
+In einer Gruppe seht ihr, wer diese Woche die meisten Paare gefunden hat, egal in welcher Sprache. Öffne unter „Paare-Sprint“ die Rangliste, gründe eine Gruppe und gib den Code weiter. Verglichen wird, wer ähnlich viele Wörter kennt. Jede Woche beginnt neu.
+
+Die Teilnahme ist freiwillig. Andere in der Gruppe sehen nur deinen Spitznamen, deine Sprache und dein Ergebnis. Du kannst deine Einträge jederzeit in der App löschen.
+
 ## Für die Schule
 
-Jede der vier Apps hat zwei Lernpfade. **Reise und Alltag** ist voreingestellt. Der **Schulpfad** folgt dem Lehrplan für Gymnasien in Sachsen.
+Jede der vier Sprachen hat zwei Lernpfade. **Reise und Alltag** ist voreingestellt. Der **Schulpfad** folgt dem Lehrplan für Gymnasien in Sachsen.
 
 | Sprache | Klassen | Lehrplan |
 |---|---|---|
@@ -119,7 +129,7 @@ Du kannst schon etwas Italienisch? Öffne eine Einheit und tippe auf „Kann ich
 
 ## Weitere Sprachen
 
-MioLingo hat drei Schwestern. Sie funktionieren genauso, haben aber eigene Figuren, eigene Bilder und einen eigenen Lernstand. Jede hat wie MioLingo 18 Einheiten in vier Stufen, jede Stufe mit Test.
+Englisch, Französisch und Spanisch funktionieren genauso, haben aber einen eigenen Namen, eigene Figuren, eigene Bilder und einen eigenen Lernstand. Jede Sprache hat wie Italienisch 18 Einheiten in vier Stufen, jede Stufe mit Test.
 
 | Stufe | Englisch | Französisch | Spanisch |
 |---|---|---|---|
@@ -158,7 +168,15 @@ MioLingo hat drei Schwestern. Sie funktionieren genauso, haben aber eigene Figur
 2. Tippe auf Teilen und dann auf „Zum Home-Bildschirm“.
 3. Starte MioLingo ab jetzt über das neue Symbol und wähle deine Sprachen.
 
-Geladen wird nur, was du auswählst. In den Einstellungen schaltest du weitere Sprachen ein oder wieder aus. Ab der zweiten wechselst du über den Globus auf der Startansicht. Der Lernstand bleibt beim Entfernen erhalten.
+<p>
+  <img src="docs/auswahl.png" width="24%" alt="Erster Start: Auswahl der Sprachen, Englisch und Italienisch sind angekreuzt">
+  <img src="docs/sprachen.png" width="24%" alt="Sprachwechsel mit den Flaggen der geladenen Sprachen">
+  <img src="docs/einstellungen.png" width="24%" alt="Einstellungen mit einem Schalter für jede Sprache">
+</p>
+
+- **Wechseln:** Ab der zweiten Sprache erscheint auf der Startseite oben ein Globus. Dort tippst du auf die Flagge. Beim nächsten Start öffnet sich die zuletzt gewählte Sprache.
+- **Hinzufügen und entfernen:** In den Einstellungen hat jede Sprache einen Schalter. Schaltest du eine aus, werden ihre Inhalte vom Gerät gelöscht. Dein Lernstand bleibt erhalten.
+- **Gemeinsame Einstellungen:** Mikrofon, Bewertung der Aussprache und das Bestätigen von Antworten gelten für alle Sprachen.
 
 Hast du bisher eine eigene App für Englisch, Französisch oder Spanisch? Sichere dort ein Backup und lade es in MioLingo in den Einstellungen derselben Sprache. Danach kannst du die einzelne App löschen.
 
