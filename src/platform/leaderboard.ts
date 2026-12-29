@@ -57,7 +57,7 @@ export function sendResults(): Promise<void> {
 
 export async function loadEntries({ device, group }: Member): Promise<Entry[]> {
   await sendResults()
-  const response = await post('liste', { device, group, language: language.code, week: weekStart(toDay(new Date())) })
+  const response = await post('liste', { device, group, week: weekStart(toDay(new Date())) })
   if (!response.ok) throw new Error(`Rangliste: ${response.status}`)
   return entriesSchema.parse(await response.json())
 }

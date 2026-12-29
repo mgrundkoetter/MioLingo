@@ -30,23 +30,23 @@ afterEach(() => vi.useRealTimers())
 
 const post = (path: string, body: unknown, origin = ORIGIN) =>
   worker.fetch(new Request(`https://dienst.example${path}`, { method: 'POST', body: typeof body === 'string' ? body : JSON.stringify(body), headers: { Origin: origin } }), env)
-const list = async (device = ANNA, part = {}) => (await post('/liste', { device, group: 'ABCDEFGH', language: 'it', week: '2026-12-28', ...part })).json()
+const list = async (device = ANNA, part = {}) => (await post('/liste', { device, group: 'ABCDEFGH', week: '2026-12-28', ...part })).json()
 
 describe('Rangliste', () => {
   it('behält je Gerät das beste Ergebnis und zeigt keine Kennung', async () => {
     expect((await post('/melden', result)).status).toBe(204)
     await post('/melden', { ...result, pairs: 30, name: 'Änni' })
-    await post('/melden', { ...result, device: BEN, name: 'Ben', pairs: 55 })
+    await post('/melden', { ...result, device: BEN, name: 'Ben', language: 'en', pairs: 55 })
     expect(await list()).toEqual([
-      { name: 'Ben', level: 1, pairs: 55, own: false },
-      { name: 'Änni', level: 1, pairs: 40, own: true },
+      { name: 'Ben', language: 'en', level: 1, pairs: 55, own: false },
+      { name: 'Änni', language: 'it', level: 1, pairs: 40, own: true },
     ])
     expect(JSON.stringify(database.prepare('SELECT * FROM results').all())).not.toContain(ANNA)
   })
 
-  it('trennt Gruppen, Sprachen, Wochen und Klassen', async () => {
+  it('trennt Gruppen und Wochen, zeigt aber alle Sprachen und Klassen', async () => {
     for (const part of [{}, { group: 'HGFEDCBA' }, { language: 'en' }, { week: '2026-12-21' }, { level: 2 }]) await post('/melden', { ...result, ...part })
-    expect(await list()).toHaveLength(2)
+    expect(await list()).toHaveLength(3)
     expect(await list(ANNA, { group: 'HGFEDCBA' })).toHaveLength(1)
   })
 

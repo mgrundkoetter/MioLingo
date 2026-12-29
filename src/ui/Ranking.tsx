@@ -1,8 +1,20 @@
 import { useEffect, useState } from 'react'
+import { apps } from '../apps'
 import { CLASSES, ranked, type Entry, type Member } from '../core/leaderboard'
 import { loadEntries } from '../platform/leaderboard'
 
-/** Liste dieser Woche, die eigene Klasse zuerst. */
+function Flag({ code }: { code: string }) {
+  const app = apps.find((a) => a.code === code)
+  return (
+    app && (
+      <span role="img" aria-label={app.language}>
+        {app.flag}
+      </span>
+    )
+  )
+}
+
+/** Liste dieser Woche in allen Sprachen, die eigene Klasse zuerst. */
 export function Ranking({ member, level }: { member: Member; level: number }) {
   const [entries, setEntries] = useState<Entry[]>()
   const [failed, setFailed] = useState(false)
@@ -48,7 +60,7 @@ export function Ranking({ member, level }: { member: Member; level: number }) {
                 <span>{e.rank}.</span>
                 <span>
                   {e.name}
-                  {e.own && ' (du)'}
+                  {e.own && ' (du)'} <Flag code={e.language} />
                 </span>
                 <span>{e.pairs}</span>
               </li>
