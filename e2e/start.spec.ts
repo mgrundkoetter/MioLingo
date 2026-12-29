@@ -105,8 +105,8 @@ test('Eine geladene Sprache öffnet auch, wenn der Browser nicht antwortet', asy
   await expect(page).toHaveTitle('MyLingo', LOADING)
 
   await registerHangs(page, 'fr')
-  await page.reload()
   await page.goto('/MioLingo/en/#/einstellungen')
+  await page.reload()
   await page.getByRole('link', { name: 'Französisch' }).click()
   await expect(page).toHaveTitle('MonLingo')
 })
