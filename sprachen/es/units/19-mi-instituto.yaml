@@ -1,0 +1,360 @@
+id: mi-instituto
+title: "In der Schule"
+subtitle: "Fragen stellen, den Stundenplan verstehen und um Hilfe bitten"
+stage: 2
+schoolOnly: true
+picture:
+  es: "Salamanca y el puente romano"
+  de: "Salamanca mit der römischen Brücke"
+  about: "In Salamanca steht die älteste noch bestehende Universität Spaniens, gegründet 1218. An ihrer Fassade sitzt ein kleiner Frosch aus Stein. Wer ihn ohne Hilfe findet, so heißt es, besteht alle Prüfungen."
+lessons:
+  - rule:
+      id: fragewoerter
+      title: "Wer, wann, wie viele: quién, cuándo, cuánto"
+      text:
+        - "Fragewörter tragen immer einen Akzent: *qué* (was), *quién* (wer), *dónde* (wo), *cuándo* (wann), *cómo* (wie). Gleich danach kommt das Verb."
+        - "*Cuánto* (wie viel) passt sich dem Wort dahinter an: *¿Cuánto tiempo?*, *¿Cuántos alumnos?*, *¿Cuántas sillas?*"
+      examples:
+        - { es: "¿Quién es tu profesora?", de: "Wer ist deine Lehrerin?" }
+        - { es: "¿Cuántas horas tienes hoy?", de: "Wie viele Stunden hast du heute?" }
+        - { es: "¿Cuándo es la clase?", de: "Wann ist der Unterricht?" }
+      note: "Fragst du nach mehreren Personen, heißt es *quiénes*: *¿Quiénes son?*"
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Einmal steht „cuántos“, einmal „cuántas“. Woran liegt das?"
+      options:
+        - "Am Wort dahinter, männlich oder weiblich"
+        - "An der Person, die fragt"
+        - "An der Zahl in der Antwort"
+    words:
+      - { id: el-instituto, es: "el instituto", de: "die weiterführende Schule" }
+      - { id: la-clase, es: "la clase", de: "die Klasse, der Unterricht" }
+      - { id: el-alumno, es: "el alumno", de: "der Schüler" }
+      - { id: la-profesora, es: "la profesora", de: "die Lehrerin" }
+      - { id: el-recreo, es: "el recreo", de: "die große Pause" }
+    sentences:
+      - { id: s01, es: "¿Cuántos alumnos hay en tu clase?", de: "Wie viele Schüler sind in deiner Klasse?", alt: [ "¿Cuántos alumnos sois en tu clase?" ], gap: [ "Cuántos", "Cuántas", "Cuánto" ], why: "*Alumnos* ist männlich und Mehrzahl, also *cuántos*.", rule: fragewoerter }
+      - { id: s02, es: "¿Cuántas profesoras hay en el instituto?", de: "Wie viele Lehrerinnen gibt es an der Schule?", gap: [ "Cuántas", "Cuántos", "Cuánta" ], why: "*Profesoras* ist weiblich und Mehrzahl, also *cuántas*.", rule: fragewoerter }
+      - { id: s03, es: "¿Quién es la profesora de inglés?", de: "Wer ist die Englischlehrerin?", gap: [ "Quién", "Cuándo", "Quiénes" ], why: "Du fragst nach einer Person, also *quién*.", rule: fragewoerter }
+      - { id: s04, es: "¿Cuándo es el recreo?", de: "Wann ist die große Pause?", alt: [ "¿A qué hora es el recreo?" ], gap: [ "Cuándo", "Quién", "Cuánto" ], why: "Du fragst nach der Zeit, also *cuándo*.", rule: fragewoerter }
+      - { id: s05, es: "Mi instituto es grande y bonito.", de: "Meine Schule ist groß und schön.", alt: [ "Mi instituto es bonito y grande." ] }
+      - { id: s06, es: "El recreo es a las once.", de: "Die große Pause ist um elf.", alt: [ "A las once es el recreo." ] }
+  - rule:
+      id: ordnungszahlen
+      title: "Erster, zweiter, dritter: primero, segundo, tercero"
+      text:
+        - "Ordnungszahlen stehen vor dem Wort und passen sich an: *el segundo día*, *la segunda hora*."
+        - "Vor einem männlichen Wort verlieren *primero* und *tercero* ihr -o: *el primer día*, *el tercer día*."
+      examples:
+        - { es: "la primera clase", de: "die erste Stunde" }
+        - { es: "el primer amigo", de: "der erste Freund" }
+        - { es: "la tercera calle a la derecha", de: "die dritte Straße rechts" }
+      note: "Weiter geht es mit *cuarto*, *quinto*, *sexto*, *séptimo*, *octavo*, *noveno* und *décimo*. Ab elf nimmt man meist einfache Zahlen."
+    discover:
+      sentences: [ s08, s09 ]
+      q: "„Erster“ heißt eigentlich „primero“, „dritter“ heißt „tercero“. Was passiert vor „día“ und „piso“?"
+      options:
+        - "Das -o am Ende fällt weg."
+        - "Es kommt ein -s dazu."
+        - "Aus -o wird -a."
+    words:
+      - { id: segundo, es: "segundo", de: "zweiter" }
+      - { id: tercero, es: "tercero", de: "dritter" }
+      - { id: la-asignatura, es: "la asignatura", de: "das Schulfach" }
+      - { id: las-matematicas, es: "las matemáticas", de: "Mathe" }
+      - { id: el-pasillo, es: "el pasillo", de: "der Flur" }
+    sentences:
+      - { id: s07, es: "A primera hora tengo matemáticas.", de: "In der ersten Stunde habe ich Mathe.", alt: [ "Tengo matemáticas a primera hora." ], gap: [ "primera", "primer", "primero" ], why: "*Hora* ist weiblich, also *primera*.", rule: ordnungszahlen }
+      - { id: s08, es: "Hoy es el primer día de clase.", de: "Heute ist der erste Schultag.", gap: [ "primer", "primero", "primera" ], why: "Vor einem männlichen Wort wird *primero* zu *primer*.", rule: ordnungszahlen }
+      - { id: s09, es: "La clase está en el tercer piso.", de: "Der Klassenraum ist im dritten Stock.", gap: [ "tercer", "tercero", "tercera" ], why: "Vor einem männlichen Wort wird *tercero* zu *tercer*.", rule: ordnungszahlen }
+      - { id: s10, es: "Es la segunda puerta a la derecha.", de: "Es ist die zweite Tür rechts.", gap: [ "segunda", "segundo", "segundos" ], why: "*Puerta* ist weiblich, also *segunda*.", rule: ordnungszahlen }
+      - { id: s11, es: "Las matemáticas son una asignatura difícil.", de: "Mathe ist ein schwieriges Fach." }
+      - { id: s12, es: "Hay muchos alumnos en el pasillo.", de: "Auf dem Flur sind viele Schüler.", alt: [ "En el pasillo hay muchos alumnos." ] }
+  - rule:
+      id: yo-formen
+      title: "Ich mache, ich gehe raus: hago, salgo, pongo"
+      text:
+        - "Einige Verben haben nur bei „ich“ eine besondere Form mit g: *hacer* wird *hago*, *poner* wird *pongo*, *salir* wird *salgo*, *traer* wird *traigo*."
+        - "Alle anderen Formen sind regelmäßig: *haces*, *pones*, *sales*, *traes*."
+      examples:
+        - { es: "Hago un café.", de: "Ich mache einen Kaffee." }
+        - { es: "Salgo con mis amigos.", de: "Ich gehe mit meinen Freunden aus." }
+        - { es: "¿Dónde pones los platos?", de: "Wohin stellst du die Teller?" }
+      note: "Kurz und ohne g sind *sé* (ich weiß), *doy* (ich gebe) und *veo* (ich sehe)."
+    discover:
+      sentences: [ s13, s15 ]
+      q: "Einmal heißt es „hago“, einmal „haces“. Wo taucht das g auf?"
+      options:
+        - "Nur bei „ich“"
+        - "Nur bei „du“"
+        - "In beiden Formen"
+    words:
+      - { id: los-deberes, es: "los deberes", de: "die Hausaufgaben" }
+      - { id: el-cuaderno, es: "el cuaderno", de: "das Heft" }
+      - { id: el-estuche, es: "el estuche", de: "das Federmäppchen" }
+      - { id: el-lapiz, es: "el lápiz", de: "der Bleistift" }
+      - { id: la-pizarra, es: "la pizarra", de: "die Tafel" }
+    sentences:
+      - { id: s13, es: "Hago los deberes en la cocina.", de: "Ich mache die Hausaufgaben in der Küche.", alt: [ "En la cocina hago los deberes." ], gap: [ "Hago", "Haces", "Hace" ], why: "„Ich mache“ heißt *hago*.", rule: yo-formen }
+      - { id: s14, es: "Pongo el estuche en la mesa.", de: "Ich lege das Federmäppchen auf den Tisch.", alt: [ "Pongo el estuche sobre la mesa." ], gap: [ "Pongo", "Pone", "Pones" ], why: "„Ich lege“ heißt *pongo*.", rule: yo-formen }
+      - { id: s15, es: "¿Qué haces por la tarde?", de: "Was machst du am Nachmittag?", alt: [ "¿Por la tarde qué haces?" ], gap: [ "haces", "hago", "hacéis" ], why: "Das g gibt es nur bei „ich“, „du“ heißt *haces*.", rule: yo-formen }
+      - { id: s16, es: "Salgo de casa a las siete y media.", de: "Ich gehe um halb acht aus dem Haus.", alt: [ "A las siete y media salgo de casa." ], gap: [ "Salgo", "Sale", "Sales" ], why: "„Ich gehe hinaus“ heißt *salgo*.", rule: yo-formen }
+      - { id: s17, es: "El lápiz está en el cuaderno.", de: "Der Bleistift liegt im Heft." }
+      - { id: s18, es: "La profesora escribe en la pizarra.", de: "Die Lehrerin schreibt an die Tafel." }
+  - rule:
+      id: otro
+      title: "Noch ein, ein anderer: otro"
+      text:
+        - "*Otro* heißt „noch ein“ und auch „ein anderer“. Davor steht nie *un*: *otro libro*, „noch ein Buch“."
+        - "Es passt sich an: *otra silla*, *otros alumnos*, *otras clases*. Mit *el* heißt es „der andere“: *el otro libro*."
+      examples:
+        - { es: "Quiero otro vaso de agua.", de: "Ich möchte noch ein Glas Wasser." }
+        - { es: "Tengo otra pregunta.", de: "Ich habe noch eine Frage." }
+        - { es: "¿Dónde están los otros?", de: "Wo sind die anderen?" }
+      note: "Fürs Klassenzimmer merkst du dir *otra vez*, „noch einmal“."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Im Deutschen steht „ein anderes“ und „noch einen“. Welches Wort fehlt im Spanischen vor „otro“ und „otra“?"
+      options:
+        - "Das Wort für „ein“"
+        - "Das Wort für „ich“"
+        - "Das Wort für „nicht“"
+    words:
+      - { id: el-libro, es: "el libro", de: "das Buch" }
+      - { id: la-goma, es: "la goma", de: "der Radiergummi" }
+      - { id: la-regla, es: "la regla", de: "das Lineal" }
+      - { id: el-ejercicio, es: "el ejercicio", de: "die Übung" }
+      - { id: la-palabra, es: "la palabra", de: "das Wort" }
+    sentences:
+      - { id: s19, es: "Necesito otro libro.", de: "Ich brauche ein anderes Buch.", gap: [ "otro", "otra", "otros" ], why: "*Libro* ist männlich, also *otro*.", rule: otro }
+      - { id: s20, es: "¿Tienes otra goma?", de: "Hast du noch einen Radiergummi?", alt: [ "¿Tienes una goma más?" ], gap: [ "otra", "otro", "otras" ], why: "*Goma* ist weiblich, also *otra*.", rule: otro }
+      - { id: s21, es: "Los otros ejercicios son fáciles.", de: "Die anderen Übungen sind einfach.", gap: [ "otros", "otro", "otras" ], why: "*Ejercicios* ist männlich und Mehrzahl, also *otros*.", rule: otro }
+      - { id: s22, es: "Otra vez, por favor.", de: "Noch einmal, bitte.", alt: [ "Por favor, otra vez.", "Una vez más, por favor." ], gap: [ "Otra", "Otro", "Una" ], why: "„Noch einmal“ heißt *otra vez*.", rule: otro }
+      - { id: s23, es: "¿Cómo se escribe la palabra?", de: "Wie schreibt man das Wort?" }
+      - { id: s24, es: "La regla está en mi estuche.", de: "Das Lineal ist in meinem Federmäppchen.", alt: [ "Mi regla está en el estuche." ] }
+  - rule:
+      id: e-wird-i
+      title: "Aus e wird i: pido, repito"
+      text:
+        - "Manche Verben auf -ir machen aus dem e ein i: *pedir* (bitten um, bestellen) wird *pido*, *repetir* (wiederholen) wird *repito*."
+        - "Bei „wir“ und „ihr“ bleibt das e stehen: *pedimos*, *pedís*."
+      examples:
+        - { es: "Pido un café.", de: "Ich bestelle einen Kaffee." }
+        - { es: "¿Repites la palabra?", de: "Wiederholst du das Wort?" }
+        - { es: "Pedimos la cuenta.", de: "Wir bitten um die Rechnung." }
+      note: "Genauso gehen *servir* (*sirve*) und *seguir* (*sigue*). Bei *seguir* schreibt man „ich folge“ ohne u: *sigo*."
+    discover:
+      sentences: [ s25, s27 ]
+      q: "Beide Sätze haben das Verb „pedir“. Wo wird aus dem e ein i?"
+      options:
+        - "Bei „ich“, aber nicht bei „wir“"
+        - "Bei „wir“, aber nicht bei „ich“"
+        - "In beiden Sätzen"
+    words:
+      - { id: servir, es: "servir", de: "nützen, servieren" }
+      - { id: la-pregunta, es: "la pregunta", de: "die Frage" }
+      - { id: la-respuesta, es: "la respuesta", de: "die Antwort" }
+      - { id: el-permiso, es: "el permiso", de: "die Erlaubnis" }
+      - { id: el-diccionario, es: "el diccionario", de: "das Wörterbuch" }
+    sentences:
+      - { id: s25, es: "Pido permiso para salir.", de: "Ich bitte um Erlaubnis hinauszugehen.", gap: [ "Pido", "Pide", "Pedimos" ], why: "„Ich bitte um“ heißt *pido*.", rule: e-wird-i }
+      - { id: s26, es: "La profesora repite la pregunta.", de: "Die Lehrerin wiederholt die Frage.", gap: [ "repite", "repito", "repetimos" ], why: "Zu „sie“ gehört *repite*, mit i in der Mitte.", rule: e-wird-i }
+      - { id: s27, es: "Pedimos otro diccionario.", de: "Wir bitten um ein anderes Wörterbuch.", gap: [ "Pedimos", "Pido", "Piden" ], why: "Bei „wir“ bleibt das e: *pedimos*.", rule: e-wird-i }
+      - { id: s28, es: "¿Para qué sirve la regla?", de: "Wozu dient das Lineal?", gap: [ "sirve", "servimos", "sirven" ], why: "Es ist ein Lineal, also *sirve*.", rule: e-wird-i }
+      - { id: s29, es: "La respuesta es fácil.", de: "Die Antwort ist einfach.", alt: [ "Es fácil la respuesta." ] }
+      - { id: s30, es: "¿Puedo hacer una pregunta?", de: "Darf ich eine Frage stellen?" }
+
+dialog:
+  title: "Der erste Schultag"
+  setting: "Lucía macht ein Praktikum an einer Schule in Salamanca. Heute ist dein erster Tag dort, und sie hilft dir."
+  partner: lucia
+  turns:
+    - es: "¡Hola! Hoy es tu primer día, ¿no?"
+      de: "Hallo! Heute ist dein erster Tag, oder?"
+    - options:
+        - "Sí. ¿Dónde está mi clase?"
+        - "Sí. ¿Quién está mi clase?"
+        - "Sí. ¿Cuándo está mi clase?"
+      de: "Ja. Wo ist mein Klassenraum?"
+      why: "Du fragst nach dem Ort, also *dónde*."
+    - es: "En el segundo piso, la tercera puerta a la izquierda."
+      de: "Im zweiten Stock, die dritte Tür links."
+    - options:
+        - "¿Cuántos alumnos hay?"
+        - "¿Cuántas alumnos hay?"
+        - "¿Cuánto alumnos hay?"
+      de: "Wie viele Schüler gibt es?"
+      why: "*Alumnos* ist männlich und Mehrzahl, also *cuántos*."
+    - es: "Veintiséis. A primera hora tenéis matemáticas."
+      de: "Sechsundzwanzig. In der ersten Stunde habt ihr Mathe."
+    - options:
+        - "¡Uf! ¿Y qué hago sin libro?"
+        - "¡Uf! ¿Y qué hace sin libro?"
+        - "¡Uf! ¿Y qué salgo sin libro?"
+      de: "Uff! Und was mache ich ohne Buch?"
+      why: "„Ich mache“ heißt *hago*."
+    - es: "Pides uno en la biblioteca. Está al lado de la cafetería."
+      de: "Du fragst in der Bibliothek nach einem. Sie ist neben der Cafeteria."
+    - options:
+        - "También necesito otro cuaderno."
+        - "También necesito un otro cuaderno."
+        - "También necesito otra cuaderno."
+      de: "Ich brauche auch noch ein Heft."
+      why: "Vor *otro* steht kein *un*, und *cuaderno* ist männlich."
+    - es: "Toma, tengo dos. ¿Qué asignatura te gusta?"
+      de: "Nimm, ich habe zwei. Welches Fach magst du?"
+    - options:
+        - "Me gusta mucho el recreo."
+        - "Me gustan mucho el recreo."
+        - "Me gusto mucho el recreo."
+      de: "Ich mag die große Pause sehr."
+      why: "Es ist eine Sache, also *gusta*."
+    - es: "¡Muy bien! Pero el recreo es a las once."
+      de: "Sehr gut! Aber die Pause ist erst um elf."
+
+story:
+  title: "Los deberes y el perro"
+  lines:
+    - { es: "Hoy Lucía da clase en el instituto.", de: "Heute unterrichtet Lucía an der Schule." }
+    - { es: "Buenos días. ¿Quién tiene los deberes?", de: "Guten Morgen. Wer hat die Hausaufgaben?", voice: lucia }
+    - { es: "Todos los alumnos ponen el cuaderno en la mesa.", de: "Alle Schüler legen das Heft auf den Tisch." }
+    - { es: "Pablo, en la segunda mesa, no tiene cuaderno.", de: "Pablo am zweiten Tisch hat kein Heft." }
+    - { es: "Profe, hay un perro en el pasillo. ¡Come cuadernos!", de: "Frau Lehrerin, auf dem Flur ist ein Hund. Er frisst Hefte!", voice: mateo }
+    - { es: "¡Qué respuesta, Pablo! ¿Y de quién es el perro?", de: "Was für eine Antwort, Pablo! Und wem gehört der Hund?", voice: lucia }
+    - { es: "No sé, pero ahora pide otro.", de: "Ich weiß nicht, aber jetzt will er noch eins.", voice: mateo }
+    - { es: "Lucía abre la puerta y ve a Churro, ¡su perro!", de: "Lucía öffnet die Tür und sieht Churro, ihren Hund!" }
+  questions:
+    - q: "Wer hat heute kein Heft?"
+      options:
+        - "Pablo"
+        - "Lucía"
+        - "Alle Schüler"
+    - q: "Was macht der Hund auf dem Flur?"
+      options:
+        - "Er frisst Hefte."
+        - "Er schläft."
+        - "Er sucht die Cafeteria."
+    - q: "Wem gehört der Hund?"
+      options:
+        - "Lucía"
+        - "Pablo"
+        - "Dem Schulleiter"
+
+listening:
+  title: "Durchsage am Morgen"
+  setting: "Du sitzt im Klassenraum, da kommt eine Durchsage."
+  lines:
+    - { es: "Buenos días a todos los alumnos.", de: "Guten Morgen an alle Schüler.", voice: carmen }
+    - { es: "Hoy la clase de inglés es en el segundo piso.", de: "Heute ist der Englischunterricht im zweiten Stock.", voice: carmen }
+    - { es: "El profesor de matemáticas está enfermo.", de: "Der Mathelehrer ist krank.", voice: carmen }
+    - { es: "Los alumnos de primero salen a las doce.", de: "Die Schüler aus dem ersten Jahr haben um zwölf Schluss.", voice: carmen }
+    - { es: "En el recreo hay tortilla en la cafetería.", de: "In der Pause gibt es in der Cafeteria Kartoffelomelett.", voice: carmen }
+    - { es: "Tengo aquí un estuche muy grande. ¿De quién es?", de: "Ich habe hier ein sehr großes Federmäppchen. Wem gehört es?", voice: carmen }
+    - { es: "Y mañana, por favor, a las ocho y no a las nueve.", de: "Und morgen bitte um acht und nicht um neun.", voice: carmen }
+  gist:
+    q: "Worum geht es in der Durchsage?"
+    options:
+      - "Um Neuigkeiten für den Schultag"
+      - "Um einen Schulausflug"
+      - "Um eine Prüfung"
+  details:
+    - q: "Wer ist krank?"
+      options:
+        - "Der Mathelehrer"
+        - "Die Englischlehrerin"
+        - "Der Koch der Cafeteria"
+    - q: "Wann haben die Schüler aus dem ersten Jahr Schluss?"
+      options:
+        - "Um zwölf"
+        - "Um acht"
+        - "Um neun"
+    - q: "Was wurde gefunden?"
+      options:
+        - "Ein Federmäppchen"
+        - "Ein Handy"
+        - "Ein Heft"
+  points:
+    - "Der Englischunterricht ist heute im zweiten Stock."
+    - "Der Mathelehrer ist krank."
+    - "Die Schüler aus dem ersten Jahr gehen um zwölf."
+    - "In der Pause gibt es Kartoffelomelett."
+    - "Jemand hat ein großes Federmäppchen verloren."
+
+reading:
+  title: "La pregunta del director"
+  words:
+    - { id: el-aula, es: "el aula", de: "der Klassenraum" }
+    - { id: la-tiza, es: "la tiza", de: "die Kreide" }
+    - { id: la-arana, es: "la araña", de: "die Spinne" }
+    - { id: la-pata, es: "la pata", de: "das Bein (Tier), die Pfote" }
+    - { id: la-fila, es: "la fila", de: "die Reihe" }
+    - { id: el-pupitre, es: "el pupitre", de: "das Schulpult" }
+    - { id: negro, es: "negro", de: "schwarz" }
+    - { id: el-miedo, es: "el miedo", de: "die Angst" }
+    - { id: el-director, es: "el director", de: "der Schulleiter" }
+    - { id: la-nota, es: "la nota", de: "die Note" }
+  lines:
+    - { es: "El aula de Pablo está en el tercer piso.", de: "Pablos Klassenraum ist im dritten Stock." }
+    - { es: "Hoy el director escribe con tiza: ¿Cuántas patas tiene una araña?", de: "Heute schreibt der Schulleiter mit Kreide: Wie viele Beine hat eine Spinne?" }
+    - { es: "En la primera fila, Pablo no sabe la respuesta.", de: "In der ersten Reihe weiß Pablo die Antwort nicht." }
+    - { es: "Pero en su pupitre hay una araña negra.", de: "Aber auf seinem Pult sitzt eine schwarze Spinne." }
+    - { es: "Pablo tiene mucho miedo, pero cuenta las patas.", de: "Pablo hat große Angst, aber er zählt die Beine." }
+    - { es: "¡Ocho! ¡Son ocho!", de: "Acht! Es sind acht!", voice: mateo }
+    - { es: "El director escribe una nota muy buena: un diez.", de: "Der Schulleiter schreibt eine sehr gute Note auf, eine Zehn." }
+    - { es: "Ahora la araña vive en el estuche de Pablo.", de: "Jetzt wohnt die Spinne in Pablos Federmäppchen." }
+  questions:
+    - q: "Was will der Schulleiter wissen?"
+      options:
+        - "Wie viele Beine eine Spinne hat"
+        - "Wo die Spinne wohnt"
+        - "Wer die Kreide hat"
+    - q: "Wie findet Pablo die Antwort?"
+      options:
+        - "Er zählt die Beine der Spinne auf seinem Pult."
+        - "Er fragt Lucía."
+        - "Er schaut ins Buch."
+    - q: "Welche Note bekommt Pablo?"
+      options:
+        - "Eine Zehn"
+        - "Eine Acht"
+        - "Eine Drei"
+
+literal:
+  dialog:
+    - "Hallo! Heute ist dein erster Tag, nicht?"
+    - "Ja. Wo ist meine Klasse?"
+    - "In dem zweiten Stock, die dritte Tür zu der Linken."
+    - "Wie-viele Schüler es-gibt?"
+    - "Sechsundzwanzig. Zu erster Stunde ihr-habt Mathe."
+    - "Uff! Und was ich-mache ohne Buch?"
+    - "Du-bittest-um eins in der Bibliothek. Sie-ist an-der Seite von der Cafeteria."
+    - "Auch ich-brauche anderes Heft."
+    - "Nimm, ich-habe zwei. Welches Fach dir gefällt?"
+    - "Mir gefällt viel die Pause."
+    - "Sehr gut! Aber die Pause ist um die elf."
+  story:
+    - "Heute Lucía gibt Unterricht in der Schule."
+    - "Gute Tage. Wer hat die Hausaufgaben?"
+    - "Alle die Schüler legen das Heft auf den Tisch."
+    - "Pablo, an dem zweiten Tisch, nicht hat Heft."
+    - "Lehrerin, es-gibt einen Hund in dem Flur. Er-frisst Hefte!"
+    - "Welche Antwort, Pablo! Und von wem ist der Hund?"
+    - "Nicht ich-weiß, aber jetzt er-bittet-um anderes."
+    - "Lucía öffnet die Tür und sieht zu Churro, ihrem Hund!"
+  listening:
+    - "Gute Tage an alle die Schüler."
+    - "Heute der Unterricht von Englisch ist in dem zweiten Stock."
+    - "Der Lehrer von Mathe ist krank."
+    - "Die Schüler von erstem gehen-hinaus um die zwölf."
+    - "In der Pause es-gibt Kartoffelomelett in der Cafeteria."
+    - "Ich-habe hier ein Federmäppchen sehr groß. Von wem es-ist?"
+    - "Und morgen, durch Gefallen, um die acht und nicht um die neun."
+  reading:
+    - "Der Klassenraum von Pablo ist in dem dritten Stock."
+    - "Heute der Schulleiter schreibt mit Kreide: Wie-viele Beine hat eine Spinne?"
+    - "In der ersten Reihe, Pablo nicht weiß die Antwort."
+    - "Aber auf seinem Pult es-gibt eine Spinne schwarz."
+    - "Pablo hat viel Angst, aber er-zählt die Beine."
+    - "Acht! Sie-sind acht!"
+    - "Der Schulleiter schreibt eine Note sehr gut: eine Zehn."
+    - "Jetzt die Spinne wohnt in dem Federmäppchen von Pablo."

@@ -1,0 +1,145 @@
+# Der Schulpfad folgt den Themen und der Grammatik des Lehrplans. Er nutzt vorhandene Einheiten
+# und ergänzt eigene für das, was dort fehlt. Diese stehen nicht im Reisepfad.
+title: Schule, Klasse 6 bis 10
+source:
+  title: Lehrplan Gymnasium Sachsen, Spanisch
+  url: https://www.schulportal.sachsen.de/lplandb/
+note: Die Klassen gelten für Spanisch als zweite Fremdsprache ab Klasse 6.
+# Unter diesen Namen kennt man die Themen aus dem Unterricht. `lessons` nennt Lektionen oder ganze Einheiten.
+grades:
+  - title: Klasse 6
+    units: [ hola, de-tapas, la-familia, en-mexico, mi-instituto ]
+    grammar:
+      - { id: presente, title: "presente: -ar, -er, -ir", lessons: [ hola/2, de-tapas/4 ] }
+      - { id: verbos-irregulares, title: "unregelmäßige Verben: hago, salgo", lessons: [ mi-instituto/3, hola/4, la-familia/4 ] }
+      - { id: verbos-e-i, title: "Verben mit e > i: pedir, repetir", lessons: [ mi-instituto/5 ] }
+      - { id: ser-estar-hay, title: "ser, estar und hay", lessons: [ hola/1, la-familia/3, de-tapas/5, en-mexico/1 ] }
+      - { id: articulos, title: "Artikel, Plural, al und del", lessons: [ hola/3, de-tapas/1, en-mexico/1, la-familia/4 ] }
+      - { id: adjetivos, title: "Adjektive angleichen", lessons: [ la-familia/2 ] }
+      - { id: posesivos, title: "Possessivbegleiter: mi, tu, su", lessons: [ la-familia/1 ] }
+      - { id: negacion, title: "Verneinung mit no", lessons: [ hola/5 ] }
+      - { id: interrogativos, title: "Fragewörter: quién, cuánto, cuál", lessons: [ mi-instituto/1, la-fiesta/5 ] }
+      - { id: numeros, title: "Uhrzeit und Ordnungszahlen", lessons: [ la-familia/5, mi-instituto/2 ] }
+      - { id: otro-unos, title: "otro und unos", lessons: [ mi-instituto/4, de-tapas/1 ] }
+      - { id: gustar, title: "gustar", lessons: [ de-tapas/3 ] }
+      - { id: modales, title: "querer, poder, tener que, hay que", lessons: [ de-tapas/2, en-mexico/2, en-mexico/3 ] }
+      - { id: ir-a, title: "ir a + Infinitiv (Zukunft)", lessons: [ la-familia/4 ] }
+      - { id: preposiciones, title: "Präpositionen, por und para", lessons: [ en-mexico/1, en-mexico/5 ] }
+    themes:
+      - { id: presentarse, title: "Sich vorstellen", lessons: [ hola ] }
+      - { id: familia, title: "Familie", lessons: [ la-familia ] }
+      - { id: instituto, title: "Schule und Stundenplan", lessons: [ mi-instituto ] }
+      - { id: restaurante, title: "Im Restaurant bestellen", lessons: [ de-tapas ] }
+      - { id: camino, title: "Wegbeschreibung und Verkehrsmittel", lessons: [ en-mexico ] }
+
+  - title: Klasse 7
+    units: [ el-mercado, el-fin-de-semana, ayer, la-cocina, el-tiempo, un-dia-normal ]
+    grammar:
+      - { id: demostrativos, title: "este, ese, aquel", lessons: [ el-mercado/1, el-fin-de-semana/5 ] }
+      - { id: aqui-ahi-alli, title: "aquí, ahí, allí", lessons: [ el-fin-de-semana/5 ] }
+      - { id: objeto-directo, title: "Objektpronomen: lo, la, los, las", lessons: [ el-mercado/2 ] }
+      - { id: objeto-indirecto, title: "Objektpronomen: le, les, a mí", lessons: [ la-cocina/4, el-fin-de-semana/2 ] }
+      - { id: a-personal, title: "a vor Personen", lessons: [ el-fin-de-semana/1 ] }
+      - { id: comparacion, title: "Vergleiche: más, menos, tan", lessons: [ el-mercado/3 ] }
+      - { id: muy-mucho, title: "muy, mucho, poco", lessons: [ el-mercado/4 ] }
+      - { id: reflexivos, title: "reflexive Verben", lessons: [ el-mercado/5 ] }
+      - { id: diptongo, title: "Verben mit o > ue und e > ie", lessons: [ un-dia-normal/1 ] }
+      - { id: imperativo, title: "imperativo: tú und vosotros", lessons: [ en-mexico/4, el-fin-de-semana/3, la-salud/2 ] }
+      - { id: me-gustaria, title: "me gustaría + Infinitiv", lessons: [ la-fiesta/1 ] }
+      - { id: adverbios, title: "Adverbien auf -mente", lessons: [ el-fin-de-semana/4 ] }
+      - { id: gerundio, title: "estar + gerundio", lessons: [ el-tiempo/2 ] }
+      - { id: doble-negacion, title: "nada, nunca, nadie, tampoco", lessons: [ ayer/4, el-fin-de-semana/2 ] }
+      - { id: indefinido, title: "pretérito indefinido", lessons: [ ayer/1, ayer/2, ayer/3, el-viaje/1 ] }
+      - { id: perfecto, title: "pretérito perfecto", lessons: [ la-cocina/1, la-cocina/2, la-cocina/3 ] }
+      - { id: datum, title: "Datum, Monate, Jahreszeiten", lessons: [ el-tiempo/3, el-tiempo/4 ] }
+      - { id: temporales, title: "Zeitangaben: hace, antes de", lessons: [ ayer/5, un-dia-normal/2, un-dia-normal/3 ] }
+      - { id: frases-subordinadas, title: "Nebensätze: porque, si, cuando", lessons: [ el-trabajo/2, el-trabajo/3, planes/4, historias/3 ] }
+    themes:
+      - { id: compras, title: "Einkaufen und Kleidung", lessons: [ el-mercado ] }
+      - { id: amigos, title: "Freunde, Hobbys, Wochenende", lessons: [ el-fin-de-semana, el-trabajo/5, la-fiesta/4 ] }
+      - { id: mascotas, title: "Haustiere", lessons: [ el-fin-de-semana/1 ] }
+      - { id: vivienda, title: "Wohnung und Tagesablauf", lessons: [ un-dia-normal ] }
+      - { id: comida, title: "Essen und Kochen", lessons: [ la-cocina ] }
+      - { id: tiempo, title: "Wetter und Jahreszeiten", lessons: [ el-tiempo ] }
+      - { id: excursion, title: "Von einem Ausflug erzählen", lessons: [ ayer ] }
+
+  - title: Klasse 8
+    units: [ el-trabajo, la-salud, el-viaje, andalucia ]
+    grammar:
+      - { id: indefinido-perfecto, title: "indefinido oder perfecto", lessons: [ el-viaje/2 ] }
+      - { id: indefinido-irregular, title: "indefinido: unregelmäßige Verben", lessons: [ el-viaje/1, ayer/3 ] }
+      - { id: superlativo, title: "Superlativ und -ísimo", lessons: [ el-viaje/3, el-viaje/4 ] }
+      - { id: comparar-adverbios, title: "Adverbien steigern, tanto como", lessons: [ andalucia/4, la-salud/4 ] }
+      - { id: numeros-altos, title: "große Zahlen, Jahrhunderte", lessons: [ andalucia/1, andalucia/2 ] }
+      - { id: pasiva-refleja, title: "pasiva refleja mit se", lessons: [ andalucia/3, la-cocina/5 ] }
+      - { id: lo-neutro, title: "lo + Adjektiv", lessons: [ andalucia/5 ] }
+      - { id: dos-pronombres, title: "zwei Pronomen: me lo, se lo", lessons: [ el-trabajo/4 ] }
+      - { id: imperativo-pronombres, title: "imperativo mit Pronomen", lessons: [ la-salud/2, la-salud/3 ] }
+      - { id: acabar-de, title: "acabar de, volver a", lessons: [ el-tiempo/5, un-dia-normal/5 ] }
+      - { id: desde-hace, title: "desde, desde hace, hasta", lessons: [ la-salud/5, el-tiempo/4 ] }
+      - { id: saber-conocer, title: "saber, conocer, poder", lessons: [ el-trabajo/1 ] }
+      - { id: alguno-ninguno, title: "alguno, ninguno, alguien, algo", lessons: [ el-viaje/5 ] }
+      - { id: doler, title: "doler", lessons: [ la-salud/1 ] }
+      - { id: bueno-bien, title: "bueno oder bien", lessons: [ la-salud/4 ] }
+    themes:
+      - { id: clima, title: "Klima und Dürre", lessons: [ andalucia/4, el-tiempo/1 ] }
+      - { id: salud, title: "Gesundheit und Arztbesuch", lessons: [ la-salud ] }
+      - { id: viajar, title: "Reisen", lessons: [ el-viaje ] }
+      - { id: citas, title: "Arbeit, Termine, Verabredungen", lessons: [ el-trabajo ] }
+      - { id: comunidad, title: "Eine Region: Andalusien", lessons: [ andalucia ] }
+      - { id: historia, title: "Drei Kulturen, Reconquista, 1492", lessons: [ andalucia/2, andalucia/3 ] }
+
+  - title: Klasse 9
+    units: [ recuerdos, historias, planes, la-fiesta, el-intercambio, opiniones ]
+    grammar:
+      - { id: imperfecto, title: "pretérito imperfecto", lessons: [ recuerdos ] }
+      - { id: imperfecto-indefinido, title: "imperfecto oder indefinido", lessons: [ historias/1, historias/2, historias/3 ] }
+      - { id: futuro, title: "futuro simple", lessons: [ planes/1, planes/2 ] }
+      - { id: condicional, title: "condicional", lessons: [ la-fiesta/1, la-fiesta/2, la-fiesta/3 ] }
+      - { id: si-real, title: "reale Bedingungssätze mit si", lessons: [ planes/4 ] }
+      - { id: subjuntivo, title: "presente de subjuntivo", lessons: [ opiniones/2, opiniones/3, opiniones/4, opiniones/5, deseos/1 ] }
+      - { id: perifrasis, title: "seguir, llevar, ir + gerundio", lessons: [ el-intercambio/1 ] }
+      - { id: infinitivo, title: "al, sin, antes de + Infinitiv", lessons: [ el-intercambio/2, un-dia-normal/2 ] }
+      - { id: participio, title: "Partizip als Adjektiv", lessons: [ el-intercambio/5 ] }
+      - { id: estilo-indirecto, title: "indirekte Rede im Präsens", lessons: [ el-intercambio/3 ] }
+      - { id: relativos, title: "Relativsätze mit Präposition", lessons: [ el-intercambio/4, el-trabajo/2 ] }
+      - { id: opinion, title: "creo que, no creo que", lessons: [ opiniones/1, opiniones/4 ] }
+      - { id: conectores, title: "Verknüpfungen: por eso, entonces", lessons: [ historias/5, el-trabajo/3 ] }
+    themes:
+      - { id: infancia, title: "Kindheit und früher", lessons: [ recuerdos ] }
+      - { id: narrar, title: "Geschichten erzählen", lessons: [ historias ] }
+      - { id: metas, title: "Pläne und Ziele", lessons: [ planes ] }
+      - { id: fiestas-invitaciones, title: "Einladungen und Feiern", lessons: [ la-fiesta ] }
+      - { id: intercambio, title: "Austausch, Sprachen in Spanien", lessons: [ el-intercambio ] }
+      - { id: deporte, title: "Sport", lessons: [ el-intercambio/1, el-intercambio/4, el-intercambio/5 ] }
+      - { id: opinar, title: "Meinung sagen, Umwelt schützen", lessons: [ opiniones ] }
+
+  - title: Klasse 10
+    units: [ deseos, mi-futuro, las-redes, raices ]
+    grammar:
+      - { id: imperativo-negativo, title: "imperativo negativo", lessons: [ deseos/4 ] }
+      - { id: subjuntivo-deseos, title: "subjuntivo: Wunsch und Zweifel", lessons: [ deseos/1, deseos/2, opiniones/4, raices/2 ] }
+      - { id: subjuntivo-conjunciones, title: "cuando, para que, hasta que", lessons: [ deseos/3, deseos/5, raices/4 ] }
+      - { id: imperfecto-subjuntivo, title: "imperfecto de subjuntivo", lessons: [ mi-futuro/1, mi-futuro/2, mi-futuro/3 ] }
+      - { id: si-irreal, title: "irreale Bedingung: si tuviera", lessons: [ mi-futuro/2 ] }
+      - { id: como-si, title: "como si", lessons: [ mi-futuro/3 ] }
+      - { id: futuro-suposicion, title: "Futur für Vermutungen", lessons: [ mi-futuro/5 ] }
+      - { id: concesivas, title: "Konzessivsätze: aunque", lessons: [ las-redes/1, el-trabajo/3 ] }
+      - { id: consecutivas, title: "Folge: tan … que, así que", lessons: [ las-redes/2, el-trabajo/3 ] }
+      - { id: voz-pasiva, title: "Passiv mit ser", lessons: [ las-redes/3 ] }
+      - { id: estilo-indirecto-pasado, title: "indirekte Rede: Vergangenheit", lessons: [ las-redes/4 ] }
+      - { id: argumentar, title: "sin embargo, por lo tanto, además", lessons: [ las-redes/5 ] }
+      - { id: pluscuamperfecto, title: "pluscuamperfecto", lessons: [ historias/4 ] }
+      - { id: posesivos-tonicos, title: "Possessivpronomen: el mío, la tuya", lessons: [ un-dia-normal/4 ] }
+      - { id: relativo-subjuntivo, title: "Relativsätze mit subjuntivo", lessons: [ raices/1 ] }
+      - { id: perfecto-subjuntivo, title: "perfecto de subjuntivo", lessons: [ raices/2 ] }
+      - { id: lo-que, title: "lo que, el que", lessons: [ raices/3 ] }
+      - { id: segmentacion, title: "Hervorhebung durch Wortstellung", lessons: [ raices/5 ] }
+    themes:
+      - { id: suenos, title: "Wünsche, Glück und Sorgen", lessons: [ deseos ] }
+      - { id: conflictos, title: "Konflikte und Ratschläge", lessons: [ la-fiesta/3, opiniones/1 ] }
+      - { id: profesion, title: "Beruf und Zukunft", lessons: [ mi-futuro ] }
+      - { id: solicitud, title: "Bewerbung und förmlicher Brief", lessons: [ mi-futuro/4, mi-futuro/5 ] }
+      - { id: medios, title: "Medien, Werbung, soziale Netzwerke", lessons: [ las-redes ] }
+      - { id: tradiciones, title: "Feste und Traditionen", lessons: [ raices/1, raices/5 ] }
+      - { id: hispanoamerica, title: "Hispanoamerika: Kolumbien", lessons: [ raices/2, raices/3, raices/4 ] }

@@ -1,0 +1,374 @@
+id: la-francophonie
+title: "Französisch in der Welt"
+subtitle: "Ein Überseedépartement kennenlernen und über Klischees und Zweifel reden"
+stage: 4
+schoolOnly: true
+picture:
+  fr: "Le piton de la Fournaise"
+  de: "Der Vulkan auf La Réunion"
+  about: "Der Piton de la Fournaise ist gut 2600 Meter hoch und einer der aktivsten Vulkane der Welt. La Réunion liegt östlich von Madagaskar im Indischen Ozean. Die Insel ist ein französisches Überseedépartement, dort zahlt man mit Euro."
+lessons:
+  - rule:
+      id: relativ-praeposition
+      title: "Mit dem, auf der: avec qui, sur lequel"
+      text:
+        - "Steht vor „dem“ oder „der“ noch ein Wort wie „mit“ oder „für“, nimmst du bei Menschen *qui*: *l'ami avec qui je voyage*."
+        - "Bei Dingen steht *lequel*, *laquelle*, *lesquels* oder *lesquelles*: *le sac dans lequel j'ai mis la carte*."
+      examples:
+        - { fr: "les gens chez qui nous dormons", de: "die Leute, bei denen wir schlafen" }
+        - { fr: "la table sur laquelle il écrit", de: "der Tisch, auf dem er schreibt" }
+        - { fr: "les villes par lesquelles nous passons", de: "die Städte, durch die wir fahren" }
+      note: "Mit *à* wird daraus *auquel*, *auxquels* und *auxquelles*, nur *à laquelle* bleibt: *le film auquel je pense*."
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Warum steht einmal „qui“ und einmal „lequel“?"
+      options:
+        - "Einmal geht es um einen Menschen, einmal um ein Ding."
+        - "Einmal ist es schon vorbei, einmal nicht."
+        - "Einmal fährt man, einmal geht man."
+    words:
+      - { id: une-raison, fr: "une raison", de: "ein Grund" }
+      - { id: la-culture, fr: "la culture", de: "die Kultur" }
+      - { id: le-volcan, fr: "le volcan", de: "der Vulkan" }
+      - { id: le-randonneur, fr: "le randonneur", de: "der Wanderer" }
+      - { id: le-sentier, fr: "le sentier", de: "der Pfad" }
+    sentences:
+      - { id: s01, fr: "C'est l'amie avec qui je voyage.", de: "Das ist die Freundin, mit der ich reise.", alt: [ "C'est l'amie avec laquelle je voyage." ], gap: [ "qui", "que", "quoi" ], why: "Die Freundin ist ein Mensch, also *avec qui*.", rule: relativ-praeposition }
+      - { id: s02, fr: "Voici le bateau avec lequel nous voyageons.", de: "Hier ist das Schiff, mit dem wir reisen.", alt: [ "Voilà le bateau avec lequel nous voyageons.", "C'est le bateau avec lequel nous voyageons.", "Voici le bateau avec lequel on voyage." ], gap: [ "lequel", "que", "laquelle" ], why: "*Bateau* ist ein Ding und männlich, also *lequel*.", rule: relativ-praeposition }
+      - { id: s03, fr: "C'est la raison pour laquelle je suis là.", de: "Das ist der Grund, aus dem ich da bin.", gap: [ "laquelle", "lequel", "que" ], why: "*Raison* ist weiblich, also *laquelle*.", rule: relativ-praeposition }
+      - { id: s04, fr: "Le sentier sur lequel nous marchons est étroit.", de: "Der Pfad, auf dem wir gehen, ist schmal.", alt: [ "Le sentier où nous marchons est étroit.", "Le sentier sur lequel on marche est étroit." ], gap: [ "lequel", "que", "laquelle" ], why: "*Sentier* ist ein Ding und männlich, also *lequel*.", rule: relativ-praeposition }
+      - { id: s05, fr: "Ce volcan est encore dangereux.", de: "Dieser Vulkan ist noch gefährlich.", alt: [ "Ce volcan est toujours dangereux." ] }
+      - { id: s06, fr: "Les randonneurs s'intéressent à la culture de l'île.", de: "Die Wanderer interessieren sich für die Kultur der Insel." }
+  - rule:
+      id: subjonctif-gefuehle
+      title: "Ich zweifle, dass …: je doute que"
+      text:
+        - "Nach Gefühlen steht der *subjonctif*: *Je suis content que tu sois là.* Auch *j'ai peur que* und *ça m'étonne que* gehören dazu."
+        - "Zweifel brauchen ihn ebenso: *Je doute que …*, *Je ne pense pas que …*. Bist du dir sicher, bleibt alles normal: *Je pense qu'il est là.*"
+      examples:
+        - { fr: "Elle a peur que nous soyons en retard.", de: "Sie hat Angst, dass wir zu spät kommen." }
+        - { fr: "Je ne crois pas que ce soit vrai.", de: "Ich glaube nicht, dass das stimmt." }
+        - { fr: "Nous sommes tristes qu'il parte.", de: "Wir sind traurig, dass er geht." }
+      note: "Fühlt und tut es dieselbe Person, nimmst du *de* und die Grundform: *Je suis content d'être ici.*"
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Was passiert mit „est“, wenn man etwas nicht glaubt?"
+      options:
+        - "Es wird zu „soit“."
+        - "Es fällt weg."
+        - "Es bleibt gleich."
+    words:
+      - { id: douter, fr: "douter", de: "zweifeln" }
+      - { id: etonner, fr: "étonner", de: "erstaunen" }
+      - { id: fier, fr: "fier", de: "stolz" }
+      - { id: decu, fr: "déçu", de: "enttäuscht" }
+      - { id: le-prejuge, fr: "le préjugé", de: "das Vorurteil" }
+    sentences:
+      - { id: s07, fr: "Je pense qu'il est là.", de: "Ich denke, dass er da ist.", alt: [ "Je crois qu'il est là." ] }
+      - { id: s08, fr: "Je ne pense pas qu'il soit là.", de: "Ich denke nicht, dass er da ist.", alt: [ "Je ne crois pas qu'il soit là.", "Je pense pas qu'il soit là." ], gap: [ "soit", "sois", "être" ], why: "Nach *je ne pense pas que* steht der *subjonctif*, bei *il* also *soit*.", rule: subjonctif-gefuehle }
+      - { id: s09, fr: "Elle est fière que tu fasses ce voyage.", de: "Sie ist stolz, dass du diese Reise machst.", gap: [ "fasses", "fais", "feras" ], why: "Nach einem Gefühl steht der *subjonctif*.", rule: subjonctif-gefuehle }
+      - { id: s10, fr: "Je doute que ce préjugé soit vrai.", de: "Ich bezweifle, dass dieses Vorurteil stimmt.", gap: [ "soit", "est", "sera" ], why: "Nach *je doute que* steht der *subjonctif*.", rule: subjonctif-gefuehle }
+      - { id: s11, fr: "Ça m'étonne que vous ayez froid.", de: "Es wundert mich, dass euch kalt ist.", alt: [ "Cela m'étonne que vous ayez froid." ], gap: [ "ayez", "avez", "aurez" ], why: "Nach *ça m'étonne que* steht der *subjonctif*.", rule: subjonctif-gefuehle }
+      - { id: s12, fr: "Nous sommes déçus par le film.", de: "Wir sind vom Film enttäuscht.", alt: [ "Nous sommes déçues par le film.", "On est déçus par le film." ] }
+  - rule:
+      id: brueche-prozent
+      title: "Hälfte, Drittel, Prozent"
+      text:
+        - "Für kleine Teile gibt es eigene Wörter: *la moitié* (die Hälfte), *un tiers* (ein Drittel), *un quart* (ein Viertel). Ab dem Fünftel hilft *-ième*: *un cinquième*."
+        - "Danach steht *de*: *la moitié de la classe*. Auch bei Prozent ist das so: *vingt pour cent des habitants*."
+      examples:
+        - { fr: "deux tiers de l'île", de: "zwei Drittel der Insel" }
+        - { fr: "trois quarts des élèves", de: "drei Viertel der Schüler" }
+        - { fr: "dix pour cent des jeunes", de: "zehn Prozent der Jugendlichen" }
+      note: "Steht dahinter eine Mehrzahl, nimmt man meist auch das Verb in der Mehrzahl: *La moitié des élèves parlent anglais.*"
+    discover:
+      sentences: [ s14 ]
+      q: "„Drei“ heißt „trois“. Wie heißt der dritte Teil von etwas?"
+      options:
+        - "„Un tiers“"
+        - "„Un troisième“"
+        - "„Un trois“"
+    words:
+      - { id: la-moitie, fr: "la moitié", de: "die Hälfte" }
+      - { id: un-tiers, fr: "un tiers", de: "ein Drittel" }
+      - { id: un-quart, fr: "un quart", de: "ein Viertel" }
+      - { id: la-population, fr: "la population", de: "die Bevölkerung" }
+      - { id: pour-cent, fr: "pour cent", de: "Prozent" }
+    sentences:
+      - { id: s13, fr: "La moitié de la classe vient en bus.", de: "Die Hälfte der Klasse kommt mit dem Bus.", gap: [ "moitié", "demie", "quart" ], why: "„Die Hälfte“ heißt *la moitié*.", rule: brueche-prozent }
+      - { id: s14, fr: "Un tiers des élèves apprennent le français.", de: "Ein Drittel der Schüler lernt Französisch.", alt: [ "Un tiers des élèves apprend le français." ], gap: [ "tiers", "trois", "troisième" ], why: "„Ein Drittel“ heißt *un tiers*.", rule: brueche-prozent }
+      - { id: s15, fr: "Trois quarts du fromage ont disparu.", de: "Drei Viertel des Käses sind verschwunden.", alt: [ "Les trois quarts du fromage ont disparu." ], gap: [ "quarts", "quart", "quatre" ], why: "Es sind drei Viertel, also mit -s.", rule: brueche-prozent }
+      - { id: s16, fr: "Vingt pour cent des touristes viennent d'Allemagne.", de: "Zwanzig Prozent der Touristen kommen aus Deutschland.", gap: [ "cent", "cents", "mille" ], why: "Prozent heißt immer *pour cent*, ohne -s.", rule: brueche-prozent }
+      - { id: s17, fr: "La population de l'île est très jeune.", de: "Die Bevölkerung der Insel ist sehr jung." }
+      - { id: s18, fr: "Il me faut un quart d'heure.", de: "Ich brauche eine Viertelstunde.", alt: [ "J'ai besoin d'un quart d'heure." ] }
+  - rule:
+      id: bien-que
+      title: "Obwohl und bis: bien que, jusqu'à ce que"
+      text:
+        - "*Bien que* heißt „obwohl“, *jusqu'à ce que* heißt „bis“. Nach beiden steht der *subjonctif*, genau wie nach *pour que*."
+        - "*Bien qu'il pleuve, nous sortons.* Obwohl es regnet, gehen wir raus. *Attends jusqu'à ce que je vienne.* Warte, bis ich komme."
+      examples:
+        - { fr: "Bien qu'il soit tard, elle travaille.", de: "Obwohl es spät ist, arbeitet sie." }
+        - { fr: "Reste ici jusqu'à ce que le bus arrive.", de: "Bleib hier, bis der Bus kommt." }
+        - { fr: "Bien que nous ayons une carte, nous sommes perdus.", de: "Obwohl wir eine Karte haben, haben wir uns verlaufen." }
+      note: "Vor einem Ding oder einer Zeit reicht *malgré* (trotz) und *jusqu'à* (bis): *malgré la pluie*, *jusqu'à midi*."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Wie passen die beiden Teile zusammen?"
+      options:
+        - "Sie sind ein Gegensatz: Trotzdem ist es so."
+        - "Der erste ist der Grund für den zweiten."
+        - "Der erste passiert nach dem zweiten."
+    words:
+      - { id: le-territoire, fr: "le territoire", de: "das Gebiet" }
+      - { id: le-climat, fr: "le climat", de: "das Klima" }
+      - { id: un-accent, fr: "un accent", de: "ein Akzent" }
+      - { id: une-origine, fr: "une origine", de: "eine Herkunft" }
+      - { id: tropical, fr: "tropical", de: "tropisch" }
+    sentences:
+      - { id: s19, fr: "Bien que l'île soit petite, elle a un grand volcan.", de: "Obwohl die Insel klein ist, hat sie einen großen Vulkan.", alt: [ "L'île a un grand volcan bien qu'elle soit petite." ], gap: [ "soit", "est", "sera" ], why: "Nach *bien que* steht der *subjonctif*.", rule: bien-que }
+      - { id: s20, fr: "Bien qu'il pleuve, nous partons.", de: "Obwohl es regnet, gehen wir los.", alt: [ "Nous partons bien qu'il pleuve.", "Bien qu'il pleuve, on part.", "On part bien qu'il pleuve." ], gap: [ "pleuve", "pleut", "pleuvra" ], why: "Nach *bien que* steht der *subjonctif*.", rule: bien-que }
+      - { id: s21, fr: "Attends jusqu'à ce que je revienne.", de: "Warte, bis ich wiederkomme.", gap: [ "revienne", "reviens", "reviendrai" ], why: "Nach *jusqu'à ce que* steht der *subjonctif*.", rule: bien-que }
+      - { id: s22, fr: "Ici, le climat est tropical.", de: "Hier ist das Klima tropisch.", alt: [ "Le climat est tropical ici." ] }
+      - { id: s23, fr: "Bien que j'aie un accent, tout le monde me comprend.", de: "Obwohl ich einen Akzent habe, verstehen mich alle.", alt: [ "Tout le monde me comprend bien que j'aie un accent." ], gap: [ "j'aie", "j'ai", "j'aurai" ], why: "Nach *bien que* steht der *subjonctif*.", rule: bien-que }
+      - { id: s24, fr: "Nos voisins sont d'origine italienne.", de: "Unsere Nachbarn sind italienischer Herkunft." }
+  - rule:
+      id: menschen-sprachen
+      title: "Ein Franzose spricht Französisch"
+      text:
+        - "Menschen schreibst du groß, Sprachen und Eigenschaften klein: *un Français*, *le français*, *un film français*."
+        - "Viele Namen haben eine weibliche Form: *un Québécois, une Québécoise*. Andere bleiben gleich: *un Belge, une Belge*."
+      examples:
+        - { fr: "C'est une Allemande.", de: "Das ist eine Deutsche." }
+        - { fr: "Elle parle allemand.", de: "Sie spricht Deutsch." }
+        - { fr: "J'aime la cuisine belge.", de: "Ich mag die belgische Küche." }
+      note: "Ohne *un* oder *une* gilt es nach *être* als Eigenschaft und bleibt klein: *Il est belge.*"
+    discover:
+      sentences: [ s25 ]
+      q: "Einmal steht „Français“, einmal „français“. Was ist der Unterschied?"
+      options:
+        - "Groß sind die Menschen, klein ist die Sprache."
+        - "Groß ist die Sprache, klein sind die Menschen."
+        - "Es gibt keinen, beides ist die Sprache."
+    words:
+      - { id: le-francais, fr: "le Français", de: "der Franzose" }
+      - { id: le-belge, fr: "le Belge", de: "der Belgier" }
+      - { id: le-quebecois, fr: "le Québécois", de: "der Mann aus Québec" }
+      - { id: le-creole, fr: "le créole", de: "das Kreolische" }
+      - { id: francophone, fr: "francophone", de: "französischsprachig" }
+    sentences:
+      - { id: s25, fr: "Les Français parlent français.", de: "Die Franzosen sprechen Französisch." }
+      - { id: s26, fr: "Ce Belge parle trois langues.", de: "Dieser Belgier spricht drei Sprachen.", gap: [ "Belge", "belge", "Belgique" ], why: "Es ist ein Mensch, also groß: *Belge*.", rule: menschen-sprachen }
+      - { id: s27, fr: "Une Québécoise nous a guidés.", de: "Eine Frau aus Québec hat uns geführt.", alt: [ "Une Québécoise nous a guidées." ], gap: [ "Québécoise", "québécoise", "Québécois" ], why: "Es ist ein Mensch und weiblich: *une Québécoise*.", rule: menschen-sprachen }
+      - { id: s28, fr: "Le Sénégal est un pays francophone.", de: "Der Senegal ist ein französischsprachiges Land." }
+      - { id: s29, fr: "À La Réunion, on parle aussi créole.", de: "Auf La Réunion spricht man auch Kreolisch.", alt: [ "On parle aussi créole à La Réunion." ], gap: [ "créole", "Créole", "Créoles" ], why: "Es ist eine Sprache, also klein.", rule: menschen-sprachen }
+      - { id: s30, fr: "Il est suisse, mais il habite à Dakar.", de: "Er ist Schweizer, lebt aber in Dakar." }
+
+dialog:
+  title: "Vor dem Vulkan"
+  setting: "Du bist mit Léa und Papi Henri auf La Réunion. Es ist noch dunkel, und ihr wollt zum Vulkan."
+  partner: lea
+  turns:
+    - fr: "Voilà le sentier qui monte au volcan. Ça va ?"
+      de: "Hier ist der Pfad, der zum Vulkan hinaufführt. Alles klar?"
+    - options:
+        - "Oui, bien qu'il soit cinq heures du matin !"
+        - "Oui, bien qu'il est cinq heures du matin !"
+        - "Oui, bien qu'il sera cinq heures du matin !"
+      de: "Ja, obwohl es fünf Uhr morgens ist!"
+      why: "Nach *bien que* steht der *subjonctif*."
+    - fr: "Le monsieur avec qui j'ai parlé est né ici. Il nous guide."
+      de: "Der Herr, mit dem ich gesprochen habe, ist hier geboren. Er führt uns."
+    - options:
+        - "Super ! Il parle aussi créole ?"
+        - "Super ! Il parle aussi volcan ?"
+        - "Super ! Il parlent aussi créole ?"
+      de: "Super! Spricht er auch Kreolisch?"
+      why: "*Créole* ist eine Sprache, und bei *il* endet das Verb auf -e."
+    - fr: "Oui, et français, bien sûr. La moitié de sa famille vit à Paris."
+      de: "Ja, und natürlich Französisch. Die Hälfte seiner Familie lebt in Paris."
+    - options:
+        - "J'ai peur que le volcan fasse du bruit !"
+        - "J'ai peur que le volcan fait du bruit !"
+        - "J'ai peur que le volcan faire du bruit !"
+      de: "Ich habe Angst, dass der Vulkan Lärm macht!"
+      why: "Nach *j'ai peur que* steht der *subjonctif*."
+    - fr: "Ce n'est pas le volcan, c'est Papi. Il ronfle encore dans la voiture."
+      de: "Das ist nicht der Vulkan, das ist Papi. Er schnarcht noch im Auto."
+    - options:
+        - "Je doute qu'il soit prêt avant midi."
+        - "Je doute qu'il est prêt avant midi."
+        - "Je doute qu'il être prêt avant midi."
+      de: "Ich bezweifle, dass er vor zwölf fertig ist."
+      why: "Nach *je doute que* steht der *subjonctif*."
+    - fr: "Alors on part sans lui. Tu as le sac dans lequel j'ai mis l'eau ?"
+      de: "Dann gehen wir ohne ihn los. Hast du die Tasche, in die ich das Wasser getan habe?"
+    - options:
+        - "Non, c'est le sac sur lequel Papi dort !"
+        - "Non, c'est le sac sur laquelle Papi dort !"
+        - "Non, c'est le sac sur que Papi dort !"
+      de: "Nein, das ist die Tasche, auf der Papi schläft!"
+      why: "*Sac* ist ein Ding und männlich, also *lequel*."
+    - fr: "Bon. Attendons jusqu'à ce qu'il ait faim. Ça ira vite !"
+      de: "Gut. Warten wir, bis er Hunger hat. Das geht schnell!"
+
+story:
+  title: "À quelle heure, le dîner ?"
+  lines:
+    - { fr: "À La Réunion, Malik rencontre une Québécoise et un Belge.", de: "Auf La Réunion lernt Malik eine Frau aus Québec und einen Belgier kennen." }
+    - { fr: "On mange ensemble demain ? Je vous invite à dîner !", de: "Essen wir morgen zusammen? Ich lade euch zum „dîner“ ein!", voice: laurent }
+    - { fr: "Super ! J'apporterai le dessert.", de: "Super! Ich bringe den Nachtisch mit.", voice: malik }
+    - { fr: "Le lendemain, il arrive à huit heures du soir, avec un énorme gâteau.", de: "Am nächsten Tag kommt er um acht Uhr abends mit einem riesigen Kuchen." }
+    - { fr: "La table est vide, et la moitié de l'hôtel dort déjà.", de: "Der Tisch ist leer, und das halbe Hotel schläft schon." }
+    - { fr: "Malik ! Chez nous, on dîne à midi. Nous t'avons attendu jusqu'à trois heures !", de: "Malik! Bei uns ist das „dîner“ mittags. Wir haben bis drei Uhr auf dich gewartet!", voice: laurent }
+    - { fr: "En Belgique aussi. Le soir, nous soupons.", de: "In Belgien auch. Abends heißt es bei uns „souper“.", voice: henri }
+    - { fr: "Je suis content que le mot « gâteau » soit le même partout !", de: "Ich bin froh, dass das Wort „gâteau“ überall gleich ist!", voice: malik }
+  questions:
+    - q: "Wann kommt Malik zum Essen?"
+      options:
+        - "Um acht Uhr abends"
+        - "Mittags"
+        - "Um drei Uhr nachmittags"
+    - q: "Was war das Missverständnis?"
+      options:
+        - "„Dîner“ heißt in Québec und Belgien das Mittagessen."
+        - "Malik hat das falsche Hotel gesucht."
+        - "Malik hat den Tag verwechselt."
+    - q: "Was bringt Malik mit?"
+      options:
+        - "Einen riesigen Kuchen"
+        - "Eine Flasche Saft"
+        - "Blumen"
+
+listening:
+  title: "Eine Insel, weit weg"
+  setting: "Ein Podcast stellt Orte vor, an denen man Französisch spricht."
+  lines:
+    - { fr: "La Réunion est une île française à l'est de Madagascar.", de: "La Réunion ist eine französische Insel östlich von Madagaskar.", voice: laurent }
+    - { fr: "Bien qu'elle soit à neuf mille kilomètres de Paris, on y paie en euros.", de: "Obwohl sie neuntausend Kilometer von Paris entfernt ist, zahlt man dort mit Euro.", voice: laurent }
+    - { fr: "Autrefois, des esclaves y travaillaient dans les champs de canne à sucre.", de: "Früher mussten dort versklavte Menschen auf den Zuckerrohrfeldern arbeiten.", voice: laurent }
+    - { fr: "L'esclavage a été aboli en mille huit cent quarante-huit.", de: "Die Sklaverei wurde 1848 abgeschafft.", voice: laurent }
+    - { fr: "Les habitants ont des origines très différentes, et ils en sont fiers.", de: "Die Einwohner sind ganz unterschiedlicher Herkunft, und darauf sind sie stolz.", voice: laurent }
+    - { fr: "Plus de quarante pour cent de l'île sont protégés.", de: "Mehr als vierzig Prozent der Insel stehen unter Schutz.", voice: laurent }
+    - { fr: "Le volcan, lui, attire des touristes du monde entier.", de: "Der Vulkan zieht Touristen aus der ganzen Welt an.", voice: laurent }
+  gist:
+    q: "Was erfährst du über La Réunion?"
+    options:
+      - "Etwas über Geschichte, Menschen und Natur"
+      - "Wie man dort ein Hotel findet"
+      - "Wie das Wetter morgen wird"
+  details:
+    - q: "Womit zahlt man dort?"
+      options:
+        - "Mit Euro"
+        - "Mit Dollar"
+        - "Mit eigenem Geld"
+    - q: "Was geschah 1848?"
+      options:
+        - "Die Sklaverei wurde abgeschafft."
+        - "Der Vulkan brach aus."
+        - "Die Insel wurde französisch."
+    - q: "Wie viel von der Insel ist geschützt?"
+      options:
+        - "Mehr als vierzig Prozent"
+        - "Vier Prozent"
+        - "Die ganze Insel"
+  points:
+    - "La Réunion liegt östlich von Madagaskar und gehört zu Frankreich."
+    - "Früher mussten versklavte Menschen auf den Zuckerrohrfeldern arbeiten."
+    - "1848 wurde die Sklaverei abgeschafft."
+    - "Die Einwohner haben ganz unterschiedliche Wurzeln."
+    - "Über vierzig Prozent der Insel sind geschützt."
+
+reading:
+  title: "Le petit-déjeuner de Papi"
+  words:
+    - { id: la-lave, fr: "la lave", de: "die Lava" }
+    - { id: le-cratere, fr: "le cratère", de: "der Krater" }
+    - { id: une-eruption, fr: "une éruption", de: "ein Vulkanausbruch" }
+    - { id: la-cendre, fr: "la cendre", de: "die Asche" }
+    - { id: actif, fr: "actif", de: "aktiv" }
+    - { id: la-vanille, fr: "la vanille", de: "die Vanille" }
+    - { id: la-canne-a-sucre, fr: "la canne à sucre", de: "das Zuckerrohr" }
+    - { id: le-parfum, fr: "le parfum", de: "der Duft" }
+    - { id: la-randonnee, fr: "la randonnée", de: "die Wanderung" }
+    - { id: la-poele, fr: "la poêle", de: "die Pfanne" }
+  lines:
+    - { fr: "Avant le lever du soleil, Léa et Papi commencent leur randonnée.", de: "Vor Sonnenaufgang beginnen Léa und Papi ihre Wanderung." }
+    - { fr: "En bas, ils ont vu des champs de canne à sucre et senti le parfum de la vanille.", de: "Unten haben sie Zuckerrohrfelder gesehen und den Duft der Vanille gerochen." }
+    - { fr: "En haut, il n'y a que de la cendre et de la lave noire.", de: "Oben gibt es nur Asche und schwarze Lava." }
+    - { fr: "Ce volcan est très actif, et les éruptions sont fréquentes.", de: "Dieser Vulkan ist sehr aktiv, und es gibt häufig Ausbrüche." }
+    - { fr: "Devant le cratère, Papi sort une poêle et deux œufs de son sac.", de: "Vor dem Krater holt Papi eine Pfanne und zwei Eier aus seiner Tasche." }
+    - { fr: "Je vais faire mon petit-déjeuner sur la lave !", de: "Ich mache mir mein Frühstück auf der Lava!", voice: henri }
+    - { fr: "Bien que le volcan soit actif, cette lave est froide depuis des années.", de: "Obwohl der Vulkan aktiv ist, ist diese Lava seit Jahren kalt.", voice: lea }
+    - { fr: "Alors attendons jusqu'à ce que le soleil fasse son travail !", de: "Dann warten wir, bis die Sonne ihre Arbeit tut!", voice: henri }
+  questions:
+    - q: "Wann beginnt die Wanderung?"
+      options:
+        - "Vor Sonnenaufgang"
+        - "Am Mittag"
+        - "Am Abend"
+    - q: "Was holt Papi aus der Tasche?"
+      options:
+        - "Eine Pfanne und zwei Eier"
+        - "Ein Brot und Käse"
+        - "Eine Karte und eine Lampe"
+    - q: "Warum kann Papi noch nicht frühstücken?"
+      options:
+        - "Die Lava ist längst kalt."
+        - "Die Eier sind kaputt."
+        - "Der Vulkan bricht aus."
+
+tell:
+  title: "Französisch in der Welt"
+  task: "Stell einen Ort vor, an dem man Französisch spricht, und sag, was du davon hältst."
+  voice: lea
+  cues:
+    - { de: "Wo liegt der Ort?", fr: "Bien que … soit loin, …" }
+    - { de: "Was gibt es dort?", fr: "La moitié de …" }
+    - { de: "Was freut oder wundert dich?", fr: "Ça m'étonne que …" }
+  lines:
+    - { fr: "Bien que La Réunion soit loin de Paris, c'est une île française.", de: "Obwohl La Réunion weit weg von Paris ist, ist es eine französische Insel." }
+    - { fr: "Presque la moitié de l'île est protégée.", de: "Fast die Hälfte der Insel steht unter Schutz." }
+    - { fr: "Ça m'étonne que les gens n'aient pas peur du volcan.", de: "Es wundert mich, dass die Leute keine Angst vor dem Vulkan haben." }
+    - { fr: "C'est une île sur laquelle j'aimerais vivre.", de: "Das ist eine Insel, auf der ich gern leben würde." }
+
+literal:
+  dialog:
+    - "Da-ist der Pfad der hochsteigt zum Vulkan. Das geht?"
+    - "Ja, gut dass-es sei fünf Stunden vom Morgen!"
+    - "Der Herr mit dem ich-habe gesprochen ist geboren hier. Er uns führt."
+    - "Super! Er spricht auch Kreolisch?"
+    - "Ja, und Französisch, gut sicher. Die Hälfte von seiner Familie lebt in Paris."
+    - "Ich-habe Angst dass der Vulkan mache vom Lärm!"
+    - "Das nicht-ist (nicht) der Vulkan, es-ist Papi. Er schnarcht noch in dem Auto."
+    - "Ich zweifle dass-er sei bereit vor Mittag."
+    - "Also man geht ohne ihn. Du hast die Tasche in die ich-habe getan das-Wasser?"
+    - "Nein, es-ist die Tasche auf der Papi schläft!"
+    - "Gut. Warten-wir bis das dass-er habe Hunger. Das wird-gehen schnell!"
+  story:
+    - "Auf La Réunion, Malik trifft eine Québecerin und einen Belgier."
+    - "Man isst zusammen morgen? Ich euch einlade zu essen!"
+    - "Super! Ich-werde-mitbringen den Nachtisch."
+    - "Den nächsten-Tag, er kommt-an um acht Stunden vom Abend, mit einem riesigen Kuchen."
+    - "Der Tisch ist leer, und die Hälfte von dem-Hotel schläft schon."
+    - "Malik! Bei uns, man isst um Mittag. Wir dich-haben erwartet bis drei Stunden!"
+    - "In Belgien auch. Den Abend, wir essen-zu-Abend."
+    - "Ich bin froh dass das Wort „Kuchen“ sei das gleiche überall!"
+  listening:
+    - "La Réunion ist eine Insel französisch zu dem-Osten von Madagaskar."
+    - "Gut dass-sie sei zu neun tausend Kilometern von Paris, man dort bezahlt in Euros."
+    - "Früher, welche Sklaven dort arbeiteten in den Feldern von Rohr zu Zucker."
+    - "Die-Sklaverei hat gewesen abgeschafft in tausend acht hundert achtundvierzig."
+    - "Die Einwohner haben welche Herkünfte sehr verschiedene, und sie davon sind stolz."
+    - "Mehr von vierzig pro hundert von der-Insel sind geschützt."
+    - "Der Vulkan, er, anzieht welche Touristen von-der Welt ganzen."
+  reading:
+    - "Vor dem Aufgang von-der Sonne, Léa und Papi beginnen ihre Wanderung."
+    - "In unten, sie haben gesehen welche Felder von Rohr zu Zucker und gerochen den Duft von der Vanille."
+    - "In hoch, es nicht-dort hat als von der Asche und von der Lava schwarz."
+    - "Dieser Vulkan ist sehr aktiv, und die Ausbrüche sind häufig."
+    - "Vor dem Krater, Papi herausholt eine Pfanne und zwei Eier aus seiner Tasche."
+    - "Ich gehe machen mein Frühstück auf der Lava!"
+    - "Gut dass der Vulkan sei aktiv, diese Lava ist kalt seit welchen Jahren."
+    - "Also warten-wir bis das dass die Sonne mache ihre Arbeit!"

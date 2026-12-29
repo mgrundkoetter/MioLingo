@@ -9747,6 +9747,3678 @@
   "text": "What a clever whale! After a week it was full.",
   "voice": "rose"
  },
+ "growing-up.couple": {
+  "text": "couple",
+  "voice": "ruby"
+ },
+ "growing-up.crush": {
+  "text": "crush",
+  "voice": "ben"
+ },
+ "growing-up.to-fall-in-love": {
+  "text": "to fall in love",
+  "voice": "khan"
+ },
+ "growing-up.to-argue": {
+  "text": "to argue",
+  "voice": "ruby"
+ },
+ "growing-up.to-flirt": {
+  "text": "to flirt",
+  "voice": "ben"
+ },
+ "growing-up.s01": {
+  "text": "They had been arguing for an hour when I arrived.",
+  "voice": "ruby"
+ },
+ "growing-up.s02": {
+  "text": "Ben fell in love on the first day of school.",
+  "voice": "rose"
+ },
+ "growing-up.s03": {
+  "text": "She had been waiting for ten minutes when he called.",
+  "voice": "khan"
+ },
+ "growing-up.s04": {
+  "text": "The couple had been dancing all evening.",
+  "voice": "ben"
+ },
+ "growing-up.s05": {
+  "text": "My crush doesn't know my name.",
+  "voice": "ruby"
+ },
+ "growing-up.s06": {
+  "text": "He was only flirting with her.",
+  "voice": "rose"
+ },
+ "growing-up.upset": {
+  "text": "upset",
+  "voice": "ben"
+ },
+ "growing-up.jealous": {
+  "text": "jealous",
+  "voice": "ben"
+ },
+ "growing-up.to-blush": {
+  "text": "to blush",
+  "voice": "khan"
+ },
+ "growing-up.to-gossip": {
+  "text": "to gossip",
+  "voice": "rose"
+ },
+ "growing-up.to-chat": {
+  "text": "to chat",
+  "voice": "khan"
+ },
+ "growing-up.s07": {
+  "text": "Your eyes are red. Have you been crying?",
+  "voice": "khan"
+ },
+ "growing-up.s08": {
+  "text": "Why are you blushing?",
+  "voice": "ben"
+ },
+ "growing-up.s09": {
+  "text": "He's tired because he has been playing football.",
+  "voice": "ruby"
+ },
+ "growing-up.s10": {
+  "text": "She has written him three letters.",
+  "voice": "khan"
+ },
+ "growing-up.s11": {
+  "text": "They have been gossiping about us again.",
+  "voice": "ben"
+ },
+ "growing-up.s12": {
+  "text": "Are you jealous of my new friend?",
+  "voice": "ruby"
+ },
+ "growing-up.to-break-up": {
+  "text": "to break up",
+  "voice": "ben"
+ },
+ "growing-up.to-make-up": {
+  "text": "to make up",
+  "voice": "ruby"
+ },
+ "growing-up.to-get-over": {
+  "text": "to get over",
+  "voice": "rose"
+ },
+ "growing-up.to-text": {
+  "text": "to text",
+  "voice": "ben"
+ },
+ "growing-up.patience": {
+  "text": "patience",
+  "voice": "rose"
+ },
+ "growing-up.s13": {
+  "text": "I'll wait until you call me.",
+  "voice": "rose"
+ },
+ "growing-up.s14": {
+  "text": "By the time you text him, he'll be asleep.",
+  "voice": "khan"
+ },
+ "growing-up.s15": {
+  "text": "They broke up last week.",
+  "voice": "ben"
+ },
+ "growing-up.s16": {
+  "text": "We won't go home until you make up.",
+  "voice": "ruby"
+ },
+ "growing-up.s17": {
+  "text": "It takes time to get over a friend.",
+  "voice": "rose"
+ },
+ "growing-up.s18": {
+  "text": "You need a lot of patience with him.",
+  "voice": "khan"
+ },
+ "growing-up.feelings": {
+  "text": "feelings",
+  "voice": "ben"
+ },
+ "growing-up.to-ignore": {
+  "text": "to ignore",
+  "voice": "ruby"
+ },
+ "growing-up.to-calm-down": {
+  "text": "to calm down",
+  "voice": "khan"
+ },
+ "growing-up.to-embarrass": {
+  "text": "to embarrass",
+  "voice": "ruby"
+ },
+ "growing-up.secretly": {
+  "text": "secretly",
+  "voice": "rose"
+ },
+ "growing-up.s19": {
+  "text": "Tell him so that he understands your feelings.",
+  "voice": "ben"
+ },
+ "growing-up.s20": {
+  "text": "Don't ignore her, talk to her!",
+  "voice": "rose"
+ },
+ "growing-up.s21": {
+  "text": "We left the room so that they could talk.",
+  "voice": "khan"
+ },
+ "growing-up.s22": {
+  "text": "He secretly wrote her a letter.",
+  "voice": "ben"
+ },
+ "growing-up.s23": {
+  "text": "Go for a walk to calm down.",
+  "voice": "ruby"
+ },
+ "growing-up.s24": {
+  "text": "My dad always embarrasses me in front of my friends.",
+  "voice": "rose"
+ },
+ "growing-up.nervous": {
+  "text": "nervous",
+  "voice": "khan"
+ },
+ "growing-up.adult": {
+  "text": "adult",
+  "voice": "khan"
+ },
+ "growing-up.teenager": {
+  "text": "teenager",
+  "voice": "rose"
+ },
+ "growing-up.mature": {
+  "text": "mature",
+  "voice": "ruby"
+ },
+ "growing-up.confident": {
+  "text": "confident",
+  "voice": "ruby"
+ },
+ "growing-up.s25": {
+  "text": "I always get nervous when I see her.",
+  "voice": "khan"
+ },
+ "growing-up.s26": {
+  "text": "Teenagers often argue with their parents.",
+  "voice": "ben"
+ },
+ "growing-up.s27": {
+  "text": "She's getting more confident every day.",
+  "voice": "ruby"
+ },
+ "growing-up.s28": {
+  "text": "Adults don't always understand us.",
+  "voice": "rose"
+ },
+ "growing-up.s29": {
+  "text": "He got jealous and left the party.",
+  "voice": "khan"
+ },
+ "growing-up.s30": {
+  "text": "You're very mature for your age.",
+  "voice": "ruby"
+ },
+ "growing-up.balcony": {
+  "text": "balcony",
+  "voice": "ruby"
+ },
+ "growing-up.ladder": {
+  "text": "ladder",
+  "voice": "khan"
+ },
+ "growing-up.poem": {
+  "text": "poem",
+  "voice": "ben"
+ },
+ "growing-up.to-confess": {
+  "text": "to confess",
+  "voice": "ben"
+ },
+ "growing-up.to-recognise": {
+  "text": "to recognise",
+  "voice": "ben"
+ },
+ "growing-up.handwriting": {
+  "text": "handwriting",
+  "voice": "rose"
+ },
+ "growing-up.romantic": {
+  "text": "romantic",
+  "voice": "rose"
+ },
+ "growing-up.paper-plane": {
+  "text": "paper plane",
+  "voice": "ben"
+ },
+ "growing-up.moonlight": {
+  "text": "moonlight",
+  "voice": "rose"
+ },
+ "growing-up.neighbourhood": {
+  "text": "neighbourhood",
+  "voice": "rose"
+ },
+ "growing-up.dialog-1": {
+  "text": "Oh, hi. I didn't see you.",
+  "voice": "ben"
+ },
+ "growing-up.dialog-2": {
+  "text": "You look upset. Have you been crying?",
+  "voice": "ruby"
+ },
+ "growing-up.dialog-3": {
+  "text": "No! Well, yes. I've been arguing with my best friend.",
+  "voice": "ben"
+ },
+ "growing-up.dialog-4": {
+  "text": "Why? What happened?",
+  "voice": "ruby"
+ },
+ "growing-up.dialog-5": {
+  "text": "He told everybody about my crush, so I got angry.",
+  "voice": "ben"
+ },
+ "growing-up.dialog-6": {
+  "text": "Talk to him so that he understands your feelings.",
+  "voice": "ruby"
+ },
+ "growing-up.dialog-7": {
+  "text": "You're right. I'll wait until he calms down.",
+  "voice": "ben"
+ },
+ "growing-up.dialog-8": {
+  "text": "Don't wait too long! Text him now.",
+  "voice": "ruby"
+ },
+ "growing-up.dialog-9": {
+  "text": "All right. Oh no, look who's coming!",
+  "voice": "ben"
+ },
+ "growing-up.dialog-10": {
+  "text": "Is that your friend?",
+  "voice": "ruby"
+ },
+ "growing-up.dialog-11": {
+  "text": "No, it's my crush! Quick, how's my hair?",
+  "voice": "ben"
+ },
+ "growing-up.story-1": {
+  "text": "Ben had a date at the cinema, and this time he wasn't late.",
+  "voice": "rose"
+ },
+ "growing-up.story-2": {
+  "text": "He had been practising in front of the mirror all morning.",
+  "voice": "rose"
+ },
+ "growing-up.story-3": {
+  "text": "When the film started, he had been waiting for an hour.",
+  "voice": "rose"
+ },
+ "growing-up.story-4": {
+  "text": "He was getting nervous, so he called Ruby.",
+  "voice": "rose"
+ },
+ "growing-up.story-5": {
+  "text": "She hasn't come! Is she still getting over her last boyfriend?",
+  "voice": "ben"
+ },
+ "growing-up.story-6": {
+  "text": "Calm down, Ben. What did she tell you?",
+  "voice": "ruby"
+ },
+ "growing-up.story-7": {
+  "text": "She told me to be here on Saturday at six.",
+  "voice": "ben"
+ },
+ "growing-up.story-8": {
+  "text": "Ben, today is Friday.",
+  "voice": "ruby"
+ },
+ "growing-up.listening-1": {
+  "text": "Hi, it's Ruby. I've been trying to call you all day.",
+  "voice": "ruby"
+ },
+ "growing-up.listening-2": {
+  "text": "Mia and Tom have broken up, and everybody is gossiping about it.",
+  "voice": "ruby"
+ },
+ "growing-up.listening-3": {
+  "text": "Mia has been crying, but she's getting better.",
+  "voice": "ruby"
+ },
+ "growing-up.listening-4": {
+  "text": "We're meeting at my house at five so that she isn't alone.",
+  "voice": "ruby"
+ },
+ "growing-up.listening-5": {
+  "text": "Please bring some cake, and don't ask her about Tom.",
+  "voice": "ruby"
+ },
+ "growing-up.listening-6": {
+  "text": "We won't start the film until you're here.",
+  "voice": "ruby"
+ },
+ "growing-up.listening-7": {
+  "text": "So please don't be late like Ben!",
+  "voice": "ruby"
+ },
+ "growing-up.reading-1": {
+  "text": "When Rose was seventeen, a paper plane landed on her balcony.",
+  "voice": "ruby"
+ },
+ "growing-up.reading-2": {
+  "text": "There was a romantic poem on it, but no name.",
+  "voice": "ruby"
+ },
+ "growing-up.reading-3": {
+  "text": "A new poem arrived every evening, and Rose fell in love.",
+  "voice": "ruby"
+ },
+ "growing-up.reading-4": {
+  "text": "She looked at every letter in the neighbourhood until she recognised the handwriting.",
+  "voice": "ruby"
+ },
+ "growing-up.reading-5": {
+  "text": "It was Arthur, the baker's son.",
+  "voice": "ruby"
+ },
+ "growing-up.reading-6": {
+  "text": "One night he was standing on a ladder in the moonlight.",
+  "voice": "ruby"
+ },
+ "growing-up.reading-7": {
+  "text": "He blushed and confessed that the poems were for the girl next door.",
+  "voice": "ruby"
+ },
+ "growing-up.reading-8": {
+  "text": "He was terrible at throwing, dear. But we were married for fifty years!",
+  "voice": "rose"
+ },
+ "growing-up.tell-1": {
+  "text": "I've known my best friend for six years.",
+  "voice": "ruby"
+ },
+ "growing-up.tell-2": {
+  "text": "Once we argued because she had told my crush about me.",
+  "voice": "ruby"
+ },
+ "growing-up.tell-3": {
+  "text": "I got very angry. But I talked to her so that we could make up.",
+  "voice": "ruby"
+ },
+ "our-planet.species": {
+  "text": "species",
+  "voice": "ruby"
+ },
+ "our-planet.climate": {
+  "text": "climate",
+  "voice": "rose"
+ },
+ "our-planet.oil": {
+  "text": "oil",
+  "voice": "khan"
+ },
+ "our-planet.to-pollute": {
+  "text": "to pollute",
+  "voice": "rose"
+ },
+ "our-planet.to-cut-down": {
+  "text": "to cut down",
+  "voice": "ben"
+ },
+ "our-planet.s01": {
+  "text": "Half of the forest has been cut down.",
+  "voice": "ruby"
+ },
+ "our-planet.s02": {
+  "text": "The climate is changing fast.",
+  "voice": "rose"
+ },
+ "our-planet.s03": {
+  "text": "These beaches have been polluted with oil.",
+  "voice": "khan"
+ },
+ "our-planet.s04": {
+  "text": "A new species has been discovered in the lake.",
+  "voice": "ben"
+ },
+ "our-planet.s05": {
+  "text": "Has the river ever been cleaned?",
+  "voice": "ruby"
+ },
+ "our-planet.s06": {
+  "text": "The factory polluted the river for years.",
+  "voice": "rose"
+ },
+ "our-planet.waste": {
+  "text": "waste",
+  "voice": "khan"
+ },
+ "our-planet.poison": {
+  "text": "poison",
+  "voice": "ruby"
+ },
+ "our-planet.to-reduce": {
+  "text": "to reduce",
+  "voice": "ruby"
+ },
+ "our-planet.to-reuse": {
+  "text": "to reuse",
+  "voice": "khan"
+ },
+ "our-planet.solar-panel": {
+  "text": "solar panel",
+  "voice": "ruby"
+ },
+ "our-planet.s07": {
+  "text": "This bottle can be reused.",
+  "voice": "khan"
+ },
+ "our-planet.s08": {
+  "text": "Solar panels turn light into energy.",
+  "voice": "ben"
+ },
+ "our-planet.s09": {
+  "text": "Waste must be reduced.",
+  "voice": "ruby"
+ },
+ "our-planet.s10": {
+  "text": "Poison mustn't be thrown into the river.",
+  "voice": "khan"
+ },
+ "our-planet.s11": {
+  "text": "The old school will be repaired in summer.",
+  "voice": "ben"
+ },
+ "our-planet.s12": {
+  "text": "We've got solar panels on our roof.",
+  "voice": "ruby"
+ },
+ "our-planet.wind-turbine": {
+  "text": "wind turbine",
+  "voice": "khan"
+ },
+ "our-planet.ocean": {
+  "text": "ocean",
+  "voice": "khan"
+ },
+ "our-planet.glacier": {
+  "text": "glacier",
+  "voice": "ben"
+ },
+ "our-planet.to-melt": {
+  "text": "to melt",
+  "voice": "khan"
+ },
+ "our-planet.to-plant": {
+  "text": "to plant",
+  "voice": "rose"
+ },
+ "our-planet.s13": {
+  "text": "A wind turbine is being built on the hill.",
+  "voice": "rose"
+ },
+ "our-planet.s14": {
+  "text": "The glaciers are melting.",
+  "voice": "khan"
+ },
+ "our-planet.s15": {
+  "text": "New trees are being planted in the park.",
+  "voice": "ben"
+ },
+ "our-planet.s16": {
+  "text": "Is the beach being cleaned at the moment?",
+  "voice": "ruby"
+ },
+ "our-planet.s17": {
+  "text": "The ocean is getting warmer.",
+  "voice": "rose"
+ },
+ "our-planet.s18": {
+  "text": "The roof was being repaired when it rained.",
+  "voice": "khan"
+ },
+ "our-planet.volunteer": {
+  "text": "volunteer",
+  "voice": "khan"
+ },
+ "our-planet.award": {
+  "text": "award",
+  "voice": "rose"
+ },
+ "our-planet.seed": {
+  "text": "seed",
+  "voice": "rose"
+ },
+ "our-planet.leaflet": {
+  "text": "leaflet",
+  "voice": "rose"
+ },
+ "our-planet.to-offer": {
+  "text": "to offer",
+  "voice": "khan"
+ },
+ "our-planet.s19": {
+  "text": "We were given seeds for the garden.",
+  "voice": "ben"
+ },
+ "our-planet.s20": {
+  "text": "The volunteers clean the beach every Sunday.",
+  "voice": "rose"
+ },
+ "our-planet.s21": {
+  "text": "I was offered a job on a farm.",
+  "voice": "khan"
+ },
+ "our-planet.s22": {
+  "text": "Ruby was shown the solar panels.",
+  "voice": "ben"
+ },
+ "our-planet.s23": {
+  "text": "Our school won an award for its garden.",
+  "voice": "ruby"
+ },
+ "our-planet.s24": {
+  "text": "Every visitor was given a leaflet.",
+  "voice": "rose"
+ },
+ "our-planet.to-look-after": {
+  "text": "to look after",
+  "voice": "ruby"
+ },
+ "our-planet.to-laugh-at": {
+  "text": "to laugh at",
+  "voice": "rose"
+ },
+ "our-planet.to-deal-with": {
+  "text": "to deal with",
+  "voice": "rose"
+ },
+ "our-planet.to-get-rid-of": {
+  "text": "to get rid of",
+  "voice": "ruby"
+ },
+ "our-planet.to-rely-on": {
+  "text": "to rely on",
+  "voice": "khan"
+ },
+ "our-planet.s25": {
+  "text": "The seals are looked after by volunteers.",
+  "voice": "khan"
+ },
+ "our-planet.s26": {
+  "text": "We must get rid of the plastic.",
+  "voice": "ben"
+ },
+ "our-planet.s27": {
+  "text": "At first the idea was laughed at.",
+  "voice": "ruby"
+ },
+ "our-planet.s28": {
+  "text": "This problem must be dealt with now.",
+  "voice": "rose"
+ },
+ "our-planet.s29": {
+  "text": "You can rely on me.",
+  "voice": "khan"
+ },
+ "our-planet.s30": {
+  "text": "Who looks after your dogs?",
+  "voice": "ruby"
+ },
+ "our-planet.pit": {
+  "text": "pit",
+  "voice": "ben"
+ },
+ "our-planet.clay": {
+  "text": "clay",
+  "voice": "rose"
+ },
+ "our-planet.soil": {
+  "text": "soil",
+  "voice": "ben"
+ },
+ "our-planet.dome": {
+  "text": "dome",
+  "voice": "ben"
+ },
+ "our-planet.tropical": {
+  "text": "tropical",
+  "voice": "ruby"
+ },
+ "our-planet.waterfall": {
+  "text": "waterfall",
+  "voice": "khan"
+ },
+ "our-planet.banana": {
+  "text": "banana",
+  "voice": "rose"
+ },
+ "our-planet.visitor": {
+  "text": "visitor",
+  "voice": "khan"
+ },
+ "our-planet.greenhouse": {
+  "text": "greenhouse",
+  "voice": "rose"
+ },
+ "our-planet.humid": {
+  "text": "humid",
+  "voice": "ben"
+ },
+ "our-planet.dialog-1": {
+  "text": "Good morning! Have you been given gloves?",
+  "voice": "khan"
+ },
+ "our-planet.dialog-2": {
+  "text": "Yes, and I was given a big bag.",
+  "voice": "ruby"
+ },
+ "our-planet.dialog-3": {
+  "text": "Good. This beach hasn't been cleaned for years.",
+  "voice": "khan"
+ },
+ "our-planet.dialog-4": {
+  "text": "Can the bottles be recycled?",
+  "voice": "ruby"
+ },
+ "our-planet.dialog-5": {
+  "text": "Yes, put them in the green bin.",
+  "voice": "khan"
+ },
+ "our-planet.dialog-6": {
+  "text": "And who looks after the injured birds?",
+  "voice": "ruby"
+ },
+ "our-planet.dialog-7": {
+  "text": "They're looked after by the vet over there.",
+  "voice": "khan"
+ },
+ "our-planet.dialog-8": {
+  "text": "Mr Khan, look! Something is being washed onto the beach!",
+  "voice": "ruby"
+ },
+ "our-planet.dialog-9": {
+  "text": "Is it a whale? No, it's made of wood.",
+  "voice": "khan"
+ },
+ "our-planet.dialog-10": {
+  "text": "I think it's a guitar!",
+  "voice": "ruby"
+ },
+ "our-planet.dialog-11": {
+  "text": "My old one! I threw it off a ferry in 1998. Everything comes back.",
+  "voice": "khan"
+ },
+ "our-planet.story-1": {
+  "text": "An old tree in Ben's street was going to be cut down.",
+  "voice": "rose"
+ },
+ "our-planet.story-2": {
+  "text": "It's two hundred years old! It must be protected!",
+  "voice": "ben"
+ },
+ "our-planet.story-3": {
+  "text": "He wrote leaflets, but he was laughed at by the neighbours.",
+  "voice": "rose"
+ },
+ "our-planet.story-4": {
+  "text": "So he climbed the tree with a blanket and ten sandwiches.",
+  "voice": "rose"
+ },
+ "our-planet.story-5": {
+  "text": "On the third day the workers arrived, and Ben closed his eyes.",
+  "voice": "rose"
+ },
+ "our-planet.story-6": {
+  "text": "You can come down, Ben. Haven't you been told?",
+  "voice": "khan"
+ },
+ "our-planet.story-7": {
+  "text": "The tree was saved two days ago. We're only here for the lamp!",
+  "voice": "khan"
+ },
+ "our-planet.story-8": {
+  "text": "Ben stayed until evening, because he still had three sandwiches.",
+  "voice": "rose"
+ },
+ "our-planet.listening-1": {
+  "text": "Good morning. Here is the green news from your region.",
+  "voice": "ruby"
+ },
+ "our-planet.listening-2": {
+  "text": "Ten wind turbines are being built near the coast.",
+  "voice": "ruby"
+ },
+ "our-planet.listening-3": {
+  "text": "They will be finished in October.",
+  "voice": "ruby"
+ },
+ "our-planet.listening-4": {
+  "text": "A rare species of frog has been found in Green Lake.",
+  "voice": "ruby"
+ },
+ "our-planet.listening-5": {
+  "text": "Swimming is not allowed until the frogs have left.",
+  "voice": "ruby"
+ },
+ "our-planet.listening-6": {
+  "text": "And a school in Bristol was given an award for its garden.",
+  "voice": "ruby"
+ },
+ "our-planet.listening-7": {
+  "text": "The award is made of old bottles, of course.",
+  "voice": "ruby"
+ },
+ "our-planet.reading-1": {
+  "text": "For more than a hundred years clay was dug out of a pit in Cornwall.",
+  "voice": "ruby"
+ },
+ "our-planet.reading-2": {
+  "text": "In the end there was only a big, ugly hole.",
+  "voice": "ruby"
+ },
+ "our-planet.reading-3": {
+  "text": "Today huge domes stand there, and they are used as greenhouses.",
+  "voice": "ruby"
+ },
+ "our-planet.reading-4": {
+  "text": "There was no good soil, so it was made from waste.",
+  "voice": "ruby"
+ },
+ "our-planet.reading-5": {
+  "text": "In the tropical dome it's hot and humid.",
+  "voice": "ruby"
+ },
+ "our-planet.reading-6": {
+  "text": "Visitors can see bananas and walk past a waterfall.",
+  "voice": "ruby"
+ },
+ "our-planet.reading-7": {
+  "text": "It's January, and I'm taking off my coat!",
+  "voice": "ruby"
+ },
+ "our-planet.reading-8": {
+  "text": "Can I be left here until spring?",
+  "voice": "ben"
+ },
+ "our-planet.tell-1": {
+  "text": "At our school fifty trees have been planted.",
+  "voice": "khan"
+ },
+ "our-planet.tell-2": {
+  "text": "At the moment solar panels are being put on the roof.",
+  "voice": "khan"
+ },
+ "our-planet.tell-3": {
+  "text": "But a lot more must be done. Too much paper is still thrown away.",
+  "voice": "khan"
+ },
+ "on-the-screen.episode": {
+  "text": "episode",
+  "voice": "khan"
+ },
+ "on-the-screen.series": {
+  "text": "series",
+  "voice": "ruby"
+ },
+ "on-the-screen.review": {
+  "text": "review",
+  "voice": "rose"
+ },
+ "on-the-screen.channel": {
+  "text": "channel",
+  "voice": "khan"
+ },
+ "on-the-screen.presenter": {
+  "text": "presenter",
+  "voice": "ben"
+ },
+ "on-the-screen.s01": {
+  "text": "Ben said that he had missed the last episode.",
+  "voice": "ben"
+ },
+ "on-the-screen.s02": {
+  "text": "This series is better than the book.",
+  "voice": "ruby"
+ },
+ "on-the-screen.s03": {
+  "text": "She told me that she had seen the film twice.",
+  "voice": "rose"
+ },
+ "on-the-screen.s04": {
+  "text": "The presenter said that he had to stop.",
+  "voice": "khan"
+ },
+ "on-the-screen.s05": {
+  "text": "I read a terrible review of the film.",
+  "voice": "ben"
+ },
+ "on-the-screen.s06": {
+  "text": "What's on the other channel?",
+  "voice": "ruby"
+ },
+ "on-the-screen.studio": {
+  "text": "studio",
+  "voice": "ben"
+ },
+ "on-the-screen.interview": {
+  "text": "interview",
+  "voice": "ruby"
+ },
+ "on-the-screen.subtitle": {
+  "text": "subtitle",
+  "voice": "rose"
+ },
+ "on-the-screen.to-record": {
+  "text": "to record",
+  "voice": "khan"
+ },
+ "on-the-screen.live": {
+  "text": "live",
+  "voice": "rose"
+ },
+ "on-the-screen.s07": {
+  "text": "She said that the interview would be live the next day.",
+  "voice": "rose"
+ },
+ "on-the-screen.s08": {
+  "text": "I always watch films with subtitles.",
+  "voice": "khan"
+ },
+ "on-the-screen.s09": {
+  "text": "He said that they had recorded it the day before.",
+  "voice": "ben"
+ },
+ "on-the-screen.s10": {
+  "text": "We're recording a new song in the studio.",
+  "voice": "rose"
+ },
+ "on-the-screen.s11": {
+  "text": "Ruby said she was busy that day.",
+  "voice": "khan"
+ },
+ "on-the-screen.s12": {
+  "text": "The interview was very short.",
+  "voice": "ben"
+ },
+ "on-the-screen.to-refuse": {
+  "text": "to refuse",
+  "voice": "rose"
+ },
+ "on-the-screen.to-upload": {
+  "text": "to upload",
+  "voice": "khan"
+ },
+ "on-the-screen.to-post": {
+  "text": "to post",
+  "voice": "rose"
+ },
+ "on-the-screen.to-delete": {
+  "text": "to delete",
+  "voice": "ruby"
+ },
+ "on-the-screen.comment": {
+  "text": "comment",
+  "voice": "khan"
+ },
+ "on-the-screen.s13": {
+  "text": "He promised to delete the video.",
+  "voice": "ruby"
+ },
+ "on-the-screen.s14": {
+  "text": "Don't post photos of other people without asking.",
+  "voice": "rose"
+ },
+ "on-the-screen.s15": {
+  "text": "She refused to answer the comments.",
+  "voice": "khan"
+ },
+ "on-the-screen.s16": {
+  "text": "Ben offered to upload the photos.",
+  "voice": "ben"
+ },
+ "on-the-screen.s17": {
+  "text": "I promised not to show it to anyone.",
+  "voice": "ruby"
+ },
+ "on-the-screen.s18": {
+  "text": "There are three hundred comments under the video.",
+  "voice": "rose"
+ },
+ "on-the-screen.to-admit": {
+  "text": "to admit",
+  "voice": "ruby"
+ },
+ "on-the-screen.to-deny": {
+  "text": "to deny",
+  "voice": "rose"
+ },
+ "on-the-screen.to-suggest": {
+  "text": "to suggest",
+  "voice": "ben"
+ },
+ "on-the-screen.password": {
+  "text": "password",
+  "voice": "ruby"
+ },
+ "on-the-screen.to-click-on": {
+  "text": "to click on",
+  "voice": "rose"
+ },
+ "on-the-screen.s19": {
+  "text": "Ben admitted using my password.",
+  "voice": "khan"
+ },
+ "on-the-screen.s20": {
+  "text": "Never click on a link from a stranger.",
+  "voice": "ruby"
+ },
+ "on-the-screen.s21": {
+  "text": "Ruby suggested making a video together.",
+  "voice": "rose"
+ },
+ "on-the-screen.s22": {
+  "text": "He denied writing the comment.",
+  "voice": "khan"
+ },
+ "on-the-screen.s23": {
+  "text": "You should change your password.",
+  "voice": "ben"
+ },
+ "on-the-screen.s24": {
+  "text": "I must admit that you're right.",
+  "voice": "ruby"
+ },
+ "on-the-screen.to-depend-on": {
+  "text": "to depend on",
+  "voice": "ben"
+ },
+ "on-the-screen.to-concentrate-on": {
+  "text": "to concentrate on",
+  "voice": "ben"
+ },
+ "on-the-screen.to-believe-in": {
+  "text": "to believe in",
+  "voice": "ben"
+ },
+ "on-the-screen.to-complain-about": {
+  "text": "to complain about",
+  "voice": "khan"
+ },
+ "on-the-screen.to-pay-attention-to": {
+  "text": "to pay attention to",
+  "voice": "ruby"
+ },
+ "on-the-screen.s25": {
+  "text": "It depends on the price.",
+  "voice": "rose"
+ },
+ "on-the-screen.s26": {
+  "text": "My parents complain about my phone.",
+  "voice": "khan"
+ },
+ "on-the-screen.s27": {
+  "text": "I can't concentrate on my homework.",
+  "voice": "ben"
+ },
+ "on-the-screen.s28": {
+  "text": "Don't believe in everything you see online!",
+  "voice": "ruby"
+ },
+ "on-the-screen.s29": {
+  "text": "What are you waiting for?",
+  "voice": "rose"
+ },
+ "on-the-screen.s30": {
+  "text": "Nobody paid attention to the news.",
+  "voice": "ben"
+ },
+ "on-the-screen.battery": {
+  "text": "battery",
+  "voice": "ruby"
+ },
+ "on-the-screen.charger": {
+  "text": "charger",
+  "voice": "rose"
+ },
+ "on-the-screen.signal": {
+  "text": "signal",
+  "voice": "rose"
+ },
+ "on-the-screen.board-game": {
+  "text": "board game",
+  "voice": "khan"
+ },
+ "on-the-screen.notification": {
+  "text": "notification",
+  "voice": "ruby"
+ },
+ "on-the-screen.addicted": {
+  "text": "addicted",
+  "voice": "rose"
+ },
+ "on-the-screen.to-unplug": {
+  "text": "to unplug",
+  "voice": "ruby"
+ },
+ "on-the-screen.candlelight": {
+  "text": "candlelight",
+  "voice": "ruby"
+ },
+ "on-the-screen.silence": {
+  "text": "silence",
+  "voice": "ruby"
+ },
+ "on-the-screen.cable": {
+  "text": "cable",
+  "voice": "ruby"
+ },
+ "on-the-screen.dialog-1": {
+  "text": "Have you seen it? Somebody has posted a video of me!",
+  "voice": "ruby"
+ },
+ "on-the-screen.dialog-2": {
+  "text": "Oh no! Who uploaded it?",
+  "voice": "ben"
+ },
+ "on-the-screen.dialog-3": {
+  "text": "Ben. He told me that he had deleted it!",
+  "voice": "ruby"
+ },
+ "on-the-screen.dialog-4": {
+  "text": "What did he say when you called him?",
+  "voice": "ben"
+ },
+ "on-the-screen.dialog-5": {
+  "text": "He admitted posting it, but he refused to say why.",
+  "voice": "ruby"
+ },
+ "on-the-screen.dialog-6": {
+  "text": "That's not fair. What are you doing in the video?",
+  "voice": "ben"
+ },
+ "on-the-screen.dialog-7": {
+  "text": "I'm singing in the shower. With a hairbrush!",
+  "voice": "ruby"
+ },
+ "on-the-screen.dialog-8": {
+  "text": "Tell him to delete it now.",
+  "voice": "ben"
+ },
+ "on-the-screen.dialog-9": {
+  "text": "Wait, there's a new comment. It's from a famous singer!",
+  "voice": "ruby"
+ },
+ "on-the-screen.dialog-10": {
+  "text": "Really? What does she say?",
+  "voice": "ben"
+ },
+ "on-the-screen.dialog-11": {
+  "text": "She says my hairbrush is great. She wants to know where I bought it!",
+  "voice": "ruby"
+ },
+ "on-the-screen.story-1": {
+  "text": "On Monday everybody at school was talking about a video.",
+  "voice": "rose"
+ },
+ "on-the-screen.story-2": {
+  "text": "It showed Mr Khan with his guitar, and a million people had watched it.",
+  "voice": "rose"
+ },
+ "on-the-screen.story-3": {
+  "text": "The head teacher asked the class who had uploaded it.",
+  "voice": "rose"
+ },
+ "on-the-screen.story-4": {
+  "text": "Ben denied doing it, and Ruby said that she had been ill the day before.",
+  "voice": "rose"
+ },
+ "on-the-screen.story-5": {
+  "text": "I don't even know his password!",
+  "voice": "ben"
+ },
+ "on-the-screen.story-6": {
+  "text": "Mr Khan went red and offered to explain.",
+  "voice": "rose"
+ },
+ "on-the-screen.story-7": {
+  "text": "All right, I uploaded it myself. I only wanted my mother to see it!",
+  "voice": "khan"
+ },
+ "on-the-screen.story-8": {
+  "text": "She still hasn't watched it. She says the song is too long.",
+  "voice": "rose"
+ },
+ "on-the-screen.listening-1": {
+  "text": "Hi, I'm Ben, and today I'm talking about passwords.",
+  "voice": "ben"
+ },
+ "on-the-screen.listening-2": {
+  "text": "Last week a friend told me that somebody had used her account.",
+  "voice": "ben"
+ },
+ "on-the-screen.listening-3": {
+  "text": "I asked her what her password was, and she said it was her dog's name.",
+  "voice": "ben"
+ },
+ "on-the-screen.listening-4": {
+  "text": "Please don't do that! Your password should be long and different for every website.",
+  "voice": "ben"
+ },
+ "on-the-screen.listening-5": {
+  "text": "Never tell anyone your password, and don't click on links from strangers.",
+  "voice": "ben"
+ },
+ "on-the-screen.listening-6": {
+  "text": "If something feels wrong, talk to an adult.",
+  "voice": "ben"
+ },
+ "on-the-screen.listening-7": {
+  "text": "And if you've written your password on your desk, like me, clean it now!",
+  "voice": "ben"
+ },
+ "on-the-screen.reading-1": {
+  "text": "Ruby's mother said that the whole family was addicted to their phones.",
+  "voice": "ben"
+ },
+ "on-the-screen.reading-2": {
+  "text": "She suggested spending a weekend in a hut without a signal.",
+  "voice": "ben"
+ },
+ "on-the-screen.reading-3": {
+  "text": "Before they left, she unplugged the television and hid every charger and cable.",
+  "voice": "ben"
+ },
+ "on-the-screen.reading-4": {
+  "text": "On the first evening nobody knew what to do in all that silence.",
+  "voice": "ben"
+ },
+ "on-the-screen.reading-5": {
+  "text": "Then Ruby found an old board game, and they played by candlelight until midnight.",
+  "voice": "ben"
+ },
+ "on-the-screen.reading-6": {
+  "text": "Suddenly there was a sound, and everybody looked up.",
+  "voice": "ben"
+ },
+ "on-the-screen.reading-7": {
+  "text": "That was a notification! Whose phone is that?",
+  "voice": "ruby"
+ },
+ "on-the-screen.reading-8": {
+  "text": "Her mother refused to answer, but her pocket was glowing.",
+  "voice": "ben"
+ },
+ "on-the-screen.tell-1": {
+  "text": "My favourite series is about a girl who can talk to animals.",
+  "voice": "ben"
+ },
+ "on-the-screen.tell-2": {
+  "text": "My brother said that he had never seen anything so silly.",
+  "voice": "ben"
+ },
+ "on-the-screen.tell-3": {
+  "text": "But last night he admitted watching three episodes without me!",
+  "voice": "ben"
+ },
+ "big-cities.flat": {
+  "text": "flat",
+  "voice": "ruby"
+ },
+ "big-cities.rent": {
+  "text": "rent",
+  "voice": "ruby"
+ },
+ "big-cities.landlord": {
+  "text": "landlord",
+  "voice": "ben"
+ },
+ "big-cities.suburb": {
+  "text": "suburb",
+  "voice": "ruby"
+ },
+ "big-cities.rooftop": {
+  "text": "rooftop",
+  "voice": "khan"
+ },
+ "big-cities.s01": {
+  "text": "The flat we rented was very small.",
+  "voice": "rose"
+ },
+ "big-cities.s02": {
+  "text": "The rent is lower in the suburbs.",
+  "voice": "khan"
+ },
+ "big-cities.s03": {
+  "text": "The people I met in Toronto were friendly.",
+  "voice": "ben"
+ },
+ "big-cities.s04": {
+  "text": "The landlord who lives downstairs is very strict.",
+  "voice": "ruby"
+ },
+ "big-cities.s05": {
+  "text": "Is that the rooftop you told me about?",
+  "voice": "rose"
+ },
+ "big-cities.s06": {
+  "text": "We watched the sunset from the rooftop.",
+  "voice": "khan"
+ },
+ "big-cities.immigrant": {
+  "text": "immigrant",
+  "voice": "rose"
+ },
+ "big-cities.to-settle": {
+  "text": "to settle",
+  "voice": "khan"
+ },
+ "big-cities.community": {
+  "text": "community",
+  "voice": "khan"
+ },
+ "big-cities.district": {
+  "text": "district",
+  "voice": "rose"
+ },
+ "big-cities.diverse": {
+  "text": "diverse",
+  "voice": "rose"
+ },
+ "big-cities.s07": {
+  "text": "My grandfather, who was born in India, settled in London.",
+  "voice": "ben"
+ },
+ "big-cities.s08": {
+  "text": "Our district is very diverse.",
+  "voice": "ruby"
+ },
+ "big-cities.s09": {
+  "text": "Chinatown, which has a big gate, is my favourite district.",
+  "voice": "rose"
+ },
+ "big-cities.s10": {
+  "text": "Many immigrants work in hospitals.",
+  "voice": "ben"
+ },
+ "big-cities.s11": {
+  "text": "Ruby's neighbour, whose family comes from Jamaica, is a singer.",
+  "voice": "ruby"
+ },
+ "big-cities.s12": {
+  "text": "The community helps new families.",
+  "voice": "rose"
+ },
+ "big-cities.furniture": {
+  "text": "furniture",
+  "voice": "ben"
+ },
+ "big-cities.knowledge": {
+  "text": "knowledge",
+  "voice": "ben"
+ },
+ "big-cities.equipment": {
+  "text": "equipment",
+  "voice": "ben"
+ },
+ "big-cities.progress": {
+  "text": "progress",
+  "voice": "ruby"
+ },
+ "big-cities.litter": {
+  "text": "litter",
+  "voice": "rose"
+ },
+ "big-cities.s13": {
+  "text": "The furniture was cheap.",
+  "voice": "khan"
+ },
+ "big-cities.s14": {
+  "text": "There's too much litter in the streets.",
+  "voice": "ben"
+ },
+ "big-cities.s15": {
+  "text": "The news is good today.",
+  "voice": "ruby"
+ },
+ "big-cities.s16": {
+  "text": "She gave me a piece of advice.",
+  "voice": "rose"
+ },
+ "big-cities.s17": {
+  "text": "You're making good progress.",
+  "voice": "khan"
+ },
+ "big-cities.s18": {
+  "text": "His knowledge of the city is amazing.",
+  "voice": "ben"
+ },
+ "big-cities.apartment": {
+  "text": "apartment",
+  "voice": "ben"
+ },
+ "big-cities.elevator": {
+  "text": "elevator",
+  "voice": "rose"
+ },
+ "big-cities.autumn": {
+  "text": "autumn",
+  "voice": "rose"
+ },
+ "big-cities.sidewalk": {
+  "text": "sidewalk",
+  "voice": "ben"
+ },
+ "big-cities.vacation": {
+  "text": "vacation",
+  "voice": "ruby"
+ },
+ "big-cities.s19": {
+  "text": "Americans call a flat an apartment.",
+  "voice": "ruby"
+ },
+ "big-cities.s20": {
+  "text": "The best time to visit New York is autumn.",
+  "voice": "khan"
+ },
+ "big-cities.s21": {
+  "text": "In New York a lift is called an elevator.",
+  "voice": "ben"
+ },
+ "big-cities.s22": {
+  "text": "Don't cycle on the sidewalk!",
+  "voice": "ruby"
+ },
+ "big-cities.s23": {
+  "text": "My American cousin is on vacation.",
+  "voice": "rose"
+ },
+ "big-cities.s24": {
+  "text": "Her apartment is on the tenth floor.",
+  "voice": "khan"
+ },
+ "big-cities.to-own": {
+  "text": "to own",
+  "voice": "ben"
+ },
+ "big-cities.to-seem": {
+  "text": "to seem",
+  "voice": "rose"
+ },
+ "big-cities.to-mean": {
+  "text": "to mean",
+  "voice": "ruby"
+ },
+ "big-cities.to-contain": {
+  "text": "to contain",
+  "voice": "rose"
+ },
+ "big-cities.homeless": {
+  "text": "homeless",
+  "voice": "ben"
+ },
+ "big-cities.s25": {
+  "text": "What does this sign mean?",
+  "voice": "ben"
+ },
+ "big-cities.s26": {
+  "text": "He owns three houses in the city.",
+  "voice": "ruby"
+ },
+ "big-cities.s27": {
+  "text": "The city seems friendly at night.",
+  "voice": "rose"
+ },
+ "big-cities.s28": {
+  "text": "The box contains old photos.",
+  "voice": "khan"
+ },
+ "big-cities.s29": {
+  "text": "We cook for homeless people every winter.",
+  "voice": "ben"
+ },
+ "big-cities.s30": {
+  "text": "I need your help now.",
+  "voice": "rose"
+ },
+ "big-cities.to-emigrate": {
+  "text": "to emigrate",
+  "voice": "rose"
+ },
+ "big-cities.border": {
+  "text": "border",
+  "voice": "ben"
+ },
+ "big-cities.accent": {
+  "text": "accent",
+  "voice": "rose"
+ },
+ "big-cities.bakery": {
+  "text": "bakery",
+  "voice": "ben"
+ },
+ "big-cities.dumpling": {
+  "text": "dumpling",
+  "voice": "rose"
+ },
+ "big-cities.spice": {
+  "text": "spice",
+  "voice": "ben"
+ },
+ "big-cities.generation": {
+  "text": "generation",
+  "voice": "ben"
+ },
+ "big-cities.multicultural": {
+  "text": "multicultural",
+  "voice": "ruby"
+ },
+ "big-cities.citizenship": {
+  "text": "citizenship",
+  "voice": "rose"
+ },
+ "big-cities.proud": {
+  "text": "proud",
+  "voice": "rose"
+ },
+ "big-cities.dialog-1": {
+  "text": "Welcome! This is the flat I told your mother about.",
+  "voice": "khan"
+ },
+ "big-cities.dialog-2": {
+  "text": "Thank you. It seems very bright.",
+  "voice": "ruby"
+ },
+ "big-cities.dialog-3": {
+  "text": "The furniture is new, and the rent is only two thousand pounds.",
+  "voice": "khan"
+ },
+ "big-cities.dialog-4": {
+  "text": "A week or a month?",
+  "voice": "ruby"
+ },
+ "big-cities.dialog-5": {
+  "text": "A month, of course! And the neighbours are lovely.",
+  "voice": "khan"
+ },
+ "big-cities.dialog-6": {
+  "text": "Who are the people who live upstairs?",
+  "voice": "ruby"
+ },
+ "big-cities.dialog-7": {
+  "text": "That's Mrs Bell, who teaches music.",
+  "voice": "khan"
+ },
+ "big-cities.dialog-8": {
+  "text": "Music? What does she play?",
+  "voice": "ruby"
+ },
+ "big-cities.dialog-9": {
+  "text": "The drums. But only until midnight.",
+  "voice": "khan"
+ },
+ "big-cities.dialog-10": {
+  "text": "Can you give us a piece of advice?",
+  "voice": "ruby"
+ },
+ "big-cities.dialog-11": {
+  "text": "Yes. Learn the guitar, and play louder than her!",
+  "voice": "khan"
+ },
+ "big-cities.story-1": {
+  "text": "Ben's cousin, who lives in New York, invited him for a week.",
+  "voice": "rose"
+ },
+ "big-cities.story-2": {
+  "text": "Her apartment was on the fortieth floor, and the elevator stopped on the way.",
+  "voice": "rose"
+ },
+ "big-cities.story-3": {
+  "text": "The people I met this morning were stuck for three hours!",
+  "voice": "ben"
+ },
+ "big-cities.story-4": {
+  "text": "An old woman, whose bag smelled wonderful, offered him some soup.",
+  "voice": "rose"
+ },
+ "big-cities.story-5": {
+  "text": "A man who was carrying a guitar began to play.",
+  "voice": "rose"
+ },
+ "big-cities.story-6": {
+  "text": "They talked about the countries they had come from.",
+  "voice": "rose"
+ },
+ "big-cities.story-7": {
+  "text": "After an hour the door opened, and nobody wanted to leave.",
+  "voice": "rose"
+ },
+ "big-cities.story-8": {
+  "text": "This is the best party I've ever been to!",
+  "voice": "ben"
+ },
+ "big-cities.listening-1": {
+  "text": "Hello from Toronto, the biggest city in Canada!",
+  "voice": "ruby"
+ },
+ "big-cities.listening-2": {
+  "text": "About half of the people who live here were born in another country.",
+  "voice": "ruby"
+ },
+ "big-cities.listening-3": {
+  "text": "My parents, who came from Portugal, settled here in 1975.",
+  "voice": "ruby"
+ },
+ "big-cities.listening-4": {
+  "text": "The district I like best is Kensington Market.",
+  "voice": "ruby"
+ },
+ "big-cities.listening-5": {
+  "text": "You can eat food from all over the world there.",
+  "voice": "ruby"
+ },
+ "big-cities.listening-6": {
+  "text": "But the city isn't perfect. The rent is high, and many people are homeless.",
+  "voice": "ruby"
+ },
+ "big-cities.listening-7": {
+  "text": "And one last piece of advice: bring a warm coat!",
+  "voice": "ruby"
+ },
+ "big-cities.reading-1": {
+  "text": "Mr Khan's parents, who had emigrated from Pakistan, opened a bakery in Leeds.",
+  "voice": "rose"
+ },
+ "big-cities.reading-2": {
+  "text": "They had crossed many borders with two suitcases and a box of spices.",
+  "voice": "rose"
+ },
+ "big-cities.reading-3": {
+  "text": "At first some people laughed at their accent, and nobody bought their bread.",
+  "voice": "rose"
+ },
+ "big-cities.reading-4": {
+  "text": "Then the Polish woman who lived next door asked for some pepper.",
+  "voice": "rose"
+ },
+ "big-cities.reading-5": {
+  "text": "She paid with dumplings, and a week later they were selling them together.",
+  "voice": "rose"
+ },
+ "big-cities.reading-6": {
+  "text": "The day they got their British citizenship, everybody ate for nothing.",
+  "voice": "khan"
+ },
+ "big-cities.reading-7": {
+  "text": "Today the third generation runs the shop in a multicultural district.",
+  "voice": "rose"
+ },
+ "big-cities.reading-8": {
+  "text": "They're proud of everything I do, but they never let me near the oven.",
+  "voice": "khan"
+ },
+ "big-cities.tell-1": {
+  "text": "The best thing about a big city is the people you meet there.",
+  "voice": "rose"
+ },
+ "big-cities.tell-2": {
+  "text": "But there's too much traffic, and the rent is very high.",
+  "voice": "rose"
+ },
+ "big-cities.tell-3": {
+  "text": "The place I'd like to live in is a small town near the sea with a fast train to London.",
+  "voice": "rose"
+ },
+ "great-ideas.invention": {
+  "text": "invention",
+  "voice": "ben"
+ },
+ "great-ideas.inventor": {
+  "text": "inventor",
+  "voice": "ruby"
+ },
+ "great-ideas.to-invent": {
+  "text": "to invent",
+  "voice": "rose"
+ },
+ "great-ideas.patent": {
+  "text": "patent",
+  "voice": "ben"
+ },
+ "great-ideas.failure": {
+  "text": "failure",
+  "voice": "ben"
+ },
+ "great-ideas.s01": {
+  "text": "You should have asked the inventor.",
+  "voice": "rose"
+ },
+ "great-ideas.s02": {
+  "text": "Who invented the telephone?",
+  "voice": "khan"
+ },
+ "great-ideas.s03": {
+  "text": "She could have become famous.",
+  "voice": "ben"
+ },
+ "great-ideas.s04": {
+  "text": "He shouldn't have sold his patent.",
+  "voice": "ruby"
+ },
+ "great-ideas.s05": {
+  "text": "His first invention was a failure.",
+  "voice": "rose"
+ },
+ "great-ideas.s06": {
+  "text": "It was the best invention of the century.",
+  "voice": "khan"
+ },
+ "great-ideas.roman": {
+  "text": "Roman",
+  "voice": "khan"
+ },
+ "great-ideas.ancient": {
+  "text": "ancient",
+  "voice": "rose"
+ },
+ "great-ideas.ruin": {
+  "text": "ruin",
+  "voice": "ben"
+ },
+ "great-ideas.tool": {
+  "text": "tool",
+  "voice": "ben"
+ },
+ "great-ideas.weapon": {
+  "text": "weapon",
+  "voice": "ben"
+ },
+ "great-ideas.s07": {
+  "text": "The Romans must have been good engineers.",
+  "voice": "ben"
+ },
+ "great-ideas.s08": {
+  "text": "We visited the ancient ruins near the river.",
+  "voice": "ruby"
+ },
+ "great-ideas.s09": {
+  "text": "This stone might have been a weapon.",
+  "voice": "rose"
+ },
+ "great-ideas.s10": {
+  "text": "They can't have done this without tools.",
+  "voice": "ben"
+ },
+ "great-ideas.s11": {
+  "text": "The Romans built a wall across England.",
+  "voice": "ruby"
+ },
+ "great-ideas.s12": {
+  "text": "What was this tool used for?",
+  "voice": "rose"
+ },
+ "great-ideas.good-at": {
+  "text": "good at",
+  "voice": "ruby"
+ },
+ "great-ideas.interested-in": {
+  "text": "interested in",
+  "voice": "khan"
+ },
+ "great-ideas.curious": {
+  "text": "curious",
+  "voice": "rose"
+ },
+ "great-ideas.experiment": {
+  "text": "experiment",
+  "voice": "ruby"
+ },
+ "great-ideas.to-succeed": {
+  "text": "to succeed",
+  "voice": "ben"
+ },
+ "great-ideas.s13": {
+  "text": "Ruby is good at repairing old radios.",
+  "voice": "khan"
+ },
+ "great-ideas.s14": {
+  "text": "The experiment didn't succeed.",
+  "voice": "ben"
+ },
+ "great-ideas.s15": {
+  "text": "Are you interested in building a robot?",
+  "voice": "ruby"
+ },
+ "great-ideas.s16": {
+  "text": "He learned a lot by making mistakes.",
+  "voice": "rose"
+ },
+ "great-ideas.s17": {
+  "text": "Curious children ask a lot of questions.",
+  "voice": "khan"
+ },
+ "great-ideas.s18": {
+  "text": "Inventors are never afraid of asking silly questions.",
+  "voice": "ben"
+ },
+ "great-ideas.device": {
+  "text": "device",
+  "voice": "rose"
+ },
+ "great-ideas.switch": {
+  "text": "switch",
+  "voice": "ben"
+ },
+ "great-ideas.wire": {
+  "text": "wire",
+  "voice": "ruby"
+ },
+ "great-ideas.to-measure": {
+  "text": "to measure",
+  "voice": "ben"
+ },
+ "great-ideas.to-develop": {
+  "text": "to develop",
+  "voice": "khan"
+ },
+ "great-ideas.s19": {
+  "text": "Do you know how to use this device?",
+  "voice": "ruby"
+ },
+ "great-ideas.s20": {
+  "text": "Turn on the light with this switch.",
+  "voice": "khan"
+ },
+ "great-ideas.s21": {
+  "text": "I didn't know what to do.",
+  "voice": "ben"
+ },
+ "great-ideas.s22": {
+  "text": "He was the first to measure it.",
+  "voice": "ruby"
+ },
+ "great-ideas.s23": {
+  "text": "Never touch this wire!",
+  "voice": "rose"
+ },
+ "great-ideas.s24": {
+  "text": "They developed a new medicine.",
+  "voice": "khan"
+ },
+ "great-ideas.bored": {
+  "text": "bored",
+  "voice": "rose"
+ },
+ "great-ideas.disappointed": {
+  "text": "disappointed",
+  "voice": "rose"
+ },
+ "great-ideas.confused": {
+  "text": "confused",
+  "voice": "ruby"
+ },
+ "great-ideas.surprising": {
+  "text": "surprising",
+  "voice": "rose"
+ },
+ "great-ideas.fascinating": {
+  "text": "fascinating",
+  "voice": "ruby"
+ },
+ "great-ideas.s25": {
+  "text": "The pupils were bored.",
+  "voice": "ben"
+ },
+ "great-ideas.s26": {
+  "text": "The answer was surprising.",
+  "voice": "ruby"
+ },
+ "great-ideas.s27": {
+  "text": "It was a fascinating experiment.",
+  "voice": "rose"
+ },
+ "great-ideas.s28": {
+  "text": "I was disappointed with the result.",
+  "voice": "khan"
+ },
+ "great-ideas.s29": {
+  "text": "Ben looked confused.",
+  "voice": "ben"
+ },
+ "great-ideas.s30": {
+  "text": "This book is more interesting than the film.",
+  "voice": "rose"
+ },
+ "great-ideas.scientist": {
+  "text": "scientist",
+  "voice": "rose"
+ },
+ "great-ideas.laboratory": {
+  "text": "laboratory",
+  "voice": "khan"
+ },
+ "great-ideas.untidy": {
+  "text": "untidy",
+  "voice": "khan"
+ },
+ "great-ideas.mould": {
+  "text": "mould",
+  "voice": "ruby"
+ },
+ "great-ideas.bacteria": {
+  "text": "bacteria",
+  "voice": "ruby"
+ },
+ "great-ideas.dish": {
+  "text": "dish",
+  "voice": "rose"
+ },
+ "great-ideas.infection": {
+  "text": "infection",
+  "voice": "ruby"
+ },
+ "great-ideas.to-cure": {
+  "text": "to cure",
+  "voice": "ruby"
+ },
+ "great-ideas.penicillin": {
+  "text": "penicillin",
+  "voice": "khan"
+ },
+ "great-ideas.nobel-prize": {
+  "text": "Nobel Prize",
+  "voice": "khan"
+ },
+ "great-ideas.dialog-1": {
+  "text": "Look, dear, a Roman kitchen! It's nearly two thousand years old.",
+  "voice": "rose"
+ },
+ "great-ideas.dialog-2": {
+  "text": "It must have been hot in here.",
+  "voice": "ruby"
+ },
+ "great-ideas.dialog-3": {
+  "text": "Yes. Are you interested in cooking?",
+  "voice": "rose"
+ },
+ "great-ideas.dialog-4": {
+  "text": "Yes, but I'm not good at cutting onions.",
+  "voice": "ruby"
+ },
+ "great-ideas.dialog-5": {
+  "text": "Nobody is. What's that little thing over there?",
+  "voice": "rose"
+ },
+ "great-ideas.dialog-6": {
+  "text": "It might have been a spoon.",
+  "voice": "ruby"
+ },
+ "great-ideas.dialog-7": {
+  "text": "A spoon? It looks surprisingly modern.",
+  "voice": "rose"
+ },
+ "great-ideas.dialog-8": {
+  "text": "Do you know how to open the glass box?",
+  "voice": "ruby"
+ },
+ "great-ideas.dialog-9": {
+  "text": "We don't have to. I can read it from here. It says “Hotel Bristol”.",
+  "voice": "rose"
+ },
+ "great-ideas.dialog-10": {
+  "text": "Then it can't have belonged to a Roman!",
+  "voice": "ruby"
+ },
+ "great-ideas.dialog-11": {
+  "text": "No, dear. It's mine. I should have closed my bag last summer!",
+  "voice": "rose"
+ },
+ "great-ideas.story-1": {
+  "text": "Ben was tired of being late, so he invented a machine.",
+  "voice": "rose"
+ },
+ "great-ideas.story-2": {
+  "text": "It was made of an old fan, a bucket and a lot of wire.",
+  "voice": "rose"
+ },
+ "great-ideas.story-3": {
+  "text": "At seven o'clock it throws cold water at my face!",
+  "voice": "ben"
+ },
+ "great-ideas.story-4": {
+  "text": "Are you sure you know how to turn it off?",
+  "voice": "ruby"
+ },
+ "great-ideas.story-5": {
+  "text": "The next morning the machine worked perfectly, and Ben was on time for the first time.",
+  "voice": "rose"
+ },
+ "great-ideas.story-6": {
+  "text": "But the school was dark, and the gate was locked.",
+  "voice": "rose"
+ },
+ "great-ideas.story-7": {
+  "text": "What happened? Somebody should have told me!",
+  "voice": "ben"
+ },
+ "great-ideas.story-8": {
+  "text": "It's Sunday, Ben. Your invention is fascinating, but it can't read a calendar.",
+  "voice": "ruby"
+ },
+ "great-ideas.listening-1": {
+  "text": "Some great inventions start with a small accident.",
+  "voice": "khan"
+ },
+ "great-ideas.listening-2": {
+  "text": "In 1945 the American engineer Percy Spencer was working on a radar machine.",
+  "voice": "khan"
+ },
+ "great-ideas.listening-3": {
+  "text": "Suddenly he noticed that the chocolate in his pocket had melted.",
+  "voice": "khan"
+ },
+ "great-ideas.listening-4": {
+  "text": "Other people might have been angry, but Spencer was curious.",
+  "voice": "khan"
+ },
+ "great-ideas.listening-5": {
+  "text": "He put some corn next to the machine and made popcorn.",
+  "voice": "khan"
+ },
+ "great-ideas.listening-6": {
+  "text": "That's how the microwave was invented.",
+  "voice": "khan"
+ },
+ "great-ideas.listening-7": {
+  "text": "The first ones were as tall as a man, so they can't have been easy to sell.",
+  "voice": "khan"
+ },
+ "great-ideas.reading-1": {
+  "text": "The Scottish scientist Alexander Fleming was clever but untidy.",
+  "voice": "rose"
+ },
+ "great-ideas.reading-2": {
+  "text": "In 1928 he went on holiday without cleaning his laboratory in London.",
+  "voice": "rose"
+ },
+ "great-ideas.reading-3": {
+  "text": "When he came back, there was mould in one of his dishes.",
+  "voice": "rose"
+ },
+ "great-ideas.reading-4": {
+  "text": "It must have been a disgusting sight, but Fleming was fascinated.",
+  "voice": "rose"
+ },
+ "great-ideas.reading-5": {
+  "text": "Around the mould all the bacteria had died.",
+  "voice": "rose"
+ },
+ "great-ideas.reading-6": {
+  "text": "Fleming had discovered penicillin, but he didn't know how to make enough of it.",
+  "voice": "rose"
+ },
+ "great-ideas.reading-7": {
+  "text": "Other scientists developed it, and it has cured millions of infections.",
+  "voice": "rose"
+ },
+ "great-ideas.reading-8": {
+  "text": "He got the Nobel Prize in 1945. So I'm never cleaning my room again!",
+  "voice": "ben"
+ },
+ "great-ideas.tell-1": {
+  "text": "I think the best invention is the washing machine.",
+  "voice": "khan"
+ },
+ "great-ideas.tell-2": {
+  "text": "Life must have been hard before that. People washed everything by hand.",
+  "voice": "khan"
+ },
+ "great-ideas.tell-3": {
+  "text": "Now I only have to know how to turn it on. But I'm not very good at that!",
+  "voice": "khan"
+ },
+ "working-abroad.internship": {
+  "text": "internship",
+  "voice": "khan"
+ },
+ "working-abroad.boss": {
+  "text": "boss",
+  "voice": "rose"
+ },
+ "working-abroad.colleague": {
+  "text": "colleague",
+  "voice": "ben"
+ },
+ "working-abroad.shift": {
+  "text": "shift",
+  "voice": "khan"
+ },
+ "working-abroad.duty": {
+  "text": "duty",
+  "voice": "khan"
+ },
+ "working-abroad.s01": {
+  "text": "I'm supposed to be at work at eight.",
+  "voice": "ruby"
+ },
+ "working-abroad.s02": {
+  "text": "My colleagues are very friendly.",
+  "voice": "rose"
+ },
+ "working-abroad.s03": {
+  "text": "We aren't supposed to use our phones during the shift.",
+  "voice": "khan"
+ },
+ "working-abroad.s04": {
+  "text": "You ought to tell your boss.",
+  "voice": "ben"
+ },
+ "working-abroad.s05": {
+  "text": "Shall I make some coffee?",
+  "voice": "ruby"
+ },
+ "working-abroad.s06": {
+  "text": "Answering the phone is one of my duties.",
+  "voice": "rose"
+ },
+ "working-abroad.hairdresser": {
+  "text": "hairdresser",
+  "voice": "khan"
+ },
+ "working-abroad.certificate": {
+  "text": "certificate",
+  "voice": "ben"
+ },
+ "working-abroad.passport-photo": {
+  "text": "passport photo",
+  "voice": "ben"
+ },
+ "working-abroad.to-translate": {
+  "text": "to translate",
+  "voice": "ruby"
+ },
+ "working-abroad.to-deliver": {
+  "text": "to deliver",
+  "voice": "ben"
+ },
+ "working-abroad.s07": {
+  "text": "I had my certificate translated.",
+  "voice": "khan"
+ },
+ "working-abroad.s08": {
+  "text": "The hairdresser is closed on Mondays.",
+  "voice": "ben"
+ },
+ "working-abroad.s09": {
+  "text": "We're having the food delivered.",
+  "voice": "ruby"
+ },
+ "working-abroad.s10": {
+  "text": "She has her hair cut every month.",
+  "voice": "khan"
+ },
+ "working-abroad.s11": {
+  "text": "I need two passport photos.",
+  "voice": "ben"
+ },
+ "working-abroad.s12": {
+  "text": "He had his suit cleaned for the interview.",
+  "voice": "ruby"
+ },
+ "working-abroad.willing": {
+  "text": "willing",
+  "voice": "ruby"
+ },
+ "working-abroad.to-force": {
+  "text": "to force",
+  "voice": "rose"
+ },
+ "working-abroad.obliged": {
+  "text": "obliged",
+  "voice": "khan"
+ },
+ "working-abroad.salary": {
+  "text": "salary",
+  "voice": "khan"
+ },
+ "working-abroad.overtime": {
+  "text": "overtime",
+  "voice": "rose"
+ },
+ "working-abroad.s13": {
+  "text": "Are you willing to work at weekends?",
+  "voice": "rose"
+ },
+ "working-abroad.s14": {
+  "text": "The salary is quite low.",
+  "voice": "khan"
+ },
+ "working-abroad.s15": {
+  "text": "He was forced to look for a new job.",
+  "voice": "ben"
+ },
+ "working-abroad.s16": {
+  "text": "You aren't obliged to work overtime.",
+  "voice": "ruby"
+ },
+ "working-abroad.s17": {
+  "text": "We did a lot of overtime in December.",
+  "voice": "rose"
+ },
+ "working-abroad.s18": {
+  "text": "Nobody can force you to stay.",
+  "voice": "khan"
+ },
+ "working-abroad.tray": {
+  "text": "tray",
+  "voice": "khan"
+ },
+ "working-abroad.apron": {
+  "text": "apron",
+  "voice": "khan"
+ },
+ "working-abroad.waiter": {
+  "text": "waiter",
+  "voice": "khan"
+ },
+ "working-abroad.tip": {
+  "text": "tip",
+  "voice": "ben"
+ },
+ "working-abroad.to-lock": {
+  "text": "to lock",
+  "voice": "rose"
+ },
+ "working-abroad.s19": {
+  "text": "I remember dropping my first tray.",
+  "voice": "ben"
+ },
+ "working-abroad.s20": {
+  "text": "The guests left a big tip.",
+  "voice": "rose"
+ },
+ "working-abroad.s21": {
+  "text": "Don't forget to lock the door!",
+  "voice": "khan"
+ },
+ "working-abroad.s22": {
+  "text": "The waiter stopped smiling when he saw the bill.",
+  "voice": "ben"
+ },
+ "working-abroad.s23": {
+  "text": "On the way we stopped to buy an apron.",
+  "voice": "ruby"
+ },
+ "working-abroad.s24": {
+  "text": "The waiter carried four plates on one arm.",
+  "voice": "rose"
+ },
+ "working-abroad.application": {
+  "text": "application",
+  "voice": "ruby"
+ },
+ "working-abroad.to-apply-for": {
+  "text": "to apply for",
+  "voice": "ruby"
+ },
+ "working-abroad.experience": {
+  "text": "experience",
+  "voice": "khan"
+ },
+ "working-abroad.available": {
+  "text": "available",
+  "voice": "rose"
+ },
+ "working-abroad.yours-faithfully": {
+  "text": "Yours faithfully",
+  "voice": "rose"
+ },
+ "working-abroad.s25": {
+  "text": "I am writing to apply for the internship.",
+  "voice": "khan"
+ },
+ "working-abroad.s26": {
+  "text": "I have some experience with children.",
+  "voice": "ben"
+ },
+ "working-abroad.s27": {
+  "text": "I would like to work abroad.",
+  "voice": "ruby"
+ },
+ "working-abroad.s28": {
+  "text": "I am available from July to September.",
+  "voice": "rose"
+ },
+ "working-abroad.s29": {
+  "text": "Please find my application attached.",
+  "voice": "khan"
+ },
+ "working-abroad.s30": {
+  "text": "I look forward to your reply.",
+  "voice": "ruby"
+ },
+ "working-abroad.penguin": {
+  "text": "penguin",
+  "voice": "ruby"
+ },
+ "working-abroad.rescue-centre": {
+  "text": "rescue centre",
+  "voice": "rose"
+ },
+ "working-abroad.bucket": {
+  "text": "bucket",
+  "voice": "khan"
+ },
+ "working-abroad.beak": {
+  "text": "beak",
+  "voice": "rose"
+ },
+ "working-abroad.boots": {
+  "text": "boots",
+  "voice": "rose"
+ },
+ "working-abroad.to-bite": {
+  "text": "to bite",
+  "voice": "khan"
+ },
+ "working-abroad.smelly": {
+  "text": "smelly",
+  "voice": "khan"
+ },
+ "working-abroad.stubborn": {
+  "text": "stubborn",
+  "voice": "ben"
+ },
+ "working-abroad.towel": {
+  "text": "towel",
+  "voice": "ben"
+ },
+ "working-abroad.cleaner": {
+  "text": "cleaner",
+  "voice": "khan"
+ },
+ "working-abroad.dialog-1": {
+  "text": "Good morning! You must be our new intern.",
+  "voice": "rose"
+ },
+ "working-abroad.dialog-2": {
+  "text": "Good morning. What am I supposed to do first?",
+  "voice": "ruby"
+ },
+ "working-abroad.dialog-3": {
+  "text": "Take these trays to the kitchen. And don't forget to smile!",
+  "voice": "rose"
+ },
+ "working-abroad.dialog-4": {
+  "text": "Of course. Shall I wear an apron?",
+  "voice": "ruby"
+ },
+ "working-abroad.dialog-5": {
+  "text": "Yes, but we're having them washed. Take my husband's.",
+  "voice": "rose"
+ },
+ "working-abroad.dialog-6": {
+  "text": "Thank you. I'm willing to work at weekends too.",
+  "voice": "ruby"
+ },
+ "working-abroad.dialog-7": {
+  "text": "Lovely! Have you got any experience with difficult guests?",
+  "voice": "rose"
+ },
+ "working-abroad.dialog-8": {
+  "text": "A little. I've got three brothers.",
+  "voice": "ruby"
+ },
+ "working-abroad.dialog-9": {
+  "text": "Perfect. The guest in room five has stopped paying and started stealing.",
+  "voice": "rose"
+ },
+ "working-abroad.dialog-10": {
+  "text": "Oh! Ought we to call the police?",
+  "voice": "ruby"
+ },
+ "working-abroad.dialog-11": {
+  "text": "No, a banana is enough. He's a baboon.",
+  "voice": "rose"
+ },
+ "working-abroad.story-1": {
+  "text": "Ben wanted to work at a radio station, so he wrote two letters.",
+  "voice": "rose"
+ },
+ "working-abroad.story-2": {
+  "text": "The first one was formal and began with “Dear Sir or Madam”.",
+  "voice": "rose"
+ },
+ "working-abroad.story-3": {
+  "text": "The second one was for Ruby.",
+  "voice": "rose"
+ },
+ "working-abroad.story-4": {
+  "text": "Hi! I'm supposed to sound serious, but I only want the job because of the free concerts!",
+  "voice": "ben"
+ },
+ "working-abroad.story-5": {
+  "text": "He remembered to buy stamps, but he forgot to check the envelopes.",
+  "voice": "rose"
+ },
+ "working-abroad.story-6": {
+  "text": "The next day Ruby received a very polite letter.",
+  "voice": "rose"
+ },
+ "working-abroad.story-7": {
+  "text": "You are willing to work hard and make tea for me? Wonderful!",
+  "voice": "ruby"
+ },
+ "working-abroad.story-8": {
+  "text": "The radio station answered too. They were tired of formal letters, and he got the job.",
+  "voice": "rose"
+ },
+ "working-abroad.listening-1": {
+  "text": "Hello, this is Mr Naidoo from the café.",
+  "voice": "khan"
+ },
+ "working-abroad.listening-2": {
+  "text": "You're supposed to start at nine tomorrow, but we need you at seven.",
+  "voice": "khan"
+ },
+ "working-abroad.listening-3": {
+  "text": "A colleague is ill, and the bread is being delivered early.",
+  "voice": "khan"
+ },
+ "working-abroad.listening-4": {
+  "text": "You aren't obliged to come, but we'd be very grateful.",
+  "voice": "khan"
+ },
+ "working-abroad.listening-5": {
+  "text": "The key is at the hairdresser's next door.",
+  "voice": "khan"
+ },
+ "working-abroad.listening-6": {
+  "text": "Remember to turn off the alarm, or you'll wake up the whole street.",
+  "voice": "khan"
+ },
+ "working-abroad.listening-7": {
+  "text": "And please stop feeding the seagulls. They've started ordering coffee!",
+  "voice": "khan"
+ },
+ "working-abroad.reading-1": {
+  "text": "After school Ruby went to South Africa to work at a rescue centre for penguins.",
+  "voice": "ruby"
+ },
+ "working-abroad.reading-2": {
+  "text": "On her first day she was given boots, a towel and a smelly bucket of fish.",
+  "voice": "ruby"
+ },
+ "working-abroad.reading-3": {
+  "text": "She was supposed to feed forty birds before lunch.",
+  "voice": "ruby"
+ },
+ "working-abroad.reading-4": {
+  "text": "Most of them opened their beaks, but number twelve was stubborn.",
+  "voice": "ruby"
+ },
+ "working-abroad.reading-5": {
+  "text": "He bit her finger, stole the towel and refused to eat.",
+  "voice": "ruby"
+ },
+ "working-abroad.reading-6": {
+  "text": "Ruby tried singing, and suddenly he stopped biting.",
+  "voice": "ruby"
+ },
+ "working-abroad.reading-7": {
+  "text": "Three months later she had to say goodbye to him on the beach.",
+  "voice": "ruby"
+ },
+ "working-abroad.reading-8": {
+  "text": "He didn't look back, but he still had my towel!",
+  "voice": "ruby"
+ },
+ "working-abroad.tell-1": {
+  "text": "I am applying for this internship because I am interested in animals.",
+  "voice": "khan"
+ },
+ "working-abroad.tell-2": {
+  "text": "I have some experience with dogs, and I am good at working in a team.",
+  "voice": "khan"
+ },
+ "working-abroad.tell-3": {
+  "text": "I am willing to get up early. I will even clean the cages.",
+  "voice": "khan"
+ },
+ "under-pressure.peer-pressure": {
+  "text": "peer pressure",
+  "voice": "rose"
+ },
+ "under-pressure.dare": {
+  "text": "dare",
+  "voice": "ben"
+ },
+ "under-pressure.to-expect": {
+  "text": "to expect",
+  "voice": "ruby"
+ },
+ "under-pressure.to-encourage": {
+  "text": "to encourage",
+  "voice": "khan"
+ },
+ "under-pressure.to-persuade": {
+  "text": "to persuade",
+  "voice": "khan"
+ },
+ "under-pressure.s01": {
+  "text": "They want me to do a silly dare.",
+  "voice": "rose"
+ },
+ "under-pressure.s02": {
+  "text": "Peer pressure can be very strong.",
+  "voice": "khan"
+ },
+ "under-pressure.s03": {
+  "text": "My parents expect me to be home at ten.",
+  "voice": "ben"
+ },
+ "under-pressure.s04": {
+  "text": "She encouraged him to say no.",
+  "voice": "ruby"
+ },
+ "under-pressure.s05": {
+  "text": "Nobody can persuade me to smoke.",
+  "voice": "rose"
+ },
+ "under-pressure.s06": {
+  "text": "Do you want us to wait?",
+  "voice": "khan"
+ },
+ "under-pressure.gang": {
+  "text": "gang",
+  "voice": "khan"
+ },
+ "under-pressure.cigarette": {
+  "text": "cigarette",
+  "voice": "ben"
+ },
+ "under-pressure.graffiti": {
+  "text": "graffiti",
+  "voice": "ben"
+ },
+ "under-pressure.to-spray": {
+  "text": "to spray",
+  "voice": "khan"
+ },
+ "under-pressure.police": {
+  "text": "police",
+  "voice": "rose"
+ },
+ "under-pressure.s07": {
+  "text": "I saw them spraying graffiti on the wall.",
+  "voice": "ben"
+ },
+ "under-pressure.s08": {
+  "text": "The police are looking for the gang.",
+  "voice": "ruby"
+ },
+ "under-pressure.s09": {
+  "text": "We heard someone laughing behind us.",
+  "voice": "rose"
+ },
+ "under-pressure.s10": {
+  "text": "He offered me a cigarette.",
+  "voice": "ben"
+ },
+ "under-pressure.s11": {
+  "text": "She watched him walking away.",
+  "voice": "ruby"
+ },
+ "under-pressure.s12": {
+  "text": "I don't want to belong to this gang.",
+  "voice": "rose"
+ },
+ "under-pressure.to-stare": {
+  "text": "to stare",
+  "voice": "ruby"
+ },
+ "under-pressure.to-giggle": {
+  "text": "to giggle",
+  "voice": "khan"
+ },
+ "under-pressure.to-lean": {
+  "text": "to lean",
+  "voice": "rose"
+ },
+ "under-pressure.silent": {
+  "text": "silent",
+  "voice": "ruby"
+ },
+ "under-pressure.pavement": {
+  "text": "pavement",
+  "voice": "rose"
+ },
+ "under-pressure.s13": {
+  "text": "He stood staring at his phone.",
+  "voice": "khan"
+ },
+ "under-pressure.s14": {
+  "text": "Everybody was silent for a moment.",
+  "voice": "ben"
+ },
+ "under-pressure.s15": {
+  "text": "They sat giggling in the last row.",
+  "voice": "ruby"
+ },
+ "under-pressure.s16": {
+  "text": "My friend came running along the pavement.",
+  "voice": "rose"
+ },
+ "under-pressure.s17": {
+  "text": "Don't lean against that wall!",
+  "voice": "khan"
+ },
+ "under-pressure.s18": {
+  "text": "She lay crying on her bed.",
+  "voice": "ben"
+ },
+ "under-pressure.to-object-to": {
+  "text": "to object to",
+  "voice": "khan"
+ },
+ "under-pressure.to-insist-on": {
+  "text": "to insist on",
+  "voice": "rose"
+ },
+ "under-pressure.to-interfere": {
+  "text": "to interfere",
+  "voice": "ben"
+ },
+ "under-pressure.piercing": {
+  "text": "piercing",
+  "voice": "ruby"
+ },
+ "under-pressure.privacy": {
+  "text": "privacy",
+  "voice": "rose"
+ },
+ "under-pressure.s19": {
+  "text": "I don't like him reading my messages.",
+  "voice": "ruby"
+ },
+ "under-pressure.s20": {
+  "text": "Everyone has a right to privacy.",
+  "voice": "khan"
+ },
+ "under-pressure.s21": {
+  "text": "My parents object to me getting a piercing.",
+  "voice": "ben"
+ },
+ "under-pressure.s22": {
+  "text": "Please don't interfere in our argument.",
+  "voice": "ruby"
+ },
+ "under-pressure.s23": {
+  "text": "She insisted on us telling the truth.",
+  "voice": "rose"
+ },
+ "under-pressure.s24": {
+  "text": "Do you mind me opening the window?",
+  "voice": "khan"
+ },
+ "under-pressure.annoying": {
+  "text": "annoying",
+  "voice": "khan"
+ },
+ "under-pressure.to-tease": {
+  "text": "to tease",
+  "voice": "ben"
+ },
+ "under-pressure.to-criticise": {
+  "text": "to criticise",
+  "voice": "ruby"
+ },
+ "under-pressure.to-interrupt": {
+  "text": "to interrupt",
+  "voice": "ruby"
+ },
+ "under-pressure.stress": {
+  "text": "stress",
+  "voice": "ben"
+ },
+ "under-pressure.s25": {
+  "text": "My brother is always teasing me.",
+  "voice": "ben"
+ },
+ "under-pressure.s26": {
+  "text": "Stress can make you ill.",
+  "voice": "ruby"
+ },
+ "under-pressure.s27": {
+  "text": "You're always criticising my clothes!",
+  "voice": "rose"
+ },
+ "under-pressure.s28": {
+  "text": "Please don't interrupt me.",
+  "voice": "khan"
+ },
+ "under-pressure.s29": {
+  "text": "That noise is really annoying.",
+  "voice": "ben"
+ },
+ "under-pressure.s30": {
+  "text": "They were always complaining about the music.",
+  "voice": "rose"
+ },
+ "under-pressure.barrel": {
+  "text": "barrel",
+  "voice": "rose"
+ },
+ "under-pressure.widow": {
+  "text": "widow",
+  "voice": "ben"
+ },
+ "under-pressure.fame": {
+  "text": "fame",
+  "voice": "khan"
+ },
+ "under-pressure.stunt": {
+  "text": "stunt",
+  "voice": "ben"
+ },
+ "under-pressure.to-survive": {
+  "text": "to survive",
+  "voice": "ben"
+ },
+ "under-pressure.mattress": {
+  "text": "mattress",
+  "voice": "khan"
+ },
+ "under-pressure.teacher": {
+  "text": "teacher",
+  "voice": "ben"
+ },
+ "under-pressure.manager": {
+  "text": "manager",
+  "voice": "khan"
+ },
+ "under-pressure.cannon": {
+  "text": "cannon",
+  "voice": "ruby"
+ },
+ "under-pressure.to-advise": {
+  "text": "to advise",
+  "voice": "ben"
+ },
+ "under-pressure.dialog-1": {
+  "text": "Hi. The others want me to jump off the bridge.",
+  "voice": "ben"
+ },
+ "under-pressure.dialog-2": {
+  "text": "What? That's dangerous!",
+  "voice": "ruby"
+ },
+ "under-pressure.dialog-3": {
+  "text": "I know. But I can hear them laughing at me.",
+  "voice": "ben"
+ },
+ "under-pressure.dialog-4": {
+  "text": "Real friends don't expect you to do that.",
+  "voice": "ruby"
+ },
+ "under-pressure.dialog-5": {
+  "text": "They're always saying that I'm a coward.",
+  "voice": "ben"
+ },
+ "under-pressure.dialog-6": {
+  "text": "It takes courage to say no.",
+  "voice": "ruby"
+ },
+ "under-pressure.dialog-7": {
+  "text": "Do you mind me walking home with you?",
+  "voice": "ben"
+ },
+ "under-pressure.dialog-8": {
+  "text": "Not at all. Let's go!",
+  "voice": "ruby"
+ },
+ "under-pressure.dialog-9": {
+  "text": "Wait. Look at them standing there. Nobody is jumping!",
+  "voice": "ben"
+ },
+ "under-pressure.dialog-10": {
+  "text": "Of course not. They're scared too.",
+  "voice": "ruby"
+ },
+ "under-pressure.dialog-11": {
+  "text": "And the water is only knee-deep. I measured it this morning!",
+  "voice": "ben"
+ },
+ "under-pressure.story-1": {
+  "text": "Everybody in Ruby's class was wearing the same expensive jacket.",
+  "voice": "rose"
+ },
+ "under-pressure.story-2": {
+  "text": "Ruby saw the others staring at her old coat.",
+  "voice": "rose"
+ },
+ "under-pressure.story-3": {
+  "text": "They're always criticising my clothes. I need that jacket, Grandma Rose!",
+  "voice": "ruby"
+ },
+ "under-pressure.story-4": {
+  "text": "I don't want you to be unhappy, dear. Wait here.",
+  "voice": "rose"
+ },
+ "under-pressure.story-5": {
+  "text": "Rose came back carrying a red leather jacket from 1968.",
+  "voice": "rose"
+ },
+ "under-pressure.story-6": {
+  "text": "The next day Ruby walked into the classroom, and everybody was silent.",
+  "voice": "rose"
+ },
+ "under-pressure.story-7": {
+  "text": "By Friday six girls had asked Rose for old clothes.",
+  "voice": "rose"
+ },
+ "under-pressure.story-8": {
+  "text": "Now they all look the same again. But my attic is empty at last!",
+  "voice": "rose"
+ },
+ "under-pressure.listening-1": {
+  "text": "Today's letter is from a girl who is under a lot of stress.",
+  "voice": "khan"
+ },
+ "under-pressure.listening-2": {
+  "text": "Her friends want her to smoke, and she can't say no.",
+  "voice": "khan"
+ },
+ "under-pressure.listening-3": {
+  "text": "At home her parents are always complaining about her grades.",
+  "voice": "khan"
+ },
+ "under-pressure.listening-4": {
+  "text": "First, you are not alone. Many people feel the same.",
+  "voice": "khan"
+ },
+ "under-pressure.listening-5": {
+  "text": "Practise one short sentence: “No thanks, I don't like it.”",
+  "voice": "khan"
+ },
+ "under-pressure.listening-6": {
+  "text": "Then talk to an adult you trust, and don't wait until it gets worse.",
+  "voice": "khan"
+ },
+ "under-pressure.listening-7": {
+  "text": "And tell your parents that you'd like them to listen, not to shout.",
+  "voice": "khan"
+ },
+ "under-pressure.reading-1": {
+  "text": "In 1901 Annie Taylor was a teacher and a widow without much money.",
+  "voice": "rose"
+ },
+ "under-pressure.reading-2": {
+  "text": "She hoped that a dangerous stunt would bring her fame.",
+  "voice": "rose"
+ },
+ "under-pressure.reading-3": {
+  "text": "On her 63rd birthday she climbed into a barrel with a mattress inside.",
+  "voice": "rose"
+ },
+ "under-pressure.reading-4": {
+  "text": "Thousands of people stood watching when it went over Niagara Falls.",
+  "voice": "rose"
+ },
+ "under-pressure.reading-5": {
+  "text": "She was the first person to survive this.",
+  "voice": "rose"
+ },
+ "under-pressure.reading-6": {
+  "text": "Afterwards she advised everybody not to try it. She would rather stand in front of a cannon!",
+  "voice": "rose"
+ },
+ "under-pressure.reading-7": {
+  "text": "But the money didn't come, and her manager ran away with the barrel.",
+  "voice": "rose"
+ },
+ "under-pressure.reading-8": {
+  "text": "I don't want anybody to call me a coward again. I just like dry feet!",
+  "voice": "ben"
+ },
+ "under-pressure.tell-1": {
+  "text": "Last year some boys wanted me to steal sweets from a shop.",
+  "voice": "ben"
+ },
+ "under-pressure.tell-2": {
+  "text": "I felt nervous, because I could see them waiting outside.",
+  "voice": "ben"
+ },
+ "under-pressure.tell-3": {
+  "text": "In the end I said no and went home. Now I've got better friends.",
+  "voice": "ben"
+ },
+ "making-headlines.civil-rights": {
+  "text": "civil rights",
+  "voice": "rose"
+ },
+ "making-headlines.protest": {
+  "text": "protest",
+  "voice": "ben"
+ },
+ "making-headlines.to-march": {
+  "text": "to march",
+  "voice": "rose"
+ },
+ "making-headlines.to-demand": {
+  "text": "to demand",
+  "voice": "rose"
+ },
+ "making-headlines.leader": {
+  "text": "leader",
+  "voice": "rose"
+ },
+ "making-headlines.s01": {
+  "text": "Marching through the city, they sang old songs.",
+  "voice": "ruby"
+ },
+ "making-headlines.s02": {
+  "text": "They demanded the same rights for everyone.",
+  "voice": "rose"
+ },
+ "making-headlines.s03": {
+  "text": "Written in one night, the speech became famous.",
+  "voice": "khan"
+ },
+ "making-headlines.s04": {
+  "text": "The people standing at the back couldn't hear the leader.",
+  "voice": "ben"
+ },
+ "making-headlines.s05": {
+  "text": "Thousands of people joined the protest.",
+  "voice": "ruby"
+ },
+ "making-headlines.s06": {
+  "text": "Knowing the danger, she stayed at home.",
+  "voice": "rose"
+ },
+ "making-headlines.journalist": {
+  "text": "journalist",
+  "voice": "ben"
+ },
+ "making-headlines.source": {
+  "text": "source",
+  "voice": "ben"
+ },
+ "making-headlines.statement": {
+  "text": "statement",
+  "voice": "ben"
+ },
+ "making-headlines.to-publish": {
+  "text": "to publish",
+  "voice": "rose"
+ },
+ "making-headlines.to-quote": {
+  "text": "to quote",
+  "voice": "khan"
+ },
+ "making-headlines.s07": {
+  "text": "When asked about her source, the journalist smiled.",
+  "voice": "khan"
+ },
+ "making-headlines.s08": {
+  "text": "The mayor published a short statement.",
+  "voice": "ben"
+ },
+ "making-headlines.s09": {
+  "text": "While waiting for news, they drank coffee.",
+  "voice": "ruby"
+ },
+ "making-headlines.s10": {
+  "text": "If quoted correctly, the sentence sounds harmless.",
+  "voice": "khan"
+ },
+ "making-headlines.s11": {
+  "text": "Always name your sources when writing a report.",
+  "voice": "ben"
+ },
+ "making-headlines.s12": {
+  "text": "Never quote a person without checking the words.",
+  "voice": "ruby"
+ },
+ "making-headlines.rarely": {
+  "text": "rarely",
+  "voice": "ben"
+ },
+ "making-headlines.injustice": {
+  "text": "injustice",
+  "voice": "khan"
+ },
+ "making-headlines.violence": {
+  "text": "violence",
+  "voice": "ben"
+ },
+ "making-headlines.law": {
+  "text": "law",
+  "voice": "khan"
+ },
+ "making-headlines.equal": {
+  "text": "equal",
+  "voice": "ruby"
+ },
+ "making-headlines.s13": {
+  "text": "Never have I heard such a speech.",
+  "voice": "rose"
+ },
+ "making-headlines.s14": {
+  "text": "They fought injustice without violence.",
+  "voice": "khan"
+ },
+ "making-headlines.s15": {
+  "text": "Rarely does a law change so quickly.",
+  "voice": "ben"
+ },
+ "making-headlines.s16": {
+  "text": "Not only did they march, they also went to court.",
+  "voice": "ruby"
+ },
+ "making-headlines.s17": {
+  "text": "All people are born equal.",
+  "voice": "rose"
+ },
+ "making-headlines.s18": {
+  "text": "Only then did she realise the truth.",
+  "voice": "khan"
+ },
+ "making-headlines.fake-news": {
+  "text": "fake news",
+  "voice": "ben"
+ },
+ "making-headlines.reliable": {
+  "text": "reliable",
+  "voice": "khan"
+ },
+ "making-headlines.to-influence": {
+  "text": "to influence",
+  "voice": "ben"
+ },
+ "making-headlines.to-doubt": {
+  "text": "to doubt",
+  "voice": "khan"
+ },
+ "making-headlines.advertisement": {
+  "text": "advertisement",
+  "voice": "rose"
+ },
+ "making-headlines.s19": {
+  "text": "I do check my sources!",
+  "voice": "ben"
+ },
+ "making-headlines.s20": {
+  "text": "Fake news spreads very fast.",
+  "voice": "rose"
+ },
+ "making-headlines.s21": {
+  "text": "She did tell the truth.",
+  "voice": "khan"
+ },
+ "making-headlines.s22": {
+  "text": "Advertisements do influence us.",
+  "voice": "ben"
+ },
+ "making-headlines.s23": {
+  "text": "I doubt that this photo is real.",
+  "voice": "ruby"
+ },
+ "making-headlines.s24": {
+  "text": "Is this website reliable?",
+  "voice": "rose"
+ },
+ "making-headlines.therefore": {
+  "text": "therefore",
+  "voice": "ruby"
+ },
+ "making-headlines.whereas": {
+  "text": "whereas",
+  "voice": "rose"
+ },
+ "making-headlines.despite": {
+  "text": "despite",
+  "voice": "ruby"
+ },
+ "making-headlines.government": {
+  "text": "government",
+  "voice": "rose"
+ },
+ "making-headlines.debate": {
+  "text": "debate",
+  "voice": "rose"
+ },
+ "making-headlines.s25": {
+  "text": "Despite the rain, thousands of people came.",
+  "voice": "khan"
+ },
+ "making-headlines.s26": {
+  "text": "The government lost the debate.",
+  "voice": "ben"
+ },
+ "making-headlines.s27": {
+  "text": "Despite being tired, she finished the article.",
+  "voice": "ruby"
+ },
+ "making-headlines.s28": {
+  "text": "The law was unfair. Therefore, they protested.",
+  "voice": "rose"
+ },
+ "making-headlines.s29": {
+  "text": "Young people read online, whereas my grandma buys a newspaper.",
+  "voice": "khan"
+ },
+ "making-headlines.s30": {
+  "text": "The debate lasted for five hours.",
+  "voice": "ruby"
+ },
+ "making-headlines.boycott": {
+  "text": "boycott",
+  "voice": "ruby"
+ },
+ "making-headlines.segregation": {
+  "text": "segregation",
+  "voice": "khan"
+ },
+ "making-headlines.to-arrest": {
+  "text": "to arrest",
+  "voice": "ben"
+ },
+ "making-headlines.driver": {
+  "text": "driver",
+  "voice": "ruby"
+ },
+ "making-headlines.passenger": {
+  "text": "passenger",
+  "voice": "khan"
+ },
+ "making-headlines.court": {
+  "text": "court",
+  "voice": "ben"
+ },
+ "making-headlines.to-obey": {
+  "text": "to obey",
+  "voice": "rose"
+ },
+ "making-headlines.unfair": {
+  "text": "unfair",
+  "voice": "rose"
+ },
+ "making-headlines.skin": {
+  "text": "skin",
+  "voice": "rose"
+ },
+ "making-headlines.to-end": {
+  "text": "to end",
+  "voice": "rose"
+ },
+ "making-headlines.dialog-1": {
+  "text": "Listen to this headline: “Head teacher sells school!”",
+  "voice": "ruby"
+ },
+ "making-headlines.dialog-2": {
+  "text": "I doubt that it's true. What's your source?",
+  "voice": "ben"
+ },
+ "making-headlines.dialog-3": {
+  "text": "A boy standing next to me heard it from a friend.",
+  "voice": "ruby"
+ },
+ "making-headlines.dialog-4": {
+  "text": "That isn't very reliable.",
+  "voice": "ben"
+ },
+ "making-headlines.dialog-5": {
+  "text": "But I did call his office!",
+  "voice": "ruby"
+ },
+ "making-headlines.dialog-6": {
+  "text": "What did he say when asked about it?",
+  "voice": "ben"
+ },
+ "making-headlines.dialog-7": {
+  "text": "He laughed. Never have I heard anyone laugh so loudly.",
+  "voice": "ruby"
+ },
+ "making-headlines.dialog-8": {
+  "text": "Then we can't publish it.",
+  "voice": "ben"
+ },
+ "making-headlines.dialog-9": {
+  "text": "Wait, here's his answer in writing. “I am selling my old school bag.”",
+  "voice": "ruby"
+ },
+ "making-headlines.dialog-10": {
+  "text": "One missing word can change everything.",
+  "voice": "ben"
+ },
+ "making-headlines.dialog-11": {
+  "text": "True. Therefore, the headline stays, but we'll add “bag” in very small letters!",
+  "voice": "ruby"
+ },
+ "making-headlines.story-1": {
+  "text": "Looking through old photos, Ben found a picture of a huge crowd.",
+  "voice": "rose"
+ },
+ "making-headlines.story-2": {
+  "text": "That's Washington in August 1963. I was visiting my aunt.",
+  "voice": "rose"
+ },
+ "making-headlines.story-3": {
+  "text": "Never had I seen so many people in one place.",
+  "voice": "rose"
+ },
+ "making-headlines.story-4": {
+  "text": "Despite the heat, Rose had walked with the crowd for hours.",
+  "voice": "rose"
+ },
+ "making-headlines.story-5": {
+  "text": "A man called Martin Luther King spoke about his dream.",
+  "voice": "rose"
+ },
+ "making-headlines.story-6": {
+  "text": "You really did hear that speech? What was it like?",
+  "voice": "ben"
+ },
+ "making-headlines.story-7": {
+  "text": "Standing at the very back, I couldn't see anything. But everybody around me was silent.",
+  "voice": "rose"
+ },
+ "making-headlines.story-8": {
+  "text": "Then a stranger lifted me up. That's how I got the photo, dear.",
+  "voice": "rose"
+ },
+ "making-headlines.listening-1": {
+  "text": "Never has it been so easy to publish a story.",
+  "voice": "ruby"
+ },
+ "making-headlines.listening-2": {
+  "text": "Therefore, you should ask three questions when reading the news.",
+  "voice": "ruby"
+ },
+ "making-headlines.listening-3": {
+  "text": "First, who wrote it? A reliable article names its sources.",
+  "voice": "ruby"
+ },
+ "making-headlines.listening-4": {
+  "text": "Second, how does it make you feel? Fake news wants you to be angry.",
+  "voice": "ruby"
+ },
+ "making-headlines.listening-5": {
+  "text": "Third, does somebody want to sell you something?",
+  "voice": "ruby"
+ },
+ "making-headlines.listening-6": {
+  "text": "Some advertisements look like news, whereas real news looks rather boring.",
+  "voice": "ruby"
+ },
+ "making-headlines.listening-7": {
+  "text": "And do check the date. Yesterday I nearly cancelled a holiday because of a storm in 1987!",
+  "voice": "ruby"
+ },
+ "making-headlines.reading-1": {
+  "text": "In 1955 there was segregation in Montgomery, Alabama.",
+  "voice": "ruby"
+ },
+ "making-headlines.reading-2": {
+  "text": "Black passengers had to give their seats to people with white skin when the bus was full.",
+  "voice": "ruby"
+ },
+ "making-headlines.reading-3": {
+  "text": "Coming home from work one evening, Rosa Parks refused to stand up.",
+  "voice": "ruby"
+ },
+ "making-headlines.reading-4": {
+  "text": "The driver called the police, and she was arrested.",
+  "voice": "ruby"
+ },
+ "making-headlines.reading-5": {
+  "text": "Not only did her friends support her, the whole Black community stopped using the buses.",
+  "voice": "ruby"
+ },
+ "making-headlines.reading-6": {
+  "text": "The boycott lasted 381 days, and Martin Luther King became one of its leaders.",
+  "voice": "ruby"
+ },
+ "making-headlines.reading-7": {
+  "text": "In the end the highest court in the country said that the law was unfair, and segregation on the buses ended.",
+  "voice": "ruby"
+ },
+ "making-headlines.reading-8": {
+  "text": "She didn't obey, dear, and she did change the world. By sitting down.",
+  "voice": "rose"
+ },
+ "making-headlines.tell-1": {
+  "text": "I do believe that social media influences us more than we think.",
+  "voice": "ben"
+ },
+ "making-headlines.tell-2": {
+  "text": "Some people say they are only fun, whereas others feel sad after using them.",
+  "voice": "ben"
+ },
+ "making-headlines.tell-3": {
+  "text": "Therefore, we should talk about them at school. Despite my speech, I'll post it tonight!",
+  "voice": "ben"
+ },
+ "world-of-tomorrow.drone": {
+  "text": "drone",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.satellite": {
+  "text": "satellite",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.robot": {
+  "text": "robot",
+  "voice": "ben"
+ },
+ "world-of-tomorrow.self-driving": {
+  "text": "self-driving",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.to-commute": {
+  "text": "to commute",
+  "voice": "ben"
+ },
+ "world-of-tomorrow.s01": {
+  "text": "This time next week I'll be flying to Florida.",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.s02": {
+  "text": "Drones already deliver medicine.",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.s03": {
+  "text": "In 2050 we will be sitting in self-driving cars.",
+  "voice": "ben"
+ },
+ "world-of-tomorrow.s04": {
+  "text": "Robots won't be doing our homework.",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.s05": {
+  "text": "The satellite is as big as a bus.",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.s06": {
+  "text": "My parents commute by train.",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.researcher": {
+  "text": "researcher",
+  "voice": "ben"
+ },
+ "world-of-tomorrow.disease": {
+  "text": "disease",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.to-solve": {
+  "text": "to solve",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.to-replace": {
+  "text": "to replace",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.decade": {
+  "text": "decade",
+  "voice": "ben"
+ },
+ "world-of-tomorrow.s07": {
+  "text": "By 2040 robots will have replaced many workers.",
+  "voice": "ben"
+ },
+ "world-of-tomorrow.s08": {
+  "text": "Researchers are looking for new medicines.",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.s09": {
+  "text": "By Friday we will have solved the problem.",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.s10": {
+  "text": "This disease will soon have disappeared.",
+  "voice": "ben"
+ },
+ "world-of-tomorrow.s11": {
+  "text": "Prices have changed a lot in the last decade.",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.s12": {
+  "text": "By the end of the year I'll have read fifty books.",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.artificial-intelligence": {
+  "text": "artificial intelligence",
+  "voice": "ben"
+ },
+ "world-of-tomorrow.data": {
+  "text": "data",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.gene": {
+  "text": "gene",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.vaccine": {
+  "text": "vaccine",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.to-predict": {
+  "text": "to predict",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.s13": {
+  "text": "The new vaccine is said to be safe.",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.s14": {
+  "text": "Can artificial intelligence predict the weather?",
+  "voice": "ben"
+ },
+ "world-of-tomorrow.s15": {
+  "text": "Temperatures are expected to rise.",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.s16": {
+  "text": "Our genes come from both parents.",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.s17": {
+  "text": "This app is believed to collect our data.",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.s18": {
+  "text": "Never share your personal data online.",
+  "voice": "ben"
+ },
+ "world-of-tomorrow.useless": {
+  "text": "useless",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.harmful": {
+  "text": "harmful",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.affordable": {
+  "text": "affordable",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.happiness": {
+  "text": "happiness",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.to-rebuild": {
+  "text": "to rebuild",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.s19": {
+  "text": "Without electricity this phone is useless.",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.s20": {
+  "text": "Money can't buy happiness.",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.s21": {
+  "text": "Electric cars must become affordable.",
+  "voice": "ben"
+ },
+ "world-of-tomorrow.s22": {
+  "text": "Too much screen time can be harmful.",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.s23": {
+  "text": "They rebuilt the bridge after the storm.",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.s24": {
+  "text": "The end of the film was unexpected.",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.kind-of": {
+  "text": "kind of",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.opposite": {
+  "text": "opposite",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.liquid": {
+  "text": "liquid",
+  "voice": "ben"
+ },
+ "world-of-tomorrow.gadget": {
+  "text": "gadget",
+  "voice": "ben"
+ },
+ "world-of-tomorrow.to-describe": {
+  "text": "to describe",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.s25": {
+  "text": "It's a gadget you use for finding your keys.",
+  "voice": "ben"
+ },
+ "world-of-tomorrow.s26": {
+  "text": "What's the opposite of dangerous?",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.s27": {
+  "text": "It's a person who works in space.",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.s28": {
+  "text": "It's a kind of liquid.",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.s29": {
+  "text": "Can you describe it?",
+  "voice": "ben"
+ },
+ "world-of-tomorrow.s30": {
+  "text": "I don't know the word, but it looks like a spoon.",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.spacecraft": {
+  "text": "spacecraft",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.record": {
+  "text": "record",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.greeting": {
+  "text": "greeting",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.alien": {
+  "text": "alien",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.planet": {
+  "text": "planet",
+  "voice": "ben"
+ },
+ "world-of-tomorrow.golden": {
+  "text": "golden",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.to-launch": {
+  "text": "to launch",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.star": {
+  "text": "star",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.solar-system": {
+  "text": "solar system",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.distance": {
+  "text": "distance",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.dialog-1": {
+  "text": "Meet Bertie! He's said to be the cleverest robot in the world.",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.dialog-2": {
+  "text": "Wow! What can he do?",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.dialog-3": {
+  "text": "Everything! By tonight he will have cleaned the whole house.",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.dialog-4": {
+  "text": "And what will you be doing?",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.dialog-5": {
+  "text": "I'll be lying on the sofa, playing my guitar.",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.dialog-6": {
+  "text": "What's that thing in his hand?",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.dialog-7": {
+  "text": "It's a kind of brush. You use it for washing plates.",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.dialog-8": {
+  "text": "But he's brushing the cat!",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.dialog-9": {
+  "text": "Oh dear. Bertie, stop!",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.dialog-10": {
+  "text": "I think the cat likes it.",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.dialog-11": {
+  "text": "Well, by next week he will have replaced me completely!",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.story-1": {
+  "text": "Ben had to write an essay about the future, but he preferred to play football.",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.story-2": {
+  "text": "Artificial intelligence will have finished it before I've tied my shoes!",
+  "voice": "ben"
+ },
+ "world-of-tomorrow.story-3": {
+  "text": "The next day Mr Khan read the essay aloud.",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.story-4": {
+  "text": "“In 2050 I will be living on Mars with my wife and my four grandchildren.”",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.story-5": {
+  "text": "“As a teacher I have worked at this school for thirty years.”",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.story-6": {
+  "text": "The whole class was laughing, and Ben was looking for a hole in the floor.",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.story-7": {
+  "text": "It's said to be very clever. But it thinks I'm you!",
+  "voice": "ben"
+ },
+ "world-of-tomorrow.story-8": {
+  "text": "Then you won't mind marking thirty tests tonight, Mr Khan!",
+  "voice": "khan"
+ },
+ "world-of-tomorrow.listening-1": {
+  "text": "In thirty years we'll be living very differently.",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.listening-2": {
+  "text": "Self-driving buses will have replaced most cars in the big cities.",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.listening-3": {
+  "text": "Doctors will be using artificial intelligence every day.",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.listening-4": {
+  "text": "It's expected to find some diseases earlier than humans can.",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.listening-5": {
+  "text": "Changing human genes is more difficult, because we don't know all the risks.",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.listening-6": {
+  "text": "Therefore, we need good laws, not just good gadgets.",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.listening-7": {
+  "text": "And my coffee machine? I'm afraid it still won't be listening to me.",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.reading-1": {
+  "text": "In 1977 two spacecraft were launched to visit the big planets.",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.reading-2": {
+  "text": "Each of them is carrying a golden record for aliens.",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.reading-3": {
+  "text": "On it there are greetings in 55 languages, music by Bach and the sound of whales.",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.reading-4": {
+  "text": "Voyager 1 has already travelled a greater distance than any other machine.",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.reading-5": {
+  "text": "In about 40,000 years it will be flying past another star.",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.reading-6": {
+  "text": "By then it will have been silent for a very long time.",
+  "voice": "rose"
+ },
+ "world-of-tomorrow.reading-7": {
+  "text": "Imagine the first message from outside our solar system!",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.reading-8": {
+  "text": "“Thanks for the record. Have you got anything by the Beatles?”",
+  "voice": "ben"
+ },
+ "world-of-tomorrow.tell-1": {
+  "text": "In twenty years I'll be living in a small house by the sea.",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.tell-2": {
+  "text": "By then I'll have travelled around the world, and I'll be working as an engineer.",
+  "voice": "ruby"
+ },
+ "world-of-tomorrow.tell-3": {
+  "text": "Robots are expected to do the housework. But I'll still be cooking myself!",
+  "voice": "ruby"
+ },
  "exam-1.listening-1": {
   "text": "Hi, it's Ruby! Are you at home on Saturday?",
   "voice": "ruby"

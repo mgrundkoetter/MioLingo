@@ -224,7 +224,7 @@ export function HomeView({ progress, today, onStart, onPlacement, onSchool, onSp
                     Ihr macht gerade <span className="strong">{topic.title}</span>. Das kommt in deinen Sitzungen zuerst dran.
                   </>
                 ) : (
-                  'Was macht ihr gerade in Englisch? Wähl das Thema, dann kommt es in deinen Sitzungen zuerst dran.'
+                  `Was macht ihr gerade in ${language.language}? Wähl das Thema, dann kommt es in deinen Sitzungen zuerst dran.`
                 )}
               </p>
               <a className="btn" href="#/themen">
@@ -236,7 +236,7 @@ export function HomeView({ progress, today, onStart, onPlacement, onSchool, onSp
           {isNew && path.id === 'travel' && paths.some((p) => p.id === 'school') && (
             <section className="note">
               <h2>Lernst du für die Schule?</h2>
-              <p>Der Schulpfad folgt dem Lehrplan für Klasse 5 und 6. Du wählst, was ihr gerade macht, und übst genau das.</p>
+              <p>Der Schulpfad folgt dem Lehrplan bis Klasse 10. Du wählst, was ihr gerade macht, und übst genau das.</p>
               <button className="btn" onClick={onSchool}>
                 Für die Schule lernen
               </button>

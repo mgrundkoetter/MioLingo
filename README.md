@@ -44,7 +44,55 @@ Tippe auf „Sitzung starten“, den Rest stellt die App zusammen. Zuerst kommen
 - **Hörmodus:** Geschichten und Dialoge, die du schon kennst, laufen am Stück, zum Beispiel beim Spazieren. Beim Mitlesen kannst du dir jedes Wort einzeln übersetzen lassen.
 - **Stufentest:** Am Ende jeder Stufe prüfst du, was beim Hören, Schreiben und Sprechen sitzt.
 - **Einstufung:** Du fängst nicht bei null an? Ein Test von etwa fünf Minuten schlägt dir die passende Einheit vor.
-- **Paare-Sprint:** Für zwischendurch findest du in 90 Sekunden so viele Wortpaare wie möglich und jagst deinen eigenen Rekord. Auf dem Weg nach oben warten Bronze, Silber, Gold und Platin.
+- **Paare-Sprint:** Für zwischendurch, mehr dazu [weiter unten](#die-herausforderung-im-paare-sprint).
+- **Für die Schule:** Statt nach Reisethemen lernst du nach dem Lehrplan, mehr dazu [weiter unten](#für-die-schule).
+
+## Die Herausforderung im Paare-Sprint
+
+Du hast 90 Sekunden, um so viele Wortpaare wie möglich zu finden. Gespielt wird mit Wörtern, die du schon gelernt hast. Ein Fehlgriff kostet zwei Sekunden, Raten lohnt sich also nicht.
+
+| Stufe | Paare in einer Runde |
+|---|---|
+| Bronze | 30 |
+| Silber | 50 |
+| Gold | 70 |
+| Platin | 90 |
+
+Für Platin musst du jede Sekunde ein Paar treffen, das schaffen nur die Schnellsten. Die App merkt sich deinen Rekord und zeigt dir, wie viele Paare bis zur nächsten Stufe fehlen.
+
+## Für die Schule
+
+Jede der vier Apps hat zwei Lernpfade. **Reise und Alltag** ist voreingestellt. Der **Schulpfad** folgt dem Lehrplan für Gymnasien in Sachsen.
+
+| Sprache | Klassen | Lehrplan |
+|---|---|---|
+| Englisch | 5 bis 10 | [ansehen](https://www.schulportal.sachsen.de/lplandb/lehrplan/file/71/TpPKRFRe1xladHJ6Nk2L) |
+| Französisch | 6 bis 10 | [ansehen](https://www.schulportal.sachsen.de/lplandb/lehrplan/file/98/lp41FDcHqKv4e8YOkvII) |
+| Spanisch | 6 bis 10 | [ansehen](https://www.schulportal.sachsen.de/lplandb/lehrplan/file/115/ortYFqmIrIQpobjHCWJR) |
+| Italienisch | 6 bis 10 | [ansehen](https://www.schulportal.sachsen.de/lplandb/lehrplan/file/136/ouOqFbAlRhv9JQDa7krJ) |
+
+Französisch, Spanisch und Italienisch sind auf die zweite Fremdsprache ab Klasse 6 ausgelegt. Fängst du später an oder gehst du auf eine andere Schule, wählst du einfach die Klasse, deren Themen passen.
+
+<p>
+  <img src="docs/schule-themen.png" width="24%" alt="Themenliste mit Auswahl der Klasse und Grammatikthemen">
+  <img src="docs/schule-start.png" width="24%" alt="Startseite im Schulpfad mit dem Thema aus dem Unterricht">
+  <img src="docs/schule-pfad.png" width="24%" alt="Einstellungen mit den Lernpfaden „Reise und Alltag“ und „Schule“">
+</p>
+
+**So wechselst du den Pfad:**
+
+1. Beim ersten Start tippst du auf der Startseite auf „Für die Schule lernen“.
+2. Später öffnest du oben rechts die Einstellungen und wählst unter „Lernpfad“ den Schulpfad oder „Reise und Alltag“.
+
+Du kannst jederzeit hin und her wechseln. Deine Wörter, deine Serie und deine Rekorde bleiben erhalten.
+
+**So lernst du damit:**
+
+- **Thema wählen:** Such deine Klasse aus und tippe an, was ihr gerade macht, zum Beispiel „simple past“ oder „Wetter“. Das kommt in deinen Sitzungen zuerst dran, danach geht es im Pfad weiter.
+- **Klassenarbeit:** „Für die Arbeit üben“ mischt Wörter und Sätze aus den fertigen Lektionen eines Themas.
+- **Rechtschreibung:** Fehlende Akzente und Apostrophe zählen als Fehler, wie in der Schule.
+
+Alle Texte sind selbst geschrieben. Der Schulpfad gehört zu keinem Schulbuch und keinem Verlag.
 
 ## Deine Bilder
 
@@ -87,21 +135,6 @@ MioLingo hat drei Schwestern. Sie funktionieren genauso, haben aber eigene Figur
   <img src="docs/englisch-dialog.png" width="24%" alt="Englischer Dialog mit Ruby am ersten Schultag">
   <img src="docs/englisch-bild.png" width="24%" alt="Einheit „Meine Schule“ mit dem halb aufgedeckten Bild der Tower Bridge">
 </p>
-
-### Englisch für die Schule
-
-MyLingo hat zusätzlich einen Schulpfad für Klasse 5 und 6. Er folgt dem [Lehrplan für Gymnasien in Sachsen](https://www.schulportal.sachsen.de/lplandb/) und lässt sich beim ersten Start oder in den Einstellungen wählen.
-
-- **Thema wählen:** Du tippst an, was ihr gerade macht, zum Beispiel „simple past“ oder „Wetter“. Das kommt in deinen Sitzungen zuerst dran, danach geht es im Pfad weiter.
-- **Klassenarbeit:** „Für die Arbeit üben“ mischt Wörter und Sätze aus den fertigen Lektionen eines Themas.
-- **Rechtschreibung:** Ein fehlender Apostroph zählt als Fehler, wie in der Schule.
-
-| Klasse | Einheiten |
-|---|---|
-| 5 | Meine Schule; Familie und Haustiere; Zuhause und Tagesablauf; Unterwegs in der Stadt; Kleidung, Essen und Feiern; Mein Wochenende; Gesundheit und Freundschaft |
-| 6 | Reise nach Dublin; Auf dem Land; Sturm an der Küste; Ankunft in New York; Feste und meine Region; Essen und Kochen; Schule und Regeln; Medien, Arbeit und Umwelt |
-
-Alle Texte sind selbst geschrieben. Der Schulpfad gehört zu keinem Schulbuch und keinem Verlag.
 
 **[MonLingo](https://mgrundkoetter.github.io/MioLingo/fr/)** ist für Französisch und beginnt ganz von vorn. Die Bilder führen durch Frankreich, Belgien, die Schweiz und Kanada. Akzente zählen hier mit: Fehlt einer, kommt die Aufgabe noch einmal.
 

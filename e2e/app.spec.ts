@@ -1027,11 +1027,12 @@ test('Einstufung aus den Einstellungen überspringt Einheiten', async ({ page })
     await expect(page.locator('.feedback')).toHaveCount(0)
   }
   expect(heard).toBe(1)
-  await expect(page.getByText(`Einheit ${units.length}, ${units.at(-1)!.title}`)).toBeVisible()
+  const travel = units.filter((u) => !u.schoolOnly)
+  await expect(page.getByText(`Einheit ${travel.length}, ${travel.at(-1)!.title}`)).toBeVisible()
 
   await button(page, 'Eine früher').click()
-  const entry = units.at(-2)!
-  await expect(page.getByText(`Einheit ${units.length - 1}, ${entry.title}`)).toBeVisible()
+  const entry = travel.at(-2)!
+  await expect(page.getByText(`Einheit ${travel.length - 1}, ${entry.title}`)).toBeVisible()
   await button(page, 'Hier anfangen').click()
   await expect(page.getByText(`${entry.title}, Lektion 1`)).toBeVisible()
 

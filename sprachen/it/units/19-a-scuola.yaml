@@ -1,0 +1,360 @@
+id: a-scuola
+title: "Schule"
+subtitle: "Vom Stundenplan erzählen, Fragen stellen und Schulsachen benennen"
+stage: 2
+schoolOnly: true
+picture:
+  it: "Le due torri di Bologna"
+  de: "Die zwei Türme von Bologna"
+  about: "Der Asinelli-Turm ist rund 97 Meter hoch, die Garisenda daneben nur 48 Meter und stark geneigt. Beide stammen aus dem Mittelalter, als reiche Familien um die Wette in die Höhe bauten. Bologna hat auch die älteste Universität Europas, als Gründungsjahr gilt 1088."
+lessons:
+  - rule:
+      id: fragewoerter
+      title: "Fragewörter: chi, che cosa, quale"
+      text:
+        - "Das Fragewort steht vorn, danach kommt gleich das Verb: *Chi è? Che cosa studi? Dove abiti?*"
+        - "„Welcher“ heißt *quale*, bei mehreren *quali*. *Perché* heißt „warum“ und auch „weil“."
+      examples:
+        - { it: "Chi è la nuova insegnante?", de: "Wer ist die neue Lehrerin?" }
+        - { it: "Quali libri leggi?", de: "Welche Bücher liest du?" }
+        - { it: "Perché ridi? Perché sono contento.", de: "Warum lachst du? Weil ich froh bin." }
+      note: "Vor *è* wird *quale* kurz und hat keinen Apostroph: *Qual è la tua aula?*"
+    discover:
+      sentences: [ s01, s04 ]
+      q: "Einmal steht „quale“, einmal „quali“. Woran liegt das?"
+      options:
+        - "Daran, ob eins oder mehrere gemeint sind"
+        - "Daran, ob das Wort männlich oder weiblich ist"
+        - "Daran, wer fragt"
+    words:
+      - { id: la-materia, it: "la materia", de: "das Schulfach" }
+      - { id: la-classe, it: "la classe", de: "die Klasse" }
+      - { id: laula, it: "l'aula", de: "das Klassenzimmer" }
+      - { id: il-compagno-di-banco, it: "il compagno di banco", de: "der Banknachbar" }
+      - { id: la-matematica, it: "la matematica", de: "Mathe" }
+    sentences:
+      - { id: s01, it: "Quale materia ti piace di più?", de: "Welches Fach gefällt dir am besten?", alt: [ "Che materia ti piace di più?", "Quale materia preferisci?" ], gap: [ "Quale", "Chi", "Dove" ], why: "Du fragst „welches“, also *quale*.", rule: fragewoerter }
+      - { id: s02, it: "Chi è il tuo compagno di banco?", de: "Wer ist dein Banknachbar?", alt: [ "Il tuo compagno di banco chi è?" ], gap: [ "Chi", "Perché", "Quanto" ], why: "Du fragst nach einer Person, also *chi*.", rule: fragewoerter }
+      - { id: s03, it: "Perché studi matematica stasera?", de: "Warum lernst du heute Abend Mathe?", alt: [ "Perché stasera studi matematica?" ], gap: [ "Perché", "Quale", "Chi" ], why: "Du fragst nach dem Grund, also *perché*.", rule: fragewoerter }
+      - { id: s04, it: "Quali materie hai oggi?", de: "Welche Fächer hast du heute?", alt: [ "Che materie hai oggi?", "Oggi quali materie hai?" ], gap: [ "Quali", "Quale", "Chi" ], why: "*Materie* ist Mehrzahl, also *quali*.", rule: fragewoerter }
+      - { id: s05, it: "La nostra aula è molto grande.", de: "Unser Klassenzimmer ist sehr groß." }
+      - { id: s06, it: "Che cosa fate in classe oggi?", de: "Was macht ihr heute in der Klasse?", alt: [ "Cosa fate in classe oggi?", "Che cosa fate oggi in classe?", "Cosa fate oggi in classe?" ] }
+  - rule:
+      id: ordnungszahlen
+      title: "Der erste, der zweite: primo, secondo"
+      text:
+        - "Bis zehn lernst du die Wörter einzeln: *primo, secondo, terzo, quarto, quinto, sesto, settimo, ottavo, nono, decimo*."
+        - "Ab elf hängst du -esimo an die Zahl, der letzte Vokal fällt weg: *undici, undicesimo* und *venti, ventesimo*."
+      examples:
+        - { it: "la prima lezione", de: "die erste Unterrichtsstunde" }
+        - { it: "il terzo piano", de: "der dritte Stock" }
+        - { it: "il trentesimo giorno", de: "der dreißigste Tag" }
+      note: "Bei *tre* und *sei* bleibt der Vokal: *ventitreesimo, ventiseiesimo*."
+    discover:
+      sentences: [ s07, s09 ]
+      q: "Warum enden „prima“ und „terza“ auf -a?"
+      options:
+        - "Weil „lezione“ und „fila“ weiblich sind"
+        - "Weil mehrere gemeint sind"
+        - "Weil sie vor dem Verb stehen"
+    words:
+      - { id: terzo, it: "terzo", de: "dritter" }
+      - { id: quinto, it: "quinto", de: "fünfter" }
+      - { id: la-fila, it: "la fila", de: "die Reihe" }
+      - { id: la-pagina, it: "la pagina", de: "die Seite" }
+      - { id: il-banco, it: "il banco", de: "die Schulbank" }
+    sentences:
+      - { id: s07, it: "La prima lezione è alle otto.", de: "Die erste Stunde ist um acht.", gap: [ "prima", "primo", "uno" ], why: "*Lezione* ist weiblich, also *prima*.", rule: ordnungszahlen }
+      - { id: s08, it: "Leo fa la quinta elementare.", de: "Leo geht in die fünfte Klasse der Grundschule.", alt: [ "Leo è in quinta elementare." ], gap: [ "quinta", "quinto", "cinque" ], why: "*La* zeigt: *classe* ist gemeint, also *quinta*.", rule: ordnungszahlen }
+      - { id: s09, it: "Il mio banco è in terza fila.", de: "Meine Schulbank steht in der dritten Reihe.", gap: [ "terza", "terzo", "tre" ], why: "*Fila* ist weiblich, also *terza*.", rule: ordnungszahlen }
+      - { id: s10, it: "Oggi è il ventesimo giorno di scuola.", de: "Heute ist der zwanzigste Schultag.", gap: [ "ventesimo", "venti", "ventesima" ], why: "*Giorno* ist männlich, also *ventesimo*.", rule: ordnungszahlen }
+      - { id: s11, it: "Apriamo il libro a pagina venti.", de: "Wir schlagen das Buch auf Seite zwanzig auf." }
+      - { id: s12, it: "Il primo giorno di scuola sono sempre stanco.", de: "Am ersten Schultag bin ich immer müde.", alt: [ "Il primo giorno di scuola sono sempre stanca.", "Sono sempre stanco il primo giorno di scuola." ] }
+  - rule:
+      id: stare-dare
+      title: "Stare und dare: sto, do"
+      text:
+        - "*Stare* sagt, wie es jemandem geht oder wo er bleibt. *Dare* heißt „geben“. Beide gehen fast gleich."
+        - "*Sto, stai, sta, stiamo, state, stanno* und *do, dai, dà, diamo, date, danno*."
+      examples:
+        - { it: "Come stai?", de: "Wie geht es dir?" }
+        - { it: "Stiamo a casa.", de: "Wir bleiben zu Hause." }
+        - { it: "Do la penna a Leo.", de: "Ich gebe Leo den Kuli." }
+      note: "*Dà* hat einen Akzent, damit man es nicht mit *da* („von“) verwechselt."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Was drückt „stare“ in diesen Sätzen aus?"
+      options:
+        - "Wie es jemandem geht und wo jemand bleibt"
+        - "Was jemand besitzt"
+        - "Wohin jemand geht"
+    words:
+      - { id: la-penna, it: "la penna", de: "der Kugelschreiber" }
+      - { id: la-gomma, it: "la gomma", de: "der Radiergummi" }
+      - { id: il-quaderno, it: "il quaderno", de: "das Heft" }
+      - { id: dare, it: "dare", de: "geben" }
+      - { id: attento, it: "attento", de: "aufmerksam" }
+    sentences:
+      - { id: s13, it: "Come stanno i tuoi genitori?", de: "Wie geht es deinen Eltern?", alt: [ "I tuoi genitori come stanno?" ], gap: [ "stanno", "sta", "danno" ], why: "Es sind zwei Personen, also *stanno*.", rule: stare-dare }
+      - { id: s14, it: "Oggi sto a casa perché piove.", de: "Heute bleibe ich zu Hause, weil es regnet.", alt: [ "Oggi resto a casa perché piove." ], gap: [ "sto", "do", "stai" ], why: "„Ich bleibe“ heißt hier *sto*.", rule: stare-dare }
+      - { id: s15, it: "L'insegnante dà un quaderno a Leo.", de: "Die Lehrerin gibt Leo ein Heft.", alt: [ "L'insegnante dà a Leo un quaderno." ], gap: [ "dà", "do", "danno" ], why: "Eine Person gibt etwas, also *dà*.", rule: stare-dare }
+      - { id: s16, it: "Dai la gomma a Marco?", de: "Gibst du Marco den Radiergummi?", alt: [ "Dai a Marco la gomma?" ], gap: [ "Dai", "Dà", "Stai" ], why: "„Du gibst“ heißt *dai*.", rule: stare-dare }
+      - { id: s17, it: "Dobbiamo stare attenti in classe.", de: "Wir müssen im Unterricht aufpassen.", alt: [ "In classe dobbiamo stare attenti.", "Dobbiamo stare attente in classe." ] }
+      - { id: s18, it: "Questa penna è di Giulia.", de: "Dieser Kugelschreiber gehört Giulia." }
+  - rule:
+      id: dire-bere
+      title: "Sagen und trinken: dico, bevo"
+      text:
+        - "*Dire* (sagen) und *bere* (trinken) sind verkürzte Wörter. In den Formen kommt der längere Stamm wieder hervor: *dic-* und *bev-*."
+        - "Also *dico, dici, dice, diciamo, dite, dicono* und *bevo, bevi, beve, beviamo, bevete, bevono*."
+      examples:
+        - { it: "Dico la verità.", de: "Ich sage die Wahrheit." }
+        - { it: "Leo beve il latte.", de: "Leo trinkt die Milch." }
+        - { it: "Che cosa dite?", de: "Was sagt ihr?" }
+      note: "Nur *dite* hat kein c. In *dico* klingt das c wie k, in *dici* und *dice* wie „tsch“."
+    discover:
+      sentences: [ s20, s22 ]
+      q: "„Trinken“ heißt „bere“. Welcher Buchstabe kommt in diesen Formen dazu?"
+      options:
+        - "Ein v"
+        - "Ein c"
+        - "Ein s"
+    words:
+      - { id: dire, it: "dire", de: "sagen" }
+      - { id: la-risposta, it: "la risposta", de: "die Antwort" }
+      - { id: la-ricreazione, it: "la ricreazione", de: "die große Pause" }
+      - { id: la-bugia, it: "la bugia", de: "die Lüge" }
+      - { id: la-bibita, it: "la bibita", de: "das Erfrischungsgetränk" }
+    sentences:
+      - { id: s19, it: "Leo non dice mai bugie.", de: "Leo erzählt nie Lügen.", gap: [ "dice", "dici", "dico" ], why: "„Er sagt“ heißt *dice*.", rule: dire-bere }
+      - { id: s20, it: "Che cosa bevete a ricreazione?", de: "Was trinkt ihr in der großen Pause?", alt: [ "Cosa bevete a ricreazione?", "Che cosa bevete durante la ricreazione?" ], gap: [ "bevete", "beviamo", "bevono" ], why: "„Ihr trinkt“ heißt *bevete*.", rule: dire-bere }
+      - { id: s21, it: "Oggi dico io la risposta.", de: "Heute sage ich die Antwort.", gap: [ "dico", "dici", "dire" ], why: "*Io* steht dabei, also *dico*.", rule: dire-bere }
+      - { id: s22, it: "A scuola beviamo solo acqua.", de: "In der Schule trinken wir nur Wasser.", alt: [ "Beviamo solo acqua a scuola." ], gap: [ "beviamo", "bevete", "bevono" ], why: "„Wir trinken“ heißt *beviamo*.", rule: dire-bere }
+      - { id: s23, it: "Questa bibita è troppo dolce.", de: "Dieses Getränk ist zu süß." }
+      - { id: s24, it: "La ricreazione comincia alle dieci e mezza.", de: "Die große Pause beginnt um halb elf.", alt: [ "La ricreazione inizia alle dieci e mezza.", "La ricreazione comincia alle dieci e trenta." ] }
+  - rule:
+      id: und-oder-auch
+      title: "Und, oder, auch: e, o, anche"
+      text:
+        - "*E* heißt „und“, *o* oder *oppure* heißt „oder“. Vor einem weiteren e sagt man oft *ed*: *Anna ed Elena*."
+        - "*Anche* (auch) steht direkt vor dem Wort, um das es geht: *Studia anche Leo.* „Auch nicht“ heißt *neanche*."
+      examples:
+        - { it: "Studio storia e musica.", de: "Ich lerne Geschichte und Musik." }
+        - { it: "Prendi lo zaino o la borsa?", de: "Nimmst du den Rucksack oder die Tasche?" }
+        - { it: "Anch'io ho fame.", de: "Ich habe auch Hunger." }
+      note: "Hier lässt man *io* und *tu* nicht weg: *Anch'io! Anche tu?*"
+    discover:
+      sentences: [ s27, s28 ]
+      q: "Wann steht „neanche“ statt „anche“?"
+      options:
+        - "Wenn der Satz verneint ist"
+        - "Wenn man etwas fragt"
+        - "Wenn es um mehrere Leute geht"
+    words:
+      - { id: neanche, it: "neanche", de: "auch nicht" }
+      - { id: oppure, it: "oppure", de: "oder aber" }
+      - { id: larte, it: "l'arte", de: "die Kunst" }
+      - { id: linglese, it: "l'inglese", de: "Englisch" }
+      - { id: lastuccio, it: "l'astuccio", de: "das Federmäppchen" }
+    sentences:
+      - { id: s25, it: "Il martedì abbiamo arte e inglese.", de: "Dienstags haben wir Kunst und Englisch.", alt: [ "Abbiamo arte e inglese il martedì." ], gap: [ "e", "o", "anche" ], why: "Ihr habt beides, also *e*.", rule: und-oder-auch }
+      - { id: s26, it: "Prendi la penna o la gomma?", de: "Nimmst du den Kugelschreiber oder den Radiergummi?", alt: [ "Prendi la penna oppure la gomma?" ], gap: [ "o", "e", "anche" ], why: "Du lässt die Wahl, also *o*.", rule: und-oder-auch }
+      - { id: s27, it: "Anche Leo ha un astuccio nuovo.", de: "Auch Leo hat ein neues Federmäppchen.", alt: [ "Ha un astuccio nuovo anche Leo.", "Anche Leo ha un nuovo astuccio." ], gap: [ "Anche", "Oppure", "Troppo" ], why: "„Auch“ heißt *anche*.", rule: und-oder-auch }
+      - { id: s28, it: "Non lo so neanche io.", de: "Ich weiß es auch nicht.", alt: [ "Non lo so neanch'io.", "Neanche io lo so.", "Neanch'io lo so." ], gap: [ "neanche", "anche", "oppure" ], why: "Der Satz ist verneint, also *neanche*.", rule: und-oder-auch }
+      - { id: s29, it: "Anch'io studio inglese.", de: "Ich lerne auch Englisch.", alt: [ "Anche io studio inglese.", "Studio inglese anch'io.", "Studio inglese anche io." ] }
+      - { id: s30, it: "Mangi a casa oppure a scuola?", de: "Isst du zu Hause oder in der Schule?", alt: [ "Mangi a casa o a scuola?" ] }
+
+dialog:
+  title: "Leo will alles wissen"
+  setting: "Du besuchst Marco in Turin. Sein Neffe Leo kommt bald auf die Mittelschule und fragt dich aus."
+  partner: leo
+  turns:
+    - it: "Ciao! Io faccio la quinta. E tu, che classe fai?"
+      de: "Hallo! Ich gehe in die fünfte Klasse. Und du, in welche Klasse gehst du?"
+    - options:
+        - "Faccio la sesta, in Germania."
+        - "Faccio il sesto piano, in Germania."
+        - "Faccio sei anni, in Germania."
+      de: "Ich gehe in die sechste, in Deutschland."
+      why: "*Classe* ist weiblich, also *la sesta*."
+    - it: "Quale materia ti piace di più?"
+      de: "Welches Fach magst du am liebsten?"
+    - options:
+        - "Mi piace l'arte, perché disegno bene."
+        - "Mi piace l'arte, perché ho fame."
+        - "Mi piace l'arte, perché sono le otto."
+      de: "Ich mag Kunst, weil ich gut zeichne."
+      why: "Nach *perché* kommt ein Grund, der zu Kunst passt."
+    - it: "Anch'io disegno! Ma come sono gli insegnanti?"
+      de: "Ich zeichne auch! Aber wie sind die Lehrer?"
+    - options:
+        - "Sono simpatici, ma danno sempre compiti."
+        - "Sono simpatici, ma danno sempre nuvole."
+        - "Sono simpatici, ma stanno sempre compiti."
+      de: "Sie sind nett, aber sie geben immer Hausaufgaben auf."
+      why: "*Dare* heißt „geben“, hier also *danno*."
+    - it: "Uffa! E che cosa fate a ricreazione?"
+      de: "Puh! Und was macht ihr in der großen Pause?"
+    - options:
+        - "Giochiamo a calcio oppure parliamo."
+        - "Giochiamo a pagina oppure parliamo."
+        - "Giochiamo a calcio oppure piove."
+      de: "Wir spielen Fußball oder reden."
+      why: "*Oppure* nennt eine zweite Möglichkeit."
+    - it: "E dite anche le parolacce?"
+      de: "Und sagt ihr auch Schimpfwörter?"
+    - options:
+        - "No, non diciamo mai parolacce."
+        - "No, non beviamo mai parolacce."
+        - "No, non dite mai parolacce."
+      de: "Nein, wir sagen nie Schimpfwörter."
+      why: "„Wir sagen“ heißt *diciamo*."
+    - it: "Peccato! Io ho già una lista!"
+      de: "Schade! Ich habe schon eine Liste!"
+
+story:
+  title: "Il primo giorno"
+  lines:
+    - { it: "È il primo giorno di scuola e Leo è in ritardo.", de: "Es ist der erste Schultag und Leo ist spät dran." }
+    - { it: "Corre in aula, ma vede solo ragazzi molto alti.", de: "Er rennt ins Klassenzimmer, sieht aber nur sehr große Schüler." }
+    - { it: "Buongiorno! Tu chi sei? E perché stai in piedi?", de: "Guten Morgen! Wer bist du denn? Und warum stehst du?", voice: marco }
+    - { it: "Sono Leo. Non c'è un banco libero!", de: "Ich bin Leo. Es ist keine Bank frei!", voice: leo }
+    - { it: "Il professore dà a Leo una sedia e un libro enorme.", de: "Der Lehrer gibt Leo einen Stuhl und ein riesiges Buch." }
+    - { it: "Ma io non capisco niente!", de: "Aber ich verstehe gar nichts!", voice: leo }
+    - { it: "Certo. Questa è la terza media.", de: "Natürlich. Das hier ist die dritte Klasse der Mittelschule.", voice: marco }
+    - { it: "Leo guarda il calendario: per la quinta la scuola comincia domani!", de: "Leo schaut auf den Kalender: Für die fünfte Klasse beginnt die Schule erst morgen!" }
+  questions:
+    - q: "Warum rennt Leo?"
+      options:
+        - "Er ist spät dran."
+        - "Er hat Hunger."
+        - "Es regnet."
+    - q: "Warum versteht Leo nichts?"
+      options:
+        - "Er sitzt in der falschen Klasse."
+        - "Das Buch ist auf Englisch."
+        - "Es ist zu laut."
+    - q: "Wann beginnt die Schule für Leos Klasse?"
+      options:
+        - "Am nächsten Tag"
+        - "Eine Stunde später"
+        - "In einer Woche"
+
+listening:
+  title: "Durchsage in der Schule"
+  setting: "Du bist Gast an einer Schule in Bologna. Vor der ersten Stunde hörst du eine Durchsage."
+  lines:
+    - { it: "Buongiorno, ragazzi! Oggi l'orario è un po' diverso.", de: "Guten Morgen, alle zusammen! Heute ist der Stundenplan etwas anders.", voice: marco }
+    - { it: "La seconda B ha arte alle otto.", de: "Die 2B hat um acht Kunst.", voice: marco }
+    - { it: "La terza C non ha inglese: la professoressa Neri sta male.", de: "Die 3C hat kein Englisch: Frau Neri geht es nicht gut.", voice: marco }
+    - { it: "Alle undici c'è un incontro con uno scrittore, in biblioteca.", de: "Um elf gibt es in der Bibliothek ein Treffen mit einem Schriftsteller.", voice: marco }
+    - { it: "Chi ha un astuccio rosso con un gatto? È qui!", de: "Wer hat ein rotes Federmäppchen mit einer Katze? Es ist hier!", voice: marco }
+    - { it: "La ricreazione è fuori, perché c'è il sole.", de: "Die große Pause ist draußen, weil die Sonne scheint.", voice: marco }
+    - { it: "Buona giornata e state attenti!", de: "Einen schönen Tag, und passt gut auf!", voice: marco }
+  gist:
+    q: "Worum geht es in der Durchsage?"
+    options:
+      - "Um den heutigen Schultag"
+      - "Um einen Ausflug"
+      - "Um neue Regeln für die Pause"
+  details:
+    - q: "Warum hat die 3C kein Englisch?"
+      options:
+        - "Der Lehrerin geht es nicht gut."
+        - "Das Klassenzimmer ist besetzt."
+        - "Es gibt ein Konzert."
+    - q: "Wer kommt um elf?"
+      options:
+        - "Ein Schriftsteller"
+        - "Ein Sänger"
+        - "Eine Ärztin"
+    - q: "Was wurde gefunden?"
+      options:
+        - "Ein rotes Federmäppchen"
+        - "Ein roter Rucksack"
+        - "Eine Katze"
+  points:
+    - "Die 2B hat um acht Kunst."
+    - "Die 3C hat kein Englisch, weil die Lehrerin krank ist."
+    - "Um elf kommt ein Schriftsteller in die Bibliothek."
+    - "Jemand hat ein rotes Federmäppchen verloren."
+    - "Die große Pause ist draußen."
+
+reading:
+  title: "Una parola sola"
+  words:
+    - { id: la-campanella, it: "la campanella", de: "die Schulglocke" }
+    - { id: la-lavagna, it: "la lavagna", de: "die Tafel" }
+    - { id: il-gesso, it: "il gesso", de: "die Kreide" }
+    - { id: il-voto, it: "il voto", de: "die Note" }
+    - { id: il-compito, it: "il compito", de: "die Aufgabe, Hausaufgabe" }
+    - { id: la-mensa, it: "la mensa", de: "die Schulkantine" }
+    - { id: il-professore, it: "il professore", de: "der Lehrer (ab der Mittelschule)" }
+    - { id: il-disegno, it: "il disegno", de: "die Zeichnung" }
+    - { id: difficile, it: "difficile", de: "schwierig" }
+    - { id: zitto, it: "zitto", de: "still" }
+  lines:
+    - { it: "La campanella suona e il professor Ricci entra in aula.", de: "Die Schulglocke läutet und Herr Ricci kommt ins Klassenzimmer." }
+    - { it: "Tutti stanno zitti: oggi c'è un compito difficile.", de: "Alle sind still: Heute gibt es eine schwierige Aufgabe." }
+    - { it: "Il professore prende il gesso e scrive una domanda: che cos'è il coraggio?", de: "Der Lehrer nimmt die Kreide und schreibt eine Frage auf: Was ist Mut?" }
+    - { it: "Matteo guarda la lavagna, ma non ha idee.", de: "Matteo schaut auf die Tafel, hat aber keine Ideen." }
+    - { it: "Poi scrive solo una parola: questo.", de: "Dann schreibt er nur ein einziges Wort: „Das.“" }
+    - { it: "Fa un piccolo disegno, dà il compito e va a mensa.", de: "Er macht eine kleine Zeichnung, gibt die Aufgabe ab und geht in die Kantine." }
+    - { it: "Il giorno dopo il professore ride e dà i voti.", de: "Am nächsten Tag lacht der Lehrer und verteilt die Noten." }
+    - { it: "Matteo ha un dieci! Ma il disegno è brutto, dice il professore.", de: "Matteo hat eine Zehn, die beste Note! „Aber die Zeichnung ist hässlich“, sagt der Lehrer." }
+  questions:
+    - q: "Was sollen die Schüler erklären?"
+      options:
+        - "Was Mut ist"
+        - "Was Kunst ist"
+        - "Was Glück ist"
+    - q: "Wie lang ist Matteos Antwort?"
+      options:
+        - "Ein Wort"
+        - "Eine Seite"
+        - "Zehn Zeilen"
+    - q: "Was findet der Lehrer nicht gelungen?"
+      options:
+        - "Die Zeichnung"
+        - "Die Antwort"
+        - "Die Schrift"
+
+literal:
+  dialog:
+    - "Hallo! Ich mache die fünfte. Und du, welche Klasse machst?"
+    - "Mache die sechste, in Deutschland."
+    - "Welches Fach dir gefällt von mehr?"
+    - "Mir gefällt die-Kunst, weil zeichne gut."
+    - "Auch-ich zeichne! Aber wie sind die Lehrer?"
+    - "Sind nett, aber geben immer Aufgaben."
+    - "Uff! Und welche Sache macht in Pause?"
+    - "Spielen an Fußball oder reden."
+    - "Und sagt auch die Schimpfwörter?"
+    - "Nein, nicht sagen nie Schimpfwörter."
+    - "Schade! Ich habe schon eine Liste!"
+  story:
+    - "Ist der erste Tag von Schule und Leo ist in Verspätung."
+    - "Rennt in Klassenzimmer, aber sieht nur Jugendliche sehr große."
+    - "Guten-Tag! Du wer bist? Und warum bleibst auf Füßen?"
+    - "Bin Leo. Nicht da-ist eine Bank freie!"
+    - "Der Lehrer gibt an Leo einen Stuhl und ein Buch riesiges."
+    - "Aber ich nicht verstehe nichts!"
+    - "Sicher. Diese ist die dritte mittlere."
+    - "Leo schaut den Kalender: für die fünfte die Schule beginnt morgen!"
+  listening:
+    - "Guten-Tag, Kinder! Heute der-Stundenplan ist ein wenig anders."
+    - "Die zweite B hat Kunst um-die acht."
+    - "Die dritte C nicht hat Englisch: die Lehrerin Neri geht schlecht."
+    - "Um-die elf da-ist ein Treffen mit einem Schriftsteller, in Bibliothek."
+    - "Wer hat ein Federmäppchen rotes mit einer Katze? Ist hier!"
+    - "Die Pause ist draußen, weil da-ist die Sonne."
+    - "Guten Tag und bleibt aufmerksam!"
+  reading:
+    - "Die Glocke läutet und der Lehrer Ricci tritt-ein in Klassenzimmer."
+    - "Alle bleiben still: heute da-ist eine Aufgabe schwierige."
+    - "Der Lehrer nimmt die Kreide und schreibt eine Frage: welche Sache-ist der Mut?"
+    - "Matteo schaut die Tafel, aber nicht hat Ideen."
+    - "Dann schreibt nur ein Wort: dieses."
+    - "Macht eine kleine Zeichnung, gibt die Aufgabe und geht zu Kantine."
+    - "Der Tag danach der Lehrer lacht und gibt die Noten."
+    - "Matteo hat eine Zehn! Aber die Zeichnung ist hässlich, sagt der Lehrer."

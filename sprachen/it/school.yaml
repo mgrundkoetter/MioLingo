@@ -1,0 +1,133 @@
+# Der Schulpfad folgt den Themen und der Grammatik des Lehrplans. Er nutzt vorhandene Einheiten
+# und ergänzt eigene für das, was dort fehlt. Diese stehen nicht im Reisepfad.
+title: Schule, Klasse 6 bis 10
+source:
+  title: Lehrplan Gymnasium Sachsen, Italienisch
+  url: https://www.schulportal.sachsen.de/lplandb/
+note: Die Klassen gelten für Italienisch als zweite Fremdsprache ab Klasse 6.
+# Unter diesen Namen kennt man die Themen aus dem Unterricht. `lessons` nennt Lektionen oder ganze Einheiten.
+grades:
+  - title: Klasse 6
+    units: [ conoscersi, al-bar, famiglia, numeri, tempo-libero, cucina, vestiti, tempo, a-scuola ]
+    grammar:
+      - { id: essere-avere, title: "essere und avere", lessons: [ conoscersi/1, al-bar/3, famiglia/3 ] }
+      - { id: presente, title: "presente: -are, -ere, -ire", lessons: [ conoscersi/3, tempo-libero/1, tempo-libero/2 ] }
+      - { id: verbi-irregolari, title: "fare, stare, dare, dire, bere", lessons: [ tempo-libero/4, cucina/3, a-scuola/3, a-scuola/4 ] }
+      - { id: verbi-modali, title: "Modalverben: potere, dovere", lessons: [ al-bar/4, cucina/5, ristorante/1 ] }
+      - { id: verbi-riflessivi, title: "Reflexive Verben: mi, ti, si", lessons: [ numeri/5, casa/2 ] }
+      - { id: stare-gerundio, title: "stare + gerundio", lessons: [ tempo/3 ] }
+      - { id: articoli, title: "Artikel: un, una, il, lo, la", lessons: [ conoscersi/4, al-bar/2 ] }
+      - { id: genere-plurale, title: "Geschlecht und Mehrzahl", lessons: [ conoscersi/2, famiglia/2 ] }
+      - { id: aggettivi, title: "Adjektive und bello", lessons: [ vestiti/1, vestiti/2, vestiti/4 ] }
+      - { id: comparativo, title: "Vergleich: più, meno, di", lessons: [ vestiti/3 ] }
+      - { id: possessivi, title: "Possessiva: mio, tuo, suo, loro", lessons: [ famiglia/1, la-mia-regione/2 ] }
+      - { id: dimostrativi, title: "questo und quello", lessons: [ famiglia/5, numeri/1 ] }
+      - { id: negazione, title: "Verneinung: non, mai, niente", lessons: [ cucina/4 ] }
+      - { id: partitivo, title: "Teilungsartikel: del, della, dei", lessons: [ cucina/1, cucina/2 ] }
+      - { id: piacere, title: "mi piace, mi piacciono", lessons: [ al-bar/5, tempo-libero/3 ] }
+      - { id: domande, title: "Fragewörter", lessons: [ a-scuola/1 ] }
+      - { id: ordinali, title: "Ordnungszahlen", lessons: [ a-scuola/2 ] }
+      - { id: ora-data, title: "Uhrzeit, Wochentage, Datum", lessons: [ numeri/2, numeri/3, numeri/4, tempo/4 ] }
+      - { id: congiunzioni, title: "e, o, anche, però, perché", lessons: [ a-scuola/5, lavoro/5 ] }
+    themes:
+      - { id: presentarsi, title: "Sich vorstellen und grüßen", lessons: [ conoscersi ] }
+      - { id: famiglia-amici, title: "Familie", lessons: [ famiglia ] }
+      - { id: scuola, title: "Schule und Stundenplan", lessons: [ a-scuola, numeri ] }
+      - { id: hobby, title: "Freizeit und Hobbys", lessons: [ tempo-libero ] }
+      - { id: mangiare-bere, title: "Essen und Trinken", lessons: [ al-bar, cucina, ristorante ] }
+      - { id: abbigliamento, title: "Kleidung und Farben", lessons: [ vestiti ] }
+      - { id: meteo, title: "Wetter und Jahreszeiten", lessons: [ tempo ] }
+
+  - title: Klasse 7
+    units: [ ristorante, casa, viaggi, weekend, vacanze, la-mia-regione ]
+    grammar:
+      - { id: venire-uscire, title: "venire und uscire", lessons: [ viaggi/1, la-mia-regione/4 ] }
+      - { id: volere-sapere, title: "volere und sapere", lessons: [ ristorante/1, lavoro/2 ] }
+      - { id: passato-prossimo, title: "passato prossimo", lessons: [ weekend/1, weekend/2, weekend/3, weekend/4, vacanze/1, lavoro/3 ] }
+      - { id: tempo-avverbi, title: "Zeitangaben: ieri, fa, già, ancora", lessons: [ weekend/5, vacanze/2, casa/3 ] }
+      - { id: preposizioni-articolate, title: "preposizioni articolate: al, nel", lessons: [ ristorante/2, ristorante/3 ] }
+      - { id: preposizioni, title: "Präpositionen: a, in, da", lessons: [ famiglia/4, viaggi/2, viaggi/3, casa/1 ] }
+      - { id: pronomi-diretti, title: "Objektpronomen: lo, la, li, le", lessons: [ vestiti/5, casa/5, vacanze/5 ] }
+      - { id: ci-esserci, title: "ci und c'è, ci sono", lessons: [ tempo/1, vacanze/3 ] }
+      - { id: doppia-negazione, title: "non … più, non … nessuno", lessons: [ la-mia-regione/1 ] }
+      - { id: avverbi-luogo, title: "Ortsadverbien: qui, lì, laggiù", lessons: [ la-mia-regione/3 ] }
+      - { id: quantita, title: "molto, poco, troppo, ogni, tutti", lessons: [ ristorante/5, casa/4 ] }
+      - { id: relativo-che, title: "Relativsätze mit che", lessons: [ lavoro/4 ] }
+      - { id: imperativo-voi, title: "imperativo: voi, noi und Lei", lessons: [ la-mia-regione/5, viaggi/4 ] }
+      - { id: vorrei, title: "Höflich: vorrei, potrei", lessons: [ al-bar/1, opinioni/2 ] }
+    themes:
+      - { id: al-ristorante, title: "Bestellen und Einkaufen", lessons: [ ristorante ] }
+      - { id: abitare, title: "Wohnen und Tagesablauf", lessons: [ casa ] }
+      - { id: strada-treno, title: "Weg, Bahn und Hotel", lessons: [ viaggi ] }
+      - { id: fine-settimana, title: "Wochenende", lessons: [ weekend ] }
+      - { id: ferie, title: "Reisen und Ferien", lessons: [ vacanze ] }
+      - { id: regione, title: "Heimatort und Region", lessons: [ la-mia-regione/1, la-mia-regione/3 ] }
+      - { id: feste, title: "Feste und Bräuche", lessons: [ la-mia-regione/2, la-mia-regione/4 ] }
+      - { id: raccolta-differenziata, title: "Umweltschutz und Mülltrennung", lessons: [ la-mia-regione/3, la-mia-regione/5 ] }
+
+  - title: Klasse 8
+    units: [ lavoro, salute, ricordi, amici ]
+    grammar:
+      - { id: imperfetto, title: "imperfetto", lessons: [ ricordi/1, ricordi/2, ricordi/3, ricordi/4 ] }
+      - { id: imperfetto-passato, title: "imperfetto oder passato prossimo", lessons: [ ricordi/5 ] }
+      - { id: trapassato-prossimo, title: "trapassato prossimo", lessons: [ amici/1 ] }
+      - { id: imperativo-tu, title: "imperativo: tu", lessons: [ salute/2 ] }
+      - { id: pronomi-indiretti, title: "Indirekte Pronomen: mi, gli, le", lessons: [ ristorante/4, lavoro/1 ] }
+      - { id: pronomi-tonici, title: "Betonte Pronomen: con me, a lui", lessons: [ amici/5 ] }
+      - { id: ne, title: "ne", lessons: [ salute/4 ] }
+      - { id: avverbi-mente, title: "Adverbien auf -mente", lessons: [ amici/2 ] }
+      - { id: buono-meglio, title: "buono, bene, meglio, peggio", lessons: [ salute/5, amici/3 ] }
+      - { id: confronto, title: "Superlativ und così … come", lessons: [ vestiti/3, amici/3, vacanze/4 ] }
+      - { id: relativo-cui, title: "cui, dove, quello che", lessons: [ amici/4 ] }
+      - { id: da-per, title: "da und per bei Zeitangaben", lessons: [ salute/3 ] }
+    themes:
+      - { id: amicizia, title: "Freundschaft und Streit", lessons: [ amici/3, amici/4, amici/5 ] }
+      - { id: musica-moda, title: "Musik und Mode", lessons: [ amici/1, amici/2, amici/3, amici/5 ] }
+      - { id: infanzia, title: "Kindheit und früher", lessons: [ ricordi ] }
+      - { id: dal-medico, title: "Gesundheit und Arztbesuch", lessons: [ salute ] }
+      - { id: in-ufficio, title: "Arbeit und Termine", lessons: [ lavoro ] }
+
+  - title: Klasse 9
+    units: [ progetti, opinioni, in-sicilia ]
+    grammar:
+      - { id: futuro-semplice, title: "futuro semplice", lessons: [ progetti/2, progetti/3 ] }
+      - { id: periodo-reale, title: "Bedingungssätze mit se und Futur", lessons: [ tempo/5, progetti/5 ] }
+      - { id: condizionale, title: "condizionale semplice", lessons: [ opinioni/2, opinioni/3 ] }
+      - { id: congiuntivo-presente, title: "congiuntivo presente", lessons: [ opinioni/5, in-sicilia/1, in-sicilia/2 ] }
+      - { id: bisogna-occorre, title: "bisogna, occorre, ci vuole", lessons: [ in-sicilia/3, viaggi/5 ] }
+      - { id: si-impersonale, title: "si impersonale", lessons: [ in-sicilia/4 ] }
+      - { id: indefiniti, title: "qualche, alcuni, nessuno", lessons: [ in-sicilia/5, la-mia-regione/1 ] }
+      - { id: verbo-di, title: "pensare di, credere di", lessons: [ progetti/4, opinioni/4 ] }
+    themes:
+      - { id: sogni-progetti, title: "Pläne und Zukunft", lessons: [ progetti ] }
+      - { id: opinione, title: "Seine Meinung sagen", lessons: [ opinioni ] }
+      - { id: citta-campagna, title: "Stadt und Land", lessons: [ opinioni/1, opinioni/3 ] }
+      - { id: sicilia, title: "Eine Region: Sizilien", lessons: [ in-sicilia ] }
+      - { id: turismo, title: "Tourismus und Unterkunft", lessons: [ in-sicilia/1, in-sicilia/5, vacanze ] }
+      - { id: natura, title: "Mensch und Natur", lessons: [ in-sicilia/2, in-sicilia/3 ] }
+
+  - title: Klasse 10
+    units: [ il-mio-futuro, i-media, italiani-nel-mondo ]
+    grammar:
+      - { id: futuro-anteriore, title: "futuro anteriore", lessons: [ il-mio-futuro/1 ] }
+      - { id: condizionale-passato, title: "condizionale passato", lessons: [ il-mio-futuro/2 ] }
+      - { id: pronomi-doppi, title: "Doppelpronomen: me lo, glielo", lessons: [ il-mio-futuro/3 ] }
+      - { id: frasi-ridotte, title: "Nebensätze verkürzen", lessons: [ il-mio-futuro/4, i-media/5, casa/3 ] }
+      - { id: passivo, title: "Passiv mit essere und venire", lessons: [ i-media/1, i-media/2 ] }
+      - { id: si-passivante, title: "si passivante", lessons: [ i-media/2, in-sicilia/4 ] }
+      - { id: congiuntivo-passato-tema, title: "congiuntivo passato", lessons: [ i-media/3 ] }
+      - { id: congiunzioni-congiuntivo, title: "benché, affinché, a meno che", lessons: [ i-media/4 ] }
+      - { id: passato-remoto-tema, title: "passato remoto", lessons: [ italiani-nel-mondo/1 ] }
+      - { id: congiuntivo-imperfetto-tema, title: "congiuntivo imperfetto, trapassato", lessons: [ italiani-nel-mondo/2, italiani-nel-mondo/3 ] }
+      - { id: periodo-ipotetico, title: "periodo ipotetico", lessons: [ progetti/5, italiani-nel-mondo/2, italiani-nel-mondo/3 ] }
+      - { id: frazioni, title: "Prozent, Brüche, ungefähre Zahlen", lessons: [ italiani-nel-mondo/4 ] }
+      - { id: posizione-aggettivo, title: "Stellung der Adjektive", lessons: [ italiani-nel-mondo/5 ] }
+      - { id: avverbi-aggettivi, title: "Adverbien und Steigerung", lessons: [ amici/2, amici/3, salute/5 ] }
+    themes:
+      - { id: dopo-la-scuola, title: "Nach der Schule und Berufswahl", lessons: [ il-mio-futuro/1, il-mio-futuro/2, il-mio-futuro/4 ] }
+      - { id: candidatura, title: "Lebenslauf und Bewerbung", lessons: [ il-mio-futuro/2, il-mio-futuro/3, il-mio-futuro/5 ] }
+      - { id: stampa, title: "Presse und Fernsehen", lessons: [ i-media/1, i-media/2, i-media/3 ] }
+      - { id: pubblicita, title: "Werbung und Konsum", lessons: [ i-media/2, i-media/4 ] }
+      - { id: social-media, title: "Handy und soziale Medien", lessons: [ i-media/3, i-media/5 ] }
+      - { id: emigrazione, title: "Auswanderung", lessons: [ italiani-nel-mondo/1, italiani-nel-mondo/2, italiani-nel-mondo/3 ] }
+      - { id: italia-europa, title: "Italien und Europa", lessons: [ italiani-nel-mondo/2, italiani-nel-mondo/4, italiani-nel-mondo/5 ] }

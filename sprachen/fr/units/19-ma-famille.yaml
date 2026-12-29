@@ -1,0 +1,360 @@
+id: ma-famille
+title: "Familie, Tiere und Kleidung"
+subtitle: "Verwandte und Haustiere vorstellen und sagen, was jemand trägt"
+stage: 2
+schoolOnly: true
+picture:
+  fr: "Le château de Chambord"
+  de: "Schloss Chambord an der Loire"
+  about: "König Franz I. ließ das Schloss ab 1519 bauen. Es hat mehr als 400 Zimmer. In der Mitte steht eine doppelte Wendeltreppe, auf der zwei Leute gleichzeitig hinauf- und hinuntergehen können, ohne sich zu begegnen."
+lessons:
+  - rule:
+      id: quel
+      title: "Welcher, welche: quel, quelle"
+      text:
+        - "„Welcher“ heißt *quel*, „welche“ heißt *quelle*. Es zählt das Wort dahinter. In der Mehrzahl kommt ein -s dazu: *quels livres*, *quelles chaussures*."
+        - "Alle vier Formen klingen gleich. Oft steht *quel* auch dort, wo du „wie“ oder „was“ sagst: *Tu as quel âge ?*"
+      examples:
+        - { fr: "Tu cherches quel livre ?", de: "Welches Buch suchst du?" }
+        - { fr: "Quelle est ton adresse ?", de: "Wie ist deine Adresse?" }
+        - { fr: "Quels sports est-ce que tu fais ?", de: "Welche Sportarten machst du?" }
+      note: "Mit Ausrufezeichen heißt es „was für ein“: *Quel joli chat !*"
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Einmal steht „quel“, einmal „quelle“. Woran liegt das?"
+      options:
+        - "„Chien“ ist männlich, „tortue“ weiblich."
+        - "Der Hund ist größer als die Schildkröte."
+        - "Einmal wird gefragt, einmal nicht."
+    words:
+      - { id: la-tante, fr: "la tante", de: "die Tante" }
+      - { id: le-cousin, fr: "le cousin", de: "der Cousin" }
+      - { id: la-tortue, fr: "la tortue", de: "die Schildkröte" }
+      - { id: le-poisson-rouge, fr: "le poisson rouge", de: "der Goldfisch" }
+      - { id: un-age, fr: "un âge", de: "ein Alter" }
+    sentences:
+      - { id: s01, fr: "Quel chien est-ce que tu préfères ?", de: "Welchen Hund magst du lieber?", alt: [ "Tu préfères quel chien ?", "Quel chien tu préfères ?", "Quel chien préfères-tu ?" ], gap: [ "Quel", "Quelle", "Quels" ], why: "*Chien* ist männlich und Einzahl, also *quel*.", rule: quel }
+      - { id: s02, fr: "Quelle tortue s'appelle Lili ?", de: "Welche Schildkröte heißt Lili?", gap: [ "Quelle", "Quel", "Quelles" ], why: "*Tortue* ist weiblich und Einzahl, also *quelle*.", rule: quel }
+      - { id: s03, fr: "Tu as quel âge ?", de: "Wie alt bist du?", alt: [ "Quel âge as-tu ?", "Quel âge est-ce que tu as ?", "Quel âge tu as ?" ], gap: [ "quel", "quelle", "comment" ], why: "Nach dem Alter fragst du mit *quel âge*, denn *âge* ist männlich.", rule: quel }
+      - { id: s04, fr: "Ma tante habite près de la mer.", de: "Meine Tante wohnt in der Nähe vom Meer." }
+      - { id: s05, fr: "Mon cousin a deux poissons rouges.", de: "Mein Cousin hat zwei Goldfische." }
+      - { id: s06, fr: "Quelles chaussures est-ce que tu veux ?", de: "Welche Schuhe willst du?", alt: [ "Tu veux quelles chaussures ?", "Quelles chaussures tu veux ?", "Quelles chaussures veux-tu ?" ], gap: [ "Quelles", "Quels", "Quelle" ], why: "*Chaussures* ist weiblich und Mehrzahl, also *quelles*.", rule: quel }
+  - rule:
+      id: zahlen-bis-100
+      title: "Siebzig, achtzig, neunzig"
+      text:
+        - "Für 70 rechnest du 60 und 10: *soixante-dix*. So geht es weiter: *soixante-douze* ist 72, *soixante-quinze* ist 75."
+        - "80 sind „vier Zwanziger“: *quatre-vingts*. Von dort zählst du bis 99 weiter: *quatre-vingt-un*, *quatre-vingt-dix*, *quatre-vingt-dix-neuf*."
+      examples:
+        - { fr: "trente, quarante, cinquante, soixante", de: "dreißig, vierzig, fünfzig, sechzig" }
+        - { fr: "soixante et onze, soixante-dix-huit", de: "einundsiebzig, achtundsiebzig" }
+        - { fr: "quatre-vingt-cinq, quatre-vingt-quinze", de: "fünfundachtzig, fünfundneunzig" }
+      note: "Nur die glatte 80 hat ein -s. In Belgien und der Schweiz ist es einfacher: Dort sagt man *septante* (70) und *nonante* (90)."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "„Soixante“ heißt 60. Wie baut man im Französischen die 70 und die 72?"
+      options:
+        - "Aus 60 und dem Rest"
+        - "Aus sieben mal zehn"
+        - "Aus 80 minus dem Rest"
+    words:
+      - { id: quarante, fr: "quarante", de: "vierzig" }
+      - { id: cinquante, fr: "cinquante", de: "fünfzig" }
+      - { id: soixante, fr: "soixante", de: "sechzig" }
+      - { id: cent, fr: "cent", de: "hundert" }
+      - { id: les-grands-parents, fr: "les grands-parents", de: "die Großeltern" }
+    sentences:
+      - { id: s07, fr: "Mon grand-père a soixante-dix ans.", de: "Mein Großvater ist siebzig Jahre alt.", gap: [ "soixante-dix", "quatre-vingts", "soixante" ], why: "60 und 10 ergeben 70.", rule: zahlen-bis-100 }
+      - { id: s08, fr: "Ma grand-mère a soixante-douze ans.", de: "Meine Großmutter ist zweiundsiebzig Jahre alt.", gap: [ "soixante-douze", "soixante-deux", "quatre-vingt-deux" ], why: "60 und 12 ergeben 72.", rule: zahlen-bis-100 }
+      - { id: s09, fr: "La veste coûte quatre-vingts euros.", de: "Die Jacke kostet achtzig Euro.", gap: [ "quatre-vingts", "vingt-quatre", "quatre-vingt-dix" ], why: "Vier Zwanziger sind 80.", rule: zahlen-bis-100 }
+      - { id: s10, fr: "Mes grands-parents ont un gros chat.", de: "Meine Großeltern haben eine dicke Katze." }
+      - { id: s11, fr: "Il y a quatre-vingt-dix photos dans le salon.", de: "Im Wohnzimmer sind neunzig Fotos.", alt: [ "Dans le salon, il y a quatre-vingt-dix photos." ], gap: [ "quatre-vingt-dix", "quatre-vingts", "soixante-dix" ], why: "80 und 10 ergeben 90.", rule: zahlen-bis-100 }
+      - { id: s12, fr: "Cent euros ? C'est cher !", de: "Hundert Euro? Das ist teuer!" }
+  - rule:
+      id: ordnungszahlen
+      title: "Erster, zweiter, dritter"
+      text:
+        - "An die Zahl hängst du *-ième*: *deux* wird zu *deuxième*. Ein -e am Ende fällt weg: *quatre*, *quatrième*."
+        - "Nur „erster“ hat eine eigene Form: *le premier*, *la première*."
+      examples:
+        - { fr: "le premier jour", de: "der erste Tag" }
+        - { fr: "la première fois", de: "das erste Mal" }
+        - { fr: "la troisième rue à droite", de: "die dritte Straße rechts" }
+      note: "Zwei Zahlen ändern sich dabei etwas: *cinq* wird zu *cinquième*, *neuf* zu *neuvième*."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Was hängt man an eine Zahl, damit sie eine Reihenfolge nennt?"
+      options:
+        - "„-ième“"
+        - "„-ment“"
+        - "„-er“"
+    words:
+      - { id: premier, fr: "premier", de: "erster" }
+      - { id: la-visite, fr: "la visite", de: "der Besuch" }
+      - { id: le-bebe, fr: "le bébé", de: "das Baby" }
+      - { id: les-jumeaux, fr: "les jumeaux", de: "die Zwillinge" }
+      - { id: le-prenom, fr: "le prénom", de: "der Vorname" }
+    sentences:
+      - { id: s13, fr: "C'est mon troisième chien.", de: "Das ist mein dritter Hund.", gap: [ "troisième", "trois", "treize" ], why: "Es geht um die Reihenfolge, also *-ième*.", rule: ordnungszahlen }
+      - { id: s14, fr: "Nous habitons dans la deuxième maison à gauche.", de: "Wir wohnen im zweiten Haus links.", alt: [ "On habite dans la deuxième maison à gauche.", "Nous habitons la deuxième maison à gauche.", "On habite la deuxième maison à gauche." ], gap: [ "deuxième", "deux", "douze" ], why: "Es geht um die Reihenfolge, also *-ième*.", rule: ordnungszahlen }
+      - { id: s15, fr: "C'est ta première visite ?", de: "Ist das dein erster Besuch?", alt: [ "Est-ce que c'est ta première visite ?", "Est-ce ta première visite ?" ], gap: [ "première", "premier", "une" ], why: "*Visite* ist weiblich, also *première*.", rule: ordnungszahlen }
+      - { id: s16, fr: "Les jumeaux s'appellent Tom et Zoé.", de: "Die Zwillinge heißen Tom und Zoé." }
+      - { id: s17, fr: "Quel est le prénom du bébé ?", de: "Wie ist der Vorname des Babys?", alt: [ "C'est quoi, le prénom du bébé ?" ] }
+      - { id: s18, fr: "Le premier jour, le bébé dort beaucoup.", de: "Am ersten Tag schläft das Baby viel.", alt: [ "Le bébé dort beaucoup le premier jour." ], gap: [ "premier", "première", "un" ], why: "*Jour* ist männlich, also *premier*.", rule: ordnungszahlen }
+  - rule:
+      id: verben-dre
+      title: "Warten, hören, verkaufen: attendre"
+      text:
+        - "Verben wie *attendre* (warten) enden auf -dre. Du streichst *-re* und hängst bei *je* und *tu* ein -s an. Bei *il* und *elle* kommt nichts dazu."
+        - "In der Mehrzahl folgen *-ons, -ez, -ent*. Erst dort hörst du das d: *il attend*, aber *ils attendent*."
+      examples:
+        - { fr: "j'attends, tu attends, il attend", de: "ich warte, du wartest, er wartet" }
+        - { fr: "nous attendons, vous attendez, ils attendent", de: "wir warten, ihr wartet, sie warten" }
+        - { fr: "Léa vend son vélo.", de: "Léa verkauft ihr Fahrrad." }
+      note: "Für „auf“ gibt es hier kein Wort: *J'attends Léa* heißt „Ich warte auf Léa“."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "„Ich warte auf …“ Welches Wort fehlt im Französischen?"
+      options:
+        - "Ein Wort für „auf“"
+        - "Ein Wort für „ich“"
+        - "Ein Wort für „mein“"
+    words:
+      - { id: entendre, fr: "entendre", de: "hören" }
+      - { id: la-cousine, fr: "la cousine", de: "die Cousine" }
+      - { id: le-perroquet, fr: "le perroquet", de: "der Papagei" }
+      - { id: la-cage, fr: "la cage", de: "der Käfig" }
+      - { id: le-voisin, fr: "le voisin", de: "der Nachbar" }
+    sentences:
+      - { id: s19, fr: "J'attends ma cousine.", de: "Ich warte auf meine Cousine.", gap: [ "J'attends", "J'attend", "J'attendre" ], why: "Bei *je* endet das Verb auf -s.", rule: verben-dre }
+      - { id: s20, fr: "Le perroquet attend son petit-déjeuner.", de: "Der Papagei wartet auf sein Frühstück.", gap: [ "attend", "attends", "attendent" ], why: "Bei *il* kommt nach dem d nichts mehr.", rule: verben-dre }
+      - { id: s21, fr: "Vous entendez le chien ?", de: "Hört ihr den Hund?", alt: [ "Est-ce que vous entendez le chien ?", "Entendez-vous le chien ?" ], gap: [ "entendez", "entendent", "entendons" ], why: "Bei *vous* endet das Verb auf -ez.", rule: verben-dre }
+      - { id: s22, fr: "Nos voisins vendent leur maison.", de: "Unsere Nachbarn verkaufen ihr Haus.", gap: [ "vendent", "vend", "vendons" ], why: "Es sind mehrere Nachbarn, also -ent.", rule: verben-dre }
+      - { id: s23, fr: "La cage est devant la fenêtre.", de: "Der Käfig steht vor dem Fenster." }
+      - { id: s24, fr: "Le voisin ne répond pas.", de: "Der Nachbar antwortet nicht.", alt: [ "Le voisin répond pas." ] }
+  - rule:
+      id: bel-nouvel-vieil
+      title: "Schön, neu, alt: beau, nouveau, vieux"
+      text:
+        - "*Beau*, *nouveau* und *vieux* stehen vor dem Wort. Weiblich heißen sie *belle*, *nouvelle* und *vieille*."
+        - "Beginnt ein männliches Wort mit einem Vokal oder stummen h, heißt es *un bel hôtel*, *un nouvel ami*, *un vieil homme*. Das spricht sich leichter."
+      examples:
+        - { fr: "un beau chien, un bel animal, une belle tortue", de: "ein schöner Hund, ein schönes Tier, eine schöne Schildkröte" }
+        - { fr: "un nouveau pull, un nouvel ami, une nouvelle amie", de: "ein neuer Pullover, ein neuer Freund, eine neue Freundin" }
+        - { fr: "un vieux chat, un vieil homme, une vieille dame", de: "eine alte Katze, ein alter Mann, eine alte Dame" }
+      note: "In der Mehrzahl heißt es *beaux*, *nouveaux* und *vieux*, weiblich *belles*, *nouvelles* und *vieilles*."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "„Pull“ und „anorak“ sind beide männlich. Warum steht einmal „beau“ und einmal „bel“?"
+      options:
+        - "„Anorak“ beginnt mit einem Vokal."
+        - "Der Anorak ist teurer."
+        - "„Anorak“ steht in der Mehrzahl."
+    words:
+      - { id: la-robe, fr: "la robe", de: "das Kleid" }
+      - { id: le-pull, fr: "le pull", de: "der Pullover" }
+      - { id: un-anorak, fr: "un anorak", de: "ein Anorak" }
+      - { id: le-chapeau, fr: "le chapeau", de: "der Hut" }
+      - { id: porter, fr: "porter", de: "tragen" }
+    sentences:
+      - { id: s25, fr: "C'est un beau pull.", de: "Das ist ein schöner Pullover.", alt: [ "C'est un joli pull." ], gap: [ "beau", "bel", "belle" ], why: "*Pull* ist männlich und beginnt nicht mit einem Vokal, also *beau*.", rule: bel-nouvel-vieil }
+      - { id: s26, fr: "C'est un bel anorak.", de: "Das ist ein schöner Anorak.", alt: [ "C'est un joli anorak." ], gap: [ "bel", "beau", "belle" ], why: "*Anorak* ist männlich und beginnt mit einem Vokal, also *bel*.", rule: bel-nouvel-vieil }
+      - { id: s27, fr: "Elle porte une nouvelle robe.", de: "Sie trägt ein neues Kleid.", gap: [ "nouvelle", "nouveau", "nouvel" ], why: "*Robe* ist weiblich, also *nouvelle*.", rule: bel-nouvel-vieil }
+      - { id: s28, fr: "Le vieil homme cherche son chapeau.", de: "Der alte Mann sucht seinen Hut.", gap: [ "vieil", "vieux", "vieille" ], why: "*Homme* ist männlich und beginnt mit einem stummen h, also *vieil*.", rule: bel-nouvel-vieil }
+      - { id: s29, fr: "Mon père porte un vieux chapeau.", de: "Mein Vater trägt einen alten Hut." }
+      - { id: s30, fr: "Quelle belle robe !", de: "Was für ein schönes Kleid!", alt: [ "Quelle jolie robe !" ] }
+
+dialog:
+  title: "Das Familienfoto"
+  setting: "Bei Léa hängt im Wohnzimmer ein großes Foto. Sie zeigt dir ihre Verwandten."
+  partner: lea
+  turns:
+    - fr: "Voilà ma famille ! Tu vois le vieil homme au chapeau ?"
+      de: "Das ist meine Familie! Siehst du den alten Mann mit dem Hut?"
+    - options:
+        - "Oui, c'est Papi Henri ! Il a quel âge ?"
+        - "Oui, c'est Papi Henri ! Il est quel âge ?"
+        - "Oui, c'est Papi Henri ! Il a quelle heure ?"
+      de: "Ja, das ist Papi Henri! Wie alt ist er?"
+      why: "Nach dem Alter fragst du mit *avoir* und *quel âge*."
+    - fr: "Soixante-quinze ans. Et voici ma tante Claire. C'est la première à gauche."
+      de: "Fünfundsiebzig. Und das ist meine Tante Claire. Sie ist die Erste von links."
+    - options:
+        - "Elle porte une belle robe !"
+        - "Elle porte un bel robe !"
+        - "Elle porte une belle rue !"
+      de: "Sie trägt ein schönes Kleid!"
+      why: "*Robe* ist weiblich, also *une belle robe*."
+    - fr: "Oui, elle adore les vêtements. Et là, ce sont les jumeaux, mes cousins."
+      de: "Ja, sie liebt Kleidung. Und da, das sind die Zwillinge, meine Cousins."
+    - options:
+        - "Qu'est-ce qu'ils attendent ?"
+        - "Qu'est-ce qu'ils attend ?"
+        - "Qu'est-ce qu'ils attendons ?"
+      de: "Worauf warten sie?"
+      why: "Bei *ils* endet das Verb auf -ent."
+    - fr: "Le gâteau ! C'est l'anniversaire de Papi."
+      de: "Auf den Kuchen! Es ist Papis Geburtstag."
+    - options:
+        - "Et quel animal est sur la table ?"
+        - "Et quelle animal est sur la table ?"
+        - "Et quel animal est sur l'anniversaire ?"
+      de: "Und welches Tier sitzt da auf dem Tisch?"
+      why: "*Animal* ist männlich, also *quel*."
+    - fr: "C'est Coco, notre nouveau perroquet. Il parle beaucoup !"
+      de: "Das ist Coco, unser neuer Papagei. Er redet viel!"
+    - options:
+        - "Quels mots est-ce qu'il aime ?"
+        - "Quelles mots est-ce qu'il aime ?"
+        - "Quel mots est-ce qu'il aime ?"
+      de: "Welche Wörter mag er?"
+      why: "*Mots* ist männlich und Mehrzahl, also *quels*."
+    - fr: "« Où est le gâteau ? » Papi et les jumeaux ne sont pas contents !"
+      de: "„Wo ist der Kuchen?“ Papi und die Zwillinge freuen sich nicht!"
+
+story:
+  title: "Le pull de tante Claire"
+  lines:
+    - { fr: "C'est l'anniversaire de Papi. Il a soixante-quinze ans.", de: "Es ist Papis Geburtstag. Er wird fünfundsiebzig." }
+    - { fr: "Tante Claire arrive avec un grand cadeau.", de: "Tante Claire kommt mit einem großen Geschenk." }
+    - { fr: "C'est un nouveau pull, rouge et jaune.", de: "Es ist ein neuer Pullover, rot und gelb." }
+    - { fr: "Papi essaie le pull, mais il est très, très petit.", de: "Papi probiert den Pullover an, aber er ist sehr, sehr klein." }
+    - { fr: "Merci, Claire ! C'est un beau pull pour un bébé !", de: "Danke, Claire! Das ist ein schöner Pullover für ein Baby!", voice: henri }
+    - { fr: "Mais le vieux chien de Papi a toujours froid.", de: "Aber Papis altem Hund ist immer kalt." }
+    - { fr: "Maintenant, il porte un beau pull rouge et jaune.", de: "Jetzt trägt er einen schönen rot-gelben Pullover." }
+    - { fr: "Et tante Claire a une idée : quatre petites chaussures !", de: "Und Tante Claire hat eine Idee: vier kleine Schuhe!" }
+  questions:
+    - q: "Was schenkt Tante Claire?"
+      options:
+        - "Einen Pullover"
+        - "Ein Kleid"
+        - "Einen Hut"
+    - q: "Was stimmt mit dem Geschenk nicht?"
+      options:
+        - "Es ist viel zu klein."
+        - "Es ist kaputt."
+        - "Es ist schwarz."
+    - q: "Wer trägt das Geschenk am Ende?"
+      options:
+        - "Papis Hund"
+        - "Der Papagei"
+        - "Ein Baby"
+
+listening:
+  title: "Das Tier der Woche"
+  setting: "Im Radio stellt das Tierheim jeden Montag ein Tier vor."
+  lines:
+    - { fr: "Bonjour ! Aujourd'hui, nous cherchons une famille pour Filou.", de: "Guten Tag! Heute suchen wir eine Familie für Filou.", voice: laurent }
+    - { fr: "Filou est un vieux chien noir.", de: "Filou ist ein alter schwarzer Hund.", voice: laurent }
+    - { fr: "Il a onze ans et il adore les enfants.", de: "Er ist elf Jahre alt und liebt Kinder.", voice: laurent }
+    - { fr: "Il n'aime pas beaucoup les chats.", de: "Katzen mag er nicht besonders.", voice: laurent }
+    - { fr: "Filou a une vieille couverture et une balle rouge.", de: "Filou hat eine alte Decke und einen roten Ball.", voice: laurent }
+    - { fr: "Nous attendons votre visite samedi, à partir de dix heures.", de: "Wir freuen uns am Samstag ab zehn Uhr auf Ihren Besuch.", voice: laurent }
+    - { fr: "Notre adresse : quatre-vingt-deux, rue du Parc. Merci !", de: "Unsere Adresse: Rue du Parc 82. Danke!", voice: laurent }
+  gist:
+    q: "Worum geht es?"
+    options:
+      - "Ein Hund sucht ein Zuhause."
+      - "Ein Hund ist weggelaufen."
+      - "Ein Tierarzt gibt Tipps."
+  details:
+    - q: "Wie alt ist Filou?"
+      options:
+        - "Elf"
+        - "Zwölf"
+        - "Zwei"
+    - q: "Was mag Filou nicht so gern?"
+      options:
+        - "Katzen"
+        - "Kinder"
+        - "Bälle"
+    - q: "Welche Hausnummer hat das Tierheim?"
+      options:
+        - "82"
+        - "72"
+        - "92"
+  points:
+    - "Das Tierheim sucht eine Familie für den Hund Filou."
+    - "Filou ist elf Jahre alt und schwarz."
+    - "Er liebt Kinder, mag aber Katzen nicht besonders."
+    - "Man kann ihn am Samstag ab zehn Uhr besuchen."
+    - "Die Adresse ist Rue du Parc 82."
+
+reading:
+  title: "La promenade de Minou"
+  words:
+    - { id: le-hamster, fr: "le hamster", de: "der Hamster" }
+    - { id: la-queue, fr: "la queue", de: "der Schwanz" }
+    - { id: le-nez, fr: "le nez", de: "die Nase" }
+    - { id: la-patte, fr: "la patte", de: "die Pfote" }
+    - { id: mignon, fr: "mignon", de: "niedlich" }
+    - { id: gris, fr: "gris", de: "grau" }
+    - { id: la-promenade, fr: "la promenade", de: "der Spaziergang" }
+    - { id: la-laisse, fr: "la laisse", de: "die Leine" }
+    - { id: aboyer, fr: "aboyer", de: "bellen" }
+    - { id: dehors, fr: "dehors", de: "draußen" }
+  lines:
+    - { fr: "Malik a un gros chat gris avec un nez rose.", de: "Malik hat einen dicken grauen Kater mit einer rosa Nase." }
+    - { fr: "Minou est mignon, mais il reste toujours à la maison.", de: "Minou ist niedlich, aber er bleibt immer zu Hause." }
+    - { fr: "Aujourd'hui, Malik veut faire une promenade avec Minou et une laisse.", de: "Heute will Malik mit Minou an der Leine spazieren gehen." }
+    - { fr: "Dehors, un petit chien aboie.", de: "Draußen bellt ein kleiner Hund." }
+    - { fr: "Minou a peur, et sa queue est très grosse.", de: "Minou hat Angst, und sein Schwanz ist ganz dick." }
+    - { fr: "Il ne veut pas marcher avec ses petites pattes !", de: "Er will mit seinen kleinen Pfoten nicht laufen!", voice: malik }
+    - { fr: "Alors, Malik rentre avec un chat gris dans son anorak.", de: "Also geht Malik mit einem grauen Kater im Anorak nach Hause." }
+    - { fr: "À la maison, le hamster attend la laisse. C'est son tour !", de: "Zu Hause wartet der Hamster auf die Leine. Jetzt ist er dran!" }
+  questions:
+    - q: "Wie sieht Minou aus?"
+      options:
+        - "Dick und grau"
+        - "Klein und schwarz"
+        - "Alt und weiß"
+    - q: "Warum hat Minou Angst?"
+      options:
+        - "Ein Hund bellt."
+        - "Es regnet."
+        - "Ein Auto kommt."
+    - q: "Wie kommt Minou nach Hause?"
+      options:
+        - "In Maliks Anorak"
+        - "An der Leine"
+        - "In einem Käfig"
+
+literal:
+  dialog:
+    - "Hier-ist meine Familie! Du siehst den alten Mann mit-dem Hut?"
+    - "Ja, es-ist Papi Henri! Er hat welches Alter?"
+    - "Sechzig-fünfzehn Jahre. Und hier-ist meine Tante Claire. Es-ist die erste zu links."
+    - "Sie trägt ein schönes Kleid!"
+    - "Ja, sie liebt die Kleider. Und da, es sind die Zwillinge, meine Cousins."
+    - "Was-ist-es was-sie erwarten?"
+    - "Den Kuchen! Es-ist der-Geburtstag von Papi."
+    - "Und welches Tier ist auf dem Tisch?"
+    - "Es-ist Coco, unser neuer Papagei. Er spricht viel!"
+    - "Welche Wörter ist-es dass-er mag?"
+    - "„Wo ist der Kuchen?“ Papi und die Zwillinge nicht sind (nicht) froh!"
+  story:
+    - "Es-ist der-Geburtstag von Papi. Er hat sechzig-fünfzehn Jahre."
+    - "Tante Claire kommt-an mit einem großen Geschenk."
+    - "Es-ist ein neuer Pullover, rot und gelb."
+    - "Papi probiert den Pullover, aber er ist sehr, sehr klein."
+    - "Danke, Claire! Es-ist ein schöner Pullover für ein Baby!"
+    - "Aber der alte Hund von Papi hat immer kalt."
+    - "Jetzt, er trägt einen schönen Pullover rot und gelb."
+    - "Und Tante Claire hat eine Idee: vier kleine Schuhe!"
+  listening:
+    - "Guten-Tag! Heute, wir suchen eine Familie für Filou."
+    - "Filou ist ein alter Hund schwarz."
+    - "Er hat elf Jahre und er liebt die Kinder."
+    - "Er nicht-mag (nicht) viel die Katzen."
+    - "Filou hat eine alte Decke und einen Ball rot."
+    - "Wir erwarten Ihren Besuch Samstag, zu beginnen von zehn Stunden."
+    - "Unsere Adresse: vier-zwanzig-zwei, Straße vom Park. Danke!"
+  reading:
+    - "Malik hat einen dicken Kater grau mit einer Nase rosa."
+    - "Minou ist niedlich, aber er bleibt immer in dem Haus."
+    - "Heute, Malik will machen einen Spaziergang mit Minou und einer Leine."
+    - "Draußen, ein kleiner Hund bellt."
+    - "Minou hat Angst, und sein Schwanz ist sehr dick."
+    - "Er nicht will (nicht) laufen mit seinen kleinen Pfoten!"
+    - "Also, Malik kehrt-heim mit einem Kater grau in seinem Anorak."
+    - "In dem Haus, der Hamster erwartet die Leine. Es-ist seine Runde!"

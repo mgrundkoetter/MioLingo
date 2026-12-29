@@ -1,0 +1,375 @@
+id: andalucia
+title: "Andalusien entdecken"
+subtitle: "Über Klima, Geschichte und berühmte Bauwerke sprechen"
+stage: 3
+schoolOnly: true
+picture:
+  es: "La Mezquita de Córdoba"
+  de: "Die Mezquita von Córdoba"
+  about: "Der Bau der Moschee begann um das Jahr 785, im Innern stehen über 800 Säulen. Die rot-weißen Bögen wirken wie ein Wald aus Stein. Im 16. Jahrhundert baute man mitten hinein eine Kathedrale."
+lessons:
+  - rule:
+      id: grosse-zahlen
+      title: "Große Zahlen: cien, mil, un millón"
+      text:
+        - "*Cien* heißt „hundert“, vor kleineren Zahlen *ciento*: *ciento veinte*. Die Hunderter ab 200 passen sich an: *doscientos años*, *doscientas personas*."
+        - "*Mil* (tausend) bleibt gleich: *dos mil*. Nach *millón* folgt *de*: *un millón de turistas*."
+        - "Unregelmäßig sind *quinientos* (500), *setecientos* (700) und *novecientos* (900)."
+      examples:
+        - { es: "trescientas casas", de: "dreihundert Häuser" }
+        - { es: "mil euros", de: "tausend Euro" }
+        - { es: "dos millones de personas", de: "zwei Millionen Menschen" }
+      note: "Jahreszahlen liest man ganz: 1492 ist *mil cuatrocientos noventa y dos*."
+    discover:
+      sentences: [ s02, s06 ]
+      q: "Einmal endet die Zahl auf -as, einmal auf -os. Woran liegt das?"
+      options:
+        - "Am Wort dahinter, weiblich oder männlich"
+        - "Daran, wie groß die Zahl ist"
+        - "Daran, wer spricht"
+    words:
+      - { id: el-habitante, es: "el habitante", de: "der Einwohner" }
+      - { id: el-millon, es: "el millón", de: "die Million" }
+      - { id: la-mezquita, es: "la mezquita", de: "die Moschee" }
+      - { id: la-columna, es: "la columna", de: "die Säule" }
+      - { id: el-sur, es: "el sur", de: "der Süden" }
+    sentences:
+      - { id: s01, es: "Andalucía tiene más de ocho millones de habitantes.", de: "Andalusien hat mehr als acht Millionen Einwohner.", alt: [ "En Andalucía viven más de ocho millones de habitantes.", "En Andalucía hay más de ocho millones de habitantes." ], gap: [ "millones", "millón", "mil" ], why: "Es sind acht, also *millones*, und danach steht *de*.", rule: grosse-zahlen }
+      - { id: s02, es: "En el pueblo viven trescientas personas.", de: "In dem Dorf wohnen dreihundert Menschen.", alt: [ "En el pueblo hay trescientas personas.", "Trescientas personas viven en el pueblo." ], gap: [ "trescientas", "trescientos", "treinta" ], why: "*Personas* ist weiblich, also *trescientas*.", rule: grosse-zahlen }
+      - { id: s03, es: "La mezquita tiene más de ochocientas columnas.", de: "Die Moschee hat mehr als achthundert Säulen.", alt: [ "En la mezquita hay más de ochocientas columnas." ], gap: [ "ochocientas", "ochocientos", "ochenta" ], why: "*Columnas* ist weiblich, also *ochocientas*.", rule: grosse-zahlen }
+      - { id: s04, es: "El hotel cuesta cien euros.", de: "Das Hotel kostet hundert Euro.", gap: [ "cien", "ciento", "cientos" ], why: "Direkt vor einem Ding heißt „hundert“ *cien*.", rule: grosse-zahlen }
+      - { id: s05, es: "Sevilla está en el sur de España.", de: "Sevilla liegt im Süden Spaniens." }
+      - { id: s06, es: "El puente tiene quinientos años.", de: "Die Brücke ist fünfhundert Jahre alt." }
+  - rule:
+      id: siglos
+      title: "Das achte Jahrhundert: el siglo ocho"
+      text:
+        - "Jahrhunderte schreibt man mit römischen Zahlen, gelesen wird meist die einfache Zahl: *el siglo XV* ist *el siglo quince*."
+        - "Bis zehn geht auch die Ordnungszahl: *el siglo octavo*. Bei Königen ist es ähnlich: *Felipe II* liest man *segundo*, *Alfonso XIII* aber *trece*."
+      examples:
+        - { es: "el siglo veintiuno", de: "das einundzwanzigste Jahrhundert" }
+        - { es: "el siglo primero", de: "das erste Jahrhundert" }
+        - { es: "la reina Isabel segunda", de: "Königin Isabella II." }
+      note: "„Prozent“ heißt *por ciento*, davor steht *el* oder *un*: *el veinte por ciento*."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Im Deutschen heißt es „achtes“ und „fünfzehntes“. Welche Art Zahl steht hier hinter „siglo“?"
+      options:
+        - "Eine einfache Zahl wie beim Zählen"
+        - "Eine Ordnungszahl"
+        - "Eine Jahreszahl"
+    words:
+      - { id: el-castillo, es: "el castillo", de: "die Burg" }
+      - { id: la-reina, es: "la reina", de: "die Königin" }
+      - { id: la-cultura, es: "la cultura", de: "die Kultur" }
+      - { id: la-mitad, es: "la mitad", de: "die Hälfte" }
+      - { id: arabe, es: "árabe", de: "arabisch" }
+    sentences:
+      - { id: s07, es: "La historia empieza en el siglo ocho.", de: "Die Geschichte beginnt im achten Jahrhundert.", alt: [ "La historia empieza en el siglo octavo.", "La historia empieza en el siglo VIII." ], gap: [ "ocho", "ochenta", "ochocientos" ], why: "Nach *siglo* steht die einfache Zahl *ocho*.", rule: siglos }
+      - { id: s08, es: "El castillo es del siglo quince.", de: "Die Burg ist aus dem fünfzehnten Jahrhundert.", alt: [ "El castillo es del siglo XV." ], gap: [ "quince", "quinto", "cincuenta" ], why: "Nach *siglo* steht die einfache Zahl *quince*.", rule: siglos }
+      - { id: s09, es: "El rey Felipe segundo vivió en un palacio enorme.", de: "König Philipp II. lebte in einem riesigen Palast.", alt: [ "El rey Felipe II vivió en un palacio enorme." ], gap: [ "segundo", "dos", "segunda" ], why: "Bis zehn haben Könige eine Ordnungszahl.", rule: siglos }
+      - { id: s10, es: "La mitad de los turistas llega en verano.", de: "Die Hälfte der Touristen kommt im Sommer.", alt: [ "La mitad de los turistas llegan en verano.", "En verano llega la mitad de los turistas." ] }
+      - { id: s11, es: "Muchas palabras españolas vienen del árabe.", de: "Viele spanische Wörter kommen aus dem Arabischen." }
+      - { id: s12, es: "La reina conoció tres culturas.", de: "Die Königin lernte drei Kulturen kennen." }
+  - rule:
+      id: se-construyo
+      title: "Wurde gebaut: se construyó"
+      text:
+        - "Wer etwas gemacht hat, ist manchmal egal. Dann nimmst du *se*, auch in der Vergangenheit: *Se construyó un puente*, „eine Brücke wurde gebaut“."
+        - "Das Verb richtet sich nach dem Ding: *Se construyó la torre. Se construyeron dos torres.*"
+      examples:
+        - { es: "El museo se abrió en 1997.", de: "Das Museum wurde 1997 eröffnet." }
+        - { es: "Se vendieron todas las entradas.", de: "Alle Eintrittskarten wurden verkauft." }
+        - { es: "¿Cuándo se escribió el libro?", de: "Wann wurde das Buch geschrieben?" }
+      note: "Zwischen zwei Vokalen wird aus dem i ein y: *construyó*, *leyó*, *cayeron*."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Einmal steht „construyó“, einmal „construyeron“. Woran liegt das?"
+      options:
+        - "Daran, ob ein Ding gebaut wurde oder mehrere"
+        - "Daran, wie alt etwas ist"
+        - "Daran, wer gebaut hat"
+    words:
+      - { id: construir, es: "construir", de: "bauen" }
+      - { id: la-torre, es: "la torre", de: "der Turm" }
+      - { id: el-palacio, es: "el palacio", de: "der Palast" }
+      - { id: fundar, es: "fundar", de: "gründen" }
+      - { id: el-patio, es: "el patio", de: "der Innenhof" }
+    sentences:
+      - { id: s13, es: "La torre se construyó en el siglo doce.", de: "Der Turm wurde im zwölften Jahrhundert gebaut.", alt: [ "Se construyó la torre en el siglo doce.", "La torre fue construida en el siglo doce." ], gap: [ "construyó", "construyeron", "construí" ], why: "Es ist ein Turm, also *construyó*.", rule: se-construyo }
+      - { id: s14, es: "Los palacios se construyeron en el siglo catorce.", de: "Die Paläste wurden im vierzehnten Jahrhundert gebaut.", alt: [ "Se construyeron los palacios en el siglo catorce.", "Los palacios fueron construidos en el siglo catorce." ], gap: [ "construyeron", "construyó", "construimos" ], why: "Es sind mehrere Paläste, also *construyeron*.", rule: se-construyo }
+      - { id: s15, es: "La ciudad se fundó hace tres mil años.", de: "Die Stadt wurde vor dreitausend Jahren gegründet.", alt: [ "Se fundó la ciudad hace tres mil años." ], gap: [ "fundó", "fundaron", "fundé" ], why: "Es ist eine Stadt, also *fundó*.", rule: se-construyo }
+      - { id: s16, es: "Se pusieron muchas flores en el patio.", de: "Im Innenhof wurden viele Blumen aufgestellt.", alt: [ "En el patio se pusieron muchas flores." ], gap: [ "pusieron", "puso", "pusimos" ], why: "*Flores* ist Mehrzahl, also *pusieron*.", rule: se-construyo }
+      - { id: s17, es: "El palacio tiene un patio muy tranquilo.", de: "Der Palast hat einen sehr ruhigen Innenhof." }
+      - { id: s18, es: "¿Cuándo se construyó el puente?", de: "Wann wurde die Brücke gebaut?" }
+  - rule:
+      id: tanto-como
+      title: "Genauso viel: llueve tanto como"
+      text:
+        - "Auch was jemand tut, kannst du vergleichen: *Llueve más que ayer*, *Duermo menos que tú.*"
+        - "„Genauso viel wie“ heißt *tanto como*. Vor einem Ding passt es sich an: *tanta agua como*, *tantos turistas como*."
+        - "Vor *bien*, *tarde* und Eigenschaften bleibt es bei *tan*: *tan bien como*."
+      examples:
+        - { es: "Trabajo tanto como tú.", de: "Ich arbeite genauso viel wie du." }
+        - { es: "Tengo tantos libros como mi hermana.", de: "Ich habe so viele Bücher wie meine Schwester." }
+        - { es: "Mateo cocina mejor que yo.", de: "Mateo kocht besser als ich." }
+      note: "Zu *bien* gehört *mejor*, zu *mal* gehört *peor*. Vor Zahlen heißt „mehr als“ *más de*."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Einmal steht „tanto“, einmal „tanta“. Wann passt sich das Wort an?"
+      options:
+        - "Wenn direkt dahinter ein Ding steht"
+        - "Wenn „no“ im Satz steht"
+        - "Wenn es um das Wetter geht"
+    words:
+      - { id: la-sequia, es: "la sequía", de: "die Dürre" }
+      - { id: el-clima, es: "el clima", de: "das Klima" }
+      - { id: seco, es: "seco", de: "trocken" }
+      - { id: regar, es: "regar", de: "gießen, bewässern" }
+      - { id: el-norte, es: "el norte", de: "der Norden" }
+    sentences:
+      - { id: s19, es: "Aquí no llueve tanto como en el norte.", de: "Hier regnet es nicht so viel wie im Norden.", gap: [ "tanto", "tan", "tanta" ], why: "Es gehört zum Verb, also *tanto*.", rule: tanto-como }
+      - { id: s20, es: "No tenemos tanta agua como vosotros.", de: "Wir haben nicht so viel Wasser wie ihr.", gap: [ "tanta", "tanto", "tan" ], why: "*Agua* ist weiblich, also *tanta*.", rule: tanto-como }
+      - { id: s21, es: "En el norte hace menos calor que en el sur.", de: "Im Norden ist es weniger heiß als im Süden.", alt: [ "En el sur hace más calor que en el norte." ], gap: [ "que", "como", "de" ], why: "Nach *menos* schließt *que* den Vergleich an.", rule: tanto-como }
+      - { id: s22, es: "Hoy he dormido mejor que ayer.", de: "Heute habe ich besser geschlafen als gestern.", gap: [ "mejor", "bien", "bueno" ], why: "„Besser“ heißt *mejor*.", rule: tanto-como }
+      - { id: s23, es: "El clima del sur es muy seco.", de: "Das Klima im Süden ist sehr trocken." }
+      - { id: s24, es: "Con la sequía no se puede regar el jardín.", de: "Bei der Dürre darf man den Garten nicht gießen." }
+  - rule:
+      id: lo-neutral
+      title: "Das Gute: lo bueno"
+      text:
+        - "Mit *lo* und der männlichen Form einer Eigenschaft sagst du „das Gute“ oder „das Schöne“: *lo bueno*, *lo bonito*."
+        - "Gemeint ist kein bestimmtes Ding, deshalb steht nicht *el*. „Das Beste“ heißt *lo mejor*, „das Wichtigste“ *lo más importante*."
+      examples:
+        - { es: "Lo malo es el ruido.", de: "Das Schlechte ist der Lärm." }
+        - { es: "Lo más difícil es empezar.", de: "Das Schwierigste ist anzufangen." }
+        - { es: "Eso es lo mejor.", de: "Das ist das Beste." }
+      note: "Oft geht es mit *es que* weiter: *Lo bueno es que …*, „das Gute ist, dass …“"
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Es geht um „das Gute“ und „das Interessanteste“. Welches Wort steht hier für „das“?"
+      options:
+        - "„lo“"
+        - "„el“"
+        - "„es“"
+    words:
+      - { id: la-ventaja, es: "la ventaja", de: "der Vorteil" }
+      - { id: el-olivo, es: "el olivo", de: "der Olivenbaum" }
+      - { id: el-campo, es: "el campo", de: "das Land, das Feld" }
+      - { id: el-turismo, es: "el turismo", de: "der Tourismus" }
+      - { id: interesante, es: "interesante", de: "interessant" }
+    sentences:
+      - { id: s25, es: "Lo bueno es que hace sol.", de: "Das Gute ist, dass die Sonne scheint.", gap: [ "Lo", "El", "La" ], why: "„Das Gute“ ist kein bestimmtes Ding, also *lo*.", rule: lo-neutral }
+      - { id: s26, es: "Lo más interesante es la historia.", de: "Das Interessanteste ist die Geschichte.", alt: [ "La historia es lo más interesante." ], gap: [ "Lo", "El", "Los" ], why: "„Das Interessanteste“ heißt *lo más interesante*.", rule: lo-neutral }
+      - { id: s27, es: "¿Qué es lo mejor de Andalucía?", de: "Was ist das Beste an Andalusien?", gap: [ "lo", "el", "la" ], why: "„Das Beste“ heißt *lo mejor*.", rule: lo-neutral }
+      - { id: s28, es: "En el campo hay muchos olivos.", de: "Auf dem Land gibt es viele Olivenbäume.", alt: [ "Hay muchos olivos en el campo." ] }
+      - { id: s29, es: "El turismo tiene ventajas y problemas.", de: "Der Tourismus bringt Vorteile und Probleme." }
+      - { id: s30, es: "Los olivos necesitan poca agua.", de: "Olivenbäume brauchen wenig Wasser." }
+
+dialog:
+  title: "In der Mezquita"
+  setting: "Du besuchst mit Lucía die Mezquita von Córdoba. Sie prüft, ob du dem Führer zugehört hast."
+  partner: lucia
+  turns:
+    - es: "¿Sabes cuándo se construyó la mezquita?"
+      de: "Weißt du, wann die Moschee gebaut wurde?"
+    - options:
+        - "Sí, en el siglo ocho."
+        - "Sí, en el ocho siglo."
+        - "Sí, en el siglo ochenta."
+      de: "Ja, im achten Jahrhundert."
+      why: "Nach *siglo* steht die einfache Zahl."
+    - es: "¡Muy bien! ¿Y cuántas columnas hay?"
+      de: "Sehr gut! Und wie viele Säulen gibt es?"
+    - options:
+        - "Más de ochocientas."
+        - "Más de ochocientos."
+        - "Más de ochenta y cien."
+      de: "Mehr als achthundert."
+      why: "*Columnas* ist weiblich, also *ochocientas*."
+    - es: "Después llegaron los reyes cristianos y se construyó una catedral dentro."
+      de: "Danach kamen die christlichen Könige, und innen wurde eine Kathedrale gebaut."
+    - options:
+        - "¡Eso es lo más interesante!"
+        - "¡Eso es el más interesante!"
+        - "¡Eso es lo más interesantes!"
+      de: "Das ist das Interessanteste!"
+      why: "„Das Interessanteste“ ist kein bestimmtes Ding, also *lo*."
+    - es: "Sí. Aquí vivieron musulmanes, judíos y cristianos."
+      de: "Ja. Hier lebten Muslime, Juden und Christen."
+    - options:
+        - "¿Y cuándo se construyó la catedral?"
+        - "¿Y cuándo se construyeron la catedral?"
+        - "¿Y cuánto se construyó la catedral?"
+      de: "Und wann wurde die Kathedrale gebaut?"
+      why: "Es ist eine Kathedrale, also *construyó*."
+    - es: "En el siglo dieciséis. ¡Uf, qué calor hace hoy!"
+      de: "Im sechzehnten Jahrhundert. Uff, ist das heiß heute!"
+    - options:
+        - "Aquí no hace tanto calor como en la calle."
+        - "Aquí no hace tan calor como en la calle."
+        - "Aquí no hace tanta calor que en la calle."
+      de: "Hier ist es nicht so heiß wie auf der Straße."
+      why: "*Calor* ist ein Ding und männlich, also *tanto calor como*."
+    - es: "Pues yo no salgo hasta la noche."
+      de: "Also ich gehe vor heute Abend nicht mehr raus."
+
+story:
+  title: "El secreto de las flores"
+  lines:
+    - { es: "En Sevilla no ha llovido desde marzo.", de: "In Sevilla hat es seit März nicht geregnet." }
+    - { es: "El alcalde ha dicho que hay que ahorrar agua.", de: "Der Bürgermeister hat gesagt, dass man Wasser sparen muss." }
+    - { es: "Lo peor es que mis flores tienen sed.", de: "Das Schlimmste ist, dass meine Blumen Durst haben.", voice: carmen }
+    - { es: "Desde el lunes, Carmen se ducha con un cubo al lado.", de: "Seit Montag duscht Carmen mit einem Eimer daneben." }
+    - { es: "Con esa agua riega después las plantas del patio.", de: "Mit diesem Wasser gießt sie danach die Pflanzen im Innenhof." }
+    - { es: "¡Abuela, tus flores están mejor que las del alcalde!", de: "Oma, deinen Blumen geht es besser als denen vom Bürgermeister!", voice: lucia }
+    - { es: "El domingo el alcalde visitó el patio y preguntó por el secreto.", de: "Am Sonntag besuchte der Bürgermeister den Innenhof und fragte nach dem Geheimnis." }
+    - { es: "El secreto es mi ducha, pero usted no puede usarla.", de: "Das Geheimnis ist meine Dusche, aber Sie dürfen sie nicht benutzen.", voice: carmen }
+  questions:
+    - q: "Warum muss man Wasser sparen?"
+      options:
+        - "Es hat lange nicht geregnet."
+        - "Das Wasser ist schmutzig."
+        - "Die Leitung ist kaputt."
+    - q: "Womit gießt Carmen ihre Pflanzen?"
+      options:
+        - "Mit dem Wasser vom Duschen"
+        - "Mit Regenwasser"
+        - "Mit Wasser aus dem Fluss"
+    - q: "Was will der Bürgermeister wissen?"
+      options:
+        - "Warum Carmens Blumen so schön sind"
+        - "Wie alt das Haus ist"
+        - "Wann Carmen duscht"
+
+listening:
+  title: "Der Wetterbericht"
+  setting: "Im Radio kommt das Wetter für ganz Spanien."
+  lines:
+    - { es: "Buenos días. Hoy hace mucho calor en el sur.", de: "Guten Morgen. Heute ist es im Süden sehr heiß.", voice: lucia }
+    - { es: "En Córdoba se esperan cuarenta y un grados.", de: "In Córdoba werden einundvierzig Grad erwartet.", voice: lucia }
+    - { es: "En Andalucía no llueve desde hace cien días.", de: "In Andalusien regnet es seit hundert Tagen nicht.", voice: lucia }
+    - { es: "Pero en el norte llueve esta semana todos los días.", de: "Aber im Norden regnet es diese Woche jeden Tag.", voice: lucia }
+    - { es: "En Bilbao hay niebla y solo dieciocho grados.", de: "In Bilbao ist es neblig bei nur achtzehn Grad.", voice: lucia }
+    - { es: "Lo bueno es que allí el campo está muy verde.", de: "Das Gute ist, dass das Land dort sehr grün ist.", voice: lucia }
+    - { es: "Y un consejo para el sur: ¡bebed mucha agua!", de: "Und ein Tipp für den Süden: Trinkt viel Wasser!", voice: lucia }
+  gist:
+    q: "Was vergleicht der Wetterbericht?"
+    options:
+      - "Den Süden und den Norden Spaniens"
+      - "Gestern und heute"
+      - "Sommer und Winter"
+  details:
+    - q: "Wie heiß wird es in Córdoba?"
+      options:
+        - "Einundvierzig Grad"
+        - "Achtzehn Grad"
+        - "Hundert Grad"
+    - q: "Wie ist das Wetter im Norden?"
+      options:
+        - "Es regnet jeden Tag."
+        - "Es ist trocken und heiß."
+        - "Es schneit."
+    - q: "Welchen Tipp gibt es für den Süden?"
+      options:
+        - "Viel Wasser trinken"
+        - "Einen Regenschirm mitnehmen"
+        - "Aufs Land fahren"
+  points:
+    - "Im Süden ist es sehr heiß, in Córdoba 41 Grad."
+    - "In Andalusien hat es seit hundert Tagen nicht geregnet."
+    - "Im Norden regnet es diese Woche jeden Tag."
+    - "In Bilbao ist es neblig und kühl."
+    - "Im Norden ist das Land sehr grün."
+
+reading:
+  title: "Tres culturas y un año"
+  words:
+    - { id: el-musulman, es: "el musulmán", de: "der Muslim" }
+    - { id: el-judio, es: "el judío", de: "der Jude" }
+    - { id: el-cristiano, es: "el cristiano", de: "der Christ" }
+    - { id: la-religion, es: "la religión", de: "die Religion" }
+    - { id: rezar, es: "rezar", de: "beten" }
+    - { id: el-sabio, es: "el sabio", de: "der Gelehrte" }
+    - { id: la-guerra, es: "la guerra", de: "der Krieg" }
+    - { id: entregar, es: "entregar", de: "übergeben" }
+    - { id: expulsar, es: "expulsar", de: "vertreiben" }
+    - { id: el-navegante, es: "el navegante", de: "der Seefahrer" }
+  lines:
+    - { es: "Durante siglos vivieron en España musulmanes, judíos y cristianos.", de: "Jahrhundertelang lebten in Spanien Muslime, Juden und Christen." }
+    - { es: "Cada religión tuvo sus lugares para rezar.", de: "Jede Religion hatte ihre Orte zum Beten." }
+    - { es: "Sabios de las tres culturas trabajaron juntos, por ejemplo en Toledo.", de: "Gelehrte aus den drei Kulturen arbeiteten zusammen, zum Beispiel in Toledo." }
+    - { es: "Pero también hubo muchas guerras entre los reyes.", de: "Aber es gab auch viele Kriege zwischen den Königen." }
+    - { es: "En mil cuatrocientos noventa y dos, el último rey musulmán entregó Granada.", de: "1492 übergab der letzte muslimische König Granada." }
+    - { es: "Ese mismo año, los Reyes Católicos expulsaron a los judíos.", de: "Im selben Jahr vertrieben die Katholischen Könige die Juden." }
+    - { es: "Miles de familias perdieron su casa y su país.", de: "Tausende Familien verloren ihr Zuhause und ihr Land." }
+    - { es: "Y en octubre, el navegante Cristóbal Colón llegó a América.", de: "Und im Oktober erreichte der Seefahrer Christoph Kolumbus Amerika." }
+  questions:
+    - q: "Was geschah 1492 in Granada?"
+      options:
+        - "Der letzte muslimische König übergab die Stadt."
+        - "Die Moschee wurde gebaut."
+        - "Kolumbus kam dort an."
+    - q: "Wer musste im selben Jahr das Land verlassen?"
+      options:
+        - "Die Juden"
+        - "Die Seefahrer"
+        - "Die Katholischen Könige"
+    - q: "Wer arbeitete in Toledo zusammen?"
+      options:
+        - "Gelehrte aus drei Kulturen"
+        - "Drei Könige"
+        - "Seefahrer und Händler"
+
+tell:
+  title: "Meine Region"
+  task: "Stell deine Region vor: das Wetter, ein altes Bauwerk und das Beste dort."
+  voice: lucia
+  cues:
+    - { de: "Wie ist das Wetter, verglichen mit Spanien?", es: "Aquí llueve más que en …" }
+    - { de: "Was wurde wann gebaut?", es: "… se construyó en el siglo …" }
+    - { de: "Was ist das Beste?", es: "Lo mejor de mi región es …" }
+  lines:
+    - { es: "En Sevilla no llueve tanto como en el norte.", de: "In Sevilla regnet es nicht so viel wie im Norden." }
+    - { es: "Nuestra torre más famosa se construyó en el siglo doce.", de: "Unser berühmtester Turm wurde im zwölften Jahrhundert gebaut." }
+    - { es: "Lo mejor de mi ciudad son los patios con flores.", de: "Das Beste an meiner Stadt sind die Innenhöfe mit Blumen." }
+
+literal:
+  dialog:
+    - "Du-weißt wann sich baute die Moschee?"
+    - "Ja, in dem Jahrhundert acht."
+    - "Sehr gut! Und wie-viele Säulen es-gibt?"
+    - "Mehr als achthundert."
+    - "Danach kamen die Könige christlichen und sich baute eine Kathedrale innen."
+    - "Das ist das mehr interessant!"
+    - "Ja. Hier lebten Muslime, Juden und Christen."
+    - "Und wann sich baute die Kathedrale?"
+    - "In dem Jahrhundert sechzehn. Uff, welche Hitze es-macht heute!"
+    - "Hier nicht es-macht so-viel Hitze wie auf der Straße."
+    - "Also ich nicht gehe-hinaus bis die Nacht."
+  story:
+    - "In Sevilla nicht es-hat geregnet seit März."
+    - "Der Bürgermeister hat gesagt dass es-gibt zu sparen Wasser."
+    - "Das schlechteste ist dass meine Blumen haben Durst."
+    - "Seit dem Montag, Carmen sich duscht mit einem Eimer an-der Seite."
+    - "Mit diesem Wasser sie-gießt danach die Pflanzen von-dem Innenhof."
+    - "Oma, deine Blumen sind besser als die von-dem Bürgermeister!"
+    - "Der Sonntag der Bürgermeister besuchte den Innenhof und fragte durch das Geheimnis."
+    - "Das Geheimnis ist meine Dusche, aber Sie nicht können benutzen-sie."
+  listening:
+    - "Gute Tage. Heute es-macht viel Hitze in dem Süden."
+    - "In Córdoba sich erwarten vierzig und ein Grade."
+    - "In Andalusien nicht es-regnet seit es-macht hundert Tagen."
+    - "Aber in dem Norden es-regnet diese Woche alle die Tage."
+    - "In Bilbao es-gibt Nebel und nur achtzehn Grade."
+    - "Das gute ist dass dort das Land ist sehr grün."
+    - "Und ein Rat für den Süden: trinkt viel Wasser!"
+  reading:
+    - "Während Jahrhunderten lebten in Spanien Muslime, Juden und Christen."
+    - "Jede Religion hatte ihre Orte für beten."
+    - "Gelehrte von den drei Kulturen arbeiteten zusammen, durch Beispiel in Toledo."
+    - "Aber auch es-gab viele Kriege zwischen den Königen."
+    - "In tausend vierhundert neunzig und zwei, der letzte König muslimische übergab Granada."
+    - "Dieses selbe Jahr, die Könige Katholischen vertrieben zu den Juden."
+    - "Tausende von Familien verloren ihr Haus und ihr Land."
+    - "Und in Oktober, der Seefahrer Christoph Kolumbus kam zu Amerika."

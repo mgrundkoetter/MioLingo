@@ -1,61 +1,169 @@
 # Der Schulpfad folgt den Themen und der Grammatik des Lehrplans. Er nutzt vorhandene Einheiten
 # und ergänzt eigene für das, was dort fehlt. Diese stehen nicht im Reisepfad.
-title: Schule, Klasse 5 und 6
+title: Schule, Klasse 5 bis 10
 source:
   title: Lehrplan Gymnasium Sachsen, Englisch
   url: https://www.schulportal.sachsen.de/lplandb/
+# Unter diesen Namen kennt man die Themen aus dem Unterricht. `lessons` nennt Lektionen oder ganze Einheiten.
 grades:
   - title: Klasse 5
     units: [ my-school, family-and-pets, my-day, my-town, clothes-and-party, my-weekend, body-and-friends ]
+    grammar:
+      - { id: be-have-got, title: "be und have got", lessons: [ my-school/1, my-school/2 ] }
+      - { id: simple-present, title: "simple present", lessons: [ my-school/3, my-school/4 ] }
+      - { id: present-progressive, title: "present progressive", lessons: [ my-school/5, my-day/4 ] }
+      - { id: possessives, title: "possessive adjectives: my, your, his", lessons: [ family-and-pets/1 ] }
+      - { id: questions, title: "question words", lessons: [ family-and-pets/2, body-and-friends/4 ] }
+      - { id: short-answers, title: "short answers", lessons: [ family-and-pets/3 ] }
+      - { id: this-these, title: "this, that, these, those", lessons: [ family-and-pets/4 ] }
+      - { id: plurals, title: "plurals, there is und there are", lessons: [ my-town/1, my-town/2, clothes-and-party/2, festivals-and-region/5 ] }
+      - { id: numbers, title: "ordinal numbers, date und time", lessons: [ family-and-pets/5, my-day/2 ] }
+      - { id: object-pronouns, title: "object pronouns: me, him, us", lessons: [ my-town/5 ] }
+      - { id: word-order, title: "word order und adverbs of frequency", lessons: [ my-day/3, my-day/5, festivals-and-region/2 ] }
+      - { id: simple-past, title: "simple past", lessons: [ my-weekend ] }
+      - { id: linking-words, title: "linking words: and, but, because", lessons: [ clothes-and-party/5, media-and-environment/5 ] }
+    themes:
+      - { id: family, title: "Familie und Haustiere", lessons: [ family-and-pets ] }
+      - { id: home, title: "Zuhause und Tagesablauf", lessons: [ my-day ] }
+      - { id: school, title: "Schule", lessons: [ my-school, rules ] }
+      - { id: clothes, title: "Kleidung und Einkaufen", lessons: [ clothes-and-party/1, clothes-and-party/2, my-town/3 ] }
+      - { id: free-time, title: "Freizeit und Wochenende", lessons: [ clothes-and-party/3, clothes-and-party/4, my-weekend ] }
+      - { id: health, title: "Körper und Gesundheit", lessons: [ body-and-friends/1, body-and-friends/2, feeling-ill/1 ] }
+      - { id: friends, title: "Freundschaft und Streit", lessons: [ body-and-friends/3, body-and-friends/4, body-and-friends/5 ] }
+
   - title: Klasse 6
     units: [ trip-to-dublin, countryside, stormy-coast, new-york, festivals-and-region, cooking, rules, media-and-environment ]
+    grammar:
+      - { id: possessive-pronouns, title: "possessive pronouns: mine, yours", lessons: [ rules/5 ] }
+      - { id: genitive, title: "s-genitive: Ben's dog", lessons: [ trip-to-dublin/2 ] }
+      - { id: prepositions, title: "prepositions: on, under, at, in", lessons: [ my-day/1, trip-to-dublin/4, festivals-and-region/4 ] }
+      - { id: some-any, title: "some, any und quantifiers", lessons: [ my-town/3, trip-to-dublin/3, cooking/1, cooking/2, cooking/5 ] }
+      - { id: modals, title: "modals: can, must, may, should", lessons: [ my-town/4, body-and-friends/2, body-and-friends/3, stormy-coast/4, rules/1, rules/2, rules/3 ] }
+      - { id: past-progressive, title: "past progressive", lessons: [ stormy-coast/2, stormy-coast/3 ] }
+      - { id: present-perfect, title: "present perfect", lessons: [ new-york ] }
+      - { id: going-to, title: "going to-future", lessons: [ trip-to-dublin/1 ] }
+      - { id: will-future, title: "will-future", lessons: [ stormy-coast/1 ] }
+      - { id: comparison, title: "comparison of adjectives", lessons: [ countryside/1, countryside/2, countryside/3, countryside/5, festivals-and-region/3 ] }
+      - { id: adverbs, title: "adverbs of manner", lessons: [ countryside/4 ] }
+      - { id: imperatives, title: "imperatives, let's, would like", lessons: [ cooking/4, clothes-and-party/4, trip-to-dublin/5 ] }
+      - { id: relative-clauses, title: "who, which, that", lessons: [ rules/4 ] }
+      - { id: conditional-1, title: "conditional clauses I", lessons: [ stormy-coast/5 ] }
+      - { id: conditional-2, title: "conditional clauses II", lessons: [ dreams/1, dreams/2 ] }
+    themes:
+      - { id: food, title: "Essen und Trinken", lessons: [ clothes-and-party/5, trip-to-dublin/5, cooking ] }
+      - { id: farm, title: "Tiere und Bauernhof", lessons: [ countryside ] }
+      - { id: weather, title: "Wetter", lessons: [ stormy-coast ] }
+      - { id: town, title: "Stadt und Wegbeschreibung", lessons: [ my-town, festivals-and-region/1 ] }
+      - { id: region, title: "Meine Region", lessons: [ festivals-and-region/3 ] }
+      - { id: festivals, title: "Feste und Bräuche", lessons: [ festivals-and-region/2, festivals-and-region/4, festivals-and-region/5 ] }
+      - { id: travel, title: "Reisen und Ferien", lessons: [ trip-to-dublin, new-york ] }
+      - { id: phone, title: "Telefonieren", lessons: [ media-and-environment/1 ] }
+      - { id: jobs, title: "Berufe und Hausarbeit", lessons: [ media-and-environment/2, media-and-environment/3 ] }
+      - { id: environment, title: "Umwelt, Computer, Anleitungen", lessons: [ media-and-environment/4, media-and-environment/5 ] }
 
-# Unter diesen Namen kennt man die Themen aus dem Unterricht. `lessons` nennt Lektionen oder ganze Einheiten.
-grammar:
-  - { id: be-have-got, title: "be und have got", lessons: [ my-school/1, my-school/2 ] }
-  - { id: simple-present, title: "simple present", lessons: [ my-school/3, my-school/4 ] }
-  - { id: present-progressive, title: "present progressive", lessons: [ my-school/5, my-day/4 ] }
-  - { id: possessives, title: "possessive adjectives: my, your, his", lessons: [ family-and-pets/1 ] }
-  - { id: possessive-pronouns, title: "possessive pronouns: mine, yours", lessons: [ rules/5 ] }
-  - { id: genitive, title: "s-genitive: Ben's dog", lessons: [ trip-to-dublin/2 ] }
-  - { id: questions, title: "question words", lessons: [ family-and-pets/2, body-and-friends/4 ] }
-  - { id: short-answers, title: "short answers", lessons: [ family-and-pets/3 ] }
-  - { id: this-these, title: "this, that, these, those", lessons: [ family-and-pets/4 ] }
-  - { id: plurals, title: "plurals, there is und there are", lessons: [ my-town/1, my-town/2, clothes-and-party/2, festivals-and-region/5 ] }
-  - { id: numbers, title: "ordinal numbers, date und time", lessons: [ family-and-pets/5, my-day/2 ] }
-  - { id: object-pronouns, title: "object pronouns: me, him, us", lessons: [ my-town/5 ] }
-  - { id: prepositions, title: "prepositions: on, under, at, in", lessons: [ my-day/1, trip-to-dublin/4, festivals-and-region/4 ] }
-  - { id: word-order, title: "word order und adverbs of frequency", lessons: [ my-day/3, my-day/5, festivals-and-region/2 ] }
-  - { id: some-any, title: "some, any und quantifiers", lessons: [ my-town/3, trip-to-dublin/3, cooking/1, cooking/2, cooking/5 ] }
-  - { id: modals, title: "modals: can, must, may, should", lessons: [ my-town/4, body-and-friends/2, body-and-friends/3, stormy-coast/4, rules/1, rules/2, rules/3 ] }
-  - { id: simple-past, title: "simple past", lessons: [ my-weekend ] }
-  - { id: past-progressive, title: "past progressive", lessons: [ stormy-coast/2, stormy-coast/3 ] }
-  - { id: present-perfect, title: "present perfect", lessons: [ new-york ] }
-  - { id: going-to, title: "going to-future", lessons: [ trip-to-dublin/1 ] }
-  - { id: will-future, title: "will-future", lessons: [ stormy-coast/1 ] }
-  - { id: comparison, title: "comparison of adjectives", lessons: [ countryside/1, countryside/2, countryside/3, countryside/5, festivals-and-region/3 ] }
-  - { id: adverbs, title: "adverbs of manner", lessons: [ countryside/4 ] }
-  - { id: imperatives, title: "imperatives, let's, would like", lessons: [ cooking/4, clothes-and-party/4, trip-to-dublin/5 ] }
-  - { id: linking-words, title: "linking words: and, but, because", lessons: [ clothes-and-party/5, media-and-environment/5 ] }
-  - { id: relative-clauses, title: "who, which, that", lessons: [ rules/4 ] }
-  - { id: conditional-1, title: "conditional clauses I", lessons: [ stormy-coast/5 ] }
-  - { id: conditional-2, title: "conditional clauses II", lessons: [ dreams/1, dreams/2 ] }
+  - title: Klasse 7
+    units: [ road-trip, feeling-ill, the-big-game, wildlife, our-planet, memories, growing-up ]
+    grammar:
+      - { id: perfect-since-for, title: "present perfect: since, for", lessons: [ road-trip/1, new-york/5 ] }
+      - { id: perfect-progressive, title: "present perfect progressive", lessons: [ growing-up/2, goodbye/1 ] }
+      - { id: past-perfect, title: "past perfect", lessons: [ memories/1, memories/2 ] }
+      - { id: past-perfect-progressive, title: "past perfect progressive", lessons: [ growing-up/1 ] }
+      - { id: passive, title: "passive voice und by-agent", lessons: [ wildlife/1, wildlife/2, our-planet/1, our-planet/3 ] }
+      - { id: passive-modals, title: "passive with modals", lessons: [ our-planet/2 ] }
+      - { id: passive-objects, title: "passive: verbs with two objects", lessons: [ our-planet/4 ] }
+      - { id: passive-prepositions, title: "passive: verbs with prepositions", lessons: [ our-planet/5 ] }
+      - { id: adverbial-clauses, title: "adverbial clauses: until, so that", lessons: [ feeling-ill/4, growing-up/3, growing-up/4 ] }
+      - { id: could-able, title: "could, be able to", lessons: [ feeling-ill/3 ] }
+      - { id: verb-patterns, title: "gerund und infinitive", lessons: [ road-trip/2, road-trip/3 ] }
+      - { id: reflexive, title: "reflexive und emphasizing pronouns", lessons: [ feeling-ill/2, body-and-friends/5 ] }
+      - { id: relative-whose, title: "relative clauses: whose, where", lessons: [ wildlife/4 ] }
+      - { id: articles, title: "definite und zero article", lessons: [ wildlife/3 ] }
+      - { id: quantifiers, title: "each, every, all, whole", lessons: [ wildlife/5 ] }
+      - { id: phrasal-verbs, title: "phrasal verbs", lessons: [ feeling-ill/5 ] }
+      - { id: used-to, title: "used to", lessons: [ the-big-game/1 ] }
+      - { id: so-such, title: "so, such, both, neither, one", lessons: [ the-big-game/2, the-big-game/3, the-big-game/5 ] }
+      - { id: question-tags, title: "question tags", lessons: [ the-big-game/4 ] }
+    themes:
+      - { id: first-love, title: "Freundschaft und erste Liebe", lessons: [ growing-up ] }
+      - { id: protect-nature, title: "Umwelt und Umweltschutz", lessons: [ our-planet ] }
+      - { id: nature, title: "Tiere und Landschaften", lessons: [ wildlife ] }
+      - { id: road, title: "Unterwegs: Wege und Entfernungen", lessons: [ road-trip/1, road-trip/4, road-trip/5 ] }
+      - { id: doctor, title: "Beim Arzt", lessons: [ feeling-ill ] }
+      - { id: sports, title: "Sport und Hobbys", lessons: [ the-big-game ] }
+      - { id: past-stories, title: "Von früher erzählen", lessons: [ memories/1, memories/2, growing-up/1 ] }
 
-themes:
-  - { id: family, title: "Familie und Haustiere", lessons: [ family-and-pets ] }
-  - { id: home, title: "Zuhause und Tagesablauf", lessons: [ my-day ] }
-  - { id: school, title: "Schule", lessons: [ my-school, rules ] }
-  - { id: clothes, title: "Kleidung und Einkaufen", lessons: [ clothes-and-party/1, clothes-and-party/2, my-town/3 ] }
-  - { id: free-time, title: "Freizeit und Wochenende", lessons: [ clothes-and-party/3, clothes-and-party/4, my-weekend ] }
-  - { id: food, title: "Essen und Trinken", lessons: [ clothes-and-party/5, trip-to-dublin/5, cooking ] }
-  - { id: health, title: "Körper und Gesundheit", lessons: [ body-and-friends/1, body-and-friends/2, feeling-ill/1 ] }
-  - { id: friends, title: "Freundschaft und Streit", lessons: [ body-and-friends/3, body-and-friends/4, body-and-friends/5 ] }
-  - { id: farm, title: "Tiere und Bauernhof", lessons: [ countryside ] }
-  - { id: weather, title: "Wetter", lessons: [ stormy-coast ] }
-  - { id: town, title: "Stadt und Wegbeschreibung", lessons: [ my-town, festivals-and-region/1 ] }
-  - { id: region, title: "Meine Region", lessons: [ festivals-and-region/3 ] }
-  - { id: festivals, title: "Feste und Bräuche", lessons: [ festivals-and-region/2, festivals-and-region/4, festivals-and-region/5 ] }
-  - { id: travel, title: "Reisen und Ferien", lessons: [ trip-to-dublin, new-york ] }
-  - { id: phone, title: "Telefonieren", lessons: [ media-and-environment/1 ] }
-  - { id: jobs, title: "Berufe und Hausarbeit", lessons: [ media-and-environment/2, media-and-environment/3 ] }
-  - { id: environment, title: "Umwelt, Computer, Anleitungen", lessons: [ media-and-environment/4, media-and-environment/5 ] }
+  - title: Klasse 8
+    units: [ plans, on-the-screen, big-cities, dreams, great-ideas ]
+    grammar:
+      - { id: reported-speech, title: "reported speech: backshift", lessons: [ memories/3, on-the-screen/1, on-the-screen/2 ] }
+      - { id: reported-questions, title: "reported questions", lessons: [ memories/4 ] }
+      - { id: reported-commands, title: "reported commands und promises", lessons: [ memories/5, on-the-screen/3, on-the-screen/4 ] }
+      - { id: verbs-prepositions, title: "verbs with prepositions", lessons: [ on-the-screen/5, goodbye/2 ] }
+      - { id: contact-clauses, title: "contact clauses", lessons: [ big-cities/1 ] }
+      - { id: non-defining, title: "non-defining relative clauses", lessons: [ big-cities/2 ] }
+      - { id: uncountable, title: "countable und uncountable nouns", lessons: [ big-cities/3, cooking/1 ] }
+      - { id: british-american, title: "British und American English", lessons: [ big-cities/4 ] }
+      - { id: state-verbs, title: "state verbs", lessons: [ big-cities/5 ] }
+      - { id: adjectives-verbs, title: "adjectives after look, taste, feel", lessons: [ feeling-ill/1, growing-up/5 ] }
+      - { id: would-wish, title: "would, I wish, would rather", lessons: [ dreams/1, dreams/3, dreams/4, dreams/5 ] }
+      - { id: conditional-3, title: "conditional clauses III", lessons: [ goodbye/4, dreams/2 ] }
+      - { id: modals-perfect, title: "modals und perfect infinitive", lessons: [ great-ideas/1, great-ideas/2 ] }
+      - { id: gerund-preposition, title: "gerund after prepositions", lessons: [ great-ideas/3, goodbye/2 ] }
+      - { id: infinitives, title: "infinitives: how to, the first to", lessons: [ great-ideas/4 ] }
+      - { id: participles, title: "participles as adjectives", lessons: [ great-ideas/5 ] }
+      - { id: time-clauses, title: "when, as soon as, unless", lessons: [ plans/3, plans/5 ] }
+      - { id: might, title: "might", lessons: [ plans/4 ] }
+      - { id: future-meaning, title: "present tense with future meaning", lessons: [ plans/1, plans/2 ] }
+    themes:
+      - { id: media, title: "Fernsehen, Videos und Internet", lessons: [ on-the-screen ] }
+      - { id: metropolis, title: "Leben in der Großstadt", lessons: [ big-cities/1, big-cities/3, big-cities/5 ] }
+      - { id: immigration, title: "Zuwanderung und Minderheiten", lessons: [ big-cities/2, big-cities/5 ] }
+      - { id: inventions, title: "Erfinder und Erfindungen", lessons: [ great-ideas/1, great-ideas/3, great-ideas/4, great-ideas/5 ] }
+      - { id: history, title: "Geschichte: Römer in Britannien", lessons: [ great-ideas/2 ] }
+      - { id: usa, title: "Leben in den USA", lessons: [ big-cities/4, new-york, road-trip ] }
+      - { id: wishes, title: "Träume und Wünsche", lessons: [ dreams ] }
+      - { id: making-plans, title: "Pläne und Verabredungen", lessons: [ plans ] }
+
+  - title: Klasse 9
+    units: [ opinions, goodbye, working-abroad, under-pressure ]
+    grammar:
+      - { id: supposed-to, title: "be supposed to, ought to, shall", lessons: [ working-abroad/1, rules/3 ] }
+      - { id: willing-forced, title: "be willing, forced, obliged to", lessons: [ working-abroad/3 ] }
+      - { id: have-done, title: "have something done", lessons: [ working-abroad/2 ] }
+      - { id: let-make, title: "let, make, allow", lessons: [ goodbye/3, under-pressure/1, rules/2 ] }
+      - { id: stop-remember, title: "stop, remember, forget, try", lessons: [ working-abroad/4 ] }
+      - { id: object-infinitive, title: "want, expect someone to do", lessons: [ under-pressure/1 ] }
+      - { id: perception, title: "verbs of perception: see, hear", lessons: [ under-pressure/2 ] }
+      - { id: rest-motion, title: "sit, stand, come + participle", lessons: [ under-pressure/3 ] }
+      - { id: gerund-subject, title: "gerund with its own subject", lessons: [ under-pressure/4 ] }
+      - { id: emotional-progressive, title: "always + progressive", lessons: [ under-pressure/5 ] }
+      - { id: formal-informal, title: "formal und informal English", lessons: [ working-abroad/5 ] }
+      - { id: indirect-questions, title: "indirect questions", lessons: [ opinions/5 ] }
+      - { id: agreeing, title: "I agree, so do I, neither do I", lessons: [ opinions/1, opinions/2 ] }
+      - { id: must-cant-be, title: "must be, can't be", lessons: [ opinions/4 ] }
+      - { id: by-until, title: "by und until", lessons: [ goodbye/5 ] }
+    themes:
+      - { id: application, title: "Bewerbung und Lebenslauf", lessons: [ working-abroad/3, working-abroad/5 ] }
+      - { id: work-experience, title: "Praktikum und Arbeit im Ausland", lessons: [ working-abroad ] }
+      - { id: host-family, title: "Gastfamilie und Abschied", lessons: [ goodbye ] }
+      - { id: peer-pressure, title: "Gruppendruck und Mutproben", lessons: [ under-pressure/1, under-pressure/2 ] }
+      - { id: identity, title: "Identität und Stress", lessons: [ under-pressure/3, under-pressure/4, under-pressure/5 ] }
+      - { id: discussion, title: "Diskutieren und Stellung nehmen", lessons: [ opinions ] }
+
+  - title: Klasse 10
+    units: [ making-headlines, world-of-tomorrow ]
+    grammar:
+      - { id: participle-clauses, title: "participle clauses", lessons: [ making-headlines/1, making-headlines/2 ] }
+      - { id: inversion, title: "inversion: never have I", lessons: [ making-headlines/3 ] }
+      - { id: emphatic-do, title: "emphatic do", lessons: [ making-headlines/4 ] }
+      - { id: connectives, title: "connectives: however, therefore", lessons: [ opinions/3, making-headlines/5 ] }
+      - { id: future-progressive, title: "future progressive", lessons: [ world-of-tomorrow/1 ] }
+      - { id: future-perfect, title: "future perfect", lessons: [ world-of-tomorrow/2 ] }
+      - { id: said-to, title: "is said to, is expected to", lessons: [ world-of-tomorrow/3 ] }
+      - { id: word-formation, title: "word formation: prefixes, suffixes", lessons: [ world-of-tomorrow/4 ] }
+      - { id: paraphrasing, title: "paraphrasing", lessons: [ world-of-tomorrow/5 ] }
+    themes:
+      - { id: news, title: "Nachrichten und Falschmeldungen", lessons: [ making-headlines/2, making-headlines/4 ] }
+      - { id: civil-rights, title: "Bürgerrechte und Politik", lessons: [ making-headlines/1, making-headlines/3, making-headlines/5 ] }
+      - { id: technology, title: "Technik und Zukunft", lessons: [ world-of-tomorrow/1, world-of-tomorrow/4, world-of-tomorrow/5 ] }
+      - { id: science, title: "Medizin, Gene und KI", lessons: [ world-of-tomorrow/2, world-of-tomorrow/3 ] }

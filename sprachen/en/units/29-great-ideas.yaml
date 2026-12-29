@@ -1,0 +1,373 @@
+id: great-ideas
+title: "Erfindungen und Geschichte"
+subtitle: "Über Erfinder und alte Zeiten reden und vermuten, was früher war"
+stage: 3
+schoolOnly: true
+picture:
+  en: "The Iron Bridge in Shropshire"
+  de: "Die Iron Bridge in Shropshire"
+  about: "Die Iron Bridge war die erste große Brücke aus Gusseisen. Sie wurde 1779 über dem Fluss Severn errichtet und 1781 für den Verkehr geöffnet. Heute dürfen nur noch Fußgänger darüber, und die ganze Schlucht gehört zum Welterbe der UNESCO."
+lessons:
+  - rule:
+      id: should-have
+      title: "Hätte sollen: should have done"
+      text:
+        - "War etwas falsch oder schade, sagst du *should have* und die dritte Form: *You should have asked me*, du hättest mich fragen sollen."
+        - "Genauso geht *could have*: *We could have won*, wir hätten gewinnen können."
+      examples:
+        - { en: "I should have listened.", de: "Ich hätte zuhören sollen." }
+        - { en: "You shouldn't have said that.", de: "Das hättest du nicht sagen sollen." }
+        - { en: "He could have been rich.", de: "Er hätte reich sein können." }
+      note: "Beim Sprechen klingt *should have* wie *should've*. Schreib nie *should of*."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Es ist vorbei und lief nicht gut. Was steht nach „should“ und „could“?"
+      options:
+        - "„have“ und die dritte Form"
+        - "„has“ und die dritte Form"
+        - "„be“ und -ing"
+    words:
+      - { id: invention, en: "invention", de: "Erfindung" }
+      - { id: inventor, en: "inventor", de: "Erfinder, Erfinderin" }
+      - { id: to-invent, en: "to invent", de: "erfinden" }
+      - { id: patent, en: "patent", de: "Patent" }
+      - { id: failure, en: "failure", de: "Misserfolg" }
+    sentences:
+      - { id: s01, en: "You should have asked the inventor.", de: "Du hättest den Erfinder fragen sollen.", gap: [ "asked", "ask", "asking" ], why: "Nach *should have* steht die dritte Form.", rule: should-have }
+      - { id: s02, en: "Who invented the telephone?", de: "Wer hat das Telefon erfunden?", gap: [ "invented", "invent", "inventing" ], why: "Fragst du nach der Person, steht einfach die Vergangenheit.", rule: should-have }
+      - { id: s03, en: "She could have become famous.", de: "Sie hätte berühmt werden können.", alt: [ "She could have been famous." ], gap: [ "have", "has", "had" ], why: "Nach *could* steht immer *have*, auch bei *she*.", rule: should-have }
+      - { id: s04, en: "He shouldn't have sold his patent.", de: "Er hätte sein Patent nicht verkaufen sollen.", gap: [ "sold", "sell", "selling" ], why: "Nach *shouldn't have* steht die dritte Form von *sell*.", rule: should-have }
+      - { id: s05, en: "His first invention was a failure.", de: "Seine erste Erfindung war ein Misserfolg." }
+      - { id: s06, en: "It was the best invention of the century.", de: "Es war die beste Erfindung des Jahrhunderts." }
+  - rule:
+      id: must-have
+      title: "So muss es gewesen sein: must have been"
+      text:
+        - "Vermutest du etwas über früher, nimmst du *must have* und die dritte Form: *They must have been rich*, sie waren bestimmt reich."
+        - "Das Gegenteil heißt *can't have*: *He can't have known*, er kann es nicht gewusst haben. Unsicher bist du mit *might have*: *She might have forgotten.*"
+      examples:
+        - { en: "It must have been cold here.", de: "Hier muss es kalt gewesen sein." }
+        - { en: "They can't have built it alone.", de: "Sie können es nicht allein gebaut haben." }
+        - { en: "He might have lost it.", de: "Vielleicht hat er es verloren." }
+      note: "Für eine Vermutung über jetzt kennst du *must be*: *She must be ill.*"
+    discover:
+      sentences: [ s07, s09 ]
+      q: "Weiß man es genau oder vermutet man es?"
+      options:
+        - "Man vermutet es."
+        - "Man weiß es genau."
+        - "Man wünscht es sich."
+    words:
+      - { id: roman, en: "Roman", de: "Römer, Römerin" }
+      - { id: ancient, en: "ancient", de: "uralt, antik" }
+      - { id: ruin, en: "ruin", de: "Ruine" }
+      - { id: tool, en: "tool", de: "Werkzeug" }
+      - { id: weapon, en: "weapon", de: "Waffe" }
+    sentences:
+      - { id: s07, en: "The Romans must have been good engineers.", de: "Die Römer müssen gute Ingenieure gewesen sein.", gap: [ "been", "be", "being" ], why: "Nach *must have* steht die dritte Form von *be*.", rule: must-have }
+      - { id: s08, en: "We visited the ancient ruins near the river.", de: "Wir haben die antiken Ruinen am Fluss besucht.", alt: [ "We visited the ancient ruins by the river." ] }
+      - { id: s09, en: "This stone might have been a weapon.", de: "Dieser Stein könnte eine Waffe gewesen sein.", alt: [ "This stone could have been a weapon.", "This stone may have been a weapon." ], gap: [ "might", "had", "was" ], why: "Du bist dir nicht sicher, also *might have been*.", rule: must-have }
+      - { id: s10, en: "They can't have done this without tools.", de: "Das können sie nicht ohne Werkzeug gemacht haben.", alt: [ "They couldn't have done this without tools." ], gap: [ "done", "do", "did" ], why: "Nach *can't have* steht die dritte Form.", rule: must-have }
+      - { id: s11, en: "The Romans built a wall across England.", de: "Die Römer bauten eine Mauer quer durch England.", gap: [ "built", "build", "building" ], why: "Das ist lange her, also die Vergangenheit von *build*.", rule: must-have }
+      - { id: s12, en: "What was this tool used for?", de: "Wofür wurde dieses Werkzeug benutzt?", alt: [ "What did they use this tool for?" ] }
+  - rule:
+      id: good-at-ing
+      title: "Gut darin sein: good at drawing"
+      text:
+        - "Viele Eigenschaften haben ein festes kleines Wort: *good at, interested in, afraid of, tired of*. Folgt ein Verb, bekommt es -ing: *She's good at drawing.*"
+        - "Auch *instead of* und *by* gehen so: *He learned by watching*, er lernte durch Zuschauen."
+      examples:
+        - { en: "I'm interested in learning Latin.", de: "Ich interessiere mich dafür, Latein zu lernen." }
+        - { en: "She's afraid of flying.", de: "Sie hat Angst vorm Fliegen." }
+        - { en: "Instead of reading, he slept.", de: "Statt zu lesen, schlief er." }
+      note: "Die Form mit -ing kann auch am Anfang stehen: *Inventing things is fun*, Dinge erfinden macht Spaß."
+    discover:
+      sentences: [ s13, s15 ]
+      q: "Was steht direkt nach „at“ und „in“?"
+      options:
+        - "Ein Verb mit -ing"
+        - "„to“ und die Grundform"
+        - "Die dritte Form"
+    words:
+      - { id: good-at, en: "good at", de: "gut in" }
+      - { id: interested-in, en: "interested in", de: "interessiert an" }
+      - { id: curious, en: "curious", de: "neugierig" }
+      - { id: experiment, en: "experiment", de: "Experiment, Versuch" }
+      - { id: to-succeed, en: "to succeed", de: "Erfolg haben" }
+    sentences:
+      - { id: s13, en: "Ruby is good at repairing old radios.", de: "Ruby ist gut darin, alte Radios zu reparieren.", gap: [ "repairing", "repair", "repaired" ], why: "Nach *at* bekommt das Verb -ing.", rule: good-at-ing }
+      - { id: s14, en: "The experiment didn't succeed.", de: "Der Versuch hatte keinen Erfolg.", alt: [ "The experiment did not work." ], gap: [ "succeed", "succeeded", "succeeding" ], why: "Nach *didn't* steht die Grundform.", rule: good-at-ing }
+      - { id: s15, en: "Are you interested in building a robot?", de: "Hast du Interesse daran, einen Roboter zu bauen?", gap: [ "in", "on", "for" ], why: "„Interessiert an“ heißt *interested in*.", rule: good-at-ing }
+      - { id: s16, en: "He learned a lot by making mistakes.", de: "Er hat viel gelernt, indem er Fehler gemacht hat.", alt: [ "By making mistakes he learned a lot.", "He learnt a lot by making mistakes." ], gap: [ "making", "make", "made" ], why: "Nach *by* bekommt das Verb -ing.", rule: good-at-ing }
+      - { id: s17, en: "Curious children ask a lot of questions.", de: "Neugierige Kinder stellen viele Fragen.", alt: [ "Curious children ask many questions." ] }
+      - { id: s18, en: "Inventors are never afraid of asking silly questions.", de: "Erfinder haben nie Angst davor, dumme Fragen zu stellen.", alt: [ "Inventors are never afraid to ask silly questions." ] }
+  - rule:
+      id: how-to
+      title: "Wie man es macht: how to use it"
+      text:
+        - "Nach Fragewörtern steht oft *to* mit der Grundform: *I know how to use it*, ich weiß, wie man es benutzt. Ein Wort für „man“ brauchst du nicht."
+        - "Nach *the first*, *the last* und *the only one* heißt es genauso: *the first woman to fly*, die erste Frau, die flog."
+      examples:
+        - { en: "Show me how to do it.", de: "Zeig mir, wie man das macht." }
+        - { en: "I don't know what to say.", de: "Ich weiß nicht, was ich sagen soll." }
+        - { en: "She was the first to arrive.", de: "Sie kam als Erste an." }
+      note: "Es heißt *I know how to swim*, nicht *I know to swim*."
+    discover:
+      sentences: [ s19, s21 ]
+      q: "Im Deutschen steht „wie man“ und „was ich“. Was steht im Englischen nach dem Fragewort?"
+      options:
+        - "„to“ und die Grundform"
+        - "„man“ und das Verb"
+        - "Ein Verb mit -ing"
+    words:
+      - { id: device, en: "device", de: "Gerät" }
+      - { id: switch, en: "switch", de: "Schalter" }
+      - { id: wire, en: "wire", de: "Draht" }
+      - { id: to-measure, en: "to measure", de: "messen" }
+      - { id: to-develop, en: "to develop", de: "entwickeln" }
+    sentences:
+      - { id: s19, en: "Do you know how to use this device?", de: "Weißt du, wie man dieses Gerät benutzt?", gap: [ "how", "to", "that" ], why: "„Wie man“ heißt *how to*.", rule: how-to }
+      - { id: s20, en: "Turn on the light with this switch.", de: "Mach das Licht mit diesem Schalter an.", alt: [ "Turn the light on with this switch.", "Use this switch to turn on the light." ] }
+      - { id: s21, en: "I didn't know what to do.", de: "Ich wusste nicht, was ich tun sollte.", alt: [ "I didn't know what I should do." ], gap: [ "do", "doing", "done" ], why: "Nach *to* steht die Grundform.", rule: how-to }
+      - { id: s22, en: "He was the first to measure it.", de: "Er war der Erste, der es gemessen hat.", alt: [ "He was the first person to measure it." ], gap: [ "measure", "measuring", "measured" ], why: "Nach *the first to* steht die Grundform.", rule: how-to }
+      - { id: s23, en: "Never touch this wire!", de: "Fass diesen Draht nie an!", alt: [ "Don't ever touch this wire!" ], gap: [ "touch", "touching", "touched" ], why: "Eine Aufforderung steht in der Grundform.", rule: how-to }
+      - { id: s24, en: "They developed a new medicine.", de: "Sie haben ein neues Medikament entwickelt.", alt: [ "They have developed a new medicine." ] }
+  - rule:
+      id: bored-boring
+      title: "Gelangweilt oder langweilig? bored, boring"
+      text:
+        - "Das Ding, das etwas auslöst, bekommt -ing: *The film is boring*, der Film ist langweilig. Wer es fühlt, bekommt -ed: *I'm bored*, mir ist langweilig."
+        - "Solche Paare gibt es oft: *interesting, interested* und *surprising, surprised*."
+      examples:
+        - { en: "The news was surprising.", de: "Die Nachricht war überraschend." }
+        - { en: "We were surprised.", de: "Wir waren überrascht." }
+        - { en: "a broken window, a flying machine", de: "ein zerbrochenes Fenster, eine fliegende Maschine" }
+      note: "Vorsicht: *I'm boring* heißt „ich bin ein langweiliger Mensch“."
+    discover:
+      sentences: [ s25, s27 ]
+      q: "Einmal steht -ed, einmal -ing. Woran liegt das?"
+      options:
+        - "Daran, ob jemand etwas fühlt oder etwas es auslöst"
+        - "Daran, ob es früher oder heute ist"
+        - "Daran, ob es eine Frage ist"
+    words:
+      - { id: bored, en: "bored", de: "gelangweilt" }
+      - { id: disappointed, en: "disappointed", de: "enttäuscht" }
+      - { id: confused, en: "confused", de: "verwirrt" }
+      - { id: surprising, en: "surprising", de: "überraschend" }
+      - { id: fascinating, en: "fascinating", de: "faszinierend" }
+    sentences:
+      - { id: s25, en: "The pupils were bored.", de: "Die Schüler waren gelangweilt.", gap: [ "bored", "boring", "bore" ], why: "Die Schüler fühlen es, also -ed.", rule: bored-boring }
+      - { id: s26, en: "The answer was surprising.", de: "Die Antwort war überraschend.", gap: [ "surprising", "surprised", "surprise" ], why: "Die Antwort löst es aus, also -ing.", rule: bored-boring }
+      - { id: s27, en: "It was a fascinating experiment.", de: "Es war ein faszinierender Versuch.", alt: [ "That was a fascinating experiment." ], gap: [ "fascinating", "fascinated", "fascinate" ], why: "Der Versuch löst es aus, also -ing.", rule: bored-boring }
+      - { id: s28, en: "I was disappointed with the result.", de: "Ich war vom Ergebnis enttäuscht.", alt: [ "I was disappointed by the result." ], gap: [ "disappointed", "disappointing", "disappoint" ], why: "Ich fühle es, also -ed.", rule: bored-boring }
+      - { id: s29, en: "Ben looked confused.", de: "Ben sah verwirrt aus." }
+      - { id: s30, en: "This book is more interesting than the film.", de: "Dieses Buch ist interessanter als der Film." }
+
+dialog:
+  title: "Ein Fund im Museum"
+  setting: "Du besuchst mit Rose ein Museum in einer alten römischen Stadt."
+  partner: rose
+  turns:
+    - en: "Look, dear, a Roman kitchen! It's nearly two thousand years old."
+      de: "Schau, mein Schatz, eine römische Küche! Sie ist fast zweitausend Jahre alt."
+    - options:
+        - "It must have been hot in here."
+        - "It must been hot in here."
+        - "It must have be hot in here."
+      de: "Hier drin muss es heiß gewesen sein."
+      why: "Eine Vermutung über früher sagst du mit *must have been*."
+    - en: "Yes. Are you interested in cooking?"
+      de: "Ja. Interessierst du dich fürs Kochen?"
+    - options:
+        - "Yes, but I'm not good at cutting onions."
+        - "Yes, but I'm not good at cut onions."
+        - "Yes, but I'm not good in cut onions."
+      de: "Ja, aber ich bin nicht gut im Zwiebelschneiden."
+      why: "„Gut in“ heißt *good at*, danach steht -ing."
+    - en: "Nobody is. What's that little thing over there?"
+      de: "Das ist niemand. Was ist das kleine Ding da drüben?"
+    - options:
+        - "It might have been a spoon."
+        - "It might has been a spoon."
+        - "It might have been a weather."
+      de: "Das könnte ein Löffel gewesen sein."
+      why: "Du bist nicht sicher: *might have been*."
+    - en: "A spoon? It looks surprisingly modern."
+      de: "Ein Löffel? Er sieht überraschend modern aus."
+    - options:
+        - "Do you know how to open the glass box?"
+        - "Do you know to open the glass box?"
+        - "Do you know how open the glass box?"
+      de: "Wissen Sie, wie man den Glaskasten öffnet?"
+      why: "„Wie man“ heißt *how to*."
+    - en: "We don't have to. I can read it from here. It says “Hotel Bristol”."
+      de: "Das müssen wir nicht. Ich kann es von hier lesen. Da steht „Hotel Bristol“."
+    - options:
+        - "Then it can't have belonged to a Roman!"
+        - "Then it can't has belonged to a Roman!"
+        - "Then it can't have belong to a Roman!"
+      de: "Dann kann er keinem Römer gehört haben!"
+      why: "Bist du dir sicher, dass es nicht so war, sagst du *can't have*."
+    - en: "No, dear. It's mine. I should have closed my bag last summer!"
+      de: "Nein, mein Schatz. Das ist meiner. Ich hätte letzten Sommer meine Tasche zumachen sollen!"
+
+story:
+  title: "The perfect alarm clock"
+  lines:
+    - { en: "Ben was tired of being late, so he invented a machine.", de: "Ben hatte es satt, zu spät zu kommen, also erfand er eine Maschine." }
+    - { en: "It was made of an old fan, a bucket and a lot of wire.", de: "Sie bestand aus einem alten Ventilator, einem Eimer und einer Menge Draht." }
+    - { en: "At seven o'clock it throws cold water at my face!", de: "Um sieben Uhr schüttet sie mir kaltes Wasser ins Gesicht!", voice: ben }
+    - { en: "Are you sure you know how to turn it off?", de: "Weißt du auch sicher, wie man sie ausschaltet?", voice: ruby }
+    - { en: "The next morning the machine worked perfectly, and Ben was on time for the first time.", de: "Am nächsten Morgen funktionierte die Maschine perfekt, und Ben war zum ersten Mal pünktlich." }
+    - { en: "But the school was dark, and the gate was locked.", de: "Aber die Schule war dunkel und das Tor verschlossen." }
+    - { en: "What happened? Somebody should have told me!", de: "Was ist passiert? Das hätte mir jemand sagen sollen!", voice: ben }
+    - { en: "It's Sunday, Ben. Your invention is fascinating, but it can't read a calendar.", de: "Es ist Sonntag, Ben. Deine Erfindung ist faszinierend, aber einen Kalender kann sie nicht lesen.", voice: ruby }
+  questions:
+    - q: "Warum baute Ben die Maschine?"
+      options:
+        - "Er kam immer zu spät."
+        - "Er hatte Durst."
+        - "Er brauchte sie für Mathe."
+    - q: "Was macht die Maschine um sieben?"
+      options:
+        - "Sie schüttet Wasser auf Ben."
+        - "Sie spielt laute Musik."
+        - "Sie macht das Licht an."
+    - q: "Warum war die Schule zu?"
+      options:
+        - "Es war Sonntag."
+        - "Es war noch Nacht."
+        - "Es waren Ferien."
+
+listening:
+  title: "Die Schokolade in der Tasche"
+  setting: "Im Technikmuseum hörst du am Kopfhörer eine Geschichte über eine Erfindung."
+  lines:
+    - { en: "Some great inventions start with a small accident.", de: "Manche großen Erfindungen beginnen mit einem kleinen Missgeschick.", voice: khan }
+    - { en: "In 1945 the American engineer Percy Spencer was working on a radar machine.", de: "1945 arbeitete der amerikanische Ingenieur Percy Spencer an einem Radargerät.", voice: khan }
+    - { en: "Suddenly he noticed that the chocolate in his pocket had melted.", de: "Plötzlich bemerkte er, dass die Schokolade in seiner Tasche geschmolzen war.", voice: khan }
+    - { en: "Other people might have been angry, but Spencer was curious.", de: "Andere wären vielleicht wütend gewesen, aber Spencer war neugierig.", voice: khan }
+    - { en: "He put some corn next to the machine and made popcorn.", de: "Er legte Maiskörner neben das Gerät und machte Popcorn.", voice: khan }
+    - { en: "That's how the microwave was invented.", de: "So wurde die Mikrowelle erfunden.", voice: khan }
+    - { en: "The first ones were as tall as a man, so they can't have been easy to sell.", de: "Die ersten waren so groß wie ein Mann, sie können also nicht leicht zu verkaufen gewesen sein.", voice: khan }
+  gist:
+    q: "Um welche Erfindung geht es?"
+    options:
+      - "Um die Mikrowelle"
+      - "Um das Radio"
+      - "Um die Schokolade"
+  details:
+    - q: "Was bemerkte Spencer?"
+      options:
+        - "Die Schokolade in seiner Tasche war geschmolzen."
+        - "Das Gerät brannte."
+        - "Jemand hatte seine Schokolade gegessen."
+    - q: "Was legte er neben das Gerät?"
+      options:
+        - "Mais"
+        - "Eier"
+        - "Eis"
+    - q: "Wie groß waren die ersten Geräte?"
+      options:
+        - "So groß wie ein Mann"
+        - "So groß wie ein Schuh"
+        - "So groß wie ein Haus"
+  points:
+    - "Percy Spencer war ein amerikanischer Ingenieur."
+    - "1945 arbeitete er an einem Radargerät."
+    - "Die Schokolade in seiner Tasche schmolz."
+    - "Er machte neben dem Gerät Popcorn."
+    - "So entstand die Mikrowelle."
+
+reading:
+  title: "The untidy scientist"
+  words:
+    - { id: scientist, en: "scientist", de: "Wissenschaftler, Wissenschaftlerin" }
+    - { id: laboratory, en: "laboratory", de: "Labor" }
+    - { id: untidy, en: "untidy", de: "unordentlich" }
+    - { id: mould, en: "mould", de: "Schimmel" }
+    - { id: bacteria, en: "bacteria", de: "Bakterien" }
+    - { id: dish, en: "dish", de: "Schale, Schüssel" }
+    - { id: infection, en: "infection", de: "Infektion" }
+    - { id: to-cure, en: "to cure", de: "heilen" }
+    - { id: penicillin, en: "penicillin", de: "Penicillin" }
+    - { id: nobel-prize, en: "Nobel Prize", de: "Nobelpreis" }
+  lines:
+    - { en: "The Scottish scientist Alexander Fleming was clever but untidy.", de: "Der schottische Wissenschaftler Alexander Fleming war klug, aber unordentlich." }
+    - { en: "In 1928 he went on holiday without cleaning his laboratory in London.", de: "1928 fuhr er in den Urlaub, ohne sein Labor in London aufzuräumen." }
+    - { en: "When he came back, there was mould in one of his dishes.", de: "Als er zurückkam, war in einer seiner Schalen Schimmel." }
+    - { en: "It must have been a disgusting sight, but Fleming was fascinated.", de: "Es muss ein ekliger Anblick gewesen sein, aber Fleming war fasziniert." }
+    - { en: "Around the mould all the bacteria had died.", de: "Um den Schimmel herum waren alle Bakterien gestorben." }
+    - { en: "Fleming had discovered penicillin, but he didn't know how to make enough of it.", de: "Fleming hatte das Penicillin entdeckt, wusste aber nicht, wie man genug davon herstellt." }
+    - { en: "Other scientists developed it, and it has cured millions of infections.", de: "Andere Wissenschaftler entwickelten es weiter, und es hat Millionen von Infektionen geheilt." }
+    - { en: "He got the Nobel Prize in 1945. So I'm never cleaning my room again!", de: "1945 bekam er den Nobelpreis. Also räume ich mein Zimmer nie wieder auf!", voice: ben }
+  questions:
+    - q: "Was hatte Fleming vor dem Urlaub nicht getan?"
+      options:
+        - "Das Labor aufgeräumt"
+        - "Die Tür abgeschlossen"
+        - "Seine Koffer gepackt"
+    - q: "Was war mit den Bakterien am Schimmel passiert?"
+      options:
+        - "Sie waren gestorben."
+        - "Sie waren gewachsen."
+        - "Sie waren blau geworden."
+    - q: "Was konnte Fleming nicht?"
+      options:
+        - "Genug Penicillin herstellen"
+        - "Die Bakterien sehen"
+        - "Den Schimmel entfernen"
+
+tell:
+  title: "Die beste Erfindung"
+  task: "Stell eine Erfindung vor und erklär, warum sie wichtig ist."
+  voice: khan
+  cues:
+    - { de: "Welche Erfindung ist es?", en: "I think the best invention is …" }
+    - { de: "Wie war es wohl vorher?", en: "Life must have been …" }
+    - { de: "Wofür brauchst du sie?", en: "I use it for …" }
+  lines:
+    - { en: "I think the best invention is the washing machine.", de: "Ich finde, die beste Erfindung ist die Waschmaschine." }
+    - { en: "Life must have been hard before that. People washed everything by hand.", de: "Vorher muss das Leben hart gewesen sein. Die Leute wuschen alles mit der Hand." }
+    - { en: "Now I only have to know how to turn it on. But I'm not very good at that!", de: "Jetzt muss ich nur wissen, wie man sie anschaltet. Aber darin bin ich nicht besonders gut!" }
+
+literal:
+  dialog:
+    - "Schau, Schatz, eine römische Küche! Es-ist fast zwei tausend Jahre alt."
+    - "Es muss haben gewesen heiß in hier."
+    - "Ja. Bist du interessiert in Kochen?"
+    - "Ja, aber ich-bin nicht gut in schneidend Zwiebeln."
+    - "Niemand ist. Was-ist das kleine Ding über dort?"
+    - "Es könnte haben gewesen ein Löffel."
+    - "Ein Löffel? Es schaut überraschend modern."
+    - "Tun Sie wissen wie zu öffnen den Glas Kasten?"
+    - "Wir tun-nicht haben zu. Ich kann lesen es von hier. Es sagt „Hotel Bristol“."
+    - "Dann es kann-nicht haben gehört zu einem Römer!"
+    - "Nein, Schatz. Es-ist meiner. Ich sollte haben geschlossen meine Tasche letzten Sommer!"
+  story:
+    - "Ben war müde von seiend spät, also er erfand eine Maschine."
+    - "Es war gemacht von einem alten Ventilator, einem Eimer und einer Menge von Draht."
+    - "An sieben Uhr es wirft kaltes Wasser an mein Gesicht!"
+    - "Bist du sicher du weißt wie zu drehen es aus?"
+    - "Den nächsten Morgen die Maschine arbeitete perfekt, und Ben war auf Zeit für das erste Mal."
+    - "Aber die Schule war dunkel, und das Tor war verschlossen."
+    - "Was passierte? Jemand sollte haben gesagt mir!"
+    - "Es-ist Sonntag, Ben. Deine Erfindung ist faszinierend, aber es kann-nicht lesen einen Kalender."
+  listening:
+    - "Einige großartige Erfindungen beginnen mit einem kleinen Unfall."
+    - "In 1945 der amerikanische Ingenieur Percy Spencer war arbeitend an einer Radar Maschine."
+    - "Plötzlich er bemerkte dass die Schokolade in seiner Tasche hatte geschmolzen."
+    - "Andere Leute könnten haben gewesen wütend, aber Spencer war neugierig."
+    - "Er legte etwas Mais nächst zu der Maschine und machte Popcorn."
+    - "Das-ist wie die Mikrowelle war erfunden."
+    - "Die ersten welche waren so groß wie ein Mann, also sie können-nicht haben gewesen leicht zu verkaufen."
+  reading:
+    - "Der schottische Wissenschaftler Alexander Fleming war klug aber unordentlich."
+    - "In 1928 er ging auf Urlaub ohne putzend sein Labor in London."
+    - "Als er kam zurück, dort war Schimmel in einer von seinen Schalen."
+    - "Es muss haben gewesen ein ekliger Anblick, aber Fleming war fasziniert."
+    - "Um den Schimmel alle die Bakterien hatten gestorben."
+    - "Fleming hatte entdeckt Penicillin, aber er tat-nicht wissen wie zu machen genug von ihm."
+    - "Andere Wissenschaftler entwickelten es, und es hat geheilt Millionen von Infektionen."
+    - "Er bekam den Nobel Preis in 1945. Also ich-bin niemals putzend mein Zimmer wieder!"

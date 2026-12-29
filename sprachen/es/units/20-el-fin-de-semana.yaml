@@ -1,0 +1,361 @@
+id: el-fin-de-semana
+title: "Freunde und Wochenende"
+subtitle: "Dich verabreden, über Hobbys reden und Haustiere vorstellen"
+stage: 2
+schoolOnly: true
+picture:
+  es: "El Retiro de Madrid"
+  de: "Der Retiro-Park in Madrid"
+  about: "Der Retiro gehörte früher den spanischen Königen und ist seit 1868 für alle offen. Auf dem großen Teich kann man Ruderboote mieten. Am Ufer steht das Denkmal für König Alfons XII. auf seinem Pferd."
+lessons:
+  - rule:
+      id: a-persona
+      title: "Ich sehe Lucía: veo a Lucía"
+      text:
+        - "Trifft eine Handlung einen bestimmten Menschen, steht davor ein *a*: *Veo a Lucía.* Bei Dingen fehlt es: *Veo el coche.*"
+        - "Auch dein Haustier bekommt ein *a*, denn es gehört zur Familie: *Busco a mi perro.* Aus *a* und *el* wird *al*."
+      examples:
+        - { es: "Visito a mi abuela.", de: "Ich besuche meine Großmutter." }
+        - { es: "Visito el museo.", de: "Ich besuche das Museum." }
+        - { es: "¿A quién llamas?", de: "Wen rufst du an?" }
+      note: "Nach *tener* steht kein *a*: *Tengo dos hermanos.*"
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Vor „Lucía“ steht ein kleines Wort, vor „el coche“ nicht. Woran liegt das?"
+      options:
+        - "Lucía ist ein Mensch und kein Ding."
+        - "Lucía ist im Park."
+        - "Das Auto gehört Javier."
+    words:
+      - { id: la-mascota, es: "la mascota", de: "das Haustier" }
+      - { id: el-conejo, es: "el conejo", de: "das Kaninchen" }
+      - { id: el-veterinario, es: "el veterinario", de: "der Tierarzt" }
+      - { id: pasear, es: "pasear", de: "spazieren gehen" }
+      - { id: el-parque, es: "el parque", de: "der Park" }
+    sentences:
+      - { id: s01, es: "Veo a Lucía en el parque.", de: "Ich sehe Lucía im Park.", alt: [ "En el parque veo a Lucía." ], gap: [ "a", "de", "por" ], why: "Lucía ist ein Mensch, also steht *a* davor.", rule: a-persona }
+      - { id: s02, es: "Veo el coche de Javier.", de: "Ich sehe Javiers Auto." }
+      - { id: s03, es: "¿A quién buscas?", de: "Wen suchst du?", gap: [ "quién", "qué", "cuándo" ], why: "„Wen“ heißt *a quién*.", rule: a-persona }
+      - { id: s04, es: "Hoy ayudamos al veterinario.", de: "Heute helfen wir dem Tierarzt.", alt: [ "Ayudamos hoy al veterinario." ], gap: [ "al", "el", "del" ], why: "Der Tierarzt ist ein Mensch, und aus *a* und *el* wird *al*.", rule: a-persona }
+      - { id: s05, es: "Mi mascota es un conejo blanco.", de: "Mein Haustier ist ein weißes Kaninchen." }
+      - { id: s06, es: "Paseo con mi perro por el parque.", de: "Ich gehe mit meinem Hund im Park spazieren.", alt: [ "Paseo con mi perro en el parque.", "Paseo a mi perro por el parque." ] }
+  - rule:
+      id: a-mi-tambien
+      title: "Ich auch, ich nicht: a mí también, a mí no"
+      text:
+        - "Willst du betonen, wem etwas gefällt, setzt du *a mí*, *a ti*, *a él* oder *a ella* davor. *Me*, *te* und *le* bleiben trotzdem stehen: *A mí me gusta.*"
+        - "„Ich auch“ heißt deshalb *a mí también*, „ich auch nicht“ *a mí tampoco*. Bist du anderer Meinung, sagst du *a mí sí* oder *a mí no*."
+      examples:
+        - { es: "Me gusta nadar. ¿Y a ti?", de: "Ich schwimme gern. Und du?" }
+        - { es: "A mí también.", de: "Ich auch." }
+        - { es: "A él no le gusta el pescado.", de: "Er mag keinen Fisch." }
+      note: "Bei anderen Verben bleibt es bei *yo*: *Tengo hambre. – Yo también.*"
+    discover:
+      sentences: [ s08, s09 ]
+      q: "Beide Sätze beginnen mit „a mí“. Welches kleine Wort steht trotzdem noch vor dem Verb?"
+      options:
+        - "„me“"
+        - "„yo“"
+        - "„no“"
+    words:
+      - { id: tampoco, es: "tampoco", de: "auch nicht" }
+      - { id: el-videojuego, es: "el videojuego", de: "das Videospiel" }
+      - { id: la-pelicula, es: "la película", de: "der Film" }
+      - { id: el-baloncesto, es: "el baloncesto", de: "Basketball" }
+      - { id: la-serie, es: "la serie", de: "die Serie" }
+    sentences:
+      - { id: s07, es: "Me gustan las series. ¿Y a ti?", de: "Ich mag Serien. Und du?", gap: [ "ti", "tú", "te" ], why: "Nach *a* heißt „dir“ *ti*.", rule: a-mi-tambien }
+      - { id: s08, es: "A mí también me gusta la película.", de: "Mir gefällt der Film auch.", alt: [ "También me gusta la película.", "A mí me gusta la película también." ], gap: [ "mí", "yo", "me" ], why: "Nach *a* heißt „mir“ *mí*.", rule: a-mi-tambien }
+      - { id: s09, es: "A mí tampoco me gusta el baloncesto.", de: "Ich mag Basketball auch nicht.", alt: [ "Tampoco me gusta el baloncesto." ], gap: [ "tampoco", "también", "sí" ], why: "„Auch nicht“ ist ein einziges Wort: *tampoco*.", rule: a-mi-tambien }
+      - { id: s10, es: "A ella le gusta jugar al baloncesto.", de: "Sie spielt gern Basketball.", alt: [ "Le gusta jugar al baloncesto." ], gap: [ "le", "la", "se" ], why: "Trotz *a ella* bleibt *le* stehen.", rule: a-mi-tambien }
+      - { id: s11, es: "No me gustan los videojuegos.", de: "Ich mag keine Videospiele.", alt: [ "A mí no me gustan los videojuegos." ] }
+      - { id: s12, es: "¿Quieres ver una película?", de: "Möchtest du einen Film sehen?", alt: [ "¿Quieres ver una peli?" ] }
+  - rule:
+      id: ihr-aufforderung
+      title: "Hört zu! escuchad, comed, venid"
+      text:
+        - "Forderst du mehrere Freunde auf, tauschst du das -r der Grundform gegen ein -d: *hablar* wird *¡Hablad!*, *comer* wird *¡Comed!*"
+        - "Ausnahmen gibt es keine: *venid* (kommt), *haced* (macht), *poned* (stellt), *id* (geht)."
+      examples:
+        - { es: "¡Entrad!", de: "Kommt herein!" }
+        - { es: "¡Comed más!", de: "Esst mehr!" }
+        - { es: "¡Haced una foto!", de: "Macht ein Foto!" }
+      note: "Vor *os* (euch) fällt das -d weg: *sentad* und *os* wird *¡Sentaos!*, „setzt euch!“"
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Hier werden mehrere Freunde aufgefordert. Auf welchen Buchstaben endet das Verb?"
+      options:
+        - "Auf -d"
+        - "Auf -s"
+        - "Auf -r"
+    words:
+      - { id: escuchar, es: "escuchar", de: "zuhören" }
+      - { id: el-bocadillo, es: "el bocadillo", de: "das belegte Brötchen" }
+      - { id: la-bebida, es: "la bebida", de: "das Getränk" }
+      - { id: la-tortilla, es: "la tortilla", de: "das Kartoffelomelett" }
+      - { id: el-picnic, es: "el picnic", de: "das Picknick" }
+    sentences:
+      - { id: s13, es: "¡Escuchad, tengo una idea!", de: "Hört zu, ich habe eine Idee!", gap: [ "Escuchad", "Escucha", "Escucháis" ], why: "Du sprichst mehrere an, also -d statt -r.", rule: ihr-aufforderung }
+      - { id: s14, es: "¡Venid a mi casa a las cinco!", de: "Kommt um fünf zu mir nach Hause!", alt: [ "¡Venid a las cinco a mi casa!" ], gap: [ "Venid", "Ven", "Venís" ], why: "*Ven* sagst du zu einer Person, zu mehreren *venid*.", rule: ihr-aufforderung }
+      - { id: s15, es: "¡Traed las bebidas!", de: "Bringt die Getränke mit!", gap: [ "Traed", "Trae", "Traéis" ], why: "Aus *traer* wird *traed*.", rule: ihr-aufforderung }
+      - { id: s16, es: "¡Haced una tortilla para el picnic!", de: "Macht ein Kartoffelomelett für das Picknick!", gap: [ "Haced", "Haz", "Hacéis" ], why: "*Haz* sagst du zu einer Person, zu mehreren *haced*.", rule: ihr-aufforderung }
+      - { id: s17, es: "Los bocadillos están en mi mochila.", de: "Die belegten Brötchen sind in meinem Rucksack.", alt: [ "En mi mochila están los bocadillos." ] }
+      - { id: s18, es: "¿Quién trae la bebida?", de: "Wer bringt das Getränk mit?" }
+  - rule:
+      id: mente
+      title: "Wie du etwas tust: tranquilamente"
+      text:
+        - "Sagst du, wie jemand etwas tut, hängst du *-mente* an die weibliche Form: *tranquila* wird *tranquilamente*, *rápida* wird *rápidamente*."
+        - "Hat das Wort nur eine Form, hängst du es direkt an: *fácil* wird *fácilmente*. Das fertige Wort ändert sich nie."
+      examples:
+        - { es: "Lee tranquilamente.", de: "Er liest in Ruhe." }
+        - { es: "Aprendo fácilmente.", de: "Ich lerne leicht." }
+        - { es: "Los perros corren rápidamente.", de: "Die Hunde rennen schnell." }
+      note: "Einige häufige Wörter brauchen kein *-mente*: *bien* (gut), *mal* (schlecht), *despacio* (langsam)."
+    discover:
+      sentences: [ s19, s21 ]
+      q: "Beide Sätze sagen, wie jemand etwas tut. Welche Endung zeigt das?"
+      options:
+        - "„-mente“"
+        - "„-an“"
+        - "„-ísimo“"
+    words:
+      - { id: amable, es: "amable", de: "freundlich" }
+      - { id: despacio, es: "despacio", de: "langsam" }
+      - { id: exactamente, es: "exactamente", de: "genau" }
+      - { id: el-banco, es: "el banco", de: "die Bank" }
+      - { id: patinar, es: "patinar", de: "skaten" }
+    sentences:
+      - { id: s19, es: "Los chicos patinan rápidamente.", de: "Die Jungen skaten schnell.", alt: [ "Los chicos patinan rápido.", "Los chicos patinan deprisa." ], gap: [ "rápidamente", "rápida", "rápidas" ], why: "Es geht darum, wie sie skaten, also *-mente*.", rule: mente }
+      - { id: s20, es: "La señora contesta amablemente.", de: "Die Dame antwortet freundlich.", alt: [ "La señora responde amablemente." ], gap: [ "amablemente", "amables", "amabilidad" ], why: "Es geht darum, wie sie antwortet, also *-mente*.", rule: mente }
+      - { id: s21, es: "Hablamos tranquilamente en un banco.", de: "Wir unterhalten uns in Ruhe auf einer Bank.", alt: [ "Hablamos en un banco tranquilamente." ], gap: [ "tranquilamente", "tranquila", "tranquilo" ], why: "Es geht darum, wie wir reden, also *-mente*.", rule: mente }
+      - { id: s22, es: "Son exactamente las cuatro.", de: "Es ist genau vier Uhr.", alt: [ "Son las cuatro en punto.", "Son las cuatro exactamente." ] }
+      - { id: s23, es: "Habla más despacio, por favor.", de: "Sprich bitte langsamer.", alt: [ "Por favor, habla más despacio." ] }
+      - { id: s24, es: "La veterinaria es muy amable.", de: "Die Tierärztin ist sehr freundlich." }
+  - rule:
+      id: aqui-alli
+      title: "Hier, da, dort drüben: aquí, ahí, allí"
+      text:
+        - "Spanisch kennt drei Entfernungen: *aquí* (hier bei mir), *ahí* (da bei dir) und *allí* (dort, weit weg von uns beiden)."
+        - "Zu *aquí* passt *este*, zu *ahí* passt *ese*, zu *allí* passt *aquel*: *aquel chico*, *aquella casa*, *aquellos chicos*, *aquellas casas*."
+      examples:
+        - { es: "Esta silla de aquí está libre.", de: "Dieser Stuhl hier ist frei." }
+        - { es: "Ese libro de ahí es mi diccionario.", de: "Das Buch da ist mein Wörterbuch." }
+        - { es: "¿Ves aquella casa de allí?", de: "Siehst du das Haus dort drüben?" }
+      note: "*Ahí* hat einen Akzent auf dem i. *Hay* (es gibt) schreibt man anders und ohne Akzent."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Einmal ist etwas ganz nah, einmal weit weg. Welches Wort zeigt auf etwas weit weg?"
+      options:
+        - "„aquella“"
+        - "„estos“"
+        - "„mi“"
+    words:
+      - { id: alli, es: "allí", de: "dort" }
+      - { id: ahi, es: "ahí", de: "da" }
+      - { id: el-pato, es: "el pato", de: "die Ente" }
+      - { id: el-estanque, es: "el estanque", de: "der Teich" }
+      - { id: el-quiosco, es: "el quiosco", de: "der Kiosk" }
+    sentences:
+      - { id: s25, es: "Estos patos de aquí tienen hambre.", de: "Diese Enten hier haben Hunger.", gap: [ "Estos", "Estas", "Aquellos" ], why: "*Aquí* ist nah, und *patos* ist männlich, also *estos*.", rule: aqui-alli }
+      - { id: s26, es: "Aquella chica de allí es mi hermana.", de: "Das Mädchen dort drüben ist meine Schwester.", alt: [ "La chica de allí es mi hermana." ], gap: [ "Aquella", "Aquel", "Esta" ], why: "*Allí* ist weit weg, und *chica* ist weiblich, also *aquella*.", rule: aqui-alli }
+      - { id: s27, es: "¿Ves aquel quiosco?", de: "Siehst du den Kiosk dort drüben?", alt: [ "¿Ves aquel quiosco de allí?", "¿Ves el quiosco de allí?" ], gap: [ "aquel", "aquella", "aquellos" ], why: "*Quiosco* ist männlich und Einzahl, also *aquel*.", rule: aqui-alli }
+      - { id: s28, es: "Ahí está tu móvil.", de: "Da ist dein Handy.", alt: [ "Tu móvil está ahí." ] }
+      - { id: s29, es: "En el estanque hay patos.", de: "Auf dem Teich sind Enten.", alt: [ "Hay patos en el estanque." ] }
+      - { id: s30, es: "Mis amigos están allí, al lado del banco.", de: "Meine Freunde sind dort, neben der Bank." }
+
+dialog:
+  title: "Ein Plan für Samstag"
+  setting: "Du rufst Mateo an und willst wissen, was er am Wochenende vorhat."
+  partner: mateo
+  turns:
+    - es: "¿Diga?"
+      de: "Ja, bitte?"
+    - options:
+        - "Hola, soy yo. ¿Qué haces el sábado?"
+        - "Hola, soy mí. ¿Qué haces el sábado?"
+        - "Hola, estoy yo. ¿Qué haces el sábado?"
+      de: "Hallo, ich bin's. Was machst du am Samstag?"
+      why: "Wer du bist, sagst du mit *soy yo*."
+    - es: "Voy al Retiro con Lucía. ¿Te gustan los picnics?"
+      de: "Ich gehe mit Lucía in den Retiro. Magst du Picknicks?"
+    - options:
+        - "Sí, a mí me gustan mucho."
+        - "Sí, a yo me gustan mucho."
+        - "Sí, a mí gustan mucho."
+      de: "Ja, ich mag sie sehr."
+      why: "Nach *a* steht *mí*, und *me* bleibt trotzdem stehen."
+    - es: "¡Genial! Lucía trae a Churro y también un conejo."
+      de: "Super! Lucía bringt Churro mit und auch ein Kaninchen."
+    - options:
+        - "¡Quiero ver al conejo!"
+        - "¡Quiero ver a el conejo!"
+        - "¡Quiero ver del conejo!"
+      de: "Ich will das Kaninchen sehen!"
+      why: "Aus *a* und *el* wird *al*."
+    - es: "Pues ven a la una. Comemos allí, al lado del estanque."
+      de: "Dann komm um eins. Wir essen dort, neben dem Teich."
+    - options:
+        - "¿Hacéis vosotros la tortilla?"
+        - "¿Haced vosotros la tortilla?"
+        - "¿Haces vosotros la tortilla?"
+      de: "Macht ihr das Kartoffelomelett?"
+      why: "„Macht ihr?“ heißt *hacéis*. *Haced* ist eine Aufforderung."
+    - es: "Sí. Tú trae las bebidas, pero camina despacio."
+      de: "Ja. Bring du die Getränke mit, aber geh langsam."
+    - options:
+        - "Vale. ¿Y quién trae los platos?"
+        - "Vale. ¿Y quiénes trae los platos?"
+        - "Vale. ¿Y a quién trae los platos?"
+      de: "In Ordnung. Und wer bringt die Teller mit?"
+      why: "Du fragst nach einer Person, also *quién*."
+    - es: "Javier, claro. ¡Él siempre va en taxi!"
+      de: "Javier natürlich. Er fährt ja immer Taxi!"
+
+story:
+  title: "El picnic del Retiro"
+  lines:
+    - { es: "El sábado, Lucía, Mateo y Javier están en el parque.", de: "Am Samstag sind Lucía, Mateo und Javier im Park." }
+    - { es: "¡Sentaos! Aquí están los bocadillos y la tortilla.", de: "Setzt euch! Hier sind die belegten Brötchen und das Kartoffelomelett.", voice: mateo }
+    - { es: "¡Mirad, allí hay patos! ¿Y dónde está Churro?", de: "Schaut mal, dort sind Enten! Und wo ist Churro?", voice: lucia }
+    - { es: "Todos buscan a Churro en el parque.", de: "Alle suchen Churro im Park." }
+    - { es: "¡Churro, ven aquí!", de: "Churro, komm her!", voice: javier }
+    - { es: "Después de una hora vuelven al picnic.", de: "Nach einer Stunde gehen sie zum Picknick zurück." }
+    - { es: "Churro duerme tranquilamente, y la tortilla ya no está.", de: "Churro schläft in Ruhe, und das Kartoffelomelett ist nicht mehr da." }
+    - { es: "¡A Churro también le gustan los picnics!", de: "Churro mag Picknicks auch!", voice: javier }
+  questions:
+    - q: "Was sieht Lucía?"
+      options:
+        - "Enten"
+        - "Ein Kaninchen"
+        - "Einen Kiosk"
+    - q: "Wie lange suchen sie Churro?"
+      options:
+        - "Eine Stunde"
+        - "Den ganzen Tag"
+        - "Fünf Minuten"
+    - q: "Was ist mit dem Kartoffelomelett passiert?"
+      options:
+        - "Churro hat es gefressen."
+        - "Die Enten haben es gefressen."
+        - "Mateo hat es zu Hause vergessen."
+
+listening:
+  title: "Javier auf der Mailbox"
+  setting: "Javier hat dir auf die Mailbox gesprochen."
+  figure: javier
+  lines:
+    - { es: "¡Hola! Soy Javier. ¿Quieres quedar mañana?", de: "Hallo! Hier ist Javier. Wollen wir uns morgen treffen?", voice: javier }
+    - { es: "Tengo cuatro entradas para el cine.", de: "Ich habe vier Kinokarten.", voice: javier }
+    - { es: "A Lucía le gustan las películas de miedo, a mí no.", de: "Lucía mag Gruselfilme, ich nicht.", voice: javier }
+    - { es: "Vamos a ver la película de los perros.", de: "Wir sehen uns den Film mit den Hunden an.", voice: javier }
+    - { es: "Empieza exactamente a las siete y media.", de: "Er beginnt genau um halb acht.", voice: javier }
+    - { es: "Os espero a las siete en el quiosco, enfrente del cine.", de: "Ich warte um sieben am Kiosk auf euch, gegenüber vom Kino.", voice: javier }
+    - { es: "Llama también a Mateo, por favor. ¡Hasta mañana!", de: "Ruf bitte auch Mateo an. Bis morgen!", voice: javier }
+  gist:
+    q: "Was möchte Javier?"
+    options:
+      - "Mit euch ins Kino gehen"
+      - "Ein Picknick machen"
+      - "Einen Hund kaufen"
+  details:
+    - q: "Welchen Film sehen sie?"
+      options:
+        - "Den mit den Hunden"
+        - "Einen Gruselfilm"
+        - "Einen Film über Taxis"
+    - q: "Wann beginnt der Film?"
+      options:
+        - "Um halb acht"
+        - "Um sieben"
+        - "Um halb sieben"
+    - q: "Wen sollst du anrufen?"
+      options:
+        - "Mateo"
+        - "Lucía"
+        - "Carmen"
+  points:
+    - "Javier hat vier Karten für das Kino."
+    - "Sie sehen den Film mit den Hunden, nicht den Gruselfilm."
+    - "Der Film beginnt um halb acht."
+    - "Treffpunkt ist um sieben am Kiosk gegenüber vom Kino."
+    - "Du sollst auch Mateo anrufen."
+
+reading:
+  title: "El pez de la vecina"
+  words:
+    - { id: el-pez, es: "el pez", de: "der Fisch (lebend)" }
+    - { id: la-pecera, es: "la pecera", de: "das Aquarium" }
+    - { id: la-pelota, es: "la pelota", de: "der Ball" }
+    - { id: el-collar, es: "el collar", de: "das Halsband" }
+    - { id: la-cesta, es: "la cesta", de: "der Korb" }
+    - { id: el-susto, es: "el susto", de: "der Schreck" }
+    - { id: ladrar, es: "ladrar", de: "bellen" }
+    - { id: saltar, es: "saltar", de: "springen" }
+    - { id: suave, es: "suave", de: "weich" }
+    - { id: alegre, es: "alegre", de: "fröhlich" }
+  lines:
+    - { es: "La vecina tiene tres mascotas: un perro, una gata y un pez.", de: "Die Nachbarin hat drei Haustiere: einen Hund, eine Katze und einen Fisch." }
+    - { es: "La gata es blanca y muy suave.", de: "Die Katze ist weiß und sehr weich." }
+    - { es: "Duerme tranquilamente en una cesta, al lado de la pecera.", de: "Sie schläft in Ruhe in einem Korb neben dem Aquarium." }
+    - { es: "El perro lleva un collar rojo y ladra todo el día.", de: "Der Hund trägt ein rotes Halsband und bellt den ganzen Tag." }
+    - { es: "Es muy alegre y salta a la cama con su pelota.", de: "Er ist sehr fröhlich und springt mit seinem Ball aufs Bett." }
+    - { es: "Hoy la vecina busca al pez. ¡No está en la pecera!", de: "Heute sucht die Nachbarin den Fisch. Er ist nicht im Aquarium!" }
+    - { es: "La gata no tiene hambre… ¡Ay, qué susto!", de: "Die Katze hat keinen Hunger … Oh je, was für ein Schreck!", voice: carmen }
+    - { es: "Pero el pez nada alegremente en un vaso en el baño.", de: "Aber der Fisch schwimmt fröhlich in einem Glas im Bad." }
+  questions:
+    - q: "Wo schläft die Katze?"
+      options:
+        - "In einem Korb neben dem Aquarium"
+        - "Auf dem Bett"
+        - "Im Bad"
+    - q: "Warum erschrickt die Nachbarin?"
+      options:
+        - "Sie glaubt, die Katze hat den Fisch gefressen."
+        - "Der Hund ist weggelaufen."
+        - "Das Aquarium ist kaputt."
+    - q: "Wo ist der Fisch?"
+      options:
+        - "In einem Glas im Bad"
+        - "Im Korb"
+        - "Im Bauch der Katze"
+
+literal:
+  dialog:
+    - "Sagen-Sie?"
+    - "Hallo, bin ich. Was du-machst den Samstag?"
+    - "Ich-gehe zum Retiro mit Lucía. Dir gefallen die Picknicks?"
+    - "Ja, zu mir mir gefallen viel."
+    - "Genial! Lucía bringt zu Churro und auch ein Kaninchen."
+    - "Ich-will sehen zum Kaninchen!"
+    - "Also komm um die ein. Wir-essen dort, an-der Seite von-dem Teich."
+    - "Macht ihr das Kartoffelomelett?"
+    - "Ja. Du bringe die Getränke, aber gehe langsam."
+    - "Gut. Und wer bringt die Teller?"
+    - "Javier, klar. Er immer fährt in Taxi!"
+  story:
+    - "Der Samstag, Lucía, Mateo und Javier sind in dem Park."
+    - "Setzt-euch! Hier sind die Brötchen und das Kartoffelomelett."
+    - "Schaut, dort es-gibt Enten! Und wo ist Churro?"
+    - "Alle suchen zu Churro in dem Park."
+    - "Churro, komm hierher!"
+    - "Nach von einer Stunde sie-kehren-zurück zum Picknick."
+    - "Churro schläft ruhig, und das Kartoffelomelett schon nicht ist."
+    - "Zu Churro auch ihm gefallen die Picknicks!"
+  listening:
+    - "Hallo! Ich-bin Javier. Du-willst dich-verabreden morgen?"
+    - "Ich-habe vier Eintrittskarten für das Kino."
+    - "Zu Lucía ihr gefallen die Filme von Angst, zu mir nicht."
+    - "Wir-gehen zu sehen den Film von den Hunden."
+    - "Er-beginnt genau um die sieben und halb."
+    - "Euch ich-erwarte um die sieben an dem Kiosk, gegenüber von-dem Kino."
+    - "Rufe auch zu Mateo, durch Gefallen. Bis morgen!"
+  reading:
+    - "Die Nachbarin hat drei Haustiere: einen Hund, eine Katze und einen Fisch."
+    - "Die Katze ist weiß und sehr weich."
+    - "Sie-schläft ruhig in einem Korb, an-der Seite von dem Aquarium."
+    - "Der Hund trägt ein Halsband rot und bellt all den Tag."
+    - "Er-ist sehr fröhlich und springt zu dem Bett mit seinem Ball."
+    - "Heute die Nachbarin sucht zum Fisch. Nicht er-ist in dem Aquarium!"
+    - "Die Katze nicht hat Hunger… Ach, welcher Schreck!"
+    - "Aber der Fisch schwimmt fröhlich in einem Glas in dem Bad."

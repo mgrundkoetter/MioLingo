@@ -1,0 +1,374 @@
+id: l-echange
+title: "Schüleraustausch"
+subtitle: "Dich in einer Gastfamilie zurechtfinden und über Schulen in zwei Ländern reden"
+stage: 3
+schoolOnly: true
+picture:
+  fr: "La Petite France à Strasbourg"
+  de: "Das Viertel Petite France in Straßburg"
+  about: "In dem Viertel an der Ill arbeiteten früher Gerber, Müller und Fischer. Viele Fachwerkhäuser stammen aus dem 16. und 17. Jahrhundert. Die Altstadt von Straßburg gehört seit 1988 zum Welterbe."
+lessons:
+  - rule:
+      id: inversion
+      title: "Fragen wie im Buch: Viens-tu ?"
+      text:
+        - "In geschriebenen und höflichen Fragen tauschen Verb und Person den Platz, mit Bindestrich: Aus *tu viens* wird *Viens-tu ?*"
+        - "Endet das Verb auf einen Vokal, kommt vor *il*, *elle* und *on* ein t dazwischen: *Habite-t-il ici ?*, *A-t-elle faim ?*"
+      examples:
+        - { fr: "Où habitez-vous ?", de: "Wo wohnen Sie?" }
+        - { fr: "Parle-t-elle allemand ?", de: "Spricht sie Deutsch?" }
+        - { fr: "Que fais-tu ?", de: "Was machst du?" }
+      note: "Im Unterricht heißt das Inversionsfrage. In der Vergangenheit tauscht nur *avoir* oder *être* den Platz: *As-tu mangé ?*"
+    discover:
+      sentences: [ s01, s02 ]
+      q: "Was ist hier anders als in einem normalen Satz?"
+      options:
+        - "Das Verb steht vor der Person."
+        - "Die Person fehlt."
+        - "Das Fragewort steht am Ende."
+    words:
+      - { id: le-correspondant, fr: "le correspondant", de: "der Austauschpartner" }
+      - { id: la-famille-daccueil, fr: "la famille d'accueil", de: "die Gastfamilie" }
+      - { id: allemand, fr: "allemand", de: "deutsch" }
+      - { id: le-sejour, fr: "le séjour", de: "der Aufenthalt" }
+      - { id: sennuyer, fr: "s'ennuyer", de: "sich langweilen" }
+    sentences:
+      - { id: s01, fr: "Parles-tu allemand ?", de: "Sprichst du Deutsch?", alt: [ "Est-ce que tu parles allemand ?", "Tu parles allemand ?" ], gap: [ "Parles-tu", "Tu-parles", "Parle-tu" ], why: "Das Verb steht vorn und behält bei *tu* sein -s.", rule: inversion }
+      - { id: s02, fr: "Où habitez-vous ?", de: "Wo wohnen Sie?", alt: [ "Où est-ce que vous habitez ?", "Vous habitez où ?", "Où vous habitez ?" ], gap: [ "habitez-vous", "vous-habitez", "habiter-vous" ], why: "Das Verb steht vor der Person, mit Bindestrich.", rule: inversion }
+      - { id: s03, fr: "Habite-t-il dans une famille d'accueil ?", de: "Wohnt er in einer Gastfamilie?", alt: [ "Est-ce qu'il habite dans une famille d'accueil ?", "Il habite dans une famille d'accueil ?" ], gap: [ "Habite-t-il", "Habite-il", "Habites-t-il" ], why: "*Habite* endet auf einen Vokal, also kommt ein t dazwischen.", rule: inversion }
+      - { id: s04, fr: "Mon correspondant s'appelle Hugo.", de: "Mein Austauschpartner heißt Hugo." }
+      - { id: s05, fr: "Nous ne nous ennuyons jamais ici.", de: "Wir langweilen uns hier nie.", alt: [ "On ne s'ennuie jamais ici.", "Ici, nous ne nous ennuyons jamais.", "Ici, on ne s'ennuie jamais." ] }
+      - { id: s06, fr: "As-tu aimé ton séjour ?", de: "Hat dir dein Aufenthalt gefallen?", alt: [ "Est-ce que tu as aimé ton séjour ?", "Tu as aimé ton séjour ?", "Ton séjour t'a plu ?", "Est-ce que ton séjour t'a plu ?" ], gap: [ "As-tu", "Es-tu", "Tu-as" ], why: "*Aimer* steht in der Vergangenheit mit *avoir*, und das Verb steht vorn.", rule: inversion }
+  - rule:
+      id: lequel
+      title: "Welcher davon? Lequel"
+      text:
+        - "Ist schon klar, worum es geht, sagst du statt *quel livre* nur *lequel*: *J'ai deux livres. Lequel veux-tu ?*"
+        - "Beide Teile passen sich an: *lequel*, *laquelle*, *lesquels*, *lesquelles*."
+      examples:
+        - { fr: "Voici deux chaises. Laquelle est libre ?", de: "Hier sind zwei Stühle. Welcher ist frei?" }
+        - { fr: "Lequel de tes frères est là ?", de: "Welcher von deinen Brüdern ist da?" }
+        - { fr: "Lesquels préfères-tu ?", de: "Welche magst du lieber?" }
+      note: "Nach Menschen fragst du mit *qui*, nach Dingen mit *quoi*: *Avec qui ?* (Mit wem?), *Avec quoi ?* (Womit?)"
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Warum steht einmal „lequel“ und einmal „laquelle“?"
+      options:
+        - "„Cahier“ ist männlich, „photo“ weiblich."
+        - "Es sind mehr Fotos als Hefte."
+        - "Fotos sind wichtiger."
+    words:
+      - { id: le-cahier, fr: "le cahier", de: "das Heft" }
+      - { id: un-emploi-du-temps, fr: "un emploi du temps", de: "ein Stundenplan" }
+      - { id: le-college, fr: "le collège", de: "die Sekundarschule" }
+      - { id: la-note, fr: "la note", de: "die Schulnote" }
+      - { id: le-surveillant, fr: "le surveillant", de: "die Aufsichtsperson" }
+    sentences:
+      - { id: s07, fr: "J'ai deux cahiers. Lequel veux-tu ?", de: "Ich habe zwei Hefte. Welches willst du?", alt: [ "J'ai deux cahiers. Tu veux lequel ?", "J'ai deux cahiers. Lequel est-ce que tu veux ?", "J'ai deux cahiers. Lequel tu veux ?" ], gap: [ "Lequel", "Laquelle", "Quel" ], why: "*Cahier* ist männlich. Ohne Ding dahinter heißt es *lequel*.", rule: lequel }
+      - { id: s08, fr: "Voici trois photos. Laquelle préfères-tu ?", de: "Hier sind drei Fotos. Welches magst du am liebsten?", alt: [ "Voici trois photos. Tu préfères laquelle ?", "Voici trois photos. Laquelle est-ce que tu préfères ?", "Voilà trois photos. Laquelle préfères-tu ?", "Voici trois photos. Laquelle tu préfères ?" ], gap: [ "Laquelle", "Lequel", "Quelle" ], why: "*Photo* ist weiblich. Ohne Ding dahinter heißt es *laquelle*.", rule: lequel }
+      - { id: s09, fr: "Lesquelles de ces matières sont difficiles ?", de: "Welche von diesen Fächern sind schwierig?", gap: [ "Lesquelles", "Lesquels", "Quelles" ], why: "*Matières* ist weiblich und Mehrzahl, also *lesquelles*.", rule: lequel }
+      - { id: s10, fr: "J'ai perdu mon emploi du temps.", de: "Ich habe meinen Stundenplan verloren." }
+      - { id: s11, fr: "Le surveillant n'est pas content.", de: "Die Aufsichtsperson ist nicht zufrieden." }
+      - { id: s12, fr: "Avec qui manges-tu à la cantine ?", de: "Mit wem isst du in der Mensa?", alt: [ "Avec qui est-ce que tu manges à la cantine ?", "Tu manges avec qui à la cantine ?", "Tu manges à la cantine avec qui ?" ], gap: [ "qui", "quoi", "que" ], why: "Nach einem Menschen fragst du mit *qui*.", rule: lequel }
+  - rule:
+      id: adverbien-vergleich
+      title: "Schneller, besser: plus vite, mieux"
+      text:
+        - "Auch wie jemand etwas tut, kannst du vergleichen: *plus vite que moi*, *moins souvent que toi*, *aussi longtemps que lui*."
+        - "„Besser“ heißt dann *mieux*. Mit *le* davor sagst du „am schnellsten“ und „am besten“: *le plus vite*, *le mieux*."
+      examples:
+        - { fr: "Elle parle plus vite que moi.", de: "Sie spricht schneller als ich." }
+        - { fr: "Tu chantes mieux que lui.", de: "Du singst besser als er." }
+        - { fr: "C'est Zoé qui dessine le mieux.", de: "Zoé zeichnet am besten." }
+      note: "Dieses *le* bleibt immer gleich, auch bei einem Mädchen: *Léa court le plus vite.*"
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Was bewirkt das „le“ im zweiten Satz?"
+      options:
+        - "Aus „schneller“ wird „am schnellsten“."
+        - "Aus „schneller“ wird „genauso schnell“."
+        - "Der Satz wird zur Frage."
+    words:
+      - { id: longtemps, fr: "longtemps", de: "lange" }
+      - { id: une-interro, fr: "une interro", de: "ein Test" }
+      - { id: bavarder, fr: "bavarder", de: "quatschen" }
+      - { id: se-tromper, fr: "se tromper", de: "sich irren" }
+      - { id: la-moyenne, fr: "la moyenne", de: "der Durchschnitt" }
+    sentences:
+      - { id: s13, fr: "Hugo parle plus vite que moi.", de: "Hugo spricht schneller als ich.", gap: [ "vite", "rapide", "rapides" ], why: "Es geht darum, wie er spricht, also *vite*.", rule: adverbien-vergleich }
+      - { id: s14, fr: "Léa court le plus vite de la classe.", de: "Léa rennt am schnellsten in der Klasse.", alt: [ "C'est Léa qui court le plus vite de la classe." ], gap: [ "le", "la", "les" ], why: "Vor *plus vite* steht immer *le*.", rule: adverbien-vergleich }
+      - { id: s15, fr: "Tu parles mieux français que lui.", de: "Du sprichst besser Französisch als er.", alt: [ "Tu parles français mieux que lui.", "Tu parles mieux le français que lui." ], gap: [ "mieux", "meilleur", "bon" ], why: "Es geht darum, wie du sprichst, also *mieux*.", rule: adverbien-vergleich }
+      - { id: s16, fr: "Je me trompe moins souvent qu'avant.", de: "Ich irre mich seltener als früher." }
+      - { id: s17, fr: "Ils bavardent pendant l'interro.", de: "Sie quatschen während des Tests.", alt: [ "Elles bavardent pendant l'interro.", "Pendant l'interro, ils bavardent.", "Pendant l'interro, elles bavardent." ] }
+      - { id: s18, fr: "Nous restons aussi longtemps que vous.", de: "Wir bleiben genauso lange wie ihr.", alt: [ "On reste aussi longtemps que vous." ], gap: [ "aussi", "autant", "comme" ], why: "„Genauso … wie“ heißt *aussi … que*.", rule: adverbien-vergleich }
+  - rule:
+      id: grosse-zahlen
+      title: "Im 18. Jahrhundert: große Zahlen"
+      text:
+        - "*Cent* heißt „hundert“, *mille* „tausend“. „Ein-“ sagst du nicht mit: *mille habitants*. *Mille* bekommt nie ein -s: *deux mille*."
+        - "Auch große Zahlen nehmen *-ième*. So nennst du Jahrhunderte: *au dix-huitième siècle*, im 18. Jahrhundert."
+      examples:
+        - { fr: "deux mille vingt-huit", de: "zweitausendachtundzwanzig" }
+        - { fr: "mille neuf cent quatre-vingt-dix", de: "neunzehnhundertneunzig" }
+        - { fr: "le vingtième siècle", de: "das zwanzigste Jahrhundert" }
+      note: "*Cent* hat nur dann ein -s, wenn es mehrere sind und nichts mehr folgt: *trois cents*, aber *trois cent dix*."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "„Quinze“ heißt 15. Wie wird daraus „fünfzehnter“?"
+      options:
+        - "Mit „-ième“ am Ende"
+        - "Mit „du“ davor"
+        - "Mit einem „-s“ am Ende"
+    words:
+      - { id: mille, fr: "mille", de: "tausend" }
+      - { id: le-million, fr: "le million", de: "die Million" }
+      - { id: la-cathedrale, fr: "la cathédrale", de: "der Dom" }
+      - { id: dater-de, fr: "dater de", de: "stammen aus" }
+      - { id: un-habitant, fr: "un habitant", de: "ein Einwohner" }
+    sentences:
+      - { id: s19, fr: "Cette maison date du quinzième siècle.", de: "Dieses Haus stammt aus dem 15. Jahrhundert.", gap: [ "quinzième", "quinze", "cinquième" ], why: "Jahrhunderte nennst du mit *-ième*.", rule: grosse-zahlen }
+      - { id: s20, fr: "Nous sommes au vingt et unième siècle.", de: "Wir sind im 21. Jahrhundert.", alt: [ "On est au vingt et unième siècle." ], gap: [ "unième", "un", "premier" ], why: "In zusammengesetzten Zahlen heißt es *unième*.", rule: grosse-zahlen }
+      - { id: s21, fr: "Le village a deux mille habitants.", de: "Das Dorf hat zweitausend Einwohner.", alt: [ "Il y a deux mille habitants dans le village." ], gap: [ "mille", "milles", "million" ], why: "*Mille* bekommt nie ein -s.", rule: grosse-zahlen }
+      - { id: s22, fr: "La cathédrale a plus de cinq cents ans.", de: "Der Dom ist über fünfhundert Jahre alt.", gap: [ "cents", "cent", "centième" ], why: "Es sind mehrere Hundert, und es folgt keine Zahl mehr.", rule: grosse-zahlen }
+      - { id: s23, fr: "Strasbourg est devenue française au dix-septième siècle.", de: "Straßburg wurde im 17. Jahrhundert französisch.", alt: [ "Strasbourg est devenu français au dix-septième siècle.", "Au dix-septième siècle, Strasbourg est devenue française." ] }
+      - { id: s24, fr: "Un million de touristes viennent chaque année.", de: "Jedes Jahr kommen eine Million Touristen.", alt: [ "Chaque année, un million de touristes viennent.", "Un million de touristes vient chaque année." ] }
+  - rule:
+      id: y-en-sachen
+      title: "Daran und davon: y, en"
+      text:
+        - "*Y* ersetzt nicht nur Orte, sondern auch Dinge mit *à*: *Je pense à mon voyage* wird zu *J'y pense*, ich denke daran."
+        - "*En* ersetzt Dinge mit *de*: *Elle parle de son école* wird zu *Elle en parle*, sie spricht darüber."
+      examples:
+        - { fr: "Tu penses à l'interro ? Oui, j'y pense.", de: "Denkst du an den Test? Ja, ich denke daran." }
+        - { fr: "Il a besoin de ce cahier ? Oui, il en a besoin.", de: "Braucht er dieses Heft? Ja, er braucht es." }
+        - { fr: "Nous n'en parlons jamais.", de: "Wir sprechen nie darüber." }
+      note: "Bei Menschen geht das nicht. Da sagst du *Je pense à elle* und *Je parle de lui*."
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Man sagt „penser à“ und „parler de“. Wofür steht dann „en“?"
+      options:
+        - "Für „de“ und die Sache"
+        - "Für „à“ und die Sache"
+        - "Für einen Menschen"
+    words:
+      - { id: shabituer-a, fr: "s'habituer à", de: "sich gewöhnen an" }
+      - { id: participer-a, fr: "participer à", de: "teilnehmen an" }
+      - { id: se-moquer-de, fr: "se moquer de", de: "sich lustig machen über" }
+      - { id: la-coutume, fr: "la coutume", de: "der Brauch" }
+      - { id: une-activite, fr: "une activité", de: "eine Aktivität" }
+    sentences:
+      - { id: s25, fr: "Mon séjour ? J'y pense souvent.", de: "Mein Aufenthalt? Ich denke oft daran.", gap: [ "J'y", "J'en", "J'ai" ], why: "*Penser* steht mit *à*, also *y*.", rule: y-en-sachen }
+      - { id: s26, fr: "Le voyage ? Nous en parlons tous les jours.", de: "Die Reise? Wir reden jeden Tag darüber.", alt: [ "Le voyage ? On en parle tous les jours.", "Le voyage ? Nous en parlons chaque jour.", "Le voyage ? On en parle chaque jour." ], gap: [ "en", "y", "le" ], why: "*Parler* steht hier mit *de*, also *en*.", rule: y-en-sachen }
+      - { id: s27, fr: "Je me suis habitué à la cantine.", de: "Ich habe mich an die Mensa gewöhnt.", alt: [ "Je me suis habituée à la cantine." ], gap: [ "à", "de", "en" ], why: "„Sich gewöhnen an“ heißt *s'habituer à*.", rule: y-en-sachen }
+      - { id: s28, fr: "Tout le monde participe à cette activité.", de: "Alle nehmen an dieser Aktivität teil." }
+      - { id: s29, fr: "Le concert ? Nous y participons avec la classe.", de: "Das Konzert? Wir nehmen mit der Klasse daran teil.", alt: [ "Le concert ? On y participe avec la classe." ], gap: [ "y", "en", "le" ], why: "*Participer* steht mit *à*, also *y*.", rule: y-en-sachen }
+      - { id: s30, fr: "Ne vous moquez pas de nos coutumes !", de: "Macht euch nicht über unsere Bräuche lustig!" }
+
+dialog:
+  title: "Ankunft in Straßburg"
+  setting: "Du bist zum Austausch nach Straßburg gekommen. Madame Laurent betreut die Gruppe und holt dich ab."
+  partner: laurent
+  turns:
+    - fr: "Bienvenue à Strasbourg ! As-tu fait bon voyage ?"
+      de: "Willkommen in Straßburg! Hattest du eine gute Reise?"
+    - options:
+        - "Oui, mais le train allait moins vite qu'un vélo !"
+        - "Oui, mais le train allait moins rapide qu'un vélo !"
+        - "Oui, mais le train allait moins vite comme un vélo !"
+      de: "Ja, aber der Zug fuhr langsamer als ein Fahrrad!"
+      why: "Es geht darum, wie er fuhr, also *moins vite que*."
+    - fr: "Ah, c'était un vieux train ! Et ta famille d'accueil, comment est-elle ?"
+      de: "Ah, das war ein alter Zug! Und wie ist deine Gastfamilie?"
+    - options:
+        - "Très gentille. Et leur maison date du seizième siècle !"
+        - "Très gentille. Et leur maison date du seize siècle !"
+        - "Très gentille. Et leur maison date du siècle seize !"
+      de: "Sehr nett. Und ihr Haus stammt aus dem 16. Jahrhundert!"
+      why: "Jahrhunderte nennst du mit *-ième*."
+    - fr: "Quelle chance ! Il y a deux activités demain : un tour en bateau et un musée."
+      de: "Hast du ein Glück! Morgen gibt es zwei Aktivitäten: eine Bootsfahrt und ein Museum."
+    - options:
+        - "Laquelle est la plus courte ?"
+        - "Lequel est la plus courte ?"
+        - "Quelle est la plus court ?"
+      de: "Welche ist die kürzere?"
+      why: "*Activité* ist weiblich, also *laquelle*."
+    - fr: "Le tour en bateau, une heure. Mais il fait froid !"
+      de: "Die Bootsfahrt, eine Stunde. Aber es ist kalt!"
+    - options:
+        - "J'y participe. J'ai trois pulls !"
+        - "J'en participe. J'ai trois pulls !"
+        - "Je le participe. J'ai trois pulls !"
+      de: "Ich mache mit. Ich habe drei Pullover!"
+      why: "*Participer* steht mit *à*, also *y*."
+    - fr: "Bien. Et pour les questions, il y a Hugo, ton correspondant."
+      de: "Gut. Und für Fragen gibt es Hugo, deinen Austauschpartner."
+    - options:
+        - "Où est-il ?"
+        - "Où il-est ?"
+        - "Où est-t-il ?"
+      de: "Wo ist er?"
+      why: "Das Verb steht vorn. *Est* endet schon auf t, deshalb kommt keins dazwischen."
+    - fr: "Derrière toi. Il t'attend depuis une heure avec un bretzel !"
+      de: "Hinter dir. Er wartet seit einer Stunde mit einer Brezel auf dich!"
+
+story:
+  title: "La note de Malik"
+  lines:
+    - { fr: "Malik et Léa passent deux semaines dans une école en Allemagne.", de: "Malik und Léa verbringen zwei Wochen an einer Schule in Deutschland." }
+    - { fr: "Le premier jour, il y a une interro de français.", de: "Am ersten Tag gibt es einen Französischtest." }
+    - { fr: "Facile ! Je parle français mieux que le prof !", de: "Leicht! Ich spreche besser Französisch als der Lehrer!", voice: malik }
+    - { fr: "Il écrit le plus vite de la classe, puis il bavarde.", de: "Er schreibt am schnellsten von allen, dann quatscht er." }
+    - { fr: "Le lendemain, le prof rend les interros.", de: "Am nächsten Tag gibt der Lehrer die Tests zurück." }
+    - { fr: "Quoi ? J'ai un sur vingt ?", de: "Was? Ich habe einen von zwanzig Punkten?", voice: malik }
+    - { fr: "Mais non ! En Allemagne, un est la meilleure note.", de: "Ach was! In Deutschland ist die Eins die beste Note.", voice: lea }
+    - { fr: "Le soir, Malik appelle sa mère : « J'ai eu un ! » Elle n'est pas contente.", de: "Am Abend ruft Malik seine Mutter an: „Ich habe eine Eins!“ Sie freut sich nicht." }
+  questions:
+    - q: "In welchem Fach schreiben sie einen Test?"
+      options:
+        - "In Französisch"
+        - "In Deutsch"
+        - "In Mathe"
+    - q: "Warum erschrickt Malik über seine Note?"
+      options:
+        - "In Frankreich ist die 20 die beste Note."
+        - "Er hat das falsche Heft bekommen."
+        - "Er hat nichts geschrieben."
+    - q: "Wie gut ist seine Note wirklich?"
+      options:
+        - "Es ist die beste."
+        - "Es ist die schlechteste."
+        - "Sie liegt in der Mitte."
+
+listening:
+  title: "Hugos Schule"
+  setting: "Vor dem Austausch schickt dir Hugo aus Straßburg eine Sprachnachricht."
+  lines:
+    - { fr: "Salut, c'est Hugo, ton correspondant ! Comment vas-tu ?", de: "Hallo, hier ist Hugo, dein Austauschpartner! Wie geht es dir?", voice: malik }
+    - { fr: "Mon collège est grand : nous sommes huit cents élèves.", de: "Meine Schule ist groß: Wir sind achthundert Schüler.", voice: malik }
+    - { fr: "Les cours commencent à huit heures et finissent à cinq heures.", de: "Der Unterricht beginnt um acht und endet um fünf.", voice: malik }
+    - { fr: "À midi, nous mangeons à la cantine pendant une heure et demie.", de: "Mittags essen wir anderthalb Stunden lang in der Mensa.", voice: malik }
+    - { fr: "Le mercredi après-midi, nous n'avons pas cours.", de: "Am Mittwochnachmittag haben wir keinen Unterricht.", voice: malik }
+    - { fr: "Alors je fais du hand. Participes-tu aussi à une activité ?", de: "Dann spiele ich Handball. Machst du auch bei einer Aktivität mit?", voice: malik }
+    - { fr: "Ah, et ma mère a une question : manges-tu du fromage ?", de: "Ach ja, und meine Mutter hat eine Frage: Isst du Käse?", voice: malik }
+  gist:
+    q: "Wovon erzählt Hugo?"
+    options:
+      - "Von seinem Schulalltag"
+      - "Von einer Klassenfahrt"
+      - "Von seinem Zeugnis"
+  details:
+    - q: "Wie viele Schüler hat die Schule?"
+      options:
+        - "Achthundert"
+        - "Zweihundert"
+        - "Achtzig"
+    - q: "Wann endet der Unterricht?"
+      options:
+        - "Um fünf Uhr"
+        - "Um acht Uhr"
+        - "Um ein Uhr"
+    - q: "Was ist am Mittwochnachmittag?"
+      options:
+        - "Hugo hat frei und spielt Handball."
+        - "Hugo schreibt Tests."
+        - "Hugo hilft in der Mensa."
+  points:
+    - "Hugo ist dein Austauschpartner."
+    - "Seine Schule hat achthundert Schüler."
+    - "Der Unterricht geht von acht bis fünf Uhr."
+    - "Am Mittwochnachmittag spielt Hugo Handball."
+    - "Seine Mutter will wissen, ob du Käse isst."
+
+reading:
+  title: "Une ville, deux pays"
+  words:
+    - { id: la-cigogne, fr: "la cigogne", de: "der Storch" }
+    - { id: la-maison-a-colombages, fr: "la maison à colombages", de: "das Fachwerkhaus" }
+    - { id: le-tram, fr: "le tram", de: "die Straßenbahn" }
+    - { id: le-parlement-europeen, fr: "le Parlement européen", de: "das Europäische Parlament" }
+    - { id: la-fleche, fr: "la flèche", de: "die Turmspitze, der Pfeil" }
+    - { id: le-rhin, fr: "le Rhin", de: "der Rhein" }
+    - { id: la-guerre, fr: "la guerre", de: "der Krieg" }
+    - { id: la-paix, fr: "la paix", de: "der Frieden" }
+    - { id: une-horloge, fr: "une horloge", de: "eine große Uhr" }
+    - { id: un-symbole, fr: "un symbole", de: "ein Symbol" }
+  lines:
+    - { fr: "Strasbourg est au bord du Rhin, en face de l'Allemagne.", de: "Straßburg liegt am Rhein, gegenüber von Deutschland." }
+    - { fr: "Dans le vieux quartier, beaucoup de maisons à colombages datent du seizième siècle.", de: "Im alten Viertel stammen viele Fachwerkhäuser aus dem 16. Jahrhundert." }
+    - { fr: "La flèche de la cathédrale monte à cent quarante-deux mètres.", de: "Die Turmspitze des Münsters ist 142 Meter hoch." }
+    - { fr: "À l'intérieur, une grande horloge montre l'heure et les planètes.", de: "Im Inneren zeigt eine große Uhr die Zeit und die Planeten." }
+    - { fr: "Après des guerres terribles entre la France et l'Allemagne, la ville est devenue un symbole de la paix.", de: "Nach schrecklichen Kriegen zwischen Frankreich und Deutschland wurde die Stadt zu einem Symbol des Friedens." }
+    - { fr: "Aujourd'hui, le Parlement européen y travaille souvent.", de: "Heute arbeitet dort oft das Europäische Parlament." }
+    - { fr: "Un tram traverse le Rhin et va en Allemagne en quelques minutes.", de: "Eine Straßenbahn fährt in wenigen Minuten über den Rhein nach Deutschland." }
+    - { fr: "Les cigognes, elles, traversent la frontière plus vite que le tram !", de: "Die Störche sind schneller über der Grenze als die Straßenbahn!" }
+  questions:
+    - q: "Was zeigt die große Uhr außer der Zeit?"
+      options:
+        - "Die Planeten"
+        - "Das Wetter"
+        - "Die Abfahrt der Straßenbahn"
+    - q: "Wofür steht Straßburg heute?"
+      options:
+        - "Für den Frieden"
+        - "Für gutes Essen"
+        - "Für schnelle Züge"
+    - q: "Wie kommt man schnell nach Deutschland?"
+      options:
+        - "Mit der Straßenbahn"
+        - "Mit der Fähre"
+        - "Mit dem Flugzeug"
+
+tell:
+  title: "Meine Schule und eure"
+  task: "Erzähl deinem Austauschpartner von deiner Schule und vergleich sie mit seiner."
+  voice: lea
+  cues:
+    - { de: "Wann fängt bei euch die Schule an?", fr: "Chez nous, les cours commencent à …" }
+    - { de: "Was ist anders als in Frankreich?", fr: "Nous finissons plus tôt que …" }
+    - { de: "Was willst du wissen?", fr: "Et toi, manges-tu … ?" }
+  lines:
+    - { fr: "Chez nous, les cours commencent à sept heures et demie.", de: "Bei uns beginnt der Unterricht um halb acht." }
+    - { fr: "Nous finissons plus tôt que les élèves français.", de: "Wir haben früher Schluss als die Schüler in Frankreich." }
+    - { fr: "Les interros ? J'y pense même la nuit !", de: "Die Tests? An die denke ich sogar nachts!" }
+    - { fr: "Et toi, manges-tu à la cantine ?", de: "Und du, isst du in der Mensa?" }
+
+literal:
+  dialog:
+    - "Willkommen in Straßburg! Hast-du gemacht gute Reise?"
+    - "Ja, aber der Zug ging weniger schnell als-ein Fahrrad!"
+    - "Ach, es-war ein alter Zug! Und deine Familie von-Empfang, wie ist-sie?"
+    - "Sehr nett. Und ihr Haus stammt vom sechzehnten Jahrhundert!"
+    - "Welches Glück! Es dort hat zwei Aktivitäten morgen: eine Runde in Boot und ein Museum."
+    - "Welche ist die mehr kurze?"
+    - "Die Runde in Boot, eine Stunde. Aber es macht kalt!"
+    - "Ich-daran teilnehme. Ich-habe drei Pullover!"
+    - "Gut. Und für die Fragen, es dort hat Hugo, deinen Austauschpartner."
+    - "Wo ist-er?"
+    - "Hinter dir. Er dich-erwartet seit einer Stunde mit einer Brezel!"
+  story:
+    - "Malik und Léa verbringen zwei Wochen in einer Schule in Deutschland."
+    - "Den ersten Tag, es dort hat einen Test von Französisch."
+    - "Leicht! Ich spreche Französisch besser als der Lehrer!"
+    - "Er schreibt das mehr schnell von der Klasse, dann er quatscht."
+    - "Den nächsten-Tag, der Lehrer zurückgibt die Tests."
+    - "Was? Ich-habe eins auf zwanzig?"
+    - "Aber nein! In Deutschland, eins ist die beste Note."
+    - "Den Abend, Malik anruft seine Mutter: „Ich-habe gehabt eins!“ Sie nicht-ist (nicht) froh."
+  listening:
+    - "Hallo, es-ist Hugo, dein Austauschpartner! Wie gehst-du?"
+    - "Meine Schule ist groß: wir sind acht hundert Schüler."
+    - "Die Stunden beginnen um acht Uhr und enden um fünf Uhr."
+    - "Um Mittag, wir essen in der Mensa während einer Stunde und halb."
+    - "Den Mittwoch Nachmittag, wir nicht-haben (nicht) Unterricht."
+    - "Dann ich mache vom Handball. Teilnimmst-du auch an einer Aktivität?"
+    - "Ach, und meine Mutter hat eine Frage: isst-du vom Käse?"
+  reading:
+    - "Straßburg ist am Rand vom Rhein, in Gegenüber von dem-Deutschland."
+    - "In dem alten Viertel, viele von Häusern mit Fachwerk stammen vom sechzehnten Jahrhundert."
+    - "Die Spitze von der Kathedrale steigt auf hundert zweiundvierzig Meter."
+    - "In dem-Inneren, eine große Uhr zeigt die-Stunde und die Planeten."
+    - "Nach welchen Kriegen schrecklichen zwischen dem Frankreich und dem-Deutschland, die Stadt ist geworden ein Symbol von dem Frieden."
+    - "Heute, das Parlament europäisch dort arbeitet oft."
+    - "Eine Straßenbahn überquert den Rhein und geht nach Deutschland in einigen Minuten."
+    - "Die Störche, sie, überqueren die Grenze mehr schnell als die Straßenbahn!"

@@ -135,9 +135,10 @@ const topic = z.strictObject({ id, title: text, lessons: z.array(z.string().rege
 export const schoolSchema = z.strictObject({
   title: text,
   source: z.strictObject({ title: text, url: z.url() }),
-  grades: z.array(z.strictObject({ title: text, units: z.array(id).min(1) })).min(1),
-  grammar: z.array(topic).min(1),
-  themes: z.array(topic).min(1),
+
+  /** Hinweis zu den Klassen, etwa ab wann die Sprache unterrichtet wird */
+  note: text.optional(),
+  grades: z.array(z.strictObject({ title: text, units: z.array(id).min(1), grammar: z.array(topic).min(1), themes: z.array(topic).min(1) })).min(1),
 })
 
 export type ExamSource = z.infer<typeof examSchema>

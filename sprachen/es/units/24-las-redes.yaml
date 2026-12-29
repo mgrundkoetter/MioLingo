@@ -1,0 +1,373 @@
+id: las-redes
+title: "Medien und Werbung"
+subtitle: "Über Netzwerke, Werbung und Nachrichten diskutieren"
+stage: 4
+schoolOnly: true
+picture:
+  es: "La Gran Vía de Madrid"
+  de: "Die Gran Vía in Madrid"
+  about: "Für diese Straße riss man ab 1910 rund dreihundert Häuser ab. Später füllte sie sich mit Kinos, Theatern und Leuchtreklame. Bis heute treffen sich hier abends Tausende zum Ausgehen."
+lessons:
+  - rule:
+      id: aunque-subjuntivo
+      title: "Auch wenn: aunque llueva"
+      text:
+        - "*Aunque* hat zwei Seiten. Mit dem normalen Verb nennst du eine Tatsache: *Aunque llueve, salgo*, „obwohl es regnet, gehe ich raus“."
+        - "Mit der Wunschform heißt es „auch wenn“: *Aunque llueva, saldré.* Ob es wirklich regnet, ist offen oder egal."
+      examples:
+        - { es: "Aunque es caro, lo compro.", de: "Obwohl es teuer ist, kaufe ich es." }
+        - { es: "Aunque sea caro, lo compraré.", de: "Auch wenn es teuer ist, werde ich es kaufen." }
+        - { es: "Aunque no quieras, tienes que ir.", de: "Auch wenn du nicht willst, musst du hingehen." }
+      note: "„Trotz“ heißt *a pesar de*: *a pesar de la lluvia*, „trotz des Regens“."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "Einmal ist etwas eine Tatsache, einmal ist es noch offen. Welche Form steht, wenn es noch offen ist?"
+      options:
+        - "„sea“"
+        - "„tiene“"
+        - "„es“"
+    words:
+      - { id: la-red-social, es: "la red social", de: "das soziale Netzwerk" }
+      - { id: la-pantalla, es: "la pantalla", de: "der Bildschirm" }
+      - { id: publicar, es: "publicar", de: "veröffentlichen, posten" }
+      - { id: la-contrasena, es: "la contraseña", de: "das Passwort" }
+      - { id: el-seguidor, es: "el seguidor", de: "der Follower" }
+    sentences:
+      - { id: s01, es: "Aunque tiene muchos seguidores, no es famosa.", de: "Obwohl sie viele Follower hat, ist sie nicht berühmt.", alt: [ "No es famosa aunque tiene muchos seguidores." ] }
+      - { id: s02, es: "Aunque me lo pidas, no te daré la contraseña.", de: "Auch wenn du mich darum bittest, gebe ich dir das Passwort nicht.", alt: [ "No te daré la contraseña aunque me lo pidas." ], gap: [ "pidas", "pedir", "pedirás" ], why: "„Auch wenn“ heißt *aunque* mit der Wunschform.", rule: aunque-subjuntivo }
+      - { id: s03, es: "Aunque sea tarde, te llamaré.", de: "Auch wenn es spät wird, rufe ich dich an.", alt: [ "Te llamaré aunque sea tarde." ], gap: [ "sea", "ser", "será" ], why: "Ob es spät wird, ist offen, also die Wunschform.", rule: aunque-subjuntivo }
+      - { id: s04, es: "No publicaré la foto aunque te guste.", de: "Ich werde das Foto nicht posten, auch wenn es dir gefällt.", alt: [ "Aunque te guste, no publicaré la foto." ], gap: [ "guste", "gustar", "gustará" ], why: "„Auch wenn“ heißt *aunque* mit der Wunschform.", rule: aunque-subjuntivo }
+      - { id: s05, es: "Pasamos demasiado tiempo delante de la pantalla.", de: "Wir verbringen zu viel Zeit vor dem Bildschirm." }
+      - { id: s06, es: "¿Qué red social usas más?", de: "Welches soziale Netzwerk nutzt du am meisten?", alt: [ "¿Cuál es la red social que más usas?", "¿Qué red social es la que más usas?" ] }
+  - rule:
+      id: tan-que
+      title: "So müde, dass: tan cansado que"
+      text:
+        - "„So … dass“ heißt *tan … que*. Dazwischen steht eine Eigenschaft oder ein Wort wie *tarde*: *Es tan largo que no lo leo.*"
+        - "Vor einem Ding steht *tanto* und passt sich an: *tantos mensajes que*. Beim Verb bleibt es *tanto*: *Corrí tanto que me cansé.*"
+      examples:
+        - { es: "Está tan lejos que vamos en coche.", de: "Es ist so weit weg, dass wir mit dem Auto fahren." }
+        - { es: "Hay tanta gente que no veo nada.", de: "Es sind so viele Leute da, dass ich nichts sehe." }
+        - { es: "Llovió tanto que nos quedamos en casa.", de: "Es regnete so viel, dass wir zu Hause blieben." }
+      note: "*Tan … como* vergleicht (so groß wie), *tan … que* nennt die Folge (so groß, dass)."
+    discover:
+      sentences: [ s07, s08 ]
+      q: "Einmal steht „tan“, einmal „tantos“. Was folgt auf „tan“?"
+      options:
+        - "Eine Eigenschaft wie „divertido“"
+        - "Ein Ding wie „mensajes“"
+        - "Ein Verb"
+    words:
+      - { id: el-anuncio, es: "el anuncio", de: "die Anzeige, der Werbespot" }
+      - { id: divertido, es: "divertido", de: "lustig" }
+      - { id: ridiculo, es: "ridículo", de: "lächerlich" }
+      - { id: el-comentario, es: "el comentario", de: "der Kommentar" }
+      - { id: convencer, es: "convencer", de: "überzeugen" }
+    sentences:
+      - { id: s07, es: "El anuncio es tan divertido que lo he visto dos veces.", de: "Der Werbespot ist so lustig, dass ich ihn zweimal gesehen habe.", alt: [ "El anuncio es tan divertido que lo vi dos veces." ], gap: [ "tan", "tanto", "muy" ], why: "Vor einer Eigenschaft heißt „so“ *tan*.", rule: tan-que }
+      - { id: s08, es: "Recibo tantos mensajes que no puedo leerlos.", de: "Ich bekomme so viele Nachrichten, dass ich sie nicht lesen kann.", alt: [ "Recibo tantos mensajes que no los puedo leer." ], gap: [ "tantos", "tanto", "tan" ], why: "*Mensajes* ist männlich und Mehrzahl, also *tantos*.", rule: tan-que }
+      - { id: s09, es: "Habla tanto que nadie lo escucha.", de: "Er redet so viel, dass ihm niemand zuhört.", alt: [ "Habla tanto que nadie le escucha." ], gap: [ "tanto", "tan", "tantos" ], why: "Es gehört zum Verb, also *tanto*.", rule: tan-que }
+      - { id: s10, es: "Estaba tan cansada que apagó el móvil.", de: "Sie war so müde, dass sie das Handy ausschaltete.", gap: [ "que", "como", "de" ], why: "Es folgt, was daraus wurde, also *que*.", rule: tan-que }
+      - { id: s11, es: "El comentario me parece ridículo.", de: "Ich finde den Kommentar lächerlich.", alt: [ "Me parece ridículo el comentario." ] }
+      - { id: s12, es: "No me has convencido.", de: "Du hast mich nicht überzeugt.", alt: [ "No me convenciste." ] }
+  - rule:
+      id: passiv
+      title: "Wurde geschrieben von: fue escrito por"
+      text:
+        - "In Zeitungen und Büchern liest du oft *ser* mit dem Partizip: *El texto fue escrito por una alumna*, „der Text wurde von einer Schülerin geschrieben“."
+        - "Das Partizip passt sich an: *La foto fue publicada. Los textos fueron leídos.* „Von“ heißt *por*."
+      examples:
+        - { es: "El puente fue construido por los romanos.", de: "Die Brücke wurde von den Römern gebaut." }
+        - { es: "La obra fue vista por mil personas.", de: "Das Stück wurde von tausend Menschen gesehen." }
+        - { es: "Las cartas fueron encontradas ayer.", de: "Die Briefe wurden gestern gefunden." }
+      note: "Im Gespräch klingt das steif. Dort sagst du lieber *se publicó la foto* oder *una alumna escribió el texto*."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Einmal steht „escrito“, einmal „publicadas“. Wonach richtet sich die Endung?"
+      options:
+        - "Nach dem Artikel oder den Fotos"
+        - "Nach der Person, die etwas getan hat"
+        - "Nach dem Wort „ayer“"
+    words:
+      - { id: el-articulo, es: "el artículo", de: "der Artikel" }
+      - { id: la-campana, es: "la campaña", de: "die Kampagne" }
+      - { id: la-marca, es: "la marca", de: "die Marke" }
+      - { id: difundir, es: "difundir", de: "verbreiten" }
+      - { id: el-autor, es: "el autor", de: "der Autor" }
+    sentences:
+      - { id: s13, es: "El artículo fue escrito por una alumna.", de: "Der Artikel wurde von einer Schülerin geschrieben.", gap: [ "escrito", "escrita", "escribir" ], why: "*Artículo* ist männlich, also *escrito*.", rule: passiv }
+      - { id: s14, es: "Las fotos fueron publicadas ayer.", de: "Die Fotos wurden gestern veröffentlicht.", alt: [ "Ayer fueron publicadas las fotos.", "Las fotos se publicaron ayer.", "Ayer se publicaron las fotos." ], gap: [ "publicadas", "publicados", "publicada" ], why: "*Fotos* ist weiblich und Mehrzahl, also *publicadas*.", rule: passiv }
+      - { id: s15, es: "El vídeo fue visto por miles de jóvenes.", de: "Das Video wurde von Tausenden Jugendlichen gesehen.", gap: [ "por", "para", "a" ], why: "„Von“ heißt hier *por*.", rule: passiv }
+      - { id: s16, es: "La noticia fue difundida por la radio.", de: "Die Nachricht wurde vom Radio verbreitet.", gap: [ "fue", "fueron", "fui" ], why: "Es ist eine Nachricht, also *fue*.", rule: passiv }
+      - { id: s17, es: "El autor no quiere dar su nombre.", de: "Der Autor will seinen Namen nicht nennen.", alt: [ "El autor no quiere decir su nombre." ] }
+      - { id: s18, es: "La campaña de la marca fue un éxito.", de: "Die Kampagne der Marke war ein Erfolg." }
+  - rule:
+      id: dijo-que
+      title: "Er sagte, dass: dijo que estaba"
+      text:
+        - "Beginnst du mit *dijo que* (er sagte, dass), rückt auch die zweite Zeit einen Schritt zurück: Aus „*Estoy* cansado“ wird *Dijo que estaba cansado.*"
+        - "Aus *he perdido* und *perdí* wird *había perdido*, aus *llamaré* wird *llamaría*."
+      examples:
+        - { es: "Dijo que no tenía hambre.", de: "Sie sagte, dass sie keinen Hunger hatte." }
+        - { es: "Dijo que había perdido el móvil.", de: "Er sagte, dass er das Handy verloren hatte." }
+        - { es: "Dijo que vendría.", de: "Sie sagte, dass sie kommen würde." }
+      note: "Auch Zeitwörter wandern mit: Aus *mañana* wird *al día siguiente*, aus *hoy* wird *ese día*."
+    discover:
+      sentences: [ s19 ]
+      q: "Der Mann sagte: „No tengo móvil.“ Was wurde beim Weitererzählen aus „tengo“?"
+      options:
+        - "„tenía“"
+        - "„tendrá“"
+        - "„tuviera“"
+    words:
+      - { id: el-rumor, es: "el rumor", de: "das Gerücht" }
+      - { id: la-fuente, es: "la fuente", de: "die Quelle, der Brunnen" }
+      - { id: el-testigo, es: "el testigo", de: "der Zeuge" }
+      - { id: asegurar, es: "asegurar", de: "versichern" }
+      - { id: falso, es: "falso", de: "falsch" }
+    sentences:
+      - { id: s19, es: "Dijo que no tenía móvil.", de: "Er sagte, dass er kein Handy hatte.", gap: [ "tenía", "tener", "tendrá" ], why: "Nach *dijo que* wird aus *tengo* die Form *tenía*.", rule: dijo-que }
+      - { id: s20, es: "Me preguntó si el rumor era falso.", de: "Er fragte mich, ob das Gerücht falsch war.", gap: [ "era", "ser", "será" ], why: "Nach *preguntó si* wird aus *es* die Form *era*.", rule: dijo-que }
+      - { id: s21, es: "El testigo aseguró que no había visto nada.", de: "Der Zeuge versicherte, dass er nichts gesehen hatte.", gap: [ "había", "haber", "habrá" ], why: "Es war schon vorher geschehen, also *había visto*.", rule: dijo-que }
+      - { id: s22, es: "Lucía dijo que llamaría más tarde.", de: "Lucía sagte, dass sie später anrufen würde.", gap: [ "llamaría", "llamar", "llamando" ], why: "Nach *dijo que* wird aus *llamaré* die Form *llamaría*.", rule: dijo-que }
+      - { id: s23, es: "¿Cuál es la fuente de esta noticia?", de: "Was ist die Quelle dieser Nachricht?" }
+      - { id: s24, es: "La noticia era falsa.", de: "Die Nachricht war falsch." }
+  - rule:
+      id: sin-embargo
+      title: "Argumente verbinden: sin embargo, por lo tanto"
+      text:
+        - "Mit kleinen Wörtern ordnest du deine Meinung: *además* (außerdem), *sin embargo* (jedoch), *en cambio* (dagegen), *por lo tanto* (folglich)."
+        - "Sie stehen meist am Satzanfang, danach kommt ein Komma. Anders als im Deutschen ändert sich dahinter nichts: *Además, Lucía lee mucho.*"
+        - "Aufzählen kannst du mit *en primer lugar* (erstens) und *en segundo lugar* (zweitens)."
+      examples:
+        - { es: "Es tarde. Sin embargo, no tengo sueño.", de: "Es ist spät. Ich bin jedoch nicht müde." }
+        - { es: "No hay pruebas. Por lo tanto, no lo creo.", de: "Es gibt keine Beweise. Folglich glaube ich es nicht." }
+        - { es: "Yo leo. Él, en cambio, juega.", de: "Ich lese. Er dagegen spielt." }
+    discover:
+      sentences: [ s25, s26 ]
+      q: "Welches Wort kündigt einen Gegensatz an?"
+      options:
+        - "„Sin embargo“"
+        - "„Además“"
+        - "Beide"
+    words:
+      - { id: sin-embargo, es: "sin embargo", de: "jedoch" }
+      - { id: por-lo-tanto, es: "por lo tanto", de: "folglich" }
+      - { id: ademas, es: "además", de: "außerdem" }
+      - { id: en-cambio, es: "en cambio", de: "dagegen" }
+      - { id: la-publicidad, es: "la publicidad", de: "die Werbung" }
+    sentences:
+      - { id: s25, es: "Los anuncios son caros. Sin embargo, funcionan.", de: "Die Anzeigen sind teuer. Sie funktionieren jedoch.", alt: [ "Los anuncios son caros. No obstante, funcionan." ], gap: [ "embargo", "además", "pero" ], why: "„Jedoch“ heißt *sin embargo*.", rule: sin-embargo }
+      - { id: s26, es: "La red social es gratis. Además, es divertida.", de: "Das soziale Netzwerk ist kostenlos. Außerdem ist es lustig.", gap: [ "Además", "Aunque", "Porque" ], why: "Es kommt ein weiterer Vorteil dazu, also *además*.", rule: sin-embargo }
+      - { id: s27, es: "La noticia es falsa. Por lo tanto, no la publicamos.", de: "Die Nachricht ist falsch. Folglich veröffentlichen wir sie nicht.", alt: [ "La noticia es falsa. Por eso no la publicamos." ], gap: [ "tanto", "tan", "tanta" ], why: "„Folglich“ heißt *por lo tanto*.", rule: sin-embargo }
+      - { id: s28, es: "A mí me gusta la publicidad. A mi hermano, en cambio, no.", de: "Mir gefällt Werbung. Meinem Bruder dagegen nicht.", gap: [ "cambio", "embargo", "fin" ], why: "„Dagegen“ heißt *en cambio*.", rule: sin-embargo }
+      - { id: s29, es: "La publicidad quiere convencernos.", de: "Die Werbung will uns überzeugen.", alt: [ "La publicidad nos quiere convencer." ] }
+      - { id: s30, es: "En primer lugar, la campaña cuesta mucho dinero.", de: "Erstens kostet die Kampagne viel Geld." }
+
+dialog:
+  title: "Eine Woche ohne Handy"
+  setting: "Lucía will eine Woche ohne soziale Netzwerke leben. Du hast da so deine Zweifel."
+  partner: lucia
+  turns:
+    - es: "He borrado todas las redes sociales. ¡Una semana sin móvil!"
+      de: "Ich habe alle sozialen Netzwerke gelöscht. Eine Woche ohne Handy!"
+    - options:
+        - "Aunque lo intentes, volverás mañana."
+        - "Aunque lo intentar, volverás mañana."
+        - "Aunque lo intentarás, volverás mañana."
+      de: "Auch wenn du es versuchst, bist du morgen wieder da."
+      why: "„Auch wenn“ heißt *aunque* mit der Wunschform."
+    - es: "¡Qué va! Pasaba tanto tiempo con el móvil que no dormía."
+      de: "Ach was! Ich habe so viel Zeit mit dem Handy verbracht, dass ich nicht schlief."
+    - options:
+        - "Sí, me dijiste que estabas muy cansada."
+        - "Sí, me dijiste que estarás muy cansada."
+        - "Sí, me dijiste que estar muy cansada."
+      de: "Ja, du hast mir gesagt, dass du sehr müde warst."
+      why: "Nach *dijiste que* rückt die Zeit zurück, also *estabas*."
+    - es: "Además, la mitad de las noticias eran falsas."
+      de: "Außerdem war die Hälfte der Nachrichten falsch."
+    - options:
+        - "Es verdad. El último rumor fue difundido por un robot."
+        - "Es verdad. El último rumor fue difundida por un robot."
+        - "Es verdad. El último rumor fue difundido para un robot."
+      de: "Stimmt. Das letzte Gerücht wurde von einem Roboter verbreitet."
+      why: "*Rumor* ist männlich, also *difundido*, und „von“ heißt *por*."
+    - es: "Por lo tanto, ahora leo el periódico en papel."
+      de: "Folglich lese ich jetzt die Zeitung auf Papier."
+    - options:
+        - "Buena idea. Sin embargo, estás mirando el móvil."
+        - "Buena idea. Por lo tanto, estás mirando el móvil."
+        - "Buena idea. Sin embargo, eres mirando el móvil."
+      de: "Gute Idee. Du schaust jedoch gerade aufs Handy."
+      why: "Es ist ein Gegensatz, also *sin embargo*."
+    - es: "Solo miro la hora… y las fotos… y los comentarios."
+      de: "Ich schaue nur auf die Uhr … und die Fotos … und die Kommentare."
+    - options:
+        - "¡Has aguantado tan poco que es un récord!"
+        - "¡Has aguantado tanto poco que es un récord!"
+        - "¡Has aguantado tan poco como es un récord!"
+      de: "Du hast so kurz durchgehalten, dass es ein Rekord ist!"
+      why: "„So … dass“ heißt *tan … que*."
+    - es: "¡Espera, voy a publicarlo!"
+      de: "Warte, das poste ich!"
+
+story:
+  title: "El gato famoso"
+  lines:
+    - { es: "Una noche, Mateo publicó una foto de un gato con gorro de cocinero.", de: "Eines Abends postete Mateo ein Foto von einem Kater mit Kochmütze." }
+    - { es: "La foto fue compartida por más de cien mil personas.", de: "Das Foto wurde von mehr als hunderttausend Menschen geteilt." }
+    - { es: "Al día siguiente lo llamó una marca de comida para gatos.", de: "Am nächsten Tag rief ihn eine Katzenfuttermarke an." }
+    - { es: "Queremos al gato para un anuncio. ¿Cuánto cobra?", de: "Wir wollen den Kater für einen Werbespot. Was verlangt er?", voice: javier }
+    - { es: "Mateo dijo que el gato no era suyo.", de: "Mateo sagte, dass der Kater nicht ihm gehörte." }
+    - { es: "Lo buscaron por todo el barrio, sin éxito.", de: "Sie suchten ihn im ganzen Viertel, ohne Erfolg." }
+    - { es: "Por fin lo encontraron en la cocina del restaurante de enfrente.", de: "Endlich fanden sie ihn in der Küche des Restaurants gegenüber." }
+    - { es: "¡Trabaja para la competencia!", de: "Er arbeitet für die Konkurrenz!", voice: mateo }
+  questions:
+    - q: "Was trägt der Kater auf dem Foto?"
+      options:
+        - "Eine Kochmütze"
+        - "Ein Halsband"
+        - "Eine Krawatte"
+    - q: "Wer ruft Mateo an?"
+      options:
+        - "Eine Marke für Katzenfutter"
+        - "Der Besitzer des Katers"
+        - "Die Polizei"
+    - q: "Wo finden sie den Kater?"
+      options:
+        - "Im Restaurant gegenüber"
+        - "Bei Mateo zu Hause"
+        - "Im Park"
+
+listening:
+  title: "Vorsicht, Betrug!"
+  setting: "Im Radio warnt eine Frau von der Polizei vor einer Nachricht."
+  lines:
+    - { es: "Buenos días. Hoy hablamos de un mensaje falso.", de: "Guten Morgen. Heute sprechen wir über eine falsche Nachricht.", voice: carmen }
+    - { es: "El mensaje dice que usted ha ganado un móvil nuevo.", de: "Die Nachricht sagt, dass Sie ein neues Handy gewonnen haben.", voice: carmen }
+    - { es: "Parece tan real que mucha gente lo cree.", de: "Sie wirkt so echt, dass viele Leute ihr glauben.", voice: carmen }
+    - { es: "Un joven nos contó que había perdido trescientos euros.", de: "Ein junger Mann hat uns erzählt, dass er dreihundert Euro verloren hatte.", voice: carmen }
+    - { es: "Aunque el mensaje venga de un amigo, no lo abra.", de: "Auch wenn die Nachricht von einem Freund kommt, öffnen Sie sie nicht.", voice: carmen }
+    - { es: "No dé nunca su contraseña a nadie.", de: "Geben Sie niemals jemandem Ihr Passwort.", voice: carmen }
+    - { es: "Y sobre todo: nadie regala un móvil sin motivo.", de: "Und vor allem: Niemand verschenkt ohne Grund ein Handy.", voice: carmen }
+  gist:
+    q: "Wovor warnt die Polizei?"
+    options:
+      - "Vor einer Nachricht mit einem falschen Gewinn"
+      - "Vor einem Dieb in der U-Bahn"
+      - "Vor kaputten Handys"
+  details:
+    - q: "Was verspricht die Nachricht?"
+      options:
+        - "Ein neues Handy"
+        - "Dreihundert Euro"
+        - "Eine Reise"
+    - q: "Was ist dem jungen Mann passiert?"
+      options:
+        - "Er hat dreihundert Euro verloren."
+        - "Er hat ein Handy gewonnen."
+        - "Er hat seinen Freund verloren."
+    - q: "Was soll man nie weitergeben?"
+      options:
+        - "Das Passwort"
+        - "Die Telefonnummer"
+        - "Das alte Handy"
+  points:
+    - "Die falsche Nachricht verspricht ein neues Handy."
+    - "Sie wirkt so echt, dass viele sie glauben."
+    - "Ein junger Mann hat dreihundert Euro verloren."
+    - "Man soll sie nicht öffnen, auch wenn sie von einem Freund kommt."
+    - "Das Passwort soll man nie weitergeben."
+
+reading:
+  title: "El pueblo sin cobertura"
+  words:
+    - { id: la-cobertura, es: "la cobertura", de: "der Handyempfang" }
+    - { id: aislado, es: "aislado", de: "abgelegen" }
+    - { id: la-colina, es: "la colina", de: "der Hügel" }
+    - { id: el-alcalde, es: "el alcalde", de: "der Bürgermeister" }
+    - { id: la-antena, es: "la antena", de: "die Antenne" }
+    - { id: la-plaza, es: "la plaza", de: "der Platz" }
+    - { id: instalar, es: "instalar", de: "aufstellen, installieren" }
+    - { id: conectado, es: "conectado", de: "verbunden, online" }
+    - { id: el-pastor, es: "el pastor", de: "der Hirte" }
+    - { id: la-oveja, es: "la oveja", de: "das Schaf" }
+  lines:
+    - { es: "Era un pueblo tan aislado que no había cobertura.", de: "Es war ein so abgelegenes Dorf, dass es keinen Handyempfang gab." }
+    - { es: "Para llamar, la gente subía a la colina.", de: "Zum Telefonieren stiegen die Leute auf den Hügel." }
+    - { es: "El alcalde dijo que instalaría una antena en la plaza.", de: "Der Bürgermeister sagte, dass er auf dem Platz eine Antenne aufstellen würde." }
+    - { es: "La antena fue instalada en mayo, y todos celebraron una fiesta.", de: "Die Antenne wurde im Mai aufgestellt, und alle feierten ein Fest." }
+    - { es: "Un mes después, el pueblo estaba conectado y en silencio.", de: "Einen Monat später war das Dorf online und still." }
+    - { es: "Nadie hablaba en la plaza, todos miraban la pantalla.", de: "Niemand redete auf dem Platz, alle schauten auf den Bildschirm." }
+    - { es: "Solo el pastor seguía hablando con sus ovejas.", de: "Nur der Hirte sprach weiter mit seinen Schafen." }
+    - { es: "Por eso, los domingos, el pastor apaga la antena en secreto.", de: "Deshalb schaltet der Hirte sonntags heimlich die Antenne aus." }
+  questions:
+    - q: "Warum stiegen die Leute früher auf den Hügel?"
+      options:
+        - "Um zu telefonieren"
+        - "Um die Schafe zu zählen"
+        - "Um ein Fest zu feiern"
+    - q: "Was änderte sich durch die Antenne?"
+      options:
+        - "Die Leute redeten nicht mehr miteinander."
+        - "Der Hirte verkaufte seine Schafe."
+        - "Der Bürgermeister zog weg."
+    - q: "Was macht der Hirte sonntags?"
+      options:
+        - "Er schaltet die Antenne aus."
+        - "Er feiert ein Fest."
+        - "Er telefoniert auf dem Platz."
+
+tell:
+  title: "Handys in der Schule"
+  task: "Sollen Handys in der Schule verboten sein? Nenne ein Argument dafür, eins dagegen und deine Meinung."
+  voice: mateo
+  cues:
+    - { de: "Was spricht für ein Verbot?", es: "En primer lugar, …" }
+    - { de: "Was spricht dagegen?", es: "Sin embargo, …" }
+    - { de: "Was meinst du also?", es: "Por lo tanto, creo que …" }
+  lines:
+    - { es: "En primer lugar, miramos tanto el móvil que no escuchamos.", de: "Erstens schauen wir so viel aufs Handy, dass wir nicht zuhören." }
+    - { es: "Sin embargo, con el móvil se puede buscar información rápidamente.", de: "Mit dem Handy kann man jedoch schnell Informationen suchen." }
+    - { es: "Por lo tanto, creo que solo debería estar prohibido en los exámenes.", de: "Folglich finde ich, dass es nur bei Prüfungen verboten sein sollte." }
+
+literal:
+  dialog:
+    - "Ich-habe gelöscht alle die Netzwerke sozialen. Eine Woche ohne Handy!"
+    - "Auch-wenn es du-versuchst, du-wirst-zurückkommen morgen."
+    - "Was geht! Ich-verbrachte so-viel Zeit mit dem Handy dass nicht ich-schlief."
+    - "Ja, mir du-sagtest dass du-warst sehr müde."
+    - "Außerdem, die Hälfte von den Nachrichten waren falsch."
+    - "Es-ist Wahrheit. Das letzte Gerücht wurde verbreitet durch einen Roboter."
+    - "Durch das so-viel, jetzt ich-lese die Zeitung auf Papier."
+    - "Gute Idee. Ohne Hindernis, du-bist anschauend das Handy."
+    - "Nur ich-schaue die Uhrzeit… und die Fotos… und die Kommentare."
+    - "Du-hast ausgehalten so wenig dass es-ist ein Rekord!"
+    - "Warte, ich-gehe zu veröffentlichen-es!"
+  story:
+    - "Eine Nacht, Mateo veröffentlichte ein Foto von einem Kater mit Mütze von Koch."
+    - "Das Foto wurde geteilt durch mehr als hundert tausend Personen."
+    - "An-dem Tag folgenden ihn rief eine Marke von Essen für Katzen."
+    - "Wir-wollen zu-dem Kater für einen Werbespot. Wie-viel er-verlangt?"
+    - "Mateo sagte dass der Kater nicht war seiner."
+    - "Ihn sie-suchten durch all das Viertel, ohne Erfolg."
+    - "Durch Ende ihn sie-fanden in der Küche von-dem Restaurant von gegenüber."
+    - "Er-arbeitet für die Konkurrenz!"
+  listening:
+    - "Gute Tage. Heute wir-sprechen von einer Nachricht falschen."
+    - "Die Nachricht sagt dass Sie haben gewonnen ein Handy neues."
+    - "Sie-scheint so echt dass viele Leute es glauben."
+    - "Ein Junger uns erzählte dass er-hatte verloren dreihundert Euro."
+    - "Auch-wenn die Nachricht komme von einem Freund, nicht sie öffnen-Sie."
+    - "Nicht geben-Sie nie Ihr Passwort zu niemandem."
+    - "Und über alles: niemand verschenkt ein Handy ohne Grund."
+  reading:
+    - "Es-war ein Dorf so abgelegen dass nicht es-gab Handyempfang."
+    - "Für anrufen, die Leute stiegen zu dem Hügel."
+    - "Der Bürgermeister sagte dass er-würde-aufstellen eine Antenne auf dem Platz."
+    - "Die Antenne wurde aufgestellt in Mai, und alle feierten ein Fest."
+    - "Einen Monat danach, das Dorf war verbunden und in Stille."
+    - "Niemand redete auf dem Platz, alle anschauten den Bildschirm."
+    - "Nur der Hirte folgte sprechend mit seinen Schafen."
+    - "Durch das, die Sonntage, der Hirte ausschaltet die Antenne in Geheimnis."

@@ -7307,6 +7307,2838 @@
   "text": "Cuando tenga ochenta años, aprenderé a tocar la guitarra.",
   "voice": "carmen"
  },
+ "mi-instituto.el-instituto": {
+  "text": "el instituto",
+  "voice": "lucia"
+ },
+ "mi-instituto.la-clase": {
+  "text": "la clase",
+  "voice": "javier"
+ },
+ "mi-instituto.el-alumno": {
+  "text": "el alumno",
+  "voice": "mateo"
+ },
+ "mi-instituto.la-profesora": {
+  "text": "la profesora",
+  "voice": "carmen"
+ },
+ "mi-instituto.el-recreo": {
+  "text": "el recreo",
+  "voice": "mateo"
+ },
+ "mi-instituto.s01": {
+  "text": "¿Cuántos alumnos hay en tu clase?",
+  "voice": "javier"
+ },
+ "mi-instituto.s02": {
+  "text": "¿Cuántas profesoras hay en el instituto?",
+  "voice": "carmen"
+ },
+ "mi-instituto.s03": {
+  "text": "¿Quién es la profesora de inglés?",
+  "voice": "mateo"
+ },
+ "mi-instituto.s04": {
+  "text": "¿Cuándo es el recreo?",
+  "voice": "lucia"
+ },
+ "mi-instituto.s05": {
+  "text": "Mi instituto es grande y bonito.",
+  "voice": "javier"
+ },
+ "mi-instituto.s06": {
+  "text": "El recreo es a las once.",
+  "voice": "carmen"
+ },
+ "mi-instituto.segundo": {
+  "text": "segundo",
+  "voice": "carmen"
+ },
+ "mi-instituto.tercero": {
+  "text": "tercero",
+  "voice": "javier"
+ },
+ "mi-instituto.la-asignatura": {
+  "text": "la asignatura",
+  "voice": "lucia"
+ },
+ "mi-instituto.las-matematicas": {
+  "text": "las matemáticas",
+  "voice": "javier"
+ },
+ "mi-instituto.el-pasillo": {
+  "text": "el pasillo",
+  "voice": "javier"
+ },
+ "mi-instituto.s07": {
+  "text": "A primera hora tengo matemáticas.",
+  "voice": "mateo"
+ },
+ "mi-instituto.s08": {
+  "text": "Hoy es el primer día de clase.",
+  "voice": "lucia"
+ },
+ "mi-instituto.s09": {
+  "text": "La clase está en el tercer piso.",
+  "voice": "javier"
+ },
+ "mi-instituto.s10": {
+  "text": "Es la segunda puerta a la derecha.",
+  "voice": "mateo"
+ },
+ "mi-instituto.s11": {
+  "text": "Las matemáticas son una asignatura difícil.",
+  "voice": "lucia"
+ },
+ "mi-instituto.s12": {
+  "text": "Hay muchos alumnos en el pasillo.",
+  "voice": "javier"
+ },
+ "mi-instituto.los-deberes": {
+  "text": "los deberes",
+  "voice": "lucia"
+ },
+ "mi-instituto.el-cuaderno": {
+  "text": "el cuaderno",
+  "voice": "carmen"
+ },
+ "mi-instituto.el-estuche": {
+  "text": "el estuche",
+  "voice": "carmen"
+ },
+ "mi-instituto.el-lapiz": {
+  "text": "el lápiz",
+  "voice": "javier"
+ },
+ "mi-instituto.la-pizarra": {
+  "text": "la pizarra",
+  "voice": "lucia"
+ },
+ "mi-instituto.s13": {
+  "text": "Hago los deberes en la cocina.",
+  "voice": "carmen"
+ },
+ "mi-instituto.s14": {
+  "text": "Pongo el estuche en la mesa.",
+  "voice": "mateo"
+ },
+ "mi-instituto.s15": {
+  "text": "¿Qué haces por la tarde?",
+  "voice": "lucia"
+ },
+ "mi-instituto.s16": {
+  "text": "Salgo de casa a las siete y media.",
+  "voice": "javier"
+ },
+ "mi-instituto.s17": {
+  "text": "El lápiz está en el cuaderno.",
+  "voice": "carmen"
+ },
+ "mi-instituto.s18": {
+  "text": "La profesora escribe en la pizarra.",
+  "voice": "mateo"
+ },
+ "mi-instituto.el-libro": {
+  "text": "el libro",
+  "voice": "mateo"
+ },
+ "mi-instituto.la-goma": {
+  "text": "la goma",
+  "voice": "javier"
+ },
+ "mi-instituto.la-regla": {
+  "text": "la regla",
+  "voice": "lucia"
+ },
+ "mi-instituto.el-ejercicio": {
+  "text": "el ejercicio",
+  "voice": "carmen"
+ },
+ "mi-instituto.la-palabra": {
+  "text": "la palabra",
+  "voice": "carmen"
+ },
+ "mi-instituto.s19": {
+  "text": "Necesito otro libro.",
+  "voice": "lucia"
+ },
+ "mi-instituto.s20": {
+  "text": "¿Tienes otra goma?",
+  "voice": "carmen"
+ },
+ "mi-instituto.s21": {
+  "text": "Los otros ejercicios son fáciles.",
+  "voice": "mateo"
+ },
+ "mi-instituto.s22": {
+  "text": "Otra vez, por favor.",
+  "voice": "lucia"
+ },
+ "mi-instituto.s23": {
+  "text": "¿Cómo se escribe la palabra?",
+  "voice": "javier"
+ },
+ "mi-instituto.s24": {
+  "text": "La regla está en mi estuche.",
+  "voice": "carmen"
+ },
+ "mi-instituto.servir": {
+  "text": "servir",
+  "voice": "carmen"
+ },
+ "mi-instituto.la-pregunta": {
+  "text": "la pregunta",
+  "voice": "mateo"
+ },
+ "mi-instituto.la-respuesta": {
+  "text": "la respuesta",
+  "voice": "mateo"
+ },
+ "mi-instituto.el-permiso": {
+  "text": "el permiso",
+  "voice": "carmen"
+ },
+ "mi-instituto.el-diccionario": {
+  "text": "el diccionario",
+  "voice": "mateo"
+ },
+ "mi-instituto.s25": {
+  "text": "Pido permiso para salir.",
+  "voice": "mateo"
+ },
+ "mi-instituto.s26": {
+  "text": "La profesora repite la pregunta.",
+  "voice": "lucia"
+ },
+ "mi-instituto.s27": {
+  "text": "Pedimos otro diccionario.",
+  "voice": "javier"
+ },
+ "mi-instituto.s28": {
+  "text": "¿Para qué sirve la regla?",
+  "voice": "carmen"
+ },
+ "mi-instituto.s29": {
+  "text": "La respuesta es fácil.",
+  "voice": "mateo"
+ },
+ "mi-instituto.s30": {
+  "text": "¿Puedo hacer una pregunta?",
+  "voice": "javier"
+ },
+ "mi-instituto.el-aula": {
+  "text": "el aula",
+  "voice": "lucia"
+ },
+ "mi-instituto.la-tiza": {
+  "text": "la tiza",
+  "voice": "javier"
+ },
+ "mi-instituto.la-arana": {
+  "text": "la araña",
+  "voice": "carmen"
+ },
+ "mi-instituto.la-pata": {
+  "text": "la pata",
+  "voice": "mateo"
+ },
+ "mi-instituto.la-fila": {
+  "text": "la fila",
+  "voice": "javier"
+ },
+ "mi-instituto.el-pupitre": {
+  "text": "el pupitre",
+  "voice": "carmen"
+ },
+ "mi-instituto.negro": {
+  "text": "negro",
+  "voice": "carmen"
+ },
+ "mi-instituto.el-miedo": {
+  "text": "el miedo",
+  "voice": "javier"
+ },
+ "mi-instituto.el-director": {
+  "text": "el director",
+  "voice": "mateo"
+ },
+ "mi-instituto.la-nota": {
+  "text": "la nota",
+  "voice": "mateo"
+ },
+ "mi-instituto.dialog-1": {
+  "text": "¡Hola! Hoy es tu primer día, ¿no?",
+  "voice": "lucia"
+ },
+ "mi-instituto.dialog-2": {
+  "text": "Sí. ¿Dónde está mi clase?",
+  "voice": "mateo"
+ },
+ "mi-instituto.dialog-3": {
+  "text": "En el segundo piso, la tercera puerta a la izquierda.",
+  "voice": "lucia"
+ },
+ "mi-instituto.dialog-4": {
+  "text": "¿Cuántos alumnos hay?",
+  "voice": "mateo"
+ },
+ "mi-instituto.dialog-5": {
+  "text": "Veintiséis. A primera hora tenéis matemáticas.",
+  "voice": "lucia"
+ },
+ "mi-instituto.dialog-6": {
+  "text": "¡Uf! ¿Y qué hago sin libro?",
+  "voice": "mateo"
+ },
+ "mi-instituto.dialog-7": {
+  "text": "Pides uno en la biblioteca. Está al lado de la cafetería.",
+  "voice": "lucia"
+ },
+ "mi-instituto.dialog-8": {
+  "text": "También necesito otro cuaderno.",
+  "voice": "mateo"
+ },
+ "mi-instituto.dialog-9": {
+  "text": "Toma, tengo dos. ¿Qué asignatura te gusta?",
+  "voice": "lucia"
+ },
+ "mi-instituto.dialog-10": {
+  "text": "Me gusta mucho el recreo.",
+  "voice": "mateo"
+ },
+ "mi-instituto.dialog-11": {
+  "text": "¡Muy bien! Pero el recreo es a las once.",
+  "voice": "lucia"
+ },
+ "mi-instituto.story-1": {
+  "text": "Hoy Lucía da clase en el instituto.",
+  "voice": "carmen"
+ },
+ "mi-instituto.story-2": {
+  "text": "Buenos días. ¿Quién tiene los deberes?",
+  "voice": "lucia"
+ },
+ "mi-instituto.story-3": {
+  "text": "Todos los alumnos ponen el cuaderno en la mesa.",
+  "voice": "carmen"
+ },
+ "mi-instituto.story-4": {
+  "text": "Pablo, en la segunda mesa, no tiene cuaderno.",
+  "voice": "carmen"
+ },
+ "mi-instituto.story-5": {
+  "text": "Profe, hay un perro en el pasillo. ¡Come cuadernos!",
+  "voice": "mateo"
+ },
+ "mi-instituto.story-6": {
+  "text": "¡Qué respuesta, Pablo! ¿Y de quién es el perro?",
+  "voice": "lucia"
+ },
+ "mi-instituto.story-7": {
+  "text": "No sé, pero ahora pide otro.",
+  "voice": "mateo"
+ },
+ "mi-instituto.story-8": {
+  "text": "Lucía abre la puerta y ve a Churro, ¡su perro!",
+  "voice": "carmen"
+ },
+ "mi-instituto.listening-1": {
+  "text": "Buenos días a todos los alumnos.",
+  "voice": "carmen"
+ },
+ "mi-instituto.listening-2": {
+  "text": "Hoy la clase de inglés es en el segundo piso.",
+  "voice": "carmen"
+ },
+ "mi-instituto.listening-3": {
+  "text": "El profesor de matemáticas está enfermo.",
+  "voice": "carmen"
+ },
+ "mi-instituto.listening-4": {
+  "text": "Los alumnos de primero salen a las doce.",
+  "voice": "carmen"
+ },
+ "mi-instituto.listening-5": {
+  "text": "En el recreo hay tortilla en la cafetería.",
+  "voice": "carmen"
+ },
+ "mi-instituto.listening-6": {
+  "text": "Tengo aquí un estuche muy grande. ¿De quién es?",
+  "voice": "carmen"
+ },
+ "mi-instituto.listening-7": {
+  "text": "Y mañana, por favor, a las ocho y no a las nueve.",
+  "voice": "carmen"
+ },
+ "mi-instituto.reading-1": {
+  "text": "El aula de Pablo está en el tercer piso.",
+  "voice": "javier"
+ },
+ "mi-instituto.reading-2": {
+  "text": "Hoy el director escribe con tiza: ¿Cuántas patas tiene una araña?",
+  "voice": "javier"
+ },
+ "mi-instituto.reading-3": {
+  "text": "En la primera fila, Pablo no sabe la respuesta.",
+  "voice": "javier"
+ },
+ "mi-instituto.reading-4": {
+  "text": "Pero en su pupitre hay una araña negra.",
+  "voice": "javier"
+ },
+ "mi-instituto.reading-5": {
+  "text": "Pablo tiene mucho miedo, pero cuenta las patas.",
+  "voice": "javier"
+ },
+ "mi-instituto.reading-6": {
+  "text": "¡Ocho! ¡Son ocho!",
+  "voice": "mateo"
+ },
+ "mi-instituto.reading-7": {
+  "text": "El director escribe una nota muy buena: un diez.",
+  "voice": "javier"
+ },
+ "mi-instituto.reading-8": {
+  "text": "Ahora la araña vive en el estuche de Pablo.",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.la-mascota": {
+  "text": "la mascota",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.el-conejo": {
+  "text": "el conejo",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.el-veterinario": {
+  "text": "el veterinario",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.pasear": {
+  "text": "pasear",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.el-parque": {
+  "text": "el parque",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.s01": {
+  "text": "Veo a Lucía en el parque.",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.s02": {
+  "text": "Veo el coche de Javier.",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.s03": {
+  "text": "¿A quién buscas?",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.s04": {
+  "text": "Hoy ayudamos al veterinario.",
+  "voice": "mateo"
+ },
+ "el-fin-de-semana.s05": {
+  "text": "Mi mascota es un conejo blanco.",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.s06": {
+  "text": "Paseo con mi perro por el parque.",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.tampoco": {
+  "text": "tampoco",
+  "voice": "mateo"
+ },
+ "el-fin-de-semana.el-videojuego": {
+  "text": "el videojuego",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.la-pelicula": {
+  "text": "la película",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.el-baloncesto": {
+  "text": "el baloncesto",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.la-serie": {
+  "text": "la serie",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.s07": {
+  "text": "Me gustan las series. ¿Y a ti?",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.s08": {
+  "text": "A mí también me gusta la película.",
+  "voice": "mateo"
+ },
+ "el-fin-de-semana.s09": {
+  "text": "A mí tampoco me gusta el baloncesto.",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.s10": {
+  "text": "A ella le gusta jugar al baloncesto.",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.s11": {
+  "text": "No me gustan los videojuegos.",
+  "voice": "mateo"
+ },
+ "el-fin-de-semana.s12": {
+  "text": "¿Quieres ver una película?",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.escuchar": {
+  "text": "escuchar",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.el-bocadillo": {
+  "text": "el bocadillo",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.la-bebida": {
+  "text": "la bebida",
+  "voice": "mateo"
+ },
+ "el-fin-de-semana.la-tortilla": {
+  "text": "la tortilla",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.el-picnic": {
+  "text": "el picnic",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.s13": {
+  "text": "¡Escuchad, tengo una idea!",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.s14": {
+  "text": "¡Venid a mi casa a las cinco!",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.s15": {
+  "text": "¡Traed las bebidas!",
+  "voice": "mateo"
+ },
+ "el-fin-de-semana.s16": {
+  "text": "¡Haced una tortilla para el picnic!",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.s17": {
+  "text": "Los bocadillos están en mi mochila.",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.s18": {
+  "text": "¿Quién trae la bebida?",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.amable": {
+  "text": "amable",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.despacio": {
+  "text": "despacio",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.exactamente": {
+  "text": "exactamente",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.el-banco": {
+  "text": "el banco",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.patinar": {
+  "text": "patinar",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.s19": {
+  "text": "Los chicos patinan rápidamente.",
+  "voice": "mateo"
+ },
+ "el-fin-de-semana.s20": {
+  "text": "La señora contesta amablemente.",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.s21": {
+  "text": "Hablamos tranquilamente en un banco.",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.s22": {
+  "text": "Son exactamente las cuatro.",
+  "voice": "mateo"
+ },
+ "el-fin-de-semana.s23": {
+  "text": "Habla más despacio, por favor.",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.s24": {
+  "text": "La veterinaria es muy amable.",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.alli": {
+  "text": "allí",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.ahi": {
+  "text": "ahí",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.el-pato": {
+  "text": "el pato",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.el-estanque": {
+  "text": "el estanque",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.el-quiosco": {
+  "text": "el quiosco",
+  "voice": "mateo"
+ },
+ "el-fin-de-semana.s25": {
+  "text": "Estos patos de aquí tienen hambre.",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.s26": {
+  "text": "Aquella chica de allí es mi hermana.",
+  "voice": "mateo"
+ },
+ "el-fin-de-semana.s27": {
+  "text": "¿Ves aquel quiosco?",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.s28": {
+  "text": "Ahí está tu móvil.",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.s29": {
+  "text": "En el estanque hay patos.",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.s30": {
+  "text": "Mis amigos están allí, al lado del banco.",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.el-pez": {
+  "text": "el pez",
+  "voice": "mateo"
+ },
+ "el-fin-de-semana.la-pecera": {
+  "text": "la pecera",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.la-pelota": {
+  "text": "la pelota",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.el-collar": {
+  "text": "el collar",
+  "voice": "mateo"
+ },
+ "el-fin-de-semana.la-cesta": {
+  "text": "la cesta",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.el-susto": {
+  "text": "el susto",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.ladrar": {
+  "text": "ladrar",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.saltar": {
+  "text": "saltar",
+  "voice": "mateo"
+ },
+ "el-fin-de-semana.suave": {
+  "text": "suave",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.alegre": {
+  "text": "alegre",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.dialog-1": {
+  "text": "¿Diga?",
+  "voice": "mateo"
+ },
+ "el-fin-de-semana.dialog-2": {
+  "text": "Hola, soy yo. ¿Qué haces el sábado?",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.dialog-3": {
+  "text": "Voy al Retiro con Lucía. ¿Te gustan los picnics?",
+  "voice": "mateo"
+ },
+ "el-fin-de-semana.dialog-4": {
+  "text": "Sí, a mí me gustan mucho.",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.dialog-5": {
+  "text": "¡Genial! Lucía trae a Churro y también un conejo.",
+  "voice": "mateo"
+ },
+ "el-fin-de-semana.dialog-6": {
+  "text": "¡Quiero ver al conejo!",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.dialog-7": {
+  "text": "Pues ven a la una. Comemos allí, al lado del estanque.",
+  "voice": "mateo"
+ },
+ "el-fin-de-semana.dialog-8": {
+  "text": "¿Hacéis vosotros la tortilla?",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.dialog-9": {
+  "text": "Sí. Tú trae las bebidas, pero camina despacio.",
+  "voice": "mateo"
+ },
+ "el-fin-de-semana.dialog-10": {
+  "text": "Vale. ¿Y quién trae los platos?",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.dialog-11": {
+  "text": "Javier, claro. ¡Él siempre va en taxi!",
+  "voice": "mateo"
+ },
+ "el-fin-de-semana.story-1": {
+  "text": "El sábado, Lucía, Mateo y Javier están en el parque.",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.story-2": {
+  "text": "¡Sentaos! Aquí están los bocadillos y la tortilla.",
+  "voice": "mateo"
+ },
+ "el-fin-de-semana.story-3": {
+  "text": "¡Mirad, allí hay patos! ¿Y dónde está Churro?",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.story-4": {
+  "text": "Todos buscan a Churro en el parque.",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.story-5": {
+  "text": "¡Churro, ven aquí!",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.story-6": {
+  "text": "Después de una hora vuelven al picnic.",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.story-7": {
+  "text": "Churro duerme tranquilamente, y la tortilla ya no está.",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.story-8": {
+  "text": "¡A Churro también le gustan los picnics!",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.listening-1": {
+  "text": "¡Hola! Soy Javier. ¿Quieres quedar mañana?",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.listening-2": {
+  "text": "Tengo cuatro entradas para el cine.",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.listening-3": {
+  "text": "A Lucía le gustan las películas de miedo, a mí no.",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.listening-4": {
+  "text": "Vamos a ver la película de los perros.",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.listening-5": {
+  "text": "Empieza exactamente a las siete y media.",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.listening-6": {
+  "text": "Os espero a las siete en el quiosco, enfrente del cine.",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.listening-7": {
+  "text": "Llama también a Mateo, por favor. ¡Hasta mañana!",
+  "voice": "javier"
+ },
+ "el-fin-de-semana.reading-1": {
+  "text": "La vecina tiene tres mascotas: un perro, una gata y un pez.",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.reading-2": {
+  "text": "La gata es blanca y muy suave.",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.reading-3": {
+  "text": "Duerme tranquilamente en una cesta, al lado de la pecera.",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.reading-4": {
+  "text": "El perro lleva un collar rojo y ladra todo el día.",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.reading-5": {
+  "text": "Es muy alegre y salta a la cama con su pelota.",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.reading-6": {
+  "text": "Hoy la vecina busca al pez. ¡No está en la pecera!",
+  "voice": "lucia"
+ },
+ "el-fin-de-semana.reading-7": {
+  "text": "La gata no tiene hambre… ¡Ay, qué susto!",
+  "voice": "carmen"
+ },
+ "el-fin-de-semana.reading-8": {
+  "text": "Pero el pez nada alegremente en un vaso en el baño.",
+  "voice": "lucia"
+ },
+ "andalucia.el-habitante": {
+  "text": "el habitante",
+  "voice": "mateo"
+ },
+ "andalucia.el-millon": {
+  "text": "el millón",
+  "voice": "carmen"
+ },
+ "andalucia.la-mezquita": {
+  "text": "la mezquita",
+  "voice": "javier"
+ },
+ "andalucia.la-columna": {
+  "text": "la columna",
+  "voice": "carmen"
+ },
+ "andalucia.el-sur": {
+  "text": "el sur",
+  "voice": "javier"
+ },
+ "andalucia.s01": {
+  "text": "Andalucía tiene más de ocho millones de habitantes.",
+  "voice": "javier"
+ },
+ "andalucia.s02": {
+  "text": "En el pueblo viven trescientas personas.",
+  "voice": "carmen"
+ },
+ "andalucia.s03": {
+  "text": "La mezquita tiene más de ochocientas columnas.",
+  "voice": "mateo"
+ },
+ "andalucia.s04": {
+  "text": "El hotel cuesta cien euros.",
+  "voice": "lucia"
+ },
+ "andalucia.s05": {
+  "text": "Sevilla está en el sur de España.",
+  "voice": "javier"
+ },
+ "andalucia.s06": {
+  "text": "El puente tiene quinientos años.",
+  "voice": "carmen"
+ },
+ "andalucia.el-castillo": {
+  "text": "el castillo",
+  "voice": "lucia"
+ },
+ "andalucia.la-reina": {
+  "text": "la reina",
+  "voice": "lucia"
+ },
+ "andalucia.la-cultura": {
+  "text": "la cultura",
+  "voice": "javier"
+ },
+ "andalucia.la-mitad": {
+  "text": "la mitad",
+  "voice": "carmen"
+ },
+ "andalucia.arabe": {
+  "text": "árabe",
+  "voice": "lucia"
+ },
+ "andalucia.s07": {
+  "text": "La historia empieza en el siglo ocho.",
+  "voice": "mateo"
+ },
+ "andalucia.s08": {
+  "text": "El castillo es del siglo quince.",
+  "voice": "lucia"
+ },
+ "andalucia.s09": {
+  "text": "El rey Felipe segundo vivió en un palacio enorme.",
+  "voice": "javier"
+ },
+ "andalucia.s10": {
+  "text": "La mitad de los turistas llega en verano.",
+  "voice": "mateo"
+ },
+ "andalucia.s11": {
+  "text": "Muchas palabras españolas vienen del árabe.",
+  "voice": "lucia"
+ },
+ "andalucia.s12": {
+  "text": "La reina conoció tres culturas.",
+  "voice": "javier"
+ },
+ "andalucia.construir": {
+  "text": "construir",
+  "voice": "lucia"
+ },
+ "andalucia.la-torre": {
+  "text": "la torre",
+  "voice": "javier"
+ },
+ "andalucia.el-palacio": {
+  "text": "el palacio",
+  "voice": "lucia"
+ },
+ "andalucia.fundar": {
+  "text": "fundar",
+  "voice": "javier"
+ },
+ "andalucia.el-patio": {
+  "text": "el patio",
+  "voice": "carmen"
+ },
+ "andalucia.s13": {
+  "text": "La torre se construyó en el siglo doce.",
+  "voice": "carmen"
+ },
+ "andalucia.s14": {
+  "text": "Los palacios se construyeron en el siglo catorce.",
+  "voice": "mateo"
+ },
+ "andalucia.s15": {
+  "text": "La ciudad se fundó hace tres mil años.",
+  "voice": "lucia"
+ },
+ "andalucia.s16": {
+  "text": "Se pusieron muchas flores en el patio.",
+  "voice": "javier"
+ },
+ "andalucia.s17": {
+  "text": "El palacio tiene un patio muy tranquilo.",
+  "voice": "carmen"
+ },
+ "andalucia.s18": {
+  "text": "¿Cuándo se construyó el puente?",
+  "voice": "mateo"
+ },
+ "andalucia.la-sequia": {
+  "text": "la sequía",
+  "voice": "mateo"
+ },
+ "andalucia.el-clima": {
+  "text": "el clima",
+  "voice": "javier"
+ },
+ "andalucia.seco": {
+  "text": "seco",
+  "voice": "javier"
+ },
+ "andalucia.regar": {
+  "text": "regar",
+  "voice": "carmen"
+ },
+ "andalucia.el-norte": {
+  "text": "el norte",
+  "voice": "mateo"
+ },
+ "andalucia.s19": {
+  "text": "Aquí no llueve tanto como en el norte.",
+  "voice": "lucia"
+ },
+ "andalucia.s20": {
+  "text": "No tenemos tanta agua como vosotros.",
+  "voice": "carmen"
+ },
+ "andalucia.s21": {
+  "text": "En el norte hace menos calor que en el sur.",
+  "voice": "mateo"
+ },
+ "andalucia.s22": {
+  "text": "Hoy he dormido mejor que ayer.",
+  "voice": "lucia"
+ },
+ "andalucia.s23": {
+  "text": "El clima del sur es muy seco.",
+  "voice": "javier"
+ },
+ "andalucia.s24": {
+  "text": "Con la sequía no se puede regar el jardín.",
+  "voice": "carmen"
+ },
+ "andalucia.la-ventaja": {
+  "text": "la ventaja",
+  "voice": "carmen"
+ },
+ "andalucia.el-olivo": {
+  "text": "el olivo",
+  "voice": "carmen"
+ },
+ "andalucia.el-campo": {
+  "text": "el campo",
+  "voice": "mateo"
+ },
+ "andalucia.el-turismo": {
+  "text": "el turismo",
+  "voice": "carmen"
+ },
+ "andalucia.interesante": {
+  "text": "interesante",
+  "voice": "javier"
+ },
+ "andalucia.s25": {
+  "text": "Lo bueno es que hace sol.",
+  "voice": "mateo"
+ },
+ "andalucia.s26": {
+  "text": "Lo más interesante es la historia.",
+  "voice": "lucia"
+ },
+ "andalucia.s27": {
+  "text": "¿Qué es lo mejor de Andalucía?",
+  "voice": "javier"
+ },
+ "andalucia.s28": {
+  "text": "En el campo hay muchos olivos.",
+  "voice": "carmen"
+ },
+ "andalucia.s29": {
+  "text": "El turismo tiene ventajas y problemas.",
+  "voice": "mateo"
+ },
+ "andalucia.s30": {
+  "text": "Los olivos necesitan poca agua.",
+  "voice": "javier"
+ },
+ "andalucia.el-musulman": {
+  "text": "el musulmán",
+  "voice": "mateo"
+ },
+ "andalucia.el-judio": {
+  "text": "el judío",
+  "voice": "lucia"
+ },
+ "andalucia.el-cristiano": {
+  "text": "el cristiano",
+  "voice": "javier"
+ },
+ "andalucia.la-religion": {
+  "text": "la religión",
+  "voice": "carmen"
+ },
+ "andalucia.rezar": {
+  "text": "rezar",
+  "voice": "javier"
+ },
+ "andalucia.el-sabio": {
+  "text": "el sabio",
+  "voice": "mateo"
+ },
+ "andalucia.la-guerra": {
+  "text": "la guerra",
+  "voice": "mateo"
+ },
+ "andalucia.entregar": {
+  "text": "entregar",
+  "voice": "javier"
+ },
+ "andalucia.expulsar": {
+  "text": "expulsar",
+  "voice": "mateo"
+ },
+ "andalucia.el-navegante": {
+  "text": "el navegante",
+  "voice": "lucia"
+ },
+ "andalucia.dialog-1": {
+  "text": "¿Sabes cuándo se construyó la mezquita?",
+  "voice": "lucia"
+ },
+ "andalucia.dialog-2": {
+  "text": "Sí, en el siglo ocho.",
+  "voice": "mateo"
+ },
+ "andalucia.dialog-3": {
+  "text": "¡Muy bien! ¿Y cuántas columnas hay?",
+  "voice": "lucia"
+ },
+ "andalucia.dialog-4": {
+  "text": "Más de ochocientas.",
+  "voice": "mateo"
+ },
+ "andalucia.dialog-5": {
+  "text": "Después llegaron los reyes cristianos y se construyó una catedral dentro.",
+  "voice": "lucia"
+ },
+ "andalucia.dialog-6": {
+  "text": "¡Eso es lo más interesante!",
+  "voice": "mateo"
+ },
+ "andalucia.dialog-7": {
+  "text": "Sí. Aquí vivieron musulmanes, judíos y cristianos.",
+  "voice": "lucia"
+ },
+ "andalucia.dialog-8": {
+  "text": "¿Y cuándo se construyó la catedral?",
+  "voice": "mateo"
+ },
+ "andalucia.dialog-9": {
+  "text": "En el siglo dieciséis. ¡Uf, qué calor hace hoy!",
+  "voice": "lucia"
+ },
+ "andalucia.dialog-10": {
+  "text": "Aquí no hace tanto calor como en la calle.",
+  "voice": "mateo"
+ },
+ "andalucia.dialog-11": {
+  "text": "Pues yo no salgo hasta la noche.",
+  "voice": "lucia"
+ },
+ "andalucia.story-1": {
+  "text": "En Sevilla no ha llovido desde marzo.",
+  "voice": "carmen"
+ },
+ "andalucia.story-2": {
+  "text": "El alcalde ha dicho que hay que ahorrar agua.",
+  "voice": "carmen"
+ },
+ "andalucia.story-3": {
+  "text": "Lo peor es que mis flores tienen sed.",
+  "voice": "carmen"
+ },
+ "andalucia.story-4": {
+  "text": "Desde el lunes, Carmen se ducha con un cubo al lado.",
+  "voice": "carmen"
+ },
+ "andalucia.story-5": {
+  "text": "Con esa agua riega después las plantas del patio.",
+  "voice": "carmen"
+ },
+ "andalucia.story-6": {
+  "text": "¡Abuela, tus flores están mejor que las del alcalde!",
+  "voice": "lucia"
+ },
+ "andalucia.story-7": {
+  "text": "El domingo el alcalde visitó el patio y preguntó por el secreto.",
+  "voice": "carmen"
+ },
+ "andalucia.story-8": {
+  "text": "El secreto es mi ducha, pero usted no puede usarla.",
+  "voice": "carmen"
+ },
+ "andalucia.listening-1": {
+  "text": "Buenos días. Hoy hace mucho calor en el sur.",
+  "voice": "lucia"
+ },
+ "andalucia.listening-2": {
+  "text": "En Córdoba se esperan cuarenta y un grados.",
+  "voice": "lucia"
+ },
+ "andalucia.listening-3": {
+  "text": "En Andalucía no llueve desde hace cien días.",
+  "voice": "lucia"
+ },
+ "andalucia.listening-4": {
+  "text": "Pero en el norte llueve esta semana todos los días.",
+  "voice": "lucia"
+ },
+ "andalucia.listening-5": {
+  "text": "En Bilbao hay niebla y solo dieciocho grados.",
+  "voice": "lucia"
+ },
+ "andalucia.listening-6": {
+  "text": "Lo bueno es que allí el campo está muy verde.",
+  "voice": "lucia"
+ },
+ "andalucia.listening-7": {
+  "text": "Y un consejo para el sur: ¡bebed mucha agua!",
+  "voice": "lucia"
+ },
+ "andalucia.reading-1": {
+  "text": "Durante siglos vivieron en España musulmanes, judíos y cristianos.",
+  "voice": "javier"
+ },
+ "andalucia.reading-2": {
+  "text": "Cada religión tuvo sus lugares para rezar.",
+  "voice": "javier"
+ },
+ "andalucia.reading-3": {
+  "text": "Sabios de las tres culturas trabajaron juntos, por ejemplo en Toledo.",
+  "voice": "javier"
+ },
+ "andalucia.reading-4": {
+  "text": "Pero también hubo muchas guerras entre los reyes.",
+  "voice": "javier"
+ },
+ "andalucia.reading-5": {
+  "text": "En mil cuatrocientos noventa y dos, el último rey musulmán entregó Granada.",
+  "voice": "javier"
+ },
+ "andalucia.reading-6": {
+  "text": "Ese mismo año, los Reyes Católicos expulsaron a los judíos.",
+  "voice": "javier"
+ },
+ "andalucia.reading-7": {
+  "text": "Miles de familias perdieron su casa y su país.",
+  "voice": "javier"
+ },
+ "andalucia.reading-8": {
+  "text": "Y en octubre, el navegante Cristóbal Colón llegó a América.",
+  "voice": "javier"
+ },
+ "andalucia.tell-1": {
+  "text": "En Sevilla no llueve tanto como en el norte.",
+  "voice": "lucia"
+ },
+ "andalucia.tell-2": {
+  "text": "Nuestra torre más famosa se construyó en el siglo doce.",
+  "voice": "lucia"
+ },
+ "andalucia.tell-3": {
+  "text": "Lo mejor de mi ciudad son los patios con flores.",
+  "voice": "lucia"
+ },
+ "el-intercambio.el-intercambio": {
+  "text": "el intercambio",
+  "voice": "javier"
+ },
+ "el-intercambio.el-balonmano": {
+  "text": "el balonmano",
+  "voice": "javier"
+ },
+ "el-intercambio.entrenar": {
+  "text": "entrenar",
+  "voice": "mateo"
+ },
+ "el-intercambio.el-equipo": {
+  "text": "el equipo",
+  "voice": "mateo"
+ },
+ "el-intercambio.entender": {
+  "text": "entender",
+  "voice": "mateo"
+ },
+ "el-intercambio.s01": {
+  "text": "Llevo tres años jugando al balonmano.",
+  "voice": "carmen"
+ },
+ "el-intercambio.s02": {
+  "text": "¿Sigues entrenando con el equipo?",
+  "voice": "mateo"
+ },
+ "el-intercambio.s03": {
+  "text": "Poco a poco voy entendiendo más.",
+  "voice": "lucia"
+ },
+ "el-intercambio.s04": {
+  "text": "Sigue lloviendo en Bilbao.",
+  "voice": "javier"
+ },
+ "el-intercambio.s05": {
+  "text": "El intercambio dura dos semanas.",
+  "voice": "carmen"
+ },
+ "el-intercambio.s06": {
+  "text": "Nuestro equipo entrena los jueves.",
+  "voice": "mateo"
+ },
+ "el-intercambio.la-familia-de-acogida": {
+  "text": "la familia de acogida",
+  "voice": "carmen"
+ },
+ "el-intercambio.el-beso": {
+  "text": "el beso",
+  "voice": "mateo"
+ },
+ "el-intercambio.nervioso": {
+  "text": "nervioso",
+  "voice": "mateo"
+ },
+ "el-intercambio.la-bienvenida": {
+  "text": "la bienvenida",
+  "voice": "javier"
+ },
+ "el-intercambio.abrazar": {
+  "text": "abrazar",
+  "voice": "javier"
+ },
+ "el-intercambio.s07": {
+  "text": "Al llegar a Bilbao, estaba nervioso.",
+  "voice": "lucia"
+ },
+ "el-intercambio.s08": {
+  "text": "Entró sin saludar.",
+  "voice": "javier"
+ },
+ "el-intercambio.s09": {
+  "text": "No puedes salir sin desayunar.",
+  "voice": "carmen"
+ },
+ "el-intercambio.s10": {
+  "text": "Al despedirme, abracé a toda la familia.",
+  "voice": "lucia"
+ },
+ "el-intercambio.s11": {
+  "text": "Mi familia de acogida vive cerca del mar.",
+  "voice": "javier"
+ },
+ "el-intercambio.s12": {
+  "text": "En España muchos se saludan con dos besos.",
+  "voice": "carmen"
+ },
+ "el-intercambio.contestar": {
+  "text": "contestar",
+  "voice": "mateo"
+ },
+ "el-intercambio.significar": {
+  "text": "significar",
+  "voice": "mateo"
+ },
+ "el-intercambio.traducir": {
+  "text": "traducir",
+  "voice": "carmen"
+ },
+ "el-intercambio.el-acento": {
+  "text": "el acento",
+  "voice": "carmen"
+ },
+ "el-intercambio.la-frase": {
+  "text": "la frase",
+  "voice": "javier"
+ },
+ "el-intercambio.s13": {
+  "text": "Iker dice que tiene hambre.",
+  "voice": "mateo"
+ },
+ "el-intercambio.s14": {
+  "text": "Su madre pregunta si quieres pescado.",
+  "voice": "lucia"
+ },
+ "el-intercambio.s15": {
+  "text": "El profesor pregunta dónde está Lena.",
+  "voice": "javier"
+ },
+ "el-intercambio.s16": {
+  "text": "Dice que no entiende mi acento.",
+  "voice": "carmen"
+ },
+ "el-intercambio.s17": {
+  "text": "¿Qué significa esa palabra?",
+  "voice": "mateo"
+ },
+ "el-intercambio.s18": {
+  "text": "¿Me puedes traducir la frase?",
+  "voice": "lucia"
+ },
+ "el-intercambio.el-partido": {
+  "text": "el partido",
+  "voice": "javier"
+ },
+ "el-intercambio.el-gol": {
+  "text": "el gol",
+  "voice": "lucia"
+ },
+ "el-intercambio.el-estadio": {
+  "text": "el estadio",
+  "voice": "mateo"
+ },
+ "el-intercambio.la-camiseta": {
+  "text": "la camiseta",
+  "voice": "mateo"
+ },
+ "el-intercambio.el-jugador": {
+  "text": "el jugador",
+  "voice": "carmen"
+ },
+ "el-intercambio.s19": {
+  "text": "La familia con la que vivo es muy simpática.",
+  "voice": "javier"
+ },
+ "el-intercambio.s20": {
+  "text": "El equipo en el que juega Iker ha ganado.",
+  "voice": "mateo"
+ },
+ "el-intercambio.s21": {
+  "text": "Los amigos con los que entreno son de Bilbao.",
+  "voice": "lucia"
+ },
+ "el-intercambio.s22": {
+  "text": "Ese es el partido del que te hablé.",
+  "voice": "javier"
+ },
+ "el-intercambio.s23": {
+  "text": "Hemos ganado por dos goles.",
+  "voice": "carmen"
+ },
+ "el-intercambio.s24": {
+  "text": "El jugador lleva una camiseta roja.",
+  "voice": "mateo"
+ },
+ "el-intercambio.herido": {
+  "text": "herido",
+  "voice": "javier"
+ },
+ "el-intercambio.la-pierna": {
+  "text": "la pierna",
+  "voice": "mateo"
+ },
+ "el-intercambio.el-entrenador": {
+  "text": "el entrenador",
+  "voice": "carmen"
+ },
+ "el-intercambio.el-resultado": {
+  "text": "el resultado",
+  "voice": "mateo"
+ },
+ "el-intercambio.prohibido": {
+  "text": "prohibido",
+  "voice": "carmen"
+ },
+ "el-intercambio.s25": {
+  "text": "La ventana está abierta.",
+  "voice": "lucia"
+ },
+ "el-intercambio.s26": {
+  "text": "He abierto la ventana.",
+  "voice": "javier"
+ },
+ "el-intercambio.s27": {
+  "text": "Dos jugadores están heridos.",
+  "voice": "carmen"
+ },
+ "el-intercambio.s28": {
+  "text": "Los deberes ya están hechos.",
+  "voice": "mateo"
+ },
+ "el-intercambio.s29": {
+  "text": "El entrenador está contento con el resultado.",
+  "voice": "lucia"
+ },
+ "el-intercambio.s30": {
+  "text": "Está prohibido comer aquí.",
+  "voice": "carmen"
+ },
+ "el-intercambio.el-cartel": {
+  "text": "el cartel",
+  "voice": "mateo"
+ },
+ "el-intercambio.bilingue": {
+  "text": "bilingüe",
+  "voice": "mateo"
+ },
+ "el-intercambio.la-lengua": {
+  "text": "la lengua",
+  "voice": "lucia"
+ },
+ "el-intercambio.oficial": {
+  "text": "oficial",
+  "voice": "javier"
+ },
+ "el-intercambio.el-euskera": {
+  "text": "el euskera",
+  "voice": "lucia"
+ },
+ "el-intercambio.el-catalan": {
+  "text": "el catalán",
+  "voice": "carmen"
+ },
+ "el-intercambio.el-gallego": {
+  "text": "el gallego",
+  "voice": "mateo"
+ },
+ "el-intercambio.el-origen": {
+  "text": "el origen",
+  "voice": "carmen"
+ },
+ "el-intercambio.el-saludo": {
+  "text": "el saludo",
+  "voice": "carmen"
+ },
+ "el-intercambio.confundirse": {
+  "text": "confundirse",
+  "voice": "lucia"
+ },
+ "el-intercambio.dialog-1": {
+  "text": "¿Qué tal en Bilbao? ¿Sigues teniendo hambre?",
+  "voice": "javier"
+ },
+ "el-intercambio.dialog-2": {
+  "text": "No, gracias. Al llegar comí dos bocadillos.",
+  "voice": "lucia"
+ },
+ "el-intercambio.dialog-3": {
+  "text": "¿Cuánto tiempo llevas aprendiendo español?",
+  "voice": "javier"
+ },
+ "el-intercambio.dialog-4": {
+  "text": "Llevo tres años aprendiendo.",
+  "voice": "lucia"
+ },
+ "el-intercambio.dialog-5": {
+  "text": "¡Muy bien! Mi sobrino pregunta si juegas al balonmano.",
+  "voice": "javier"
+ },
+ "el-intercambio.dialog-6": {
+  "text": "Sí, el equipo en el que juego es muy bueno.",
+  "voice": "lucia"
+ },
+ "el-intercambio.dialog-7": {
+  "text": "Mañana tenemos partido. Dos chicos están heridos.",
+  "voice": "javier"
+ },
+ "el-intercambio.dialog-8": {
+  "text": "Vale, pero mis zapatos están rotos.",
+  "voice": "lucia"
+ },
+ "el-intercambio.dialog-9": {
+  "text": "No pasa nada. Te presto los míos.",
+  "voice": "javier"
+ },
+ "el-intercambio.dialog-10": {
+  "text": "¡Gracias! ¿Puedo probarlos antes de jugar?",
+  "voice": "lucia"
+ },
+ "el-intercambio.dialog-11": {
+  "text": "Claro. Son del cuarenta y siete, ¡como dos barcos!",
+  "voice": "javier"
+ },
+ "el-intercambio.story-1": {
+  "text": "Lena, una alumna alemana, lleva una hora esperando en la estación.",
+  "voice": "carmen"
+ },
+ "el-intercambio.story-2": {
+  "text": "Su madre le ha dicho que en España se dan dos besos.",
+  "voice": "carmen"
+ },
+ "el-intercambio.story-3": {
+  "text": "Al ver a una señora con un cartel, corre y la besa.",
+  "voice": "carmen"
+ },
+ "el-intercambio.story-4": {
+  "text": "¡Qué simpática! Pero yo no te conozco.",
+  "voice": "carmen"
+ },
+ "el-intercambio.story-5": {
+  "text": "Perdón. ¿No es usted la madre de Iker?",
+  "voice": "lucia"
+ },
+ "el-intercambio.story-6": {
+  "text": "No, cariño. En mi cartel pone: Se vende piso.",
+  "voice": "carmen"
+ },
+ "el-intercambio.story-7": {
+  "text": "Detrás de ella, un chico sigue buscando a Lena.",
+  "voice": "carmen"
+ },
+ "el-intercambio.story-8": {
+  "text": "Hola, soy Iker. ¿Para mí no hay besos?",
+  "voice": "mateo"
+ },
+ "el-intercambio.listening-1": {
+  "text": "¡Buenas tardes desde el polideportivo de Bilbao!",
+  "voice": "javier"
+ },
+ "el-intercambio.listening-2": {
+  "text": "Faltan cinco minutos y el partido sigue empatado.",
+  "voice": "javier"
+ },
+ "el-intercambio.listening-3": {
+  "text": "La número siete entra en la pista y tira.",
+  "voice": "javier"
+ },
+ "el-intercambio.listening-4": {
+  "text": "¡Gol! ¡Gol de Lena, la alumna alemana!",
+  "voice": "javier"
+ },
+ "el-intercambio.listening-5": {
+  "text": "El público está encantado y sigue cantando.",
+  "voice": "javier"
+ },
+ "el-intercambio.listening-6": {
+  "text": "El entrenador dice que lleva años soñando con este día.",
+  "voice": "javier"
+ },
+ "el-intercambio.listening-7": {
+  "text": "El partido ha terminado: veintitrés a veintidós para Bilbao.",
+  "voice": "javier"
+ },
+ "el-intercambio.reading-1": {
+  "text": "Lena ve que casi todos los carteles de Bilbao son bilingües.",
+  "voice": "carmen"
+ },
+ "el-intercambio.reading-2": {
+  "text": "Aquí hay dos lenguas oficiales: el español y el euskera.",
+  "voice": "carmen"
+ },
+ "el-intercambio.reading-3": {
+  "text": "En Cataluña se habla también catalán, y en Galicia, gallego.",
+  "voice": "carmen"
+ },
+ "el-intercambio.reading-4": {
+  "text": "Nadie conoce el origen del euskera.",
+  "voice": "carmen"
+ },
+ "el-intercambio.reading-5": {
+  "text": "Iker le enseña un saludo muy corto: agur.",
+  "voice": "carmen"
+ },
+ "el-intercambio.reading-6": {
+  "text": "Al entrar en las tiendas, Lena dice siempre agur.",
+  "voice": "carmen"
+ },
+ "el-intercambio.reading-7": {
+  "text": "La gente la mira con sorpresa, y ella no entiende por qué.",
+  "voice": "carmen"
+ },
+ "el-intercambio.reading-8": {
+  "text": "Se ha confundido, porque agur significa adiós.",
+  "voice": "carmen"
+ },
+ "el-intercambio.tell-1": {
+  "text": "Llevo cuatro años jugando al baloncesto.",
+  "voice": "mateo"
+ },
+ "el-intercambio.tell-2": {
+  "text": "Los amigos con los que entreno viven en mi calle.",
+  "voice": "mateo"
+ },
+ "el-intercambio.tell-3": {
+  "text": "Mi entrenador dice que juego bien, pero que corro poco.",
+  "voice": "mateo"
+ },
+ "mi-futuro.la-profesion": {
+  "text": "la profesión",
+  "voice": "carmen"
+ },
+ "mi-futuro.la-carrera": {
+  "text": "la carrera",
+  "voice": "mateo"
+ },
+ "mi-futuro.el-abogado": {
+  "text": "el abogado",
+  "voice": "carmen"
+ },
+ "mi-futuro.la-ingeniera": {
+  "text": "la ingeniera",
+  "voice": "mateo"
+ },
+ "mi-futuro.orgulloso": {
+  "text": "orgulloso",
+  "voice": "javier"
+ },
+ "mi-futuro.s01": {
+  "text": "Me gustaría que vinieras conmigo.",
+  "voice": "mateo"
+ },
+ "mi-futuro.s02": {
+  "text": "Mis padres querían que estudiara una carrera.",
+  "voice": "lucia"
+ },
+ "mi-futuro.s03": {
+  "text": "Me gustaría que tuvieras más tiempo.",
+  "voice": "javier"
+ },
+ "mi-futuro.s04": {
+  "text": "Mi abuela quería que fuera abogado.",
+  "voice": "carmen"
+ },
+ "mi-futuro.s05": {
+  "text": "La ingeniera está orgullosa de su trabajo.",
+  "voice": "mateo"
+ },
+ "mi-futuro.s06": {
+  "text": "¿Qué profesión te interesa?",
+  "voice": "lucia"
+ },
+ "mi-futuro.el-extranjero": {
+  "text": "el extranjero",
+  "voice": "mateo"
+ },
+ "mi-futuro.la-beca": {
+  "text": "la beca",
+  "voice": "lucia"
+ },
+ "mi-futuro.solicitar": {
+  "text": "solicitar",
+  "voice": "javier"
+ },
+ "mi-futuro.el-piloto": {
+  "text": "el piloto",
+  "voice": "lucia"
+ },
+ "mi-futuro.rechazar": {
+  "text": "rechazar",
+  "voice": "mateo"
+ },
+ "mi-futuro.s07": {
+  "text": "Si tuviera una beca, estudiaría en el extranjero.",
+  "voice": "javier"
+ },
+ "mi-futuro.s08": {
+  "text": "Si fuera piloto, volaría a Colombia.",
+  "voice": "carmen"
+ },
+ "mi-futuro.s09": {
+  "text": "¿Qué harías si ganaras mucho dinero?",
+  "voice": "mateo"
+ },
+ "mi-futuro.s10": {
+  "text": "Si pudiera, trabajaría en el extranjero.",
+  "voice": "javier"
+ },
+ "mi-futuro.s11": {
+  "text": "He solicitado una beca.",
+  "voice": "carmen"
+ },
+ "mi-futuro.s12": {
+  "text": "El jefe ha rechazado mi idea.",
+  "voice": "mateo"
+ },
+ "mi-futuro.el-becario": {
+  "text": "el becario",
+  "voice": "carmen"
+ },
+ "mi-futuro.comportarse": {
+  "text": "comportarse",
+  "voice": "lucia"
+ },
+ "mi-futuro.el-experto": {
+  "text": "el experto",
+  "voice": "lucia"
+ },
+ "mi-futuro.la-responsabilidad": {
+  "text": "la responsabilidad",
+  "voice": "mateo"
+ },
+ "mi-futuro.tratar": {
+  "text": "tratar",
+  "voice": "mateo"
+ },
+ "mi-futuro.s13": {
+  "text": "Habla como si fuera el jefe.",
+  "voice": "lucia"
+ },
+ "mi-futuro.s14": {
+  "text": "Me tratan como si tuviera diez años.",
+  "voice": "javier"
+ },
+ "mi-futuro.s15": {
+  "text": "El becario trabaja como si lo supiera todo.",
+  "voice": "carmen"
+ },
+ "mi-futuro.s16": {
+  "text": "Se comporta como si no pasara nada.",
+  "voice": "mateo"
+ },
+ "mi-futuro.s17": {
+  "text": "Tengo mucha responsabilidad en la empresa.",
+  "voice": "lucia"
+ },
+ "mi-futuro.s18": {
+  "text": "Necesitamos la opinión de un experto.",
+  "voice": "javier"
+ },
+ "mi-futuro.estimado": {
+  "text": "estimado",
+  "voice": "mateo"
+ },
+ "mi-futuro.atentamente": {
+  "text": "atentamente",
+  "voice": "javier"
+ },
+ "mi-futuro.la-solicitud": {
+  "text": "la solicitud",
+  "voice": "javier"
+ },
+ "mi-futuro.adjuntar": {
+  "text": "adjuntar",
+  "voice": "carmen"
+ },
+ "mi-futuro.la-experiencia": {
+  "text": "la experiencia",
+  "voice": "lucia"
+ },
+ "mi-futuro.s19": {
+  "text": "Estimada señora García, le envío mi solicitud.",
+  "voice": "carmen"
+ },
+ "mi-futuro.s20": {
+  "text": "Señora García, me interesa mucho su empresa.",
+  "voice": "lucia"
+ },
+ "mi-futuro.s21": {
+  "text": "Les agradecería que me informaran pronto.",
+  "voice": "javier"
+ },
+ "mi-futuro.s22": {
+  "text": "¿Podrían ustedes llamarme por la tarde?",
+  "voice": "carmen"
+ },
+ "mi-futuro.s23": {
+  "text": "Adjunto mi currículum.",
+  "voice": "mateo"
+ },
+ "mi-futuro.s24": {
+  "text": "Tengo experiencia con niños.",
+  "voice": "lucia"
+ },
+ "mi-futuro.el-candidato": {
+  "text": "el candidato",
+  "voice": "lucia"
+ },
+ "mi-futuro.la-entrevista": {
+  "text": "la entrevista",
+  "voice": "carmen"
+ },
+ "mi-futuro.contratar": {
+  "text": "contratar",
+  "voice": "mateo"
+ },
+ "mi-futuro.el-titulo": {
+  "text": "el título",
+  "voice": "carmen"
+ },
+ "mi-futuro.la-recepcion": {
+  "text": "la recepción",
+  "voice": "javier"
+ },
+ "mi-futuro.s25": {
+  "text": "La candidata estará en la recepción.",
+  "voice": "javier"
+ },
+ "mi-futuro.s26": {
+  "text": "¿Qué hora será?",
+  "voice": "carmen"
+ },
+ "mi-futuro.s27": {
+  "text": "Tendrá unos veinte años.",
+  "voice": "mateo"
+ },
+ "mi-futuro.s28": {
+  "text": "La entrevista es el martes.",
+  "voice": "lucia"
+ },
+ "mi-futuro.s29": {
+  "text": "Van a contratar a dos personas.",
+  "voice": "javier"
+ },
+ "mi-futuro.s30": {
+  "text": "Todavía no tengo ningún título.",
+  "voice": "mateo"
+ },
+ "mi-futuro.el-sobre": {
+  "text": "el sobre",
+  "voice": "lucia"
+ },
+ "mi-futuro.enterrar": {
+  "text": "enterrar",
+  "voice": "lucia"
+ },
+ "mi-futuro.el-bombero": {
+  "text": "el bombero",
+  "voice": "mateo"
+ },
+ "mi-futuro.el-arquitecto": {
+  "text": "el arquitecto",
+  "voice": "carmen"
+ },
+ "mi-futuro.valiente": {
+  "text": "valiente",
+  "voice": "mateo"
+ },
+ "mi-futuro.lograr": {
+  "text": "lograr",
+  "voice": "lucia"
+ },
+ "mi-futuro.la-universidad": {
+  "text": "la universidad",
+  "voice": "mateo"
+ },
+ "mi-futuro.el-incendio": {
+  "text": "el incendio",
+  "voice": "lucia"
+ },
+ "mi-futuro.el-entusiasmo": {
+  "text": "el entusiasmo",
+  "voice": "javier"
+ },
+ "mi-futuro.la-firma": {
+  "text": "la firma",
+  "voice": "lucia"
+ },
+ "mi-futuro.dialog-1": {
+  "text": "Buenos días. ¿Por qué le interesa nuestro restaurante?",
+  "voice": "mateo"
+ },
+ "mi-futuro.dialog-2": {
+  "text": "Si pudiera elegir, trabajaría siempre en una cocina.",
+  "voice": "lucia"
+ },
+ "mi-futuro.dialog-3": {
+  "text": "¿Tiene experiencia?",
+  "voice": "mateo"
+ },
+ "mi-futuro.dialog-4": {
+  "text": "Sí, cocino en casa como si fuera un restaurante.",
+  "voice": "lucia"
+ },
+ "mi-futuro.dialog-5": {
+  "text": "Muy bien. ¿Habla idiomas?",
+  "voice": "mateo"
+ },
+ "mi-futuro.dialog-6": {
+  "text": "Alemán, inglés y español. Le envié mi currículum.",
+  "voice": "lucia"
+ },
+ "mi-futuro.dialog-7": {
+  "text": "Ah, sí. Estará en la cocina, debajo de la harina.",
+  "voice": "mateo"
+ },
+ "mi-futuro.dialog-8": {
+  "text": "Me gustaría que me enseñara la cocina.",
+  "voice": "lucia"
+ },
+ "mi-futuro.dialog-9": {
+  "text": "Claro. Pero dígame: ¿cuál es su mejor cualidad?",
+  "voice": "mateo"
+ },
+ "mi-futuro.dialog-10": {
+  "text": "Pruebo todos los platos sin quejarme.",
+  "voice": "lucia"
+ },
+ "mi-futuro.dialog-11": {
+  "text": "¡Perfecto! Empieza usted mañana a las ocho.",
+  "voice": "mateo"
+ },
+ "mi-futuro.story-1": {
+  "text": "Javier quiere cambiar de trabajo y escribe su currículum.",
+  "voice": "carmen"
+ },
+ "mi-futuro.story-2": {
+  "text": "Pondré que hablo cinco idiomas. Nadie se dará cuenta.",
+  "voice": "javier"
+ },
+ "mi-futuro.story-3": {
+  "text": "Si yo fuera tú, diría la verdad.",
+  "voice": "lucia"
+ },
+ "mi-futuro.story-4": {
+  "text": "Pero Javier se comporta como si fuera un experto.",
+  "voice": "carmen"
+ },
+ "mi-futuro.story-5": {
+  "text": "En la entrevista, la jefa lo saluda en japonés.",
+  "voice": "carmen"
+ },
+ "mi-futuro.story-6": {
+  "text": "Eh… sushi, karaoke… ¡adiós!",
+  "voice": "javier"
+ },
+ "mi-futuro.story-7": {
+  "text": "¡Qué pena! Necesitábamos un taxista, no un traductor.",
+  "voice": "carmen"
+ },
+ "mi-futuro.story-8": {
+  "text": "Desde entonces, su currículum es muy corto y muy sincero.",
+  "voice": "carmen"
+ },
+ "mi-futuro.listening-1": {
+  "text": "¡Hola! Estoy pensando en irme un año a Alemania.",
+  "voice": "lucia"
+ },
+ "mi-futuro.listening-2": {
+  "text": "Trabajaría como au pair con una familia de Leipzig.",
+  "voice": "lucia"
+ },
+ "mi-futuro.listening-3": {
+  "text": "Cuidaría a dos niños y aprendería alemán.",
+  "voice": "lucia"
+ },
+ "mi-futuro.listening-4": {
+  "text": "Lo malo es que allí hará mucho frío en invierno.",
+  "voice": "lucia"
+ },
+ "mi-futuro.listening-5": {
+  "text": "A mi abuela le gustaría que me quedara en Sevilla.",
+  "voice": "lucia"
+ },
+ "mi-futuro.listening-6": {
+  "text": "Pero dice que, si ella fuera joven, también se iría.",
+  "voice": "lucia"
+ },
+ "mi-futuro.listening-7": {
+  "text": "Mañana tengo la entrevista por vídeo. ¡Deséame suerte!",
+  "voice": "lucia"
+ },
+ "mi-futuro.reading-1": {
+  "text": "Hace veinte años, Mateo enterró un sobre en el jardín de la escuela.",
+  "voice": "mateo"
+ },
+ "mi-futuro.reading-2": {
+  "text": "Dentro había una carta para el Mateo del futuro.",
+  "voice": "mateo"
+ },
+ "mi-futuro.reading-3": {
+  "text": "Me gustaría que fueras bombero o arquitecto.",
+  "voice": "mateo"
+ },
+ "mi-futuro.reading-4": {
+  "text": "Tienes que ser valiente, como si fueras un tigre.",
+  "voice": "mateo"
+ },
+ "mi-futuro.reading-5": {
+  "text": "Y si logras tus sueños, cómprame un helado.",
+  "voice": "mateo"
+ },
+ "mi-futuro.reading-6": {
+  "text": "Mateo no fue a la universidad ni apagó ningún incendio.",
+  "voice": "mateo"
+ },
+ "mi-futuro.reading-7": {
+  "text": "Pero cocina con entusiasmo y es feliz.",
+  "voice": "mateo"
+ },
+ "mi-futuro.reading-8": {
+  "text": "Al ver su propia firma, salió y compró dos helados.",
+  "voice": "mateo"
+ },
+ "mi-futuro.tell-1": {
+  "text": "Me interesa ser periodista porque me gusta escribir.",
+  "voice": "lucia"
+ },
+ "mi-futuro.tell-2": {
+  "text": "Si pudiera, trabajaría un año en el extranjero.",
+  "voice": "lucia"
+ },
+ "mi-futuro.tell-3": {
+  "text": "A mi padre le gustaría que fuera abogada.",
+  "voice": "lucia"
+ },
+ "las-redes.la-red-social": {
+  "text": "la red social",
+  "voice": "carmen"
+ },
+ "las-redes.la-pantalla": {
+  "text": "la pantalla",
+  "voice": "lucia"
+ },
+ "las-redes.publicar": {
+  "text": "publicar",
+  "voice": "javier"
+ },
+ "las-redes.la-contrasena": {
+  "text": "la contraseña",
+  "voice": "mateo"
+ },
+ "las-redes.el-seguidor": {
+  "text": "el seguidor",
+  "voice": "javier"
+ },
+ "las-redes.s01": {
+  "text": "Aunque tiene muchos seguidores, no es famosa.",
+  "voice": "javier"
+ },
+ "las-redes.s02": {
+  "text": "Aunque me lo pidas, no te daré la contraseña.",
+  "voice": "carmen"
+ },
+ "las-redes.s03": {
+  "text": "Aunque sea tarde, te llamaré.",
+  "voice": "mateo"
+ },
+ "las-redes.s04": {
+  "text": "No publicaré la foto aunque te guste.",
+  "voice": "lucia"
+ },
+ "las-redes.s05": {
+  "text": "Pasamos demasiado tiempo delante de la pantalla.",
+  "voice": "javier"
+ },
+ "las-redes.s06": {
+  "text": "¿Qué red social usas más?",
+  "voice": "carmen"
+ },
+ "las-redes.el-anuncio": {
+  "text": "el anuncio",
+  "voice": "lucia"
+ },
+ "las-redes.divertido": {
+  "text": "divertido",
+  "voice": "mateo"
+ },
+ "las-redes.ridiculo": {
+  "text": "ridículo",
+  "voice": "lucia"
+ },
+ "las-redes.el-comentario": {
+  "text": "el comentario",
+  "voice": "lucia"
+ },
+ "las-redes.convencer": {
+  "text": "convencer",
+  "voice": "lucia"
+ },
+ "las-redes.s07": {
+  "text": "El anuncio es tan divertido que lo he visto dos veces.",
+  "voice": "mateo"
+ },
+ "las-redes.s08": {
+  "text": "Recibo tantos mensajes que no puedo leerlos.",
+  "voice": "lucia"
+ },
+ "las-redes.s09": {
+  "text": "Habla tanto que nadie lo escucha.",
+  "voice": "javier"
+ },
+ "las-redes.s10": {
+  "text": "Estaba tan cansada que apagó el móvil.",
+  "voice": "mateo"
+ },
+ "las-redes.s11": {
+  "text": "El comentario me parece ridículo.",
+  "voice": "lucia"
+ },
+ "las-redes.s12": {
+  "text": "No me has convencido.",
+  "voice": "javier"
+ },
+ "las-redes.el-articulo": {
+  "text": "el artículo",
+  "voice": "carmen"
+ },
+ "las-redes.la-campana": {
+  "text": "la campaña",
+  "voice": "carmen"
+ },
+ "las-redes.la-marca": {
+  "text": "la marca",
+  "voice": "mateo"
+ },
+ "las-redes.difundir": {
+  "text": "difundir",
+  "voice": "carmen"
+ },
+ "las-redes.el-autor": {
+  "text": "el autor",
+  "voice": "lucia"
+ },
+ "las-redes.s13": {
+  "text": "El artículo fue escrito por una alumna.",
+  "voice": "carmen"
+ },
+ "las-redes.s14": {
+  "text": "Las fotos fueron publicadas ayer.",
+  "voice": "mateo"
+ },
+ "las-redes.s15": {
+  "text": "El vídeo fue visto por miles de jóvenes.",
+  "voice": "lucia"
+ },
+ "las-redes.s16": {
+  "text": "La noticia fue difundida por la radio.",
+  "voice": "javier"
+ },
+ "las-redes.s17": {
+  "text": "El autor no quiere dar su nombre.",
+  "voice": "carmen"
+ },
+ "las-redes.s18": {
+  "text": "La campaña de la marca fue un éxito.",
+  "voice": "mateo"
+ },
+ "las-redes.el-rumor": {
+  "text": "el rumor",
+  "voice": "carmen"
+ },
+ "las-redes.la-fuente": {
+  "text": "la fuente",
+  "voice": "carmen"
+ },
+ "las-redes.el-testigo": {
+  "text": "el testigo",
+  "voice": "lucia"
+ },
+ "las-redes.asegurar": {
+  "text": "asegurar",
+  "voice": "javier"
+ },
+ "las-redes.falso": {
+  "text": "falso",
+  "voice": "carmen"
+ },
+ "las-redes.s19": {
+  "text": "Dijo que no tenía móvil.",
+  "voice": "lucia"
+ },
+ "las-redes.s20": {
+  "text": "Me preguntó si el rumor era falso.",
+  "voice": "carmen"
+ },
+ "las-redes.s21": {
+  "text": "El testigo aseguró que no había visto nada.",
+  "voice": "mateo"
+ },
+ "las-redes.s22": {
+  "text": "Lucía dijo que llamaría más tarde.",
+  "voice": "lucia"
+ },
+ "las-redes.s23": {
+  "text": "¿Cuál es la fuente de esta noticia?",
+  "voice": "javier"
+ },
+ "las-redes.s24": {
+  "text": "La noticia era falsa.",
+  "voice": "carmen"
+ },
+ "las-redes.sin-embargo": {
+  "text": "sin embargo",
+  "voice": "mateo"
+ },
+ "las-redes.por-lo-tanto": {
+  "text": "por lo tanto",
+  "voice": "mateo"
+ },
+ "las-redes.ademas": {
+  "text": "además",
+  "voice": "lucia"
+ },
+ "las-redes.en-cambio": {
+  "text": "en cambio",
+  "voice": "carmen"
+ },
+ "las-redes.la-publicidad": {
+  "text": "la publicidad",
+  "voice": "lucia"
+ },
+ "las-redes.s25": {
+  "text": "Los anuncios son caros. Sin embargo, funcionan.",
+  "voice": "mateo"
+ },
+ "las-redes.s26": {
+  "text": "La red social es gratis. Además, es divertida.",
+  "voice": "lucia"
+ },
+ "las-redes.s27": {
+  "text": "La noticia es falsa. Por lo tanto, no la publicamos.",
+  "voice": "javier"
+ },
+ "las-redes.s28": {
+  "text": "A mí me gusta la publicidad. A mi hermano, en cambio, no.",
+  "voice": "carmen"
+ },
+ "las-redes.s29": {
+  "text": "La publicidad quiere convencernos.",
+  "voice": "mateo"
+ },
+ "las-redes.s30": {
+  "text": "En primer lugar, la campaña cuesta mucho dinero.",
+  "voice": "javier"
+ },
+ "las-redes.la-cobertura": {
+  "text": "la cobertura",
+  "voice": "carmen"
+ },
+ "las-redes.aislado": {
+  "text": "aislado",
+  "voice": "lucia"
+ },
+ "las-redes.la-colina": {
+  "text": "la colina",
+  "voice": "javier"
+ },
+ "las-redes.el-alcalde": {
+  "text": "el alcalde",
+  "voice": "javier"
+ },
+ "las-redes.la-antena": {
+  "text": "la antena",
+  "voice": "carmen"
+ },
+ "las-redes.la-plaza": {
+  "text": "la plaza",
+  "voice": "mateo"
+ },
+ "las-redes.instalar": {
+  "text": "instalar",
+  "voice": "javier"
+ },
+ "las-redes.conectado": {
+  "text": "conectado",
+  "voice": "javier"
+ },
+ "las-redes.el-pastor": {
+  "text": "el pastor",
+  "voice": "lucia"
+ },
+ "las-redes.la-oveja": {
+  "text": "la oveja",
+  "voice": "lucia"
+ },
+ "las-redes.dialog-1": {
+  "text": "He borrado todas las redes sociales. ¡Una semana sin móvil!",
+  "voice": "lucia"
+ },
+ "las-redes.dialog-2": {
+  "text": "Aunque lo intentes, volverás mañana.",
+  "voice": "mateo"
+ },
+ "las-redes.dialog-3": {
+  "text": "¡Qué va! Pasaba tanto tiempo con el móvil que no dormía.",
+  "voice": "lucia"
+ },
+ "las-redes.dialog-4": {
+  "text": "Sí, me dijiste que estabas muy cansada.",
+  "voice": "mateo"
+ },
+ "las-redes.dialog-5": {
+  "text": "Además, la mitad de las noticias eran falsas.",
+  "voice": "lucia"
+ },
+ "las-redes.dialog-6": {
+  "text": "Es verdad. El último rumor fue difundido por un robot.",
+  "voice": "mateo"
+ },
+ "las-redes.dialog-7": {
+  "text": "Por lo tanto, ahora leo el periódico en papel.",
+  "voice": "lucia"
+ },
+ "las-redes.dialog-8": {
+  "text": "Buena idea. Sin embargo, estás mirando el móvil.",
+  "voice": "mateo"
+ },
+ "las-redes.dialog-9": {
+  "text": "Solo miro la hora… y las fotos… y los comentarios.",
+  "voice": "lucia"
+ },
+ "las-redes.dialog-10": {
+  "text": "¡Has aguantado tan poco que es un récord!",
+  "voice": "mateo"
+ },
+ "las-redes.dialog-11": {
+  "text": "¡Espera, voy a publicarlo!",
+  "voice": "lucia"
+ },
+ "las-redes.story-1": {
+  "text": "Una noche, Mateo publicó una foto de un gato con gorro de cocinero.",
+  "voice": "carmen"
+ },
+ "las-redes.story-2": {
+  "text": "La foto fue compartida por más de cien mil personas.",
+  "voice": "carmen"
+ },
+ "las-redes.story-3": {
+  "text": "Al día siguiente lo llamó una marca de comida para gatos.",
+  "voice": "carmen"
+ },
+ "las-redes.story-4": {
+  "text": "Queremos al gato para un anuncio. ¿Cuánto cobra?",
+  "voice": "javier"
+ },
+ "las-redes.story-5": {
+  "text": "Mateo dijo que el gato no era suyo.",
+  "voice": "carmen"
+ },
+ "las-redes.story-6": {
+  "text": "Lo buscaron por todo el barrio, sin éxito.",
+  "voice": "carmen"
+ },
+ "las-redes.story-7": {
+  "text": "Por fin lo encontraron en la cocina del restaurante de enfrente.",
+  "voice": "carmen"
+ },
+ "las-redes.story-8": {
+  "text": "¡Trabaja para la competencia!",
+  "voice": "mateo"
+ },
+ "las-redes.listening-1": {
+  "text": "Buenos días. Hoy hablamos de un mensaje falso.",
+  "voice": "carmen"
+ },
+ "las-redes.listening-2": {
+  "text": "El mensaje dice que usted ha ganado un móvil nuevo.",
+  "voice": "carmen"
+ },
+ "las-redes.listening-3": {
+  "text": "Parece tan real que mucha gente lo cree.",
+  "voice": "carmen"
+ },
+ "las-redes.listening-4": {
+  "text": "Un joven nos contó que había perdido trescientos euros.",
+  "voice": "carmen"
+ },
+ "las-redes.listening-5": {
+  "text": "Aunque el mensaje venga de un amigo, no lo abra.",
+  "voice": "carmen"
+ },
+ "las-redes.listening-6": {
+  "text": "No dé nunca su contraseña a nadie.",
+  "voice": "carmen"
+ },
+ "las-redes.listening-7": {
+  "text": "Y sobre todo: nadie regala un móvil sin motivo.",
+  "voice": "carmen"
+ },
+ "las-redes.reading-1": {
+  "text": "Era un pueblo tan aislado que no había cobertura.",
+  "voice": "javier"
+ },
+ "las-redes.reading-2": {
+  "text": "Para llamar, la gente subía a la colina.",
+  "voice": "javier"
+ },
+ "las-redes.reading-3": {
+  "text": "El alcalde dijo que instalaría una antena en la plaza.",
+  "voice": "javier"
+ },
+ "las-redes.reading-4": {
+  "text": "La antena fue instalada en mayo, y todos celebraron una fiesta.",
+  "voice": "javier"
+ },
+ "las-redes.reading-5": {
+  "text": "Un mes después, el pueblo estaba conectado y en silencio.",
+  "voice": "javier"
+ },
+ "las-redes.reading-6": {
+  "text": "Nadie hablaba en la plaza, todos miraban la pantalla.",
+  "voice": "javier"
+ },
+ "las-redes.reading-7": {
+  "text": "Solo el pastor seguía hablando con sus ovejas.",
+  "voice": "javier"
+ },
+ "las-redes.reading-8": {
+  "text": "Por eso, los domingos, el pastor apaga la antena en secreto.",
+  "voice": "javier"
+ },
+ "las-redes.tell-1": {
+  "text": "En primer lugar, miramos tanto el móvil que no escuchamos.",
+  "voice": "mateo"
+ },
+ "las-redes.tell-2": {
+  "text": "Sin embargo, con el móvil se puede buscar información rápidamente.",
+  "voice": "mateo"
+ },
+ "las-redes.tell-3": {
+  "text": "Por lo tanto, creo que solo debería estar prohibido en los exámenes.",
+  "voice": "mateo"
+ },
+ "raices.el-baile": {
+  "text": "el baile",
+  "voice": "mateo"
+ },
+ "raices.el-disfraz": {
+  "text": "el disfraz",
+  "voice": "mateo"
+ },
+ "raices.el-tambor": {
+  "text": "el tambor",
+  "voice": "javier"
+ },
+ "raices.la-trompeta": {
+  "text": "la trompeta",
+  "voice": "lucia"
+ },
+ "raices.el-desfile": {
+  "text": "el desfile",
+  "voice": "carmen"
+ },
+ "raices.s01": {
+  "text": "Busco a alguien que toque el tambor.",
+  "voice": "carmen"
+ },
+ "raices.s02": {
+  "text": "Tengo un amigo que toca la trompeta.",
+  "voice": "mateo"
+ },
+ "raices.s03": {
+  "text": "No hay nadie que conozca este baile.",
+  "voice": "lucia"
+ },
+ "raices.s04": {
+  "text": "Necesito un disfraz que no sea caro.",
+  "voice": "javier"
+ },
+ "raices.s05": {
+  "text": "El desfile empieza a las seis.",
+  "voice": "carmen"
+ },
+ "raices.s06": {
+  "text": "¿Hay alguien que tenga un tambor?",
+  "voice": "mateo"
+ },
+ "raices.alegrarse": {
+  "text": "alegrarse",
+  "voice": "carmen"
+ },
+ "raices.emigrar": {
+  "text": "emigrar",
+  "voice": "mateo"
+ },
+ "raices.la-raiz": {
+  "text": "la raíz",
+  "voice": "carmen"
+ },
+ "raices.el-pariente": {
+  "text": "el pariente",
+  "voice": "carmen"
+ },
+ "raices.el-bisabuelo": {
+  "text": "el bisabuelo",
+  "voice": "lucia"
+ },
+ "raices.s07": {
+  "text": "Espero que hayas dormido bien.",
+  "voice": "lucia"
+ },
+ "raices.s08": {
+  "text": "Me alegro de que hayáis venido.",
+  "voice": "javier"
+ },
+ "raices.s09": {
+  "text": "No creo que mi bisabuelo haya emigrado solo.",
+  "voice": "carmen"
+ },
+ "raices.s10": {
+  "text": "Es una pena que se haya perdido la carta.",
+  "voice": "lucia"
+ },
+ "raices.s11": {
+  "text": "Tengo parientes en Colombia.",
+  "voice": "javier"
+ },
+ "raices.s12": {
+  "text": "Mi familia tiene raíces en Galicia.",
+  "voice": "carmen"
+ },
+ "raices.mezclar": {
+  "text": "mezclar",
+  "voice": "carmen"
+ },
+ "raices.el-ritmo": {
+  "text": "el ritmo",
+  "voice": "mateo"
+ },
+ "raices.la-herencia": {
+  "text": "la herencia",
+  "voice": "mateo"
+ },
+ "raices.africano": {
+  "text": "africano",
+  "voice": "javier"
+ },
+ "raices.indigena": {
+  "text": "indígena",
+  "voice": "javier"
+ },
+ "raices.s13": {
+  "text": "Lo que dices es verdad.",
+  "voice": "mateo"
+ },
+ "raices.s14": {
+  "text": "No entiendo lo que canta.",
+  "voice": "lucia"
+ },
+ "raices.s15": {
+  "text": "Los que viven aquí bailan cumbia.",
+  "voice": "javier"
+ },
+ "raices.s16": {
+  "text": "Me gusta todo lo que cocinas.",
+  "voice": "carmen"
+ },
+ "raices.s17": {
+  "text": "La cumbia mezcla ritmos africanos, indígenas y españoles.",
+  "voice": "mateo"
+ },
+ "raices.s18": {
+  "text": "La música es parte de nuestra herencia.",
+  "voice": "lucia"
+ },
+ "raices.la-hamaca": {
+  "text": "la hamaca",
+  "voice": "javier"
+ },
+ "raices.la-muralla": {
+  "text": "la muralla",
+  "voice": "lucia"
+ },
+ "raices.el-atardecer": {
+  "text": "el atardecer",
+  "voice": "mateo"
+ },
+ "raices.charlar": {
+  "text": "charlar",
+  "voice": "javier"
+ },
+ "raices.tropical": {
+  "text": "tropical",
+  "voice": "carmen"
+ },
+ "raices.s19": {
+  "text": "Podemos quedar donde quieras.",
+  "voice": "javier"
+ },
+ "raices.s20": {
+  "text": "Nos quedamos hasta que se ponga el sol.",
+  "voice": "mateo"
+ },
+ "raices.s21": {
+  "text": "Hazlo como quieras.",
+  "voice": "lucia"
+ },
+ "raices.s22": {
+  "text": "Espera aquí hasta que vuelva.",
+  "voice": "javier"
+ },
+ "raices.s23": {
+  "text": "Charlamos en la hamaca hasta la noche.",
+  "voice": "carmen"
+ },
+ "raices.s24": {
+  "text": "Desde la muralla se ve el atardecer.",
+  "voice": "mateo"
+ },
+ "raices.la-prima": {
+  "text": "la prima",
+  "voice": "javier"
+ },
+ "raices.la-arepa": {
+  "text": "la arepa",
+  "voice": "mateo"
+ },
+ "raices.el-acordeon": {
+  "text": "el acordeón",
+  "voice": "javier"
+ },
+ "raices.heredar": {
+  "text": "heredar",
+  "voice": "mateo"
+ },
+ "raices.el-apellido": {
+  "text": "el apellido",
+  "voice": "carmen"
+ },
+ "raices.s25": {
+  "text": "A mi abuela la quiero mucho.",
+  "voice": "lucia"
+ },
+ "raices.s26": {
+  "text": "Las arepas las hace mi prima.",
+  "voice": "javier"
+ },
+ "raices.s27": {
+  "text": "El acordeón lo heredé de mi abuelo.",
+  "voice": "carmen"
+ },
+ "raices.s28": {
+  "text": "Ese apellido no lo conozco.",
+  "voice": "mateo"
+ },
+ "raices.s29": {
+  "text": "Mi prima vive en Cartagena.",
+  "voice": "lucia"
+ },
+ "raices.s30": {
+  "text": "¿De dónde viene tu apellido?",
+  "voice": "carmen"
+ },
+ "raices.el-oceano": {
+  "text": "el océano",
+  "voice": "javier"
+ },
+ "raices.la-cordillera": {
+  "text": "la cordillera",
+  "voice": "mateo"
+ },
+ "raices.la-selva": {
+  "text": "la selva",
+  "voice": "mateo"
+ },
+ "raices.diverso": {
+  "text": "diverso",
+  "voice": "lucia"
+ },
+ "raices.la-orquidea": {
+  "text": "la orquídea",
+  "voice": "lucia"
+ },
+ "raices.la-esmeralda": {
+  "text": "la esmeralda",
+  "voice": "carmen"
+ },
+ "raices.exportar": {
+  "text": "exportar",
+  "voice": "mateo"
+ },
+ "raices.el-escritor": {
+  "text": "el escritor",
+  "voice": "mateo"
+ },
+ "raices.la-victima": {
+  "text": "la víctima",
+  "voice": "mateo"
+ },
+ "raices.la-paz": {
+  "text": "la paz",
+  "voice": "mateo"
+ },
+ "raices.dialog-1": {
+  "text": "Busco a alguien que conozca a la familia Ortega.",
+  "voice": "carmen"
+ },
+ "raices.dialog-2": {
+  "text": "Espero que no se hayan mudado.",
+  "voice": "lucia"
+ },
+ "raices.dialog-3": {
+  "text": "Mi tío emigró en mil novecientos cincuenta y dos.",
+  "voice": "carmen"
+ },
+ "raices.dialog-4": {
+  "text": "Lo que necesitamos es una dirección.",
+  "voice": "lucia"
+ },
+ "raices.dialog-5": {
+  "text": "Solo tengo una foto. La foto la hizo mi madre.",
+  "voice": "carmen"
+ },
+ "raices.dialog-6": {
+  "text": "¡Espere! Esa casa la he visto hoy.",
+  "voice": "lucia"
+ },
+ "raices.dialog-7": {
+  "text": "¿De verdad? ¡Vamos antes de que se haga de noche!",
+  "voice": "carmen"
+ },
+ "raices.dialog-8": {
+  "text": "Vamos como usted quiera, a pie o en taxi.",
+  "voice": "lucia"
+ },
+ "raices.dialog-9": {
+  "text": "En taxi. Mire, ¡en esa puerta pone Ortega!",
+  "voice": "carmen"
+ },
+ "raices.dialog-10": {
+  "text": "Me alegro de que los haya encontrado.",
+  "voice": "lucia"
+ },
+ "raices.dialog-11": {
+  "text": "¡Y huele a café! Lo que yo digo: buena familia.",
+  "voice": "carmen"
+ },
+ "raices.story-1": {
+  "text": "El cinco de enero, los Reyes Magos llegan a Sevilla.",
+  "voice": "carmen"
+ },
+ "raices.story-2": {
+  "text": "Este año falta un rey, y buscan a alguien que tenga barba.",
+  "voice": "carmen"
+ },
+ "raices.story-3": {
+  "text": "¡Javier! No hay nadie que hable tanto como tú.",
+  "voice": "lucia"
+ },
+ "raices.story-4": {
+  "text": "Javier se pone una barba blanca y tira caramelos a los niños.",
+  "voice": "carmen"
+ },
+ "raices.story-5": {
+  "text": "Una niña le grita algo desde la calle.",
+  "voice": "carmen"
+ },
+ "raices.story-6": {
+  "text": "¡Rey, espero que hayas leído mi carta!",
+  "voice": "lucia"
+ },
+ "raices.story-7": {
+  "text": "¡Claro! Esa carta la leí dos veces.",
+  "voice": "javier"
+ },
+ "raices.story-8": {
+  "text": "Entonces, ¡no cantes más cuando mi abuela va en tu taxi!",
+  "voice": "lucia"
+ },
+ "raices.listening-1": {
+  "text": "¡Hola! Estoy en Valencia y casi no oigo nada.",
+  "voice": "mateo"
+ },
+ "raices.listening-2": {
+  "text": "Son las Fallas, y todos los días hay petardos a las dos.",
+  "voice": "mateo"
+ },
+ "raices.listening-3": {
+  "text": "En cada barrio se construyen figuras enormes de madera y cartón.",
+  "voice": "mateo"
+ },
+ "raices.listening-4": {
+  "text": "Las figuras se ríen de los políticos y de los famosos.",
+  "voice": "mateo"
+ },
+ "raices.listening-5": {
+  "text": "El diecinueve de marzo las queman por la noche.",
+  "voice": "mateo"
+ },
+ "raices.listening-6": {
+  "text": "Los bomberos no se van hasta que el fuego está apagado.",
+  "voice": "mateo"
+ },
+ "raices.listening-7": {
+  "text": "Espero que hayas visto mis fotos. ¡El próximo año vienes conmigo!",
+  "voice": "mateo"
+ },
+ "raices.reading-1": {
+  "text": "Colombia es el único país de Sudamérica con costa en dos océanos.",
+  "voice": "carmen"
+ },
+ "raices.reading-2": {
+  "text": "La cordillera de los Andes cruza el país, y en el sur hay selva.",
+  "voice": "carmen"
+ },
+ "raices.reading-3": {
+  "text": "La naturaleza es muy diversa, y la flor nacional es una orquídea.",
+  "voice": "carmen"
+ },
+ "raices.reading-4": {
+  "text": "El café y las esmeraldas los exporta a todo el mundo.",
+  "voice": "carmen"
+ },
+ "raices.reading-5": {
+  "text": "De allí era también el escritor Gabriel García Márquez.",
+  "voice": "carmen"
+ },
+ "raices.reading-6": {
+  "text": "Durante más de cincuenta años hubo un conflicto con muchas víctimas.",
+  "voice": "carmen"
+ },
+ "raices.reading-7": {
+  "text": "En dos mil dieciséis se firmó un acuerdo de paz.",
+  "voice": "carmen"
+ },
+ "raices.reading-8": {
+  "text": "Lo que más desea la gente es que la paz dure.",
+  "voice": "carmen"
+ },
+ "raices.tell-1": {
+  "text": "En Navidad, la cena la prepara mi abuela.",
+  "voice": "lucia"
+ },
+ "raices.tell-2": {
+  "text": "Lo que más me gusta es cantar con mis primas.",
+  "voice": "lucia"
+ },
+ "raices.tell-3": {
+  "text": "Busco una canción que todavía no conozcan.",
+  "voice": "lucia"
+ },
  "exam-1.listening-1": {
   "text": "¡Hola, soy Lucía! ¿Tienes tiempo mañana?",
   "voice": "lucia"

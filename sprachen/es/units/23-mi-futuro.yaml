@@ -1,0 +1,376 @@
+id: mi-futuro
+title: "Beruf und Zukunft"
+subtitle: "Von Berufen träumen, dich bewerben und ins Ausland gehen"
+stage: 4
+schoolOnly: true
+picture:
+  es: "La Ciudad de las Artes y las Ciencias"
+  de: "Die Stadt der Künste und Wissenschaften in Valencia"
+  about: "Die Anlage steht im alten Flussbett des Turia. Nach einem schweren Hochwasser im Jahr 1957 leitete man den Fluss um die Stadt herum. Das Kino L'Hemisfèric von Santiago Calatrava sieht aus wie ein riesiges Auge im Wasser."
+lessons:
+  - rule:
+      id: subjuntivo-imperfekt
+      title: "Ich hätte gern, dass du: me gustaría que vinieras"
+      text:
+        - "Nach *me gustaría que* und *quería que* steht die Wunschform der Vergangenheit: *Me gustaría que vinieras*, „ich hätte gern, dass du kommst“."
+        - "Du nimmst die Form für „sie“ aus der Vergangenheit und tauschst *-ron* gegen *-ra*: *hablaron* wird *hablara*, *tuvieron* wird *tuviera*, *fueron* wird *fuera*."
+        - "Die Endungen sind für alle Verben gleich: *-ra, -ras, -ra, -ramos, -rais, -ran*."
+      examples:
+        - { es: "Me gustaría que me ayudaras.", de: "Ich hätte gern, dass du mir hilfst." }
+        - { es: "Quería que comiéramos juntos.", de: "Sie wollte, dass wir zusammen essen." }
+        - { es: "Me gustaría que fuera verdad.", de: "Es wäre schön, wenn es wahr wäre." }
+      note: "Statt *-ra* liest du manchmal *-se*: *hablase*, *tuviese*. Beides ist richtig."
+    discover:
+      sentences: [ s01, s03 ]
+      q: "„Vinieras“ und „tuvieras“ gehören beide zu „du“. Welche Endung haben sie?"
+      options:
+        - "„-ras“"
+        - "„-rías“"
+        - "„-rás“"
+    words:
+      - { id: la-profesion, es: "la profesión", de: "der Beruf" }
+      - { id: la-carrera, es: "la carrera", de: "das Studium, der Lauf" }
+      - { id: el-abogado, es: "el abogado", de: "der Anwalt" }
+      - { id: la-ingeniera, es: "la ingeniera", de: "die Ingenieurin" }
+      - { id: orgulloso, es: "orgulloso", de: "stolz" }
+    sentences:
+      - { id: s01, es: "Me gustaría que vinieras conmigo.", de: "Ich hätte gern, dass du mit mir kommst.", alt: [ "Quisiera que vinieras conmigo.", "Me gustaría que vinieses conmigo." ], gap: [ "vinieras", "vienes", "vendrás" ], why: "Nach *me gustaría que* steht die Wunschform der Vergangenheit.", rule: subjuntivo-imperfekt }
+      - { id: s02, es: "Mis padres querían que estudiara una carrera.", de: "Meine Eltern wollten, dass ich ein Studium mache.", alt: [ "Mis padres querían que estudiase una carrera.", "Mis padres querían que hiciera una carrera." ], gap: [ "estudiara", "estudio", "estudiaré" ], why: "Nach *querían que* steht die Wunschform der Vergangenheit.", rule: subjuntivo-imperfekt }
+      - { id: s03, es: "Me gustaría que tuvieras más tiempo.", de: "Ich fände es schön, wenn du mehr Zeit hättest.", alt: [ "Me gustaría que tuvieses más tiempo." ], gap: [ "tuvieras", "tienes", "tendrás" ], why: "Aus *tuvieron* wird *tuvieras*.", rule: subjuntivo-imperfekt }
+      - { id: s04, es: "Mi abuela quería que fuera abogado.", de: "Meine Großmutter wollte, dass ich Anwalt werde.", alt: [ "Mi abuela quería que fuera abogada.", "Mi abuela quería que fuese abogado.", "Mi abuela quería que fuese abogada." ], gap: [ "fuera", "soy", "seré" ], why: "*Ser* hat hier die Form *fuera*, aus *fueron*.", rule: subjuntivo-imperfekt }
+      - { id: s05, es: "La ingeniera está orgullosa de su trabajo.", de: "Die Ingenieurin ist stolz auf ihre Arbeit." }
+      - { id: s06, es: "¿Qué profesión te interesa?", de: "Welcher Beruf interessiert dich?", alt: [ "¿Qué profesión te interesa más?" ] }
+  - rule:
+      id: si-irreal
+      title: "Wenn ich Geld hätte: si tuviera"
+      text:
+        - "Stellst du dir etwas nur vor, steht nach *si* die Form auf *-ra* und im anderen Teil die auf *-ría*: *Si tuviera dinero, viajaría.*"
+        - "Es ist wie im Deutschen: „wenn ich hätte“ auf der einen Seite, „würde ich“ auf der anderen. Direkt nach *si* steht hier nie *-ría*."
+      examples:
+        - { es: "Si fuera rico, no trabajaría.", de: "Wenn ich reich wäre, würde ich nicht arbeiten." }
+        - { es: "¿Qué harías si perdieras el tren?", de: "Was würdest du tun, wenn du den Zug verpasst?" }
+        - { es: "Si pudiera, iría contigo.", de: "Wenn ich könnte, würde ich mit dir gehen." }
+      note: "Ist etwas gut möglich, bleibt es bei der Gegenwart: *Si tengo dinero, viajaré.*"
+    discover:
+      sentences: [ s07, s08 ]
+      q: "In welchem Teil steht das Verb auf „-ría“?"
+      options:
+        - "Im Teil ohne „si“"
+        - "Direkt nach „si“"
+        - "In beiden Teilen"
+    words:
+      - { id: el-extranjero, es: "el extranjero", de: "das Ausland" }
+      - { id: la-beca, es: "la beca", de: "das Stipendium" }
+      - { id: solicitar, es: "solicitar", de: "beantragen, sich bewerben um" }
+      - { id: el-piloto, es: "el piloto", de: "der Pilot" }
+      - { id: rechazar, es: "rechazar", de: "ablehnen" }
+    sentences:
+      - { id: s07, es: "Si tuviera una beca, estudiaría en el extranjero.", de: "Wenn ich ein Stipendium hätte, würde ich im Ausland studieren.", alt: [ "Estudiaría en el extranjero si tuviera una beca.", "Si tuviese una beca, estudiaría en el extranjero." ], gap: [ "tuviera", "tendría", "tendré" ], why: "Nach *si* steht die Form auf *-ra*.", rule: si-irreal }
+      - { id: s08, es: "Si fuera piloto, volaría a Colombia.", de: "Wenn ich Pilot wäre, würde ich nach Kolumbien fliegen.", alt: [ "Volaría a Colombia si fuera piloto.", "Si fuese piloto, volaría a Colombia." ], gap: [ "volaría", "volara", "volaba" ], why: "Im Teil ohne *si* steht die Form auf *-ría*.", rule: si-irreal }
+      - { id: s09, es: "¿Qué harías si ganaras mucho dinero?", de: "Was würdest du tun, wenn du viel Geld verdienen würdest?", alt: [ "¿Qué harías si ganases mucho dinero?", "Si ganaras mucho dinero, ¿qué harías?" ], gap: [ "ganaras", "ganarías", "ganarás" ], why: "Nach *si* steht die Form auf *-ra*, auch in einer Frage.", rule: si-irreal }
+      - { id: s10, es: "Si pudiera, trabajaría en el extranjero.", de: "Wenn ich könnte, würde ich im Ausland arbeiten.", alt: [ "Trabajaría en el extranjero si pudiera.", "Si pudiese, trabajaría en el extranjero." ], gap: [ "pudiera", "podría", "podré" ], why: "Nach *si* steht die Form auf *-ra*, hier *pudiera*.", rule: si-irreal }
+      - { id: s11, es: "He solicitado una beca.", de: "Ich habe ein Stipendium beantragt.", alt: [ "Solicité una beca." ] }
+      - { id: s12, es: "El jefe ha rechazado mi idea.", de: "Der Chef hat meine Idee abgelehnt.", alt: [ "El jefe rechazó mi idea." ] }
+  - rule:
+      id: como-si
+      title: "Als ob: como si fuera"
+      text:
+        - "„Als ob“ heißt *como si*. Danach steht immer die Form auf *-ra*: *Habla como si fuera el jefe*, „er redet, als wäre er der Chef“."
+        - "Das gilt auch, wenn der Satz in der Gegenwart beginnt. Denn was nach *como si* kommt, stimmt nicht, es wirkt nur so."
+      examples:
+        - { es: "Come como si tuviera mucha hambre.", de: "Er isst, als hätte er großen Hunger." }
+        - { es: "Me miró como si no me conociera.", de: "Sie sah mich an, als würde sie mich nicht kennen." }
+        - { es: "Bailan como si estuvieran solos.", de: "Sie tanzen, als wären sie allein." }
+      note: "*Como* ohne *si* heißt „als“ oder „wie“: *Trabaja como camarero*, „er arbeitet als Kellner“."
+    discover:
+      sentences: [ s13, s14 ]
+      q: "Ist der Mann wirklich der Chef, und bin ich wirklich zehn Jahre alt?"
+      options:
+        - "Nein, es wirkt nur so."
+        - "Ja, beides stimmt."
+        - "Das Erste stimmt, das Zweite nicht."
+    words:
+      - { id: el-becario, es: "el becario", de: "der Praktikant" }
+      - { id: comportarse, es: "comportarse", de: "sich benehmen" }
+      - { id: el-experto, es: "el experto", de: "der Experte" }
+      - { id: la-responsabilidad, es: "la responsabilidad", de: "die Verantwortung" }
+      - { id: tratar, es: "tratar", de: "behandeln" }
+    sentences:
+      - { id: s13, es: "Habla como si fuera el jefe.", de: "Er redet, als wäre er der Chef.", alt: [ "Habla como si fuese el jefe." ], gap: [ "fuera", "es", "sería" ], why: "Nach *como si* steht die Form auf *-ra*.", rule: como-si }
+      - { id: s14, es: "Me tratan como si tuviera diez años.", de: "Sie behandeln mich, als wäre ich zehn Jahre alt.", alt: [ "Me tratan como si tuviese diez años." ], gap: [ "tuviera", "tengo", "tendría" ], why: "Nach *como si* steht die Form auf *-ra*.", rule: como-si }
+      - { id: s15, es: "El becario trabaja como si lo supiera todo.", de: "Der Praktikant arbeitet, als wüsste er alles.", alt: [ "El becario trabaja como si lo supiese todo." ], gap: [ "supiera", "sabe", "sabría" ], why: "*Saber* hat hier die Form *supiera*, aus *supieron*.", rule: como-si }
+      - { id: s16, es: "Se comporta como si no pasara nada.", de: "Er benimmt sich, als würde nichts passieren.", alt: [ "Se comporta como si no pasase nada." ], gap: [ "pasara", "pasa", "pasaría" ], why: "Nach *como si* steht die Form auf *-ra*.", rule: como-si }
+      - { id: s17, es: "Tengo mucha responsabilidad en la empresa.", de: "Ich habe in der Firma viel Verantwortung.", alt: [ "En la empresa tengo mucha responsabilidad." ] }
+      - { id: s18, es: "Necesitamos la opinión de un experto.", de: "Wir brauchen die Meinung eines Experten.", alt: [ "Necesitamos la opinión de una experta." ] }
+  - rule:
+      id: foermlicher-brief
+      title: "Förmlich schreiben: Estimada señora"
+      text:
+        - "Ein förmlicher Brief beginnt mit *Estimado señor …* oder *Estimada señora …* und einem Doppelpunkt. Er endet mit *Atentamente* oder *Un cordial saludo*."
+        - "„Sie“ steht mit denselben Wörtern wie „er“: *le escribo* (ich schreibe Ihnen), *su empresa* (Ihre Firma). Schreibst du an mehrere, nimmst du *les* und *ustedes*."
+        - "Eine Bitte klingt so besonders höflich: *Le agradecería que me informara*, „ich wäre Ihnen dankbar, wenn Sie mich informieren würden“."
+      examples:
+        - { es: "Estimados señores:", de: "Sehr geehrte Damen und Herren," }
+        - { es: "Les escribo para pedir información.", de: "Ich schreibe Ihnen, um Informationen zu erbitten." }
+        - { es: "Quedo a la espera de su respuesta.", de: "Ich freue mich auf Ihre Antwort." }
+      note: "*Querida Lucía* und *Un abrazo* schreibst du nur an Freunde und Familie."
+    discover:
+      sentences: [ s19, s20 ]
+      q: "Wie wird Frau García hier angesprochen?"
+      options:
+        - "Mit „Sie“"
+        - "Mit „du“"
+        - "Mit „ihr“"
+    words:
+      - { id: estimado, es: "estimado", de: "sehr geehrter" }
+      - { id: atentamente, es: "atentamente", de: "mit freundlichen Grüßen" }
+      - { id: la-solicitud, es: "la solicitud", de: "die Bewerbung, der Antrag" }
+      - { id: adjuntar, es: "adjuntar", de: "beifügen, anhängen" }
+      - { id: la-experiencia, es: "la experiencia", de: "die Erfahrung" }
+    sentences:
+      - { id: s19, es: "Estimada señora García, le envío mi solicitud.", de: "Sehr geehrte Frau García, ich schicke Ihnen meine Bewerbung.", gap: [ "le", "te", "os" ], why: "Du siezt eine Person, also *le*.", rule: foermlicher-brief }
+      - { id: s20, es: "Señora García, me interesa mucho su empresa.", de: "Frau García, Ihre Firma interessiert mich sehr.", alt: [ "Señora García, su empresa me interesa mucho." ], gap: [ "su", "tu", "vuestra" ], why: "„Ihre Firma“ heißt *su empresa*.", rule: foermlicher-brief }
+      - { id: s21, es: "Les agradecería que me informaran pronto.", de: "Ich wäre Ihnen dankbar, wenn Sie mich bald informieren würden.", alt: [ "Le agradecería que me informara pronto.", "Les agradecería que me informasen pronto." ], gap: [ "informaran", "informan", "informarán" ], why: "Nach *agradecería que* steht die Form auf *-ra*.", rule: foermlicher-brief }
+      - { id: s22, es: "¿Podrían ustedes llamarme por la tarde?", de: "Könnten Sie mich am Nachmittag anrufen?", alt: [ "¿Podrían llamarme por la tarde?", "¿Podría llamarme por la tarde?", "¿Podría usted llamarme por la tarde?", "¿Me podría llamar por la tarde?", "¿Me podrían llamar por la tarde?" ], gap: [ "Podrían", "Podríais", "Podrías" ], why: "Zu *ustedes* gehört die Form für „sie“, also *podrían*.", rule: foermlicher-brief }
+      - { id: s23, es: "Adjunto mi currículum.", de: "Anbei schicke ich Ihnen meinen Lebenslauf.", alt: [ "Le adjunto mi currículum.", "Les adjunto mi currículum." ] }
+      - { id: s24, es: "Tengo experiencia con niños.", de: "Ich habe Erfahrung mit Kindern." }
+  - rule:
+      id: futur-vermutung
+      title: "Er wird wohl: estará en casa"
+      text:
+        - "Mit der Zukunftsform kannst du auch vermuten, was jetzt gerade ist: *Estará en casa*, „er wird wohl zu Hause sein“."
+        - "Fragen klingen damit nachdenklich: *¿Dónde estará?*, „wo er wohl ist?“"
+      examples:
+        - { es: "Tendrá hambre.", de: "Er hat wohl Hunger." }
+        - { es: "¿Quién será?", de: "Wer das wohl ist?" }
+        - { es: "Serán las diez.", de: "Es ist wohl zehn Uhr." }
+      note: "Vermutest du etwas über früher, nimmst du die Form auf *-ría*: *Serían las tres*, „es war wohl drei Uhr“."
+    discover:
+      sentences: [ s25, s27 ]
+      q: "Weiß der Sprecher genau, wo die Bewerberin ist und wie alt der Mann ist?"
+      options:
+        - "Nein, er vermutet es nur."
+        - "Ja, er ist ganz sicher."
+        - "Ja, er hat beide gefragt."
+    words:
+      - { id: el-candidato, es: "el candidato", de: "der Bewerber" }
+      - { id: la-entrevista, es: "la entrevista", de: "das Vorstellungsgespräch, das Interview" }
+      - { id: contratar, es: "contratar", de: "einstellen" }
+      - { id: el-titulo, es: "el título", de: "der Abschluss, der Titel" }
+      - { id: la-recepcion, es: "la recepción", de: "der Empfang" }
+    sentences:
+      - { id: s25, es: "La candidata estará en la recepción.", de: "Die Bewerberin ist wohl am Empfang.", alt: [ "La candidata debe de estar en la recepción.", "Seguramente la candidata está en la recepción." ], gap: [ "estará", "estaba", "estuvo" ], why: "Du vermutest etwas über jetzt, also die Zukunftsform.", rule: futur-vermutung }
+      - { id: s26, es: "¿Qué hora será?", de: "Wie spät es wohl ist?", gap: [ "será", "era", "fue" ], why: "Nachdenklich fragst du mit der Zukunftsform.", rule: futur-vermutung }
+      - { id: s27, es: "Tendrá unos veinte años.", de: "Er ist wohl ungefähr zwanzig.", alt: [ "Debe de tener unos veinte años." ], gap: [ "Tendrá", "Tenía", "Tuvo" ], why: "Du schätzt nur, also die Zukunftsform.", rule: futur-vermutung }
+      - { id: s28, es: "La entrevista es el martes.", de: "Das Vorstellungsgespräch ist am Dienstag.", alt: [ "El martes es la entrevista." ] }
+      - { id: s29, es: "Van a contratar a dos personas.", de: "Sie werden zwei Leute einstellen.", alt: [ "Contratarán a dos personas." ] }
+      - { id: s30, es: "Todavía no tengo ningún título.", de: "Ich habe noch keinen Abschluss.", alt: [ "Aún no tengo ningún título.", "Todavía no tengo título." ] }
+
+dialog:
+  title: "Das Vorstellungsgespräch"
+  setting: "Du bewirbst dich um ein Praktikum in dem Restaurant, in dem Mateo kocht. Heute siezt ihr euch."
+  partner: mateo
+  turns:
+    - es: "Buenos días. ¿Por qué le interesa nuestro restaurante?"
+      de: "Guten Tag. Warum interessieren Sie sich für unser Restaurant?"
+    - options:
+        - "Si pudiera elegir, trabajaría siempre en una cocina."
+        - "Si podría elegir, trabajaría siempre en una cocina."
+        - "Si pudiera elegir, trabajara siempre en una cocina."
+      de: "Wenn ich wählen könnte, würde ich immer in einer Küche arbeiten."
+      why: "Nach *si* steht *pudiera*, im anderen Teil *trabajaría*."
+    - es: "¿Tiene experiencia?"
+      de: "Haben Sie Erfahrung?"
+    - options:
+        - "Sí, cocino en casa como si fuera un restaurante."
+        - "Sí, cocino en casa como si es un restaurante."
+        - "Sí, cocino en casa como si sería un restaurante."
+      de: "Ja, ich koche zu Hause, als wäre es ein Restaurant."
+      why: "Nach *como si* steht *fuera*."
+    - es: "Muy bien. ¿Habla idiomas?"
+      de: "Sehr gut. Sprechen Sie Fremdsprachen?"
+    - options:
+        - "Alemán, inglés y español. Le envié mi currículum."
+        - "Alemán, inglés y español. Te envié mi currículum."
+        - "Alemán, inglés y español. Os envié mi currículum."
+      de: "Deutsch, Englisch und Spanisch. Ich habe Ihnen meinen Lebenslauf geschickt."
+      why: "Du siezt eine Person, also *le*."
+    - es: "Ah, sí. Estará en la cocina, debajo de la harina."
+      de: "Ach ja. Der liegt wohl in der Küche, unter dem Mehl."
+    - options:
+        - "Me gustaría que me enseñara la cocina."
+        - "Me gustaría que me enseña la cocina."
+        - "Me gustaría que me enseñará la cocina."
+      de: "Ich fände es schön, wenn Sie mir die Küche zeigen."
+      why: "Nach *me gustaría que* steht *enseñara*."
+    - es: "Claro. Pero dígame: ¿cuál es su mejor cualidad?"
+      de: "Klar. Aber sagen Sie mir: Was ist Ihre beste Eigenschaft?"
+    - options:
+        - "Pruebo todos los platos sin quejarme."
+        - "Pruebo todos los platos sin me quejar."
+        - "Pruebo todos los platos sin quejándome."
+      de: "Ich probiere alle Gerichte, ohne mich zu beschweren."
+      why: "Nach *sin* steht die Grundform, *me* hängt hinten dran."
+    - es: "¡Perfecto! Empieza usted mañana a las ocho."
+      de: "Perfekt! Sie fangen morgen um acht an."
+
+story:
+  title: "Cinco idiomas"
+  lines:
+    - { es: "Javier quiere cambiar de trabajo y escribe su currículum.", de: "Javier will den Job wechseln und schreibt seinen Lebenslauf." }
+    - { es: "Pondré que hablo cinco idiomas. Nadie se dará cuenta.", de: "Ich schreibe, dass ich fünf Sprachen spreche. Das merkt niemand.", voice: javier }
+    - { es: "Si yo fuera tú, diría la verdad.", de: "Wenn ich du wäre, würde ich die Wahrheit sagen.", voice: lucia }
+    - { es: "Pero Javier se comporta como si fuera un experto.", de: "Aber Javier benimmt sich, als wäre er ein Experte." }
+    - { es: "En la entrevista, la jefa lo saluda en japonés.", de: "Im Vorstellungsgespräch begrüßt ihn die Chefin auf Japanisch." }
+    - { es: "Eh… sushi, karaoke… ¡adiós!", de: "Äh … Sushi, Karaoke … auf Wiedersehen!", voice: javier }
+    - { es: "¡Qué pena! Necesitábamos un taxista, no un traductor.", de: "Wie schade! Wir brauchten einen Taxifahrer, keinen Übersetzer.", voice: carmen }
+    - { es: "Desde entonces, su currículum es muy corto y muy sincero.", de: "Seitdem ist sein Lebenslauf sehr kurz und sehr ehrlich." }
+  questions:
+    - q: "Was erfindet Javier?"
+      options:
+        - "Dass er fünf Sprachen spricht"
+        - "Dass er Koch ist"
+        - "Dass er in Japan gelebt hat"
+    - q: "Was rät ihm Lucía?"
+      options:
+        - "Die Wahrheit zu sagen"
+        - "Japanisch zu lernen"
+        - "Zu Hause zu bleiben"
+    - q: "Wen suchte die Firma in Wirklichkeit?"
+      options:
+        - "Einen Taxifahrer"
+        - "Einen Übersetzer"
+        - "Einen Koch"
+
+listening:
+  title: "Ein Jahr als Au-pair"
+  setting: "Lucía hat eine Idee und schickt dir eine Sprachnachricht."
+  figure: lucia
+  lines:
+    - { es: "¡Hola! Estoy pensando en irme un año a Alemania.", de: "Hallo! Ich überlege, für ein Jahr nach Deutschland zu gehen.", voice: lucia }
+    - { es: "Trabajaría como au pair con una familia de Leipzig.", de: "Ich würde als Au-pair bei einer Familie in Leipzig arbeiten.", voice: lucia }
+    - { es: "Cuidaría a dos niños y aprendería alemán.", de: "Ich würde mich um zwei Kinder kümmern und Deutsch lernen.", voice: lucia }
+    - { es: "Lo malo es que allí hará mucho frío en invierno.", de: "Das Schlechte ist, dass es dort im Winter wohl sehr kalt ist.", voice: lucia }
+    - { es: "A mi abuela le gustaría que me quedara en Sevilla.", de: "Meiner Großmutter wäre es lieber, wenn ich in Sevilla bliebe.", voice: lucia }
+    - { es: "Pero dice que, si ella fuera joven, también se iría.", de: "Aber sie sagt, wenn sie jung wäre, würde sie auch gehen.", voice: lucia }
+    - { es: "Mañana tengo la entrevista por vídeo. ¡Deséame suerte!", de: "Morgen habe ich das Gespräch per Video. Wünsch mir Glück!", voice: lucia }
+  gist:
+    q: "Was überlegt Lucía?"
+    options:
+      - "Ein Jahr in Deutschland zu arbeiten"
+      - "Ihr Studium zu beenden"
+      - "Mit ihrer Großmutter zu verreisen"
+  details:
+    - q: "Was würde sie dort tun?"
+      options:
+        - "Sich um zwei Kinder kümmern"
+        - "In einem Restaurant kochen"
+        - "Taxi fahren"
+    - q: "Was sagt ihre Großmutter?"
+      options:
+        - "Wenn sie jung wäre, würde sie auch gehen."
+        - "Leipzig ist zu weit weg."
+        - "Deutsch ist zu schwierig."
+    - q: "Was hat Lucía morgen?"
+      options:
+        - "Ein Gespräch per Video"
+        - "Eine Prüfung"
+        - "Ihren Flug"
+  points:
+    - "Lucía will vielleicht für ein Jahr nach Deutschland."
+    - "Sie würde als Au-pair auf zwei Kinder aufpassen und Deutsch lernen."
+    - "Sie glaubt, dass es dort im Winter sehr kalt ist."
+    - "Ihre Großmutter hätte sie lieber in Sevilla, versteht sie aber."
+    - "Morgen ist das Gespräch per Video."
+
+reading:
+  title: "Una carta al futuro"
+  words:
+    - { id: el-sobre, es: "el sobre", de: "der Umschlag" }
+    - { id: enterrar, es: "enterrar", de: "vergraben" }
+    - { id: el-bombero, es: "el bombero", de: "der Feuerwehrmann" }
+    - { id: el-arquitecto, es: "el arquitecto", de: "der Architekt" }
+    - { id: valiente, es: "valiente", de: "mutig" }
+    - { id: lograr, es: "lograr", de: "erreichen, schaffen" }
+    - { id: la-universidad, es: "la universidad", de: "die Universität" }
+    - { id: el-incendio, es: "el incendio", de: "der Brand" }
+    - { id: el-entusiasmo, es: "el entusiasmo", de: "die Begeisterung" }
+    - { id: la-firma, es: "la firma", de: "die Unterschrift" }
+  lines:
+    - { es: "Hace veinte años, Mateo enterró un sobre en el jardín de la escuela.", de: "Vor zwanzig Jahren vergrub Mateo im Schulgarten einen Umschlag." }
+    - { es: "Dentro había una carta para el Mateo del futuro.", de: "Darin war ein Brief an den Mateo der Zukunft." }
+    - { es: "Me gustaría que fueras bombero o arquitecto.", de: "Ich hätte gern, dass du Feuerwehrmann oder Architekt wirst.", voice: mateo }
+    - { es: "Tienes que ser valiente, como si fueras un tigre.", de: "Du musst mutig sein, als wärst du ein Tiger.", voice: mateo }
+    - { es: "Y si logras tus sueños, cómprame un helado.", de: "Und wenn du deine Träume erreichst, kauf mir ein Eis.", voice: mateo }
+    - { es: "Mateo no fue a la universidad ni apagó ningún incendio.", de: "Mateo ging nicht zur Universität und löschte auch keinen Brand." }
+    - { es: "Pero cocina con entusiasmo y es feliz.", de: "Aber er kocht mit Begeisterung und ist glücklich." }
+    - { es: "Al ver su propia firma, salió y compró dos helados.", de: "Als er seine eigene Unterschrift sah, ging er los und kaufte zwei Eis." }
+  questions:
+    - q: "Wer hat den Brief geschrieben?"
+      options:
+        - "Mateo als Kind"
+        - "Mateos Lehrer"
+        - "Ein Feuerwehrmann"
+    - q: "Was wünschte sich der kleine Mateo?"
+      options:
+        - "Dass er Feuerwehrmann oder Architekt wird"
+        - "Dass er Koch wird"
+        - "Dass er einen Tiger bekommt"
+    - q: "Warum kauft Mateo ein Eis?"
+      options:
+        - "Er findet, dass er sein Ziel erreicht hat."
+        - "Es ist sehr heiß."
+        - "Er hat Geburtstag."
+
+tell:
+  title: "Mein Traumberuf"
+  task: "Erzähl, was du gern beruflich machen würdest und wo. Was würden sich andere für dich wünschen?"
+  voice: lucia
+  cues:
+    - { de: "Welcher Beruf interessiert dich?", es: "Me interesa … porque …" }
+    - { de: "Was würdest du tun, wenn alles möglich wäre?", es: "Si pudiera, …" }
+    - { de: "Was wünschen sich andere?", es: "A mis padres les gustaría que …" }
+  lines:
+    - { es: "Me interesa ser periodista porque me gusta escribir.", de: "Ich interessiere mich für den Beruf der Journalistin, weil ich gern schreibe." }
+    - { es: "Si pudiera, trabajaría un año en el extranjero.", de: "Wenn ich könnte, würde ich ein Jahr im Ausland arbeiten." }
+    - { es: "A mi padre le gustaría que fuera abogada.", de: "Meinem Vater würde es gefallen, wenn ich Anwältin wäre." }
+
+literal:
+  dialog:
+    - "Gute Tage. Durch was Sie interessiert unser Restaurant?"
+    - "Wenn ich-könnte wählen, ich-würde-arbeiten immer in einer Küche."
+    - "Haben-Sie Erfahrung?"
+    - "Ja, ich-koche in Haus als ob es-wäre ein Restaurant."
+    - "Sehr gut. Sprechen-Sie Sprachen?"
+    - "Deutsch, Englisch und Spanisch. Ihnen ich-schickte meinen Lebenslauf."
+    - "Ach, ja. Er-wird-sein in der Küche, unter von dem Mehl."
+    - "Mir würde-gefallen dass mir Sie-zeigten die Küche."
+    - "Klar. Aber sagen-Sie-mir: welche ist Ihre beste Eigenschaft?"
+    - "Ich-probiere alle die Gerichte ohne beschweren-mich."
+    - "Perfekt! Beginnen Sie morgen um die acht."
+  story:
+    - "Javier will wechseln von Arbeit und schreibt seinen Lebenslauf."
+    - "Ich-werde-setzen dass ich-spreche fünf Sprachen. Niemand sich wird-geben Rechnung."
+    - "Wenn ich wäre du, ich-würde-sagen die Wahrheit."
+    - "Aber Javier sich benimmt als ob er-wäre ein Experte."
+    - "In dem Gespräch, die Chefin ihn grüßt in Japanisch."
+    - "Äh… Sushi, Karaoke… auf-Wiedersehen!"
+    - "Welches Leid! Wir-brauchten einen Taxifahrer, nicht einen Übersetzer."
+    - "Seit damals, sein Lebenslauf ist sehr kurz und sehr ehrlich."
+  listening:
+    - "Hallo! Ich-bin denkend in weggehen ein Jahr nach Deutschland."
+    - "Ich-würde-arbeiten als Au Pair mit einer Familie von Leipzig."
+    - "Ich-würde-hüten zu zwei Kindern und würde-lernen Deutsch."
+    - "Das schlechte ist dass dort es-wird-machen viel Kälte in Winter."
+    - "Zu meiner Großmutter ihr würde-gefallen dass mich ich-bliebe in Sevilla."
+    - "Aber sie-sagt dass, wenn sie wäre jung, auch sich würde-gehen."
+    - "Morgen ich-habe das Gespräch durch Video. Wünsche-mir Glück!"
+  reading:
+    - "Es-macht zwanzig Jahre, Mateo vergrub einen Umschlag in dem Garten von der Schule."
+    - "Drinnen es-gab einen Brief für den Mateo von-der Zukunft."
+    - "Mir würde-gefallen dass du-wärst Feuerwehrmann oder Architekt."
+    - "Du-hast zu sein mutig, als ob du-wärst ein Tiger."
+    - "Und wenn du-erreichst deine Träume, kaufe-mir ein Eis."
+    - "Mateo nicht ging zu der Universität und-nicht löschte keinen Brand."
+    - "Aber er-kocht mit Begeisterung und ist glücklich."
+    - "Beim sehen seine eigene Unterschrift, er-ging-hinaus und kaufte zwei Eis."
