@@ -1,11 +1,14 @@
 import { useEffect, useState } from 'react'
 import { units, type Item } from '../content'
+import { levelOf } from '../core/leaderboard'
 import type { Progress } from '../core/progress'
 import { seeded } from '../core/random'
 import { needsRefill, PENALTY_SECONDS, refill, solve, SPRINT_SECONDS, sprintDeck, sprintWords, startBoard, tierOf, type Slot } from '../core/sprint'
 import { playAudio, preloadAudio, stopAudio } from '../platform/audio'
+import { membership, queueResult } from '../platform/leaderboard'
 import { CloseButton, Lines } from './controls'
 import { Medal, toNextTier } from './Medal'
+import { Ranking } from './Ranking'
 import { language } from '../language'
 
 type Side = 'text' | 'de'
@@ -26,7 +29,7 @@ function Round({ progress, onFinish, onClose, onRestart }: Props & { onRestart: 
   const [game] = useState(() => {
     const rng = seeded(Date.now())
     const words = sprintWords(units, progress)
-    return { rng, words, deck: sprintDeck(words, progress, rng), best: progress.sprintBest ?? 0 }
+    return { rng, words, level: levelOf(words.length), member: membership(), deck: sprintDeck(words, progress, rng), best: progress.sprintBest ?? 0 }
   })
   const [board, setBoard] = useState(() => startBoard(game.words, game.deck, game.rng))
   const [left, setLeft] = useState(SPRINT_SECONDS * 1000)
@@ -55,6 +58,7 @@ function Round({ progress, onFinish, onClose, onRestart }: Props & { onRestart: 
     if (!over) return
     stopAudio()
     onFinish(board.solved)
+    queueResult(board.solved, game.level)
     // Nur beim Ende der Runde, danach ändert sich das Ergebnis nicht mehr.
     // oxlint-disable-next-line react-hooks/exhaustive-deps
   }, [over])
@@ -94,6 +98,12 @@ function Round({ progress, onFinish, onClose, onRestart }: Props & { onRestart: 
           </p>
           {game.best > 0 && <p>{record ? `Dein alter Rekord war ${game.best}.` : `Dein Rekord ist ${game.best}.`}</p>}
         </section>
+        {game.member && (
+          <section>
+            <h2>Rangliste</h2>
+            <Ranking member={game.member} level={game.level} />
+          </section>
+        )}
         {missed.length > 0 && (
           <section>
             <h2>Noch wacklig</h2>

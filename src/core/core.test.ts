@@ -11,6 +11,7 @@ import { cellOwners, CELLS, COLUMNS } from './picture'
 import { EXAM_RATE, examScores, isExamOpen, type Skills } from './exam'
 import { emptyProgress, finishSession, finishSprint, grade, parseProgress, passExam, skipUnits, type Progress } from './progress'
 import { audioFrames, BYTES_PER_SECOND, joinClips } from './mp3'
+import { addResult, levelOf, newGroup, ranked, readGroup, showGroup, weekStart } from './leaderboard'
 import { seeded } from './random'
 import { advance, answered, firstTry, newResults, startRun } from './run'
 import { firstOpenUnit, placementSteps, heardScenes, buildSession, dueItems, nextUp, openScenes, unitsToKeep, type Step } from './session'
@@ -126,6 +127,29 @@ describe('Einstufung', () => {
     expect(Object.keys(after.cards)).toEqual([id(first), id(second)])
     expect(firstOpenUnit(units, after)).toBe(2)
     expect(after.days).toEqual([])
+  })
+})
+
+describe('Rangliste', () => {
+  it('teilt gleiche Plätze und lässt danach einen aus', () => {
+    const entries = [30, 50, 50, 10].map((pairs, i) => ({ name: `${i}`, level: 1, pairs, own: false }))
+    expect(ranked(entries).map((e) => [e.name, e.rank])).toEqual([['1', 1], ['2', 1], ['0', 3], ['3', 4]])
+  })
+  it('liest Codes so, wie man sie abtippt', () => {
+    const group = newGroup(new Uint8Array([0, 30, 31, 61, 100, 200, 254, 255]))
+    expect(readGroup(` ${showGroup(group).toLowerCase()} `)).toBe(group)
+    expect(readGroup('ABCD-EFG0')).toBeUndefined()
+    expect(readGroup('ABC')).toBeUndefined()
+  })
+  it('hebt je Woche und Klasse nur das beste Ergebnis auf', () => {
+    const result = { language: 'it', week: '2026-12-28', level: 1, pairs: 20 }
+    const waiting = [{ ...result, pairs: 30 }, { ...result, level: 2 }].reduce(addResult, [result])
+    expect(waiting).toEqual([{ ...result, pairs: 30 }, { ...result, level: 2 }])
+    expect(addResult(waiting, { ...result, pairs: 5 })).toContainEqual({ ...result, pairs: 30 })
+  })
+  it('beginnt die Woche am Montag und kennt die Klassen', () => {
+    expect(weekStart('2027-01-03')).toBe('2026-12-28')
+    expect([10, 100, 101, 300, 301].map(levelOf)).toEqual([1, 1, 2, 2, 3])
   })
 })
 

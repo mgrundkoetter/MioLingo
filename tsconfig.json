@@ -15,5 +15,5 @@
     "paths": { "#sprache/*": ["./sprachen/it/*"] },
     "types": ["vite/client", "vite-plugin-pwa/client", "node"]
   },
-  "include": ["src", "e2e", "sprachen", "*.ts"]
+  "include": ["src", "rangliste", "e2e", "sprachen", "*.ts"]
 }

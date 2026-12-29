@@ -183,6 +183,8 @@ npm run dev
 | `npm run audio` | Fehlende oder geänderte Audiodateien erzeugen (Mac mit Apple Silicon, `uv` und `ffmpeg`) |
 | `npm run audio:check` | Alle Aufnahmen per Spracherkennung prüfen |
 
+Den Dienst für die gemeinsame Rangliste beschreibt [rangliste/README.md](rangliste/README.md).
+
 Alle Befehle gelten für Italienisch. Mit `SPRACHE=en` davor, zum Beispiel `SPRACHE=en npm run dev`, gelten sie für Englisch, mit `SPRACHE=fr` für Französisch und mit `SPRACHE=es` für Spanisch. `npm run build` und `npm test` nehmen alle vier Sprachen.
 
 Jeder Push auf `main` wird nach grünen Tests veröffentlicht. Geplant wird über [Issues](https://github.com/mgrundkoetter/MioLingo/issues) und [Milestones](https://github.com/mgrundkoetter/MioLingo/milestones).

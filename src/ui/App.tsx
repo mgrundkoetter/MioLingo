@@ -8,6 +8,7 @@ import { seeded } from '../core/random'
 import { answered, firstTry, type Run } from '../core/run'
 import { buildSession, unitsToKeep, type Session, type SessionMode } from '../core/session'
 import { keepAudio, stopAudio, unlockAudio } from '../platform/audio'
+import { hasLeaderboard, sendResults } from '../platform/leaderboard'
 import { keepStorage, loadProgress, saveProgress } from '../platform/storage'
 import { DoneView, type Result } from './DoneView'
 import { HomeView } from './HomeView'
@@ -15,6 +16,7 @@ import { ListenView } from './ListenView'
 import { PlacementView } from './PlacementView'
 import { SessionView } from './SessionView'
 import { SprintView } from './SprintView'
+import { LeaderboardView } from './LeaderboardView'
 import { SettingsView } from './SettingsView'
 import { TopicsView } from './TopicsView'
 import { UnitView } from './UnitView'
@@ -52,6 +54,13 @@ export function App() {
     }
   }, [kept])
 
+  useEffect(() => {
+    const send = () => void sendResults().catch(() => {})
+    send()
+    window.addEventListener('online', send)
+    return () => window.removeEventListener('online', send)
+  }, [])
+
   const finish = (run: Run, { lesson, isNew, scene, test, exam }: Session) => {
     const day = toDay(new Date())
     const passed = exam ? examScores(exam.skills, run.results).every((s) => s.passed) : test && firstTry(run) >= PASS_RATE * answered(run)
@@ -82,7 +91,7 @@ export function App() {
   }
 
   const unit = units.find((u) => hash === `#/einheit/${u.id}`)
-  const atHome = !session && !sprinting && !placing && !result && !unit && hash !== '#/einstellungen' && hash !== '#/hoeren' && hash !== '#/themen'
+  const atHome = !session && !sprinting && !placing && !result && !unit && hash !== '#/einstellungen' && hash !== '#/hoeren' && hash !== '#/themen' && hash !== '#/rangliste'
   useUpdates(atHome)
 
   if (session) {
@@ -140,6 +149,7 @@ export function App() {
 
   if (unit) return <UnitView unit={unit} progress={progress} onStart={start} />
   if (hash === '#/hoeren') return <ListenView progress={progress} />
+  if (hash === '#/rangliste' && hasLeaderboard) return <LeaderboardView progress={progress} />
   if (hash === '#/themen') {
     return (
       <TopicsView

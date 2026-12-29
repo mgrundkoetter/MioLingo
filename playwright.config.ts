@@ -11,6 +11,7 @@ export default defineConfig({
   webServer: {
     command: 'npm run build && npm run preview -- --port 4173 --strictPort',
     url,
+    env: { VITE_RANGLISTE: 'http://localhost:8787', VITE_RANGLISTE_KONTAKT: 'Test' },
     reuseExistingServer: !process.env.CI,
   },
 })

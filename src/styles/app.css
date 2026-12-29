@@ -95,6 +95,8 @@
 .medal.big { width: 104px; margin-bottom: var(--space-xs); }
 .rank { display: flex; align-items: center; gap: var(--space-sm); }
 .rank span { display: block; }
+.ranking li { padding: var(--space-xs) var(--space-sm); display: grid; grid-template-columns: 2rem minmax(0, 1fr) auto; border-radius: var(--radius-control); overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.ranking .own { background: var(--color-paper-3); font-weight: 700; }
 .tally { display: flex; align-items: center; justify-content: flex-end; gap: var(--space-xs); }
 .tally .medal { width: 32px; border-radius: 6px; }
 

@@ -10,6 +10,7 @@ import { MIN_WORDS, SPRINT_SECONDS, sprintWords, tierOf } from '../core/sprint'
 import { streak } from '../core/streak'
 import { needsInstall } from '../platform/install'
 import { playAudio } from '../platform/audio'
+import { hasLeaderboard } from '../platform/leaderboard'
 import { Figure } from './Figure'
 import { useClip } from './hooks'
 import { Medal, toNextTier } from './Medal'
@@ -277,6 +278,11 @@ export function HomeView({ progress, today, onStart, onPlacement, onSchool, onSp
               <button className="btn" onClick={onSprint}>
                 Los geht’s
               </button>
+              {hasLeaderboard && (
+                <a className="btn" href="#/rangliste">
+                  Rangliste
+                </a>
+              )}
             </section>
           )}
 

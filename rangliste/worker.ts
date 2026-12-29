@@ -1,0 +1,92 @@
+import { addDays } from '../src/core/dates'
+import { deleteSchema, listSchema, reportSchema, weekStart } from '../src/core/leaderboard'
+
+type Statement = { bind(...values: unknown[]): Statement; run(): Promise<unknown>; all<T>(): Promise<{ results: T[] }> }
+
+export type Env = {
+  DB: { prepare(sql: string): Statement }
+  LIMIT: { limit(options: { key: string }): Promise<{ success: boolean }> }
+
+  /** Adressen, von denen die App kommen darf, mit Komma getrennt */
+  ORIGINS: string
+}
+
+/** Wochen, die nach ihrem Ende noch gespeichert bleiben. So lange nimmt der Dienst auch verspätete Ergebnisse an. */
+const KEPT_WEEKS = 2
+
+const MAX_ENTRIES = 100
+const MAX_BODY = 1000
+
+const today = () => new Date().toISOString().slice(0, 10)
+const oldestWeek = () => addDays(weekStart(today()), -7 * KEPT_WEEKS)
+
+/** Gespeichert wird nur die Prüfsumme. Mit der Kennung selbst lassen sich Einträge löschen, sie verlässt das Gerät sonst nie. */
+async function hash(device: string) {
+  const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(device))
+  return Array.from(new Uint8Array(digest), (byte) => byte.toString(16).padStart(2, '0')).join('')
+}
+
+async function report(body: unknown, device: string, { DB }: Env) {
+  const { group, language, week, level, name, pairs } = reportSchema.parse(body)
+
+  // In östlichen Zeitzonen beginnt die Woche vor der UTC-Zeit.
+  if (week < oldestWeek() || week > addDays(today(), 1)) return new Response(null, { status: 400 })
+  await DB.prepare(
+    `INSERT INTO results (group_code, language, week, device, level, name, pairs)
+     SELECT ?1, ?2, ?3, ?4, ?5, ?6, ?7
+     WHERE (SELECT COUNT(*) FROM results WHERE group_code = ?1 AND language = ?2 AND week = ?3) < ?8
+       OR EXISTS (SELECT 1 FROM results WHERE group_code = ?1 AND language = ?2 AND week = ?3 AND device = ?4 AND level = ?5)
+     ON CONFLICT DO UPDATE SET name = excluded.name, pairs = MAX(pairs, excluded.pairs)`,
+  )
+    .bind(group, language, week, device, level, name, pairs, MAX_ENTRIES)
+    .run()
+  return new Response(null, { status: 204 })
+}
+
+async function list(body: unknown, device: string, { DB }: Env) {
+  const { group, language, week } = listSchema.parse(body)
+  const { results } = await DB.prepare('SELECT name, level, pairs, device = ?4 AS own FROM results WHERE group_code = ?1 AND language = ?2 AND week = ?3 ORDER BY pairs DESC')
+    .bind(group, language, week, device)
+    .all<{ name: string; level: number; pairs: number; own: number }>()
+  return Response.json(results.map((entry) => ({ ...entry, own: !!entry.own })))
+}
+
+async function remove(_: unknown, device: string, { DB }: Env) {
+  await DB.prepare('DELETE FROM results WHERE device = ?1').bind(device).run()
+  return new Response(null, { status: 204 })
+}
+
+const ACTIONS: Record<string, typeof report> = { '/melden': report, '/liste': list, '/loeschen': remove }
+
+async function answer(request: Request, env: Env): Promise<Response> {
+  const action = ACTIONS[new URL(request.url).pathname]
+  if (!action) return new Response(null, { status: 404 })
+  if (request.method !== 'POST') return new Response(null, { status: 405 })
+  if (Number(request.headers.get('Content-Length')) > MAX_BODY) return new Response(null, { status: 413 })
+
+  try {
+    const body: unknown = JSON.parse(await request.text())
+    const device = await hash(deleteSchema.parse(body).device)
+    if (!(await env.LIMIT.limit({ key: device })).success) return new Response(null, { status: 429 })
+    return await action(body, device, env)
+  } catch (error) {
+    const invalid = error instanceof SyntaxError || (error instanceof Error && error.name === 'ZodError')
+    return new Response(null, { status: invalid ? 400 : 503 })
+  }
+}
+
+export default {
+  async fetch(request: Request, env: Env) {
+    const origin = request.headers.get('Origin') ?? ''
+    if (!env.ORIGINS.split(',').includes(origin)) return new Response(null, { status: 403 })
+    const response = await answer(request, env)
+    response.headers.set('Access-Control-Allow-Origin', origin)
+    response.headers.set('Vary', 'Origin')
+    response.headers.set('Cache-Control', 'no-store')
+    return response
+  },
+
+  async scheduled(_: unknown, { DB }: Env) {
+    await DB.prepare('DELETE FROM results WHERE week < ?1').bind(oldestWeek()).run()
+  },
+}
