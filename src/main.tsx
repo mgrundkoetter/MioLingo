@@ -3,13 +3,14 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import '#sprache/theme.css'
 import './styles/app.css'
-import { resumeApp } from './platform/switch'
+import { language } from './language'
+import { rememberLanguage } from './platform/languages'
 import { App } from './ui/App'
 
-if (!resumeApp()) {
-  createRoot(document.getElementById('root')!).render(
-    <StrictMode>
-      <App />
-    </StrictMode>,
-  )
-}
+rememberLanguage(language.path)
+
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)

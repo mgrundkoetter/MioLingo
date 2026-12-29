@@ -1,5 +1,6 @@
 import type app from '#sprache/app.json'
 import { language } from '#sprache/language'
+import { apps } from './apps'
 
 /** Was die Oberfläche über die gelernte Sprache wissen muss. Alles Weitere steht in den Inhalten. */
 export type Language = typeof app & {
@@ -37,8 +38,6 @@ export type Language = typeof app & {
   unify?: (text: string) => string
 }
 
-const apps = import.meta.glob<typeof app>('/sprachen/*/app.json', { eager: true, import: 'default' })
-
-export const otherApps = Object.values(apps).filter(({ code }) => code !== language.code).sort((a, b) => a.language.localeCompare(b.language))
+export const otherApps = apps.filter(({ code }) => code !== language.code)
 
 export { language }

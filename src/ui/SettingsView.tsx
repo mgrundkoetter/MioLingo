@@ -6,12 +6,11 @@ import { firstOpenUnit } from '../core/session'
 import { belongsTo, emptyProgress, parseProgress, type Progress } from '../core/progress'
 import { exportProgress } from '../platform/storage'
 import { BackLink } from './controls'
-import { isInstalled } from '../platform/install'
-import { appUrl, canSwitch, rememberApp } from '../platform/switch'
 import { AnswerSettings } from './AnswerSettings'
+import { LanguageSettings } from './LanguageSettings'
 import { MicrophoneSettings } from './MicrophoneSettings'
 import { PronunciationSettings } from './PronunciationSettings'
-import { language, otherApps } from '../language'
+import { language } from '../language'
 import { appVersion, reportUrl } from './report'
 
 type Props = { progress: Progress; today: Day; onReplace: (progress: Progress) => void; onPlacement: () => void; onPath: (id: Path['id']) => void }
@@ -161,28 +160,7 @@ export function SettingsView({ progress, today, onReplace, onPlacement, onPath }
             </a>
           </section>
 
-          <section className="note">
-            <h2>Andere Sprachen</h2>
-            <p>Die App gibt es auch für {otherApps.map((app) => app.language).join(', ').replace(/, (?!.*, )/, ' und ')}. {canSwitch() ? 'Jede Sprache hat ihren eigenen Lernstand.' : 'Jede Sprache ist eine eigene App mit eigenem Lernstand.'}</p>
-            <ul className="flags">
-              {otherApps.map((app) => (
-                <li key={app.code}>
-                  <a href={appUrl(app.path)} onClick={() => rememberApp(app.path)}>
-                    <span className="flag" aria-hidden="true">
-                      {app.flag}
-                    </span>
-                    <span className="strong">{app.language}</span>
-                    <span className="small">{app.name}</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-            <p className="small">
-              {canSwitch()
-                ? 'Tippe auf eine Flagge, um die Sprache zu wechseln. Beim nächsten Start öffnet sich die zuletzt gewählte.'
-                : `${isInstalled() ? 'Die Links öffnen sich in Safari. Leg die App dort' : 'Tippe auf eine Flagge und leg die App'} über „Teilen“ und „Zum Home-Bildschirm“ ab.`}
-            </p>
-          </section>
+          <LanguageSettings />
 
           <section className="note">
             <h2>Neu beginnen</h2>
