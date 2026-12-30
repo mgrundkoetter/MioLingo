@@ -1,14 +1,24 @@
+import { voiceOf } from '#sprache/cast.mjs'
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { sceneLines, units, type Scene } from '../content'
+import { NARRATOR, sceneLines, units, type Scene, type Voice } from '../content'
 import type { Progress } from '../core/progress'
 import { heardScenes } from '../core/session'
-import { controlPlayer, joinAudio, onPlayer, pausePlayer, playJoined, playerTime, resumePlayer, seekPlayer, stopAudio, unlockAudio, type Joined } from '../platform/audio'
+import { clearPlayer, controlPlayer, joinAudio, onPlayer, pausePlayer, playJoined, playerTime, resumePlayer, seekPlayer, stopAudio, unlockAudio, type Joined } from '../platform/audio'
 import { BackLink, SoundError } from './controls'
+import { Figure } from './Figure'
 import { LineText } from './LineText'
+import { portraitOf } from './portrait'
 import { SCENE_NAMES } from './sceneNames'
 import { language } from '../language'
 
 const unitTitle = (scene: Scene) => units.find((u) => u.id === scene.unitId)!.title
+
+/** Wer im Stück zu hören ist. Fremde bekommen kein Gesicht. */
+function speakerOf(scene: Scene): Voice | undefined {
+  if (scene.kind === 'dialog') return scene.partner
+  if (scene.kind === 'listening') return scene.figure
+  return scene.kind === 'reading' ? voiceOf(scene.id.replace('/', '.')) : NARRATOR
+}
 
 /** Bekannte Texte am Stück, ohne Aufgabe. Jedes Stück ist eine einzige Tondatei, damit es bei gesperrtem Bildschirm weiterläuft. */
 export function ListenView({ progress }: { progress: Progress }) {
@@ -21,6 +31,19 @@ export function ListenView({ progress }: { progress: Progress }) {
   const [failed, setFailed] = useState(false)
   const joined = useRef(new Map<number, Promise<Joined>>())
   const starts = useRef<number[]>([])
+  const gallery = useRef<HTMLDivElement>(null)
+  const portraits = useRef(new Map<string, string>())
+  const [speakers] = useState(() => [...new Set(scenes.flatMap((scene) => speakerOf(scene) ?? []))])
+
+  // Vorab, damit das Bild auch beim Wechsel im Hintergrund bereitliegt.
+  useEffect(() => {
+    speakers.forEach((who, i) => {
+      portraitOf(gallery.current!.children[i] as SVGSVGElement).then(
+        (picture) => portraits.current.set(who, picture),
+        () => {},
+      )
+    })
+  }, [speakers])
 
   const prepare = useCallback(
     (index: number) => {
@@ -48,7 +71,7 @@ export function ListenView({ progress }: { progress: Progress }) {
           starts.current = piece.starts
           return piece
         }),
-        { title: scene.title, album: unitTitle(scene) },
+        { title: scene.title, album: unitTitle(scene), picture: portraits.current.get(speakerOf(scene) ?? '') },
       )
       setFailed(!ok)
 
@@ -68,6 +91,7 @@ export function ListenView({ progress }: { progress: Progress }) {
     return () => {
       for (const remove of removers) remove()
       stopAudio()
+      clearPlayer()
       for (const piece of pieces.values()) piece.then(({ url }) => URL.revokeObjectURL(url)).catch(() => {})
       pieces.clear()
     }
@@ -169,6 +193,12 @@ export function ListenView({ progress }: { progress: Progress }) {
             </section>
           )}
         </div>
+      </div>
+
+      <div hidden ref={gallery}>
+        {speakers.map((who) => (
+          <Figure key={who} who={who} />
+        ))}
       </div>
     </main>
   )

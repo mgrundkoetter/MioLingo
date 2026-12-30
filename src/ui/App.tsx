@@ -1,12 +1,12 @@
 import { useEffect, useState } from 'react'
-import { examAudio, exams, figures, paths, unitAudio, unitItems, units } from '../content'
+import { paths, unitItems, units } from '../content'
 import { toDay } from '../core/dates'
-import { examScores, isExamOpen } from '../core/exam'
+import { examScores } from '../core/exam'
 import { choosePath, chooseTopic, courseOf, pathOf } from '../core/path'
 import { finishSession, finishSprint, grade, PASS_RATE, passExam, skipUnits } from '../core/progress'
 import { seeded } from '../core/random'
 import { answered, firstTry, type Run } from '../core/run'
-import { buildSession, unitsToKeep, type Session, type SessionMode } from '../core/session'
+import { buildSession, type Session, type SessionMode } from '../core/session'
 import { keepAudio, stopAudio, unlockAudio } from '../platform/audio'
 import { hasLeaderboard, sendResults } from '../platform/leaderboard'
 import { keepStorage, loadProgress, saveProgress } from '../platform/storage'
@@ -37,14 +37,9 @@ export function App() {
   useEffect(() => saveProgress(progress), [progress])
 
   const path = pathOf(paths, progress)
-  const openExams = exams.filter((e) => isExamOpen(units, e.stage, progress))
-  const kept = [...unitsToKeep(units, progress, courseOf(path, progress)), ...openExams].map((part) => part.id).join()
   useEffect(() => {
-    const ids = kept.split(',')
     const keep = () => {
-      if (navigator.onLine && document.visibilityState === 'visible') {
-        keepAudio([...figures.map((f) => f.audioId), ...units.filter((u) => ids.includes(u.id)).flatMap(unitAudio), ...exams.filter((e) => ids.includes(e.id)).flatMap(examAudio)]).catch(() => {})
-      }
+      if (navigator.onLine && document.visibilityState === 'visible') keepAudio().catch(() => {})
     }
     keep()
     window.addEventListener('online', keep)
@@ -53,7 +48,7 @@ export function App() {
       window.removeEventListener('online', keep)
       document.removeEventListener('visibilitychange', keep)
     }
-  }, [kept])
+  }, [])
 
   useEffect(() => {
     const send = () => void sendResults().catch(() => {})

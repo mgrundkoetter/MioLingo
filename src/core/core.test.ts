@@ -14,7 +14,7 @@ import { audioFrames, BYTES_PER_SECOND, joinClips } from './mp3'
 import { addResult, levelOf, newGroup, ranked, readGroup, showGroup, weekStart } from './leaderboard'
 import { seeded } from './random'
 import { advance, answered, firstTry, newResults, startRun } from './run'
-import { firstOpenUnit, placementSteps, heardScenes, buildSession, dueItems, nextUp, openScenes, unitsToKeep, type Step } from './session'
+import { firstOpenUnit, placementSteps, heardScenes, buildSession, dueItems, nextUp, openScenes, type Step } from './session'
 import { entryUnit, isPlaced, place, startPlacement, testedUnit } from './placement'
 import { MIN_WORDS, needsRefill, refill, solve, sprintDeck, sprintWords, startBoard, nextTier, tierOf } from './sprint'
 import { isSecure, MAX_LEVEL, review } from './srs'
@@ -432,11 +432,6 @@ describe('buildSession', () => {
     const next = nextUp(units, finishSession(emptyProgress(), all.map((part) => part.id), today), today)
     expect(next.scene).toBeUndefined()
     expect(next.lesson?.id).toBe(units[2]!.lessons[0]!.id)
-  })
-  it('hält Begonnenes und die nächsten zwei Einheiten bereit', () => {
-    expect(unitsToKeep(units, emptyProgress())).toEqual(units.slice(0, 2))
-    const first = finishSession(emptyProgress(), units[0]!.lessons.map((l) => l.id), today)
-    expect(unitsToKeep(units, first)).toEqual(units.slice(0, 3))
   })
   it('findet Fälliges nach Datum sortiert', () => {
     const progress = learned(3)

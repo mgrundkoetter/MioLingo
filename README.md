@@ -175,12 +175,12 @@ Englisch, Französisch und Spanisch funktionieren genauso, haben aber einen eige
 </p>
 
 - **Wechseln:** Ab der zweiten Sprache erscheint auf der Startseite oben ein Globus. Dort tippst du auf die Flagge. Beim nächsten Start öffnet sich die zuletzt gewählte Sprache.
-- **Hinzufügen und entfernen:** In den Einstellungen hat jede Sprache einen Schalter. Schaltest du eine aus, werden ihre Inhalte vom Gerät gelöscht. Dein Lernstand bleibt erhalten.
+- **Hinzufügen und entfernen:** In den Einstellungen hat jede Sprache einen Schalter. Daneben steht, wie viel Speicher sie belegt. Schaltest du eine aus, werden ihre Inhalte vom Gerät gelöscht. Dein Lernstand bleibt erhalten.
 - **Gemeinsame Einstellungen:** Mikrofon, Bewertung der Aussprache und das Bestätigen von Antworten gelten für alle Sprachen.
 
 Hast du bisher eine eigene App für Englisch, Französisch oder Spanisch? Sichere dort ein Backup und lade es in MioLingo in den Einstellungen derselben Sprache. Danach kannst du die einzelne App löschen.
 
-Deine begonnenen und die nächsten Einheiten funktionieren auch ohne Internet, sobald die App sie einmal geladen hat.
+Jede Sprache lädt mit allen Aufnahmen 30 bis 45 MB. Danach funktioniert sie auch ohne Internet.
 
 Dein Lernstand liegt nur auf deinem Gerät. Wenn du die App löschst, ist er weg. Sichere ihn deshalb ab und zu unter Einstellungen als Backup.
 

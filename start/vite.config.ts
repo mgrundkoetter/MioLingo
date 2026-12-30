@@ -33,6 +33,9 @@ export default defineConfig({
 
         // Die Adressen darunter gehören den Service Workern der Sprachen.
         navigateFallback: null,
+
+        // Workbox hielte auch die Speicher der Sprachen für veraltet, weil ihre Namen die Adresse der Startseite enthalten.
+        cleanupOutdatedCaches: false,
       },
     }),
   ],

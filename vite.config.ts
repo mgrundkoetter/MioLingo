@@ -1,6 +1,6 @@
 import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { readdirSync, readFileSync } from 'node:fs'
+import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 import { defineConfig } from 'vitest/config'
@@ -20,16 +20,21 @@ const yaml = {
   },
 }
 
+const clips = () =>
+  readdirSync(`${pack}public/audio`)
+    .filter((file) => file.endsWith('.mp3'))
+    .map((file) => {
+      const data = readFileSync(`${pack}public/audio/${file}`)
+      return { name: file.slice(0, -4), version: createHash('md5').update(data).digest('hex').slice(0, 8), size: data.length }
+    })
+
 /** Neue Aufnahmen bekommen dadurch eine neue Adresse und verdrängen alte aus dem Speicher. */
 const audioVersions = {
   name: 'audio-versions',
   resolveId: (id: string) => (id === 'virtual:audio-versions' ? `\0${id}` : undefined),
   load(id: string) {
     if (id !== '\0virtual:audio-versions') return
-    const entries = readdirSync(`${pack}public/audio`)
-      .filter((file) => file.endsWith('.mp3'))
-      .map((file) => [file.slice(0, -4), createHash('md5').update(readFileSync(`${pack}public/audio/${file}`)).digest('hex').slice(0, 8)])
-    return `export default ${JSON.stringify(Object.fromEntries(entries))}`
+    return `export default ${JSON.stringify(Object.fromEntries(clips().map(({ name, version }) => [name, version])))}`
   },
 }
 
@@ -43,6 +48,13 @@ const page = {
       { tag: 'link', attrs: { rel: 'apple-touch-icon', href: '/MioLingo/fliese-180.png' } },
     ],
   }),
+}
+
+/** Nennt alle Dateien der Sprache mit ihrer Größe. Damit lädt eine andere Sprache oder die Startseite sie samt Aufnahmen und zeigt den Fortschritt. */
+function listFiles(manifest: { url: string; size: number }[]) {
+  const pages = Object.fromEntries(manifest.map(({ url, size }) => [url, size]))
+  const audio = Object.fromEntries(clips().map(({ name, version, size }) => [`audio/${name}.mp3?v=${version}`, size]))
+  writeFileSync(`dist/${code}/dateien.json`, JSON.stringify({ pages, clips: audio }))
 }
 
 export default defineConfig({
@@ -64,6 +76,12 @@ export default defineConfig({
 
         // Lädt nur, wer die Bewertung der Aussprache einschaltet.
         globIgnores: ['**/ort-wasm*'],
+        manifestTransforms: [
+          (manifest) => {
+            listFiles(manifest)
+            return { manifest }
+          },
+        ],
       },
     }),
   ],

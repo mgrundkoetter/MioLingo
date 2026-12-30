@@ -1,6 +1,7 @@
 import { useState } from 'react'
-import { isPronunciationOn, releasePronunciation, turnPronunciationOff, turnPronunciationOn } from '../platform/pronunciation'
+import { isPronunciationOn, pronunciationSize, releasePronunciation, turnPronunciationOff, turnPronunciationOn } from '../platform/pronunciation'
 import { Confirm } from './Confirm'
+import { StoredSize } from './StoredSize'
 import { Switch } from './Switch'
 
 export function PronunciationSettings() {
@@ -37,6 +38,7 @@ export function PronunciationSettings() {
       </p>
       <Switch on={on || progress !== undefined} disabled={progress !== undefined} onChange={(next) => (next ? void turnOn() : setLeaving(true))}>
         Aussprache bewerten
+        {on && <StoredSize measure={pronunciationSize} />}
       </Switch>
       {progress !== undefined && (
         <>

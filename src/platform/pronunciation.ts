@@ -1,5 +1,6 @@
 import { isSilent, type SpokenWord } from '../core/pronunciation'
 import { isSet, set } from './setting'
+import { storedSize } from './space'
 import type { Request, Response } from './pronunciation.worker'
 
 type Job = { resolve: (words: SpokenWord[]) => void; reject: (error: Error) => void; onProgress?: (percent: number) => void }
@@ -45,6 +46,11 @@ export async function scorePronunciation(url: string, text: string): Promise<Spo
   return isSilent(audio) ? [] : ask({ type: 'score', audio, text })
 }
 
+const MODEL_STORE = 'transformers-cache'
+
+/** Belegter Speicher in Bytes */
+export const pronunciationSize = () => storedSize([MODEL_STORE])
+
 export const isPronunciationOn = () => isSet('aussprache', 'an')
 
 export async function turnPronunciationOn(onProgress: (percent: number) => void) {
@@ -56,7 +62,7 @@ export async function turnPronunciationOn(onProgress: (percent: number) => void)
 export async function turnPronunciationOff() {
   set('aussprache', 'aus')
   releasePronunciation()
-  await caches.delete('transformers-cache')
+  await caches.delete(MODEL_STORE)
 }
 
 /** Beendet den Worker, das Modell belegt sonst dauerhaft viel Arbeitsspeicher. */

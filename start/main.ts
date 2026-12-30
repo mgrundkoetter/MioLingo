@@ -10,6 +10,7 @@ function choose() {
   const form = find<HTMLFormElement>('form')
   const button = find<HTMLButtonElement>('button')
   const status = find('[role="status"]')
+  const bar = find<HTMLProgressElement>('progress')
 
   const boxes = apps.map((app) => {
     const label = document.createElement('label')
@@ -26,14 +27,17 @@ function choose() {
   const load = async (chosen: AppInfo[]) => {
     lock(true)
     button.disabled = true
+    bar.hidden = false
     try {
       for (const app of chosen) {
-        status.textContent = `${app.language} wird geladen …`
-        await loadLanguage(app)
+        status.textContent = `${app.language} wird geladen, bitte lass die App offen …`
+        bar.value = 0
+        await loadLanguage(app, (percent) => (bar.value = percent))
       }
       location.replace(chosen[0]!.path)
     } catch {
       status.textContent = 'Das Laden hat nicht geklappt. Prüfe deine Verbindung und versuch es noch einmal.'
+      bar.hidden = true
       lock(false)
       update()
     }
@@ -48,6 +52,7 @@ function choose() {
   // Nach „Zurück“ stellt der Browser die Seite wieder her, wie sie war.
   window.addEventListener('pageshow', () => {
     lock(false)
+    bar.hidden = true
     status.textContent = ''
     update()
   })

@@ -1,7 +1,7 @@
 import { language } from '../language'
 import versions from 'virtual:audio-versions'
 import { joinClips } from '../core/mp3'
-import { audioStore } from './languages'
+import { audioStore, storeClips } from './clips'
 
 // iOS gibt ein Audio-Element erst nach einer Berührung frei. Deshalb spielt
 // ein einziges Element alles ab, und unlockAudio läuft beim Sitzungsstart.
@@ -58,17 +58,21 @@ function source(itemId: string): Promise<string> {
   return url
 }
 
-/** Hält die Dateien für die Nutzung ohne Internet bereit und räumt veraltete weg. */
-export async function keepAudio(itemIds: string[]) {
-  if (!('caches' in window)) return
+async function updateAudio() {
   const store = await caches.open(STORE)
   const valid = new Set(Object.keys(versions).map((id) => new URL(urlOf(id), location.href).href))
-  const stored = await store.keys()
-  await Promise.all(stored.filter((r) => !valid.has(r.url)).map((r) => store.delete(r)))
+  const outdated = (await store.keys()).filter((r) => !valid.has(r.url))
+  await Promise.all(outdated.map((r) => store.delete(r)))
+  await storeClips(STORE, [...valid])
+}
 
-  const present = new Set(stored.map((r) => r.url))
-  const missing = itemIds.filter((id) => !present.has(new URL(urlOf(id), location.href).href))
-  for (let i = 0; i < missing.length; i += 6) await Promise.allSettled(missing.slice(i, i + 6).map(fetchAudio))
+let updating: Promise<void> | undefined
+
+/** Hält alle Aufnahmen für die Nutzung ohne Internet bereit und räumt veraltete weg. Läuft höchstens einmal zur Zeit. */
+export async function keepAudio() {
+  if (!('caches' in window)) return
+  updating ??= updateAudio().finally(() => (updating = undefined))
+  await updating
 }
 
 /** Legt fest, wie iOS den Ton behandelt. „playback“ läuft auch bei gesperrtem Bildschirm und Stummschalter. */
@@ -150,10 +154,15 @@ export async function joinAudio(itemIds: string[]): Promise<Joined> {
 }
 
 /** Spielt ein verbundenes Stück und zeigt es auf dem Sperrbildschirm an. */
-export function playJoined(piece: Promise<Joined>, about: { title: string; album: string }) {
+export function playJoined(piece: Promise<Joined>, { title, album, picture }: { title: string; album: string; picture?: string }) {
   setAudioSession('playback')
-  if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({ ...about, artist: language.name })
+  if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title, album, artist: language.name, artwork: picture ? [{ src: picture, sizes: '512x512', type: 'image/png' }] : [] })
   return play(piece.then(({ url }) => url))
+}
+
+/** Nimmt Titel und Bild vom Sperrbildschirm. */
+export function clearPlayer() {
+  if ('mediaSession' in navigator) navigator.mediaSession.metadata = null
 }
 
 export const pausePlayer = () => player.pause()
@@ -182,6 +191,5 @@ export function controlPlayer({ next, previous }: { next?: () => void; previous:
   return () => {
     session.setActionHandler('nexttrack', null)
     session.setActionHandler('previoustrack', null)
-    session.metadata = null
   }
 }

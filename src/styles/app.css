@@ -41,6 +41,11 @@
   color: var(--color-paper);
 }
 .hero h1:not(.display) { font-size: var(--text-2xl); }
+
+/* Bleibt beim Scrollen stehen. Der Pixel Überlappung verhindert eine helle Fuge zur Fläche darunter. */
+.hero.pinned { position: sticky; top: 0; z-index: 1; margin-bottom: calc(-1 * var(--space-xl) - 1px); padding-bottom: var(--space-xs); }
+.pinned + .hero { padding-top: var(--space-md); }
+
 .next { display: grid; grid-template-columns: 132px minmax(0, 1fr); align-items: center; gap: var(--space-md); }
 .review { display: flex; align-items: center; justify-content: space-between; gap: var(--space-sm); margin-block: calc(-1 * var(--space-xs)); }
 /* Leer nimmt der Hinweis keinen Platz im Raster ein. */
@@ -235,7 +240,7 @@
 
 .player { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
 .player p { flex-basis: 100%; }
-.step progress { flex: none; width: 100%; }
+.step progress { flex: none; }
 .player.large { justify-content: center; align-items: center; gap: var(--space-md); }
 .player.large .listen { width: 104px; height: 104px; padding: 0; border-radius: 50%; background: var(--color-brand); color: var(--color-paper); }
 .player.large .listen svg { width: 48px; height: 48px; }
@@ -253,11 +258,6 @@ input[type="text"], textarea {
 }
 textarea { padding-block: var(--space-sm); resize: vertical; line-height: 1.5; }
 input::placeholder, textarea::placeholder { color: var(--color-muted); opacity: 1; }
-
-progress { appearance: none; flex: 1; height: 14px; border: 0; border-radius: var(--radius-pill); overflow: hidden; background: var(--color-paper-3); }
-progress::-webkit-progress-bar { background: var(--color-paper-3); }
-progress::-webkit-progress-value { background: var(--color-accent-deep); border-radius: var(--radius-pill); }
-progress::-moz-progress-bar { background: var(--color-accent-deep); }
 
 /* Listen */
 
@@ -394,6 +394,7 @@ span.chip { display: inline-flex; align-items: center; }
 .switch + .switch { border-top: var(--rule-hair) solid var(--color-rule); }
 .switch > span { display: flex; align-items: center; gap: var(--space-sm); }
 .switch .flag { font-size: var(--text-xl); }
+.switch .small { font-weight: 400; }
 .switch input { appearance: none; flex: none; width: 51px; height: 31px; margin: 0; padding: 2px; border-radius: var(--radius-pill); background: color-mix(in oklab, var(--color-muted) 55%, var(--color-paper)); transition: background var(--dur-short) var(--ease-out); }
 .switch input::before { content: ""; display: block; width: 27px; height: 27px; border-radius: 50%; background: var(--color-paper); box-shadow: 0 2px 5px oklch(0% 0 0 / 0.25); transition: translate var(--dur-short) var(--ease-out); }
 .switch input:checked { background: var(--color-brand); }
