@@ -1,10 +1,13 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
 import { button } from './solve'
+import { test } from './test'
 
 const START = '/MioLingo/'
 
 /** Das Laden einer Sprache dauert auf einem ausgelasteten Rechner länger als sonst. */
 const LOADING = { timeout: 20_000 }
+
+test.use({ keepAudio: true })
 
 /** Mit allen Aufnahmen wären es je Sprache rund 40 MB. */
 const CLIPS = 20

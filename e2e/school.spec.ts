@@ -1,5 +1,6 @@
-import { expect, test } from '@playwright/test'
+import { expect } from '@playwright/test'
 import { button } from './solve'
+import { test } from './test'
 
 const APP = '/MioLingo/en/'
 

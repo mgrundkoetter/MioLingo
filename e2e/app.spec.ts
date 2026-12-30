@@ -1,10 +1,11 @@
 import { readdirSync, readFileSync } from 'node:fs'
-import { expect, test, type Locator, type Page } from '@playwright/test'
+import { expect, type Locator, type Page } from '@playwright/test'
 import { parse } from 'yaml'
 import { button, solver } from './solve'
 import { packDir, readContent } from '../tools/pack.mjs'
 import { tokens } from '../src/core/tokens'
 import type { ExamSource } from '../src/content/schema'
+import { test } from './test'
 
 const { units, words, sentences, answerTiles, answerGap, solvePairs, solveStep } = solver('it')
 
@@ -180,21 +181,24 @@ test('fremde Datei wird als Backup abgelehnt', async ({ page }) => {
   await expect(page.getByText('kein Backup dieser App')).toBeVisible()
 })
 
-/** So viele Figuren stellen sich auf der Startseite vor. */
-test('alles Nötige liegt für die Nutzung ohne Internet bereit', async ({ page }) => {
-  test.setTimeout(90_000)
-  await page.goto('')
-  await page.evaluate(() => navigator.serviceWorker.ready.then(() => undefined))
-  const cached = () =>
-    page.evaluate(async () => {
-      const names = await caches.keys()
-      const keys = await Promise.all(names.map(async (n) => (await caches.open(n)).keys()))
-      return keys.flat().map((r) => new URL(r.url).pathname)
-    })
-  expect(await cached()).toContain('/MioLingo/it/index.html')
+test.describe('Offline', () => {
+  test.use({ keepAudio: true })
 
-  const clips = readdirSync(`${packDir('it')}public/audio`).filter((file) => file.endsWith('.mp3'))
-  await expect.poll(async () => (await cached()).filter((path) => path.endsWith('.mp3')).length, { timeout: 75_000 }).toBe(clips.length)
+  test('alles Nötige liegt für die Nutzung ohne Internet bereit', async ({ page }) => {
+    test.setTimeout(90_000)
+    await page.goto('')
+    await page.evaluate(() => navigator.serviceWorker.ready.then(() => undefined))
+    const cached = () =>
+      page.evaluate(async () => {
+        const names = await caches.keys()
+        const keys = await Promise.all(names.map(async (n) => (await caches.open(n)).keys()))
+        return keys.flat().map((r) => new URL(r.url).pathname)
+      })
+    expect(await cached()).toContain('/MioLingo/it/index.html')
+
+    const clips = readdirSync(`${packDir('it')}public/audio`).filter((file) => file.endsWith('.mp3'))
+    await expect.poll(async () => (await cached()).filter((path) => path.endsWith('.mp3')).length, { timeout: 75_000 }).toBe(clips.length)
+  })
 })
 
 const fakeMicrophone = (page: Page) =>
