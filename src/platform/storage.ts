@@ -14,6 +14,15 @@ export function loadProgress(): Progress {
   }
 }
 
+/** Lernstand einer beliebigen Sprache. Was sich nicht lesen lässt, zählt als leer. */
+export function storedProgress(storage: string): Progress {
+  try {
+    return parseProgress(localStorage.getItem(`${storage}.progress`) ?? '')
+  } catch {
+    return emptyProgress()
+  }
+}
+
 export function saveProgress(progress: Progress) {
   localStorage.setItem(KEY, JSON.stringify(progress))
 }

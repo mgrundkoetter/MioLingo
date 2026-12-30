@@ -1,21 +1,20 @@
+import type { ReactNode } from 'react'
 import { paths, units, unitWords } from '../content'
 import { pathOf } from '../core/path'
 import { weekOf, type Day } from '../core/dates'
 import type { Progress } from '../core/progress'
 import { isSecure } from '../core/srs'
-import { streak } from '../core/streak'
+import { streak, streakTierOf } from '../core/streak'
+import { daysInRow, StreakBadge, toNextStreakTier } from './StreakBadge'
 import { Tile } from './Tile'
 
 const WEEKDAYS = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So']
 
-export function Week({ progress, today }: { progress: Progress; today: Day }) {
+export function Week({ progress, today, children }: { progress: Progress; today: Day; children?: ReactNode }) {
   const days = streak(progress.days, today)
   return (
     <section>
-      <div className="caption">
-        <h2>Diese Woche</h2>
-        {days > 0 && <span className="strong">{days === 1 ? '1 Tag in Folge' : `${days} Tage in Folge`}</span>}
-      </div>
+      <h2>Diese Woche</h2>
       <ol className="week">
         {weekOf(today).map((day, i) => {
           const active = progress.days.includes(day)
@@ -28,6 +27,16 @@ export function Week({ progress, today }: { progress: Progress; today: Day }) {
           )
         })}
       </ol>
+      {days > 0 && (
+        <div className="rank">
+          <StreakBadge days={days} />
+          <p>
+            <span className="strong">{[streakTierOf(days)?.name, daysInRow(days)].filter(Boolean).join(', ')}</span>
+            <span>{toNextStreakTier(days)}</span>
+          </p>
+        </div>
+      )}
+      {children}
     </section>
   )
 }

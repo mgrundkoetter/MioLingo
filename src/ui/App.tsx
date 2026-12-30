@@ -8,7 +8,7 @@ import { seeded } from '../core/random'
 import { answered, firstTry, type Run } from '../core/run'
 import { buildSession, type Session, type SessionMode } from '../core/session'
 import { keepAudio, stopAudio, unlockAudio } from '../platform/audio'
-import { hasLeaderboard, sendResults } from '../platform/leaderboard'
+import { hasLeaderboard, sendResults, sendWeek } from '../platform/leaderboard'
 import { keepStorage, loadProgress, saveProgress } from '../platform/storage'
 import { DoneView, type Result } from './DoneView'
 import { HomeView } from './HomeView'
@@ -56,6 +56,16 @@ export function App() {
     window.addEventListener('online', send)
     return () => window.removeEventListener('online', send)
   }, [])
+
+  // Während einer Sitzung ändert sich der Stand mit jeder Antwort. Gemeldet wird er erst danach.
+  const inSession = !!session
+  useEffect(() => {
+    if (inSession) return
+    const send = () => void sendWeek().catch(() => {})
+    send()
+    window.addEventListener('online', send)
+    return () => window.removeEventListener('online', send)
+  }, [inSession, progress, today])
 
   const finish = (run: Run, { lesson, isNew, scene, test, exam }: Session) => {
     const day = toDay(new Date())

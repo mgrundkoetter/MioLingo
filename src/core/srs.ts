@@ -10,6 +10,9 @@ export const SECURE_LEVEL = 4
 
 const at = (level: number, today: Day): Card => ({ level, due: addDays(today, INTERVALS[level - 1]!) })
 
+/** Seit wann eine Karte auf SECURE_LEVEL sicher ist. Dorthin führt nur eine richtige Wiederholung, denn Fehler enden tiefer. */
+export const securedOn = (card: Card): Day => addDays(card.due, -INTERVALS[SECURE_LEVEL - 1]!)
+
 export const isDue = (card: Card, today: Day) => card.due <= today
 export const isSecure = (card: Card) => card.level >= SECURE_LEVEL
 

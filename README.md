@@ -63,12 +63,31 @@ Für Platin musst du jede Sekunde ein Paar treffen, das schaffen nur die Schnell
 ### Rangliste mit Freunden
 
 <p>
-  <img src="docs/rangliste.png" width="24%" alt="Rangliste der Woche mit Spitznamen, Flaggen und gefundenen Paaren">
+  <img src="docs/rangliste.png" width="24%" alt="Rangliste der Woche mit gemeinsamem Ziel, Lerntagen, Sternen für die Tage in Folge und gefestigten Wörtern">
 </p>
 
-In einer Gruppe seht ihr, wer diese Woche die meisten Paare gefunden hat, egal in welcher Sprache. Öffne unter „Paare-Sprint“ die Rangliste, gründe eine Gruppe und gib den Code weiter. Verglichen wird, wer ähnlich viele Wörter kennt. Jede Woche beginnt neu.
+In einer Gruppe lernt ihr zusammen, egal in welcher Sprache. Öffne auf der Startseite die Rangliste, gründe eine Gruppe und gib den Code weiter. Jeden Montag beginnt sie neu.
 
-Die Teilnahme ist freiwillig. Andere in der Gruppe sehen nur deinen Spitznamen, deine Sprache, dein Ergebnis und ungefähr, wie viele Wörter du kennst. Du kannst deine Einträge jederzeit in der App löschen.
+- **Wörter:** Es zählt, wer in dieser Woche die meisten Wörter gefestigt hat. Das dauert ab dem ersten Üben mindestens elf Tage. Bei Gleichstand zählen die Lerntage.
+- **Gemeinsames Ziel:** Die Wörter aller zusammen füllen eine Reihe Fliesen. Ist ein Ziel erreicht, kommt das nächste.
+- **Paare-Sprint:** Es zählt die beste Runde der Woche. Verglichen wird, wer ähnlich viele Wörter kennt.
+
+Neben dem Namen stehen die Lerntage der Woche und ein Stern mit den Tagen in Folge. Seine Stufen folgen dem Weg vom rohen Ton zum Goldmosaik:
+
+| Stufe | Tage in Folge |
+|---|---|
+| Ton | 3 |
+| Terrakotta | 7 |
+| Glasur | 14 |
+| Kobalt | 30 |
+| Majolika | 60 |
+| Lüster | 100 |
+| Mosaik | 180 |
+| Goldmosaik | 365 |
+
+In der Gruppe zählen die Tage aller Sprachen zusammen, auf der Startseite nur die der jeweiligen Sprache.
+
+Die Teilnahme ist freiwillig. Andere in der Gruppe sehen deinen Spitznamen, deine Ergebnisse im Sprint mit Sprache und ungefährem Wortschatz, deine Lerntage, gefestigten Wörter und Tage in Folge. Die letzten drei kannst du abschalten und alle Einträge jederzeit in der App löschen.
 
 ## Für die Schule
 

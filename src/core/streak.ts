@@ -18,3 +18,21 @@ export function streak(activeDays: readonly Day[], today: Day): number {
     day = addDays(day, -1)
   }
 }
+
+export type StreakTier = { id: 'clay' | 'terracotta' | 'glaze' | 'cobalt' | 'majolica' | 'lustre' | 'mosaic' | 'goldmosaic'; name: string; days: number }
+
+/** Vom rohen Ton zum Goldmosaik, aufsteigend. Die Stufen ergeben sich aus der Serie und werden nicht gespeichert. */
+export const STREAK_TIERS: StreakTier[] = [
+  { id: 'clay', name: 'Ton', days: 3 },
+  { id: 'terracotta', name: 'Terrakotta', days: 7 },
+  { id: 'glaze', name: 'Glasur', days: 14 },
+  { id: 'cobalt', name: 'Kobalt', days: 30 },
+  { id: 'majolica', name: 'Majolika', days: 60 },
+  { id: 'lustre', name: 'Lüster', days: 100 },
+  { id: 'mosaic', name: 'Mosaik', days: 180 },
+  { id: 'goldmosaic', name: 'Goldmosaik', days: 365 },
+]
+
+export const streakTierOf = (days: number) => STREAK_TIERS.findLast((t) => days >= t.days)
+
+export const nextStreakTier = (days: number) => STREAK_TIERS.find((t) => days < t.days)

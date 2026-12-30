@@ -3,11 +3,12 @@ import { units } from '../content'
 import { levelOf, MAX_NAME, nameSchema, newGroup, readGroup, showGroup, type Member } from '../core/leaderboard'
 import type { Progress } from '../core/progress'
 import { sprintWords } from '../core/sprint'
-import { contact, createCode, join, leave, membership, ownEntries, rename } from '../platform/leaderboard'
+import { contact, createCode, join, leave, membership, ownEntries, rename, sharesWeek, shareWeek } from '../platform/leaderboard'
 import { saveJson } from '../platform/storage'
 import { BackLink, focusOnMount } from './controls'
 import { Icon } from './Icon'
-import { Ranking } from './Ranking'
+import { SprintRanking, WordRanking } from './Ranking'
+import { Switch } from './Switch'
 
 const NAME_RULE = 'Der Spitzname darf nur Buchstaben, Ziffern, Leerzeichen und einfache Satzzeichen enthalten.'
 
@@ -17,7 +18,7 @@ export function LeaderboardView({ progress }: { progress: Progress }) {
     <main className="page">
       <header className="hero">
         <BackLink />
-        <h1>Rangliste im Paare-Sprint</h1>
+        <h1>Rangliste</h1>
       </header>
       {member ? <Group member={member} level={levelOf(sprintWords(units, progress).length)} onChange={setMember} /> : <Join onJoin={setMember} />}
       <Privacy />
@@ -42,7 +43,7 @@ function Join({ onJoin }: { onJoin: (member: Member) => void }) {
   return (
     <section className="note">
       <h2>Mit Freunden vergleichen</h2>
-      <p>In einer Gruppe seht ihr, wer diese Woche die meisten Paare gefunden hat, egal in welcher Sprache. Jeden Montag beginnt die Liste neu.</p>
+      <p>In einer Gruppe seht ihr, wer diese Woche die meisten Wörter gefestigt und im Paare-Sprint die meisten Paare gefunden hat, egal in welcher Sprache. Ihr habt auch ein gemeinsames Ziel. Jeden Montag beginnt alles neu.</p>
       <p>Ohne Code gründest du eine neue Gruppe und kannst danach Freunde einladen.</p>
       <form className="column" lang="de" onSubmit={submit}>
         <label>
@@ -54,7 +55,7 @@ function Join({ onJoin }: { onJoin: (member: Member) => void }) {
           <input type="text" value={code} placeholder="ABCD-2345" autoComplete="off" autoCapitalize="characters" spellCheck={false} onChange={(e) => setCode(e.target.value)} />
         </label>
         {error && <p role="alert">{error}</p>}
-        <p className="small">Nimm nicht deinen vollen Namen. Alle in der Gruppe sehen Spitzname und Ergebnis. Bist du unter 16, frag vorher deine Eltern. Mit dem Mitmachen stimmst du zu, dass beides wie unten beschrieben gespeichert wird.</p>
+        <p className="small">Nimm nicht deinen vollen Namen. Alle in der Gruppe sehen Spitzname, Ergebnisse im Sprint, Lerntage, gefestigte Wörter und Tage in Folge. Bist du unter 16, frag vorher deine Eltern. Mit dem Mitmachen stimmst du zu, dass das wie unten beschrieben gespeichert wird. Lerntage, Wörter und Tage in Folge kannst du danach wieder abschalten.</p>
         <button className="btn primary">{code.trim() ? 'Gruppe beitreten' : 'Gruppe gründen'}</button>
       </form>
     </section>
@@ -133,10 +134,13 @@ function Nickname({ member, onChange, onMessage }: { member: Member; onChange: (
 
 function Group({ member, level, onChange }: { member: Member; level: number; onChange: (member?: Member) => void }) {
   const [message, setMessage] = useState('')
+  const [list, setList] = useState<'words' | 'sprint'>('words')
+  const [sharing, setSharing] = useState(sharesWeek)
+  const [switching, setSwitching] = useState(false)
   const code = showGroup(member.group)
 
   const invite = async () => {
-    const text = `Spiel mit mir den Paare-Sprint in MioLingo! Öffne dort die Rangliste und gib den Code ${code} ein.`
+    const text = `Lern mit mir in MioLingo! Öffne dort die Rangliste und gib den Code ${code} ein.`
     if (navigator.share) return navigator.share({ text, url: `${location.origin}${import.meta.env.BASE_URL}` }).catch(() => {})
     await navigator.clipboard.writeText(text).then(
       () => setMessage('Die Einladung ist kopiert.'),
@@ -149,6 +153,16 @@ function Group({ member, level, onChange }: { member: Member; level: number; onC
       .then((entries) => saveJson({ name: member.name, group: member.group, entries }, 'rangliste-meine-daten.json'))
       .catch(() => setMessage('Deine Daten ließen sich nicht sichern. Prüfe deine Verbindung und versuch es noch einmal.'))
 
+  const share = async (on: boolean) => {
+    setMessage('')
+    setSwitching(true)
+    await shareWeek(member, on).then(
+      () => setSharing(on),
+      () => setMessage('Deine Lerntage und Wörter ließen sich nicht löschen. Prüfe deine Verbindung und versuch es noch einmal.'),
+    )
+    setSwitching(false)
+  }
+
   const quit = () =>
     leave(member).then(() => onChange(), () => setMessage('Deine Einträge ließen sich nicht löschen. Prüfe deine Verbindung und versuch es noch einmal.'))
 
@@ -156,8 +170,32 @@ function Group({ member, level, onChange }: { member: Member; level: number; onC
     <>
       <section>
         <h2>Diese Woche</h2>
-        <Ranking member={member} level={level} />
-        <p className="small">Verglichen wird, wer ähnlich viele Wörter kennt. Mit wenigen Wörtern wiederholen sich die Paare öfter, das macht schneller.</p>
+        <div className="split">
+          <button className="choice" aria-pressed={list === 'words'} onClick={() => setList('words')}>
+            Wörter
+          </button>
+          <button className="choice" aria-pressed={list === 'sprint'} onClick={() => setList('sprint')}>
+            Paare-Sprint
+          </button>
+        </div>
+        {list === 'words' ? (
+          <>
+            {!sharing && (
+              <div className="note">
+                <p>Hier zählen Wörter, Lerntage und Tage in Folge. Deine sieht die Gruppe erst, wenn du unten bei „Deine Gruppe“ zustimmst.</p>
+              </div>
+            )}
+            <WordRanking key={String(sharing)} member={member} />
+            <p className="small">
+              Ein Wort zählt in der Woche, in der es sicher sitzt. Das dauert ab dem ersten Üben mindestens elf Tage. Bei gleich vielen Wörtern zählen die Lerntage. Der Stern zeigt die Tage in Folge, alle Sprachen zusammen.
+            </p>
+          </>
+        ) : (
+          <>
+            <SprintRanking key={String(sharing)} member={member} level={level} />
+            <p className="small">Verglichen wird, wer ähnlich viele Wörter kennt. Mit wenigen Wörtern wiederholen sich die Paare öfter, das macht schneller.</p>
+          </>
+        )}
       </section>
       <section className="note">
         <h2>Deine Gruppe</h2>
@@ -165,6 +203,10 @@ function Group({ member, level, onChange }: { member: Member; level: number; onC
           Code: <span className="strong">{code}</span>
         </p>
         <Nickname member={member} onChange={onChange} onMessage={setMessage} />
+        <Switch on={sharing} disabled={switching} onChange={(on) => void share(on)}>
+          Lerntage, gefestigte Wörter und Tage in Folge teilen
+        </Switch>
+        <p className="small">Mit dem Einschalten stimmst du zu, dass sie wie unten beschrieben gespeichert werden. Beim Ausschalten werden sie gelöscht.</p>
         <button className="btn primary" onClick={() => void invite()}>
           Freunde einladen
         </button>
@@ -186,7 +228,9 @@ const Privacy = () => (
     <summary>Datenschutz</summary>
     <div className="column" lang="de">
       <p>Verantwortlich ist {contact}. Die Teilnahme ist freiwillig, Grundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO).</p>
-      <p>Gespeichert werden Spitzname, Code der Gruppe, Sprache, Woche, Wortschatzklasse, dein bestes Ergebnis und die Prüfsumme einer zufälligen Kennung. Wer den Code kennt, sieht Spitznamen, Sprachen, Wortschatzklassen und Ergebnisse. Dein übriger Lernstand bleibt auf dem Gerät.</p>
+      <p>Gespeichert werden Spitzname, Code der Gruppe, Woche und die Prüfsumme einer zufälligen Kennung. Dazu kommen aus dem Paare-Sprint Sprache, Wortschatzklasse und dein bestes Ergebnis.</p>
+      <p>Wenn du sie teilst, werden auch die Wochentage gespeichert, an denen du geübt hast, die Zahl der gefestigten Wörter und die Tage in Folge. Der Schalter bei „Deine Gruppe“ widerruft nur diesen Teil und löscht ihn.</p>
+      <p>Wer den Code kennt, sieht alles außer der Prüfsumme. Dein übriger Lernstand bleibt auf dem Gerät.</p>
       <p>Die Daten liegen bei Cloudflare in einer Datenbank in der EU. Cloudflare verarbeitet beim Aufruf auch deine IP-Adresse, dabei kann sie in die USA gelangen. Der Dienst selbst speichert sie nicht.</p>
       <p>Einträge verschwinden spätestens gut zwei Wochen nach dem Ende ihrer Woche. Mit „Verlassen und meine Einträge löschen“ widerrufst du deine Einwilligung, und alles wird sofort gelöscht. In den automatischen Sicherungen von Cloudflare bleibt es noch bis zu sieben Tage. Tu das, bevor du die App löschst, denn die Kennung liegt nur auf deinem Gerät.</p>
       <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung und Übertragung deiner Daten. Am schnellsten geht das hier in der App: „Meine Daten sichern“ gibt dir alles, was gespeichert ist, als Datei. Deinen Spitznamen kannst du ändern und alle Einträge löschen.</p>
