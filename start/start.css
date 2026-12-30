@@ -6,6 +6,8 @@
   --color-rule: oklch(83% 0.045 257);
   --color-brand: oklch(39% 0.16 264);
   --color-brand-pale: oklch(95% 0.02 255);
+  --color-paper-3: oklch(90% 0.035 255);
+  --color-accent-deep: oklch(80% 0.165 85);
 }
 
 main:not([hidden]) { max-width: var(--container); min-height: 100dvh; margin-inline: auto; display: flex; flex-direction: column; }
@@ -19,6 +21,7 @@ label:has(:checked) { border-color: var(--color-brand); background: var(--color-
 label:has(:focus-visible) { outline: 3px solid var(--color-focus); outline-offset: 2px; }
 input { position: absolute; top: var(--space-sm); right: var(--space-sm); width: 20px; height: 20px; margin: 0; accent-color: var(--color-brand); outline: none; }
 .flag { font-size: 3rem; line-height: 1.2; }
+progress { flex: none; }
 [role="status"] { min-height: 3em; }
 button { min-height: 52px; margin-top: auto; border: 0; border-radius: var(--radius-control); background: var(--color-brand); color: var(--color-paper); font-weight: 700; }
 button:disabled { opacity: 0.45; }

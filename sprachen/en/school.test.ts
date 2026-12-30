@@ -4,7 +4,7 @@ import { isAccepted } from '../../src/core/answer'
 import { chooseTopic, courseOf, pathOf, topicOf } from '../../src/core/path'
 import { emptyProgress, type Progress } from '../../src/core/progress'
 import { seeded } from '../../src/core/random'
-import { buildSession, nextLesson, nextUp, unitsToKeep } from '../../src/core/session'
+import { buildSession, nextLesson, nextUp } from '../../src/core/session'
 
 const today = '2026-12-28'
 const atSchool: Progress = { ...emptyProgress(), path: 'school' }
@@ -39,7 +39,6 @@ describe('Schulpfad', () => {
     const course = courseOf(school, progress)
     expect(topicOf(school, progress)?.lessons[0]?.unitId).toBe('dreams')
     expect(nextLesson(course.units, progress, course.topic)?.unitId).toBe('dreams')
-    expect(unitsToKeep(units, progress, course).map((u) => u.id)).toContain('dreams')
   })
 
   it('übt vor der Klassenarbeit nur das Thema', () => {

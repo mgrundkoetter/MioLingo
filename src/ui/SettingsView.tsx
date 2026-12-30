@@ -78,8 +78,10 @@ export function SettingsView({ progress, today, onReplace, onPlacement, onPath }
 
   return (
     <main className="page">
-      <header className="hero">
+      <div className="hero pinned">
         <BackLink />
+      </div>
+      <header className="hero">
         <h1>Einstellungen</h1>
       </header>
       {notice('backup')}

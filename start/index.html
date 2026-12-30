@@ -16,10 +16,11 @@
     <main hidden>
       <header>
         <h1>Welche Sprachen möchtest du lernen?</h1>
-        <p>Nur was du auswählst, wird geladen. In den Einstellungen kannst du das später ändern.</p>
+        <p>Nur was du auswählst, wird geladen, je Sprache 30 bis 45 MB, am besten im WLAN. In den Einstellungen kannst du das später ändern.</p>
       </header>
       <form>
         <div class="languages"></div>
+        <progress max="100" value="0" aria-label="Sprache lädt" hidden></progress>
         <p role="status"></p>
         <button disabled>Los geht’s</button>
       </form>

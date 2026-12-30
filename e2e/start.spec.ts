@@ -1,10 +1,27 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
 import { button } from './solve'
+import { test } from './test'
 
 const START = '/MioLingo/'
 
 /** Das Laden einer Sprache dauert auf einem ausgelasteten Rechner länger als sonst. */
 const LOADING = { timeout: 20_000 }
+
+test.use({ keepAudio: true })
+
+/** Mit allen Aufnahmen wären es je Sprache rund 40 MB. */
+const CLIPS = 20
+test.beforeEach(({ page }) =>
+  page.addInitScript((count) => {
+    const original = window.fetch.bind(window)
+    window.fetch = async (input, init) => {
+      const response = await original(input, init)
+      if (!String(input).endsWith('dateien.json')) return response
+      const { pages, clips } = await response.json()
+      return Response.json({ pages, clips: Object.fromEntries(Object.entries(clips).slice(0, count)) })
+    }
+  }, CLIPS),
+)
 
 const languageSwitch = (page: Page, name: string) => page.getByRole('switch', { name })
 
@@ -37,7 +54,7 @@ test('Die App beginnt leer und lädt nur die gewählten Sprachen', async ({ page
   await button(page, 'Los geht’s').click()
   await expect(page).toHaveTitle('MyLingo', LOADING)
   expect(await onDevice(page)).toEqual({ workers: ['en', 'es'], stores: ['en', 'es'] })
-  expect(await page.evaluate(() => caches.has('milingo-audio'))).toBe(false)
+  expect(await page.evaluate(async () => (await (await caches.open('milingo-audio')).keys()).length)).toBe(CLIPS)
 })
 
 test('Sprache wechseln, beim Start fortsetzen und entfernen', async ({ page }) => {
@@ -55,6 +72,8 @@ test('Sprache wechseln, beim Start fortsetzen und entfernen', async ({ page }) =
   await page.goto('/MioLingo/en/#/einstellungen')
   await languageSwitch(page, 'Französisch').click()
   await expect(page.getByText('Französisch ist geladen.')).toBeVisible(LOADING)
+  await expect(page.getByRole('progressbar')).toHaveCount(0)
+  await expect(page.locator('.switch', { hasText: 'Französisch' })).toHaveText(/\d MB$/)
   await page.goto('/MioLingo/en/#/sprachen')
   await page.getByRole('link', { name: 'Französisch' }).click()
   await expect(page).toHaveTitle('MonLingo', LOADING)
@@ -157,9 +176,56 @@ test('Antwortet der Browser beim Laden nicht, endet das Warten', async ({ page }
   await registerHangs(page, 'es')
   await page.goto('/MioLingo/it/#/einstellungen')
   await languageSwitch(page, 'Spanisch').click()
-  await expect(page.getByText('Spanisch wird geladen …')).toBeVisible()
+  await expect(page.getByText('Spanisch wird geladen')).toBeVisible()
   await page.clock.runFor(61_000)
   await expect(page.getByText('Spanisch ließ sich nicht laden.')).toBeVisible()
+})
+
+test('Beim Laden wächst ein Balken, danach steht der belegte Speicher da', async ({ page }) => {
+  // Der Service Worker lädt an Playwright vorbei. Deshalb legt der Test die Dateien selbst ab.
+  await registerHangs(page, 'es')
+  await page.goto('/MioLingo/it/#/einstellungen')
+  await page.evaluate(() => navigator.serviceWorker.ready.then(() => undefined))
+  await page.reload()
+  await expect(page.locator('.switch', { hasText: 'Italienisch' })).toHaveText(/\d MB$/)
+  const spanish = page.locator('.switch', { hasText: 'Spanisch' })
+  await expect(spanish).not.toContainText('MB')
+
+  await languageSwitch(page, 'Spanisch').click()
+  const bar = page.getByRole('progressbar', { name: 'Spanisch lädt' })
+  await expect(bar).toHaveJSProperty('value', 0)
+  const store = (part: number) =>
+    page.evaluate(async (part) => {
+      const scope = `${location.origin}/MioLingo/es/`
+      const files = Object.keys((await (await fetch(`${scope}dateien.json`)).json()).pages)
+      const cache = await caches.open(`workbox-precache-v2-${scope}`)
+      await Promise.all(files.slice(0, files.length * part).map((file) => cache.put(`${scope}${file}?__WB_REVISION__=1`, new Response('x'))))
+    }, part)
+  const value = () => bar.evaluate((element: HTMLProgressElement) => element.value)
+  await store(0.5)
+  await expect.poll(value).toBeGreaterThan(0)
+  const half = await value()
+  await store(1)
+  await expect.poll(value).toBeGreaterThan(half)
+  expect(await value()).toBeLessThan(100)
+})
+
+test('Eine neue Version der Startseite lässt die Dateien der Sprachen liegen', async ({ page }) => {
+  await page.goto('/MioLingo/it/')
+  await page.evaluate(() => navigator.serviceWorker.ready.then(() => undefined))
+  await page.evaluate(async (scope) => {
+    const { installing } = await navigator.serviceWorker.register(`${scope}sw.js`, { scope })
+    await new Promise<void>((resolve) => installing!.addEventListener('statechange', () => installing!.state === 'activated' && resolve()))
+  }, START)
+  expect((await onDevice(page)).stores).toEqual(['it'])
+})
+
+test('In den Einstellungen bleibt „Zurück“ beim Scrollen sichtbar', async ({ page }) => {
+  await page.goto('/MioLingo/it/#/einstellungen')
+  await button(page, 'Lernstand löschen').scrollIntoViewIfNeeded()
+  await expect(page.getByRole('heading', { name: 'Einstellungen' })).not.toBeInViewport()
+  await page.getByRole('link', { name: 'Zurück' }).click()
+  await expect(page).toHaveURL(/#\/$/)
 })
 
 test('Wer schon Italienisch lernt, überspringt die Auswahl', async ({ page }) => {

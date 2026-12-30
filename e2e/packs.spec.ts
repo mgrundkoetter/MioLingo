@@ -1,5 +1,6 @@
-import { expect, test } from '@playwright/test'
+import { expect } from '@playwright/test'
 import { button, solver } from './solve'
+import { test } from './test'
 
 const ITALIAN = '/MioLingo/it/'
 const LANGUAGES: Record<string, string> = { en: 'Englisch', fr: 'Französisch', es: 'Spanisch' }

@@ -1,10 +1,11 @@
-import { readFileSync } from 'node:fs'
-import { expect, test, type Locator, type Page } from '@playwright/test'
+import { readdirSync, readFileSync } from 'node:fs'
+import { expect, type Locator, type Page } from '@playwright/test'
 import { parse } from 'yaml'
 import { button, solver } from './solve'
-import { readContent } from '../tools/pack.mjs'
+import { packDir, readContent } from '../tools/pack.mjs'
 import { tokens } from '../src/core/tokens'
 import type { ExamSource } from '../src/content/schema'
+import { test } from './test'
 
 const { units, words, sentences, answerTiles, answerGap, solvePairs, solveStep } = solver('it')
 
@@ -180,29 +181,24 @@ test('fremde Datei wird als Backup abgelehnt', async ({ page }) => {
   await expect(page.getByText('kein Backup dieser App')).toBeVisible()
 })
 
-/** So viele Figuren stellen sich auf der Startseite vor. */
-const FIGURES = 4
+test.describe('Offline', () => {
+  test.use({ keepAudio: true })
 
-test('alles Nötige liegt für die Nutzung ohne Internet bereit', async ({ page }) => {
-  await page.goto('')
-  await page.evaluate(() => navigator.serviceWorker.ready.then(() => undefined))
-  const cached = () =>
-    page.evaluate(async () => {
-      const names = await caches.keys()
-      const keys = await Promise.all(names.map(async (n) => (await caches.open(n)).keys()))
-      return keys.flat().map((r) => new URL(r.url).pathname)
-    })
-  expect(await cached()).toContain('/MioLingo/it/index.html')
+  test('alles Nötige liegt für die Nutzung ohne Internet bereit', async ({ page }) => {
+    test.setTimeout(90_000)
+    await page.goto('')
+    await page.evaluate(() => navigator.serviceWorker.ready.then(() => undefined))
+    const cached = () =>
+      page.evaluate(async () => {
+        const names = await caches.keys()
+        const keys = await Promise.all(names.map(async (n) => (await caches.open(n)).keys()))
+        return keys.flat().map((r) => new URL(r.url).pathname)
+      })
+    expect(await cached()).toContain('/MioLingo/it/index.html')
 
-  const clips = units.slice(0, 2).flatMap((u) => [
-    ...u.lessons.flatMap((l) => [...l.words, ...l.sentences]),
-    ...u.dialog.turns,
-    ...u.story.lines,
-    ...u.listening.lines,
-    ...u.reading.words,
-    ...u.reading.lines,
-  ])
-  await expect.poll(async () => (await cached()).filter((path) => path.endsWith('.mp3')).length, { timeout: 15_000 }).toBe(clips.length + FIGURES)
+    const clips = readdirSync(`${packDir('it')}public/audio`).filter((file) => file.endsWith('.mp3'))
+    await expect.poll(async () => (await cached()).filter((path) => path.endsWith('.mp3')).length, { timeout: 75_000 }).toBe(clips.length)
+  })
 })
 
 const fakeMicrophone = (page: Page) =>
@@ -755,6 +751,8 @@ test('Hörmodus spielt Bekanntes nacheinander', async ({ page }) => {
   await expect(title).toHaveText('2 Stücke')
   await button(page, 'Abspielen').click()
   await expect(title).toHaveText(dialog.title)
+  const lockScreen = () => page.evaluate(() => [navigator.mediaSession.metadata?.title, navigator.mediaSession.metadata?.artwork[0]?.src.slice(0, 14)])
+  expect(await lockScreen()).toEqual([dialog.title, 'data:image/png'])
   await button(page, 'Text mitlesen').click()
   const current = page.locator('.story .current').first()
   await expect(current).toContainText(dialog.turns[0]!.de)
@@ -768,6 +766,7 @@ test('Hörmodus spielt Bekanntes nacheinander', async ({ page }) => {
     await page.evaluate(() => (window as unknown as { endAudio: () => void }).endAudio())
     await expect(title).toHaveText(story.title, { timeout: 200 })
   }).toPass()
+  expect(await lockScreen()).toEqual([story.title, 'data:image/png'])
   await expect(button(page, 'Weiter')).toBeDisabled()
   await button(page, 'Zurück').click()
   await expect(title).toHaveText(dialog.title)

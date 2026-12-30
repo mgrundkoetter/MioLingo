@@ -1,6 +1,7 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
 import { readFileSync } from 'node:fs'
 import { button } from './solve'
+import { test } from './test'
 
 const SERVICE = 'http://localhost:8787'
 

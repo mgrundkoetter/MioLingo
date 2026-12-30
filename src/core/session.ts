@@ -68,13 +68,6 @@ export function dueItems(units: Unit[], progress: Progress, today: Day): Item[] 
     .sort((a, b) => progress.cards[a.id]!.due.localeCompare(progress.cards[b.id]!.due))
 }
 
-/** Begonnene Einheiten und die beiden folgenden. */
-export function unitsToKeep(units: Unit[], progress: Progress, course: Course = { units, topic: [] }): Unit[] {
-  const isStarted = (u: Unit) => u.lessons.some((l) => progress.lessons[l.id])
-  const next = course.units.filter((u) => !u.lessons.every((l) => progress.lessons[l.id])).slice(0, 2)
-  return units.filter((u) => isStarted(u) || next.includes(u) || course.topic.some((l) => l.unitId === u.id))
-}
-
 /** Position der ersten Einheit, in der noch Lektionen offen sind. Sind alle geschafft, die Zahl der Einheiten. */
 export function firstOpenUnit(units: Unit[], progress: Progress) {
   const at = units.findIndex((u) => !u.lessons.every((l) => progress.lessons[l.id]))

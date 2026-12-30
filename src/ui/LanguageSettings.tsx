@@ -2,9 +2,10 @@ import { useEffect, useRef, useState } from 'react'
 import { apps, START, type AppInfo } from '../apps'
 import { language } from '../language'
 import { safariUrl } from '../platform/install'
-import { canSwitch, loadLanguage, removeLanguage } from '../platform/languages'
+import { canSwitch, languageSize, loadLanguage, removeLanguage } from '../platform/languages'
 import { Confirm } from './Confirm'
 import { useLoadedLanguages } from './hooks'
+import { StoredSize } from './StoredSize'
 import { Switch } from './Switch'
 
 /** Adresse der Einstellungen, die gleich zu den Sprachen springt */
@@ -13,6 +14,7 @@ export const LANGUAGE_SETTINGS = '#/einstellungen/sprachen'
 export function LanguageSettings() {
   const [loaded, refresh] = useLoadedLanguages()
   const [loading, setLoading] = useState<AppInfo>()
+  const [progress, setProgress] = useState(0)
   const [removing, setRemoving] = useState<AppInfo>()
   const [message, setMessage] = useState('')
   const section = useRef<HTMLElement>(null)
@@ -24,11 +26,14 @@ export function LanguageSettings() {
   const load = async (app: AppInfo) => {
     setRemoving(undefined)
     setMessage('')
+    setProgress(0)
     setLoading(app)
     try {
-      await loadLanguage(app)
+      const complete = await loadLanguage(app, setProgress)
       await refresh()
-      setMessage(`${app.language} ist geladen. Zum Wechseln tippst du auf der Startansicht oben auf den Globus.`)
+      setMessage(
+        `${app.language} ist geladen. Zum Wechseln tippst du auf der Startansicht oben auf den Globus.${complete ? '' : ' Einige Aufnahmen fehlen noch. Sie laden, sobald du die Sprache mit Internet öffnest.'}`,
+      )
     } catch {
       setMessage(`${app.language} ließ sich nicht laden. Prüfe deine Verbindung und versuch es noch einmal.`)
     }
@@ -64,7 +69,7 @@ export function LanguageSettings() {
   return (
     <section className="note" ref={section}>
       <h2>Sprachen</h2>
-      <p>Schalte ein, was du lernen möchtest. Jede Sprache hat ihren eigenen Lernstand. Die gerade geöffnete lässt sich nicht ausschalten.</p>
+      <p>Schalte ein, was du lernen möchtest. Eine Sprache lädt mit allen Aufnahmen 30 bis 45 MB, am besten im WLAN. Danach übst du auch ohne Internet. Jede Sprache hat ihren eigenen Lernstand. Die gerade geöffnete lässt sich nicht ausschalten. Neben dem Namen steht, wie viel Speicher die Sprache belegt.</p>
       <div>
         {apps.map((app) => (
           <Switch key={app.code} on={app === loading || loaded.includes(app)} disabled={app.code === language.code || !!loading} onChange={(on) => toggle(app, on)}>
@@ -72,6 +77,7 @@ export function LanguageSettings() {
               {app.flag}
             </span>
             {app.language}
+            {loaded.includes(app) && <StoredSize measure={() => languageSize(app)} />}
           </Switch>
         ))}
       </div>
@@ -83,7 +89,8 @@ export function LanguageSettings() {
           onCancel={() => setRemoving(undefined)}
         />
       )}
-      <p role="status">{loading ? `${loading.language} wird geladen …` : message}</p>
+      {loading && <progress value={progress} max={100} aria-label={`${loading.language} lädt`} />}
+      <p role="status">{loading ? `${loading.language} wird geladen, bitte lass die App offen …` : message}</p>
     </section>
   )
 }
