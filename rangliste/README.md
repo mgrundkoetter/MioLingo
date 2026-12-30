@@ -1,6 +1,6 @@
 # Rangliste
 
-Kleiner Dienst für die gemeinsame Rangliste im Paare-Sprint. Er läuft auf Cloudflare Workers mit der Datenbank D1, beides im kostenlosen Tarif. Die App selbst bleibt auf GitHub Pages.
+Kleiner Dienst für die gemeinsame Rangliste: Paare-Sprint, gefestigte Wörter, Lerntage und Tage in Folge. Er läuft auf Cloudflare Workers mit der Datenbank D1, beides im kostenlosen Tarif. Die App selbst bleibt auf GitHub Pages.
 
 ## Einrichten
 
@@ -26,14 +26,19 @@ Alle per `POST` mit JSON im Text. Ohne eigenen `Content-Type` spart sich der Bro
 | Adresse | Inhalt | Antwort |
 |---|---|---|
 | `/melden` | `device`, `group`, `name`, `language`, `week`, `level`, `pairs` | 204 |
-| `/liste` | `device`, `group`, `week` | Einträge der Woche in allen Sprachen |
+| `/liste` | `device`, `group`, `week` | Ergebnisse im Sprint in allen Sprachen, dazu Lerntage und Serie |
+| `/woche-melden` | `device`, `group`, `name`, `week`, `days`, `words`, `streak` | 204, ersetzt den Stand der Woche |
+| `/woche` | `device`, `group`, `week` | Stand der Woche aller in der Gruppe |
+| `/woche-loeschen` | `device` | 204, alle Wochenstände des Geräts sind weg |
 | `/auskunft` | `device` | alle Einträge des Geräts |
 | `/umbenennen` | `device`, `name` | 204, alle Einträge des Geräts tragen den neuen Namen |
 | `/loeschen` | `device` | 204, alle Einträge des Geräts sind weg |
+
+`days` trägt je Wochentag ein Bit, der Montag steht ganz rechts. Bei Änderungen erst den Dienst veröffentlichen, dann die App.
 
 ## Schutz und Grenzen
 
 - Eine Gruppe entsteht mit dem ersten Ergebnis. Ihr Code hat acht zufällige Zeichen, wer ihn kennt, sieht die Liste.
 - Gespeichert wird nur die Prüfsumme der Gerätekennung. Der Dienst speichert keine IP-Adressen und führt keine Protokolle.
-- Der Dienst lehnt mehr als 150 Paare, mehr als 100 Einträge je Gruppe und Woche und mehr als 20 Aufrufe je Gerät und Minute ab. Geschummelte Werte darunter erkennt er nicht.
+- Der Dienst lehnt mehr als 150 Paare, mehr als 100 Einträge je Gruppe und Woche mehr als 1000 gefestigte Wörter und mehr als 20 Aufrufe je Gerät und Minute ab. Geschummelte Werte darunter erkennt er nicht.
 - Einträge verschwinden zwei Wochen nach dem Ende ihrer Woche.

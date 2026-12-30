@@ -29,6 +29,9 @@ export const nameSchema = z
   .max(MAX_NAME)
   .regex(/^[\p{L}\p{M}\p{N} .'’_-]+$/u)
 
+/** Mehr Wörter kann in einer Woche niemand festigen. */
+const MAX_WORDS = 1000
+
 const device = z.uuid()
 const language = z.string().regex(/^[a-z]{2}$/)
 const week = z.iso.date().refine((day) => weekStart(day) === day)
@@ -40,16 +43,26 @@ export const listSchema = z.object({ device, group: memberSchema.shape.group, we
 export const deleteSchema = z.object({ device })
 export const renameSchema = z.object({ device, name: nameSchema })
 
-const entrySchema = z.object({ name: z.string(), language, level: z.number(), pairs: z.number(), own: z.boolean() })
+/** `days` trägt je Wochentag ein Bit, der Montag steht ganz rechts. `words` sind in dieser Woche gefestigte Wörter. */
+const weekReportSchema = z.object({ week, days: z.int().min(1).max(127), words: z.int().min(0).max(MAX_WORDS), streak: z.int().min(0).max(9999) })
+export const weekSchema = z.object({ ...memberSchema.shape, ...weekReportSchema.shape })
+
+/** Lerntage und Serie hat nur, wer sie teilt. */
+const entrySchema = z.object({ name: z.string(), language, level: z.number(), pairs: z.number(), own: z.boolean(), days: z.number().nullish(), streak: z.number().nullish() })
 export const entriesSchema = z.array(entrySchema)
+
+const weekEntrySchema = z.object({ name: z.string(), days: z.number(), words: z.number(), streak: z.number(), own: z.boolean() })
+export const weekEntriesSchema = z.array(weekEntrySchema)
 
 export type Result = z.infer<typeof resultSchema>
 export type Member = z.infer<typeof memberSchema>
 export type Entry = z.infer<typeof entrySchema>
+export type WeekReport = z.infer<typeof weekReportSchema>
+export type WeekEntry = z.infer<typeof weekEntrySchema>
 
-/** Gleich viele Paare teilen sich einen Platz. */
-export const ranked = (entries: Entry[]) =>
-  entries.toSorted((a, b) => b.pairs - a.pairs || a.name.localeCompare(b.name)).map((entry) => ({ ...entry, rank: 1 + entries.filter((e) => e.pairs > entry.pairs).length }))
+/** Gleiche Ergebnisse teilen sich einen Platz. */
+export const ranked = <T extends { name: string }>(entries: T[], score: (entry: T) => number) =>
+  entries.toSorted((a, b) => score(b) - score(a) || a.name.localeCompare(b.name)).map((entry) => ({ ...entry, rank: 1 + entries.filter((e) => score(e) > score(entry)).length }))
 
 export const newGroup = (bytes: Uint8Array) => Array.from(bytes.slice(0, 8), (byte) => ALPHABET[byte % ALPHABET.length]).join('')
 

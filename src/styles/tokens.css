@@ -21,6 +21,24 @@
   --color-platinum: oklch(46% 0.045 215);
   --color-platinum-pale: oklch(91% 0.035 205);
 
+  /* Stufen der Serie, vom Ton zum Goldmosaik */
+  --color-clay: oklch(58% 0.03 65);
+  --color-clay-pale: oklch(86% 0.022 75);
+  --color-terracotta: oklch(56% 0.14 40);
+  --color-terracotta-pale: oklch(85% 0.075 55);
+  --color-glaze: oklch(60% 0.085 165);
+  --color-glaze-pale: oklch(90% 0.05 165);
+  --color-cobalt: oklch(43% 0.17 264);
+  --color-cobalt-pale: oklch(82% 0.075 248);
+  --color-majolica: oklch(78% 0.155 85);
+  --color-majolica-pale: oklch(43% 0.16 264);
+  --color-lustre: oklch(50% 0.13 15);
+  --color-lustre-pale: oklch(80% 0.1 50);
+  --color-mosaic: oklch(47% 0.085 200);
+  --color-mosaic-pale: oklch(72% 0.15 40);
+  --color-goldmosaic: oklch(30% 0.09 275);
+  --color-goldmosaic-pale: oklch(80% 0.14 88);
+
   /* Haut und Haare der Figuren */
   --color-skin: oklch(80% 0.075 58);
   --color-skin-light: oklch(87% 0.05 62);

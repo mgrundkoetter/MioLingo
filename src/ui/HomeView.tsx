@@ -260,7 +260,14 @@ export function HomeView({ progress, today, onStart, onPlacement, onSchool, onSp
             </section>
           )}
 
-          <Week progress={progress} today={today} />
+          <Week progress={progress} today={today}>
+            {hasLeaderboard && (
+              <a className="btn" href="#/rangliste">
+                <Icon name="trophy" />
+                Rangliste
+              </a>
+            )}
+          </Week>
 
           {examDue && <ExamNote stage={examDue} progress={progress} onStart={onStart} />}
 
@@ -284,12 +291,6 @@ export function HomeView({ progress, today, onStart, onPlacement, onSchool, onSp
               <button className="btn" onClick={onSprint}>
                 Los geht’s
               </button>
-              {hasLeaderboard && (
-                <a className="btn" href="#/rangliste">
-                  <Icon name="trophy" />
-                  Rangliste
-                </a>
-              )}
             </section>
           )}
 

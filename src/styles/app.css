@@ -102,7 +102,31 @@
 .medal.big { width: 104px; margin-bottom: var(--space-xs); }
 .rank { display: flex; align-items: center; gap: var(--space-sm); }
 .rank span { display: block; }
-.ranking li { padding: var(--space-xs) var(--space-sm); display: grid; grid-template-columns: 2rem minmax(0, 1fr) auto; border-radius: var(--radius-control); overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+
+/* Serie: Stern in den Farben der Stufe, darunter noch ungebrannt */
+.streak { --tone: var(--color-rule); --tone-pale: var(--color-paper-3); flex: none; aspect-ratio: 1; }
+.streak.clay { --tone: var(--color-clay); --tone-pale: var(--color-clay-pale); }
+.streak.terracotta { --tone: var(--color-terracotta); --tone-pale: var(--color-terracotta-pale); }
+.streak.glaze { --tone: var(--color-glaze); --tone-pale: var(--color-glaze-pale); }
+.streak.cobalt { --tone: var(--color-cobalt); --tone-pale: var(--color-cobalt-pale); }
+.streak.majolica { --tone: var(--color-majolica); --tone-pale: var(--color-majolica-pale); }
+.streak.lustre { --tone: var(--color-lustre); --tone-pale: var(--color-lustre-pale); }
+.streak.mosaic { --tone: var(--color-mosaic); --tone-pale: var(--color-mosaic-pale); }
+.streak.goldmosaic { --tone: var(--color-goldmosaic); --tone-pale: var(--color-goldmosaic-pale); }
+.streak .body { fill: var(--tone); stroke: var(--tone-pale); stroke-width: 2; }
+.streak .tip, .streak .ring { fill: var(--tone-pale); }
+.streak .plate { fill: var(--color-paper); }
+.streak text { fill: var(--color-ink); font-family: var(--font-body); font-weight: 800; }
+
+.goal { display: grid; gap: var(--space-xs); padding-bottom: var(--space-xs); }
+.goal-tiles { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); border-radius: var(--radius-control); overflow: hidden; }
+.days { display: flex; gap: 3px; margin-top: var(--space-2xs); }
+.days i { width: 10px; height: 10px; border-radius: 3px; background: var(--color-rule); }
+.days .active { background: var(--color-brand); }
+.rank .streak { width: 60px; }
+.ranking .streak { width: 48px; margin-block: calc(-1 * var(--space-2xs)); }
+.ranking .value { min-width: 2.2rem; text-align: right; }
+.ranking li { min-height: 56px; padding: var(--space-xs) var(--space-sm); display: grid; grid-template-columns: 2rem minmax(0, 1fr) auto auto; align-items: center; column-gap: var(--space-xs); border-radius: var(--radius-control); overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
 .ranking .own { background: var(--color-paper-3); font-weight: 700; }
 .nickname { min-height: 44px; display: flex; align-items: center; gap: var(--space-xs); overflow-wrap: anywhere; }
 .nickname input { flex: 1; min-width: 0; }

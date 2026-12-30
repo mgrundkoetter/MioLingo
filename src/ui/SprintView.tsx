@@ -8,7 +8,7 @@ import { playAudio, preloadAudio, stopAudio } from '../platform/audio'
 import { membership, queueResult } from '../platform/leaderboard'
 import { CloseButton, Lines } from './controls'
 import { Medal, toNextTier } from './Medal'
-import { Ranking } from './Ranking'
+import { SprintRanking } from './Ranking'
 import { language } from '../language'
 
 type Side = 'text' | 'de'
@@ -101,7 +101,7 @@ function Round({ progress, onFinish, onClose, onRestart }: Props & { onRestart: 
         {game.member && (
           <section>
             <h2>Rangliste</h2>
-            <Ranking member={game.member} level={game.level} />
+            <SprintRanking member={game.member} level={game.level} />
           </section>
         )}
         {missed.length > 0 && (

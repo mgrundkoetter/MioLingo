@@ -24,6 +24,10 @@ async function fakeService(page: Page) {
     service.calls.push({ action, body: route.request().postDataJSON() })
     const headers = { 'Access-Control-Allow-Origin': '*' }
     if (action === 'auskunft') return route.fulfill({ headers, json: [{ name: 'Anna', pairs: 1 }] })
+    if (action === 'woche') {
+      const own = service.calls.filter((c) => c.action === 'woche-melden').map(({ body }) => ({ name: body.name, days: body.days, words: body.words, streak: body.streak, own: true }))
+      return route.fulfill({ headers, json: [{ name: 'Ben', days: 0b1011, words: 30, streak: 64, own: false }, ...own.slice(-1)] })
+    }
     if (action !== 'liste') return route.fulfill({ status: 204, headers })
     const own = service.calls.filter((c) => c.action === 'melden').map(({ body }) => ({ name: body.name, language: body.language, level: body.level, pairs: body.pairs, own: true }))
     return route.fulfill({ headers, json: [{ name: 'Ben', language: 'en', level: 1, pairs: 40, own: false }, { name: 'Cleo', language: 'it', level: 3, pairs: 20, own: false }, ...own.slice(-1)] })
@@ -62,6 +66,7 @@ test('Gruppe beitreten, Ergebnis melden, verlassen', async ({ page }) => {
   await page.getByLabel('Code der Gruppe').fill('abcd-efgh')
   await button(page, 'Gruppe beitreten').click()
   await expect(page.getByText('ABCD-EFGH')).toBeVisible()
+  await button(page, 'Paare-Sprint').click()
   await expect(page.locator('.ranking').first()).toHaveText('1.Ben 🇬🇧40')
 
   await playRound(page)
@@ -78,6 +83,48 @@ test('Gruppe beitreten, Ergebnis melden, verlassen', async ({ page }) => {
   await expect(button(page, 'Gruppe gründen')).toBeVisible()
   expect(service.calls.at(-1)!.action).toBe('loeschen')
   expect(await page.evaluate(() => localStorage.getItem('lingo.rangliste'))).toBeNull()
+})
+
+/** Lernstand mit einem Lerntag und einem Wort, das an diesem Tag sicher wurde. */
+const learned = (id: string) => JSON.stringify({ version: 1, cards: { [id]: { level: 4, due: '2026-01-28' } }, lessons, days: ['2026-01-13', '2026-01-14'] })
+
+test('Lerntage und Wörter aus allen Sprachen teilen und wieder abschalten', async ({ page }) => {
+  await page.clock.install({ time: new Date('2026-01-15T10:00:00') })
+  await page.addInitScript(([it, en]) => {
+    localStorage.setItem('miolingo.progress', it!)
+    localStorage.setItem('mylingo.progress', en!)
+  }, [learned('al-bar.conto'), learned('hello.tea')])
+  const service = await fakeService(page)
+  await joinGroup(page, 'ABCD-EFGH')
+
+  await expect(page.locator('.ranking .own')).toContainText('Anna (du)')
+  await expect(page.locator('.ranking .own .value')).toHaveText('2')
+  await expect(page.getByRole('img', { name: '64 Tage in Folge, Majolika' })).toBeVisible()
+  await expect(page.getByText('32 von 50 Wörtern')).toBeVisible()
+  const reports = () => service.calls.filter((c) => c.action === 'woche-melden')
+  expect(reports().map((c) => c.body)).toMatchObject([{ name: 'Anna', week: '2026-01-12', days: 0b110, words: 2, streak: 2 }])
+
+  await page.getByRole('switch').click()
+  await expect(page.getByRole('switch')).not.toBeChecked()
+  expect(service.calls.some((c) => c.action === 'woche-loeschen')).toBe(true)
+  await page.reload()
+  await expect(page.locator('.ranking').first()).toBeVisible()
+  expect(reports()).toHaveLength(1)
+})
+
+test('Wer schon in einer Gruppe war, teilt erst nach Zustimmung', async ({ page }) => {
+  await page.clock.install({ time: new Date('2026-01-15T10:00:00') })
+  await page.addInitScript((json) => {
+    localStorage.setItem('miolingo.progress', json)
+    localStorage.setItem('lingo.rangliste', JSON.stringify({ device: '11111111-1111-4111-8111-111111111111', name: 'Anna', group: 'ABCDEFGH' }))
+  }, learned('al-bar.conto'))
+  const service = await fakeService(page)
+  await page.goto('#/rangliste')
+  await expect(page.getByText('erst, wenn du unten')).toBeVisible()
+  await expect(page.locator('.ranking').first()).toBeVisible()
+  expect(service.calls.filter((c) => c.action === 'woche-melden')).toEqual([])
+  await page.getByRole('switch').click()
+  await expect(page.locator('.ranking .own')).toBeVisible()
 })
 
 test('Eigene Daten sichern und Spitznamen ändern', async ({ page }) => {

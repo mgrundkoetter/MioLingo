@@ -18,7 +18,8 @@ import { firstOpenUnit, placementSteps, heardScenes, buildSession, dueItems, nex
 import { entryUnit, isPlaced, place, startPlacement, testedUnit } from './placement'
 import { MIN_WORDS, needsRefill, refill, solve, sprintDeck, sprintWords, startBoard, nextTier, tierOf } from './sprint'
 import { isSecure, MAX_LEVEL, review } from './srs'
-import { streak } from './streak'
+import { nextStreakTier, streak, streakTierOf } from './streak'
+import { currentStreak, groupGoal, weekReport, weekScore } from './week'
 
 const today = '2026-12-25'
 
@@ -133,7 +134,7 @@ describe('Einstufung', () => {
 describe('Rangliste', () => {
   it('teilt gleiche Plätze und lässt danach einen aus', () => {
     const entries = [30, 50, 50, 10].map((pairs, i) => ({ name: `${i}`, language: 'it', level: 1, pairs, own: false }))
-    expect(ranked(entries).map((e) => [e.name, e.rank])).toEqual([['1', 1], ['2', 1], ['0', 3], ['3', 4]])
+    expect(ranked(entries, (e) => e.pairs).map((e) => [e.name, e.rank])).toEqual([['1', 1], ['2', 1], ['0', 3], ['3', 4]])
   })
   it('liest Codes so, wie man sie abtippt', () => {
     const group = newGroup(new Uint8Array([0, 30, 31, 61, 100, 200, 254, 255]))
@@ -150,6 +151,40 @@ describe('Rangliste', () => {
   it('beginnt die Woche am Montag und kennt die Klassen', () => {
     expect(weekStart('2027-01-03')).toBe('2026-12-28')
     expect([10, 100, 101, 300, 301].map(levelOf)).toEqual([1, 1, 2, 2, 3])
+  })
+})
+
+describe('Stand der Woche', () => {
+  const card = (level: number, due: string) => ({ level, due })
+
+  it('zählt Tage und frisch gefestigte Wörter über alle Sprachen', () => {
+    const italian = { days: ['2026-12-20', '2026-12-21', '2026-12-25'], cards: { 'a.ciao': card(4, '2027-01-04'), 'a.s01': card(4, '2027-01-04'), 'a.alt': card(4, '2027-01-03'), 'a.neu': card(3, '2027-01-01') } }
+    const english = { days: ['2026-12-21', '2026-12-24'], cards: { 'b.tea': card(4, '2027-01-08') } }
+    expect(weekReport([italian, english], today)).toEqual({ week: '2026-12-21', days: 0b0011001, words: 2, streak: 2 })
+    expect(weekReport([{ ...italian, days: ['2026-12-20'] }], today)).toBeUndefined()
+  })
+  it('zählt ein Wort an dem Tag, an dem es sicher wird', () => {
+    let progress = emptyProgress()
+    for (const day of ['2026-12-10', '2026-12-11', '2026-12-14', '2026-12-21']) progress = grade(progress, 'a.ciao', true, day)
+    expect(weekReport([{ ...progress, days: ['2026-12-21'] }], today)?.words).toBe(1)
+    expect(weekReport([{ ...grade(progress, 'a.ciao', false, today), days: ['2026-12-21'] }], today)?.words).toBe(0)
+  })
+  it('zeigt eine Serie nur, solange sie noch laufen kann', () => {
+    const entry = { days: 0b0000101, streak: 9 }
+    expect(['2026-12-23', '2026-12-25', '2026-12-26'].map((day) => currentStreak(entry, '2026-12-21', day))).toEqual([9, 9, 0])
+  })
+  it('stellt mehr Wörter immer vor mehr Tage', () => {
+    expect(weekScore({ words: 1, days: 1 })).toBeGreaterThan(weekScore({ words: 0, days: 127 }))
+    expect(weekScore({ words: 1, days: 3 })).toBeGreaterThan(weekScore({ words: 1, days: 64 }))
+  })
+  it('setzt der Gruppe nach jedem Ziel das nächste', () => {
+    expect(groupGoal([])).toEqual({ words: 0, goal: 25, reached: undefined })
+    expect(groupGoal([{ words: 20 }, { words: 5 }])).toEqual({ words: 25, goal: 50, reached: 25 })
+    expect(groupGoal([{ words: 1200 }])).toEqual({ words: 1200, goal: 1000, reached: 1000 })
+  })
+  it('kennt die Stufen der Serie', () => {
+    expect([2, 3, 29, 30, 400].map((days) => streakTierOf(days)?.name)).toEqual([undefined, 'Ton', 'Glasur', 'Kobalt', 'Goldmosaik'])
+    expect([0, 3, 365].map((days) => nextStreakTier(days)?.name)).toEqual(['Ton', 'Terrakotta', undefined])
   })
 })
 

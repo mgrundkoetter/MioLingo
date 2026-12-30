@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest'
 import audio from '#sprache/audio.json'
 import { packDir } from '../../tools/pack.mjs'
 import { tokens } from '../core/tokens'
+import { isSentenceId } from '../core/week'
 import { examAudio, exams, figures, paths, sceneLines, sources, unitAudio, unitItems, units, unitScenes, unitWords } from './index'
 
 const manifest: Record<string, { text: string } | undefined> = audio
@@ -12,6 +13,10 @@ describe('Inhalte', () => {
   it('haben eindeutige IDs', () => {
     expect(new Set(units.map((u) => u.id)).size).toBe(units.length)
     expect(new Set(items.map((i) => i.id)).size).toBe(items.length)
+  })
+
+  it('verraten an der ID, ob es ein Satz ist', () => {
+    expect(items.filter((i) => isSentenceId(i.id) !== (i.kind === 'sentence')).map((i) => i.id)).toEqual([])
   })
 
   it.each(units.map((u) => [u.id, u] as const))('%s: Wortpaare sind innerhalb der Einheit eindeutig', (_, unit) => {
