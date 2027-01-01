@@ -7,14 +7,14 @@ import { tokens } from './tokens'
 import { addDays, toDay, weekOf } from './dates'
 import { nearestIndex } from './flow'
 import { hint, isSilent, rate } from './pronunciation'
-import { cellOwners, CELLS, COLUMNS } from './picture'
+import { cellOwners, CELLS, keepTiles, laidCells, layPractice, practiceTiles } from './picture'
 import { EXAM_RATE, examScores, isExamOpen, type Skills } from './exam'
 import { emptyProgress, finishSession, finishSprint, grade, parseProgress, passExam, skipUnits, type Progress } from './progress'
 import { audioFrames, BYTES_PER_SECOND, joinClips } from './mp3'
 import { addResult, levelOf, newGroup, ranked, readGroup, showGroup, weekStart } from './leaderboard'
 import { seeded } from './random'
 import { advance, answered, firstTry, newResults, startRun } from './run'
-import { firstOpenUnit, placementSteps, heardScenes, buildSession, dueItems, nextUp, openScenes, type Step } from './session'
+import { firstOpenUnit, placementSteps, heardScenes, buildSession, dueItems, nextUp, openScenes, trail, type Step } from './session'
 import { entryUnit, isPlaced, place, startPlacement, testedUnit } from './placement'
 import { MIN_WORDS, needsRefill, refill, solve, sprintDeck, sprintWords, startBoard, nextTier, tierOf } from './sprint'
 import { isSecure, MAX_LEVEL, review } from './srs'
@@ -47,19 +47,34 @@ describe('Stile', () => {
 })
 
 describe('Bilder', () => {
-  it('verteilen alle Fliesen auf Lektionen und Szenen', () => {
+  const ids = (unit: (typeof units)[number]) => [...unit.lessons, ...unitScenes(unit)].map((part) => part.id)
+
+  it('haben je eine Fliese für jede Lektion und Szene, der Rest ist zum Üben', () => {
     for (const unit of units) {
       const owners = cellOwners(unit)
-      const count = (id: string) => owners.filter((o) => o === id).length
       expect(owners).toHaveLength(CELLS)
-      expect(unitScenes(unit).map((s) => count(s.id))).toEqual(unitScenes(unit).map(() => 1))
-      expect(unit.lessons.every((l) => [3, 4].includes(count(l.id)))).toBe(true)
+      expect(new Set(owners).size).toBe(CELLS)
+      expect(owners).toEqual(expect.arrayContaining(ids(unit)))
+      expect(laidCells(unit, finishSession(emptyProgress(), ids(unit), today))).toBe(CELLS - practiceTiles(unit))
     }
   })
-  it('legen mit jeder Lektion in jeder Reihe eine Fliese', () => {
+  it('werden mit Üben fertig, danach ist das nächste angefangene Bild dran', () => {
+    const [first, second, third] = units
+    let progress = finishSession(emptyProgress(), [...ids(first!), second!.lessons[0]!.id], today)
+    for (let i = 0; i < practiceTiles(first!); i++) progress = layPractice(units, progress, [`${first!.id}.s01`]).progress
+    expect(laidCells(first!, progress)).toBe(CELLS)
+    const next = layPractice(units, progress, [`${first!.id}.s01`, `${third!.id}.s01`])
+    expect(next.tile).toBe(`${second!.id}/practice-1`)
+    expect(laidCells(second!, next.progress)).toBe(2)
+    expect(layPractice(units, emptyProgress(), []).tile).toBeUndefined()
+  })
+  it('behalten beim Umstellen alter Lernstände alle Fliesen', () => {
     const [unit] = units
-    const rows = cellOwners(unit!).flatMap((id, cell) => (id === unit!.lessons[0]!.id ? Math.floor(cell / COLUMNS) : []))
-    expect(rows).toEqual([0, 1, 2, 3])
+    const old = (parts: string[]) => ({ ...finishSession(emptyProgress(), parts, today), practice: undefined })
+    expect(laidCells(unit!, keepTiles(units, old(ids(unit!))))).toBe(CELLS)
+    expect(laidCells(unit!, keepTiles(units, old([unit!.lessons[0]!.id])))).toBe(4)
+    const current = finishSession(emptyProgress(), ids(unit!), today)
+    expect(keepTiles(units, current)).toBe(current)
   })
 })
 
@@ -393,10 +408,19 @@ describe('buildSession', () => {
     expect(lesson?.id).toBe('conoscersi/2')
     expect(types(steps).indexOf('intro')).toBeGreaterThan(0)
   })
-  it('lässt bei großem Rückstand Neues weg', () => {
-    const { steps, lesson } = build(learned(60), { kind: 'daily' })
-    expect(lesson).toBeUndefined()
-    expect(types(steps)).not.toContain('intro')
+  it('bringt auch bei großem Rückstand die nächste Lektion', () => {
+    const progress = finishSession(learned(60), ['conoscersi/1'], today)
+    expect(build(progress, { kind: 'daily' }).lesson?.id).toBe('conoscersi/2')
+    expect(build(progress, { kind: 'review' }).lesson).toBeUndefined()
+  })
+  it('führt auf dem Weg durch die Einheit oder das gewählte Thema', () => {
+    const [first, second] = units
+    const progress = finishSession(emptyProgress(), first!.lessons.map((l) => l.id), today)
+    expect(trail({ units, topic: [] }, emptyProgress())).toBe(first!.lessons)
+    expect(trail({ units, topic: [] }, progress)).toBe(second!.lessons)
+    const topic = [first!.lessons[0]!, second!.lessons[1]!]
+    expect(trail({ units, topic }, progress)).toBe(topic)
+    expect(trail({ units, topic: [] }, finishSession(progress, units.flatMap((u) => u.lessons).map((l) => l.id), today))).toEqual([])
   })
   it('wiederholt auch, wenn nichts fällig ist', () => {
     expect(build(learned(11, '2027-01-01'), { kind: 'review' }).steps.length).toBeGreaterThan(0)

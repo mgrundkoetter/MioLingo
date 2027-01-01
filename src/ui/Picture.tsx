@@ -1,5 +1,5 @@
 import type { Unit } from '../content'
-import { CELLS, cellOwners, COLUMNS, laidCells } from '../core/picture'
+import { CELLS, cellOwners, COLUMNS, laidCells, laidTiles } from '../core/picture'
 import type { Progress } from '../core/progress'
 import { language } from '../language'
 import { Mixed } from './RuleBody'
@@ -15,7 +15,8 @@ type Props = { unit: Unit; progress: Progress; fresh?: string[] }
 /** Das Bild einer Einheit. Leere Fliesen verdecken, was noch fehlt, `fresh` wird gerade aufgedeckt. */
 export function Picture({ unit, progress, fresh = [] }: Props) {
   const owners = cellOwners(unit)
-  const laid = laidCells(unit, progress)
+  const tiles = laidTiles(unit, progress)
+  const laid = tiles.size
   const order = owners.flatMap((id, cell) => (fresh.includes(id) ? cell : []))
 
   return (
@@ -24,7 +25,7 @@ export function Picture({ unit, progress, fresh = [] }: Props) {
       <svg viewBox="0 0 600 400" aria-hidden="true">
         {owners.map((id, cell) => {
           const isFresh = order.includes(cell)
-          if (progress.lessons[id] && !isFresh) return null
+          if (tiles.has(id) && !isFresh) return null
           return (
             <g key={cell} transform={`translate(${(cell % COLUMNS) * 100} ${Math.floor(cell / COLUMNS) * 100})`}>
               <g className={isFresh ? 'cover lifting' : 'cover'} style={isFresh ? { animationDelay: `${500 + order.indexOf(cell) * 160}ms` } : undefined}>

@@ -11,7 +11,7 @@ import { Picture, PictureTitle } from './Picture'
 import { Week } from './Stats'
 import { language } from '../language'
 
-/** `fresh` sind die Lektionen und Szenen, die gerade zum ersten Mal geschafft wurden. */
+/** `fresh` sind die Fliesen, die gerade dazugekommen sind. */
 export type Result = { run: Run; session: Session; fresh: string[]; passed?: boolean }
 
 type Props = { result: Result; progress: Progress; today: Day; onClose: () => void }

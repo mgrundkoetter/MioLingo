@@ -1,5 +1,5 @@
 import { unitScenes, type Scene, type Unit } from '../content'
-import { CELLS, laidCells } from '../core/picture'
+import { CELLS, laidCells, practiceTiles } from '../core/picture'
 import type { Progress } from '../core/progress'
 import { openScenes, type SessionMode } from '../core/session'
 import { LessonTile } from './Tile'
@@ -31,7 +31,7 @@ export function UnitView({ unit, progress, onStart }: Props) {
         <div>
           <section className="bleed">
             <Picture unit={unit} progress={progress} />
-            {laid < CELLS ? <p className="small">{laid} von {CELLS} Fliesen. Fertig ist das Bild, wenn du alle Lektionen und alle Übungen unter „Anwenden“ geschafft hast.</p> : <PictureTitle unit={unit} progress={progress} />}
+            {laid < CELLS ? <p className="small">{laid} von {CELLS} Fliesen. Jede Lektion und jede Übung unter „Anwenden“ legt eine, die übrigen {practiceTiles(unit)} legst du mit Üben und Wiederholen.</p> : <PictureTitle unit={unit} progress={progress} />}
           </section>
 
           {!complete && (

@@ -33,6 +33,28 @@ test('erste Sitzung bis zum Ende', async ({ page }) => {
   await expect(page.getByText('Kennenlernen, Lektion 2')).toBeVisible()
 })
 
+test('„Weiter“ geht trotz Rückstand auf dem Weg voran', async ({ page }) => {
+  test.slow()
+  const cards = Object.fromEntries(units[0]!.lessons.flatMap((l) => [...l.words, ...l.sentences]).map((i) => [`conoscersi.${i.id}`, { level: 1, due: '2020-01-01' }]))
+  await seedWith(page, { ...stored, cards })
+  await page.goto('')
+  await expect(page.locator('.trail .done')).toHaveCount(1)
+  await expect(button(page, 'Üben')).toBeVisible()
+  await button(page, 'Weiter').click()
+  while (await solveStep(page));
+  await button(page, 'Fertig').click()
+  await expect(page.locator('.trail .done')).toHaveCount(2)
+  await expect(page.getByText('Kennenlernen, Lektion 3')).toBeVisible()
+  await expect(page.locator('.next .picture')).toHaveAccessibleName('Bild mit 5 von 24 Fliesen')
+
+  await button(page, 'Üben').click()
+  while (await solveStep(page));
+  await expect(page.getByText('Eine neue Fliese, noch 18')).toBeVisible()
+  await button(page, 'Fertig').click()
+  await expect(page.locator('.trail .done')).toHaveCount(2)
+  await expect(page.locator('.next .picture')).toHaveAccessibleName('Bild mit 6 von 24 Fliesen')
+})
+
 test('falsche Antworten kommen in derselben Sitzung wieder', async ({ page }) => {
   await page.goto('#/einheit/al-bar')
   await page.getByRole('button', { name: /Lektion 1/ }).click()
@@ -147,7 +169,7 @@ test('platzierte Wörter lassen sich verschieben und entfernen', async ({ page }
 test('schreiben nach Gehör ohne Satzzeichen und Großschreibung', async ({ page }) => {
   await seed(page)
   await page.goto('')
-  await button(page, 'Nur wiederholen').click()
+  await button(page, 'Üben').click()
   await solveStep(page)
   await page.getByLabel('Deine Antwort').fill('buongiorno signora rossi')
   await button(page, 'Prüfen').click()
@@ -282,7 +304,7 @@ test('Bewertung der Aussprache auch bei einzelnen Wörtern', async ({ page }) =>
   const due = { version: 1, cards: { 'conoscersi.grazie': { level: 3, due: '2020-01-01' } }, lessons: { 'conoscersi/1': '2020-01-01' }, days: [] }
   await page.addInitScript((json) => localStorage.setItem('miolingo.progress', json), JSON.stringify(due))
   await page.goto('')
-  await button(page, 'Nur wiederholen').click()
+  await button(page, 'Üben').click()
   await expect(page.locator('h1')).toHaveText('Sag es auf Italienisch')
   await button(page, 'Aufnehmen').click()
   await button(page, 'Aufnahme beenden').click()
@@ -536,7 +558,7 @@ test('nicht bestandener Test lässt den Lernstand unverändert', async ({ page }
 test('freie Übersetzung lässt sich selbst als richtig werten', async ({ page }) => {
   await seedWith(page, { ...stored, cards: { 'al-bar.s01': { level: 4, due: '2020-01-01' } } })
   await page.goto('')
-  await button(page, 'Nur wiederholen').click()
+  await button(page, 'Üben').click()
   await expect(page.locator('h1')).toHaveText('Schreib es auf Italienisch')
   await page.getByLabel('Deine Antwort').fill('non lo so')
   await button(page, 'Prüfen').click()
@@ -704,7 +726,7 @@ test('Mikrofon bleibt auf Wunsch bis zum Ende der Sitzung an', async ({ page }) 
 test('sichere Wörter selbst schreiben, mit Artikel', async ({ page }) => {
   await seedWith(page, { ...stored, cards: { 'al-bar.il-conto': { level: 4, due: '2020-01-01' } } })
   await page.goto('')
-  await button(page, 'Nur wiederholen').click()
+  await button(page, 'Üben').click()
   await expect(page.getByRole('heading', { name: 'Schreib es auf Italienisch' })).toBeVisible()
   await expect(page.getByPlaceholder('Mit Artikel')).toBeVisible()
   await page.getByLabel('Deine Antwort').fill('conto')
@@ -972,7 +994,7 @@ test.describe('iPad', () => {
     expect((await box(page.getByRole('heading', { name: 'Lektionen' }))).x).toBeGreaterThan(picture.x + picture.width)
 
     await page.goto('')
-    await button(page, 'Nur wiederholen').click()
+    await button(page, 'Üben').click()
     const prompt = await box(page.locator('.prompt'))
     const check = await box(button(page, 'Prüfen'))
     expect(check.x).toBeGreaterThanOrEqual(prompt.x + prompt.width)

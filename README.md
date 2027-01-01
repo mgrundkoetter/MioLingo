@@ -29,7 +29,7 @@ Marco, Giulia, Sofia und der kleine Leo begleiten dich. Sie sprechen mit dir, er
   <img src="docs/stufentest.png" width="24%" alt="Stufentest: ein eigener kurzer Text und ein Beispiel zum Vergleichen">
 </p>
 
-Tippe auf „Sitzung starten“, den Rest stellt die App zusammen. Zuerst kommen Wörter und Sätze dran, die du sonst bald vergessen würdest. Danach folgt eine neue Lektion.
+Tippe auf „Sitzung starten“, den Rest stellt die App zusammen. Zuerst kommen Wörter und Sätze dran, die du sonst bald vergessen würdest. Danach folgt eine neue Lektion. Ab dann bringt dich „Weiter“ immer zum nächsten Teil, und „Üben“ wiederholt nur, was du schon kennst. Der Weg aus Fliesen darüber zeigt, wie weit du in der Einheit bist.
 
 - **Neue Wörter:** Jede Lektion bringt fünf Wörter, die du dir anhören kannst.
 - **Eine Rätselfrage:** Du siehst ein oder zwei Sätze und versuchst, das Muster selbst zu erkennen.
@@ -125,7 +125,7 @@ Alle Texte sind selbst geschrieben. Der Schulpfad gehört zu keinem Schulbuch un
 
 ## Deine Bilder
 
-Zu jeder Einheit gehört ein Bild aus Italien, zum Beispiel das Kolosseum, die Amalfiküste oder Sizilien. Jede Lektion und jede Übung unter „Anwenden“ deckt Fliesen davon auf. Fertig ist es erst, wenn du alles geschafft hast. Dann erfährst du auch, was darauf zu sehen ist und was es damit auf sich hat.
+Zu jeder Einheit gehört ein Bild aus Italien, zum Beispiel das Kolosseum, die Amalfiküste oder Sizilien. Jede Lektion und jede Übung unter „Anwenden“ deckt beim ersten Mal eine Fliese davon auf, die übrigen kommen mit Üben und Wiederholen dazu. Dann erfährst du auch, was darauf zu sehen ist und was es damit auf sich hat.
 
 <p>
   <img src="docs/bild.png" width="24%" alt="Einheit „Familie“, vom Bild mit bunten Häusern sind 17 von 24 Fliesen aufgedeckt">

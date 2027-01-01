@@ -38,15 +38,12 @@ export type SessionMode =
   | { kind: 'exam'; stage: number }
   | { kind: 'topic'; lessons: Lesson[] }
 
-/** `isNew` gilt für eine Lektion, die noch keine Fliese hat. */
+/** `isNew` gilt für eine Lektion, die noch nicht geschafft ist. */
 export type Session = { steps: Step[]; lesson?: Lesson; isNew?: boolean; scene?: Scene; test?: Unit; exam?: { stage: number; skills: Skills } }
 
 const REVIEWS_WITH_LESSON = 14
 const REVIEWS_ONLY = 20
 const PAIRS = 5
-
-/** Ab diesem Rückstand gibt es erst wieder Neues, wenn aufgeholt ist. */
-const BACKLOG = 40
 
 /** So viele Tage nach dem Dialog kommt das Rollenspiel dazu. */
 const ROLEPLAY_AFTER = 3
@@ -106,6 +103,13 @@ export function nextScene(units: Unit[], progress: Progress, today: Day, topic?:
 export function nextUp(units: Unit[], progress: Progress, today: Day, topic?: Lesson[]): { lesson?: Lesson; scene?: Scene } {
   const scene = nextScene(units, progress, today, topic)
   return { lesson: scene?.kind === 'reading' ? undefined : nextLesson(units, progress, topic), scene }
+}
+
+/** Der Weg, auf dem man gerade unterwegs ist: die Lektionen des gewählten Themas oder der aktuellen Einheit. */
+export function trail({ units, topic }: Course, progress: Progress): Lesson[] {
+  const next = nextLesson(units, progress, topic)
+  if (!next) return []
+  return topic.includes(next) ? topic : units.find((u) => u.id === next.unitId)!.lessons
 }
 
 /** Bekannte Texte für den Hörmodus. */
@@ -287,7 +291,7 @@ export function buildSession(units: Unit[], progress: Progress, today: Day, mode
     }
   }
 
-  const { lesson: following, scene }: ReturnType<typeof nextUp> = mode.kind === 'daily' && due.length < BACKLOG ? nextUp(course.units, progress, today, course.topic) : {}
+  const { lesson: following, scene }: ReturnType<typeof nextUp> = mode.kind === 'daily' ? nextUp(course.units, progress, today, course.topic) : {}
   const newWords = scene?.kind === 'reading' ? scene.words : []
 
   let lesson = following

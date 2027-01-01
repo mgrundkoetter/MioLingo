@@ -26,7 +26,7 @@ export const language: Language = {
   praise: ['Brilliant!', 'Well done!', 'Spot on!', 'Great!', 'Perfect!'],
   done: { passed: 'Well done!', failed: 'Nearly!' },
   sprint: { record: 'New record!', over: 'Time’s up!' },
-  promise: 'Mit jeder Lektion legst du neue Fliesen. So reist du nach und nach durch Länder, in denen man Englisch spricht.',
+  promise: 'Mit jeder Lektion legst du eine neue Fliese. So reist du nach und nach durch Länder, in denen man Englisch spricht.',
   stages: ['Großbritannien', 'Irland', 'USA', 'Australien'],
   retell: 'I heard that …',
   nearly: 'Richtig, achte auf den Apostroph',

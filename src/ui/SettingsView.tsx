@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { paths, units, type Path } from '../content'
 import type { Day } from '../core/dates'
 import { pathOf } from '../core/path'
+import { keepTiles } from '../core/picture'
 import { firstOpenUnit } from '../core/session'
 import { belongsTo, emptyProgress, parseProgress, type Progress } from '../core/progress'
 import { saveJson } from '../platform/storage'
@@ -41,7 +42,7 @@ export function SettingsView({ progress, today, onReplace, onPlacement, onPath }
         return setMessage('Dieses Backup gehört zu einer anderen Sprache.')
       }
       setPending({
-        progress: loaded,
+        progress: keepTiles(units, loaded),
         question: `Das Backup enthält ${Object.keys(loaded.cards).length} geübte Inhalte. Dein jetziger Lernstand wird ersetzt.`,
         action: 'Backup übernehmen',
       })
