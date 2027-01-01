@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { paths, unitItems, units } from '../content'
 import { toDay } from '../core/dates'
 import { examScores } from '../core/exam'
+import { layPractice } from '../core/picture'
 import { choosePath, chooseTopic, courseOf, pathOf } from '../core/path'
 import { finishSession, finishSprint, grade, PASS_RATE, passExam, skipUnits } from '../core/progress'
 import { seeded } from '../core/random'
@@ -74,13 +75,19 @@ export function App() {
     const fresh = (test && passed ? test.lessons.filter((l) => !progress.lessons[l.id]) : [isNew ? lesson : undefined, scene && !progress.lessons[scene.id] ? scene : undefined]).flatMap(
       (part) => part?.id ?? [],
     )
+
+    // Was nichts Neues bringt, zählt als Üben. Tests legen keine Fliese dafür.
+    const practised = test || exam || fresh.length ? undefined : [...finished, ...Object.keys(run.results)]
+    const pictures = [...path.units, ...units.filter((u) => !path.units.includes(u))]
+    const { tile } = practised ? layPractice(pictures, progress, practised) : {}
+
     setProgress((p) => {
       if (test && passed) return finishSession(skipUnits(p, [test], run.results, day), [], day)
-      const done = finishSession(p, finished, day)
+      const done = finishSession(practised ? layPractice(pictures, p, practised).progress : p, finished, day)
       return exam && passed ? passExam(done, exam.stage, day) : done
     })
     setSession(undefined)
-    setResult({ run, session: { steps: [], lesson, scene, test, exam }, fresh, passed })
+    setResult({ run, session: { steps: [], lesson, scene, test, exam }, fresh: tile ? [tile] : fresh, passed })
   }
 
   const start = (mode: SessionMode) => {

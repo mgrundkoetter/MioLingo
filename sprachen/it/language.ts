@@ -7,7 +7,7 @@ export const language: Language = {
   praise: ['Esatto!', 'Perfetto!', 'Giusto!', 'Ottimo!', 'Benissimo!'],
   done: { passed: 'Ben fatto!', failed: 'Quasi!' },
   sprint: { record: 'Nuovo record!', over: 'Tempo scaduto!' },
-  promise: 'Mit jeder Lektion legst du neue Fliesen. So entstehen nach und nach Bilder aus Italien.',
+  promise: 'Mit jeder Lektion legst du eine neue Fliese. So entstehen nach und nach Bilder aus Italien.',
   stages: ['Auffrischen', 'Alltag', 'Erzählen', 'Vertiefen'],
   retell: 'Ho sentito che …',
   nearly: 'Richtig, achte auf Akzente und Apostrophe',

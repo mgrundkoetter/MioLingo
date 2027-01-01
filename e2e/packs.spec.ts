@@ -62,7 +62,7 @@ test('Im Französischen kommt ein Wort ohne Akzent noch einmal', async ({ page }
   const due = { version: 1, cards: { 'bonjour.une-ecole': { level: 4, due: '2020-01-01' } }, lessons: { 'bonjour/1': '2020-01-01' }, days: [] }
   await page.addInitScript((json) => localStorage.setItem('monlingo.progress', json), JSON.stringify(due))
   await page.goto('/MioLingo/fr/')
-  await button(page, 'Nur wiederholen').click()
+  await button(page, 'Üben').click()
   const answer = async (text: string) => {
     await page.getByLabel('Deine Antwort').fill(text)
     await button(page, 'Prüfen').click()

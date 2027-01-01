@@ -47,7 +47,22 @@
 .pinned + .hero { padding-top: var(--space-md); }
 
 .next { display: grid; grid-template-columns: 132px minmax(0, 1fr); align-items: center; gap: var(--space-md); }
-.review { display: flex; align-items: center; justify-content: space-between; gap: var(--space-sm); margin-block: calc(-1 * var(--space-xs)); }
+
+/* „Weiter“ ist breiter als „Üben“. Allein füllt ein Knopf die Zeile. */
+.start { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+.start .btn { flex: 1; }
+.start .accent { flex-grow: 2; }
+.start p { flex-basis: 100%; }
+
+/* Der Weg durch die Einheit. Die Linie führt von jeder Station zur vorigen. */
+.trail { display: grid; gap: var(--space-xs); }
+.trail ol { display: flex; gap: var(--space-md); padding: 4px; }
+.trail li { position: relative; flex: 0 1 48px; }
+.trail li + li::before { content: ""; position: absolute; top: calc(50% - 2px); right: 100%; width: var(--space-md); height: 4px; background: var(--color-sky); opacity: 0.45; }
+.trail li:is(.done, [aria-current])::before { background: var(--color-accent); opacity: 1; }
+.trail .maiolica { display: block; border-radius: 10px; }
+.trail [aria-current] .maiolica { box-shadow: 0 0 0 4px var(--color-accent); }
+
 /* Leer nimmt der Hinweis keinen Platz im Raster ein. */
 .notice:empty { position: absolute; }
 .about { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: var(--space-sm); color: var(--color-muted); }

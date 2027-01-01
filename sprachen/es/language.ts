@@ -7,7 +7,7 @@ export const language: Language = {
   praise: ['¡Muy bien!', '¡Perfecto!', '¡Genial!', '¡Estupendo!', '¡Eso es!'],
   done: { passed: '¡Bien hecho!', failed: '¡Casi!' },
   sprint: { record: '¡Nuevo récord!', over: '¡Se acabó el tiempo!' },
-  promise: 'Mit jeder Lektion legst du neue Fliesen. So reist du nach und nach durch Länder, in denen man Spanisch spricht.',
+  promise: 'Mit jeder Lektion legst du eine neue Fliese. So reist du nach und nach durch Länder, in denen man Spanisch spricht.',
   stages: ['Spanien', 'Mexiko', 'Peru', 'Argentinien'],
   retell: 'He oído que …',
   nearly: 'Richtig, achte auf Akzente und Tilde',

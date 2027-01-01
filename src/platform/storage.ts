@@ -1,4 +1,6 @@
+import { units } from '../content'
 import { language } from '../language'
+import { keepTiles } from '../core/picture'
 import { emptyProgress, parseProgress, type Progress } from '../core/progress'
 
 const KEY = `${language.storage}.progress`
@@ -7,7 +9,7 @@ export function loadProgress(): Progress {
   const json = localStorage.getItem(KEY)
   if (!json) return emptyProgress()
   try {
-    return parseProgress(json)
+    return keepTiles(units, parseProgress(json))
   } catch {
     localStorage.setItem(`${KEY}.defekt`, json)
     return emptyProgress()

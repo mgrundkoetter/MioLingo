@@ -1,11 +1,11 @@
 import { useState } from 'react'
-import { exams, figures, paths, units, type Part, type Unit } from '../content'
+import { exams, figures, paths, units, type Lesson, type Part, type Unit } from '../content'
 import { addDays, dayNumber, type Day } from '../core/dates'
 import { CELLS, laidCells } from '../core/picture'
 import { isExamOpen } from '../core/exam'
 import { courseOf, pathOf, topicOf } from '../core/path'
 import type { Progress } from '../core/progress'
-import { dueItems, heardScenes, nextLesson, nextUp, type SessionMode } from '../core/session'
+import { dueItems, heardScenes, nextLesson, nextUp, trail, type SessionMode } from '../core/session'
 import { MIN_WORDS, SPRINT_SECONDS, sprintWords, tierOf } from '../core/sprint'
 import { streak } from '../core/streak'
 import { needsInstall } from '../platform/install'
@@ -16,7 +16,7 @@ import { useClip } from './hooks'
 import { Medal, toNextTier } from './Medal'
 import { Icon, PlayIcon } from './Icon'
 import { LanguageLink } from './LanguageLink'
-import { Frieze } from './Tile'
+import { Frieze, LessonTile } from './Tile'
 import { Picture } from './Picture'
 import { SCENE_NAMES } from './sceneNames'
 import { Week, WordProgress } from './Stats'
@@ -82,6 +82,26 @@ function Welcome({ progress, today }: { progress: Progress; today: Day }) {
 function dueText(due: number) {
   if (due === 0) return 'Keine Wiederholung fällig'
   return due === 1 ? '1 Wiederholung fällig' : `${due} Wiederholungen fällig`
+}
+
+/** Jede Lektion ist eine Station, geschaffte sind bemalt. */
+function Trail({ lessons, title, progress }: { lessons: Lesson[]; title: string; progress: Progress }) {
+  const current = lessons.find((l) => !progress.lessons[l.id])
+  return (
+    <div className="trail">
+      <p className="small">{title}</p>
+      <ol>
+        {lessons.map((lesson, i) => {
+          const done = !!progress.lessons[lesson.id]
+          return (
+            <li key={lesson.id} className={done ? 'done' : undefined} aria-current={lesson === current ? 'step' : undefined} aria-label={`Station ${i + 1}${done ? ', geschafft' : ''}`}>
+              <LessonTile unitId={lesson.unitId} number={lesson.number} painted={done} />
+            </li>
+          )
+        })}
+      </ol>
+    </div>
+  )
 }
 
 const Wall = ({ units, progress }: { units: Unit[]; progress: Progress }) => (
@@ -150,10 +170,11 @@ export function HomeView({ progress, today, onStart, onPlacement, onSchool, onSp
   const course = courseOf(path, progress)
   const topic = topicOf(path, progress)
   const { lesson, scene } = nextUp(course.units, progress, today, course.topic)
-  const reading = scene?.kind === 'reading' ? scene : undefined
-  const next = lesson ?? reading
+  const next = lesson ?? scene
   const nextUnit = units.find((u) => u.id === next?.unitId)
   const nextId = nextLesson(course.units, progress, course.topic)?.unitId
+  const stations = trail(course, progress)
+  const trailTitle = topic && stations === course.topic ? topic.title : `Einheit ${path.units.findIndex((u) => u.id === nextId) + 1} von ${path.units.length}`
   const part = path.parts.find((p) => p.units.some((u) => u.id === nextId)) ?? path.parts.at(-1)!
   const examDue = path.parts.find((p) => p.stage && isExamDue(p.stage, progress))?.stage
   const started = Object.keys(progress.cards).length > 0
@@ -183,30 +204,38 @@ export function HomeView({ progress, today, onStart, onPlacement, onSchool, onSp
             <Picture unit={nextUnit} progress={progress} />
             <div>
               <p className="strong">
-                {nextUnit.title}, {lesson ? `Lektion ${lesson.number}` : SCENE_NAMES.reading}
+                {nextUnit.title}, {'kind' in next ? SCENE_NAMES[next.kind] : `Lektion ${next.number}`}
               </p>
-              <p className="foreign" lang={language.code}>
-                {next.words
-                  .slice(0, 5)
-                  .map((w) => w.text)
-                  .join(', ')}
-              </p>
+              {'words' in next ? (
+                <p className="foreign" lang={language.code}>
+                  {next.words
+                    .slice(0, 5)
+                    .map((w) => w.text)
+                    .join(', ')}
+                </p>
+              ) : (
+                <p>{next.title}</p>
+              )}
             </div>
           </div>
         )}
 
-        <button className="btn accent" onClick={() => onStart({ kind: 'daily' })}>
-          <PlayIcon />
-          {progress.days.includes(today) ? 'Noch eine Sitzung' : 'Sitzung starten'}
-        </button>
-        {started && (
-          <div className="review">
-            <span>{dueText(due)}</span>
-            <button className="link" onClick={() => onStart({ kind: 'review' })}>
-              Nur wiederholen
+        {stations.length > 0 && <Trail lessons={stations} title={trailTitle} progress={progress} />}
+
+        <div className="start">
+          {(next || !started) && (
+            <button className="btn accent" onClick={() => onStart({ kind: 'daily' })}>
+              <PlayIcon />
+              {started ? 'Weiter' : 'Sitzung starten'}
             </button>
-          </div>
-        )}
+          )}
+          {started && (
+            <button className={next ? 'btn' : 'btn accent'} onClick={() => onStart({ kind: 'review' })}>
+              Üben
+            </button>
+          )}
+          {started && <p className="small">{dueText(due)}</p>}
+        </div>
       </section>
       <Frieze />
 

@@ -7,7 +7,7 @@ export const language: Language = {
   praise: ['Bravo\u202f!', 'Super\u202f!', 'Très bien\u202f!', 'Génial\u202f!', 'Parfait\u202f!'],
   done: { passed: 'Bien joué\u202f!', failed: 'Presque\u202f!' },
   sprint: { record: 'Nouveau record\u202f!', over: 'C’est fini\u202f!' },
-  promise: 'Mit jeder Lektion legst du neue Fliesen. So reist du nach und nach durch Länder, in denen man Französisch spricht.',
+  promise: 'Mit jeder Lektion legst du eine neue Fliese. So reist du nach und nach durch Länder, in denen man Französisch spricht.',
   stages: ['Frankreich', 'Belgien', 'Schweiz', 'Kanada'],
   retell: 'J’ai entendu que …',
   nearly: 'Fast, achte auf Akzente, Apostroph und Bindestrich',

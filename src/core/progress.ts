@@ -17,6 +17,9 @@ const progressSchema = z.object({
   /** Tag, an dem der Test einer Stufe zuerst bestanden wurde */
   exams: z.record(z.string(), day).optional(),
 
+  /** Mit Üben gelegte Fliesen je Einheit. Fehlt das Feld, rechnet `keepTiles` alte Lernstände um. */
+  practice: z.record(z.string(), z.number().int().nonnegative()).optional(),
+
   /** Gewählter Lernpfad und das Thema, das gerade im Unterricht dran ist */
   path: z.string().optional(),
   topic: z.string().optional(),
@@ -24,7 +27,7 @@ const progressSchema = z.object({
 
 export type Progress = z.infer<typeof progressSchema>
 
-export const emptyProgress = (): Progress => ({ version: 1, cards: {}, lessons: {}, days: [] })
+export const emptyProgress = (): Progress => ({ version: 1, cards: {}, lessons: {}, days: [], practice: {} })
 
 export const parseProgress = (json: string): Progress => progressSchema.parse(JSON.parse(json))
 
