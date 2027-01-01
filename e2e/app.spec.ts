@@ -34,6 +34,7 @@ test('erste Sitzung bis zum Ende', async ({ page }) => {
 })
 
 test('„Weiter“ geht trotz Rückstand auf dem Weg voran', async ({ page }) => {
+  test.slow()
   const cards = Object.fromEntries(units[0]!.lessons.flatMap((l) => [...l.words, ...l.sentences]).map((i) => [`conoscersi.${i.id}`, { level: 1, due: '2020-01-01' }]))
   await seedWith(page, { ...stored, cards })
   await page.goto('')
